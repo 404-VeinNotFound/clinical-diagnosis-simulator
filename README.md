@@ -12,13 +12,13 @@
 - 決定初步處置、會診、追蹤與去向
 - 依新資訊修正判斷，並從錯題複習弱點
 
-第一階段目標是建立三種情境各 20 案、總計 60 案的開案基礎：
+短期目標是建立三種情境各 200 案、總計 600 案的病例庫；每次開始與接診下一位病患時，都從所選情境中隨機出題，不能挑病患：
 
 | 情境 | 目前 | 目標 |
 | --- | ---: | ---: |
-| 急診 | 15 | 20 |
-| 家醫／門診 | 3 | 20 |
-| 住院併發症 | 0 | 20 |
+| 急診 | 15 | 200 |
+| 家醫／門診 | 3 | 200 |
+| 住院併發症 | 0 | 200 |
 
 完整目標、里程碑與完成標準見 [`docs/implementation-plan.md`](docs/implementation-plan.md)。
 
@@ -30,6 +30,7 @@
 - 病例格式：`data/schema/case.schema.json`
 - 遊戲程式：`src/`
 - 病例驗證：`scripts/validate-cases.mjs`
+- 600 案查證目錄：`data/case-catalog/`，驗證指令為 `npm run validate:catalog`
 - 原始單檔原型：`legacy/prototype.html`
 
 架構說明見 [`docs/architecture.md`](docs/architecture.md)。
@@ -47,6 +48,7 @@ npm run dev
 
 ```bash
 npm run validate:cases
+npm run validate:catalog
 npm test
 npm run test:e2e
 npm run build
@@ -76,7 +78,7 @@ npm run preview
 
 ## 遊戲流程
 
-- 首頁先選模式與場景，按下「開始接診」後才隨機安排病患，不能挑病患。
+- 首頁先選模式與場景，按下「開始接診」後才隨機安排病患，不能挑病患；每一案都重新隨機出題，並避免短期內重複最近病例。
 - 一般／專家模式可隨時切換，包括診斷視窗內；切換不更換病患，也不重置 AP 或已收集線索。
 - 若本案已看過一般模式的 5 個選項，再切換專家模式仍可作答，但不適用 1.5 倍積分，避免刷倍率。
 - 場景在病例進行中鎖定，避免用切換場景重抽病患；下一案可在結果頁重新選擇場景。
@@ -85,9 +87,15 @@ npm run preview
 
 - 已完成 Vite + TypeScript + JSON 框架遷移。
 - 原型 18 案已遷移為 JSON，狀態皆為 `needs-review`。
-- 尚未補齊正式來源，也尚未擴充至 60 案。
+- SWARM 已搜尋並查證三情境各 200 案配額，目錄保存在 `data/case-catalog/`；目前可玩病例仍為 18 案，尚未把目錄主題全部病例化。
+- 後續每批 PR 只病例化單一情境 25 案，補齊主題專屬來源並完成查證與 review 後才進入隨機題池；新案共 582 案，預計 24 個病例 PR。
+- 隨機出題採 shuffle-bag：同一情境的病例抽完一輪前不重複。
 - 尚未公開部署。
 
 ## 重要聲明
 
 本專案僅供教育與臨床推理練習，不取代臨床判斷、院內流程、最新指引或專科諮詢。病例內容在公開或教學使用前，應由相關臨床專業人員審核。
+
+## License
+
+本專案採用 [GNU General Public License v3.0 only](LICENSE)（GPL-3.0-only）授權。
