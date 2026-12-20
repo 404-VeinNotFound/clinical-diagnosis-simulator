@@ -1,0 +1,233 @@
+{
+  "id": "emergency-appendicitis-001",
+  "version": 1,
+  "setting": "emergency",
+  "title": "急性闌尾炎",
+  "chiefComplaint": "「醫生，我從昨天晚上開始肚子痛，一開始在肚臍周圍悶痛，今天早上痛點跑到右下腹，而且越來越痛！」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "一般外科"
+  ],
+  "patient": {
+    "ageRange": [
+      14,
+      45
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「醫生，我從昨天晚上開始肚子痛，一開始在肚臍周圍悶痛，今天早上痛點跑到右下腹，而且越來越痛！」",
+    "vitals": {
+      "temp": [
+        37.6,
+        38.4
+      ],
+      "hr": [
+        92,
+        112
+      ],
+      "sbp": [
+        110,
+        128
+      ],
+      "dbp": [
+        70,
+        82
+      ],
+      "spo2": [
+        98,
+        100
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "疼痛與不適特徵",
+        "cost": 5,
+        "result": "一開始是肚臍周圍隱隱作痛，約 8 小時後轉移並固定在右下腹，走路震動或咳嗽時會明顯加劇。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "昨天晚餐後開始覺得沒食慾、噁心，半夜開始腹痛，今天清晨痛到受不了才來急診。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "平常身體健康，沒有慢性病或腹部手術史，目前無規律用藥。"
+      },
+      {
+        "id": "travel",
+        "label": "旅遊與接觸史",
+        "cost": 5,
+        "result": "最近都在國內上班/上學，沒有旅遊史，也沒有吃不潔食物，家人也都沒拉肚子。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "伴隨明顯食慾不振、噁心想吐了一次，有點輕微發燒，沒有血便或頻尿。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺聽診與叩診",
+        "cost": 10,
+        "result": "心音規律無雜音，雙側肺部呼吸音清晰，無囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部視診與觸診",
+        "cost": 10,
+        "result": "【異常】右下腹 McBurney 點有明顯壓痛與反彈痛 (Rebound tenderness)，Rovsing 徵象陽性，腸音略減弱。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經學與意識檢查",
+        "cost": 10,
+        "result": "意識清楚 (GCS E4V5M6)，無頸部僵硬，四肢肌力正常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢",
+        "cost": 10,
+        "result": "皮膚無紅疹或黃疸，咽喉無紅腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "cholecystitis",
+      "name": "急性膽囊炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "pyelonephritis",
+      "name": "急性腎盂腎炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "ppu",
+      "name": "消化性潰瘍穿孔",
+      "mustNotMiss": false
+    },
+    {
+      "id": "pancreatitis",
+      "name": "急性胰臟炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "appendicitis",
+    "name": "急性闌尾炎",
+    "englishName": "Acute Appendicitis",
+    "keyClues": [
+      "典型的轉移性腹痛（肚臍周圍轉至右下腹）",
+      "McBurney 點壓痛與反彈痛陽性",
+      "白血球與 CRP 上升，腹部 CT 見腫脹闌尾與糞石"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "cbc",
+      "name": "血液常規 (CBC / CRP)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "result": "WBC 15,200 /μL (↑ 嗜中性球 84%)，CRP 6.8 mg/dL (↑)，Hb 13.8 g/dL。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "biochem",
+      "name": "生化檢驗 (肝腎/血糖/酵素)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 20,
+      "result": "AST/ALT、膽紅素、腎功能、血糖及澱粉酶 (Amylase) 皆在正常範圍。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "urine",
+      "name": "尿液常規檢查 (U/A)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "result": "尿液常規檢查正常，無血尿或膿尿（女性驗孕陰性）。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "ecg",
+      "name": "12 導程心電圖 (ECG)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 15,
+      "result": "竇性心律略快 (Sinus tachycardia)，無 ST-T 節段異常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "cxr",
+      "name": "胸部 X 光 (CXR)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 20,
+      "result": "心肺野正常，橫膈膜下無游離氣體。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "imaging",
+      "name": "進階影像 (超音波/CT/穿刺)",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "result": "【腹部電腦斷層】闌尾腫脹直徑達 1.1 cm，管壁增厚並見周圍脂肪浸潤，內部可見一顆糞石 (Appendicolith)。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "禁食 (NPO)、靜脈輸液補充水分、給予廣效性預防抗生素，並儘速會診外科安排腹腔鏡闌尾切除術。"
+    ],
+    "avoid": [],
+    "consultation": [
+      "一般外科"
+    ],
+    "disposition": "待依新版玩法與臨床 review 補齊",
+    "followUp": [],
+    "redFlags": [
+      "典型的轉移性腹痛（肚臍周圍轉至右下腹）",
+      "McBurney 點壓痛與反彈痛陽性",
+      "白血球與 CRP 上升，腹部 CT 見腫脹闌尾與糞石"
+    ]
+  },
+  "explanation": "急性闌尾炎常因糞石或淋巴組織增生阻塞闌尾管腔引起。典型症狀為內臟痛（肚臍周圍）進展為體壁痛（右下腹），伴隨食慾不振與低度發燒。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [],
+  "provenance": {
+    "origin": "migrated-prototype",
+    "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
+    "deidentified": true
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
+  }
+}

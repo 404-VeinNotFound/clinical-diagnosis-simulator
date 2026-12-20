@@ -1,0 +1,30 @@
+{
+  "name": "clinical-diagnosis-simulator",
+  "version": "0.1.0",
+  "description": "供線上醫護人員日常刷題與回味臨床推理的互動病例訓練工具",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run validate:cases && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "validate:cases": "node scripts/validate-cases.mjs",
+    "migrate:legacy": "node scripts/migrate-legacy-cases.mjs",
+    "test:e2e": "playwright test"
+  },
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.3.1"
+  }
+}

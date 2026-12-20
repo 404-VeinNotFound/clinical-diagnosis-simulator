@@ -1,0 +1,233 @@
+{
+  "id": "emergency-pancreatitis-001",
+  "version": 1,
+  "setting": "emergency",
+  "title": "急性胰臟炎",
+  "chiefComplaint": "「醫生，我上腹部痛到快昏倒了，而且痛到整個後背都在痛，身體向前彎曲才稍微好一點點！」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肝膽腸胃科"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      65
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「醫生，我上腹部痛到快昏倒了，而且痛到整個後背都在痛，身體向前彎曲才稍微好一點點！」",
+    "vitals": {
+      "temp": [
+        37.4,
+        38.2
+      ],
+      "hr": [
+        104,
+        122
+      ],
+      "sbp": [
+        102,
+        120
+      ],
+      "dbp": [
+        64,
+        76
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        20,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "疼痛與不適特徵",
+        "cost": 5,
+        "result": "上腹部中央持續性劇烈鑽痛，明顯放射至背部，平躺時更痛，身體前傾抱膝時略微緩解。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "昨晚與朋友聚餐喝了大量烈酒後，半夜開始劇烈上腹痛並一直嘔吐到天亮。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "有高三酸甘油酯病史，平常每週飲酒 4-5 次。"
+      },
+      {
+        "id": "travel",
+        "label": "旅遊與接觸史",
+        "cost": 5,
+        "result": "無旅遊史。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "伴隨反覆劇烈噁心與嘔吐（吐完腹痛依然沒有緩解）、冒冷汗。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺聽診與叩診",
+        "cost": 10,
+        "result": "心搏過速，雙側肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部視診與觸診",
+        "cost": 10,
+        "result": "【異常】上腹部有顯著深層壓痛與輕微腹肌緊張，腸音明顯減弱。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經學與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，因劇痛呈捲曲姿勢。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢",
+        "cost": 10,
+        "result": "皮膚略微乾燥，無明顯黃疸或皮疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "cholecystitis",
+      "name": "急性膽囊炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "ppu",
+      "name": "消化性潰瘍穿孔",
+      "mustNotMiss": false
+    },
+    {
+      "id": "ami",
+      "name": "急性心肌梗塞",
+      "mustNotMiss": false
+    },
+    {
+      "id": "appendicitis",
+      "name": "急性闌尾炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "pancreatitis",
+    "name": "急性胰臟炎",
+    "englishName": "Acute Pancreatitis",
+    "keyClues": [
+      "大量飲酒後突發上腹劇痛放射至背部，前傾可緩解",
+      "反覆嘔吐但吐後疼痛不減",
+      "Lipase 與 Amylase 顯著升高 (>3 倍正常上限)，CT 見胰臟腫脹"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "cbc",
+      "name": "血液常規 (CBC / CRP)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "result": "WBC 15,800 /μL (↑)，Hct 47% (血液濃縮)，CRP 11.2 mg/dL (↑↑)。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "biochem",
+      "name": "生化檢驗 (肝腎/血糖/酵素)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "result": "【危險值】血清脂肪酶 Lipase 1,840 U/L (↑↑↑ 超過正常上限3倍)，澱粉酶 Amylase 1,120 U/L (↑↑↑)，三酸甘油酯 620 mg/dL (↑)。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "urine",
+      "name": "尿液常規檢查 (U/A)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "result": "尿液濃縮，無血尿或膿尿。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "ecg",
+      "name": "12 導程心電圖 (ECG)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 15,
+      "result": "竇性心搏過速，無 ST 節段上升。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "cxr",
+      "name": "胸部 X 光 (CXR)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 20,
+      "result": "左側肋膜腔見極微量積液，無橫膈下自由氣體。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "imaging",
+      "name": "進階影像 (超音波/CT/穿刺)",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "result": "【腹部電腦斷層】胰臟實質瀰漫性腫大水腫，並見胰臟周圍脂肪浸潤與少量積液。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "積極靜脈輸液復甦（乳酸林格氏液為佳）、早期禁食讓胰臟休息、給予適當靜脈止痛藥，並密切監測器官功能。"
+    ],
+    "avoid": [],
+    "consultation": [
+      "肝膽腸胃科"
+    ],
+    "disposition": "待依新版玩法與臨床 review 補齊",
+    "followUp": [],
+    "redFlags": [
+      "大量飲酒後突發上腹劇痛放射至背部，前傾可緩解",
+      "反覆嘔吐但吐後疼痛不減",
+      "Lipase 與 Amylase 顯著升高 (>3 倍正常上限)，CT 見胰臟腫脹"
+    ]
+  },
+  "explanation": "急性胰臟炎最常見兩大主因為膽結石與酗酒。診斷需符合以下三項中之兩項：典型腹痛、血中 Lipase/Amylase >3 倍正常上限、影像學證實胰臟發炎。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [],
+  "provenance": {
+    "origin": "migrated-prototype",
+    "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
+    "deidentified": true
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
+  }
+}

@@ -1,0 +1,430 @@
+{
+  "$id": "https://example.invalid/clinical-diagnosis-simulator/case.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "chiefComplaint": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "diagnosis": {
+      "additionalProperties": false,
+      "properties": {
+        "englishName": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "keyClues": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name"
+      ],
+      "type": "object"
+    },
+    "differentials": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "mustNotMiss": {
+            "type": "boolean"
+          },
+          "name": {
+            "type": "string"
+          },
+          "opposingFeatures": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "supportingFeatures": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "mustNotMiss"
+        ],
+        "type": "object"
+      },
+      "minItems": 3,
+      "type": "array"
+    },
+    "difficulty": {
+      "enum": [
+        "foundation",
+        "intermediate",
+        "advanced"
+      ],
+      "type": "string"
+    },
+    "explanation": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "id": {
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "type": "string"
+    },
+    "investigations": {
+      "items": {
+        "additionalProperties": true,
+        "properties": {
+          "category": {
+            "type": "string"
+          },
+          "cost": {
+            "minimum": 0,
+            "type": "number"
+          },
+          "id": {
+            "type": "string"
+          },
+          "interpretation": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "priority": {
+            "enum": [
+              "essential",
+              "useful",
+              "optional",
+              "not-recommended"
+            ],
+            "type": "string"
+          },
+          "result": {
+            "type": "string"
+          },
+          "timeMinutes": {
+            "minimum": 0,
+            "type": "number"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "category",
+          "priority"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "management": {
+      "additionalProperties": true,
+      "properties": {
+        "avoid": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "consultation": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "disposition": {
+          "type": "string"
+        },
+        "followUp": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "immediate": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "redFlags": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "immediate",
+        "disposition"
+      ],
+      "type": "object"
+    },
+    "patient": {
+      "additionalProperties": true,
+      "properties": {
+        "ageRange": {
+          "items": {
+            "maximum": 120,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        },
+        "allergies": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "background": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "medications": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "sex": {
+          "enum": [
+            "female",
+            "male",
+            "any"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "ageRange",
+        "sex"
+      ],
+      "type": "object"
+    },
+    "presentation": {
+      "additionalProperties": true,
+      "properties": {
+        "examination": {
+          "items": {
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "history": {
+          "items": {
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "initial": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "timeline": {
+          "items": {
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "vitals": {
+          "additionalProperties": true,
+          "type": "object"
+        }
+      },
+      "required": [
+        "initial"
+      ],
+      "type": "object"
+    },
+    "provenance": {
+      "additionalProperties": true,
+      "properties": {
+        "deidentified": {
+          "type": "boolean"
+        },
+        "origin": {
+          "enum": [
+            "synthetic",
+            "adapted",
+            "migrated-prototype"
+          ],
+          "type": "string"
+        },
+        "transformationNotes": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "review": {
+      "additionalProperties": false,
+      "properties": {
+        "notes": {
+          "type": "string"
+        },
+        "reviewedAt": {
+          "format": "date",
+          "type": "string"
+        },
+        "reviewers": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "status": {
+          "enum": [
+            "draft",
+            "needs-review",
+            "reviewed",
+            "published",
+            "retired"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "status"
+      ],
+      "type": "object"
+    },
+    "scoring": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "setting": {
+      "enum": [
+        "emergency",
+        "family-medicine",
+        "inpatient"
+      ],
+      "type": "string"
+    },
+    "sources": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "accessedAt": {
+            "format": "date",
+            "type": "string"
+          },
+          "country": {
+            "type": "string"
+          },
+          "evidenceType": {
+            "enum": [
+              "guideline",
+              "government",
+              "medical-society",
+              "hospital",
+              "peer-reviewed",
+              "case-report",
+              "education"
+            ],
+            "type": "string"
+          },
+          "license": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          },
+          "publishedAt": {
+            "type": "string"
+          },
+          "publisher": {
+            "type": "string"
+          },
+          "sourceRegion": {
+            "enum": [
+              "taiwan",
+              "global"
+            ],
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "updatedAt": {
+            "type": "string"
+          },
+          "url": {
+            "format": "uri",
+            "type": "string"
+          }
+        },
+        "required": [
+          "title",
+          "publisher",
+          "url",
+          "sourceRegion",
+          "evidenceType",
+          "accessedAt"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "tags": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "targetRoles": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "title": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "version": {
+      "minimum": 1,
+      "type": "integer"
+    }
+  },
+  "required": [
+    "id",
+    "version",
+    "setting",
+    "title",
+    "chiefComplaint",
+    "difficulty",
+    "patient",
+    "presentation",
+    "differentials",
+    "diagnosis",
+    "investigations",
+    "management",
+    "explanation",
+    "sources",
+    "review"
+  ],
+  "title": "Clinical Diagnosis Simulator Case",
+  "type": "object"
+}

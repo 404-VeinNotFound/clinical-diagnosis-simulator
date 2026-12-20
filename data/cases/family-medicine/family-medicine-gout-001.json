@@ -1,0 +1,233 @@
+{
+  "id": "family-medicine-gout-001",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "痛風性關節炎",
+  "chiefComplaint": "「醫生！我右腳大拇趾半夜突然痛到爆，又紅又腫又燙，連棉被輕輕蓋上去都痛到受不了！」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "風濕免疫科"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      68
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「醫生！我右腳大拇趾半夜突然痛到爆，又紅又腫又燙，連棉被輕輕蓋上去都痛到受不了！」",
+    "vitals": {
+      "temp": [
+        37.3,
+        38
+      ],
+      "hr": [
+        86,
+        100
+      ],
+      "sbp": [
+        128,
+        146
+      ],
+      "dbp": [
+        80,
+        92
+      ],
+      "spo2": [
+        98,
+        100
+      ],
+      "rr": [
+        16,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "疼痛與不適特徵",
+        "cost": 5,
+        "result": "右腳第一蹠趾關節 (大拇趾根部) 突發性劇烈搏動痛，輕微觸碰即痛徹心扉。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "昨晚去吃海鮮火鍋配了好幾杯生啤酒，今天凌晨三點直接被腳痛痛醒，幾小時內就腫得像饅頭。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "有高血壓與代謝症候群，健檢曾說尿酸偏高但沒吃藥控制。"
+      },
+      {
+        "id": "travel",
+        "label": "旅遊與接觸史",
+        "cost": 5,
+        "result": "無旅遊或外傷扭傷史。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "伴隨輕微低燒與患部劇烈灼熱感，無其他關節腫痛或全身出疹。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺聽診與叩診",
+        "cost": 10,
+        "result": "心肺聽診正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部視診與觸診",
+        "cost": 10,
+        "result": "腹部柔軟無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經學與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無神經學缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢",
+        "cost": 10,
+        "result": "【異常】右側第一蹠趾關節 (1st MTP joint) 呈現極度紅、腫、熱、痛 (Podagra)，皮膚緊繃發亮，關節活動嚴重受限。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "dengue",
+      "name": "登革熱",
+      "mustNotMiss": false
+    },
+    {
+      "id": "zoster",
+      "name": "帶狀皰疹",
+      "mustNotMiss": false
+    },
+    {
+      "id": "pyelonephritis",
+      "name": "急性腎盂腎炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "ida",
+      "name": "缺鐵性貧血",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "gout",
+    "name": "痛風性關節炎",
+    "englishName": "Gouty Arthritis",
+    "keyClues": [
+      "高普林飲食（海鮮、啤酒）後凌晨突發單一關節劇痛",
+      "典型侵犯第一蹠趾關節 (大腳趾根部)，極度紅腫熱痛",
+      "高尿酸血症與關節液見針狀負雙折射結晶"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "cbc",
+      "name": "血液常規 (CBC / CRP)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "result": "WBC 12,100 /μL (輕微上升)，CRP 6.4 mg/dL (↑)。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "biochem",
+      "name": "生化檢驗 (肝腎/血糖/酵素)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "result": "【異常】血清尿酸 Uric acid 9.8 mg/dL (↑↑)，腎功能正常。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "urine",
+      "name": "尿液常規檢查 (U/A)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "result": "尿液呈酸性，無感染徵象。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "ecg",
+      "name": "12 導程心電圖 (ECG)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 15,
+      "result": "正常竇性心律。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "cxr",
+      "name": "胸部 X 光 (CXR)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 20,
+      "result": "心肺野正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "imaging",
+      "name": "進階影像 (超音波/CT/穿刺)",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "result": "【關節超音波 / 關節液抽吸】關節軟骨可見雙軌徵象 (Double contour sign)；關節液偏光顯微鏡見針狀負雙折射尿酸鈉結晶 (MSU crystals)。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "急性期以消炎止痛為主：給予 NSAIDs、秋水仙素 (Colchicine) 或短期類固醇；【急性發作期切勿立即開始或調整降尿酸藥物】，待緩解後再長期控制尿酸與飲食。"
+    ],
+    "avoid": [],
+    "consultation": [
+      "風濕免疫科"
+    ],
+    "disposition": "待依新版玩法與臨床 review 補齊",
+    "followUp": [],
+    "redFlags": [
+      "高普林飲食（海鮮、啤酒）後凌晨突發單一關節劇痛",
+      "典型侵犯第一蹠趾關節 (大腳趾根部)，極度紅腫熱痛",
+      "高尿酸血症與關節液見針狀負雙折射結晶"
+    ]
+  },
+  "explanation": "痛風是因尿酸鈉結晶沉積在關節腔內引發的急性劇烈發炎反應，最常好發於大腳趾根部關節。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [],
+  "provenance": {
+    "origin": "migrated-prototype",
+    "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
+    "deidentified": true
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
+  }
+}

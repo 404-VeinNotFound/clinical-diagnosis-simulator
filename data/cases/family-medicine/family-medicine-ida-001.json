@@ -1,0 +1,233 @@
+{
+  "id": "family-medicine-ida-001",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "缺鐵性貧血",
+  "chiefComplaint": "「醫生，我最近幾個月一直覺得好累、頭暈，稍微爬個兩層樓梯就氣喘吁吁、心跳很快…」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "血液腫瘤科 / 家醫科"
+  ],
+  "patient": {
+    "ageRange": [
+      22,
+      52
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「醫生，我最近幾個月一直覺得好累、頭暈，稍微爬個兩層樓梯就氣喘吁吁、心跳很快…」",
+    "vitals": {
+      "temp": [
+        36.4,
+        36.9
+      ],
+      "hr": [
+        98,
+        114
+      ],
+      "sbp": [
+        98,
+        114
+      ],
+      "dbp": [
+        60,
+        72
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        18,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "疼痛與不適特徵",
+        "cost": 5,
+        "result": "沒有明顯胸痛或腹痛，主要是活動後極度疲倦、頭暈與心悸。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "症狀是這三個月以來慢慢加重的，最近甚至常出現想咬冰塊的奇怪念頭 (Pica)。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "長期月經量非常大（經期長達 8 天且常有大血塊），平常吃素為主，很少吃紅肉。"
+      },
+      {
+        "id": "travel",
+        "label": "旅遊與接觸史",
+        "cost": 5,
+        "result": "無旅遊史。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "伴隨掉髮增加、注意力不集中、唇色發白，無發燒或黑便。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺聽診與叩診",
+        "cost": 10,
+        "result": "【異常】心率偏快，心尖部可聞及輕微功能性收縮期血流雜音 (Flow murmur)；雙肺清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部視診與觸診",
+        "cost": 10,
+        "result": "腹部柔軟無壓痛，無肝脾腫大。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經學與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無神經學缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢",
+        "cost": 10,
+        "result": "【異常】下眼瞼結膜顯著蒼白 (Pale conjunctiva)，指甲變薄且微呈湯匙狀凹陷 (Koilonychia)。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "thyroid_storm",
+      "name": "甲狀腺風暴",
+      "mustNotMiss": false
+    },
+    {
+      "id": "pe",
+      "name": "肺栓塞",
+      "mustNotMiss": false
+    },
+    {
+      "id": "asthma",
+      "name": "氣喘急性發作",
+      "mustNotMiss": false
+    },
+    {
+      "id": "dka",
+      "name": "糖尿病酮酸中毒",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "ida",
+    "name": "缺鐵性貧血",
+    "englishName": "Iron Deficiency Anemia",
+    "keyClues": [
+      "慢性疲倦、運動後喘與心悸，合併經血過多病史",
+      "結膜蒼白、湯匙狀指甲與嗜冰癖 (Pica)",
+      "小球性低色素性貧血 (低 Hb, 低 MCV) 且 Ferritin 極低"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "cbc",
+      "name": "血液常規 (CBC / CRP)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "result": "【異常】Hb 7.4 g/dL (↓↓↓)，MCV 66 fL (↓↓ 小球性貧血)，MCH 20 pg (↓↓ 低色素性)，RDW 19.5% (↑)。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "biochem",
+      "name": "生化檢驗 (肝腎/血糖/酵素)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "result": "【異常】血清鐵蛋白 Ferritin 6 ng/mL (↓↓↓)，血清鐵低下，TIBC 顯著升高；肝腎功能正常。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "urine",
+      "name": "尿液常規檢查 (U/A)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "result": "尿液常規檢查正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "ecg",
+      "name": "12 導程心電圖 (ECG)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 15,
+      "result": "竇性心搏過速，無缺血性變化。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "cxr",
+      "name": "胸部 X 光 (CXR)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 20,
+      "result": "心肺野正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "imaging",
+      "name": "進階影像 (超音波/CT/穿刺)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "result": "婦科/腹部超音波見子宮內膜略厚或小型肌瘤，無內出血。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "給予口服鐵劑（如硫酸亞鐵，可搭配維生素 C 促進吸收）持續補充數月以補足鐵庫存，並同時轉介婦科處理經血過多之根本原因。"
+    ],
+    "avoid": [],
+    "consultation": [
+      "血液腫瘤科 / 家醫科"
+    ],
+    "disposition": "待依新版玩法與臨床 review 補齊",
+    "followUp": [],
+    "redFlags": [
+      "慢性疲倦、運動後喘與心悸，合併經血過多病史",
+      "結膜蒼白、湯匙狀指甲與嗜冰癖 (Pica)",
+      "小球性低色素性貧血 (低 Hb, 低 MCV) 且 Ferritin 極低"
+    ]
+  },
+  "explanation": "缺鐵性貧血為最常見的貧血類型，育齡女性常因經血過多所致（男性或停經女性則需積極排除腸胃道出血或腫瘤）。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [],
+  "provenance": {
+    "origin": "migrated-prototype",
+    "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
+    "deidentified": true
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
+  }
+}

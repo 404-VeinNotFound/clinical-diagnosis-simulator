@@ -1,0 +1,233 @@
+{
+  "id": "emergency-stroke-001",
+  "version": 1,
+  "setting": "emergency",
+  "title": "缺血性腦中風",
+  "chiefComplaint": "「（家屬代述）醫生！爸爸剛才吃早餐時，右手筷子突然掉在地上，右邊臉歪掉，現在講話也大舌頭聽不清楚！」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "神經內科"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      82
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「（家屬代述）醫生！爸爸剛才吃早餐時，右手筷子突然掉在地上，右邊臉歪掉，現在講話也大舌頭聽不清楚！」",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.1
+      ],
+      "hr": [
+        88,
+        112
+      ],
+      "sbp": [
+        168,
+        194
+      ],
+      "dbp": [
+        92,
+        108
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "疼痛與不適特徵",
+        "cost": 5,
+        "result": "沒有明顯頭痛或胸痛，主要是突發性右側肢體無力與言語困難。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "【關鍵】家屬確認 1.5 小時前（早上 7:30）還完全正常，8:00 吃早餐時突然發作，立即叫救護車送醫。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "有高血壓、糖尿病及陣發性心房顫動 (AFib) 病史，但最近沒規律服用抗凝血劑。"
+      },
+      {
+        "id": "travel",
+        "label": "旅遊與接觸史",
+        "cost": 5,
+        "result": "無近期外傷或手術史。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "伴隨口角歪斜、流口水、右側手腳舉不起來與構音困難，意識尚稱清醒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺聽診與叩診",
+        "cost": 10,
+        "result": "【異常】心音聽診節律極不規則 (Irregularly irregular)，無明顯雜音；雙肺清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部視診與觸診",
+        "cost": 10,
+        "result": "腹部柔軟無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經學與意識檢查",
+        "cost": 10,
+        "result": "【危險體徵】右側中樞型顏面神經麻痺（右嘴角下垂）、右側上下肢肌力降至 1/5 分 (偏癱)、明顯構音困難 (Dysarthria)，右側 Babinski 徵象陽性。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢",
+        "cost": 10,
+        "result": "無皮疹或外傷痕跡。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "meningitis",
+      "name": "細菌性腦膜炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "ami",
+      "name": "急性心肌梗塞",
+      "mustNotMiss": false
+    },
+    {
+      "id": "dka",
+      "name": "糖尿病酮酸中毒",
+      "mustNotMiss": false
+    },
+    {
+      "id": "thyroid_storm",
+      "name": "甲狀腺風暴",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "stroke",
+    "name": "缺血性腦中風",
+    "englishName": "Acute Ischemic Stroke",
+    "keyClues": [
+      "符合 FAST 警訊：突發臉歪、單側肢體偏癱、口齒不清",
+      "心房顫動與高血壓病史，發病時間明確 (<4.5 小時)",
+      "緊急腦部 CT 排除腦出血並見左側 MCA 阻塞徵象"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "cbc",
+      "name": "血液常規 (CBC / CRP)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "result": "WBC 8,400 /μL，Hb 13.4 g/dL，血小板 210,000 /μL，凝血功能 (PT/aPTT) 正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "biochem",
+      "name": "生化檢驗 (肝腎/血糖/酵素)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 20,
+      "result": "隨機血糖 138 mg/dL (排除低血糖)，肝腎功能與電解質正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "urine",
+      "name": "尿液常規檢查 (U/A)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "result": "正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "ecg",
+      "name": "12 導程心電圖 (ECG)",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "result": "【異常】心房顫動 (Atrial fibrillation)，無急性心肌梗塞變化。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "cxr",
+      "name": "胸部 X 光 (CXR)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 20,
+      "result": "心臟略大，肺部清晰。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "imaging",
+      "name": "進階影像 (超音波/CT/穿刺)",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "result": "【緊急腦部無顯影電腦斷層】無顱內出血 (No intracranial hemorrhage)，左側中大腦動脈 (MCA) 呈現早期高密度動脈徵象 (Hyperdense MCA sign)。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即確認發病時間、血糖與腦部 CT 排除出血；於發病 4.5 小時內且無禁忌症者，儘速給予靜脈血栓溶解劑 (IV tPA) 治療，大血管阻塞者並評估動脈取栓術 (EVT)。"
+    ],
+    "avoid": [],
+    "consultation": [
+      "神經內科"
+    ],
+    "disposition": "待依新版玩法與臨床 review 補齊",
+    "followUp": [],
+    "redFlags": [
+      "符合 FAST 警訊：突發臉歪、單側肢體偏癱、口齒不清",
+      "心房顫動與高血壓病史，發病時間明確 (<4.5 小時)",
+      "緊急腦部 CT 排除腦出血並見左側 MCA 阻塞徵象"
+    ]
+  },
+  "explanation": "缺血性腦中風佔所有中風約 80%，常因心房顫動產生血栓或動脈硬化阻塞腦血管所致。黃金搶救時間極為關鍵。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [],
+  "provenance": {
+    "origin": "migrated-prototype",
+    "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
+    "deidentified": true
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
+  }
+}

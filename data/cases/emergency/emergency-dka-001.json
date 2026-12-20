@@ -1,0 +1,233 @@
+{
+  "id": "emergency-dka-001",
+  "version": 1,
+  "setting": "emergency",
+  "title": "糖尿病酮酸中毒",
+  "chiefComplaint": "「醫生，我這兩天一直覺得好渴、一直跑廁所，今天開始肚子痛又一直吐，呼吸覺得很喘…」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "新陳代謝科"
+  ],
+  "patient": {
+    "ageRange": [
+      16,
+      42
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「醫生，我這兩天一直覺得好渴、一直跑廁所，今天開始肚子痛又一直吐，呼吸覺得很喘…」",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.4
+      ],
+      "hr": [
+        110,
+        128
+      ],
+      "sbp": [
+        90,
+        106
+      ],
+      "dbp": [
+        58,
+        68
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        26,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "疼痛與不適特徵",
+        "cost": 5,
+        "result": "瀰漫性上腹悶痛，沒有特定壓痛點，伴隨劇烈噁心嘔吐。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "最近一週口渴多尿特別嚴重，體重掉了一點，昨天開始嘔吐、精神越來越差。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "有第一型糖尿病病史，但最近工作太忙加上覺得胃口不好，已經自行停打胰島素兩天。"
+      },
+      {
+        "id": "travel",
+        "label": "旅遊與接觸史",
+        "cost": 5,
+        "result": "無旅遊史或特殊接觸史。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "極度口渴、頻尿、全身無力、頭暈與深而快的呼吸。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺聽診與叩診",
+        "cost": 10,
+        "result": "【異常】呼吸深且急促 (Kussmaul respiration)，呼氣中可聞到明顯的水果甜味（丙酮味）；雙肺清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部視診與觸診",
+        "cost": 10,
+        "result": "全腹輕微瀰漫性壓痛，但無反彈痛或肌肉僵硬。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經學與意識檢查",
+        "cost": 10,
+        "result": "略顯嗜睡 (Drowsy)，但叫喚可醒，無局部神經缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢",
+        "cost": 10,
+        "result": "【異常】口腔黏膜極度乾燥，皮膚彈性變差 (Poor skin turgor)，呈現明顯脫水徵象。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "pancreatitis",
+      "name": "急性胰臟炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "appendicitis",
+      "name": "急性闌尾炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "thyroid_storm",
+      "name": "甲狀腺風暴",
+      "mustNotMiss": false
+    },
+    {
+      "id": "pyelonephritis",
+      "name": "急性腎盂腎炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "dka",
+    "name": "糖尿病酮酸中毒",
+    "englishName": "Diabetic Ketoacidosis (DKA)",
+    "keyClues": [
+      "糖尿病史且停用胰島素，出現多尿、口渴、嘔吐",
+      "深快呼吸 (Kussmaul) 與呼氣水果味",
+      "高血糖、高陰離子間隙代謝性酸中毒及尿酮體強陽性"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "cbc",
+      "name": "血液常規 (CBC / CRP)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "result": "WBC 13,500 /μL (輕微反應性上升)，Hb 15.8 g/dL (血液濃縮)。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "biochem",
+      "name": "生化檢驗 (肝腎/血糖/酵素)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "result": "【危險值】隨機血糖 485 mg/dL (↑↑↑)，動脈血 pH 7.16 (↓↓)，HCO3- 10 mEq/L (↓↓)，血酮體陽性，鉀離子 5.3 mEq/L。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "urine",
+      "name": "尿液常規檢查 (U/A)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "result": "【異常】尿糖 (4+)，尿酮體 (Ketones 3+)。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "ecg",
+      "name": "12 導程心電圖 (ECG)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 15,
+      "result": "竇性心搏過速，T 波略微高尖。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "cxr",
+      "name": "胸部 X 光 (CXR)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 20,
+      "result": "肺部清澈，無肺炎浸潤。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "imaging",
+      "name": "進階影像 (超音波/CT/穿刺)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "result": "腹部超音波未見膽結石或胰臟腫脹。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即大量等張生理食鹽水輸液復甦、持續靜脈滴注短效胰島素，並密切監測與適時補充鉀離子。"
+    ],
+    "avoid": [],
+    "consultation": [
+      "新陳代謝科"
+    ],
+    "disposition": "待依新版玩法與臨床 review 補齊",
+    "followUp": [],
+    "redFlags": [
+      "糖尿病史且停用胰島素，出現多尿、口渴、嘔吐",
+      "深快呼吸 (Kussmaul) 與呼氣水果味",
+      "高血糖、高陰離子間隙代謝性酸中毒及尿酮體強陽性"
+    ]
+  },
+  "explanation": "DKA 是胰島素嚴重缺乏導致的急症，身體無法利用葡萄糖而大量分解脂肪產生酮體，引發嚴重脫水與代謝性酸中毒。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [],
+  "provenance": {
+    "origin": "migrated-prototype",
+    "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
+    "deidentified": true
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
+  }
+}

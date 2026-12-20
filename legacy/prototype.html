@@ -1,0 +1,1792 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>臨床診斷模擬器 | Clinical Diagnosis Simulator</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Noto Sans TC & Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans TC"', 'Inter', 'sans-serif'],
+                        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace']
+                    },
+                    colors: {
+                        clinical: {
+                            bg: '#f1f5f9',
+                            navy: '#0f172a',
+                            slate: '#1e293b',
+                            teal: '#0d9488',
+                            tealLight: '#ccfbf1',
+                            danger: '#ef4444',
+                            warning: '#f59e0b'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #f1f5f9;
+            color: #1e293b;
+            -webkit-tap-highlight-color: transparent;
+        }
+        /* 自訂捲軸 */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #e2e8f0;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #94a3b8;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #64748b;
+        }
+        /* 心電圖監視器發光效果 */
+        .monitor-screen {
+            background: radial-gradient(circle at 50% 0%, #1e293b 0%, #090d16 100%);
+            box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.8);
+        }
+        .vital-alert {
+            animation: pulse-alert 1.8s infinite;
+        }
+        @keyframes pulse-alert {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.4); }
+            50% { box-shadow: 0 0 0 6px rgba(239, 68, 68, 0); }
+        }
+        .fade-in {
+            animation: fadeIn 0.25s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* 頁籤切換樣式 */
+        .tab-active {
+            color: #0d9488;
+            border-bottom: 3px solid #0d9488;
+            background-color: #f0fdfa;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- 頂部導覽列：醫師資訊與遊戲狀態 -->
+    <header class="bg-slate-900 text-white shadow-md sticky top-0 z-30">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+            <!-- 品牌標題 -->
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-teal-600 flex items-center justify-center shadow-lg shadow-teal-900/50">
+                    <i class="fa-solid fa-stethoscope text-xl text-white"></i>
+                </div>
+                <div>
+                    <h1 class="text-lg sm:text-xl font-bold tracking-wide flex items-center gap-2">
+                        臨床診斷模擬器
+                        <span class="hidden sm:inline-block text-xs font-normal bg-teal-500/20 text-teal-300 border border-teal-500/30 px-2 py-0.5 rounded-full">Clinical Sim</span>
+                    </h1>
+                    <div class="flex items-center gap-2 text-xs text-slate-300">
+                        <span id="doctor-rank-badge" class="font-semibold text-teal-300"><i class="fa-solid fa-user-doctor mr-1"></i>實習醫師</span>
+                        <span class="text-slate-500">|</span>
+                        <span>積分: <strong id="stat-score" class="text-white">0</strong></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 數據與難度切換 -->
+            <div class="flex items-center gap-2 sm:gap-4 text-xs sm:text-sm">
+                <div class="flex items-center gap-3 bg-slate-800 px-3 py-1.5 rounded-lg border border-slate-700">
+                    <div title="連勝數">
+                        <i class="fa-solid fa-fire text-amber-400 mr-1"></i>
+                        <span class="text-slate-400 hidden sm:inline">連勝</span>
+                        <strong id="stat-streak" class="text-white ml-0.5">0</strong>
+                    </div>
+                    <div class="h-4 w-px bg-slate-700"></div>
+                    <div title="診斷準確率">
+                        <i class="fa-solid fa-bullseye text-teal-400 mr-1"></i>
+                        <span class="text-slate-400 hidden sm:inline">準確率</span>
+                        <strong id="stat-accuracy" class="text-white ml-0.5">--%</strong>
+                    </div>
+                </div>
+
+                <!-- 難度切換按鈕 -->
+                <div class="flex bg-slate-800 p-1 rounded-lg border border-slate-700">
+                    <button id="btn-mode-normal" onclick="setDifficulty('normal')" class="px-2.5 py-1 rounded-md text-xs font-medium transition-colors bg-teal-600 text-white">
+                        一般模式
+                    </button>
+                    <button id="btn-mode-expert" onclick="setDifficulty('expert')" class="px-2.5 py-1 rounded-md text-xs font-medium transition-colors text-slate-400 hover:text-white">
+                        專家模式
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主要工作區 -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 py-4 sm:py-6 grid grid-cols-1 lg:grid-cols-12 gap-5">
+
+        <!-- 左側欄：病患資料 + 生理監視器 + 行動點數 + 提交按鈕 -->
+        <section class="lg:col-span-5 xl:col-span-4 flex flex-col gap-4">
+
+            <!-- 病患基本資料卡 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4 sm:p-5">
+                <div class="flex items-start justify-between gap-3 mb-3">
+                    <div class="flex items-center gap-3">
+                        <div id="patient-avatar" class="w-12 h-12 rounded-full bg-teal-50 border-2 border-teal-200 flex items-center justify-center text-teal-700 text-xl shrink-0">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2">
+                                <h2 id="patient-name" class="text-lg font-bold text-slate-800">載入中...</h2>
+                                <span id="patient-meta" class="text-xs font-medium px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">--歲 / --</span>
+                            </div>
+                            <p class="text-xs text-slate-500 mt-0.5">病歷號：<span id="patient-mrn" class="font-mono">--</span></p>
+                        </div>
+                    </div>
+                    <span class="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-600 border border-rose-200 text-xs font-bold shrink-0">
+                        <i class="fa-solid fa-kit-medical mr-1"></i>急診/門診
+                    </span>
+                </div>
+
+                <!-- 主訴區塊 -->
+                <div class="bg-slate-50 rounded-xl p-3 border border-slate-200/80">
+                    <div class="text-xs font-bold text-teal-700 uppercase tracking-wider mb-1">
+                        <i class="fa-solid fa-comment-medical mr-1"></i>病患主訴 (Chief Complaint)
+                    </div>
+                    <p id="patient-cc" class="text-sm text-slate-700 leading-relaxed font-medium">
+                        正在接診下一位病患...
+                    </p>
+                </div>
+            </div>
+
+            <!-- 即時生理監視器 (Vital Signs Monitor) -->
+            <div class="monitor-screen rounded-2xl p-4 text-white border border-slate-700 shadow-lg">
+                <div class="flex items-center justify-between mb-2">
+                    <div class="flex items-center gap-2">
+                        <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
+                        <span class="text-xs font-mono font-bold tracking-wider text-emerald-400">VITAL SIGNS MONITOR</span>
+                    </div>
+                    <span id="ecg-status" class="text-xs font-mono text-slate-400">LEAD II • 25mm/s</span>
+                </div>
+
+                <!-- 動態心電圖 Canvas -->
+                <div class="w-full h-20 bg-slate-950/80 rounded-xl border border-slate-800 overflow-hidden mb-3 relative">
+                    <canvas id="ecg-canvas" class="w-full h-full block"></canvas>
+                </div>
+
+                <!-- 五大生命徵象數值 -->
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-2 gap-2.5">
+                    <!-- 心率 HR -->
+                    <div id="vital-card-hr" class="bg-slate-900/90 rounded-xl p-2.5 border border-slate-800 transition-all">
+                        <div class="flex justify-between items-center text-[11px] text-slate-400 font-mono">
+                            <span>HR (心率)</span>
+                            <span id="vital-flag-hr" class="font-bold"></span>
+                        </div>
+                        <div class="flex items-baseline gap-1 mt-0.5">
+                            <span id="vital-hr" class="text-2xl font-mono font-bold text-emerald-400">--</span>
+                            <span class="text-xs text-slate-500">bpm</span>
+                        </div>
+                    </div>
+
+                    <!-- 血壓 BP -->
+                    <div id="vital-card-bp" class="bg-slate-900/90 rounded-xl p-2.5 border border-slate-800 transition-all">
+                        <div class="flex justify-between items-center text-[11px] text-slate-400 font-mono">
+                            <span>BP (血壓)</span>
+                            <span id="vital-flag-bp" class="font-bold"></span>
+                        </div>
+                        <div class="flex items-baseline gap-1 mt-0.5">
+                            <span id="vital-bp" class="text-xl font-mono font-bold text-sky-400">--/--</span>
+                            <span class="text-[11px] text-slate-500">mmHg</span>
+                        </div>
+                    </div>
+
+                    <!-- 體溫 Temp -->
+                    <div id="vital-card-temp" class="bg-slate-900/90 rounded-xl p-2.5 border border-slate-800 transition-all">
+                        <div class="flex justify-between items-center text-[11px] text-slate-400 font-mono">
+                            <span>TEMP (體溫)</span>
+                            <span id="vital-flag-temp" class="font-bold"></span>
+                        </div>
+                        <div class="flex items-baseline gap-1 mt-0.5">
+                            <span id="vital-temp" class="text-2xl font-mono font-bold text-amber-300">--</span>
+                            <span class="text-xs text-slate-500">°C</span>
+                        </div>
+                    </div>
+
+                    <!-- 血氧 SpO2 -->
+                    <div id="vital-card-spo2" class="bg-slate-900/90 rounded-xl p-2.5 border border-slate-800 transition-all">
+                        <div class="flex justify-between items-center text-[11px] text-slate-400 font-mono">
+                            <span>SpO2 (血氧)</span>
+                            <span id="vital-flag-spo2" class="font-bold"></span>
+                        </div>
+                        <div class="flex items-baseline gap-1 mt-0.5">
+                            <span id="vital-spo2" class="text-2xl font-mono font-bold text-cyan-400">--</span>
+                            <span class="text-xs text-slate-500">%</span>
+                        </div>
+                    </div>
+
+                    <!-- 呼吸頻率 RR -->
+                    <div id="vital-card-rr" class="col-span-2 sm:col-span-1 lg:col-span-2 bg-slate-900/90 rounded-xl p-2.5 border border-slate-800 transition-all flex items-center justify-between">
+                        <div>
+                            <div class="text-[11px] text-slate-400 font-mono">RR (呼吸頻率)</div>
+                            <div class="flex items-baseline gap-1 mt-0.5">
+                                <span id="vital-rr" class="text-xl font-mono font-bold text-purple-300">--</span>
+                                <span class="text-xs text-slate-500">次/分</span>
+                            </div>
+                        </div>
+                        <span id="vital-flag-rr" class="text-xs font-mono font-bold"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 檢查點數預算 & 下達診斷按鈕 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4 flex flex-col gap-3">
+                <div>
+                    <div class="flex justify-between items-center text-xs font-bold mb-1.5">
+                        <span class="text-slate-600"><i class="fa-solid fa-bolt text-amber-500 mr-1"></i>本案檢查點數預算 (AP)</span>
+                        <span id="ap-text" class="text-teal-700 font-mono">100 / 100</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                        <div id="ap-bar" class="h-full bg-teal-500 rounded-full transition-all duration-300" style="width: 100%"></div>
+                    </div>
+                    <p class="text-[11px] text-slate-400 mt-1">精準選擇檢查項目、避免過度醫療可獲得更高評級。</p>
+                </div>
+
+                <button onclick="openDiagnosisModal()" class="w-full py-3.5 px-4 bg-gradient-to-r from-teal-600 to-emerald-600 hover:from-teal-700 hover:to-emerald-700 text-white font-bold rounded-xl shadow-md shadow-teal-600/20 transition-all active:scale-[0.98] flex items-center justify-center gap-2 text-base">
+                    <i class="fa-solid fa-clipboard-check text-lg"></i>
+                    下達最終診斷
+                </button>
+            </div>
+        </section>
+
+        <!-- 右側欄：互動式診療工作區 -->
+        <section class="lg:col-span-7 xl:col-span-8 bg-white rounded-2xl shadow-sm border border-slate-200 flex flex-col overflow-hidden min-h-[540px]">
+            <!-- 分頁導覽列 -->
+            <div class="grid grid-cols-4 border-b border-slate-200 bg-slate-50/60 text-xs sm:text-sm font-bold text-slate-500">
+                <button id="tab-btn-history" onclick="switchTab('history')" class="py-3.5 px-2 flex flex-col sm:flex-row items-center justify-center gap-1.5 transition-colors tab-active">
+                    <i class="fa-solid fa-comments text-base"></i>
+                    <span>病史詢問</span>
+                </button>
+                <button id="tab-btn-physical" onclick="switchTab('physical')" class="py-3.5 px-2 flex flex-col sm:flex-row items-center justify-center gap-1.5 transition-colors hover:bg-slate-100">
+                    <i class="fa-solid fa-user-nurse text-base"></i>
+                    <span>理學檢查</span>
+                </button>
+                <button id="tab-btn-labs" onclick="switchTab('labs')" class="py-3.5 px-2 flex flex-col sm:flex-row items-center justify-center gap-1.5 transition-colors hover:bg-slate-100">
+                    <i class="fa-solid fa-flask-vial text-base"></i>
+                    <span>檢驗影像</span>
+                </button>
+                <button id="tab-btn-notes" onclick="switchTab('notes')" class="py-3.5 px-2 flex flex-col sm:flex-row items-center justify-center gap-1.5 transition-colors hover:bg-slate-100 relative">
+                    <i class="fa-solid fa-notes-medical text-base"></i>
+                    <span>病歷摘要</span>
+                    <span id="clue-count-badge" class="hidden sm:inline-flex items-center justify-center px-1.5 py-0.5 text-[10px] font-bold bg-teal-600 text-white rounded-full">0</span>
+                </button>
+            </div>
+
+            <!-- 分頁內容容器 -->
+            <div class="flex-1 p-4 sm:p-5 flex flex-col overflow-y-auto">
+
+                <!-- 1. 病史詢問 (問診) -->
+                <div id="tab-panel-history" class="flex-1 flex flex-col gap-4">
+                    <div class="flex flex-wrap gap-2" id="history-buttons">
+                        <!-- 由 JS 動態生成問診按鈕 -->
+                    </div>
+                    <div class="flex-1 bg-slate-50 rounded-xl border border-slate-200 p-4 overflow-y-auto min-h-[300px] max-h-[420px] flex flex-col gap-3" id="chat-log">
+                        <!-- 對話紀錄 -->
+                    </div>
+                </div>
+
+                <!-- 2. 理學檢查 -->
+                <div id="tab-panel-physical" class="hidden flex-1 flex-col gap-4">
+                    <div class="text-xs text-slate-500 bg-teal-50/70 border border-teal-100 rounded-lg p-2.5 flex items-center gap-2">
+                        <i class="fa-solid fa-circle-info text-teal-600"></i>
+                        <span>點擊下方理學檢查項目進行床邊評估，每項消耗 <strong>10 AP</strong>。</span>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="physical-grid">
+                        <!-- 由 JS 動態生成理學檢查卡片 -->
+                    </div>
+                </div>
+
+                <!-- 3. 檢驗與影像 -->
+                <div id="tab-panel-labs" class="hidden flex-1 flex-col gap-4">
+                    <div class="text-xs text-slate-500 bg-amber-50/70 border border-amber-100 rounded-lg p-2.5 flex items-center gap-2">
+                        <i class="fa-solid fa-triangle-exclamation text-amber-600"></i>
+                        <span>檢驗與影像檢查會消耗較多行動點數 (<strong>15~25 AP</strong>)，請依據臨床懷疑精準開立。</span>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="labs-grid">
+                        <!-- 由 JS 動態生成檢驗與影像卡片 -->
+                    </div>
+                </div>
+
+                <!-- 4. 病歷筆記 / 已收集線索摘要 -->
+                <div id="tab-panel-notes" class="hidden flex-1 flex-col gap-4">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-sm font-bold text-slate-700"><i class="fa-solid fa-clipboard-list text-teal-600 mr-1.5"></i>已收集之臨床線索摘要</h3>
+                        <span class="text-xs text-slate-400">系統自動彙整您的問診與檢查發現</span>
+                    </div>
+                    <div id="notes-list" class="flex flex-col gap-2.5">
+                        <!-- 由 JS 動態生成線索摘要 -->
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- 提示訊息 Toast (取代 alert) -->
+    <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+    <!-- 診斷提交 Modal -->
+    <div id="diagnosis-modal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-40 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-2xl shadow-2xl max-w-xl w-full overflow-hidden flex flex-col max-h-[85vh] fade-in">
+            <div class="px-5 py-4 bg-slate-900 text-white flex items-center justify-between">
+                <h3 class="font-bold text-lg flex items-center gap-2">
+                    <i class="fa-solid fa-stethoscope text-teal-400"></i>
+                    下達臨床診斷
+                </h3>
+                <button onclick="closeDiagnosisModal()" class="text-slate-400 hover:text-white p-1">
+                    <i class="fa-solid fa-xmark text-xl"></i>
+                </button>
+            </div>
+            <div class="p-5 overflow-y-auto flex-1 flex flex-col gap-4">
+                <p id="diag-modal-desc" class="text-sm text-slate-600">請根據收集到的病史、理學檢查與檢驗報告，選擇最可能的診斷：</p>
+
+                <!-- 專家模式搜尋框 -->
+                <div id="expert-search-box" class="hidden relative">
+                    <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3 text-slate-400"></i>
+                    <input type="text" id="expert-search-input" oninput="filterExpertDiseases()" placeholder="輸入疾病中文或英文名稱搜尋..." class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-teal-500 text-sm">
+                </div>
+
+                <!-- 選項列表 -->
+                <div id="diagnosis-options" class="flex flex-col gap-2.5">
+                    <!-- 由 JS 動態生成 -->
+                </div>
+            </div>
+            <div class="px-5 py-3.5 bg-slate-50 border-t border-slate-200 flex justify-end gap-3">
+                <button onclick="closeDiagnosisModal()" class="px-4 py-2 rounded-xl text-sm font-bold text-slate-600 hover:bg-slate-200 transition-colors">取消</button>
+                <button id="btn-confirm-diag" onclick="submitDiagnosis()" disabled class="px-5 py-2 rounded-xl text-sm font-bold bg-teal-600 text-white hover:bg-teal-700 disabled:opacity-40 disabled:cursor-not-allowed transition-colors">
+                    確認提交診斷
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 病例解析報告 Modal -->
+    <div id="result-modal" class="fixed inset-0 bg-slate-900/70 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-2xl shadow-2xl max-w-2xl w-full overflow-hidden flex flex-col max-h-[90vh] fade-in">
+            <!-- 標頭 (依據對錯變色) -->
+            <div id="result-header" class="px-6 py-5 text-white flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div id="result-icon" class="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center text-2xl"></div>
+                    <div>
+                        <h3 id="result-title" class="text-xl font-bold">診斷正確！</h3>
+                        <p id="result-subtitle" class="text-sm text-white/90">精彩精準的臨床推理</p>
+                    </div>
+                </div>
+                <div class="text-right">
+                    <div class="text-xs uppercase tracking-wider text-white/80">本案評級</div>
+                    <div id="result-grade" class="text-3xl font-black font-mono">S</div>
+                </div>
+            </div>
+
+            <!-- 解析內容 -->
+            <div class="p-6 overflow-y-auto flex-1 flex flex-col gap-4 text-sm">
+                <!-- 診斷對照 -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+                    <div>
+                        <span class="text-xs text-slate-500 block">正確診斷</span>
+                        <strong id="res-correct-diag" class="text-base text-teal-700">--</strong>
+                    </div>
+                    <div>
+                        <span class="text-xs text-slate-500 block">您的診斷 / 剩餘點數</span>
+                        <strong id="res-player-diag" class="text-base text-slate-800">--</strong>
+                    </div>
+                </div>
+
+                <!-- 關鍵線索 -->
+                <div>
+                    <h4 class="font-bold text-slate-800 mb-1.5 flex items-center gap-1.5">
+                        <i class="fa-solid fa-key text-amber-500"></i>本案關鍵診斷線索
+                    </h4>
+                    <ul id="res-key-clues" class="list-disc list-inside space-y-1 text-slate-600 bg-amber-50/50 p-3 rounded-xl border border-amber-100">
+                    </ul>
+                </div>
+
+                <!-- 疾病重點說明 -->
+                <div>
+                    <h4 class="font-bold text-slate-800 mb-1.5 flex items-center gap-1.5">
+                        <i class="fa-solid fa-book-medical text-teal-600"></i>疾病臨床重點
+                    </h4>
+                    <p id="res-explanation" class="text-slate-600 leading-relaxed bg-slate-50 p-3 rounded-xl border border-slate-200/70"></p>
+                </div>
+
+                <!-- 標準初步處置 -->
+                <div>
+                    <h4 class="font-bold text-slate-800 mb-1.5 flex items-center gap-1.5">
+                        <i class="fa-solid fa-syringe text-rose-500"></i>標準初步處置 (Initial Management)
+                    </h4>
+                    <p id="res-treatment" class="text-slate-600 leading-relaxed bg-rose-50/40 p-3 rounded-xl border border-rose-100"></p>
+                </div>
+            </div>
+
+            <div class="px-6 py-4 bg-slate-50 border-t border-slate-200 flex items-center justify-between">
+                <div id="res-score-delta" class="text-sm font-bold text-teal-700">+150 積分</div>
+                <button onclick="nextPatient()" class="px-6 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm shadow-md transition-all flex items-center gap-2">
+                    接診下一位病患
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /* ==========================================================================
+           1. 疾病資料庫 (18 種涵蓋多科別的真實臨床疾病)
+           ========================================================================== */
+        const DISEASE_DB = [
+            {
+                id: 'appendicitis',
+                name: '急性闌尾炎',
+                en: 'Acute Appendicitis',
+                specialty: '一般外科',
+                ageRange: [14, 45],
+                genderBias: 'any',
+                cc: '「醫生，我從昨天晚上開始肚子痛，一開始在肚臍周圍悶痛，今天早上痛點跑到右下腹，而且越來越痛！」',
+                vitals: { temp: [37.6, 38.4], hr: [92, 112], sbp: [110, 128], dbp: [70, 82], spo2: [98, 100], rr: [16, 20] },
+                history: {
+                    pain: '一開始是肚臍周圍隱隱作痛，約 8 小時後轉移並固定在右下腹，走路震動或咳嗽時會明顯加劇。',
+                    onset: '昨天晚餐後開始覺得沒食慾、噁心，半夜開始腹痛，今天清晨痛到受不了才來急診。',
+                    pmh: '平常身體健康，沒有慢性病或腹部手術史，目前無規律用藥。',
+                    travel: '最近都在國內上班/上學，沒有旅遊史，也沒有吃不潔食物，家人也都沒拉肚子。',
+                    associated: '伴隨明顯食慾不振、噁心想吐了一次，有點輕微發燒，沒有血便或頻尿。'
+                },
+                physical: {
+                    cardiopulm: '心音規律無雜音，雙側肺部呼吸音清晰，無囉音。',
+                    abdomen: '【異常】右下腹 McBurney 點有明顯壓痛與反彈痛 (Rebound tenderness)，Rovsing 徵象陽性，腸音略減弱。',
+                    neuro: '意識清楚 (GCS E4V5M6)，無頸部僵硬，四肢肌力正常。',
+                    skin: '皮膚無紅疹或黃疸，咽喉無紅腫。'
+                },
+                labs: {
+                    cbc: { abnormal: true, text: 'WBC 15,200 /μL (↑ 嗜中性球 84%)，CRP 6.8 mg/dL (↑)，Hb 13.8 g/dL。' },
+                    biochem: { abnormal: false, text: 'AST/ALT、膽紅素、腎功能、血糖及澱粉酶 (Amylase) 皆在正常範圍。' },
+                    urine: { abnormal: false, text: '尿液常規檢查正常，無血尿或膿尿（女性驗孕陰性）。' },
+                    ecg: { abnormal: false, text: '竇性心律略快 (Sinus tachycardia)，無 ST-T 節段異常。' },
+                    cxr: { abnormal: false, text: '心肺野正常，橫膈膜下無游離氣體。' },
+                    imaging: { abnormal: true, text: '【腹部電腦斷層】闌尾腫脹直徑達 1.1 cm，管壁增厚並見周圍脂肪浸潤，內部可見一顆糞石 (Appendicolith)。' }
+                },
+                differentials: ['cholecystitis', 'pyelonephritis', 'ppu', 'pancreatitis'],
+                keyClues: ['典型的轉移性腹痛（肚臍周圍轉至右下腹）', 'McBurney 點壓痛與反彈痛陽性', '白血球與 CRP 上升，腹部 CT 見腫脹闌尾與糞石'],
+                explanation: '急性闌尾炎常因糞石或淋巴組織增生阻塞闌尾管腔引起。典型症狀為內臟痛（肚臍周圍）進展為體壁痛（右下腹），伴隨食慾不振與低度發燒。',
+                treatment: '禁食 (NPO)、靜脈輸液補充水分、給予廣效性預防抗生素，並儘速會診外科安排腹腔鏡闌尾切除術。'
+            },
+            {
+                id: 'ami',
+                name: '急性心肌梗塞',
+                en: 'Acute Myocardial Infarction',
+                specialty: '心臟內科',
+                ageRange: [48, 78],
+                genderBias: 'M',
+                cc: '「醫生…我胸口好像被大石頭壓住一樣非常悶痛，還一直冒冷汗，痛到左邊肩膀跟下巴都麻麻的！」',
+                vitals: { temp: [36.3, 36.9], hr: [96, 118], sbp: [88, 108], dbp: [55, 70], spo2: [93, 96], rr: [20, 26] },
+                history: {
+                    pain: '胸骨後方劇烈壓迫感與緊縮痛，範圍約一個手掌大，會放射至左肩與下巴，休息也無法緩解。',
+                    onset: '大約 1 小時前在爬樓梯時突然發作，持續痛到現在已經超過 45 分鐘。',
+                    pmh: '有高血壓、高血脂病史 10 年，抽菸 25 年（每天一包），平常沒按時吃藥。',
+                    travel: '無近期長途旅行或外傷史。',
+                    associated: '伴隨嚴重冒冷汗 (Diaphoresis)、噁心感與輕微呼吸困難。'
+                },
+                physical: {
+                    cardiopulm: '【異常】心音偏快，聽診可聞及輕微第四心音 (S4)；雙側肺底有少許細濕囉音。',
+                    abdomen: '腹部柔軟平坦，無壓痛或反彈痛。',
+                    neuro: '意識清楚但顯得焦躁不安，四肢肌力對稱正常。',
+                    skin: '【異常】皮膚蒼白濕冷，額頭與頸部佈滿冷汗。'
+                },
+                labs: {
+                    cbc: { abnormal: false, text: 'WBC 10,800 /μL，Hb 14.1 g/dL，血小板正常。' },
+                    biochem: { abnormal: true, text: '【危險值】Troponin-I 3.85 ng/mL (↑↑↑)，CK-MB 42 U/L (↑↑)，血糖 156 mg/dL。' },
+                    urine: { abnormal: false, text: '尿液檢查無明顯異常。' },
+                    ecg: { abnormal: true, text: '【異常】12 導程心電圖顯示 V2-V5 導程明顯 ST 節段上升 (ST-segment elevation) 合併對應導程 ST 下降。' },
+                    cxr: { abnormal: false, text: '心臟略微擴大，雙側肺門血管紋路輕微增加，無氣胸或縱膈腔變寬。' },
+                    imaging: { abnormal: true, text: '【床邊心臟超音波】左心室前壁收縮運動明顯減弱 (Anterior wall hypokinesia)。' }
+                },
+                differentials: ['pe', 'pneumothorax', 'ppu', 'pancreatitis'],
+                keyClues: ['典型壓迫性胸痛放射至左肩/下巴並伴隨冒冷汗', '心電圖呈現 V2-V5 ST 節段上升 (STEMI)', '心肌酵素 Troponin-I 顯著飆升'],
+                explanation: '急性心肌梗塞多因冠狀動脈粥狀硬化斑塊破裂形成血栓，導致心肌急性缺血壞死。三高與抽菸為主要危險因子。',
+                treatment: '立即給予氧氣、雙重抗血小板藥物 (Aspirin + P2Y12 抑制劑)、肝素抗凝血，並於黃金時間內啟動緊急心導管冠狀動脈介入治療 (Primary PCI)。'
+            },
+            {
+                id: 'cap',
+                name: '社區型肺炎',
+                en: 'Community-Acquired Pneumonia',
+                specialty: '胸腔內科',
+                ageRange: [35, 80],
+                genderBias: 'any',
+                cc: '「醫生，我發高燒已經三天了，一直咳嗽咳出黃綠色的濃痰，深呼吸的時候右邊胸口還會刺痛。」',
+                vitals: { temp: [38.5, 39.6], hr: [100, 118], sbp: [108, 128], dbp: [66, 80], spo2: [91, 94], rr: [22, 28] },
+                history: {
+                    pain: '咳嗽或深呼吸時右側胸部有明顯的肋膜性刺痛感。',
+                    onset: '四天前原本以為是小感冒，但三天前開始畏寒發高燒，咳嗽越來越劇烈，今天覺得走路會喘。',
+                    pmh: '有輕微高血壓，無氣喘或心臟病史，今年尚未接種肺炎鏈球菌疫苗。',
+                    travel: '最近沒出國，無住院史，但上週辦公室有幾位同事感冒。',
+                    associated: '伴隨寒顫、全身倦怠、大量黃綠色濃痰，無腹瀉或關節痛。'
+                },
+                physical: {
+                    cardiopulm: '【異常】右側下肺野聽診可聞及明顯濕囉音 (Crackles) 與支氣管呼吸音，叩診呈濁音。',
+                    abdomen: '腹部柔軟無壓痛。',
+                    neuro: '意識清楚，無神經學缺損。',
+                    skin: '皮膚溫熱潮紅，無皮疹，咽喉輕微泛紅。'
+                },
+                labs: {
+                    cbc: { abnormal: true, text: 'WBC 16,800 /μL (↑ 嗜中性球 88%)，CRP 14.2 mg/dL (↑↑)。' },
+                    biochem: { abnormal: false, text: '肝腎功能正常，電解質穩定，Troponin-I 陰性。' },
+                    urine: { abnormal: true, text: '尿液常規正常；【肺炎鏈球菌尿液抗原檢測】呈陽性。' },
+                    ecg: { abnormal: false, text: '竇性心搏過速 (Sinus tachycardia)，無缺血變化。' },
+                    cxr: { abnormal: true, text: '【異常】胸部 X 光顯示右下肺葉大片實質化浸潤陰影 (Right lower lobe consolidation)。' },
+                    imaging: { abnormal: false, text: '腹部超音波無明顯異常。' }
+                },
+                differentials: ['asthma', 'pe', 'pneumothorax', 'dengue'],
+                keyClues: ['高燒、寒顫、黃綠色濃痰與低血氧', '右下肺濕囉音與叩診濁音', '胸部 X 光見右下肺葉實質化浸潤'],
+                explanation: '社區型肺炎最常見致病菌為肺炎鏈球菌。典型表現為急性發燒、濃痰、肋膜痛及肺部聽診濕囉音，X 光檢查為確診關鍵。',
+                treatment: '給予氧氣維持血氧 >94%、靜脈輸液支持，並依據嚴重度 (CURB-65) 儘早給予經驗性抗生素治療（如 Ceftriaxone 合併 Azithromycin）。'
+            },
+            {
+                id: 'dka',
+                name: '糖尿病酮酸中毒',
+                en: 'Diabetic Ketoacidosis (DKA)',
+                specialty: '新陳代謝科',
+                ageRange: [16, 42],
+                genderBias: 'any',
+                cc: '「醫生，我這兩天一直覺得好渴、一直跑廁所，今天開始肚子痛又一直吐，呼吸覺得很喘…」',
+                vitals: { temp: [36.5, 37.4], hr: [110, 128], sbp: [90, 106], dbp: [58, 68], spo2: [97, 100], rr: [26, 34] },
+                history: {
+                    pain: '瀰漫性上腹悶痛，沒有特定壓痛點，伴隨劇烈噁心嘔吐。',
+                    onset: '最近一週口渴多尿特別嚴重，體重掉了一點，昨天開始嘔吐、精神越來越差。',
+                    pmh: '有第一型糖尿病病史，但最近工作太忙加上覺得胃口不好，已經自行停打胰島素兩天。',
+                    travel: '無旅遊史或特殊接觸史。',
+                    associated: '極度口渴、頻尿、全身無力、頭暈與深而快的呼吸。'
+                },
+                physical: {
+                    cardiopulm: '【異常】呼吸深且急促 (Kussmaul respiration)，呼氣中可聞到明顯的水果甜味（丙酮味）；雙肺清晰。',
+                    abdomen: '全腹輕微瀰漫性壓痛，但無反彈痛或肌肉僵硬。',
+                    neuro: '略顯嗜睡 (Drowsy)，但叫喚可醒，無局部神經缺損。',
+                    skin: '【異常】口腔黏膜極度乾燥，皮膚彈性變差 (Poor skin turgor)，呈現明顯脫水徵象。'
+                },
+                labs: {
+                    cbc: { abnormal: true, text: 'WBC 13,500 /μL (輕微反應性上升)，Hb 15.8 g/dL (血液濃縮)。' },
+                    biochem: { abnormal: true, text: '【危險值】隨機血糖 485 mg/dL (↑↑↑)，動脈血 pH 7.16 (↓↓)，HCO3- 10 mEq/L (↓↓)，血酮體陽性，鉀離子 5.3 mEq/L。' },
+                    urine: { abnormal: true, text: '【異常】尿糖 (4+)，尿酮體 (Ketones 3+)。' },
+                    ecg: { abnormal: false, text: '竇性心搏過速，T 波略微高尖。' },
+                    cxr: { abnormal: false, text: '肺部清澈，無肺炎浸潤。' },
+                    imaging: { abnormal: false, text: '腹部超音波未見膽結石或胰臟腫脹。' }
+                },
+                differentials: ['pancreatitis', 'appendicitis', 'thyroid_storm', 'pyelonephritis'],
+                keyClues: ['糖尿病史且停用胰島素，出現多尿、口渴、嘔吐', '深快呼吸 (Kussmaul) 與呼氣水果味', '高血糖、高陰離子間隙代謝性酸中毒及尿酮體強陽性'],
+                explanation: 'DKA 是胰島素嚴重缺乏導致的急症，身體無法利用葡萄糖而大量分解脂肪產生酮體，引發嚴重脫水與代謝性酸中毒。',
+                treatment: '立即大量等張生理食鹽水輸液復甦、持續靜脈滴注短效胰島素，並密切監測與適時補充鉀離子。'
+            },
+            {
+                id: 'dengue',
+                name: '登革熱',
+                en: 'Dengue Fever',
+                specialty: '感染科',
+                ageRange: [18, 65],
+                genderBias: 'any',
+                cc: '「醫生，我突然發高燒到 39 度多，眼睛後面痛得要命，全身骨頭跟關節都像被打斷一樣痠痛！」',
+                vitals: { temp: [38.8, 39.9], hr: [95, 112], sbp: [100, 118], dbp: [64, 76], spo2: [97, 100], rr: [16, 20] },
+                history: {
+                    pain: '劇烈前額與眼窩後疼痛 (Retro-orbital pain)，合併全身肌肉與關節嚴重痠痛。',
+                    onset: '三天前突然發高燒，吃了退燒藥效果不好，今天早上發現手臂和胸口長出紅點，刷牙時牙齦有點流血。',
+                    pmh: '無特殊慢性病史，無藥物過敏。',
+                    travel: '【關鍵】一週前剛去東南亞旅遊回來，在當地有被蚊子叮咬過好幾次。',
+                    associated: '伴隨食慾不振、噁心、輕微牙齦出血，沒有明顯咳嗽或流鼻水。'
+                },
+                physical: {
+                    cardiopulm: '心肺聽診正常，無呼吸異常。',
+                    abdomen: '腹部柔軟，右上腹有輕微壓痛，無反彈痛。',
+                    neuro: '意識清楚，無頸部僵硬或畏光。',
+                    skin: '【異常】軀幹與四肢可見斑丘疹及散在性點狀出血 (Petechiae)，止血帶試驗 (Tourniquet test) 陽性。'
+                },
+                labs: {
+                    cbc: { abnormal: true, text: '【異常】WBC 2,600 /μL (↓↓ 白血球低下)，血小板 68,000 /μL (↓↓ 血小板低下)，Hct 46% (略高)。' },
+                    biochem: { abnormal: true, text: 'AST 95 U/L (↑)，ALT 82 U/L (↑)，【登革熱 NS1 抗原快篩】呈陽性。' },
+                    urine: { abnormal: false, text: '尿液常規檢查正常。' },
+                    ecg: { abnormal: false, text: '正常竇性心律。' },
+                    cxr: { abnormal: false, text: '心肺野正常。' },
+                    imaging: { abnormal: false, text: '腹部超音波顯示膽囊壁輕微水腫，無明顯腹水。' }
+                },
+                differentials: ['meningitis', 'cap', 'pyelonephritis', 'gout'],
+                keyClues: ['高燒合併典型眼窩痛、骨關節劇痛（斷骨熱）', '東南亞旅遊與蚊蟲叮咬史、皮膚點狀出血', '白血球低下、血小板低下及 NS1 抗原陽性'],
+                explanation: '登革熱由埃及斑蚊或白線斑蚊傳播，典型表現為高燒、眼窩後痛、骨關節痛、出疹及血小板低下，需警覺進展為登革熱重症（出血或休克）。',
+                treatment: '支持性療法為主（充足水分補充），退燒應使用 Acetaminophen，【切忌使用 NSAIDs 或 Aspirin】以免加重出血風險，並密切追蹤血小板與血比容。'
+            },
+            {
+                id: 'cholecystitis',
+                name: '急性膽囊炎',
+                en: 'Acute Cholecystitis',
+                specialty: '肝膽腸胃科',
+                ageRange: [38, 70],
+                genderBias: 'F',
+                cc: '「醫生，我昨晚吃了控肉飯後，右上腹就開始劇烈絞痛，還痛到右邊肩膀後面，今天開始發燒！」',
+                vitals: { temp: [37.9, 38.7], hr: [94, 110], sbp: [115, 136], dbp: [72, 84], spo2: [98, 100], rr: [16, 20] },
+                history: {
+                    pain: '右上腹持續性劇痛，會放射到右側肩胛骨下方，吃油膩食物後特別容易誘發。',
+                    onset: '昨天晚餐大啖油膩食物約 2 小時後開始痛，以前偶爾也會痛一下就好，但這次痛了超過 12 小時都沒退。',
+                    pmh: '體型略微豐腴，去年健檢曾被告知有膽結石，但平常沒症狀所以沒處理。',
+                    travel: '無近期旅遊史，平常沒有喝酒習慣。',
+                    associated: '伴隨噁心、吐出苦味膽汁、發燒畏寒，無明顯皮膚變黃。'
+                },
+                physical: {
+                    cardiopulm: '心肺聽診無異常。',
+                    abdomen: '【異常】右上腹明顯壓痛，深吸氣觸診右上腹時因劇痛突然停止吸氣 (Murphy\'s sign 陽性)。',
+                    neuro: '意識清楚，無神經學異常。',
+                    skin: '鞏膜無明顯黃疸，皮膚無皮疹。'
+                },
+                labs: {
+                    cbc: { abnormal: true, text: 'WBC 14,600 /μL (↑)，CRP 8.5 mg/dL (↑)。' },
+                    biochem: { abnormal: true, text: 'ALP 165 U/L (↑)，Total Bilirubin 1.6 mg/dL (略高)，AST/ALT 輕微上升，Lipase 正常。' },
+                    urine: { abnormal: false, text: '尿液常規檢查正常。' },
+                    ecg: { abnormal: false, text: '正常竇性心律。' },
+                    cxr: { abnormal: false, text: '無氣胸或橫膈下自由氣體。' },
+                    imaging: { abnormal: true, text: '【腹部超音波】膽囊腫大、膽囊壁增厚達 5mm 並見周圍積液，膽囊頸部嵌塞一顆 1.4 cm 結石，超音波 Murphy 徵象陽性。' }
+                },
+                differentials: ['pancreatitis', 'appendicitis', 'ppu', 'ami'],
+                keyClues: ['高脂飲食後右上腹持續劇痛並放射至右肩胛', '理學檢查 Murphy\'s sign 陽性', '腹部超音波見膽囊壁增厚、周圍積液與膽結石嵌塞'],
+                explanation: '急性膽囊炎多由膽結石阻塞膽囊管引起膽汁滯留與續發性細菌感染。典型高風險族群具 4F 特徵（Female, Forty, Fat, Fertile）。',
+                treatment: '禁食、靜脈輸液、止痛及靜脈注射廣效抗生素，並安排早期腹腔鏡膽囊切除術。'
+            },
+            {
+                id: 'pneumothorax',
+                name: '自發性氣胸',
+                en: 'Spontaneous Pneumothorax',
+                specialty: '胸腔外科',
+                ageRange: [18, 34],
+                genderBias: 'M',
+                cc: '「醫生！我剛才在打電動突然覺得右邊胸口像被針刺一樣劇痛，現在吸氣好困難、一直喘不過氣！」',
+                vitals: { temp: [36.4, 37.0], hr: [106, 124], sbp: [105, 122], dbp: [66, 78], spo2: [89, 93], rr: [24, 30] },
+                history: {
+                    pain: '右側胸部突發性尖銳刺痛，深吸氣或咳嗽時痛感加劇。',
+                    onset: '30 分鐘前在靜止狀態下毫無預警突然發作，胸悶與呼吸困難越來越明顯。',
+                    pmh: '身材高瘦 (182cm, 56kg)，有抽菸習慣 5 年，無氣喘或外傷史。',
+                    travel: '無近期搭機或潛水史。',
+                    associated: '伴隨乾咳與明顯呼吸急促，無發燒或濃痰。'
+                },
+                physical: {
+                    cardiopulm: '【異常】右側胸部起伏較小，右側呼吸音明顯減弱甚至消失，叩診呈過度反響音 (Hyperresonance)；左側正常。',
+                    abdomen: '腹部柔軟無壓痛。',
+                    neuro: '意識清楚但略顯焦慮，無神經學缺損。',
+                    skin: '無皮疹，氣管略微居中未明顯偏移。'
+                },
+                labs: {
+                    cbc: { abnormal: false, text: 'WBC 7,800 /μL，Hb 14.5 g/dL，皆正常。' },
+                    biochem: { abnormal: false, text: '肝腎功能、電解質與心肌酵素 (Troponin-I) 皆正常。' },
+                    urine: { abnormal: false, text: '正常。' },
+                    ecg: { abnormal: false, text: '竇性心搏過速，無 ST 節段異常。' },
+                    cxr: { abnormal: true, text: '【異常】胸部 X 光顯示右側胸腔可見明顯臟層肋膜線 (Visceral pleural line)，外側無肺紋理，右肺塌陷約 45%。' },
+                    imaging: { abnormal: false, text: '腹部超音波無異常。' }
+                },
+                differentials: ['pe', 'ami', 'asthma', 'cap'],
+                keyClues: ['高瘦年輕男性突發性單側肋膜性胸痛與呼吸困難', '單側呼吸音減弱與叩診過度反響音', '胸部 X 光明確顯示右肺塌陷與無肺紋理區'],
+                explanation: '原發性自發性氣胸好發於高瘦、抽菸的年輕男性，常因肺尖部肋膜下氣泡 (Blebs) 自發破裂，使空氣進入肋膜腔壓迫肺臟。',
+                treatment: '立即給予高濃度氧氣加速肋膜腔氣體吸收；因肺塌陷面積大且有明顯症狀，需進行胸管引流術 (Chest tube insertion) 幫助肺部復張。'
+            },
+            {
+                id: 'meningitis',
+                name: '細菌性腦膜炎',
+                en: 'Bacterial Meningitis',
+                specialty: '神經內科 / 感染科',
+                ageRange: [18, 55],
+                genderBias: 'any',
+                cc: '「醫生…我頭好痛好像快炸開了，一直發高燒，眼睛看燈光好刺眼，脖子也僵硬到低不下去…」',
+                vitals: { temp: [39.0, 40.1], hr: [108, 126], sbp: [96, 114], dbp: [60, 72], spo2: [96, 99], rr: [20, 24] },
+                history: {
+                    pain: '全頭部劇烈搏動性頭痛，止痛藥完全無效，合併後頸部僵硬痠痛。',
+                    onset: '昨天開始發高燒跟劇烈頭痛，今天早上開始怕光、嘔吐，家人說我講話有點迷糊。',
+                    pmh: '無特殊慢性病，居住在大學宿舍。',
+                    travel: '無出國史，但同宿舍上週有同學因重感冒住院。',
+                    associated: '伴隨嚴重畏光 (Photophobia)、噴射狀嘔吐與意識略微混亂。'
+                },
+                physical: {
+                    cardiopulm: '心搏較快，雙側肺音清晰。',
+                    abdomen: '腹部柔軟無壓痛。',
+                    neuro: '【異常】意識略嗜睡 (GCS E3V4M6)，明顯頸部僵硬 (Nuchal rigidity)，Kernig 徵象與 Brudzinski 徵象皆呈陽性。',
+                    skin: '【異常】小腿與軀幹可見數處按壓不褪色的紫斑與點狀出血 (Petechiae)。'
+                },
+                labs: {
+                    cbc: { abnormal: true, text: 'WBC 19,400 /μL (↑↑ 嗜中性球 91%)，CRP 21.5 mg/dL (↑↑↑)。' },
+                    biochem: { abnormal: true, text: '血糖 110 mg/dL，乳酸 3.4 mmol/L (↑)，肝腎功能正常。' },
+                    urine: { abnormal: false, text: '尿液常規檢查正常。' },
+                    ecg: { abnormal: false, text: '竇性心搏過速。' },
+                    cxr: { abnormal: false, text: '肺部無明顯浸潤。' },
+                    imaging: { abnormal: true, text: '【腦部 CT + 腰椎穿刺】腦部 CT 無顱內出血或佔位病變；腦脊髓液 (CSF) 呈混濁狀、白血球 2,400/μL (多形核為主)、葡萄糖極低、蛋白質顯著升高。' }
+                },
+                differentials: ['stroke', 'dengue', 'cap', 'thyroid_storm'],
+                keyClues: ['典型三聯徵：高燒、劇烈頭痛/頸部僵硬、意識改變', '畏光、Kernig/Brudzinski 徵象陽性與皮膚紫斑', '腦脊髓液混濁、高白血球與低糖'],
+                explanation: '細菌性腦膜炎為致命性中樞神經感染急症，常見致病菌為腦膜炎雙球菌或肺炎鏈球菌，病程進展極快。',
+                treatment: '抽血培養後【切勿延誤】，立即靜脈給予經驗性廣效抗生素（如 Ceftriaxone + Vancomycin）並合併類固醇 (Dexamethasone) 減少神經後遺症。'
+            },
+            {
+                id: 'pyelonephritis',
+                name: '急性腎盂腎炎',
+                en: 'Acute Pyelonephritis',
+                specialty: '腎臟內科 / 泌尿科',
+                ageRange: [20, 60],
+                genderBias: 'F',
+                cc: '「醫生，我從昨天開始發高燒還一直發抖，右邊後腰痠痛到受不了，前幾天解尿就有點刺痛了！」',
+                vitals: { temp: [38.6, 39.7], hr: [102, 118], sbp: [104, 122], dbp: [64, 76], spo2: [97, 100], rr: [18, 22] },
+                history: {
+                    pain: '右側後腰部深層悶痛與抽痛，有時會延伸到下腹部。',
+                    onset: '三天前開始頻尿、解尿灼熱感，自己多喝水沒看醫生，昨天突然高燒畏寒伴隨右腰痛。',
+                    pmh: '工作常需要憋尿，去年也曾得過一次膀胱炎。',
+                    travel: '無旅遊史。',
+                    associated: '伴隨寒顫、噁心想吐、頻尿與解尿疼痛 (Dysuria)，尿液看起來混濁。'
+                },
+                physical: {
+                    cardiopulm: '心肺聽診正常，心搏略快。',
+                    abdomen: '【異常】腹部輕壓無反彈痛，但右側肋脊角敲擊痛 (Right CVA knocking tenderness) 呈強烈陽性！',
+                    neuro: '意識清楚，無神經學異常。',
+                    skin: '皮膚溫熱，無皮疹。'
+                },
+                labs: {
+                    cbc: { abnormal: true, text: 'WBC 16,100 /μL (↑ 嗜中性球 86%)，CRP 12.4 mg/dL (↑↑)。' },
+                    biochem: { abnormal: false, text: 'Cr 1.0 mg/dL，肝功能與電解質皆正常。' },
+                    urine: { abnormal: true, text: '【異常】尿液混濁，白血球酯酶 (3+)，亞硝酸鹽 (Nitrite +)，顯微鏡見 WBC >100/HPF、大量細菌及白血球圓柱體 (WBC casts)。' },
+                    ecg: { abnormal: false, text: '竇性心搏過速。' },
+                    cxr: { abnormal: false, text: '心肺野正常。' },
+                    imaging: { abnormal: true, text: '【腎臟超音波】右側腎臟實質略微腫脹，無明顯腎積水或結石阻塞。' }
+                },
+                differentials: ['appendicitis', 'cholecystitis', 'dengue', 'pancreatitis'],
+                keyClues: ['高燒畏寒合併泌尿道症狀（頻尿、解尿痛）', '右側肋脊角敲擊痛 (CVA tenderness) 陽性', '尿液檢查見大量膿尿、細菌與白血球圓柱體'],
+                explanation: '急性腎盂腎炎多為下泌尿道感染（大腸桿菌最常見）逆行至腎臟實質引起，好發於女性與常憋尿者。',
+                treatment: '留取尿液與血液培養，給予靜脈輸液、退燒止痛，並立即開始經驗性抗生素治療（如 Ceftriaxone 或 Fluoroquinolones）。'
+            },
+            {
+                id: 'thyroid_storm',
+                name: '甲狀腺風暴',
+                en: 'Thyroid Storm',
+                specialty: '內分泌科',
+                ageRange: [25, 58],
+                genderBias: 'F',
+                cc: '「醫生！我心跳快到好像要跳出來了，全身發燙狂流汗，一直拉肚子，整個人焦躁到停不下來！」',
+                vitals: { temp: [39.2, 40.3], hr: [138, 162], sbp: [148, 168], dbp: [62, 74], spo2: [96, 99], rr: [22, 28] },
+                history: {
+                    pain: '沒有明顯局部劇痛，主要是嚴重心悸、胸口怦怦跳與全身極度燥熱。',
+                    onset: '這兩天感冒發燒後，原本的心悸和手抖突然大爆發，今天開始狂冒汗、拉肚子且情緒極度激動。',
+                    pmh: '【關鍵】有葛瑞夫茲氏病（甲狀腺機能亢進）病史 3 年，但兩個月前覺得症狀好轉就自行停藥。',
+                    travel: '無旅遊史。',
+                    associated: '伴隨嚴重水瀉、噁心、體重近兩個月掉了 6 公斤、失眠與極度怕熱。'
+                },
+                physical: {
+                    cardiopulm: '【異常】心音極度快速且強勁 (HR >140 bpm)，脈壓差寬，雙肺清晰。',
+                    abdomen: '腸蠕動音過度亢進，腹部柔軟無壓痛。',
+                    neuro: '【異常】極度焦躁不安 (Agitation)，雙手平舉可見明顯細微震顫 (Fine tremor)，深肌腱反射增強。',
+                    skin: '【異常】皮膚溫暖濕潤且大量出汗，頸部前側可見瀰漫性甲狀腺腫大 (Goiter) 與輕微眼球突出。'
+                },
+                labs: {
+                    cbc: { abnormal: false, text: 'WBC 10,200 /μL，Hb 12.6 g/dL，大致正常。' },
+                    biochem: { abnormal: true, text: '【危險值】TSH < 0.005 mIU/L (↓↓↓)，Free T4 5.8 ng/dL (↑↑↑)，AST/ALT 輕微上升，血糖 142 mg/dL。' },
+                    urine: { abnormal: false, text: '尿液常規檢查正常。' },
+                    ecg: { abnormal: true, text: '【異常】極快速竇性心搏過速合併陣發性心房顫動 (Atrial fibrillation with RVR, HR 152 bpm)。' },
+                    cxr: { abnormal: false, text: '心肺無明顯浸潤。' },
+                    imaging: { abnormal: false, text: '腹部超音波無明顯異常。' }
+                },
+                differentials: ['dka', 'meningitis', 'pe', 'ami'],
+                keyClues: ['甲狀腺亢進病史且自行停藥，合併感染誘發', '極度心搏過速 (>140)、高燒、焦躁、手抖與甲狀腺腫大', 'TSH 極低與 Free T4 顯著飆升'],
+                explanation: '甲狀腺風暴是甲狀腺亢進最致命的併發症，常因停藥、感染或手術誘發，導致全身代謝與交感神經活性失控。',
+                treatment: '依序給予：1. 抗甲狀腺藥物 (PTU/MMI) 抑制合成；2. 乙型阻斷劑 (Propranolol) 控制心率；3. 碘劑 (Lugol\'s solution，需在抗甲狀腺藥後 1 小時給)；4. 類固醇 (Hydrocortisone) 抑制 T4 轉 T3 與支持降溫。'
+            },
+            {
+                id: 'pe',
+                name: '肺栓塞',
+                en: 'Pulmonary Embolism',
+                specialty: '胸腔內科 / 心臟內科',
+                ageRange: [32, 72],
+                genderBias: 'any',
+                cc: '「醫生，我剛剛突然覺得吸不到氣、喘得很厲害，右胸口吸氣時會刺痛，心跳也跳得好快！」',
+                vitals: { temp: [36.8, 37.5], hr: [112, 130], sbp: [96, 114], dbp: [62, 74], spo2: [86, 91], rr: [26, 32] },
+                history: {
+                    pain: '右側胸部突發性肋膜性刺痛，深呼吸時明顯加劇。',
+                    onset: '今天早上剛起床走去浴室時突然一陣頭暈、呼吸困難與胸痛，休息也沒改善。',
+                    pmh: '有長期服用口服避孕藥（或曾有靜脈曲張史），無氣喘或心臟病史。',
+                    travel: '【關鍵】昨天剛從歐洲搭了 14 小時的長途經濟艙飛機回台，全程幾乎沒起身走動。',
+                    associated: '伴隨輕微乾咳（帶有一點血絲）、心悸與頭暈，無發燒或濃痰。'
+                },
+                physical: {
+                    cardiopulm: '【異常】呼吸急促、心跳過快，但雙側肺部聽診 surprisingly 清晰，無明顯囉音或哮鳴音！',
+                    abdomen: '腹部柔軟無壓痛。',
+                    neuro: '意識清楚但顯得焦慮，無局部神經缺損。',
+                    skin: '【異常】檢查下肢發現左側小腿明顯腫脹、發熱且按壓疼痛 (單側下肢水腫，疑深層靜脈血栓 DVT)。'
+                },
+                labs: {
+                    cbc: { abnormal: false, text: 'WBC 9,400 /μL，Hb 13.5 g/dL，血小板正常。' },
+                    biochem: { abnormal: true, text: '【異常】D-dimer 4,850 ng/mL (↑↑↑)，Troponin-I 輕微上升 (0.08 ng/mL)，動脈血氣顯示低血氧與呼吸性鹼中毒。' },
+                    urine: { abnormal: false, text: '正常。' },
+                    ecg: { abnormal: true, text: '【異常】竇性心搏過速，並呈現典型 S1Q3T3 變化與右心室負荷徵象。' },
+                    cxr: { abnormal: false, text: '雙側肺野大致清晰，無氣胸或大片肺炎（呈現「低血氧但 X 光正常」之特徵）。' },
+                    imaging: { abnormal: true, text: '【胸部電腦斷層血管攝影 CTPA】右側主肺動脈及分支可見明顯血栓充盈缺損 (Filling defect)。' }
+                },
+                differentials: ['pneumothorax', 'ami', 'cap', 'asthma'],
+                keyClues: ['長途飛行久坐史 + 單側小腿腫脹疼痛 (DVT)', '突發呼吸困難、嚴重低血氧但肺部聽診與 X 光清晰', 'D-dimer 飆升、ECG 見 S1Q3T3、CTPA 證實肺動脈血栓'],
+                explanation: '肺栓塞多由下肢深層靜脈血栓 (DVT) 脫落隨血流阻塞肺動脈所致，造成通氣/灌流失衡與急性右心負荷。',
+                treatment: '立即給予氧氣與血液動力學支持，若無禁忌症立即給予抗凝血治療（如低分子量肝素 LMWH 或直接口服抗凝血劑）；若合併休克則考慮血栓溶解治療。'
+            },
+            {
+                id: 'pancreatitis',
+                name: '急性胰臟炎',
+                en: 'Acute Pancreatitis',
+                specialty: '肝膽腸胃科',
+                ageRange: [30, 65],
+                genderBias: 'M',
+                cc: '「醫生，我上腹部痛到快昏倒了，而且痛到整個後背都在痛，身體向前彎曲才稍微好一點點！」',
+                vitals: { temp: [37.4, 38.2], hr: [104, 122], sbp: [102, 120], dbp: [64, 76], spo2: [96, 99], rr: [20, 24] },
+                history: {
+                    pain: '上腹部中央持續性劇烈鑽痛，明顯放射至背部，平躺時更痛，身體前傾抱膝時略微緩解。',
+                    onset: '昨晚與朋友聚餐喝了大量烈酒後，半夜開始劇烈上腹痛並一直嘔吐到天亮。',
+                    pmh: '有高三酸甘油酯病史，平常每週飲酒 4-5 次。',
+                    travel: '無旅遊史。',
+                    associated: '伴隨反覆劇烈噁心與嘔吐（吐完腹痛依然沒有緩解）、冒冷汗。'
+                },
+                physical: {
+                    cardiopulm: '心搏過速，雙側肺部清晰。',
+                    abdomen: '【異常】上腹部有顯著深層壓痛與輕微腹肌緊張，腸音明顯減弱。',
+                    neuro: '意識清楚，因劇痛呈捲曲姿勢。',
+                    skin: '皮膚略微乾燥，無明顯黃疸或皮疹。'
+                },
+                labs: {
+                    cbc: { abnormal: true, text: 'WBC 15,800 /μL (↑)，Hct 47% (血液濃縮)，CRP 11.2 mg/dL (↑↑)。' },
+                    biochem: { abnormal: true, text: '【危險值】血清脂肪酶 Lipase 1,840 U/L (↑↑↑ 超過正常上限3倍)，澱粉酶 Amylase 1,120 U/L (↑↑↑)，三酸甘油酯 620 mg/dL (↑)。' },
+                    urine: { abnormal: false, text: '尿液濃縮，無血尿或膿尿。' },
+                    ecg: { abnormal: false, text: '竇性心搏過速，無 ST 節段上升。' },
+                    cxr: { abnormal: false, text: '左側肋膜腔見極微量積液，無橫膈下自由氣體。' },
+                    imaging: { abnormal: true, text: '【腹部電腦斷層】胰臟實質瀰漫性腫大水腫，並見胰臟周圍脂肪浸潤與少量積液。' }
+                },
+                differentials: ['cholecystitis', 'ppu', 'ami', 'appendicitis'],
+                keyClues: ['大量飲酒後突發上腹劇痛放射至背部，前傾可緩解', '反覆嘔吐但吐後疼痛不減', 'Lipase 與 Amylase 顯著升高 (>3 倍正常上限)，CT 見胰臟腫脹'],
+                explanation: '急性胰臟炎最常見兩大主因為膽結石與酗酒。診斷需符合以下三項中之兩項：典型腹痛、血中 Lipase/Amylase >3 倍正常上限、影像學證實胰臟發炎。',
+                treatment: '積極靜脈輸液復甦（乳酸林格氏液為佳）、早期禁食讓胰臟休息、給予適當靜脈止痛藥，並密切監測器官功能。'
+            },
+            {
+                id: 'zoster',
+                name: '帶狀皰疹',
+                en: 'Herpes Zoster (Shingles)',
+                specialty: '皮膚科 / 神經內科',
+                ageRange: [45, 78],
+                genderBias: 'any',
+                cc: '「醫生，我右邊胸口到背後這幾天像被火燒又像電擊一樣痛，今天早上突然長出一整排紅疹跟水泡！」',
+                vitals: { temp: [36.8, 37.5], hr: [76, 90], sbp: [118, 138], dbp: [72, 84], spo2: [98, 100], rr: [14, 18] },
+                history: {
+                    pain: '右側胸部至背部呈現灼熱感、針刺感與電擊般的神經痛，連衣服輕輕摩擦到皮膚都痛得受不了。',
+                    onset: '四天前就開始覺得右胸皮膚異常刺痛，原本以為是拉傷或心臟病，今天早上洗澡才發現長出成群水泡。',
+                    pmh: '小時候長過水痘；最近這一個月工作壓力大、常常熬夜加班，免疫力下降。',
+                    travel: '無旅遊或特殊接觸史。',
+                    associated: '伴隨局部皮膚極度敏感 (Allodynia) 與輕微疲倦，無發高燒或呼吸困難。'
+                },
+                physical: {
+                    cardiopulm: '心音規律，雙側肺部呼吸音清晰。',
+                    abdomen: '腹部柔軟無壓痛。',
+                    neuro: '意識清楚，右側 T5 皮節區有明顯觸痛覺異常，肌力正常。',
+                    skin: '【異常】右側胸部至背部沿著單一皮節 (T5 dermatome) 分布成群的紅斑與透明水泡 (Clustered vesicles)，【嚴格不跨越身體中線】。'
+                },
+                labs: {
+                    cbc: { abnormal: false, text: 'WBC 7,200 /μL，Hb 13.9 g/dL，CRP 0.4 mg/dL，皆正常。' },
+                    biochem: { abnormal: false, text: '肝腎功能、血糖及心肌酵素皆正常。' },
+                    urine: { abnormal: false, text: '正常。' },
+                    ecg: { abnormal: false, text: '正常竇性心律，無缺血變化。' },
+                    cxr: { abnormal: false, text: '心肺野正常。' },
+                    imaging: { abnormal: false, text: '無需特殊影像學檢查，臨床視診即可確診。' }
+                },
+                differentials: ['ami', 'pneumothorax', 'cholecystitis', 'gout'],
+                keyClues: ['出疹前數日即出現單側灼熱/電擊般神經痛', '成群水泡沿單一皮節帶狀分布，不跨越身體中線', '近期熬夜壓力大與兒童期水痘病史'],
+                explanation: '帶狀皰疹（俗稱皮蛇）是潛伏於感覺神經節的水痘-帶狀皰疹病毒 (VZV) 再度活化所致。單側皮節分布的成群水泡為極具特異性的診斷依據。',
+                treatment: '發疹 72 小時內儘早給予口服抗病毒藥物（如 Valacyclovir 或 Acyclovir）以縮短病程並降低皰疹後神經痛風險，合併神經痛止痛藥與傷口照護。'
+            },
+            {
+                id: 'ida',
+                name: '缺鐵性貧血',
+                en: 'Iron Deficiency Anemia',
+                specialty: '血液腫瘤科 / 家醫科',
+                ageRange: [22, 52],
+                genderBias: 'F',
+                cc: '「醫生，我最近幾個月一直覺得好累、頭暈，稍微爬個兩層樓梯就氣喘吁吁、心跳很快…」',
+                vitals: { temp: [36.4, 36.9], hr: [98, 114], sbp: [98, 114], dbp: [60, 72], spo2: [97, 100], rr: [18, 22] },
+                history: {
+                    pain: '沒有明顯胸痛或腹痛，主要是活動後極度疲倦、頭暈與心悸。',
+                    onset: '症狀是這三個月以來慢慢加重的，最近甚至常出現想咬冰塊的奇怪念頭 (Pica)。',
+                    pmh: '長期月經量非常大（經期長達 8 天且常有大血塊），平常吃素為主，很少吃紅肉。',
+                    travel: '無旅遊史。',
+                    associated: '伴隨掉髮增加、注意力不集中、唇色發白，無發燒或黑便。'
+                },
+                physical: {
+                    cardiopulm: '【異常】心率偏快，心尖部可聞及輕微功能性收縮期血流雜音 (Flow murmur)；雙肺清晰。',
+                    abdomen: '腹部柔軟無壓痛，無肝脾腫大。',
+                    neuro: '意識清楚，無神經學缺損。',
+                    skin: '【異常】下眼瞼結膜顯著蒼白 (Pale conjunctiva)，指甲變薄且微呈湯匙狀凹陷 (Koilonychia)。'
+                },
+                labs: {
+                    cbc: { abnormal: true, text: '【異常】Hb 7.4 g/dL (↓↓↓)，MCV 66 fL (↓↓ 小球性貧血)，MCH 20 pg (↓↓ 低色素性)，RDW 19.5% (↑)。' },
+                    biochem: { abnormal: true, text: '【異常】血清鐵蛋白 Ferritin 6 ng/mL (↓↓↓)，血清鐵低下，TIBC 顯著升高；肝腎功能正常。' },
+                    urine: { abnormal: false, text: '尿液常規檢查正常。' },
+                    ecg: { abnormal: false, text: '竇性心搏過速，無缺血性變化。' },
+                    cxr: { abnormal: false, text: '心肺野正常。' },
+                    imaging: { abnormal: false, text: '婦科/腹部超音波見子宮內膜略厚或小型肌瘤，無內出血。' }
+                },
+                differentials: ['thyroid_storm', 'pe', 'asthma', 'dka'],
+                keyClues: ['慢性疲倦、運動後喘與心悸，合併經血過多病史', '結膜蒼白、湯匙狀指甲與嗜冰癖 (Pica)', '小球性低色素性貧血 (低 Hb, 低 MCV) 且 Ferritin 極低'],
+                explanation: '缺鐵性貧血為最常見的貧血類型，育齡女性常因經血過多所致（男性或停經女性則需積極排除腸胃道出血或腫瘤）。',
+                treatment: '給予口服鐵劑（如硫酸亞鐵，可搭配維生素 C 促進吸收）持續補充數月以補足鐵庫存，並同時轉介婦科處理經血過多之根本原因。'
+            },
+            {
+                id: 'ppu',
+                name: '消化性潰瘍穿孔',
+                en: 'Perforated Peptic Ulcer',
+                specialty: '一般外科',
+                ageRange: [40, 75],
+                genderBias: 'M',
+                cc: '「醫生！我剛才肚子像被刀狠狠刺進去一樣突然劇痛，現在整個肚子硬梆梆的，連稍微動一下都痛到快昏倒！」',
+                vitals: { temp: [37.8, 38.6], hr: [114, 132], sbp: [86, 102], dbp: [54, 66], spo2: [96, 99], rr: [22, 28] },
+                history: {
+                    pain: '突發性、撕裂般的劇烈上腹痛，短短一小時內迅速擴散至整個腹部，連呼吸震動都會痛。',
+                    onset: '兩小時前突然劇痛發作，痛感從一開始就達到最高點 (10/10)，完全沒有緩衝期。',
+                    pmh: '【關鍵】有膝蓋退化性關節炎，過去半年幾乎每天自行購買消炎止痛藥 (NSAIDs) 服用，平常也常胃痛。',
+                    travel: '無旅遊史。',
+                    associated: '伴隨冒冷汗、心跳加速、噁心感，平躺不動時稍微好一點。'
+                },
+                physical: {
+                    cardiopulm: '心搏過速，呼吸淺快，雙肺清晰。',
+                    abdomen: '【危險體徵】整個腹部僵硬如木板 (Board-like rigidity)，全腹明顯壓痛與反彈痛 (Rebound tenderness)，腸音完全消失！',
+                    neuro: '意識清楚但面色痛苦蒼白，不敢移動身體。',
+                    skin: '皮膚蒼白濕冷，無皮疹。'
+                },
+                labs: {
+                    cbc: { abnormal: true, text: 'WBC 17,500 /μL (↑↑)，CRP 13.8 mg/dL (↑↑)，Hb 12.2 g/dL。' },
+                    biochem: { abnormal: true, text: '乳酸 3.6 mmol/L (↑)，Amylase 略高 (180 U/L)，肝腎功能大致正常。' },
+                    urine: { abnormal: false, text: '尿液常規檢查正常。' },
+                    ecg: { abnormal: false, text: '竇性心搏過速，無 ST 節段上升。' },
+                    cxr: { abnormal: true, text: '【關鍵異常】站立胸部 X 光顯示右側橫膈膜下方出現明顯新月形游離氣體 (Subdiaphragmatic free air)！' },
+                    imaging: { abnormal: true, text: '【腹部電腦斷層】腹腔內見大量游離氣體 (Pneumoperitoneum) 與游離積液，十二指腸球部前壁見穿孔缺損。' }
+                },
+                differentials: ['pancreatitis', 'appendicitis', 'cholecystitis', 'ami'],
+                keyClues: ['長期服用 NSAIDs 止痛藥史，突發刀割般劇烈腹痛', '理學檢查呈現典型腹膜炎：木板狀腹肌僵硬與腸音消失', '站立胸部 X 光見橫膈膜下游離氣體 (Free air)'],
+                explanation: '消化性潰瘍穿孔使胃酸與消化液直接流入腹腔，引發急性化學性與細菌性腹膜炎，是極高風險的外科急症。',
+                treatment: '立即禁食、放置鼻胃管減壓、積極靜脈輸液、給予靜脈質子幫浦抑制劑 (PPI) 與廣效抗生素，並緊急會診外科進行穿孔修補手術。'
+            },
+            {
+                id: 'asthma',
+                name: '氣喘急性發作',
+                en: 'Acute Asthma Exacerbation',
+                specialty: '胸腔內科',
+                ageRange: [12, 45],
+                genderBias: 'any',
+                cc: '「醫生…我胸口好緊、一直咳嗽，吸氣跟吐氣都有咻咻的聲音，講話都快沒辦法講完一整句了！」',
+                vitals: { temp: [36.5, 37.2], hr: [108, 126], sbp: [114, 132], dbp: [70, 82], spo2: [89, 93], rr: [26, 32] },
+                history: {
+                    pain: '主要為胸部緊縮感 (Chest tightness)，無尖銳刺痛。',
+                    onset: '今天下午大掃除吸入大量灰塵加上天氣變冷，開始乾咳與胸悶，吸了家裡的備用吸入劑兩次還是沒緩解。',
+                    pmh: '小時候有異位性皮膚炎、過敏性鼻炎與氣喘病史，平常沒有規律使用保養型吸入劑。',
+                    travel: '無旅遊史。',
+                    associated: '伴隨明顯呼吸困難、乾咳、無法平躺（需坐直端坐呼吸），無發燒或黃痰。'
+                },
+                physical: {
+                    cardiopulm: '【異常】使用輔助呼吸肌 (頸部肌肉明顯收縮)，雙側肺野聽診皆可聞及響亮的吐氣期哮鳴音 (Diffuse expiratory wheezing) 與吐氣期延長。',
+                    abdomen: '腹部柔軟無壓痛。',
+                    neuro: '意識清楚但講話斷斷續續，顯得焦慮。',
+                    skin: '無發紺或皮疹，無下肢水腫。'
+                },
+                labs: {
+                    cbc: { abnormal: true, text: 'WBC 9,200 /μL，嗜酸性球 (Eosinophils) 7% (略高)，CRP 正常。' },
+                    biochem: { abnormal: false, text: '肝腎功能、電解質與心肌酵素皆正常。' },
+                    urine: { abnormal: false, text: '正常。' },
+                    ecg: { abnormal: false, text: '竇性心搏過速，無缺血變化。' },
+                    cxr: { abnormal: true, text: '雙側肺野過度充氣 (Hyperinflation)，橫膈膜略呈扁平，無肺炎浸潤或氣胸。' },
+                    imaging: { abnormal: false, text: '尖峰呼氣流速 (PEFR) 降至個人最佳值的 45%。' }
+                },
+                differentials: ['pneumothorax', 'pe', 'cap', 'ami'],
+                keyClues: ['過敏與氣喘病史，接觸塵蟎/冷空氣後急性誘發', '雙側瀰漫性吐氣期哮鳴音 (Wheezing) 與吐氣期延長', '低血氧、使用輔助呼吸肌，X 光呈肺部過度充氣而無浸潤'],
+                explanation: '氣喘急性發作是因過敏原或刺激物引發支氣管平滑肌痙攣、黏膜水腫與黏液分泌增加，導致可逆性氣道阻塞。',
+                treatment: '給予氧氣維持血氧 >94%、重複吸入短效乙型支氣管擴張劑 (SABA, 如 Salbutamol) 合併抗膽鹼藥物，並儘早給予全身性類固醇抑制氣道發炎。'
+            },
+            {
+                id: 'gout',
+                name: '痛風性關節炎',
+                en: 'Gouty Arthritis',
+                specialty: '風濕免疫科',
+                ageRange: [35, 68],
+                genderBias: 'M',
+                cc: '「醫生！我右腳大拇趾半夜突然痛到爆，又紅又腫又燙，連棉被輕輕蓋上去都痛到受不了！」',
+                vitals: { temp: [37.3, 38.0], hr: [86, 100], sbp: [128, 146], dbp: [80, 92], spo2: [98, 100], rr: [16, 18] },
+                history: {
+                    pain: '右腳第一蹠趾關節 (大拇趾根部) 突發性劇烈搏動痛，輕微觸碰即痛徹心扉。',
+                    onset: '昨晚去吃海鮮火鍋配了好幾杯生啤酒，今天凌晨三點直接被腳痛痛醒，幾小時內就腫得像饅頭。',
+                    pmh: '有高血壓與代謝症候群，健檢曾說尿酸偏高但沒吃藥控制。',
+                    travel: '無旅遊或外傷扭傷史。',
+                    associated: '伴隨輕微低燒與患部劇烈灼熱感，無其他關節腫痛或全身出疹。'
+                },
+                physical: {
+                    cardiopulm: '心肺聽診正常。',
+                    abdomen: '腹部柔軟無壓痛。',
+                    neuro: '意識清楚，無神經學缺損。',
+                    skin: '【異常】右側第一蹠趾關節 (1st MTP joint) 呈現極度紅、腫、熱、痛 (Podagra)，皮膚緊繃發亮，關節活動嚴重受限。'
+                },
+                labs: {
+                    cbc: { abnormal: true, text: 'WBC 12,100 /μL (輕微上升)，CRP 6.4 mg/dL (↑)。' },
+                    biochem: { abnormal: true, text: '【異常】血清尿酸 Uric acid 9.8 mg/dL (↑↑)，腎功能正常。' },
+                    urine: { abnormal: false, text: '尿液呈酸性，無感染徵象。' },
+                    ecg: { abnormal: false, text: '正常竇性心律。' },
+                    cxr: { abnormal: false, text: '心肺野正常。' },
+                    imaging: { abnormal: true, text: '【關節超音波 / 關節液抽吸】關節軟骨可見雙軌徵象 (Double contour sign)；關節液偏光顯微鏡見針狀負雙折射尿酸鈉結晶 (MSU crystals)。' }
+                },
+                differentials: ['dengue', 'zoster', 'pyelonephritis', 'ida'],
+                keyClues: ['高普林飲食（海鮮、啤酒）後凌晨突發單一關節劇痛', '典型侵犯第一蹠趾關節 (大腳趾根部)，極度紅腫熱痛', '高尿酸血症與關節液見針狀負雙折射結晶'],
+                explanation: '痛風是因尿酸鈉結晶沉積在關節腔內引發的急性劇烈發炎反應，最常好發於大腳趾根部關節。',
+                treatment: '急性期以消炎止痛為主：給予 NSAIDs、秋水仙素 (Colchicine) 或短期類固醇；【急性發作期切勿立即開始或調整降尿酸藥物】，待緩解後再長期控制尿酸與飲食。'
+            },
+            {
+                id: 'stroke',
+                name: '缺血性腦中風',
+                en: 'Acute Ischemic Stroke',
+                specialty: '神經內科',
+                ageRange: [55, 82],
+                genderBias: 'any',
+                cc: '「（家屬代述）醫生！爸爸剛才吃早餐時，右手筷子突然掉在地上，右邊臉歪掉，現在講話也大舌頭聽不清楚！」',
+                vitals: { temp: [36.5, 37.1], hr: [88, 112], sbp: [168, 194], dbp: [92, 108], spo2: [96, 99], rr: [16, 20] },
+                history: {
+                    pain: '沒有明顯頭痛或胸痛，主要是突發性右側肢體無力與言語困難。',
+                    onset: '【關鍵】家屬確認 1.5 小時前（早上 7:30）還完全正常，8:00 吃早餐時突然發作，立即叫救護車送醫。',
+                    pmh: '有高血壓、糖尿病及陣發性心房顫動 (AFib) 病史，但最近沒規律服用抗凝血劑。',
+                    travel: '無近期外傷或手術史。',
+                    associated: '伴隨口角歪斜、流口水、右側手腳舉不起來與構音困難，意識尚稱清醒。'
+                },
+                physical: {
+                    cardiopulm: '【異常】心音聽診節律極不規則 (Irregularly irregular)，無明顯雜音；雙肺清晰。',
+                    abdomen: '腹部柔軟無壓痛。',
+                    neuro: '【危險體徵】右側中樞型顏面神經麻痺（右嘴角下垂）、右側上下肢肌力降至 1/5 分 (偏癱)、明顯構音困難 (Dysarthria)，右側 Babinski 徵象陽性。',
+                    skin: '無皮疹或外傷痕跡。'
+                },
+                labs: {
+                    cbc: { abnormal: false, text: 'WBC 8,400 /μL，Hb 13.4 g/dL，血小板 210,000 /μL，凝血功能 (PT/aPTT) 正常。' },
+                    biochem: { abnormal: false, text: '隨機血糖 138 mg/dL (排除低血糖)，肝腎功能與電解質正常。' },
+                    urine: { abnormal: false, text: '正常。' },
+                    ecg: { abnormal: true, text: '【異常】心房顫動 (Atrial fibrillation)，無急性心肌梗塞變化。' },
+                    cxr: { abnormal: false, text: '心臟略大，肺部清晰。' },
+                    imaging: { abnormal: true, text: '【緊急腦部無顯影電腦斷層】無顱內出血 (No intracranial hemorrhage)，左側中大腦動脈 (MCA) 呈現早期高密度動脈徵象 (Hyperdense MCA sign)。' }
+                },
+                differentials: ['meningitis', 'ami', 'dka', 'thyroid_storm'],
+                keyClues: ['符合 FAST 警訊：突發臉歪、單側肢體偏癱、口齒不清', '心房顫動與高血壓病史，發病時間明確 (<4.5 小時)', '緊急腦部 CT 排除腦出血並見左側 MCA 阻塞徵象'],
+                explanation: '缺血性腦中風佔所有中風約 80%，常因心房顫動產生血栓或動脈硬化阻塞腦血管所致。黃金搶救時間極為關鍵。',
+                treatment: '立即確認發病時間、血糖與腦部 CT 排除出血；於發病 4.5 小時內且無禁忌症者，儘速給予靜脈血栓溶解劑 (IV tPA) 治療，大血管阻塞者並評估動脈取栓術 (EVT)。'
+            }
+        ];
+
+        /* ==========================================================================
+           2. 遊戲狀態與常數設定
+           ========================================================================== */
+        const SURNAMES = ['陳', '林', '黃', '張', '李', '王', '吳', '劉', '蔡', '楊', '許', '鄭', '謝', '郭', '洪', '曾', '邱', '廖'];
+        const MALE_NAMES = ['志明', '冠宇', '家豪', '俊宏', '承翰', '宇軒', '建宏', '柏翰', '宗翰', '明哲', '文傑', '政宏'];
+        const FEMALE_NAMES = ['淑芬', '雅婷', '怡君', '佳穎', '詩涵', '欣怡', '美玲', '雅雯', '佩珊', '心怡', '宜蓁', '思妤'];
+
+        const HISTORY_META = [
+            { key: 'pain', label: '疼痛與不適特徵', icon: 'fa-bolt', cost: 5 },
+            { key: 'onset', label: '發病時間與經過', icon: 'fa-clock', cost: 5 },
+            { key: 'pmh', label: '過去病史與用藥', icon: 'fa-file-medical', cost: 5 },
+            { key: 'travel', label: '旅遊與接觸史', icon: 'fa-plane', cost: 5 },
+            { key: 'associated', label: '其他伴隨症狀', icon: 'fa-list-check', cost: 5 }
+        ];
+
+        const PHYSICAL_META = [
+            { key: 'cardiopulm', label: '心肺聽診與叩診', icon: 'fa-lungs', cost: 10 },
+            { key: 'abdomen', label: '腹部視診與觸診', icon: 'fa-hand-dots', cost: 10 },
+            { key: 'neuro', label: '神經學與意識檢查', icon: 'fa-brain', cost: 10 },
+            { key: 'skin', label: '皮膚、咽喉與四肢', icon: 'fa-hand-sparkles', cost: 10 }
+        ];
+
+        const LABS_META = [
+            { key: 'cbc', label: '血液常規 (CBC / CRP)', icon: 'fa-droplet', cost: 15 },
+            { key: 'biochem', label: '生化檢驗 (肝腎/血糖/酵素)', icon: 'fa-vial', cost: 20 },
+            { key: 'urine', label: '尿液常規檢查 (U/A)', icon: 'fa-flask', cost: 15 },
+            { key: 'ecg', label: '12 導程心電圖 (ECG)', icon: 'fa-heart-pulse', cost: 15 },
+            { key: 'cxr', label: '胸部 X 光 (CXR)', icon: 'fa-x-ray', cost: 20 },
+            { key: 'imaging', label: '進階影像 (超音波/CT/穿刺)', icon: 'fa-microscope', cost: 25 }
+        ];
+
+        const RANKS = [
+            { title: '實習醫師', minScore: 0 },
+            { title: '住院醫師', minScore: 300 },
+            { title: '總醫師', minScore: 700 },
+            { title: '主治醫師', minScore: 1200 },
+            { title: '醫療主任', minScore: 2000 }
+        ];
+
+        let state = {
+            score: 0,
+            streak: 0,
+            totalCases: 0,
+            correctCases: 0,
+            difficulty: 'normal', // 'normal' | 'expert'
+            maxAp: 100,
+            ap: 100,
+            currentCase: null,
+            patient: null,
+            vitals: null,
+            unlockedHistory: new Set(),
+            unlockedPhysical: new Set(),
+            unlockedLabs: new Set(),
+            clues: [],
+            selectedDiagId: null,
+            recentDiseaseIds: []
+        };
+
+        /* ==========================================================================
+           3. 工具函式：隨機數、異常判斷、Toast
+           ========================================================================== */
+        function randInt(min, max) {
+            return Math.floor(Math.random() * (max - min + 1)) + min;
+        }
+        function randFloat(min, max, decimals = 1) {
+            return parseFloat((Math.random() * (max - min) + min).toFixed(decimals));
+        }
+
+        function showToast(msg, type = 'info') {
+            const container = document.getElementById('toast-container');
+            const el = document.createElement('div');
+            const colors = {
+                info: 'bg-slate-800 text-white border-slate-700',
+                warn: 'bg-amber-600 text-white border-amber-500',
+                error: 'bg-rose-600 text-white border-rose-500',
+                success: 'bg-teal-600 text-white border-teal-500'
+            };
+            el.className = `px-4 py-2.5 rounded-xl shadow-lg border text-sm font-medium flex items-center gap-2 fade-in ${colors[type]}`;
+            el.innerHTML = `<i class="fa-solid ${type === 'error' ? 'fa-circle-xmark' : type === 'warn' ? 'fa-triangle-exclamation' : 'fa-circle-info'}"></i><span>${msg}</span>`;
+            container.appendChild(el);
+            setTimeout(() => {
+                el.style.opacity = '0';
+                el.style.transition = 'opacity 0.3s';
+                setTimeout(() => el.remove(), 300);
+            }, 2400);
+        }
+
+        /* ==========================================================================
+           4. 動態病患與病例生成
+           ========================================================================== */
+        function generateNewPatient() {
+            // 避免連續抽到最近 4 題相同的疾病
+            let pool = DISEASE_DB.filter(d => !state.recentDiseaseIds.includes(d.id));
+            if (pool.length === 0) pool = DISEASE_DB;
+            const disease = pool[Math.floor(Math.random() * pool.length)];
+
+            state.recentDiseaseIds.push(disease.id);
+            if (state.recentDiseaseIds.length > 5) state.recentDiseaseIds.shift();
+
+            // 決定性別與姓名
+            let gender = disease.genderBias === 'any' ? (Math.random() < 0.5 ? 'M' : 'F') : disease.genderBias;
+            const surname = SURNAMES[Math.floor(Math.random() * SURNAMES.length)];
+            const givenName = gender === 'M'
+                ? MALE_NAMES[Math.floor(Math.random() * MALE_NAMES.length)]
+                : FEMALE_NAMES[Math.floor(Math.random() * FEMALE_NAMES.length)];
+            const age = randInt(disease.ageRange[0], disease.ageRange[1]);
+            const mrn = 'TW-' + randInt(100000, 999999);
+
+            // 在合理區間內微調生命徵象
+            const vitals = {
+                temp: randFloat(disease.vitals.temp[0], disease.vitals.temp[1], 1),
+                hr: randInt(disease.vitals.hr[0], disease.vitals.hr[1]),
+                sbp: randInt(disease.vitals.sbp[0], disease.vitals.sbp[1]),
+                dbp: randInt(disease.vitals.dbp[0], disease.vitals.dbp[1]),
+                spo2: randInt(disease.vitals.spo2[0], disease.vitals.spo2[1]),
+                rr: randInt(disease.vitals.rr[0], disease.vitals.rr[1])
+            };
+
+            state.currentCase = disease;
+            state.patient = { name: surname + givenName, gender, age, mrn };
+            state.vitals = vitals;
+            state.ap = state.maxAp;
+            state.unlockedHistory.clear();
+            state.unlockedPhysical.clear();
+            state.unlockedLabs.clear();
+            state.clues = [];
+            state.selectedDiagId = null;
+
+            renderPatientUI();
+            renderVitalsUI();
+            renderAP();
+            renderHistoryPanel();
+            renderPhysicalPanel();
+            renderLabsPanel();
+            renderNotesPanel();
+            switchTab('history');
+        }
+
+        /* ==========================================================================
+           5. 介面渲染邏輯
+           ========================================================================== */
+        function renderStatsHeader() {
+            document.getElementById('stat-score').textContent = state.score;
+            document.getElementById('stat-streak').textContent = state.streak;
+            const acc = state.totalCases === 0 ? '--%' : Math.round((state.correctCases / state.totalCases) * 100) + '%';
+            document.getElementById('stat-accuracy').textContent = acc;
+
+            // 更新醫師職稱
+            let currentRank = RANKS[0].title;
+            for (const r of RANKS) {
+                if (state.score >= r.minScore) currentRank = r.title;
+            }
+            document.getElementById('doctor-rank-badge').innerHTML = `<i class="fa-solid fa-user-doctor mr-1"></i>${currentRank}`;
+        }
+
+        function renderPatientUI() {
+            const p = state.patient;
+            document.getElementById('patient-name').textContent = p.name;
+            document.getElementById('patient-meta').textContent = `${p.age} 歲 / ${p.gender === 'M' ? '男性' : '女性'}`;
+            document.getElementById('patient-mrn').textContent = p.mrn;
+            document.getElementById('patient-cc').textContent = state.currentCase.cc;
+
+            const avatar = document.getElementById('patient-avatar');
+            avatar.innerHTML = p.gender === 'M'
+                ? '<i class="fa-solid fa-person text-sky-600"></i>'
+                : '<i class="fa-solid fa-person-dress text-rose-500"></i>';
+        }
+
+        function setVitalStyle(id, isAbnormal, flagText, normalColorClass) {
+            const card = document.getElementById(`vital-card-${id}`);
+            const valEl = document.getElementById(`vital-${id}`);
+            const flagEl = document.getElementById(`vital-flag-${id}`);
+
+            if (isAbnormal) {
+                card.classList.add('border-rose-500/80', 'bg-rose-950/30', 'vital-alert');
+                card.classList.remove('border-slate-800');
+                valEl.className = valEl.className.replace(/text-\w+-\d+/g, '') + ' text-rose-400';
+                flagEl.textContent = flagText;
+                flagEl.className = 'text-xs font-mono font-bold text-rose-400';
+            } else {
+                card.classList.remove('border-rose-500/80', 'bg-rose-950/30', 'vital-alert');
+                card.classList.add('border-slate-800');
+                valEl.className = valEl.className.replace(/text-\w+-\d+/g, '') + ' ' + normalColorClass;
+                flagEl.textContent = 'NORMAL';
+                flagEl.className = 'text-[10px] font-mono text-slate-500';
+            }
+        }
+
+        function renderVitalsUI() {
+            const v = state.vitals;
+            document.getElementById('vital-hr').textContent = v.hr;
+            document.getElementById('vital-bp').textContent = `${v.sbp}/${v.dbp}`;
+            document.getElementById('vital-temp').textContent = v.temp.toFixed(1);
+            document.getElementById('vital-spo2').textContent = v.spo2;
+            document.getElementById('vital-rr').textContent = v.rr;
+
+            setVitalStyle('hr', v.hr > 100 || v.hr < 60, v.hr > 100 ? '↑ HIGH' : '↓ LOW', 'text-emerald-400');
+            setVitalStyle('bp', v.sbp < 95 || v.sbp >= 145, v.sbp < 95 ? '↓ LOW' : '↑ HIGH', 'text-sky-400');
+            setVitalStyle('temp', v.temp >= 37.8 || v.temp < 35.5, v.temp >= 37.8 ? '↑ FEVER' : '↓ LOW', 'text-amber-300');
+            setVitalStyle('spo2', v.spo2 < 95, '↓ HYPOXIA', 'text-cyan-400');
+            setVitalStyle('rr', v.rr > 20 || v.rr < 12, v.rr > 20 ? '↑ TACHY' : '↓ LOW', 'text-purple-300');
+        }
+
+        function renderAP() {
+            const pct = Math.max(0, (state.ap / state.maxAp) * 100);
+            document.getElementById('ap-text').textContent = `${state.ap} / ${state.maxAp}`;
+            const bar = document.getElementById('ap-bar');
+            bar.style.width = `${pct}%`;
+            if (pct <= 25) {
+                bar.className = 'h-full bg-rose-500 rounded-full transition-all duration-300';
+            } else if (pct <= 50) {
+                bar.className = 'h-full bg-amber-500 rounded-full transition-all duration-300';
+            } else {
+                bar.className = 'h-full bg-teal-500 rounded-full transition-all duration-300';
+            }
+        }
+
+        function spendAP(cost) {
+            if (state.ap < cost) {
+                showToast(`檢查點數不足！需要 ${cost} AP，目前剩餘 ${state.ap} AP。`, 'warn');
+                return false;
+            }
+            state.ap -= cost;
+            renderAP();
+            return true;
+        }
+
+        function addClue(category, title, content, isAbnormal = false) {
+            state.clues.push({ category, title, content, isAbnormal });
+            document.getElementById('clue-count-badge').textContent = state.clues.length;
+            renderNotesPanel();
+        }
+
+        /* --- 1. 問診面板 --- */
+        function renderHistoryPanel() {
+            const btnBox = document.getElementById('history-buttons');
+            btnBox.innerHTML = '';
+            HISTORY_META.forEach(item => {
+                const asked = state.unlockedHistory.has(item.key);
+                const btn = document.createElement('button');
+                btn.disabled = asked;
+                btn.onclick = () => askHistory(item);
+                btn.className = asked
+                    ? 'px-3 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-400 border border-slate-200 cursor-default flex items-center gap-1.5'
+                    : 'px-3 py-2 rounded-xl text-xs font-bold bg-white hover:bg-teal-50 text-slate-700 hover:text-teal-700 border border-slate-300 hover:border-teal-400 shadow-sm transition-all flex items-center gap-1.5 active:scale-95';
+                btn.innerHTML = `<i class="fa-solid ${item.icon}"></i><span>${item.label}</span><span class="text-[10px] px-1.5 py-0.5 rounded bg-slate-100 text-slate-500">${asked ? '已問' : item.cost + ' AP'}</span>`;
+                btnBox.appendChild(btn);
+            });
+
+            const chatLog = document.getElementById('chat-log');
+            if (state.unlockedHistory.size === 0) {
+                chatLog.innerHTML = `
+                    <div class="flex items-start gap-2.5 fade-in">
+                        <div class="w-8 h-8 rounded-full bg-teal-100 text-teal-700 flex items-center justify-center shrink-0 text-xs font-bold">病患</div>
+                        <div class="bg-white border border-slate-200 rounded-2xl rounded-tl-none px-3.5 py-2.5 text-sm text-slate-700 shadow-sm max-w-[85%]">
+                            ${state.currentCase.cc}
+                        </div>
+                    </div>
+                    <div class="text-center text-xs text-slate-400 my-2">請點擊上方問診項目以收集更多病史資訊</div>
+                `;
+            }
+        }
+
+        function askHistory(item) {
+            if (state.unlockedHistory.has(item.key)) return;
+            if (!spendAP(item.cost)) return;
+
+            state.unlockedHistory.add(item.key);
+            const answer = state.currentCase.history[item.key];
+            const chatLog = document.getElementById('chat-log');
+
+            // 移除提示文字
+            if (state.unlockedHistory.size === 1) {
+                const hint = chatLog.querySelector('.text-center');
+                if (hint) hint.remove();
+            }
+
+            // 醫師提問泡泡
+            chatLog.innerHTML += `
+                <div class="flex items-start justify-end gap-2.5 fade-in">
+                    <div class="bg-teal-600 text-white rounded-2xl rounded-tr-none px-3.5 py-2 text-sm shadow-sm max-w-[85%]">
+                        請問您的「${item.label}」情況如何？
+                    </div>
+                    <div class="w-8 h-8 rounded-full bg-slate-800 text-white flex items-center justify-center shrink-0 text-xs font-bold">醫師</div>
+                </div>
+                <div class="flex items-start gap-2.5 fade-in">
+                    <div class="w-8 h-8 rounded-full bg-teal-100 text-teal-700 flex items-center justify-center shrink-0 text-xs font-bold">病患</div>
+                    <div class="bg-white border border-slate-200 rounded-2xl rounded-tl-none px-3.5 py-2.5 text-sm text-slate-700 shadow-sm max-w-[85%] leading-relaxed">
+                        ${answer}
+                    </div>
+                </div>
+            `;
+            chatLog.scrollTop = chatLog.scrollHeight;
+
+            addClue('病史詢問', item.label, answer, answer.includes('【關鍵】'));
+            renderHistoryPanel();
+        }
+
+        /* --- 2. 理學檢查面板 --- */
+        function renderPhysicalPanel() {
+            const grid = document.getElementById('physical-grid');
+            grid.innerHTML = '';
+            PHYSICAL_META.forEach(item => {
+                const done = state.unlockedPhysical.has(item.key);
+                const resultText = state.currentCase.physical[item.key];
+                const isAbnormal = resultText.includes('【異常】') || resultText.includes('【危險體徵】');
+
+                const card = document.createElement('div');
+                card.className = done
+                    ? `p-4 rounded-xl border ${isAbnormal ? 'bg-rose-50/50 border-rose-200' : 'bg-slate-50 border-slate-200'} flex flex-col gap-2 fade-in`
+                    : 'p-4 rounded-xl border border-slate-200 bg-white hover:border-teal-400 hover:shadow-md transition-all cursor-pointer flex flex-col justify-between gap-3';
+
+                if (!done) {
+                    card.onclick = () => performPhysical(item);
+                    card.innerHTML = `
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-2.5">
+                                <div class="w-9 h-9 rounded-lg bg-teal-50 text-teal-600 flex items-center justify-center"><i class="fa-solid ${item.icon}"></i></div>
+                                <span class="font-bold text-sm text-slate-800">${item.label}</span>
+                            </div>
+                            <span class="text-xs font-mono font-bold px-2 py-0.5 rounded-md bg-amber-50 text-amber-700 border border-amber-200">-${item.cost} AP</span>
+                        </div>
+                        <div class="text-xs text-slate-400 flex items-center justify-between">
+                            <span>點擊執行床邊理學檢查</span>
+                            <i class="fa-solid fa-chevron-right text-teal-500"></i>
+                        </div>
+                    `;
+                } else {
+                    card.innerHTML = `
+                        <div class="flex items-center justify-between">
+                            <span class="font-bold text-sm text-slate-800 flex items-center gap-2">
+                                <i class="fa-solid ${item.icon} ${isAbnormal ? 'text-rose-500' : 'text-teal-600'}"></i>${item.label}
+                            </span>
+                            <span class="text-[11px] font-bold px-2 py-0.5 rounded-full ${isAbnormal ? 'bg-rose-100 text-rose-700' : 'bg-emerald-100 text-emerald-700'}">
+                                ${isAbnormal ? '異常發現' : '正常'}
+                            </span>
+                        </div>
+                        <p class="text-sm text-slate-700 leading-relaxed">${resultText}</p>
+                    `;
+                }
+                grid.appendChild(card);
+            });
+        }
+
+        function performPhysical(item) {
+            if (state.unlockedPhysical.has(item.key)) return;
+            if (!spendAP(item.cost)) return;
+
+            state.unlockedPhysical.add(item.key);
+            const resultText = state.currentCase.physical[item.key];
+            const isAbnormal = resultText.includes('【異常】') || resultText.includes('【危險體徵】');
+            addClue('理學檢查', item.label, resultText, isAbnormal);
+            renderPhysicalPanel();
+        }
+
+        /* --- 3. 檢驗與影像面板 --- */
+        function renderLabsPanel() {
+            const grid = document.getElementById('labs-grid');
+            grid.innerHTML = '';
+            LABS_META.forEach(item => {
+                const done = state.unlockedLabs.has(item.key);
+                const labData = state.currentCase.labs[item.key];
+
+                const card = document.createElement('div');
+                card.className = done
+                    ? `p-4 rounded-xl border ${labData.abnormal ? 'bg-amber-50/50 border-amber-300' : 'bg-slate-50 border-slate-200'} flex flex-col gap-2 fade-in`
+                    : 'p-4 rounded-xl border border-slate-200 bg-white hover:border-teal-400 hover:shadow-md transition-all cursor-pointer flex flex-col justify-between gap-3';
+
+                if (!done) {
+                    card.onclick = () => orderLab(item);
+                    card.innerHTML = `
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-2.5">
+                                <div class="w-9 h-9 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center"><i class="fa-solid ${item.icon}"></i></div>
+                                <span class="font-bold text-sm text-slate-800">${item.label}</span>
+                            </div>
+                            <span class="text-xs font-mono font-bold px-2 py-0.5 rounded-md bg-amber-50 text-amber-700 border border-amber-200">-${item.cost} AP</span>
+                        </div>
+                        <div class="text-xs text-slate-400 flex items-center justify-between">
+                            <span>點擊開立醫囑取得報告</span>
+                            <i class="fa-solid fa-plus text-indigo-500"></i>
+                        </div>
+                    `;
+                } else {
+                    card.innerHTML = `
+                        <div class="flex items-center justify-between">
+                            <span class="font-bold text-sm text-slate-800 flex items-center gap-2">
+                                <i class="fa-solid ${item.icon} ${labData.abnormal ? 'text-rose-500' : 'text-teal-600'}"></i>${item.label}
+                            </span>
+                            <span class="text-[11px] font-bold px-2 py-0.5 rounded-full ${labData.abnormal ? 'bg-rose-100 text-rose-700' : 'bg-emerald-100 text-emerald-700'}">
+                                ${labData.abnormal ? '異常報告' : '正常'}
+                            </span>
+                        </div>
+                        <p class="text-sm text-slate-700 leading-relaxed">${labData.text}</p>
+                    `;
+                }
+                grid.appendChild(card);
+            });
+        }
+
+        function orderLab(item) {
+            if (state.unlockedLabs.has(item.key)) return;
+            if (!spendAP(item.cost)) return;
+
+            state.unlockedLabs.add(item.key);
+            const labData = state.currentCase.labs[item.key];
+            addClue('檢驗影像', item.label, labData.text, labData.abnormal);
+            renderLabsPanel();
+        }
+
+        /* --- 4. 病歷摘要面板 --- */
+        function renderNotesPanel() {
+            const list = document.getElementById('notes-list');
+            document.getElementById('clue-count-badge').textContent = state.clues.length;
+
+            if (state.clues.length === 0) {
+                list.innerHTML = `
+                    <div class="text-center py-12 text-slate-400 text-sm">
+                        <i class="fa-solid fa-clipboard text-3xl mb-2 block text-slate-300"></i>
+                        尚未收集任何臨床線索，請先進行問診或檢查。
+                    </div>
+                `;
+                return;
+            }
+
+            list.innerHTML = state.clues.map(c => `
+                <div class="p-3 rounded-xl border ${c.isAbnormal ? 'bg-rose-50/40 border-rose-200' : 'bg-slate-50 border-slate-200'} text-sm">
+                    <div class="flex items-center justify-between mb-1">
+                        <span class="text-xs font-bold ${c.isAbnormal ? 'text-rose-600' : 'text-teal-700'}">[${c.category}] ${c.title}</span>
+                        ${c.isAbnormal ? '<span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-rose-100 text-rose-700">重點異常</span>' : ''}
+                    </div>
+                    <p class="text-slate-700 leading-relaxed">${c.content}</p>
+                </div>
+            `).join('');
+        }
+
+        /* --- 分頁切換 --- */
+        function switchTab(tabName) {
+            const tabs = ['history', 'physical', 'labs', 'notes'];
+            tabs.forEach(t => {
+                const btn = document.getElementById(`tab-btn-${t}`);
+                const panel = document.getElementById(`tab-panel-${t}`);
+                if (t === tabName) {
+                    btn.classList.add('tab-active');
+                    panel.classList.remove('hidden');
+                    panel.classList.add('flex');
+                } else {
+                    btn.classList.remove('tab-active');
+                    panel.classList.add('hidden');
+                    panel.classList.remove('flex');
+                }
+            });
+        }
+
+        /* ==========================================================================
+           6. 難度切換、診斷提交與病例解析
+           ========================================================================== */
+        function setDifficulty(mode) {
+            state.difficulty = mode;
+            const btnNorm = document.getElementById('btn-mode-normal');
+            const btnExp = document.getElementById('btn-mode-expert');
+            if (mode === 'normal') {
+                btnNorm.className = 'px-2.5 py-1 rounded-md text-xs font-medium transition-colors bg-teal-600 text-white';
+                btnExp.className = 'px-2.5 py-1 rounded-md text-xs font-medium transition-colors text-slate-400 hover:text-white';
+                showToast('已切換至「一般模式」（5 個鑑別診斷選項）', 'info');
+            } else {
+                btnExp.className = 'px-2.5 py-1 rounded-md text-xs font-medium transition-colors bg-amber-600 text-white';
+                btnNorm.className = 'px-2.5 py-1 rounded-md text-xs font-medium transition-colors text-slate-400 hover:text-white';
+                showToast('已切換至「專家模式」（完整疾病資料庫搜尋，積分加成！）', 'info');
+            }
+        }
+
+        function openDiagnosisModal() {
+            state.selectedDiagId = null;
+            document.getElementById('btn-confirm-diag').disabled = true;
+            const modal = document.getElementById('diagnosis-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+
+            const searchBox = document.getElementById('expert-search-box');
+            const desc = document.getElementById('diag-modal-desc');
+
+            if (state.difficulty === 'normal') {
+                searchBox.classList.add('hidden');
+                desc.textContent = '請從以下 5 個具混淆性的鑑別診斷中，選出最符合本案的最終診斷：';
+                const optionIds = [state.currentCase.id, ...state.currentCase.differentials];
+                // 洗牌
+                for (let i = optionIds.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    [optionIds[i], optionIds[j]] = [optionIds[j], optionIds[i]];
+                }
+                const list = optionIds.map(id => DISEASE_DB.find(d => d.id === id));
+                renderDiagnosisOptions(list);
+            } else {
+                searchBox.classList.remove('hidden');
+                document.getElementById('expert-search-input').value = '';
+                desc.textContent = '專家模式：請從完整疾病資料庫 (18 種疾病) 中搜尋並選擇最終診斷（答對享 1.5 倍積分）：';
+                renderDiagnosisOptions(DISEASE_DB);
+            }
+        }
+
+        function closeDiagnosisModal() {
+            const modal = document.getElementById('diagnosis-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function filterExpertDiseases() {
+            const q = document.getElementById('expert-search-input').value.trim().toLowerCase();
+            const filtered = DISEASE_DB.filter(d =>
+                d.name.toLowerCase().includes(q) ||
+                d.en.toLowerCase().includes(q) ||
+                d.specialty.toLowerCase().includes(q)
+            );
+            renderDiagnosisOptions(filtered);
+        }
+
+        function renderDiagnosisOptions(list) {
+            const box = document.getElementById('diagnosis-options');
+            if (list.length === 0) {
+                box.innerHTML = '<div class="text-center py-6 text-slate-400 text-sm">找不到符合的疾病名稱</div>';
+                return;
+            }
+            box.innerHTML = list.map(d => `
+                <button onclick="selectDiagnosis('${d.id}')" id="diag-opt-${d.id}" class="diag-opt-btn w-full text-left p-3.5 rounded-xl border border-slate-200 hover:border-teal-400 hover:bg-teal-50/40 transition-all flex items-center justify-between ${state.selectedDiagId === d.id ? 'border-teal-600 bg-teal-50 ring-2 ring-teal-500/30' : ''}">
+                    <div>
+                        <div class="font-bold text-slate-800 text-sm">${d.name}</div>
+                        <div class="text-xs text-slate-400">${d.en}</div>
+                    </div>
+                    <span class="text-[11px] px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-medium">${d.specialty}</span>
+                </button>
+            `).join('');
+        }
+
+        function selectDiagnosis(id) {
+            state.selectedDiagId = id;
+            document.getElementById('btn-confirm-diag').disabled = false;
+            document.querySelectorAll('.diag-opt-btn').forEach(el => {
+                el.classList.remove('border-teal-600', 'bg-teal-50', 'ring-2', 'ring-teal-500/30');
+            });
+            const active = document.getElementById(`diag-opt-${id}`);
+            if (active) active.classList.add('border-teal-600', 'bg-teal-50', 'ring-2', 'ring-teal-500/30');
+        }
+
+        function submitDiagnosis() {
+            if (!state.selectedDiagId) return;
+            closeDiagnosisModal();
+
+            const isCorrect = state.selectedDiagId === state.currentCase.id;
+            const chosenDisease = DISEASE_DB.find(d => d.id === state.selectedDiagId);
+            state.totalCases++;
+
+            let grade = 'C';
+            let points = 0;
+
+            if (isCorrect) {
+                state.correctCases++;
+                state.streak++;
+                // 依據剩餘 AP 評級
+                if (state.ap >= 45) { grade = 'S'; points = 150; }
+                else if (state.ap >= 25) { grade = 'A'; points = 120; }
+                else { grade = 'B'; points = 90; }
+
+                if (state.difficulty === 'expert') points = Math.round(points * 1.5);
+                state.score += points;
+            } else {
+                state.streak = 0;
+                grade = 'C';
+                points = 0;
+            }
+
+            renderStatsHeader();
+            showResultModal(isCorrect, chosenDisease, grade, points);
+        }
+
+        function showResultModal(isCorrect, chosenDisease, grade, points) {
+            const modal = document.getElementById('result-modal');
+            const header = document.getElementById('result-header');
+            const icon = document.getElementById('result-icon');
+            const title = document.getElementById('result-title');
+            const subtitle = document.getElementById('result-subtitle');
+
+            if (isCorrect) {
+                header.className = 'px-6 py-5 text-white flex items-center justify-between bg-gradient-to-r from-teal-600 to-emerald-600';
+                icon.innerHTML = '<i class="fa-solid fa-check"></i>';
+                title.textContent = '診斷正確！';
+                subtitle.textContent = grade === 'S' ? '大師級的臨床推理與檢查效率！' : '準確掌握關鍵臨床表現！';
+            } else {
+                header.className = 'px-6 py-5 text-white flex items-center justify-between bg-gradient-to-r from-rose-600 to-red-600';
+                icon.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+                title.textContent = '診斷錯誤';
+                subtitle.textContent = '別氣餒，來看看本案的關鍵臨床解析！';
+            }
+
+            document.getElementById('result-grade').textContent = grade;
+            document.getElementById('res-correct-diag').textContent = `${state.currentCase.name} (${state.currentCase.en})`;
+            document.getElementById('res-player-diag').textContent = `${chosenDisease.name} (剩餘 ${state.ap} AP)`;
+            document.getElementById('res-key-clues').innerHTML = state.currentCase.keyClues.map(k => `<li>${k}</li>`).join('');
+            document.getElementById('res-explanation').textContent = state.currentCase.explanation;
+            document.getElementById('res-treatment').textContent = state.currentCase.treatment;
+            document.getElementById('res-score-delta').textContent = isCorrect ? `+${points} 積分` : '+0 積分（連勝歸零）';
+            document.getElementById('res-score-delta').className = isCorrect ? 'text-sm font-bold text-teal-700' : 'text-sm font-bold text-rose-600';
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function nextPatient() {
+            const modal = document.getElementById('result-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            generateNewPatient();
+        }
+
+        /* ==========================================================================
+           7. 動態心電圖 (ECG Canvas) 繪製
+           ========================================================================== */
+        const ecgCanvas = document.getElementById('ecg-canvas');
+        const ecgCtx = ecgCanvas.getContext('2d');
+        let ecgPoints = [];
+        let ecgPhase = 0;
+
+        function resizeEcgCanvas() {
+            const rect = ecgCanvas.parentElement.getBoundingClientRect();
+            ecgCanvas.width = rect.width;
+            ecgCanvas.height = rect.height;
+            ecgPoints = new Array(Math.ceil(ecgCanvas.width / 2)).fill(0);
+        }
+
+        function getEcgValue(phase) {
+            // 模擬 P-QRS-T 波形 (phase 0 ~ 1)
+            if (phase > 0.10 && phase < 0.18) {
+                return -Math.sin(((phase - 0.10) / 0.08) * Math.PI) * 0.15; // P 波
+            } else if (phase >= 0.22 && phase < 0.25) {
+                return ((phase - 0.22) / 0.03) * 0.18; // Q 波
+            } else if (phase >= 0.25 && phase < 0.29) {
+                return 0.18 - ((phase - 0.25) / 0.04) * 1.08; // R 波上升
+            } else if (phase >= 0.29 && phase < 0.33) {
+                return -0.90 + ((phase - 0.29) / 0.04) * 1.15; // S 波下降
+            } else if (phase >= 0.33 && phase < 0.36) {
+                return 0.25 - ((phase - 0.33) / 0.03) * 0.25; // 回基線
+            } else if (phase >= 0.48 && phase < 0.62) {
+                return -Math.sin(((phase - 0.48) / 0.14) * Math.PI) * 0.28; // T 波
+            }
+            return (Math.random() - 0.5) * 0.02;
+        }
+
+        function animateECG() {
+            const w = ecgCanvas.width;
+            const h = ecgCanvas.height;
+            const hr = state.vitals ? state.vitals.hr : 75;
+            const isAbnormalHR = hr > 100 || hr < 60;
+
+            // 根據心率調整波形速度
+            const step = (hr / 60) * 0.016;
+            ecgPhase = (ecgPhase + step) % 1;
+            ecgPoints.push(getEcgValue(ecgPhase));
+            if (ecgPoints.length > Math.ceil(w / 2)) ecgPoints.shift();
+
+            ecgCtx.clearRect(0, 0, w, h);
+
+            // 繪製背景網格
+            ecgCtx.strokeStyle = 'rgba(30, 41, 59, 0.7)';
+            ecgCtx.lineWidth = 1;
+            for (let x = 0; x < w; x += 20) {
+                ecgCtx.beginPath(); ecgCtx.moveTo(x, 0); ecgCtx.lineTo(x, h); ecgCtx.stroke();
+            }
+            for (let y = 0; y < h; y += 20) {
+                ecgCtx.beginPath(); ecgCtx.moveTo(0, y); ecgCtx.lineTo(w, y); ecgCtx.stroke();
+            }
+
+            // 繪製心電圖折線
+            ecgCtx.beginPath();
+            const midY = h * 0.58;
+            const amp = h * 0.42;
+            for (let i = 0; i < ecgPoints.length; i++) {
+                const x = i * 2;
+                const y = midY + ecgPoints[i] * amp;
+                if (i === 0) ecgCtx.moveTo(x, y);
+                else ecgCtx.lineTo(x, y);
+            }
+            ecgCtx.strokeStyle = isAbnormalHR ? '#fb7185' : '#34d399';
+            ecgCtx.lineWidth = 2;
+            ecgCtx.shadowColor = isAbnormalHR ? '#f43f5e' : '#10b981';
+            ecgCtx.shadowBlur = 8;
+            ecgCtx.stroke();
+            ecgCtx.shadowBlur = 0;
+
+            requestAnimationFrame(animateECG);
+        }
+
+        /* ==========================================================================
+           8. 初始化啟動
+           ========================================================================== */
+        window.addEventListener('resize', resizeEcgCanvas);
+        window.onload = function () {
+            resizeEcgCanvas();
+            renderStatsHeader();
+            generateNewPatient();
+            animateECG();
+        };
+    </script>
+</body>
+</html>

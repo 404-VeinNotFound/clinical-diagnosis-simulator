@@ -1,0 +1,233 @@
+{
+  "id": "emergency-pneumothorax-001",
+  "version": 1,
+  "setting": "emergency",
+  "title": "自發性氣胸",
+  "chiefComplaint": "「醫生！我剛才在打電動突然覺得右邊胸口像被針刺一樣劇痛，現在吸氣好困難、一直喘不過氣！」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "胸腔外科"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      34
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「醫生！我剛才在打電動突然覺得右邊胸口像被針刺一樣劇痛，現在吸氣好困難、一直喘不過氣！」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        106,
+        124
+      ],
+      "sbp": [
+        105,
+        122
+      ],
+      "dbp": [
+        66,
+        78
+      ],
+      "spo2": [
+        89,
+        93
+      ],
+      "rr": [
+        24,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "疼痛與不適特徵",
+        "cost": 5,
+        "result": "右側胸部突發性尖銳刺痛，深吸氣或咳嗽時痛感加劇。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "30 分鐘前在靜止狀態下毫無預警突然發作，胸悶與呼吸困難越來越明顯。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "身材高瘦 (182cm, 56kg)，有抽菸習慣 5 年，無氣喘或外傷史。"
+      },
+      {
+        "id": "travel",
+        "label": "旅遊與接觸史",
+        "cost": 5,
+        "result": "無近期搭機或潛水史。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "伴隨乾咳與明顯呼吸急促，無發燒或濃痰。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺聽診與叩診",
+        "cost": 10,
+        "result": "【異常】右側胸部起伏較小，右側呼吸音明顯減弱甚至消失，叩診呈過度反響音 (Hyperresonance)；左側正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部視診與觸診",
+        "cost": 10,
+        "result": "腹部柔軟無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經學與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但略顯焦慮，無神經學缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢",
+        "cost": 10,
+        "result": "無皮疹，氣管略微居中未明顯偏移。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "pe",
+      "name": "肺栓塞",
+      "mustNotMiss": false
+    },
+    {
+      "id": "ami",
+      "name": "急性心肌梗塞",
+      "mustNotMiss": false
+    },
+    {
+      "id": "asthma",
+      "name": "氣喘急性發作",
+      "mustNotMiss": false
+    },
+    {
+      "id": "cap",
+      "name": "社區型肺炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "pneumothorax",
+    "name": "自發性氣胸",
+    "englishName": "Spontaneous Pneumothorax",
+    "keyClues": [
+      "高瘦年輕男性突發性單側肋膜性胸痛與呼吸困難",
+      "單側呼吸音減弱與叩診過度反響音",
+      "胸部 X 光明確顯示右肺塌陷與無肺紋理區"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "cbc",
+      "name": "血液常規 (CBC / CRP)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "result": "WBC 7,800 /μL，Hb 14.5 g/dL，皆正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "biochem",
+      "name": "生化檢驗 (肝腎/血糖/酵素)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 20,
+      "result": "肝腎功能、電解質與心肌酵素 (Troponin-I) 皆正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "urine",
+      "name": "尿液常規檢查 (U/A)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "result": "正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "ecg",
+      "name": "12 導程心電圖 (ECG)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 15,
+      "result": "竇性心搏過速，無 ST 節段異常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "cxr",
+      "name": "胸部 X 光 (CXR)",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 20,
+      "result": "【異常】胸部 X 光顯示右側胸腔可見明顯臟層肋膜線 (Visceral pleural line)，外側無肺紋理，右肺塌陷約 45%。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "imaging",
+      "name": "進階影像 (超音波/CT/穿刺)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "result": "腹部超音波無異常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即給予高濃度氧氣加速肋膜腔氣體吸收；因肺塌陷面積大且有明顯症狀，需進行胸管引流術 (Chest tube insertion) 幫助肺部復張。"
+    ],
+    "avoid": [],
+    "consultation": [
+      "胸腔外科"
+    ],
+    "disposition": "待依新版玩法與臨床 review 補齊",
+    "followUp": [],
+    "redFlags": [
+      "高瘦年輕男性突發性單側肋膜性胸痛與呼吸困難",
+      "單側呼吸音減弱與叩診過度反響音",
+      "胸部 X 光明確顯示右肺塌陷與無肺紋理區"
+    ]
+  },
+  "explanation": "原發性自發性氣胸好發於高瘦、抽菸的年輕男性，常因肺尖部肋膜下氣泡 (Blebs) 自發破裂，使空氣進入肋膜腔壓迫肺臟。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [],
+  "provenance": {
+    "origin": "migrated-prototype",
+    "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
+    "deidentified": true
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
+  }
+}

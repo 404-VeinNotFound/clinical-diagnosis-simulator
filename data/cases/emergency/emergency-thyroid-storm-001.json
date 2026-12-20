@@ -1,0 +1,233 @@
+{
+  "id": "emergency-thyroid-storm-001",
+  "version": 1,
+  "setting": "emergency",
+  "title": "甲狀腺風暴",
+  "chiefComplaint": "「醫生！我心跳快到好像要跳出來了，全身發燙狂流汗，一直拉肚子，整個人焦躁到停不下來！」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "內分泌科"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      58
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「醫生！我心跳快到好像要跳出來了，全身發燙狂流汗，一直拉肚子，整個人焦躁到停不下來！」",
+    "vitals": {
+      "temp": [
+        39.2,
+        40.3
+      ],
+      "hr": [
+        138,
+        162
+      ],
+      "sbp": [
+        148,
+        168
+      ],
+      "dbp": [
+        62,
+        74
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        22,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "疼痛與不適特徵",
+        "cost": 5,
+        "result": "沒有明顯局部劇痛，主要是嚴重心悸、胸口怦怦跳與全身極度燥熱。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "這兩天感冒發燒後，原本的心悸和手抖突然大爆發，今天開始狂冒汗、拉肚子且情緒極度激動。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "【關鍵】有葛瑞夫茲氏病（甲狀腺機能亢進）病史 3 年，但兩個月前覺得症狀好轉就自行停藥。"
+      },
+      {
+        "id": "travel",
+        "label": "旅遊與接觸史",
+        "cost": 5,
+        "result": "無旅遊史。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "伴隨嚴重水瀉、噁心、體重近兩個月掉了 6 公斤、失眠與極度怕熱。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺聽診與叩診",
+        "cost": 10,
+        "result": "【異常】心音極度快速且強勁 (HR >140 bpm)，脈壓差寬，雙肺清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部視診與觸診",
+        "cost": 10,
+        "result": "腸蠕動音過度亢進，腹部柔軟無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經學與意識檢查",
+        "cost": 10,
+        "result": "【異常】極度焦躁不安 (Agitation)，雙手平舉可見明顯細微震顫 (Fine tremor)，深肌腱反射增強。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢",
+        "cost": 10,
+        "result": "【異常】皮膚溫暖濕潤且大量出汗，頸部前側可見瀰漫性甲狀腺腫大 (Goiter) 與輕微眼球突出。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "dka",
+      "name": "糖尿病酮酸中毒",
+      "mustNotMiss": false
+    },
+    {
+      "id": "meningitis",
+      "name": "細菌性腦膜炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "pe",
+      "name": "肺栓塞",
+      "mustNotMiss": false
+    },
+    {
+      "id": "ami",
+      "name": "急性心肌梗塞",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "thyroid_storm",
+    "name": "甲狀腺風暴",
+    "englishName": "Thyroid Storm",
+    "keyClues": [
+      "甲狀腺亢進病史且自行停藥，合併感染誘發",
+      "極度心搏過速 (>140)、高燒、焦躁、手抖與甲狀腺腫大",
+      "TSH 極低與 Free T4 顯著飆升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "cbc",
+      "name": "血液常規 (CBC / CRP)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "result": "WBC 10,200 /μL，Hb 12.6 g/dL，大致正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "biochem",
+      "name": "生化檢驗 (肝腎/血糖/酵素)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "result": "【危險值】TSH < 0.005 mIU/L (↓↓↓)，Free T4 5.8 ng/dL (↑↑↑)，AST/ALT 輕微上升，血糖 142 mg/dL。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "urine",
+      "name": "尿液常規檢查 (U/A)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "result": "尿液常規檢查正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "ecg",
+      "name": "12 導程心電圖 (ECG)",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "result": "【異常】極快速竇性心搏過速合併陣發性心房顫動 (Atrial fibrillation with RVR, HR 152 bpm)。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "cxr",
+      "name": "胸部 X 光 (CXR)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 20,
+      "result": "心肺無明顯浸潤。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "imaging",
+      "name": "進階影像 (超音波/CT/穿刺)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "result": "腹部超音波無明顯異常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依序給予：1. 抗甲狀腺藥物 (PTU/MMI) 抑制合成；2. 乙型阻斷劑 (Propranolol) 控制心率；3. 碘劑 (Lugol's solution，需在抗甲狀腺藥後 1 小時給)；4. 類固醇 (Hydrocortisone) 抑制 T4 轉 T3 與支持降溫。"
+    ],
+    "avoid": [],
+    "consultation": [
+      "內分泌科"
+    ],
+    "disposition": "待依新版玩法與臨床 review 補齊",
+    "followUp": [],
+    "redFlags": [
+      "甲狀腺亢進病史且自行停藥，合併感染誘發",
+      "極度心搏過速 (>140)、高燒、焦躁、手抖與甲狀腺腫大",
+      "TSH 極低與 Free T4 顯著飆升"
+    ]
+  },
+  "explanation": "甲狀腺風暴是甲狀腺亢進最致命的併發症，常因停藥、感染或手術誘發，導致全身代謝與交感神經活性失控。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [],
+  "provenance": {
+    "origin": "migrated-prototype",
+    "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
+    "deidentified": true
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
+  }
+}

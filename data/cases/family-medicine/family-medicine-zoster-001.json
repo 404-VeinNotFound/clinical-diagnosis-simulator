@@ -1,0 +1,233 @@
+{
+  "id": "family-medicine-zoster-001",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "帶狀皰疹",
+  "chiefComplaint": "「醫生，我右邊胸口到背後這幾天像被火燒又像電擊一樣痛，今天早上突然長出一整排紅疹跟水泡！」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "皮膚科 / 神經內科"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      78
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「醫生，我右邊胸口到背後這幾天像被火燒又像電擊一樣痛，今天早上突然長出一整排紅疹跟水泡！」",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.5
+      ],
+      "hr": [
+        76,
+        90
+      ],
+      "sbp": [
+        118,
+        138
+      ],
+      "dbp": [
+        72,
+        84
+      ],
+      "spo2": [
+        98,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "疼痛與不適特徵",
+        "cost": 5,
+        "result": "右側胸部至背部呈現灼熱感、針刺感與電擊般的神經痛，連衣服輕輕摩擦到皮膚都痛得受不了。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "四天前就開始覺得右胸皮膚異常刺痛，原本以為是拉傷或心臟病，今天早上洗澡才發現長出成群水泡。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "小時候長過水痘；最近這一個月工作壓力大、常常熬夜加班，免疫力下降。"
+      },
+      {
+        "id": "travel",
+        "label": "旅遊與接觸史",
+        "cost": 5,
+        "result": "無旅遊或特殊接觸史。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "伴隨局部皮膚極度敏感 (Allodynia) 與輕微疲倦，無發高燒或呼吸困難。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺聽診與叩診",
+        "cost": 10,
+        "result": "心音規律，雙側肺部呼吸音清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部視診與觸診",
+        "cost": 10,
+        "result": "腹部柔軟無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經學與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，右側 T5 皮節區有明顯觸痛覺異常，肌力正常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢",
+        "cost": 10,
+        "result": "【異常】右側胸部至背部沿著單一皮節 (T5 dermatome) 分布成群的紅斑與透明水泡 (Clustered vesicles)，【嚴格不跨越身體中線】。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "ami",
+      "name": "急性心肌梗塞",
+      "mustNotMiss": false
+    },
+    {
+      "id": "pneumothorax",
+      "name": "自發性氣胸",
+      "mustNotMiss": false
+    },
+    {
+      "id": "cholecystitis",
+      "name": "急性膽囊炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "gout",
+      "name": "痛風性關節炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "zoster",
+    "name": "帶狀皰疹",
+    "englishName": "Herpes Zoster (Shingles)",
+    "keyClues": [
+      "出疹前數日即出現單側灼熱/電擊般神經痛",
+      "成群水泡沿單一皮節帶狀分布，不跨越身體中線",
+      "近期熬夜壓力大與兒童期水痘病史"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "cbc",
+      "name": "血液常規 (CBC / CRP)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "result": "WBC 7,200 /μL，Hb 13.9 g/dL，CRP 0.4 mg/dL，皆正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "biochem",
+      "name": "生化檢驗 (肝腎/血糖/酵素)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 20,
+      "result": "肝腎功能、血糖及心肌酵素皆正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "urine",
+      "name": "尿液常規檢查 (U/A)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "result": "正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "ecg",
+      "name": "12 導程心電圖 (ECG)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 15,
+      "result": "正常竇性心律，無缺血變化。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "cxr",
+      "name": "胸部 X 光 (CXR)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 20,
+      "result": "心肺野正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "imaging",
+      "name": "進階影像 (超音波/CT/穿刺)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "result": "無需特殊影像學檢查，臨床視診即可確診。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "發疹 72 小時內儘早給予口服抗病毒藥物（如 Valacyclovir 或 Acyclovir）以縮短病程並降低皰疹後神經痛風險，合併神經痛止痛藥與傷口照護。"
+    ],
+    "avoid": [],
+    "consultation": [
+      "皮膚科 / 神經內科"
+    ],
+    "disposition": "待依新版玩法與臨床 review 補齊",
+    "followUp": [],
+    "redFlags": [
+      "出疹前數日即出現單側灼熱/電擊般神經痛",
+      "成群水泡沿單一皮節帶狀分布，不跨越身體中線",
+      "近期熬夜壓力大與兒童期水痘病史"
+    ]
+  },
+  "explanation": "帶狀皰疹（俗稱皮蛇）是潛伏於感覺神經節的水痘-帶狀皰疹病毒 (VZV) 再度活化所致。單側皮節分布的成群水泡為極具特異性的診斷依據。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [],
+  "provenance": {
+    "origin": "migrated-prototype",
+    "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
+    "deidentified": true
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
+  }
+}

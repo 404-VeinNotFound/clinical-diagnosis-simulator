@@ -1,0 +1,233 @@
+{
+  "id": "emergency-pyelonephritis-001",
+  "version": 1,
+  "setting": "emergency",
+  "title": "急性腎盂腎炎",
+  "chiefComplaint": "「醫生，我從昨天開始發高燒還一直發抖，右邊後腰痠痛到受不了，前幾天解尿就有點刺痛了！」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腎臟內科 / 泌尿科"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      60
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「醫生，我從昨天開始發高燒還一直發抖，右邊後腰痠痛到受不了，前幾天解尿就有點刺痛了！」",
+    "vitals": {
+      "temp": [
+        38.6,
+        39.7
+      ],
+      "hr": [
+        102,
+        118
+      ],
+      "sbp": [
+        104,
+        122
+      ],
+      "dbp": [
+        64,
+        76
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        18,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "疼痛與不適特徵",
+        "cost": 5,
+        "result": "右側後腰部深層悶痛與抽痛，有時會延伸到下腹部。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "三天前開始頻尿、解尿灼熱感，自己多喝水沒看醫生，昨天突然高燒畏寒伴隨右腰痛。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "工作常需要憋尿，去年也曾得過一次膀胱炎。"
+      },
+      {
+        "id": "travel",
+        "label": "旅遊與接觸史",
+        "cost": 5,
+        "result": "無旅遊史。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "伴隨寒顫、噁心想吐、頻尿與解尿疼痛 (Dysuria)，尿液看起來混濁。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺聽診與叩診",
+        "cost": 10,
+        "result": "心肺聽診正常，心搏略快。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部視診與觸診",
+        "cost": 10,
+        "result": "【異常】腹部輕壓無反彈痛，但右側肋脊角敲擊痛 (Right CVA knocking tenderness) 呈強烈陽性！"
+      },
+      {
+        "id": "neuro",
+        "label": "神經學與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無神經學異常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢",
+        "cost": 10,
+        "result": "皮膚溫熱，無皮疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "appendicitis",
+      "name": "急性闌尾炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "cholecystitis",
+      "name": "急性膽囊炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "dengue",
+      "name": "登革熱",
+      "mustNotMiss": false
+    },
+    {
+      "id": "pancreatitis",
+      "name": "急性胰臟炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "pyelonephritis",
+    "name": "急性腎盂腎炎",
+    "englishName": "Acute Pyelonephritis",
+    "keyClues": [
+      "高燒畏寒合併泌尿道症狀（頻尿、解尿痛）",
+      "右側肋脊角敲擊痛 (CVA tenderness) 陽性",
+      "尿液檢查見大量膿尿、細菌與白血球圓柱體"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "cbc",
+      "name": "血液常規 (CBC / CRP)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "result": "WBC 16,100 /μL (↑ 嗜中性球 86%)，CRP 12.4 mg/dL (↑↑)。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "biochem",
+      "name": "生化檢驗 (肝腎/血糖/酵素)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 20,
+      "result": "Cr 1.0 mg/dL，肝功能與電解質皆正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "urine",
+      "name": "尿液常規檢查 (U/A)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "result": "【異常】尿液混濁，白血球酯酶 (3+)，亞硝酸鹽 (Nitrite +)，顯微鏡見 WBC >100/HPF、大量細菌及白血球圓柱體 (WBC casts)。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "ecg",
+      "name": "12 導程心電圖 (ECG)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 15,
+      "result": "竇性心搏過速。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "cxr",
+      "name": "胸部 X 光 (CXR)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 20,
+      "result": "心肺野正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "imaging",
+      "name": "進階影像 (超音波/CT/穿刺)",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "result": "【腎臟超音波】右側腎臟實質略微腫脹，無明顯腎積水或結石阻塞。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "留取尿液與血液培養，給予靜脈輸液、退燒止痛，並立即開始經驗性抗生素治療（如 Ceftriaxone 或 Fluoroquinolones）。"
+    ],
+    "avoid": [],
+    "consultation": [
+      "腎臟內科 / 泌尿科"
+    ],
+    "disposition": "待依新版玩法與臨床 review 補齊",
+    "followUp": [],
+    "redFlags": [
+      "高燒畏寒合併泌尿道症狀（頻尿、解尿痛）",
+      "右側肋脊角敲擊痛 (CVA tenderness) 陽性",
+      "尿液檢查見大量膿尿、細菌與白血球圓柱體"
+    ]
+  },
+  "explanation": "急性腎盂腎炎多為下泌尿道感染（大腸桿菌最常見）逆行至腎臟實質引起，好發於女性與常憋尿者。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [],
+  "provenance": {
+    "origin": "migrated-prototype",
+    "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
+    "deidentified": true
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
+  }
+}

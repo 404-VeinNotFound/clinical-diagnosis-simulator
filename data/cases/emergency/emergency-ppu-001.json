@@ -1,0 +1,233 @@
+{
+  "id": "emergency-ppu-001",
+  "version": 1,
+  "setting": "emergency",
+  "title": "消化性潰瘍穿孔",
+  "chiefComplaint": "「醫生！我剛才肚子像被刀狠狠刺進去一樣突然劇痛，現在整個肚子硬梆梆的，連稍微動一下都痛到快昏倒！」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "一般外科"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      75
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「醫生！我剛才肚子像被刀狠狠刺進去一樣突然劇痛，現在整個肚子硬梆梆的，連稍微動一下都痛到快昏倒！」",
+    "vitals": {
+      "temp": [
+        37.8,
+        38.6
+      ],
+      "hr": [
+        114,
+        132
+      ],
+      "sbp": [
+        86,
+        102
+      ],
+      "dbp": [
+        54,
+        66
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        22,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "疼痛與不適特徵",
+        "cost": 5,
+        "result": "突發性、撕裂般的劇烈上腹痛，短短一小時內迅速擴散至整個腹部，連呼吸震動都會痛。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩小時前突然劇痛發作，痛感從一開始就達到最高點 (10/10)，完全沒有緩衝期。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "【關鍵】有膝蓋退化性關節炎，過去半年幾乎每天自行購買消炎止痛藥 (NSAIDs) 服用，平常也常胃痛。"
+      },
+      {
+        "id": "travel",
+        "label": "旅遊與接觸史",
+        "cost": 5,
+        "result": "無旅遊史。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "伴隨冒冷汗、心跳加速、噁心感，平躺不動時稍微好一點。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺聽診與叩診",
+        "cost": 10,
+        "result": "心搏過速，呼吸淺快，雙肺清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部視診與觸診",
+        "cost": 10,
+        "result": "【危險體徵】整個腹部僵硬如木板 (Board-like rigidity)，全腹明顯壓痛與反彈痛 (Rebound tenderness)，腸音完全消失！"
+      },
+      {
+        "id": "neuro",
+        "label": "神經學與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但面色痛苦蒼白，不敢移動身體。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢",
+        "cost": 10,
+        "result": "皮膚蒼白濕冷，無皮疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "pancreatitis",
+      "name": "急性胰臟炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "appendicitis",
+      "name": "急性闌尾炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "cholecystitis",
+      "name": "急性膽囊炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "ami",
+      "name": "急性心肌梗塞",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "ppu",
+    "name": "消化性潰瘍穿孔",
+    "englishName": "Perforated Peptic Ulcer",
+    "keyClues": [
+      "長期服用 NSAIDs 止痛藥史，突發刀割般劇烈腹痛",
+      "理學檢查呈現典型腹膜炎：木板狀腹肌僵硬與腸音消失",
+      "站立胸部 X 光見橫膈膜下游離氣體 (Free air)"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "cbc",
+      "name": "血液常規 (CBC / CRP)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "result": "WBC 17,500 /μL (↑↑)，CRP 13.8 mg/dL (↑↑)，Hb 12.2 g/dL。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "biochem",
+      "name": "生化檢驗 (肝腎/血糖/酵素)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "result": "乳酸 3.6 mmol/L (↑)，Amylase 略高 (180 U/L)，肝腎功能大致正常。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "urine",
+      "name": "尿液常規檢查 (U/A)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "result": "尿液常規檢查正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "ecg",
+      "name": "12 導程心電圖 (ECG)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 15,
+      "result": "竇性心搏過速，無 ST 節段上升。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "cxr",
+      "name": "胸部 X 光 (CXR)",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 20,
+      "result": "【關鍵異常】站立胸部 X 光顯示右側橫膈膜下方出現明顯新月形游離氣體 (Subdiaphragmatic free air)！",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "imaging",
+      "name": "進階影像 (超音波/CT/穿刺)",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "result": "【腹部電腦斷層】腹腔內見大量游離氣體 (Pneumoperitoneum) 與游離積液，十二指腸球部前壁見穿孔缺損。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即禁食、放置鼻胃管減壓、積極靜脈輸液、給予靜脈質子幫浦抑制劑 (PPI) 與廣效抗生素，並緊急會診外科進行穿孔修補手術。"
+    ],
+    "avoid": [],
+    "consultation": [
+      "一般外科"
+    ],
+    "disposition": "待依新版玩法與臨床 review 補齊",
+    "followUp": [],
+    "redFlags": [
+      "長期服用 NSAIDs 止痛藥史，突發刀割般劇烈腹痛",
+      "理學檢查呈現典型腹膜炎：木板狀腹肌僵硬與腸音消失",
+      "站立胸部 X 光見橫膈膜下游離氣體 (Free air)"
+    ]
+  },
+  "explanation": "消化性潰瘍穿孔使胃酸與消化液直接流入腹腔，引發急性化學性與細菌性腹膜炎，是極高風險的外科急症。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [],
+  "provenance": {
+    "origin": "migrated-prototype",
+    "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
+    "deidentified": true
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
+  }
+}

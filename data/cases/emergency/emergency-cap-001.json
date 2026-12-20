@@ -1,0 +1,233 @@
+{
+  "id": "emergency-cap-001",
+  "version": 1,
+  "setting": "emergency",
+  "title": "社區型肺炎",
+  "chiefComplaint": "「醫生，我發高燒已經三天了，一直咳嗽咳出黃綠色的濃痰，深呼吸的時候右邊胸口還會刺痛。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "胸腔內科"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      80
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「醫生，我發高燒已經三天了，一直咳嗽咳出黃綠色的濃痰，深呼吸的時候右邊胸口還會刺痛。」",
+    "vitals": {
+      "temp": [
+        38.5,
+        39.6
+      ],
+      "hr": [
+        100,
+        118
+      ],
+      "sbp": [
+        108,
+        128
+      ],
+      "dbp": [
+        66,
+        80
+      ],
+      "spo2": [
+        91,
+        94
+      ],
+      "rr": [
+        22,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "疼痛與不適特徵",
+        "cost": 5,
+        "result": "咳嗽或深呼吸時右側胸部有明顯的肋膜性刺痛感。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "四天前原本以為是小感冒，但三天前開始畏寒發高燒，咳嗽越來越劇烈，今天覺得走路會喘。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "有輕微高血壓，無氣喘或心臟病史，今年尚未接種肺炎鏈球菌疫苗。"
+      },
+      {
+        "id": "travel",
+        "label": "旅遊與接觸史",
+        "cost": 5,
+        "result": "最近沒出國，無住院史，但上週辦公室有幾位同事感冒。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "伴隨寒顫、全身倦怠、大量黃綠色濃痰，無腹瀉或關節痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺聽診與叩診",
+        "cost": 10,
+        "result": "【異常】右側下肺野聽診可聞及明顯濕囉音 (Crackles) 與支氣管呼吸音，叩診呈濁音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部視診與觸診",
+        "cost": 10,
+        "result": "腹部柔軟無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經學與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無神經學缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢",
+        "cost": 10,
+        "result": "皮膚溫熱潮紅，無皮疹，咽喉輕微泛紅。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "asthma",
+      "name": "氣喘急性發作",
+      "mustNotMiss": false
+    },
+    {
+      "id": "pe",
+      "name": "肺栓塞",
+      "mustNotMiss": false
+    },
+    {
+      "id": "pneumothorax",
+      "name": "自發性氣胸",
+      "mustNotMiss": false
+    },
+    {
+      "id": "dengue",
+      "name": "登革熱",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "cap",
+    "name": "社區型肺炎",
+    "englishName": "Community-Acquired Pneumonia",
+    "keyClues": [
+      "高燒、寒顫、黃綠色濃痰與低血氧",
+      "右下肺濕囉音與叩診濁音",
+      "胸部 X 光見右下肺葉實質化浸潤"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "cbc",
+      "name": "血液常規 (CBC / CRP)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "result": "WBC 16,800 /μL (↑ 嗜中性球 88%)，CRP 14.2 mg/dL (↑↑)。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "biochem",
+      "name": "生化檢驗 (肝腎/血糖/酵素)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 20,
+      "result": "肝腎功能正常，電解質穩定，Troponin-I 陰性。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "urine",
+      "name": "尿液常規檢查 (U/A)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "result": "尿液常規正常；【肺炎鏈球菌尿液抗原檢測】呈陽性。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "ecg",
+      "name": "12 導程心電圖 (ECG)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 15,
+      "result": "竇性心搏過速 (Sinus tachycardia)，無缺血變化。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "cxr",
+      "name": "胸部 X 光 (CXR)",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 20,
+      "result": "【異常】胸部 X 光顯示右下肺葉大片實質化浸潤陰影 (Right lower lobe consolidation)。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "imaging",
+      "name": "進階影像 (超音波/CT/穿刺)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "result": "腹部超音波無明顯異常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "給予氧氣維持血氧 >94%、靜脈輸液支持，並依據嚴重度 (CURB-65) 儘早給予經驗性抗生素治療（如 Ceftriaxone 合併 Azithromycin）。"
+    ],
+    "avoid": [],
+    "consultation": [
+      "胸腔內科"
+    ],
+    "disposition": "待依新版玩法與臨床 review 補齊",
+    "followUp": [],
+    "redFlags": [
+      "高燒、寒顫、黃綠色濃痰與低血氧",
+      "右下肺濕囉音與叩診濁音",
+      "胸部 X 光見右下肺葉實質化浸潤"
+    ]
+  },
+  "explanation": "社區型肺炎最常見致病菌為肺炎鏈球菌。典型表現為急性發燒、濃痰、肋膜痛及肺部聽診濕囉音，X 光檢查為確診關鍵。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [],
+  "provenance": {
+    "origin": "migrated-prototype",
+    "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
+    "deidentified": true
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
+  }
+}

@@ -1,0 +1,31 @@
+import { describe, expect, it } from 'vitest';
+import { caseCounts, cases } from '../src/cases';
+import { scoreDiagnosis } from '../src/scoring';
+
+describe('migrated cases', () => {
+  it('loads the 18 prototype cases from JSON', () => {
+    expect(cases).toHaveLength(18);
+    expect(caseCounts()).toEqual({
+      emergency: 15,
+      'family-medicine': 3,
+      inpatient: 0,
+    });
+  });
+
+  it('keeps migrated cases in needs-review status', () => {
+    expect(cases.every((clinicalCase) => clinicalCase.review.status === 'needs-review')).toBe(true);
+  });
+});
+
+describe('scoreDiagnosis', () => {
+  it('rewards remaining action points', () => {
+    expect(scoreDiagnosis(true, 45, false)).toEqual({ grade: 'S', points: 150 });
+    expect(scoreDiagnosis(true, 25, false)).toEqual({ grade: 'A', points: 120 });
+    expect(scoreDiagnosis(true, 0, false)).toEqual({ grade: 'B', points: 90 });
+  });
+
+  it('applies the expert multiplier and gives no points for a wrong answer', () => {
+    expect(scoreDiagnosis(true, 45, true)).toEqual({ grade: 'S', points: 225 });
+    expect(scoreDiagnosis(false, 100, true)).toEqual({ grade: 'C', points: 0 });
+  });
+});

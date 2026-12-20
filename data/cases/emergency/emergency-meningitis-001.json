@@ -1,0 +1,233 @@
+{
+  "id": "emergency-meningitis-001",
+  "version": 1,
+  "setting": "emergency",
+  "title": "細菌性腦膜炎",
+  "chiefComplaint": "「醫生…我頭好痛好像快炸開了，一直發高燒，眼睛看燈光好刺眼，脖子也僵硬到低不下去…」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "神經內科 / 感染科"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      55
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「醫生…我頭好痛好像快炸開了，一直發高燒，眼睛看燈光好刺眼，脖子也僵硬到低不下去…」",
+    "vitals": {
+      "temp": [
+        39,
+        40.1
+      ],
+      "hr": [
+        108,
+        126
+      ],
+      "sbp": [
+        96,
+        114
+      ],
+      "dbp": [
+        60,
+        72
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        20,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "疼痛與不適特徵",
+        "cost": 5,
+        "result": "全頭部劇烈搏動性頭痛，止痛藥完全無效，合併後頸部僵硬痠痛。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "昨天開始發高燒跟劇烈頭痛，今天早上開始怕光、嘔吐，家人說我講話有點迷糊。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無特殊慢性病，居住在大學宿舍。"
+      },
+      {
+        "id": "travel",
+        "label": "旅遊與接觸史",
+        "cost": 5,
+        "result": "無出國史，但同宿舍上週有同學因重感冒住院。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "伴隨嚴重畏光 (Photophobia)、噴射狀嘔吐與意識略微混亂。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺聽診與叩診",
+        "cost": 10,
+        "result": "心搏較快，雙側肺音清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部視診與觸診",
+        "cost": 10,
+        "result": "腹部柔軟無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經學與意識檢查",
+        "cost": 10,
+        "result": "【異常】意識略嗜睡 (GCS E3V4M6)，明顯頸部僵硬 (Nuchal rigidity)，Kernig 徵象與 Brudzinski 徵象皆呈陽性。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢",
+        "cost": 10,
+        "result": "【異常】小腿與軀幹可見數處按壓不褪色的紫斑與點狀出血 (Petechiae)。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "stroke",
+      "name": "缺血性腦中風",
+      "mustNotMiss": false
+    },
+    {
+      "id": "dengue",
+      "name": "登革熱",
+      "mustNotMiss": false
+    },
+    {
+      "id": "cap",
+      "name": "社區型肺炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "thyroid_storm",
+      "name": "甲狀腺風暴",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "meningitis",
+    "name": "細菌性腦膜炎",
+    "englishName": "Bacterial Meningitis",
+    "keyClues": [
+      "典型三聯徵：高燒、劇烈頭痛/頸部僵硬、意識改變",
+      "畏光、Kernig/Brudzinski 徵象陽性與皮膚紫斑",
+      "腦脊髓液混濁、高白血球與低糖"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "cbc",
+      "name": "血液常規 (CBC / CRP)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "result": "WBC 19,400 /μL (↑↑ 嗜中性球 91%)，CRP 21.5 mg/dL (↑↑↑)。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "biochem",
+      "name": "生化檢驗 (肝腎/血糖/酵素)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "result": "血糖 110 mg/dL，乳酸 3.4 mmol/L (↑)，肝腎功能正常。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "urine",
+      "name": "尿液常規檢查 (U/A)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "result": "尿液常規檢查正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "ecg",
+      "name": "12 導程心電圖 (ECG)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 15,
+      "result": "竇性心搏過速。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "cxr",
+      "name": "胸部 X 光 (CXR)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 20,
+      "result": "肺部無明顯浸潤。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "imaging",
+      "name": "進階影像 (超音波/CT/穿刺)",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "result": "【腦部 CT + 腰椎穿刺】腦部 CT 無顱內出血或佔位病變；腦脊髓液 (CSF) 呈混濁狀、白血球 2,400/μL (多形核為主)、葡萄糖極低、蛋白質顯著升高。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "抽血培養後【切勿延誤】，立即靜脈給予經驗性廣效抗生素（如 Ceftriaxone + Vancomycin）並合併類固醇 (Dexamethasone) 減少神經後遺症。"
+    ],
+    "avoid": [],
+    "consultation": [
+      "神經內科 / 感染科"
+    ],
+    "disposition": "待依新版玩法與臨床 review 補齊",
+    "followUp": [],
+    "redFlags": [
+      "典型三聯徵：高燒、劇烈頭痛/頸部僵硬、意識改變",
+      "畏光、Kernig/Brudzinski 徵象陽性與皮膚紫斑",
+      "腦脊髓液混濁、高白血球與低糖"
+    ]
+  },
+  "explanation": "細菌性腦膜炎為致命性中樞神經感染急症，常見致病菌為腦膜炎雙球菌或肺炎鏈球菌，病程進展極快。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [],
+  "provenance": {
+    "origin": "migrated-prototype",
+    "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
+    "deidentified": true
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
+  }
+}

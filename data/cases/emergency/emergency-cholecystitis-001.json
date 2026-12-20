@@ -1,0 +1,233 @@
+{
+  "id": "emergency-cholecystitis-001",
+  "version": 1,
+  "setting": "emergency",
+  "title": "急性膽囊炎",
+  "chiefComplaint": "「醫生，我昨晚吃了控肉飯後，右上腹就開始劇烈絞痛，還痛到右邊肩膀後面，今天開始發燒！」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肝膽腸胃科"
+  ],
+  "patient": {
+    "ageRange": [
+      38,
+      70
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「醫生，我昨晚吃了控肉飯後，右上腹就開始劇烈絞痛，還痛到右邊肩膀後面，今天開始發燒！」",
+    "vitals": {
+      "temp": [
+        37.9,
+        38.7
+      ],
+      "hr": [
+        94,
+        110
+      ],
+      "sbp": [
+        115,
+        136
+      ],
+      "dbp": [
+        72,
+        84
+      ],
+      "spo2": [
+        98,
+        100
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "疼痛與不適特徵",
+        "cost": 5,
+        "result": "右上腹持續性劇痛，會放射到右側肩胛骨下方，吃油膩食物後特別容易誘發。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "昨天晚餐大啖油膩食物約 2 小時後開始痛，以前偶爾也會痛一下就好，但這次痛了超過 12 小時都沒退。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "體型略微豐腴，去年健檢曾被告知有膽結石，但平常沒症狀所以沒處理。"
+      },
+      {
+        "id": "travel",
+        "label": "旅遊與接觸史",
+        "cost": 5,
+        "result": "無近期旅遊史，平常沒有喝酒習慣。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "伴隨噁心、吐出苦味膽汁、發燒畏寒，無明顯皮膚變黃。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺聽診與叩診",
+        "cost": 10,
+        "result": "心肺聽診無異常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部視診與觸診",
+        "cost": 10,
+        "result": "【異常】右上腹明顯壓痛，深吸氣觸診右上腹時因劇痛突然停止吸氣 (Murphy's sign 陽性)。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經學與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無神經學異常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢",
+        "cost": 10,
+        "result": "鞏膜無明顯黃疸，皮膚無皮疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "pancreatitis",
+      "name": "急性胰臟炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "appendicitis",
+      "name": "急性闌尾炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "ppu",
+      "name": "消化性潰瘍穿孔",
+      "mustNotMiss": false
+    },
+    {
+      "id": "ami",
+      "name": "急性心肌梗塞",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "cholecystitis",
+    "name": "急性膽囊炎",
+    "englishName": "Acute Cholecystitis",
+    "keyClues": [
+      "高脂飲食後右上腹持續劇痛並放射至右肩胛",
+      "理學檢查 Murphy's sign 陽性",
+      "腹部超音波見膽囊壁增厚、周圍積液與膽結石嵌塞"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "cbc",
+      "name": "血液常規 (CBC / CRP)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "result": "WBC 14,600 /μL (↑)，CRP 8.5 mg/dL (↑)。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "biochem",
+      "name": "生化檢驗 (肝腎/血糖/酵素)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "result": "ALP 165 U/L (↑)，Total Bilirubin 1.6 mg/dL (略高)，AST/ALT 輕微上升，Lipase 正常。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "urine",
+      "name": "尿液常規檢查 (U/A)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "result": "尿液常規檢查正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "ecg",
+      "name": "12 導程心電圖 (ECG)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 15,
+      "result": "正常竇性心律。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "cxr",
+      "name": "胸部 X 光 (CXR)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 20,
+      "result": "無氣胸或橫膈下自由氣體。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "imaging",
+      "name": "進階影像 (超音波/CT/穿刺)",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "result": "【腹部超音波】膽囊腫大、膽囊壁增厚達 5mm 並見周圍積液，膽囊頸部嵌塞一顆 1.4 cm 結石，超音波 Murphy 徵象陽性。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "禁食、靜脈輸液、止痛及靜脈注射廣效抗生素，並安排早期腹腔鏡膽囊切除術。"
+    ],
+    "avoid": [],
+    "consultation": [
+      "肝膽腸胃科"
+    ],
+    "disposition": "待依新版玩法與臨床 review 補齊",
+    "followUp": [],
+    "redFlags": [
+      "高脂飲食後右上腹持續劇痛並放射至右肩胛",
+      "理學檢查 Murphy's sign 陽性",
+      "腹部超音波見膽囊壁增厚、周圍積液與膽結石嵌塞"
+    ]
+  },
+  "explanation": "急性膽囊炎多由膽結石阻塞膽囊管引起膽汁滯留與續發性細菌感染。典型高風險族群具 4F 特徵（Female, Forty, Fat, Fertile）。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [],
+  "provenance": {
+    "origin": "migrated-prototype",
+    "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
+    "deidentified": true
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
+  }
+}

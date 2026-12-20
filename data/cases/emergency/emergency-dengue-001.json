@@ -1,0 +1,233 @@
+{
+  "id": "emergency-dengue-001",
+  "version": 1,
+  "setting": "emergency",
+  "title": "登革熱",
+  "chiefComplaint": "「醫生，我突然發高燒到 39 度多，眼睛後面痛得要命，全身骨頭跟關節都像被打斷一樣痠痛！」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "感染科"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      65
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「醫生，我突然發高燒到 39 度多，眼睛後面痛得要命，全身骨頭跟關節都像被打斷一樣痠痛！」",
+    "vitals": {
+      "temp": [
+        38.8,
+        39.9
+      ],
+      "hr": [
+        95,
+        112
+      ],
+      "sbp": [
+        100,
+        118
+      ],
+      "dbp": [
+        64,
+        76
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "疼痛與不適特徵",
+        "cost": 5,
+        "result": "劇烈前額與眼窩後疼痛 (Retro-orbital pain)，合併全身肌肉與關節嚴重痠痛。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "三天前突然發高燒，吃了退燒藥效果不好，今天早上發現手臂和胸口長出紅點，刷牙時牙齦有點流血。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無特殊慢性病史，無藥物過敏。"
+      },
+      {
+        "id": "travel",
+        "label": "旅遊與接觸史",
+        "cost": 5,
+        "result": "【關鍵】一週前剛去東南亞旅遊回來，在當地有被蚊子叮咬過好幾次。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "伴隨食慾不振、噁心、輕微牙齦出血，沒有明顯咳嗽或流鼻水。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺聽診與叩診",
+        "cost": 10,
+        "result": "心肺聽診正常，無呼吸異常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部視診與觸診",
+        "cost": 10,
+        "result": "腹部柔軟，右上腹有輕微壓痛，無反彈痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經學與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無頸部僵硬或畏光。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢",
+        "cost": 10,
+        "result": "【異常】軀幹與四肢可見斑丘疹及散在性點狀出血 (Petechiae)，止血帶試驗 (Tourniquet test) 陽性。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "meningitis",
+      "name": "細菌性腦膜炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "cap",
+      "name": "社區型肺炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "pyelonephritis",
+      "name": "急性腎盂腎炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "gout",
+      "name": "痛風性關節炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "dengue",
+    "name": "登革熱",
+    "englishName": "Dengue Fever",
+    "keyClues": [
+      "高燒合併典型眼窩痛、骨關節劇痛（斷骨熱）",
+      "東南亞旅遊與蚊蟲叮咬史、皮膚點狀出血",
+      "白血球低下、血小板低下及 NS1 抗原陽性"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "cbc",
+      "name": "血液常規 (CBC / CRP)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "result": "【異常】WBC 2,600 /μL (↓↓ 白血球低下)，血小板 68,000 /μL (↓↓ 血小板低下)，Hct 46% (略高)。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "biochem",
+      "name": "生化檢驗 (肝腎/血糖/酵素)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "result": "AST 95 U/L (↑)，ALT 82 U/L (↑)，【登革熱 NS1 抗原快篩】呈陽性。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "urine",
+      "name": "尿液常規檢查 (U/A)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "result": "尿液常規檢查正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "ecg",
+      "name": "12 導程心電圖 (ECG)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 15,
+      "result": "正常竇性心律。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "cxr",
+      "name": "胸部 X 光 (CXR)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 20,
+      "result": "心肺野正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "imaging",
+      "name": "進階影像 (超音波/CT/穿刺)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "result": "腹部超音波顯示膽囊壁輕微水腫，無明顯腹水。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "支持性療法為主（充足水分補充），退燒應使用 Acetaminophen，【切忌使用 NSAIDs 或 Aspirin】以免加重出血風險，並密切追蹤血小板與血比容。"
+    ],
+    "avoid": [],
+    "consultation": [
+      "感染科"
+    ],
+    "disposition": "待依新版玩法與臨床 review 補齊",
+    "followUp": [],
+    "redFlags": [
+      "高燒合併典型眼窩痛、骨關節劇痛（斷骨熱）",
+      "東南亞旅遊與蚊蟲叮咬史、皮膚點狀出血",
+      "白血球低下、血小板低下及 NS1 抗原陽性"
+    ]
+  },
+  "explanation": "登革熱由埃及斑蚊或白線斑蚊傳播，典型表現為高燒、眼窩後痛、骨關節痛、出疹及血小板低下，需警覺進展為登革熱重症（出血或休克）。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [],
+  "provenance": {
+    "origin": "migrated-prototype",
+    "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
+    "deidentified": true
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
+  }
+}

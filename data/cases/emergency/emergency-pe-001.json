@@ -1,0 +1,233 @@
+{
+  "id": "emergency-pe-001",
+  "version": 1,
+  "setting": "emergency",
+  "title": "肺栓塞",
+  "chiefComplaint": "「醫生，我剛剛突然覺得吸不到氣、喘得很厲害，右胸口吸氣時會刺痛，心跳也跳得好快！」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "胸腔內科 / 心臟內科"
+  ],
+  "patient": {
+    "ageRange": [
+      32,
+      72
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「醫生，我剛剛突然覺得吸不到氣、喘得很厲害，右胸口吸氣時會刺痛，心跳也跳得好快！」",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.5
+      ],
+      "hr": [
+        112,
+        130
+      ],
+      "sbp": [
+        96,
+        114
+      ],
+      "dbp": [
+        62,
+        74
+      ],
+      "spo2": [
+        86,
+        91
+      ],
+      "rr": [
+        26,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "疼痛與不適特徵",
+        "cost": 5,
+        "result": "右側胸部突發性肋膜性刺痛，深呼吸時明顯加劇。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "今天早上剛起床走去浴室時突然一陣頭暈、呼吸困難與胸痛，休息也沒改善。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "有長期服用口服避孕藥（或曾有靜脈曲張史），無氣喘或心臟病史。"
+      },
+      {
+        "id": "travel",
+        "label": "旅遊與接觸史",
+        "cost": 5,
+        "result": "【關鍵】昨天剛從歐洲搭了 14 小時的長途經濟艙飛機回台，全程幾乎沒起身走動。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "伴隨輕微乾咳（帶有一點血絲）、心悸與頭暈，無發燒或濃痰。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺聽診與叩診",
+        "cost": 10,
+        "result": "【異常】呼吸急促、心跳過快，但雙側肺部聽診 surprisingly 清晰，無明顯囉音或哮鳴音！"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部視診與觸診",
+        "cost": 10,
+        "result": "腹部柔軟無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經學與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但顯得焦慮，無局部神經缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢",
+        "cost": 10,
+        "result": "【異常】檢查下肢發現左側小腿明顯腫脹、發熱且按壓疼痛 (單側下肢水腫，疑深層靜脈血栓 DVT)。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "pneumothorax",
+      "name": "自發性氣胸",
+      "mustNotMiss": false
+    },
+    {
+      "id": "ami",
+      "name": "急性心肌梗塞",
+      "mustNotMiss": false
+    },
+    {
+      "id": "cap",
+      "name": "社區型肺炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "asthma",
+      "name": "氣喘急性發作",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "pe",
+    "name": "肺栓塞",
+    "englishName": "Pulmonary Embolism",
+    "keyClues": [
+      "長途飛行久坐史 + 單側小腿腫脹疼痛 (DVT)",
+      "突發呼吸困難、嚴重低血氧但肺部聽診與 X 光清晰",
+      "D-dimer 飆升、ECG 見 S1Q3T3、CTPA 證實肺動脈血栓"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "cbc",
+      "name": "血液常規 (CBC / CRP)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "result": "WBC 9,400 /μL，Hb 13.5 g/dL，血小板正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "biochem",
+      "name": "生化檢驗 (肝腎/血糖/酵素)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "result": "【異常】D-dimer 4,850 ng/mL (↑↑↑)，Troponin-I 輕微上升 (0.08 ng/mL)，動脈血氣顯示低血氧與呼吸性鹼中毒。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "urine",
+      "name": "尿液常規檢查 (U/A)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "result": "正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "ecg",
+      "name": "12 導程心電圖 (ECG)",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "result": "【異常】竇性心搏過速，並呈現典型 S1Q3T3 變化與右心室負荷徵象。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "cxr",
+      "name": "胸部 X 光 (CXR)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 20,
+      "result": "雙側肺野大致清晰，無氣胸或大片肺炎（呈現「低血氧但 X 光正常」之特徵）。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "imaging",
+      "name": "進階影像 (超音波/CT/穿刺)",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "result": "【胸部電腦斷層血管攝影 CTPA】右側主肺動脈及分支可見明顯血栓充盈缺損 (Filling defect)。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即給予氧氣與血液動力學支持，若無禁忌症立即給予抗凝血治療（如低分子量肝素 LMWH 或直接口服抗凝血劑）；若合併休克則考慮血栓溶解治療。"
+    ],
+    "avoid": [],
+    "consultation": [
+      "胸腔內科 / 心臟內科"
+    ],
+    "disposition": "待依新版玩法與臨床 review 補齊",
+    "followUp": [],
+    "redFlags": [
+      "長途飛行久坐史 + 單側小腿腫脹疼痛 (DVT)",
+      "突發呼吸困難、嚴重低血氧但肺部聽診與 X 光清晰",
+      "D-dimer 飆升、ECG 見 S1Q3T3、CTPA 證實肺動脈血栓"
+    ]
+  },
+  "explanation": "肺栓塞多由下肢深層靜脈血栓 (DVT) 脫落隨血流阻塞肺動脈所致，造成通氣/灌流失衡與急性右心負荷。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [],
+  "provenance": {
+    "origin": "migrated-prototype",
+    "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
+    "deidentified": true
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
+  }
+}

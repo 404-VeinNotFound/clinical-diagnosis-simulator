@@ -1,0 +1,233 @@
+{
+  "id": "emergency-ami-001",
+  "version": 1,
+  "setting": "emergency",
+  "title": "急性心肌梗塞",
+  "chiefComplaint": "「醫生…我胸口好像被大石頭壓住一樣非常悶痛，還一直冒冷汗，痛到左邊肩膀跟下巴都麻麻的！」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心臟內科"
+  ],
+  "patient": {
+    "ageRange": [
+      48,
+      78
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「醫生…我胸口好像被大石頭壓住一樣非常悶痛，還一直冒冷汗，痛到左邊肩膀跟下巴都麻麻的！」",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.9
+      ],
+      "hr": [
+        96,
+        118
+      ],
+      "sbp": [
+        88,
+        108
+      ],
+      "dbp": [
+        55,
+        70
+      ],
+      "spo2": [
+        93,
+        96
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "疼痛與不適特徵",
+        "cost": 5,
+        "result": "胸骨後方劇烈壓迫感與緊縮痛，範圍約一個手掌大，會放射至左肩與下巴，休息也無法緩解。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "大約 1 小時前在爬樓梯時突然發作，持續痛到現在已經超過 45 分鐘。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "有高血壓、高血脂病史 10 年，抽菸 25 年（每天一包），平常沒按時吃藥。"
+      },
+      {
+        "id": "travel",
+        "label": "旅遊與接觸史",
+        "cost": 5,
+        "result": "無近期長途旅行或外傷史。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "伴隨嚴重冒冷汗 (Diaphoresis)、噁心感與輕微呼吸困難。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺聽診與叩診",
+        "cost": 10,
+        "result": "【異常】心音偏快，聽診可聞及輕微第四心音 (S4)；雙側肺底有少許細濕囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部視診與觸診",
+        "cost": 10,
+        "result": "腹部柔軟平坦，無壓痛或反彈痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經學與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但顯得焦躁不安，四肢肌力對稱正常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢",
+        "cost": 10,
+        "result": "【異常】皮膚蒼白濕冷，額頭與頸部佈滿冷汗。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "pe",
+      "name": "肺栓塞",
+      "mustNotMiss": false
+    },
+    {
+      "id": "pneumothorax",
+      "name": "自發性氣胸",
+      "mustNotMiss": false
+    },
+    {
+      "id": "ppu",
+      "name": "消化性潰瘍穿孔",
+      "mustNotMiss": false
+    },
+    {
+      "id": "pancreatitis",
+      "name": "急性胰臟炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "ami",
+    "name": "急性心肌梗塞",
+    "englishName": "Acute Myocardial Infarction",
+    "keyClues": [
+      "典型壓迫性胸痛放射至左肩/下巴並伴隨冒冷汗",
+      "心電圖呈現 V2-V5 ST 節段上升 (STEMI)",
+      "心肌酵素 Troponin-I 顯著飆升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "cbc",
+      "name": "血液常規 (CBC / CRP)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "result": "WBC 10,800 /μL，Hb 14.1 g/dL，血小板正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "biochem",
+      "name": "生化檢驗 (肝腎/血糖/酵素)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "result": "【危險值】Troponin-I 3.85 ng/mL (↑↑↑)，CK-MB 42 U/L (↑↑)，血糖 156 mg/dL。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "urine",
+      "name": "尿液常規檢查 (U/A)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "result": "尿液檢查無明顯異常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "ecg",
+      "name": "12 導程心電圖 (ECG)",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "result": "【異常】12 導程心電圖顯示 V2-V5 導程明顯 ST 節段上升 (ST-segment elevation) 合併對應導程 ST 下降。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "cxr",
+      "name": "胸部 X 光 (CXR)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 20,
+      "result": "心臟略微擴大，雙側肺門血管紋路輕微增加，無氣胸或縱膈腔變寬。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "imaging",
+      "name": "進階影像 (超音波/CT/穿刺)",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "result": "【床邊心臟超音波】左心室前壁收縮運動明顯減弱 (Anterior wall hypokinesia)。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即給予氧氣、雙重抗血小板藥物 (Aspirin + P2Y12 抑制劑)、肝素抗凝血，並於黃金時間內啟動緊急心導管冠狀動脈介入治療 (Primary PCI)。"
+    ],
+    "avoid": [],
+    "consultation": [
+      "心臟內科"
+    ],
+    "disposition": "待依新版玩法與臨床 review 補齊",
+    "followUp": [],
+    "redFlags": [
+      "典型壓迫性胸痛放射至左肩/下巴並伴隨冒冷汗",
+      "心電圖呈現 V2-V5 ST 節段上升 (STEMI)",
+      "心肌酵素 Troponin-I 顯著飆升"
+    ]
+  },
+  "explanation": "急性心肌梗塞多因冠狀動脈粥狀硬化斑塊破裂形成血栓，導致心肌急性缺血壞死。三高與抽菸為主要危險因子。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [],
+  "provenance": {
+    "origin": "migrated-prototype",
+    "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
+    "deidentified": true
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
+  }
+}

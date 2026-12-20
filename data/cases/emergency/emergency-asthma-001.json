@@ -1,0 +1,233 @@
+{
+  "id": "emergency-asthma-001",
+  "version": 1,
+  "setting": "emergency",
+  "title": "氣喘急性發作",
+  "chiefComplaint": "「醫生…我胸口好緊、一直咳嗽，吸氣跟吐氣都有咻咻的聲音，講話都快沒辦法講完一整句了！」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "胸腔內科"
+  ],
+  "patient": {
+    "ageRange": [
+      12,
+      45
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「醫生…我胸口好緊、一直咳嗽，吸氣跟吐氣都有咻咻的聲音，講話都快沒辦法講完一整句了！」",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        108,
+        126
+      ],
+      "sbp": [
+        114,
+        132
+      ],
+      "dbp": [
+        70,
+        82
+      ],
+      "spo2": [
+        89,
+        93
+      ],
+      "rr": [
+        26,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "疼痛與不適特徵",
+        "cost": 5,
+        "result": "主要為胸部緊縮感 (Chest tightness)，無尖銳刺痛。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "今天下午大掃除吸入大量灰塵加上天氣變冷，開始乾咳與胸悶，吸了家裡的備用吸入劑兩次還是沒緩解。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "小時候有異位性皮膚炎、過敏性鼻炎與氣喘病史，平常沒有規律使用保養型吸入劑。"
+      },
+      {
+        "id": "travel",
+        "label": "旅遊與接觸史",
+        "cost": 5,
+        "result": "無旅遊史。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "伴隨明顯呼吸困難、乾咳、無法平躺（需坐直端坐呼吸），無發燒或黃痰。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺聽診與叩診",
+        "cost": 10,
+        "result": "【異常】使用輔助呼吸肌 (頸部肌肉明顯收縮)，雙側肺野聽診皆可聞及響亮的吐氣期哮鳴音 (Diffuse expiratory wheezing) 與吐氣期延長。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部視診與觸診",
+        "cost": 10,
+        "result": "腹部柔軟無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經學與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但講話斷斷續續，顯得焦慮。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢",
+        "cost": 10,
+        "result": "無發紺或皮疹，無下肢水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "pneumothorax",
+      "name": "自發性氣胸",
+      "mustNotMiss": false
+    },
+    {
+      "id": "pe",
+      "name": "肺栓塞",
+      "mustNotMiss": false
+    },
+    {
+      "id": "cap",
+      "name": "社區型肺炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "ami",
+      "name": "急性心肌梗塞",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "asthma",
+    "name": "氣喘急性發作",
+    "englishName": "Acute Asthma Exacerbation",
+    "keyClues": [
+      "過敏與氣喘病史，接觸塵蟎/冷空氣後急性誘發",
+      "雙側瀰漫性吐氣期哮鳴音 (Wheezing) 與吐氣期延長",
+      "低血氧、使用輔助呼吸肌，X 光呈肺部過度充氣而無浸潤"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "cbc",
+      "name": "血液常規 (CBC / CRP)",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "result": "WBC 9,200 /μL，嗜酸性球 (Eosinophils) 7% (略高)，CRP 正常。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "biochem",
+      "name": "生化檢驗 (肝腎/血糖/酵素)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 20,
+      "result": "肝腎功能、電解質與心肌酵素皆正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "urine",
+      "name": "尿液常規檢查 (U/A)",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "result": "正常。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "ecg",
+      "name": "12 導程心電圖 (ECG)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 15,
+      "result": "竇性心搏過速，無缺血變化。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    },
+    {
+      "id": "cxr",
+      "name": "胸部 X 光 (CXR)",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 20,
+      "result": "雙側肺野過度充氣 (Hyperinflation)，橫膈膜略呈扁平，無肺炎浸潤或氣胸。",
+      "interpretation": "原型標記為異常；正式版需重新判讀。"
+    },
+    {
+      "id": "imaging",
+      "name": "進階影像 (超音波/CT/穿刺)",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "result": "尖峰呼氣流速 (PEFR) 降至個人最佳值的 45%。",
+      "interpretation": "原型標記為正常；正式版需重新判讀。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "給予氧氣維持血氧 >94%、重複吸入短效乙型支氣管擴張劑 (SABA, 如 Salbutamol) 合併抗膽鹼藥物，並儘早給予全身性類固醇抑制氣道發炎。"
+    ],
+    "avoid": [],
+    "consultation": [
+      "胸腔內科"
+    ],
+    "disposition": "待依新版玩法與臨床 review 補齊",
+    "followUp": [],
+    "redFlags": [
+      "過敏與氣喘病史，接觸塵蟎/冷空氣後急性誘發",
+      "雙側瀰漫性吐氣期哮鳴音 (Wheezing) 與吐氣期延長",
+      "低血氧、使用輔助呼吸肌，X 光呈肺部過度充氣而無浸潤"
+    ]
+  },
+  "explanation": "氣喘急性發作是因過敏原或刺激物引發支氣管平滑肌痙攣、黏膜水腫與黏液分泌增加，導致可逆性氣道阻塞。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [],
+  "provenance": {
+    "origin": "migrated-prototype",
+    "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
+    "deidentified": true
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
+  }
+}
