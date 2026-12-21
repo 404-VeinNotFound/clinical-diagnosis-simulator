@@ -1,0 +1,290 @@
+{
+  "id": "emergency-catalog-suicide-attempt-overdose",
+  "version": 1,
+  "setting": "emergency",
+  "title": "服藥後嗜睡由家屬送醫",
+  "chiefComplaint": "「他吃了安眠藥，留了紙條，現在叫他反應很慢。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "精神行為",
+    "藥物過量",
+    "自殺風險"
+  ],
+  "patient": {
+    "ageRange": [
+      15,
+      70
+    ],
+    "sex": "any",
+    "background": [
+      "憂鬱症追蹤中"
+    ],
+    "medications": [
+      "安眠藥",
+      "抗憂鬱藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家屬發現病患服下多顆安眠藥並留下紙條，送急診時嗜睡、反應遲鈍，呼吸較慢；家屬不確定服藥時間與是否飲酒。",
+    "vitals": {
+      "temp": [
+        36.0,
+        37.0
+      ],
+      "hr": [
+        55,
+        85
+      ],
+      "sbp": [
+        95,
+        125
+      ],
+      "dbp": [
+        55,
+        80
+      ],
+      "spo2": [
+        92,
+        97
+      ],
+      "rr": [
+        10,
+        16
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "服藥經過",
+        "cost": 5,
+        "result": "家屬估計 2 小時前服下多顆安眠藥，藥袋已帶來，數量不完全確定。"
+      },
+      {
+        "id": "history-2",
+        "label": "意圖與計畫",
+        "cost": 5,
+        "result": "留有紙條，近期情緒低落、失眠，曾提及不想活。"
+      },
+      {
+        "id": "history-3",
+        "label": "共服物質",
+        "cost": 5,
+        "result": "疑似飲酒，無已知其他藥物或毒品。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "憂鬱症追蹤，曾有自傷念頭，無已知肝腎疾病。"
+      },
+      {
+        "id": "history-5",
+        "label": "保護因子",
+        "cost": 5,
+        "result": "家屬願意陪伴，病患醒時曾表示後悔但仍絕望。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "意識與氣道",
+        "cost": 10,
+        "result": "嗜睡、對聲音有反應，氣道尚可維持，吞嚥反射減弱。"
+      },
+      {
+        "id": "exam-2",
+        "label": "呼吸與循環",
+        "cost": 10,
+        "result": "呼吸慢淺，血氧邊緣，心跳偏慢。"
+      },
+      {
+        "id": "exam-3",
+        "label": "神經學",
+        "cost": 10,
+        "result": "瞳孔大小正常，無局灶無力，反射減弱。"
+      },
+      {
+        "id": "exam-4",
+        "label": "皮膚與外傷",
+        "cost": 10,
+        "result": "無新自傷傷口，無注射痕跡。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-suicide-attempt-overdose-diff-1",
+      "name": "意外過量",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "服藥過量可為意外"
+      ],
+      "opposingFeatures": [
+        "紙條與意圖陳述指向自殺企圖"
+      ]
+    },
+    {
+      "id": "emergency-catalog-suicide-attempt-overdose-diff-2",
+      "name": "譫妄",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "嗜睡混亂可重疊"
+      ],
+      "opposingFeatures": [
+        "明確服藥史與呼吸抑制"
+      ]
+    },
+    {
+      "id": "emergency-catalog-suicide-attempt-overdose-diff-3",
+      "name": "低血糖",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "嗜睡需排除"
+      ],
+      "opposingFeatures": [
+        "血糖檢測可快速區分"
+      ]
+    },
+    {
+      "id": "emergency-catalog-suicide-attempt-overdose-diff-4",
+      "name": "腦中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "意識改變需排除"
+      ],
+      "opposingFeatures": [
+        "無局灶徵象且服藥史明確"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "suicide-attempt-overdose",
+    "name": "自殺企圖藥物過量",
+    "englishName": "Suicide attempt by overdose",
+    "keyClues": [
+      "意圖計畫致命性評估",
+      "共服酒精",
+      "保護因子"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "ABC 評估、血糖與血氧監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "血糖正常，血氧邊緣，呼吸慢。",
+      "interpretation": "先穩定氣道呼吸，排除低血糖。"
+    },
+    {
+      "id": "inv-2",
+      "name": "心電圖 ECG",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "竇性心律偏慢，QT 間期需追蹤。",
+      "interpretation": "評估共服藥物心臟毒性。"
+    },
+    {
+      "id": "inv-3",
+      "name": "肝腎功能、電解質與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "輕度呼吸性酸中毒，肝腎尚可。",
+      "interpretation": "評估器官功能與酸鹼。"
+    },
+    {
+      "id": "inv-4",
+      "name": "藥物種類與時間確認、毒物諮詢",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "藥袋為鎮靜安眠類，毒物中心建議支持療法與觀察。",
+      "interpretation": "決定活性碳、解毒劑與觀察時間。"
+    },
+    {
+      "id": "inv-5",
+      "name": "酒精與常見毒物篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "酒精濃度上升，其他篩檢待回。",
+      "interpretation": "共服物質影響意識與處置。"
+    },
+    {
+      "id": "inv-6",
+      "name": "妊娠檢測（依情境）",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "依年齡性別評估後安排。",
+      "interpretation": "影響藥物與精神科處置規劃。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "醫療穩定優先：氣道呼吸監測、氧氣與支持療法，毒物諮詢指導處置",
+      "移除危險物品、一對一觀察、安全環境，家屬陪伴但不取代監護",
+      "精神科緊急評估自殺風險、通報與後續住院/安全計畫流程"
+    ],
+    "avoid": [
+      "不可在醫療未穩定或風險未評估前讓病患自行離院",
+      "避免催吐或未經毒物諮詢使用解毒劑"
+    ],
+    "consultation": [
+      "精神科",
+      "毒物諮詢",
+      "社工"
+    ],
+    "disposition": "急診留觀監測後精神科住院評估",
+    "followUp": [
+      "精神科追蹤與危機資源衛教",
+      "家屬支持與藥物保管計畫"
+    ],
+    "redFlags": [
+      "呼吸變慢或意識惡化",
+      "再次自傷意圖或行為",
+      "心律不整或抽搐"
+    ]
+  },
+  "explanation": "服藥史、紙條、嗜睡與呼吸抑制構成自殺企圖藥物過量，處置同時包含醫療穩定與自殺風險管理。意外過量、低血糖與中風需排除，但意圖與計畫證據明確。下一步是監測、毒物諮詢、一對一觀察與精神科評估，不可提早離院。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Module: Self-harm/suicide (mhGAP Training Manual)",
+      "publisher": "World Health Organization",
+      "url": "https://cdn.who.int/media/docs/default-source/brain-health/mhgap-training-manuals/sui_module.pdf",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與情境均為虛構合成，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與用藥處置原則。"
+  }
+}

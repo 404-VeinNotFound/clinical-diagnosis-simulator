@@ -1,0 +1,282 @@
+{
+  "id": "family-medicine-catalog-gonorrhea-urethritis",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "濃稠黃綠尿道分泌物與排尿劇痛",
+  "chiefComplaint": "「尿道一直流黃綠色膿，尿尿痛到不敢尿。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "性傳染",
+    "膿性分泌物",
+    "尿道炎"
+  ],
+  "patient": {
+    "ageRange": [
+      16,
+      45
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位年輕成人因兩天濃稠黃綠尿道分泌物與排尿劇痛就診，數日前有無套性行為，分泌物量多且異味。",
+    "vitals": {
+      "temp": [
+        37.4,
+        38.2
+      ],
+      "hr": [
+        84,
+        104
+      ],
+      "sbp": [
+        110,
+        134
+      ],
+      "dbp": [
+        68,
+        86
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "分泌物與疼痛",
+        "cost": 5,
+        "result": "黃綠濃稠分泌物持續流出，排尿劇痛、尿道口紅腫。"
+      },
+      {
+        "id": "history-2",
+        "label": "性接觸史",
+        "cost": 5,
+        "result": "四天前與新伴侶無套性行為，伴侶聯絡方式可通知。"
+      },
+      {
+        "id": "history-3",
+        "label": "暴露部位",
+        "cost": 5,
+        "result": "有口交暴露，無咽喉痛、直腸痛或分泌物。"
+      },
+      {
+        "id": "history-4",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "輕微倦怠，無關節痛、皮疹或睪丸腫痛。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去治療",
+        "cost": 5,
+        "result": "未自行服藥，無藥物過敏。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般與腹部",
+        "cost": 10,
+        "result": "輕微發燒，下腹無壓痛。"
+      },
+      {
+        "id": "exam-2",
+        "label": "外生殖器",
+        "cost": 10,
+        "result": "尿道口紅腫，濃稠黃綠分泌物，無潰瘍水泡。"
+      },
+      {
+        "id": "exam-3",
+        "label": "睪丸與附睪／骨盆",
+        "cost": 10,
+        "result": "無明顯腫痛（依性別評估）。"
+      },
+      {
+        "id": "exam-4",
+        "label": "皮膚與關節",
+        "cost": 10,
+        "result": "無膿疱疹或關節腫痛，咽喉無明顯發炎。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-gonorrhea-urethritis-diff-1",
+      "name": "披衣菌尿道炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "尿道炎重疊"
+      ],
+      "opposingFeatures": [
+        "分泌物濃稠膿性、發病急痛明顯"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-gonorrhea-urethritis-diff-2",
+      "name": "膀胱炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "排尿痛重疊"
+      ],
+      "opposingFeatures": [
+        "膿性分泌物與性接觸史突出"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-gonorrhea-urethritis-diff-3",
+      "name": "滴蟲感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "尿道炎重疊"
+      ],
+      "opposingFeatures": [
+        "需 NAAT 與培養區分"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-gonorrhea-urethritis-diff-4",
+      "name": "攝護腺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "排尿困難重疊"
+      ],
+      "opposingFeatures": [
+        "無發燒會陰痛，膿性分泌物為主"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "gonorrhea-urethritis",
+    "name": "淋病尿道炎",
+    "englishName": "Gonococcal urethritis",
+    "keyClues": [
+      "膿性分泌物",
+      "發病較急",
+      "性接觸史",
+      "咽喉/直腸暴露"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "淋病／披衣菌 NAAT",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 1440,
+      "result": "淋病陽性，披衣菌陰性。",
+      "interpretation": "確認病原。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "淋病培養與藥敏",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 2880,
+      "result": "培養長出淋病雙球菌，藥敏追蹤抗藥性。",
+      "interpretation": "抗藥性監測與治療調整。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "梅毒與 HIV 篩檢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 1440,
+      "result": "經同意篩檢並追蹤。",
+      "interpretation": "合併性傳染評估。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球大量增加。",
+      "interpretation": "支持尿道發炎。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "咽喉 NAAT（依暴露）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 1440,
+      "result": "依口交暴露加驗並追蹤。",
+      "interpretation": "避免漏診咽喉感染。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "血液常規與 CRP",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球輕微上升。",
+      "interpretation": "全身症狀評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依指引給予注射抗生素原則治療，並評估是否需合併披衣菌治療",
+      "通知伴侶檢查治療，治療後症狀消失前避免性行為",
+      "衛教抗藥性、複檢與保險套使用"
+    ],
+    "avoid": [
+      "避免自行口服抗生素未依指引",
+      "避免未治療期間性行為"
+    ],
+    "consultation": [
+      "感染科／泌尿科（併發症或治療失敗）"
+    ],
+    "disposition": "門診治療，症狀持續或併發症轉專科",
+    "followUp": [
+      "一週症狀追蹤，必要時複檢培養",
+      "三個月再次篩檢"
+    ],
+    "redFlags": [
+      "睪丸腫痛、下腹痛發燒",
+      "關節腫痛、皮疹膿疱",
+      "排尿困難或分泌物持續"
+    ]
+  },
+  "explanation": "無套性行為後急發濃稠黃綠膿性分泌物與排尿劇痛，NAAT 與培養證實淋病，符合淋病尿道炎。披衣菌分泌物較少透明。處置依指引注射治療、培養藥敏、伴侶處理與其他性傳染篩檢。",
+  "sources": [
+    {
+      "title": "台灣成人梅毒及淋病臨床診斷、治療暨預防指引",
+      "publisher": "台灣感染症醫學會／衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/56d8549f-a871-4c39-9e8c-b8df66a32068.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

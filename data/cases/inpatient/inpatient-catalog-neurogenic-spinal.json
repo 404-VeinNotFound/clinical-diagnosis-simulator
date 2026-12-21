@@ -1,0 +1,295 @@
+{
+  "id": "inpatient-catalog-neurogenic-spinal",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "脊髓損傷後血壓低心跳慢皮膚暖",
+  "chiefComplaint": "「脖子受傷後手腳沒力，現在頭暈，但身體摸起來是暖的。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院惡化",
+    "脊髓損傷",
+    "低血壓",
+    "心跳慢",
+    "休克",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      60
+    ],
+    "sex": "any",
+    "background": [
+      "急性頸椎脊髓損傷"
+    ],
+    "medications": [
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "頸椎損傷住院病人血壓下降卻心跳偏慢，皮膚溫暖乾燥，四肢無力，有明確感覺平面，體溫調節不穩。",
+    "vitals": {
+      "temp": [
+        35.8,
+        36.6
+      ],
+      "hr": [
+        44,
+        58
+      ],
+      "sbp": [
+        72,
+        92
+      ],
+      "dbp": [
+        40,
+        56
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        16,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "受傷經過",
+        "cost": 5,
+        "result": "跌落後頸痛、四肢無力，影像顯示頸椎損傷。"
+      },
+      {
+        "id": "h2",
+        "label": "血壓症狀",
+        "cost": 5,
+        "result": "頭暈噁心，但無大量外出血或腹痛。"
+      },
+      {
+        "id": "h3",
+        "label": "神經症狀",
+        "cost": 5,
+        "result": "胸部以下感覺減退，手腳無法活動。"
+      },
+      {
+        "id": "h4",
+        "label": "體溫",
+        "cost": 5,
+        "result": "病房溫度正常卻覺得冷，體溫偏低。"
+      },
+      {
+        "id": "h5",
+        "label": "藥物",
+        "cost": 5,
+        "result": "未使用 beta 阻斷劑或大量鎮靜藥。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "皮膚灌流",
+        "cost": 10,
+        "result": "皮膚溫暖乾燥，與低血壓不成比例。"
+      },
+      {
+        "id": "e2",
+        "label": "神經學",
+        "cost": 10,
+        "result": "四肢無力，有感覺平面，反射初期減弱。"
+      },
+      {
+        "id": "e3",
+        "label": "心肺",
+        "cost": 10,
+        "result": "心跳慢、肺部清澈，頸靜脈不怒張。"
+      },
+      {
+        "id": "e4",
+        "label": "腹部骨盆",
+        "cost": 10,
+        "result": "無腹脹壓痛，骨盆穩定，無明顯出血源。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-neurogenic-spinal-diff-1",
+      "name": "出血性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與出血性休克重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "皮膚溫暖、心跳慢、血紅素穩定較不像出血"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-neurogenic-spinal-diff-2",
+      "name": "敗血性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與敗血性休克重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無發燒感染源，時序緊接脊髓損傷"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-neurogenic-spinal-diff-3",
+      "name": "心因性休克",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與心因性休克重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無胸痛肺水腫，心功能表現不同"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-neurogenic-spinal-diff-4",
+      "name": "藥物作用",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與藥物作用重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無致心搏過緩藥物暴露"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "neurogenic-spinal",
+    "name": "神經性休克",
+    "englishName": "Neurogenic shock",
+    "keyClues": [
+      "神經學平面",
+      "四肢無力",
+      "體溫調節差"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "脊椎 MRI/CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "頸髓受壓/損傷，骨折脫位評估中。",
+      "interpretation": "確認損傷平面與手術需求。"
+    },
+    {
+      "id": "inv-2",
+      "name": "CBC 與乳酸趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素穩定，乳酸輕升。",
+      "interpretation": "較不支持大量出血，但仍需追蹤。"
+    },
+    {
+      "id": "inv-3",
+      "name": "心電圖連續監測",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "竇性心搏過緩。",
+      "interpretation": "交感張力喪失表現，需監測。"
+    },
+    {
+      "id": "inv-4",
+      "name": "腹部/骨盆影像評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "未見大量腹內出血。",
+      "interpretation": "排除合併出血性休克。"
+    },
+    {
+      "id": "inv-5",
+      "name": "電解質與血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "大致正常，輕微酸中毒。",
+      "interpretation": "灌流與通氣基線。"
+    },
+    {
+      "id": "inv-6",
+      "name": "體溫與尿量監測",
+      "category": "monitoring",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "體溫偏低，尿量減少。",
+      "interpretation": "自主神經與灌流影響。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "脊椎保護與固定，避免二次損傷，神經外科/骨科評估。",
+      "輸液並依專科使用升壓藥維持脊髓灌流壓，處理心搏過緩。",
+      "全面排除合併出血，ICU 監測呼吸與體溫。"
+    ],
+    "avoid": [
+      "不要只輸液忽略升壓與灌流目標",
+      "避免搬動未保護脊椎",
+      "不要漏查腹內/骨盆出血"
+    ],
+    "consultation": [
+      "神經外科",
+      "重症醫學",
+      "復健科"
+    ],
+    "disposition": "轉加護病房，脊髓灌流與呼吸監測",
+    "followUp": [
+      "神經功能與復健計畫",
+      "膀胱腸道與壓傷預防"
+    ],
+    "redFlags": [
+      "呼吸變弱",
+      "心跳更慢或血壓下降",
+      "體溫異常",
+      "神經平面上升"
+    ]
+  },
+  "explanation": "脊髓損傷後低血壓合併心搏過緩、皮膚溫暖、感覺平面與體溫調節差，符合交感張力喪失。最重要鑑別是合併出血性休克，必須主動排除；也需區分敗血、心因性與藥物作用。處置是脊椎保護、灌流壓維持、排除出血與 ICU 監測。",
+  "sources": [
+    {
+      "title": "休克",
+      "publisher": "臺北榮民總醫院",
+      "url": "https://ihealth.vghtpe.gov.tw/media/324",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

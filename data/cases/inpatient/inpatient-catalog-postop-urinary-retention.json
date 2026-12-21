@@ -1,0 +1,272 @@
+{
+  "id": "inpatient-catalog-postop-urinary-retention",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "麻醉後下腹脹無法解尿",
+  "chiefComplaint": "手術後肚子下腹很脹，一直想尿卻尿不出來。",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "術後",
+    "尿滯留",
+    "麻醉",
+    "腎臟/泌尿"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "術後恢復中"
+    ],
+    "medications": [
+      "鴉片類止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病人手術麻醉後回到病房，數小時未解尿，下腹逐漸脹痛、坐立不安，護理師發現恥骨上膨隆，需評估尿滯留與其他術後併發症。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        88,
+        108
+      ],
+      "sbp": [
+        122,
+        148
+      ],
+      "dbp": [
+        70,
+        88
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-postop-urinary-retention-h-1",
+        "label": "解尿情形",
+        "cost": 5,
+        "result": "術後尚未解尿，有尿意但解不出來。"
+      },
+      {
+        "id": "inpatient-catalog-postop-urinary-retention-h-2",
+        "label": "麻醉與止痛",
+        "cost": 5,
+        "result": "接受脊椎麻醉，術後使用鴉片類止痛。"
+      },
+      {
+        "id": "inpatient-catalog-postop-urinary-retention-h-3",
+        "label": "腹痛性質",
+        "cost": 5,
+        "result": "下腹脹痛為主，無劇烈絞痛或嘔吐。"
+      },
+      {
+        "id": "inpatient-catalog-postop-urinary-retention-h-4",
+        "label": "過去泌尿史",
+        "cost": 5,
+        "result": "平時解尿偶有遲緩，無血尿。"
+      },
+      {
+        "id": "inpatient-catalog-postop-urinary-retention-h-5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "無發燒、傷口滲血或呼吸困難。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-postop-urinary-retention-e-1",
+        "label": "下腹部檢查",
+        "cost": 10,
+        "result": "恥骨上膨隆、觸診脹滿，輕壓有尿意。"
+      },
+      {
+        "id": "inpatient-catalog-postop-urinary-retention-e-2",
+        "label": "手術傷口",
+        "cost": 10,
+        "result": "傷口乾燥，無明顯血腫或滲液。"
+      },
+      {
+        "id": "inpatient-catalog-postop-urinary-retention-e-3",
+        "label": "腸音與腹部",
+        "cost": 10,
+        "result": "腸音存在，腹部柔軟無腹膜徵象。"
+      },
+      {
+        "id": "inpatient-catalog-postop-urinary-retention-e-4",
+        "label": "神經與活動",
+        "cost": 10,
+        "result": "下肢肌力逐漸恢復，尚無法下床活動。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-postop-urinary-retention-diff-1",
+      "name": "AKI",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-postop-urinary-retention-diff-2",
+      "name": "尿路感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-postop-urinary-retention-diff-3",
+      "name": "腸阻塞",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-postop-urinary-retention-diff-4",
+      "name": "腹腔出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "postop-urinary-retention",
+    "name": "術後尿滯留",
+    "englishName": "Postoperative urinary retention",
+    "keyClues": [
+      "麻醉與鴉片類藥物後無法解尿",
+      "恥骨上膨隆與脹痛",
+      "膀胱掃描尿量明顯增加",
+      "無腹膜徵象或出血徵象"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-postop-urinary-retention-inv-1",
+      "name": "膀胱掃描",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "膀胱尿量估計超過500毫升。",
+      "interpretation": "證實膀胱過度充盈，需及時引流。"
+    },
+    {
+      "id": "inpatient-catalog-postop-urinary-retention-inv-2",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐輕微上升。",
+      "interpretation": "評估滯留對腎功能的影響。"
+    },
+    {
+      "id": "inpatient-catalog-postop-urinary-retention-inv-3",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "尿液清澈，無明顯膿尿或血尿。",
+      "interpretation": "降低感染或出血可能性。"
+    },
+    {
+      "id": "inpatient-catalog-postop-urinary-retention-inv-4",
+      "name": "生命徵象與出血評估",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "血壓心跳穩定，血紅素無下降。",
+      "interpretation": "排除腹腔出血。"
+    },
+    {
+      "id": "inpatient-catalog-postop-urinary-retention-inv-5",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 60,
+      "result": "膀胱脹滿，雙腎無水腎。",
+      "interpretation": "必要時確認無阻塞性腎損傷。"
+    },
+    {
+      "id": "inpatient-catalog-postop-urinary-retention-inv-6",
+      "name": "用藥檢視",
+      "category": "clinical",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 15,
+      "result": "近期鴉片類與抗膽鹼藥物使用。",
+      "interpretation": "找出可調整的誘因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "及時間歇導尿引流並記錄尿量，解除膀胱過度充盈",
+      "鼓勵早期活動、調整止痛與可能致滯留的藥物",
+      "監測導尿後尿量與腎功能，避免不必要的長期留置導尿"
+    ],
+    "disposition": "病房處置與觀察，解尿恢復後續術後照護",
+    "avoid": [
+      "長時間等待不引流",
+      "未評估即長期留置導尿管"
+    ],
+    "consultation": [
+      "泌尿科（反覆滯留時）",
+      "麻醉科/疼痛團隊"
+    ],
+    "followUp": [
+      "記錄自解尿量與殘尿",
+      "出院前確認解尿功能"
+    ],
+    "redFlags": [
+      "導尿後仍無尿或血尿",
+      "下腹劇痛、發燒",
+      "腎功能持續惡化"
+    ]
+  },
+  "explanation": "麻醉、鴉片類藥物與活動受限是術後尿滯留常見誘因；下腹脹痛、恥骨上膨隆與膀胱掃描大量尿液可確立方向。需同時排除急性腎損傷、感染、腸阻塞與腹腔出血。及時引流、活動與藥物調整可避免膀胱過度擴張與感染風險。",
+  "sources": [
+    {
+      "title": "運用組合式照護措施降低神經內科加護病房導尿管相關泌尿道感染",
+      "publisher": "衛生福利部疾病管制署/感染控制雜誌",
+      "url": "https://www.cdc.gov.tw/Uploads/archives/8ef4b795-c33d-46c7-88cd-33e5c0f8ff82.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

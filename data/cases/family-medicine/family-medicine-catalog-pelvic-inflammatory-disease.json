@@ -1,0 +1,285 @@
+{
+  "id": "family-medicine-catalog-pelvic-inflammatory-disease",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "下腹痛發燒合併異常分泌物與性交痛",
+  "chiefComplaint": "「下腹痛三天、發燒，分泌物變多有味道，親密時很痛。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "婦科/性傳染",
+    "下腹痛",
+    "發燒",
+    "性傳染",
+    "骨盆痛"
+  ],
+  "patient": {
+    "ageRange": [
+      16,
+      45
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位年輕女性因三天下腹痛、發燒與異常分泌物就診，月經剛結束不久，性交疼痛明顯，擔心感染。",
+    "vitals": {
+      "temp": [
+        38.0,
+        39.2
+      ],
+      "hr": [
+        96,
+        118
+      ],
+      "sbp": [
+        108,
+        130
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "腹痛與發燒",
+        "cost": 5,
+        "result": "雙側下腹持續鈍痛，體溫 38.5 度，活動與性交時加重。"
+      },
+      {
+        "id": "history-2",
+        "label": "分泌物與出血",
+        "cost": 5,
+        "result": "黃色分泌物增加、異味，偶有性交後少量出血。"
+      },
+      {
+        "id": "history-3",
+        "label": "性行為風險",
+        "cost": 5,
+        "result": "近兩個月有新伴侶，保險套使用不一致，伴侶無症狀。"
+      },
+      {
+        "id": "history-4",
+        "label": "月經與懷孕",
+        "cost": 5,
+        "result": "月經上週結束，懷孕檢測待確認，無單側劇痛或暈厥。"
+      },
+      {
+        "id": "history-5",
+        "label": "泌尿與腸胃症狀",
+        "cost": 5,
+        "result": "輕微頻尿，無灼熱；無腹瀉、嘔吐或右下腹劇痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般與腹部",
+        "cost": 10,
+        "result": "發燒，下腹雙側壓痛，無明顯腹膜僵硬。"
+      },
+      {
+        "id": "exam-2",
+        "label": "骨盆檢查",
+        "cost": 10,
+        "result": "子宮頸舉痛明顯，子宮與雙側附件壓痛。"
+      },
+      {
+        "id": "exam-3",
+        "label": "陰道窺鏡檢查",
+        "cost": 10,
+        "result": "子宮頸膿性分泌物，陰道壁輕微發炎。"
+      },
+      {
+        "id": "exam-4",
+        "label": "肋脊角與外陰",
+        "cost": 10,
+        "result": "肋脊角無敲痛，外陰無潰瘍水泡。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-pelvic-inflammatory-disease-diff-1",
+      "name": "子宮外孕",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "下腹痛出血重疊"
+      ],
+      "opposingFeatures": [
+        "發燒分泌物與舉痛突出，仍必須先排除懷孕"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-pelvic-inflammatory-disease-diff-2",
+      "name": "闌尾炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "下腹痛發燒重疊"
+      ],
+      "opposingFeatures": [
+        "雙側痛、分泌物與性接觸風險，右下腹徵象不突出"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-pelvic-inflammatory-disease-diff-3",
+      "name": "卵巢囊腫扭轉",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "急性下腹痛重疊"
+      ],
+      "opposingFeatures": [
+        "疼痛雙側漸進、發燒分泌物，非突發單側劇痛嘔吐"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-pelvic-inflammatory-disease-diff-4",
+      "name": "泌尿道感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "頻尿下腹不適重疊"
+      ],
+      "opposingFeatures": [
+        "骨盆壓痛與分泌物明顯，泌尿症狀輕"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "pelvic-inflammatory-disease",
+    "name": "骨盆腔發炎",
+    "englishName": "Pelvic inflammatory disease",
+    "keyClues": [
+      "子宮頸舉痛",
+      "附件壓痛",
+      "分泌物增多",
+      "性接觸風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "尿液懷孕檢測",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "陰性。",
+      "interpretation": "排除子宮外孕等懷孕相關急症。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "披衣菌／淋病 NAAT",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 1440,
+      "result": "子宮頸檢體披衣菌陽性，淋病陰性。",
+      "interpretation": "支持性傳染病原上行感染。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "血液常規與 CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球與 CRP 上升。",
+      "interpretation": "顯示全身發炎。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "骨盆超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "子宮附件無明顯膿瘍或扭轉徵象，骨盆少量積液。",
+      "interpretation": "排除輸卵管卵巢膿瘍與扭轉。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "尿液分析與培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 2880,
+      "result": "少量白血球，培養追蹤。",
+      "interpretation": "排除合併泌尿感染。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "HIV 與梅毒篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 1440,
+      "result": "經同意篩檢並追蹤結果。",
+      "interpretation": "性傳染風險整體評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "及早開始涵蓋常見病原的經驗性抗生素原則治療，不等待 NAAT 結果",
+      "衛教伴侶通知、檢查與治療，治療期間避免性行為",
+      "評估住院需求：懷孕、高燒、嘔吐、膿瘍或門診治療無改善者"
+    ],
+    "avoid": [
+      "避免只治療本人而忽略伴侶",
+      "避免症狀稍緩就自行停藥"
+    ],
+    "consultation": [
+      "婦產科",
+      "感染科（抗藥性或合併感染）"
+    ],
+    "disposition": "門診治療並四十八至七十二小時追蹤；嚴重或懷孕者住院／急診",
+    "followUp": [
+      "三天內回診確認退燒與腹痛改善",
+      "伴侶治療確認與再次篩檢安排"
+    ],
+    "redFlags": [
+      "腹痛加劇、嘔吐或暈厥",
+      "持續高燒、肩痛或異常出血",
+      "懷孕檢測陽性合併腹痛"
+    ]
+  },
+  "explanation": "年輕女性下腹痛、發燒、膿性分泌物、子宮頸舉痛與附件壓痛，加上性接觸風險與披衣菌陽性，符合骨盆腔發炎。子宮外孕必須以懷孕檢測排除，扭轉多為突發單側劇痛，闌尾炎疼痛定位不同。及早治療與伴侶處理可降低不孕等後遺症。",
+  "sources": [
+    {
+      "title": "長庚醫訊：乳酸菌與婦女生殖健康",
+      "publisher": "長庚紀念醫院",
+      "url": "https://www.cgmh.org.tw/cgmn/category.asp?id_seq=1207012",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

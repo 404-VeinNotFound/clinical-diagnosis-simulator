@@ -1,0 +1,265 @@
+{
+  "id": "inpatient-catalog-daptomycin-eosinophilic-pneumonia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "抗生素治療三週後乾咳與低血氧",
+  "chiefComplaint": "「咳了好幾天，越來越喘，痰卻很少。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "抗生素相關",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "菌血症治療中",
+      "高血壓"
+    ],
+    "medications": [
+      "daptomycin 靜脈注射"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院接受靜脈抗生素治療約三週的病患，近兩天乾咳、活動後喘，氧氣需求逐漸上升，胸部影像出現雙側浸潤，原感染部位卻已改善。",
+    "vitals": {
+      "temp": [
+        38,
+        38.8
+      ],
+      "hr": [
+        102,
+        118
+      ],
+      "sbp": [
+        118,
+        138
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        88,
+        93
+      ],
+      "rr": [
+        24,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "症狀時程",
+        "cost": 5,
+        "result": "乾咳與喘在用藥約三週後逐漸出現，近兩天明顯。"
+      },
+      {
+        "id": "h2",
+        "label": "痰與感染徵象",
+        "cost": 5,
+        "result": "痰量很少、非膿痰，原感染處紅腫疼痛已消退。"
+      },
+      {
+        "id": "h3",
+        "label": "用藥史",
+        "cost": 5,
+        "result": "daptomycin 已使用約三週，近期無新藥。"
+      },
+      {
+        "id": "h4",
+        "label": "過敏與氣喘史",
+        "cost": 5,
+        "result": "過去無氣喘，否認新食物或環境暴露。"
+      },
+      {
+        "id": "h5",
+        "label": "心臟症狀",
+        "cost": 5,
+        "result": "無端坐呼吸、夜間陣發喘或下肢水腫增加。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "雙肺散在囉音，無局部支氣管呼吸音。"
+      },
+      {
+        "id": "e2",
+        "label": "呼吸狀態",
+        "cost": 10,
+        "result": "說話略喘，使用鼻導管氧氣。"
+      },
+      {
+        "id": "e3",
+        "label": "心臟與水腫",
+        "cost": 10,
+        "result": "頸靜脈不怒張，無第三心音，下肢無新水腫。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚與原感染處",
+        "cost": 10,
+        "result": "無皮疹，原感染部位已無紅熱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-daptomycin-eosinophilic-pneumonia-diff-1",
+      "name": "院內肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-daptomycin-eosinophilic-pneumonia-diff-2",
+      "name": "心衰竭",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-daptomycin-eosinophilic-pneumonia-diff-3",
+      "name": "ARDS",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-daptomycin-eosinophilic-pneumonia-diff-4",
+      "name": "其他藥物肺炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "daptomycin-eosinophilic-pneumonia",
+    "name": "Daptomycin 嗜伊紅肺炎",
+    "englishName": "Daptomycin-induced eosinophilic pneumonia",
+    "keyClues": [
+      "周邊嗜伊紅血症",
+      "停藥改善",
+      "無感染證據",
+      "雙側浸潤合併低血氧",
+      "停藥後改善"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "CBC 與白血球分類",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球輕升，嗜伊紅性球比例與絕對值明顯上升。",
+      "interpretation": "嗜伊紅血症提示藥物相關肺部發炎，需與感染鑑別。"
+    },
+    {
+      "id": "inv-2",
+      "name": "胸部電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "雙側周邊為主的毛玻璃與實變浸潤，無明顯肋膜積液。",
+      "interpretation": "分布型態支持嗜伊紅性肺炎而非單純心衰竭。"
+    },
+    {
+      "id": "inv-3",
+      "name": "痰液與血液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "痰培養無優勢菌，血培養陰性。",
+      "interpretation": "缺乏感染證據，降低院內肺炎可能性。"
+    },
+    {
+      "id": "inv-4",
+      "name": "BNP 與心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "BNP 未明顯上升，心室功能與既往相近。",
+      "interpretation": "不支持急性心衰竭為主因。"
+    },
+    {
+      "id": "inv-5",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "低血氧，肺泡-動脈氧差擴大。",
+      "interpretation": "量化氧合障礙並指導氧療。"
+    },
+    {
+      "id": "inv-6",
+      "name": "支氣管肺泡灌洗（視需要）",
+      "category": "procedure",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "灌洗液嗜伊紅性球比例高，微生物檢查陰性。",
+      "interpretation": "在診斷不明或需排除感染時有助確認。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即與感染科討論停用可疑藥物並更換替代抗生素",
+      "給氧並監測血氧，依氧合評估類固醇治療",
+      "停藥後追蹤症狀、嗜伊紅數與影像變化"
+    ],
+    "disposition": "住院病房密切監測，氧合惡化則轉高依賴/加護單位",
+    "avoid": [
+      "勿在未評估下繼續原藥並單純升級抗生素",
+      "勿忽略藥物時間軸"
+    ],
+    "consultation": [
+      "感染科",
+      "胸腔科"
+    ],
+    "followUp": [
+      "嗜伊紅數與胸部影像追蹤",
+      "藥物不良反應紀錄與衛教"
+    ],
+    "redFlags": [
+      "氧氣需求快速上升",
+      "高燒、膿痰或血壓下降提示感染"
+    ]
+  },
+  "explanation": "用藥三週後乾咳、低血氧、雙側浸潤合併周邊嗜伊紅血症，且培養陰性、無充血徵象，最符合藥物誘發嗜伊紅肺炎。院內肺炎多有膿痰與培養證據；心衰竭有充血與 BNP 上升；ARDS 通常氧合更差且有明確誘因。停藥、氧療與類固醇評估為核心。",
+  "sources": [
+    {
+      "title": "Cubicin 藥品仿單",
+      "publisher": "台灣東洋藥品工業股份有限公司",
+      "url": "https://ch.tty.com.tw/rwd1181/store/F3/Cubicin.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

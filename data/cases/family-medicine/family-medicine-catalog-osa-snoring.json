@@ -1,0 +1,290 @@
+{
+  "id": "family-medicine-catalog-osa-snoring",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "大聲打鼾呼吸暫停晨頭痛嗜睡",
+  "chiefComplaint": "「我太太說我打鼾很大聲，還會突然沒呼吸，早上頭痛白天一直想睡。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "打鼾",
+    "睡眠呼吸中止",
+    "嗜睡",
+    "睡眠"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      70
+    ],
+    "sex": "male",
+    "background": [
+      "高血壓",
+      "肥胖"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "中年男性大聲打鼾、目睹呼吸暫停、晨起頭痛與日間嗜睡，血壓控制不佳。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        62,
+        88
+      ],
+      "sbp": [
+        112,
+        138
+      ],
+      "dbp": [
+        66,
+        86
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "夜間症狀",
+        "cost": 5,
+        "result": "打鼾多年，家人目睹呼吸暫停與喘醒。"
+      },
+      {
+        "id": "history-2",
+        "label": "日間嗜睡",
+        "cost": 5,
+        "result": "開會想睡，開車需停休息。"
+      },
+      {
+        "id": "history-3",
+        "label": "晨起症狀",
+        "cost": 5,
+        "result": "口乾、頭痛、注意力差。"
+      },
+      {
+        "id": "history-4",
+        "label": "體重共病",
+        "cost": 5,
+        "result": "體重增加，高血壓與血糖偏高。"
+      },
+      {
+        "id": "history-5",
+        "label": "酒精鎮靜藥",
+        "cost": 5,
+        "result": "睡前偶飲酒，無安眠藥。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "體型頸圍",
+        "cost": 10,
+        "result": "BMI 高，頸圍粗。"
+      },
+      {
+        "id": "exam-2",
+        "label": "口咽檢查",
+        "cost": 10,
+        "result": "軟顎低、懸雍垂長，扁桃體中度。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "血壓偏高，肺部清晰。"
+      },
+      {
+        "id": "exam-4",
+        "label": "神經狀態",
+        "cost": 10,
+        "result": "嗜睡但定向正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-osa-snoring-diff-1",
+      "name": "失眠症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「大聲打鼾呼吸暫停晨頭痛嗜睡」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-osa-snoring-diff-2",
+      "name": "甲狀腺低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「大聲打鼾呼吸暫停晨頭痛嗜睡」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-osa-snoring-diff-3",
+      "name": "憂鬱",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「大聲打鼾呼吸暫停晨頭痛嗜睡」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-osa-snoring-diff-4",
+      "name": "猝睡症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「大聲打鼾呼吸暫停晨頭痛嗜睡」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "osa-snoring",
+    "name": "阻塞性睡眠呼吸中止症",
+    "englishName": "Obstructive sleep apnea",
+    "keyClues": [
+      "大聲打鼾與目睹暫停",
+      "晨頭痛與日間嗜睡",
+      "肥胖頸圍大與高血壓"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "STOP-Bang",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "多項陽性，屬高風險。",
+      "interpretation": "篩檢而非確診。"
+    },
+    {
+      "id": "inv-2",
+      "name": "Epworth 嗜睡量表",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "分數偏高。",
+      "interpretation": "量化日間嗜睡。"
+    },
+    {
+      "id": "inv-3",
+      "name": "睡眠多項生理檢查 PSG",
+      "category": "sleep-study",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "呼吸中止低通氣指數中重度升高，血氧下降。",
+      "interpretation": "確診與嚴重度分級。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血壓與血糖血脂",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血壓控制不佳，血糖血脂偏高。",
+      "interpretation": "心代謝共病評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "TSH",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "甲狀腺功能正常。",
+      "interpretation": "較不支持甲低主因。"
+    },
+    {
+      "id": "inv-6",
+      "name": "心電圖",
+      "category": "cardiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "竇性心律，無明顯缺血。",
+      "interpretation": "心血管基線。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "轉介睡眠門診評估 CPAP 與口腔裝置等治療。",
+      "減重、側睡、避免睡前酒精與鎮靜藥。",
+      "駕駛安全衛教，嗜睡時不要開車。"
+    ],
+    "avoid": [
+      "避免睡前酒精安眠藥",
+      "避免嗜睡駕駛"
+    ],
+    "consultation": [
+      "睡眠門診",
+      "耳鼻喉科（結構評估）"
+    ],
+    "disposition": "門診轉介睡眠檢查；嚴重嗜睡或心肺症狀加速評估。",
+    "followUp": [
+      "追蹤 PSG 與治療依從性",
+      "監測血壓血糖"
+    ],
+    "redFlags": [
+      "開車睡著",
+      "夜間胸痛呼吸困難",
+      "晨起意識混亂"
+    ]
+  },
+  "explanation": "打鼾、目睹暫停、晨頭痛嗜睡與肥胖高血壓，高度指向睡眠呼吸中止。失眠、甲低、憂鬱與猝睡症型態不同。PSG 確診後治療可改善嗜睡與血壓。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "睡眠呼吸中止症臨床指引",
+      "publisher": "台灣睡眠醫學學會/衛生福利部",
+      "url": "http://www.tssm.org.tw/file/OSA%E5%95%8F%E8%A8%BA%E6%8C%87%E5%BC%9520150608.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

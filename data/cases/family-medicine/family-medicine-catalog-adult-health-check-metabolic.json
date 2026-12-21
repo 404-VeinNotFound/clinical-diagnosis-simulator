@@ -1,0 +1,266 @@
+{
+  "id": "family-medicine-catalog-adult-health-check-metabolic",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "健檢血壓血糖血脂偏高",
+  "chiefComplaint": "沒不舒服報告紅字要吃藥嗎",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "預防保健",
+    "代謝"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      64
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "三十八歲預防保健血壓血糖血脂偏高無症狀，久坐外食少運動擔心三高終身藥。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        72,
+        94
+      ],
+      "sbp": [
+        128,
+        152
+      ],
+      "dbp": [
+        80,
+        98
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        19
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "健檢",
+        "cost": 5,
+        "result": "血壓血糖血脂高肝腎待解讀。"
+      },
+      {
+        "id": "history-2",
+        "label": "生活",
+        "cost": 5,
+        "result": "久坐外食高鹽糖少運動睡眠不足。"
+      },
+      {
+        "id": "history-3",
+        "label": "家族",
+        "cost": 5,
+        "result": "父母高血壓糖尿病早發待查。"
+      },
+      {
+        "id": "history-4",
+        "label": "症狀",
+        "cost": 5,
+        "result": "無胸痛喘口渴多尿水腫。"
+      },
+      {
+        "id": "history-5",
+        "label": "菸酒藥",
+        "cost": 5,
+        "result": "偶酒未菸無類固醇。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "血壓複測",
+        "cost": 10,
+        "result": "休息仍高居家確認。"
+      },
+      {
+        "id": "exam-2",
+        "label": "體重腰圍",
+        "cost": 10,
+        "result": "過重腰圍大。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心肺",
+        "cost": 10,
+        "result": "規則清無水腫。"
+      },
+      {
+        "id": "exam-4",
+        "label": "甲狀腺皮膚",
+        "cost": 10,
+        "result": "未腫無黑棘皮。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-adult-health-check-metabolic-diff-1",
+      "name": "白袍高血壓",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-adult-health-check-metabolic-diff-2",
+      "name": "甲狀腺低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-adult-health-check-metabolic-diff-3",
+      "name": "藥物影響",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-adult-health-check-metabolic-diff-4",
+      "name": "家族性高膽固醇",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "adult-health-check-metabolic",
+    "name": "成人健檢三高與肝腎異常解讀",
+    "englishName": "Adult preventive health check interpretation",
+    "keyClues": [
+      "多項代謝偏高",
+      "久坐外食少運動",
+      "家族三高",
+      "複檢非單次定論"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-adult-health-check-metabolic-inv-1",
+      "name": "居家門診血壓",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "多次偏高。",
+      "interpretation": "排除白袍確認。"
+    },
+    {
+      "id": "family-medicine-catalog-adult-health-check-metabolic-inv-2",
+      "name": "血糖糖化複檢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "血糖高糖化待確認。",
+      "interpretation": "區分前期糖尿病。"
+    },
+    {
+      "id": "family-medicine-catalog-adult-health-check-metabolic-inv-3",
+      "name": "血脂複檢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "LDL三酸甘油高。",
+      "interpretation": "心血管風險門檻。"
+    },
+    {
+      "id": "family-medicine-catalog-adult-health-check-metabolic-inv-4",
+      "name": "腎功能尿蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "腎正常尿蛋白待查。",
+      "interpretation": "腎損傷風險。"
+    },
+    {
+      "id": "family-medicine-catalog-adult-health-check-metabolic-inv-5",
+      "name": "肝功能肝炎資格",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "肝略高確認資格。",
+      "interpretation": "健檢篩檢機會。"
+    },
+    {
+      "id": "family-medicine-catalog-adult-health-check-metabolic-inv-6",
+      "name": "甲狀腺",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "無症狀視需要。",
+      "interpretation": "排除低下血脂。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "複檢確認整體心血管風險是否藥物",
+      "飲食運動減重睡眠菸酒計畫",
+      "追蹤間隔居家血壓紅旗"
+    ],
+    "disposition": "門診複檢生活介入必要藥物",
+    "avoid": [
+      "單次終身標籤用藥",
+      "保健品取代追蹤"
+    ],
+    "consultation": [
+      "營養師",
+      "內分泌心臟高風險"
+    ],
+    "followUp": [
+      "數週月複檢三高",
+      "年度健檢癌篩盤點"
+    ],
+    "redFlags": [
+      "胸痛喘神經症狀",
+      "血壓極高頭痛視力變",
+      "口渴多尿體重降"
+    ]
+  },
+  "explanation": "無症狀多項偏高重點複檢風險生活介入。白袍甲狀腺藥物家族高膽固醇鑑別。下一步居家血壓複檢腎尿蛋白肝炎資格。",
+  "sources": [
+    {
+      "title": "成人預防保健",
+      "publisher": "衛生福利部國民健康署",
+      "url": "https://www.hpa.gov.tw/189/s",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，敘述與數值虛構，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

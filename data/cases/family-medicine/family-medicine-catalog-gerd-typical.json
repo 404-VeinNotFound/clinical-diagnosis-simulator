@@ -1,0 +1,263 @@
+{
+  "id": "family-medicine-catalog-gerd-typical",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "飯後平躺胸口灼熱酸水逆流",
+  "chiefComplaint": "吃飽或躺下胸口就火燒，還有酸水衝上來，晚上常被嗆醒",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腸胃"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      75
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人飯後與平躺胸口灼熱、酸水逆流數月，晚餐吃多更明顯，無吞嚥困難或體重下降。他擔心是不是心臟問題。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        68,
+        84
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "灼熱與逆流",
+        "cost": 5,
+        "result": "胸骨後灼熱、酸水逆流，飯後平躺加重，坐起稍緩。"
+      },
+      {
+        "id": "history-2",
+        "label": "誘因",
+        "cost": 5,
+        "result": "晚餐過飽、油膩食物、咖啡與體重增加後加重。"
+      },
+      {
+        "id": "history-3",
+        "label": "警訊篩檢",
+        "cost": 5,
+        "result": "無吞嚥困難、嘔血、黑便、體重下降或貧血症狀。"
+      },
+      {
+        "id": "history-4",
+        "label": "胸痛鑑別",
+        "cost": 5,
+        "result": "疼痛非運動誘發，無放射至手臂下巴、冒冷汗或喘。"
+      },
+      {
+        "id": "history-5",
+        "label": "夜間症狀",
+        "cost": 5,
+        "result": "夜間咳嗽、聲音沙啞，偶酸水嗆醒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心律規則，肺部清，無水腫。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "上腹輕壓不適，無腫塊或明顯壓痛。"
+      },
+      {
+        "id": "exam-3",
+        "label": "咽喉檢查",
+        "cost": 10,
+        "result": "喉部輕紅，無潰瘍。"
+      },
+      {
+        "id": "exam-4",
+        "label": "一般與 BMI",
+        "cost": 10,
+        "result": "BMI 過重，血壓偏高。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-gerd-typical-diff-1",
+      "name": "心絞痛",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-gerd-typical-diff-2",
+      "name": "功能性消化不良",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-gerd-typical-diff-3",
+      "name": "消化性潰瘍",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-gerd-typical-diff-4",
+      "name": "食道炎其他原因",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "gerd-typical",
+    "name": "胃食道逆流",
+    "englishName": "Gastro-oesophageal reflux disease",
+    "keyClues": [
+      "火燒心",
+      "夜間加重",
+      "肥胖/晚餐誘發",
+      "無警訊"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-gerd-typical-inv-1",
+      "name": "警訊與胸痛風險評估",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "無警訊，胸痛型態不典型心絞痛。",
+      "interpretation": "決定是否需心臟檢查或胃鏡。"
+    },
+    {
+      "id": "family-medicine-catalog-gerd-typical-inv-2",
+      "name": "心電圖",
+      "category": "cardiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 10,
+      "result": "竇性心律，無缺血變化。",
+      "interpretation": "降低急性心臟原因，但不排除所有心絞痛。"
+    },
+    {
+      "id": "family-medicine-catalog-gerd-typical-inv-3",
+      "name": "CBC",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血紅素正常。",
+      "interpretation": "無貧血警訊。"
+    },
+    {
+      "id": "family-medicine-catalog-gerd-typical-inv-4",
+      "name": "胃鏡",
+      "category": "specialist-exam",
+      "priority": "optional",
+      "cost": 80,
+      "timeMinutes": 30,
+      "result": "目前無警訊，暫緩；治療無效或警訊出現再安排。",
+      "interpretation": "評估食道炎與其他病變。"
+    },
+    {
+      "id": "family-medicine-catalog-gerd-typical-inv-5",
+      "name": "幽門螺旋桿菌檢測",
+      "category": "microbiology",
+      "priority": "optional",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "依消化不良共存與否評估。",
+      "interpretation": "與逆流治療決策相關性有限。"
+    },
+    {
+      "id": "family-medicine-catalog-gerd-typical-inv-6",
+      "name": "24 小時酸鹼監測",
+      "category": "specialist-exam",
+      "priority": "optional",
+      "cost": 100,
+      "timeMinutes": 1440,
+      "result": "未安排。",
+      "interpretation": "診斷不確定或治療無效時考慮。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "生活型態衛教：減重、避免晚餐過飽與睡前進食、抬高床頭",
+      "PPI 試驗／治療依指引評估並說明服用時機",
+      "胸痛警訊衛教，運動誘發胸痛立即就醫"
+    ],
+    "disposition": "門診追蹤治療反應",
+    "avoid": [
+      "避免長期自行服藥不追蹤警訊",
+      "避免把所有胸痛都歸因於逆流"
+    ],
+    "consultation": [
+      "必要時胃腸科"
+    ],
+    "followUp": [
+      "4–8 週評估症狀與用藥",
+      "警訊出現安排胃鏡"
+    ],
+    "redFlags": [
+      "運動誘發胸痛、冒冷汗或放射痛",
+      "吞嚥困難、嘔血、黑便或體重下降"
+    ]
+  },
+  "explanation": "飯後平躺火燒心與酸水逆流、無警訊，符合胃食道逆流。心絞痛多運動誘發與放射痛，功能性消化不良以上腹脹早飽為主，潰瘍多上腹痛與出血，食道炎其他原因需吞嚥痛或免疫因素。先生活型態與 PPI 評估並保留警訊追蹤。",
+  "sources": [
+    {
+      "title": "Gastro-oesophageal reflux disease and dyspepsia in adults: investigation and management - Recommendations",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "url": "https://www.nice.org.uk/guidance/cg184/chapter/Recommendations",
+      "sourceRegion": "global",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為虛構合成，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

@@ -1,0 +1,271 @@
+{
+  "id": "family-medicine-catalog-rsv-older",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "七十六歲肺不好，RSV 疫苗適合嗎",
+  "chiefComplaint": "感冒就喘很久，聽說新疫苗不知道該不該打",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "老年",
+    "疫苗",
+    "肺病"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "慢性肺病",
+      "高血壓"
+    ],
+    "medications": [
+      "吸入藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "七十六歲慢性肺病問 RSV 疫苗，擔心費用副作用，分不清流感新冠差別，家人想減住院。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        74,
+        96
+      ],
+      "sbp": [
+        112,
+        134
+      ],
+      "dbp": [
+        68,
+        86
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "共病",
+        "cost": 5,
+        "result": "慢性肺病高血壓，冬季感染曾急診。"
+      },
+      {
+        "id": "history-2",
+        "label": "現況",
+        "cost": 5,
+        "result": "輕咳無發燒喘如平常。"
+      },
+      {
+        "id": "history-3",
+        "label": "接種",
+        "cost": 5,
+        "result": "流感新冠按時肺炎待查。"
+      },
+      {
+        "id": "history-4",
+        "label": "過敏",
+        "cost": 5,
+        "result": "無嚴重過敏。"
+      },
+      {
+        "id": "history-5",
+        "label": "價值",
+        "cost": 5,
+        "result": "在意住院費用效益不確定。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "呼吸",
+        "cost": 10,
+        "result": "略快散哮鳴血氧略低穩定。"
+      },
+      {
+        "id": "exam-2",
+        "label": "一般",
+        "cost": 10,
+        "result": "尚可無窘迫。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心臟",
+        "cost": 10,
+        "result": "規則下肢輕水腫。"
+      },
+      {
+        "id": "exam-4",
+        "label": "注射部位",
+        "cost": 10,
+        "result": "上臂完整。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-rsv-older-diff-1",
+      "name": "急性疾病",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-rsv-older-diff-2",
+      "name": "嚴重過敏",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-rsv-older-diff-3",
+      "name": "流感/新冠混淆",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-rsv-older-diff-4",
+      "name": "接種紀錄/時程誤判需核對",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "rsv-older",
+    "name": "老年RSV疫苗共享決策",
+    "englishName": "RSV vaccination in older adults",
+    "keyClues": [
+      "高齡慢性肺病",
+      "冬季感染曾急診",
+      "需區分其他疫苗",
+      "共享決策"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-rsv-older-inv-1",
+      "name": "共病風險",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "高齡肺病惡化風險高。",
+      "interpretation": "討論效益時機。"
+    },
+    {
+      "id": "family-medicine-catalog-rsv-older-inv-2",
+      "name": "接種盤點",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "流感新冠已打肺炎待核。",
+      "interpretation": "避免混淆保護範圍。"
+    },
+    {
+      "id": "family-medicine-catalog-rsv-older-inv-3",
+      "name": "過敏評估",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "無嚴重過敏。",
+      "interpretation": "篩禁忌。"
+    },
+    {
+      "id": "family-medicine-catalog-rsv-older-inv-4",
+      "name": "急性疾病",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "無發燒喘基線。",
+      "interpretation": "中重度延後治療。"
+    },
+    {
+      "id": "family-medicine-catalog-rsv-older-inv-5",
+      "name": "血氧肺功能",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "血氧略低阻塞變化。",
+      "interpretation": "量化基線。"
+    },
+    {
+      "id": "family-medicine-catalog-rsv-older-inv-6",
+      "name": "病毒檢測",
+      "category": "microbiology",
+      "priority": "optional",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無急性發燒未常規。",
+      "interpretation": "不改變決策。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "共享決策說明效益反應費用最新建議尊重選擇",
+      "盤點流感新冠肺炎疫苗不互相取代",
+      "衛教感染紅旗肺病惡化計畫"
+    ],
+    "disposition": "門診共享決策接種預約肺病追蹤",
+    "avoid": [
+      "宣傳保證不感染",
+      "急性惡化只談疫苗延誤治療"
+    ],
+    "consultation": [
+      "胸腔科控制不佳"
+    ],
+    "followUp": [
+      "反應呼吸追蹤",
+      "流感季前盤點"
+    ],
+    "redFlags": [
+      "喘加重血氧降發紫",
+      "高燒胸痛意識改變",
+      "嚴重過敏"
+    ]
+  },
+  "explanation": "高齡心肺共病 RSV 住院風險高，依最新建議風險費用共享決策。急性嚴重過敏排除；混淆靠盤點澄清。重點誠實效益不確定與其他照護。",
+  "sources": [
+    {
+      "title": "成人也要打疫苗：50歲後最該打的疫苗",
+      "publisher": "義大醫院家庭暨社區醫學部陳昱彰醫師",
+      "url": "https://www.drcyc.io/blog/adult-vaccines-guide/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，敘述與數值虛構，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

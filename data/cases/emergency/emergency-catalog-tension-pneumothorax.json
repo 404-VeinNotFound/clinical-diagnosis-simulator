@@ -1,0 +1,291 @@
+{
+  "id": "emergency-catalog-tension-pneumothorax",
+  "version": 1,
+  "setting": "emergency",
+  "title": "突發胸痛喘不過氣、血壓下降",
+  "chiefComplaint": "「右邊胸口突然刺痛，越來越喘，快吸不到氣！」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "呼吸困難",
+    "胸痛",
+    "休克",
+    "胸腔急症"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      40
+    ],
+    "sex": "male",
+    "background": [
+      "高瘦體型"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高瘦年輕男性運動後突發右側胸痛與呼吸困難，送達時呼吸急促、血氧下降、血壓偏低，右側胸廓起伏明顯減少。",
+    "vitals": {
+      "temp": [
+        36.2,
+        36.8
+      ],
+      "hr": [
+        122,
+        142
+      ],
+      "sbp": [
+        78,
+        98
+      ],
+      "dbp": [
+        48,
+        64
+      ],
+      "spo2": [
+        84,
+        91
+      ],
+      "rr": [
+        28,
+        36
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "約三十分鐘前打球時右胸突然刺痛，隨即越來越喘。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀特徵",
+        "cost": 5,
+        "result": "疼痛位於右側胸部，吸氣時加劇，休息未改善。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "伴隨頭暈、冒汗與心悸；無咳嗽、發燒或咳血。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "過去曾有一次輕微胸痛自行緩解；無氣喘病史、無藥物過敏。"
+      },
+      {
+        "id": "history-5",
+        "label": "危險因子與接觸史",
+        "cost": 5,
+        "result": "無胸部外傷、手術或近期長途旅行。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "胸部視診與觸診",
+        "cost": 10,
+        "result": "右側胸廓起伏減少，叩診呈過清音，氣管略向左偏移。"
+      },
+      {
+        "id": "exam-2",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "右側呼吸音幾乎消失，左側呼吸音正常，無喘鳴。"
+      },
+      {
+        "id": "exam-3",
+        "label": "頸部與心臟",
+        "cost": 10,
+        "result": "頸靜脈怒張，心跳快，心音位置略偏移。"
+      },
+      {
+        "id": "exam-4",
+        "label": "皮膚與四肢",
+        "cost": 10,
+        "result": "皮膚蒼白濕冷，嘴唇略發紺，四肢脈搏偏弱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-tension-pneumothorax-diff-1",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-tension-pneumothorax-diff-2",
+      "name": "心包填塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-tension-pneumothorax-diff-3",
+      "name": "氣喘",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-tension-pneumothorax-diff-4",
+      "name": "STEMI",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "tension-pneumothorax",
+    "name": "張力性氣胸",
+    "englishName": "Tension pneumothorax",
+    "keyClues": [
+      "單側呼吸音消失",
+      "頸靜脈怒張",
+      "低血氧",
+      "氣管偏移與頸靜脈怒張",
+      "低血壓合併低血氧"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "臨床評估與生命徵象監測",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "低血氧、低血壓、心跳快，右側呼吸音消失合併氣管偏移。",
+      "interpretation": "已符合張力狀態的臨床圖像，不應等待影像才處置。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "床邊肺部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "右側肺滑動消失，可見條碼徵象；左側正常。",
+      "interpretation": "支持右側胸腔積氣，但不穩定時不能延誤減壓。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "胸部 X 光（減壓後）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "減壓後右肺部分復張，胸管位置適當，無明顯縱膈偏移。",
+      "interpretation": "確認治療反應與胸管位置。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "血液氣體與乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血氧低，乳酸上升。",
+      "interpretation": "反映通氣與灌流受損程度。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "12導程心電圖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心搏過速，無缺血性 ST 變化。",
+      "interpretation": "不支持心肌缺血為主因。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "血液常規與生化",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "大致正常。",
+      "interpretation": "作為住院與處置前基準。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即給氧並進行緊急胸腔減壓，隨後放置胸管引流。",
+      "持續監測血壓與血氧，準備進階呼吸支持與復甦設備。",
+      "減壓後影像確認肺復張與胸管位置，會診胸腔外科。"
+    ],
+    "avoid": [
+      "不要等待胸部 X 光才減壓",
+      "避免正壓通氣未減壓時加重張力狀態"
+    ],
+    "consultation": [
+      "胸腔外科",
+      "重症醫學科"
+    ],
+    "disposition": "住院監測，胸管引流與專科追蹤",
+    "followUp": [
+      "追蹤肺復張與漏氣情形",
+      "出院衛教：避免潛水，飛行前諮詢醫師"
+    ],
+    "redFlags": [
+      "再次喘、血氧下降或血壓下降",
+      "胸管引流異常或皮下氣腫擴大",
+      "意識改變"
+    ]
+  },
+  "explanation": "單側呼吸音消失、過清音、氣管偏移、頸靜脈怒張合併低血壓與低血氧，是張力性氣胸的臨床診斷，處置不能等待影像。肺栓塞與心包填塞也會造成阻塞性休克，但單側胸部徵象明確指向胸腔積氣。立即減壓與胸管引流是救命步驟。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "氣胸",
+      "publisher": "臺北榮民總醫院胸腔外科",
+      "url": "https://wd.vghtpe.gov.tw/cs/Fpage.action?muid=1339&fid=904",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

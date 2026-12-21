@@ -1,0 +1,298 @@
+{
+  "id": "inpatient-catalog-fall-hip-fracture",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "浴室跌倒後髖痛患肢縮短外旋",
+  "chiefComplaint": "「在浴室跌倒，髖部痛到不能動，腳好像變短了。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院",
+    "浴室跌倒",
+    "髖痛",
+    "無法負重",
+    "跌倒",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      78,
+      98
+    ],
+    "sex": "any",
+    "background": [
+      "骨質疏鬆",
+      "高血壓"
+    ],
+    "medications": [
+      "降血壓藥",
+      "鈣/維生素 D"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡住院病人在浴室跌倒後髖部劇痛、無法負重，患肢縮短外旋，有骨質疏鬆，疼痛使她躁動不安。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        96,
+        118
+      ],
+      "sbp": [
+        132,
+        158
+      ],
+      "dbp": [
+        72,
+        90
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "跌倒經過",
+        "cost": 5,
+        "result": "浴室地面濕滑跌倒，髖部直接撞擊。"
+      },
+      {
+        "id": "h2",
+        "label": "疼痛負重",
+        "cost": 5,
+        "result": "髖痛劇烈，無法站立負重。"
+      },
+      {
+        "id": "h3",
+        "label": "骨骼健康",
+        "cost": 5,
+        "result": "骨質疏鬆，未規律治療，曾腕部骨折。"
+      },
+      {
+        "id": "h4",
+        "label": "意識",
+        "cost": 5,
+        "result": "跌倒前無暈厥心悸，意識清楚。"
+      },
+      {
+        "id": "h5",
+        "label": "用藥出血",
+        "cost": 5,
+        "result": "未使用抗凝血劑，無頭部撞擊。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "患肢姿勢",
+        "cost": 10,
+        "result": "患肢縮短、外旋，髖部壓痛。"
+      },
+      {
+        "id": "e2",
+        "label": "活動",
+        "cost": 10,
+        "result": "髖關節活動劇痛，不敢移動。"
+      },
+      {
+        "id": "e3",
+        "label": "神經血管",
+        "cost": 10,
+        "result": "足背脈搏可觸，感覺大致正常。"
+      },
+      {
+        "id": "e4",
+        "label": "其他傷勢",
+        "cost": 10,
+        "result": "手腕輕擦傷，頭部無血腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-fall-hip-fracture-diff-1",
+      "name": "骨盆骨折",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與骨盆骨折重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "影像骨折位置可區分骨盆骨折"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fall-hip-fracture-diff-2",
+      "name": "髖脫位",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與髖脫位重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "縮短外旋與骨折影像不支持脫位主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fall-hip-fracture-diff-3",
+      "name": "肌肉拉傷",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與肌肉拉傷重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無法負重與姿勢異常不像肌肉拉傷"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fall-hip-fracture-diff-4",
+      "name": "病理性骨折",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與病理性骨折重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "需評估骨病變，但跌倒機轉明確"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "fall-hip-fracture",
+    "name": "跌倒髖部骨折",
+    "englishName": "Hip fracture after inpatient fall",
+    "keyClues": [
+      "無法負重",
+      "骨質疏鬆",
+      "譫妄風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "髖部與骨盆 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "股骨頸/轉子間骨折影像。",
+      "interpretation": "確認骨折型態與手術計畫。"
+    },
+    {
+      "id": "inv-2",
+      "name": "CBC 與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素輕降，凝血正常。",
+      "interpretation": "手術與出血評估。"
+    },
+    {
+      "id": "inv-3",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "大致正常，輕微脫水。",
+      "interpretation": "麻醉前評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "竇性心律。",
+      "interpretation": "手術風險評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "疼痛與譫妄評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "疼痛分數高，CAM 目前陰性。",
+      "interpretation": "止痛與譫妄預防。"
+    },
+    {
+      "id": "inv-6",
+      "name": "跌倒原因篩檢",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "視力差、夜間如廁、環境濕滑。",
+      "interpretation": "預防再跌倒。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "止痛、患肢保護、禁食手術評估。",
+      "血栓預防與譫妄預防（定向、睡眠、眼鏡助聽器）。",
+      "骨科與麻醉評估，儘早手術與復健計畫。"
+    ],
+    "avoid": [
+      "避免患肢負重或強行活動",
+      "不要忽略疼痛與譫妄預防",
+      "避免延誤手術評估"
+    ],
+    "consultation": [
+      "骨科",
+      "麻醉科",
+      "老年醫學",
+      "復健科"
+    ],
+    "disposition": "留院手術評估，術後復健與防跌照護",
+    "followUp": [
+      "骨質疏鬆治療評估",
+      "復健與居家防跌改造"
+    ],
+    "redFlags": [
+      "疼痛加劇或血紅素下降",
+      "意識混亂",
+      "胸痛喘（血栓徵象）",
+      "傷口感染"
+    ]
+  },
+  "explanation": "浴室跌倒後髖痛、無法負重、患肢縮短外旋與骨質疏鬆，典型指向髖部骨折。影像可與骨盆骨折、脫位、拉傷、病理性骨折鑑別。處置是止痛、手術評估、血栓與譫妄預防及復健防跌。",
+  "sources": [
+    {
+      "title": "預防跌倒",
+      "publisher": "臺北榮民總醫院臺東分院",
+      "url": "https://org.vghtpe.gov.tw:443/vhtt/freePage/-1/46",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

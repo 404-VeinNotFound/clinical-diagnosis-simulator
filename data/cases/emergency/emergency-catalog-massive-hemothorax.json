@@ -1,0 +1,260 @@
+{
+  "id": "emergency-catalog-massive-hemothorax",
+  "version": 1,
+  "setting": "emergency",
+  "title": "穿刺傷後休克呼吸弱",
+  "chiefComplaint": "「他被刺傷後臉色發白、呼吸很喘，叫他反應越來越差。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "外傷",
+    "休克",
+    "呼吸困難",
+    "trauma-special"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      50
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年輕成人胸部穿刺傷後蒼白冒冷汗、呼吸困難與意識變差，傷側呼吸音明顯減弱，緊急送醫。",
+    "vitals": {
+      "temp": [
+        35.8,
+        36.6
+      ],
+      "hr": [
+        122,
+        148
+      ],
+      "sbp": [
+        68,
+        92
+      ],
+      "dbp": [
+        38,
+        55
+      ],
+      "spo2": [
+        86,
+        93
+      ],
+      "rr": [
+        28,
+        38
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "受傷機轉",
+        "cost": 5,
+        "result": "約30分鐘前右胸被利器刺傷，現場出血量不明，刀已拔除。"
+      },
+      {
+        "id": "h2",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "呼吸急促、右胸痛，無法平躺，無咳血。"
+      },
+      {
+        "id": "h3",
+        "label": "意識與灌流",
+        "cost": 5,
+        "result": "頭暈口渴、意識逐漸模糊，皮膚冰冷。"
+      },
+      {
+        "id": "h4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無重大病史，未服抗凝血藥，藥物過敏不明。"
+      },
+      {
+        "id": "h5",
+        "label": "其他外傷",
+        "cost": 5,
+        "result": "無腹痛或肢體變形，無頭部撞擊。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "ABC與呼吸檢查",
+        "cost": 10,
+        "result": "呼吸費力，右側胸廓起伏減弱，呼吸音幾乎消失，叩診濁音。"
+      },
+      {
+        "id": "e2",
+        "label": "循環與皮膚",
+        "cost": 10,
+        "result": "脈搏細快、皮膚蒼白濕冷，毛細血管回充延長。"
+      },
+      {
+        "id": "e3",
+        "label": "傷口檢查",
+        "cost": 10,
+        "result": "右胸一處穿刺傷口，少量滲血，無氣泡冒出。"
+      },
+      {
+        "id": "e4",
+        "label": "腹部與四肢",
+        "cost": 10,
+        "result": "腹部柔軟，四肢無變形，骨盆穩定。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-massive-hemothorax-diff-1",
+      "name": "張力性氣胸",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-massive-hemothorax-diff-2",
+      "name": "心包填塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-massive-hemothorax-diff-3",
+      "name": "腹腔出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-massive-hemothorax-diff-4",
+      "name": "肺挫傷",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "massive-hemothorax",
+    "name": "大量血胸",
+    "englishName": "Massive hemothorax",
+    "keyClues": [
+      "出血性休克",
+      "濁音與氣胸鼓音不同",
+      "胸管大量血"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "胸部超音波/eFAST",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 10,
+      "result": "右側肋膜腔大量液體，心包無明顯積液，腹腔無游離液。",
+      "interpretation": "單側肋膜大量液體合併休克支持胸腔內出血，心包與腹腔暫未見來源。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血型交叉與CBC",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 25,
+      "result": "血紅素下降，血型已備血。",
+      "interpretation": "立即輸血與手術準備。"
+    },
+    {
+      "id": "inv-3",
+      "name": "乳酸與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "乳酸明顯升高，代謝性酸中毒。",
+      "interpretation": "量化休克嚴重度與復甦反應。"
+    },
+    {
+      "id": "inv-4",
+      "name": "凝血功能與鈣離子",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "凝血時間延長，離子鈣偏低。",
+      "interpretation": "大量輸血時需同步矯正凝血與鈣。"
+    },
+    {
+      "id": "inv-5",
+      "name": "胸部X光（穩定後）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 15,
+      "result": "右側肺野大片白化，縱膈稍偏移。",
+      "interpretation": "確認積液範圍與胸管位置，但不應延誤引流與輸血。"
+    },
+    {
+      "id": "inv-6",
+      "name": "胸管引流量監測",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "胸管置入後立即引流出大量鮮血。",
+      "interpretation": "初始大量血量提示需手術止血評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "維持氣道氧合，建立大口徑靜脈通路，啟動大量輸血流程",
+      "緊急胸管引流並監測引流量，胸腔外科立即會診手術評估",
+      "保溫、矯正凝血與鈣，持續評估灌流與乳酸趨勢"
+    ],
+    "disposition": "緊急住院，手術室止血後加護病房",
+    "avoid": [
+      "勿大量輸注晶體液稀釋凝血因子而延誤輸血",
+      "勿在未引流評估前封閉傷口造成張力變化"
+    ],
+    "consultation": [
+      "胸腔外科",
+      "麻醉科",
+      "重症醫學科"
+    ],
+    "followUp": [
+      "術後呼吸與感染監測",
+      "傷口與心理支持轉介"
+    ],
+    "redFlags": [
+      "血壓持續下降、引流血量不止",
+      "血氧惡化或意識喪失"
+    ]
+  },
+  "explanation": "穿刺傷後出血性休克、單側呼吸音消失與叩診濁音指向胸腔積血，超音波與胸管大量鮮血確認。張力性氣胸為鼓音與頸靜脈怒張；心包填塞有心音低沉與頸靜脈怒張；腹腔出血FAST腹腔陽性；肺挫傷通常不造成如此大量即刻失血。輸血、胸管與手術止血評估須並行。",
+  "sources": [
+    {
+      "title": "中級救護技術員教科書：常見創傷評估",
+      "publisher": "內政部消防署",
+      "url": "https://ebook.nfa.gov.tw/1100907/files/basic-html/page206.html",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

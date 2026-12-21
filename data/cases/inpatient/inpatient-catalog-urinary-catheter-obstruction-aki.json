@@ -1,0 +1,265 @@
+{
+  "id": "inpatient-catalog-urinary-catheter-obstruction-aki",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "尿量驟減與膀胱脹痛",
+  "chiefComplaint": "「尿袋半天都沒尿，下腹脹得受不了。」",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "管路/導管",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "攝護腺肥大",
+      "慢性腎病"
+    ],
+    "medications": [
+      "留置導尿管"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "留置尿管的年長男性病患尿量驟減、膀胱脹痛，肌酸酐上升，護理師發現沖洗不通，團隊緊急評估。",
+    "vitals": {
+      "temp": [
+        36.7,
+        37.4
+      ],
+      "hr": [
+        96,
+        112
+      ],
+      "sbp": [
+        138,
+        160
+      ],
+      "dbp": [
+        76,
+        94
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "尿量變化",
+        "cost": 5,
+        "result": "數小時尿袋幾乎無尿。"
+      },
+      {
+        "id": "h2",
+        "label": "膀胱症狀",
+        "cost": 5,
+        "result": "下腹脹痛、想尿卻尿不出。"
+      },
+      {
+        "id": "h3",
+        "label": "管路狀況",
+        "cost": 5,
+        "result": "沖洗不通，管中有沉澱/血塊。"
+      },
+      {
+        "id": "h4",
+        "label": "攝取與血壓",
+        "cost": 5,
+        "result": "輸液正常，血壓不低。"
+      },
+      {
+        "id": "h5",
+        "label": "感染徵象",
+        "cost": 5,
+        "result": "無高燒寒顫。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "膀胱檢查",
+        "cost": 10,
+        "result": "恥骨上脹滿壓痛，可觸及膀胱。"
+      },
+      {
+        "id": "e2",
+        "label": "尿管檢查",
+        "cost": 10,
+        "result": "管路扭折排除，沖洗阻力大。"
+      },
+      {
+        "id": "e3",
+        "label": "水分狀態",
+        "cost": 10,
+        "result": "黏膜濕潤，無明顯脫水。"
+      },
+      {
+        "id": "e4",
+        "label": "腰部檢查",
+        "cost": 10,
+        "result": "無明顯肋脊角壓痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-urinary-catheter-obstruction-aki-diff-1",
+      "name": "腎前性 AKI",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-urinary-catheter-obstruction-aki-diff-2",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-urinary-catheter-obstruction-aki-diff-3",
+      "name": "腎小管壞死",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-urinary-catheter-obstruction-aki-diff-4",
+      "name": "腹腔高壓",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "urinary-catheter-obstruction-aki",
+    "name": "尿管阻塞急性腎損傷",
+    "englishName": "Urinary catheter obstruction causing AKI",
+    "keyClues": [
+      "尿袋無尿",
+      "沖洗不通",
+      "血塊/沉澱",
+      "尿袋無尿合併膀胱脹痛",
+      "肌酸酐上升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "膀胱超音波/掃描",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "膀胱尿量明顯過多。",
+      "interpretation": "證實尿滯留/阻塞。"
+    },
+    {
+      "id": "inv-2",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "雙側腎水腫輕度。",
+      "interpretation": "阻塞性腎損傷證據。"
+    },
+    {
+      "id": "inv-3",
+      "name": "肌酸酐與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐與血鉀上升。",
+      "interpretation": "AKI 與高鉀風險評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "尿液分析培養（換管後）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "沉澱多，培養追蹤。",
+      "interpretation": "排除合併感染。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "輕度代謝性酸中毒。",
+      "interpretation": "AKI 嚴重度評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "出入量與藥物核對",
+      "category": "history",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "輸液足夠，無新腎毒性藥。",
+      "interpretation": "較不支持腎前性主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即檢查管路並更換尿管或依規範沖洗解除阻塞",
+      "解除後監測阻塞後利尿、電解質與血壓",
+      "評估攝護腺與尿管照護、拔管計畫"
+    ],
+    "disposition": "住院病房密切監測尿量與電解質",
+    "avoid": [
+      "勿只給利尿劑而不解除阻塞",
+      "勿用力沖洗造成膀胱損傷"
+    ],
+    "consultation": [
+      "泌尿科",
+      "腎臟科（電解質異常時）"
+    ],
+    "followUp": [
+      "尿量、肌酸酐、鉀追蹤",
+      "尿管通暢與必要性評估"
+    ],
+    "redFlags": [
+      "高鉀心電圖變化",
+      "解除後大量利尿致低血壓"
+    ]
+  },
+  "explanation": "尿袋無尿、膀胱脹痛、沖洗不通與肌酸酐上升，符合尿管阻塞致 AKI。腎前性 AKI 膀胱不脹；敗血症與腎小管壞死時程證據不同；腹腔高壓缺腹部徵象。解除阻塞並監測後利尿是核心。",
+  "sources": [
+    {
+      "title": "醫療照護相關感染監測定義",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/cc55716e-e815-4677-8a32-40c902c6d793.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

@@ -1,0 +1,290 @@
+{
+  "id": "inpatient-catalog-hemothorax-post-thoracic",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "胸管一小時引流 350 mL 鮮血",
+  "chiefComplaint": "胸腔手術後胸管引流大量鮮血，病人越來越喘，血壓下降。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "術後出血",
+    "胸腔手術",
+    "出血",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "肺葉切除術後"
+    ],
+    "medications": [
+      "術後止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "肺葉切除術後 4 小時，胸管引流瓶快速累積鮮紅血液，病人呼吸急促、臉色蒼白。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.2
+      ],
+      "hr": [
+        118,
+        134
+      ],
+      "sbp": [
+        82,
+        102
+      ],
+      "dbp": [
+        48,
+        64
+      ],
+      "spo2": [
+        89,
+        92
+      ],
+      "rr": [
+        23,
+        29
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "引流變化",
+        "cost": 5,
+        "result": "胸管過去一小時引流 350 mL 鮮血，含血塊。"
+      },
+      {
+        "id": "h2",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "呼吸越來越喘，說話斷續，無胸痛加劇。"
+      },
+      {
+        "id": "h3",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "頭暈、冒冷汗、口渴。"
+      },
+      {
+        "id": "h4",
+        "label": "尿量",
+        "cost": 5,
+        "result": "尿量減少，顏色深。"
+      },
+      {
+        "id": "h5",
+        "label": "用藥病史",
+        "cost": 5,
+        "result": "未使用抗凝藥，術前凝血正常。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "胸部檢查",
+        "cost": 10,
+        "result": "手術側呼吸音減弱，叩診濁音。"
+      },
+      {
+        "id": "e2",
+        "label": "胸管評估",
+        "cost": 10,
+        "result": "胸管通暢，持續流出鮮血，水封瓶波動減弱。"
+      },
+      {
+        "id": "e3",
+        "label": "灌流評估",
+        "cost": 10,
+        "result": "皮膚濕冷，微血管回填延長。"
+      },
+      {
+        "id": "e4",
+        "label": "頸部檢查",
+        "cost": 10,
+        "result": "氣管居中，頸靜脈不怒張。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-hemothorax-post-thoracic-diff-1",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hemothorax-post-thoracic-diff-2",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hemothorax-post-thoracic-diff-3",
+      "name": "氣胸",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hemothorax-post-thoracic-diff-4",
+      "name": "心包填塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hemothorax-post-thoracic",
+    "name": "胸腔手術後血胸",
+    "englishName": "Postoperative hemothorax",
+    "keyClues": [
+      "胸管>200ml/h",
+      "Hb下降",
+      "低血壓"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "胸管引流量連續紀錄",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "連續兩小時每小時超過 200 mL 鮮血。",
+      "interpretation": "引流速度是決定再探查的重要指標。"
+    },
+    {
+      "id": "inv2",
+      "name": "血液常規連續追蹤",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "Hb 快速下降。",
+      "interpretation": "證實急性失血。"
+    },
+    {
+      "id": "inv3",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "手術側胸腔大片混濁，肺擴張受限。",
+      "interpretation": "評估積血範圍與肺壓迫。"
+    },
+    {
+      "id": "inv4",
+      "name": "床邊胸腔超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "胸腔大量液體積聚。",
+      "interpretation": "快速確認積液，輔助引流評估。"
+    },
+    {
+      "id": "inv5",
+      "name": "凝血與血型交叉",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "凝血輕度延長，已備血。",
+      "interpretation": "指導血品補充。"
+    },
+    {
+      "id": "inv6",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "低血氧合併代謝性酸中毒。",
+      "interpretation": "評估呼吸與灌流嚴重度。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "輸液輸血復甦、給氧並連續監測引流量與血流動力。",
+      "確認胸管通暢，立即通知胸腔外科評估再探查止血。",
+      "矯正凝血異常、保暖，準備手術室。"
+    ],
+    "avoid": [
+      "夾閉胸管掩蓋出血量",
+      "血流動力不穩仍延誤外科評估"
+    ],
+    "consultation": [
+      "胸腔外科",
+      "麻醉科"
+    ],
+    "disposition": "止血後轉加護病房監測呼吸與引流。",
+    "followUp": [
+      "胸管引流量與 Hb 趨勢",
+      "肺擴張與呼吸功能"
+    ],
+    "redFlags": [
+      "引流持續大量鮮血",
+      "血氧下降或意識改變",
+      "血壓驟降"
+    ]
+  },
+  "explanation": "胸腔手術後胸管每小時引流超過 200 mL 鮮血、血紅素下降與低血壓，指向胸腔內活動性出血積血。肺栓塞以低血氧胸痛為主且引流不會大量鮮血，氣胸則呼吸音消失但無失血。處置為復甦輸血與外科再探查評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "食道癌術後照護",
+      "publisher": "衛生福利部桃園醫院",
+      "url": "https://www.tygh.mohw.gov.tw/?aid=53&pid=137&page_name=detail&iid=100",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

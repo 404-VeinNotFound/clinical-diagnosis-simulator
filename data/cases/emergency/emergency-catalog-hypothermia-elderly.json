@@ -1,0 +1,266 @@
+{
+  "id": "emergency-catalog-hypothermia-elderly",
+  "version": 1,
+  "setting": "emergency",
+  "title": "寒流老人意識遲鈍體溫低",
+  "chiefComplaint": "家屬：「寒流這幾天她一個人在家，今天意識遲鈍、身體很冰。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "低體溫",
+    "意識遲鈍",
+    "trauma-special"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "甲狀腺功能低下",
+      "糖尿病",
+      "獨居"
+    ],
+    "medications": [
+      "甲狀腺素（不規律）",
+      "降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "獨居年長者寒流期間被發現意識遲鈍、皮膚冰冷，體溫約34°C、心跳偏慢，送急診。",
+    "vitals": {
+      "temp": [
+        33.5,
+        34.8
+      ],
+      "hr": [
+        42,
+        60
+      ],
+      "sbp": [
+        85,
+        115
+      ],
+      "dbp": [
+        48,
+        70
+      ],
+      "spo2": [
+        92,
+        97
+      ],
+      "rr": [
+        10,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發現經過",
+        "cost": 5,
+        "result": "鄰居兩天未見，入屋發現躺在床上反應遲鈍，室內無暖氣。"
+      },
+      {
+        "id": "h2",
+        "label": "攝取與活動",
+        "cost": 5,
+        "result": "食慾差、喝水少，近期活動量明顯下降。"
+      },
+      {
+        "id": "h3",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "甲狀腺功能低下、糖尿病，服藥不規律，偶服安眠藥。"
+      },
+      {
+        "id": "h4",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無發燒咳嗽，無明顯外傷，說話含糊。"
+      },
+      {
+        "id": "h5",
+        "label": "飲酒與暴露",
+        "cost": 5,
+        "result": "偶爾飲酒，衣物單薄，皮膚冰冷。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識檢查",
+        "cost": 10,
+        "result": "嗜睡遲鈍，定向感差，顫抖已不明顯。"
+      },
+      {
+        "id": "e2",
+        "label": "皮膚與灌流",
+        "cost": 10,
+        "result": "皮膚冰冷蒼白，毛細血管回充延長。"
+      },
+      {
+        "id": "e3",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心跳慢，呼吸淺慢，雙肺大致清澈。"
+      },
+      {
+        "id": "e4",
+        "label": "神經檢查",
+        "cost": 10,
+        "result": "四肢肌力對稱減弱，腱反射遲鈍，無局灶缺損。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-hypothermia-elderly-diff-1",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-hypothermia-elderly-diff-2",
+      "name": "甲狀腺低下",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-hypothermia-elderly-diff-3",
+      "name": "藥物中毒",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-hypothermia-elderly-diff-4",
+      "name": "腦中風",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "hypothermia-elderly",
+    "name": "低體溫症",
+    "englishName": "Hypothermia",
+    "keyClues": [
+      "核心體溫低",
+      "Osborn波可能",
+      "低血糖合併"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "核心體溫",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "核心體溫約34°C。",
+      "interpretation": "確認低體溫程度並指導復溫速度。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血糖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血糖偏低。",
+      "interpretation": "低血糖常合併且可加重意識障礙，需立即矯正。"
+    },
+    {
+      "id": "inv-3",
+      "name": "ECG",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "心跳慢，J波（Osborn波）樣變化，QT延長。",
+      "interpretation": "低體溫心臟表現，監測心律不整。"
+    },
+    {
+      "id": "inv-4",
+      "name": "電解質、血氣與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "酸中毒，鉀離子異常，肌酸酐上升。",
+      "interpretation": "復溫過程電解質與灌流變化監測。"
+    },
+    {
+      "id": "inv-5",
+      "name": "甲狀腺功能與皮質醇評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "甲狀腺功能偏低。",
+      "interpretation": "尋找誘因，影響後續治療。"
+    },
+    {
+      "id": "inv-6",
+      "name": "培養與胸部X光",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 40,
+      "result": "培養已抽，胸片無明顯浸潤。",
+      "interpretation": "高齡低體溫也可能是感染表現，需排除。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "溫和復溫（保溫毯、溫輸液、溫暖環境），持續核心體溫與心律監測",
+      "矯正低血糖，維持ABC，搬動輕柔避免誘發心律不整",
+      "尋找誘因（感染、甲狀腺、藥物），安排加護監測"
+    ],
+    "disposition": "住院至加護病房復溫與監測",
+    "avoid": [
+      "勿粗暴搬動或快速外周復溫造成回溫休克",
+      "勿以一般體溫計低估核心體溫"
+    ],
+    "consultation": [
+      "重症醫學科",
+      "內分泌科",
+      "老年醫學科"
+    ],
+    "followUp": [
+      "居家保暖與獨居關懷資源",
+      "甲狀腺與用藥調整"
+    ],
+    "redFlags": [
+      "心跳更慢、心律不整",
+      "意識下降或體溫持續降低"
+    ]
+  },
+  "explanation": "寒流獨居、核心體溫低、心跳慢與意識遲鈍構成低體溫，Osborn波與低血糖合併常見。敗血症可表現低體溫需培養排除；甲狀腺低下是誘因；藥物中毒需核對安眠藥；中風局灶缺損較明顯。溫和復溫、心律監測與找誘因是核心。",
+  "sources": [
+    {
+      "title": "出國期間注意事項：高溫與酷寒",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Category/MPage/cQN-SEHFypK1CsxrujmTkA",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

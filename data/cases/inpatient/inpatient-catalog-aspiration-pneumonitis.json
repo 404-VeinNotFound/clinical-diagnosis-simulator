@@ -1,0 +1,265 @@
+{
+  "id": "inpatient-catalog-aspiration-pneumonitis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後嘔吐嗆咳後喘與血氧下降",
+  "chiefComplaint": "「剛才吐的時候嗆到，現在一直咳、很喘。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肺部",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "術後恢復期",
+      "吞嚥功能較弱"
+    ],
+    "medications": [
+      "鎮靜/止痛藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "手術後恢復期病患嘔吐並嗆咳，隨後咳嗽、呼吸快、血氧下降，意識仍有些昏沉。",
+    "vitals": {
+      "temp": [
+        37.4,
+        38.4
+      ],
+      "hr": [
+        104,
+        124
+      ],
+      "sbp": [
+        110,
+        136
+      ],
+      "dbp": [
+        62,
+        84
+      ],
+      "spo2": [
+        88,
+        93
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "事件經過",
+        "cost": 5,
+        "result": "嘔吐時嗆咳，之後立即咳嗽喘。"
+      },
+      {
+        "id": "h2",
+        "label": "意識與吞嚥",
+        "cost": 5,
+        "result": "術後昏沉，吞嚥反應慢。"
+      },
+      {
+        "id": "h3",
+        "label": "咳嗽與痰液",
+        "cost": 5,
+        "result": "咳嗽頻繁，痰帶食物殘渣樣。"
+      },
+      {
+        "id": "h4",
+        "label": "發燒時程",
+        "cost": 5,
+        "result": "事件後數小時低燒。"
+      },
+      {
+        "id": "h5",
+        "label": "胃內容物與禁食",
+        "cost": 5,
+        "result": "術前禁食時間短，胃脹噁心。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "右下肺囉音與呼吸音減弱。"
+      },
+      {
+        "id": "e2",
+        "label": "呼吸狀態",
+        "cost": 10,
+        "result": "呼吸快、血氧低，需氧氣。"
+      },
+      {
+        "id": "e3",
+        "label": "口腔檢查",
+        "cost": 10,
+        "result": "口腔有嘔吐物殘留，咳嗽反射弱。"
+      },
+      {
+        "id": "e4",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹脹，腸音減弱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-aspiration-pneumonitis-diff-1",
+      "name": "醫院型肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-aspiration-pneumonitis-diff-2",
+      "name": "肺水腫",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-aspiration-pneumonitis-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-aspiration-pneumonitis-diff-4",
+      "name": "ARDS",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "aspiration-pneumonitis",
+    "name": "吸入性肺炎/肺炎炎",
+    "englishName": "Aspiration pneumonitis/pneumonia",
+    "keyClues": [
+      "嘔吐嗆咳後立即低血氧",
+      "意識昏沉與吞嚥弱",
+      "右下肺囉音/浸潤",
+      "術後恢復期"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "右下肺浸潤，左肺大致清澈。",
+      "interpretation": "重力依賴部位浸潤支持吸入事件。"
+    },
+    {
+      "id": "inv-2",
+      "name": "脈搏血氧/動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血氧，氧氣需求中度。",
+      "interpretation": "評估氧合與是否需高流量/加護。"
+    },
+    {
+      "id": "inv-3",
+      "name": "吞嚥與意識評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "昏沉、咳嗽反射弱，吞嚥不安全。",
+      "interpretation": "決定禁食與後續吞嚥訓練。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CBC與CRP趨勢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 12,
+      "timeMinutes": 35,
+      "result": "白血球上升，CRP逐步上升。",
+      "interpretation": "化學性發炎與感染需以趨勢區分。"
+    },
+    {
+      "id": "inv-5",
+      "name": "痰液培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "痰培養進行中，染色見多種菌叢。",
+      "interpretation": "若感染證據增加，指導抗生素。"
+    },
+    {
+      "id": "inv-6",
+      "name": "ECG",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心跳過速，無缺血變化。",
+      "interpretation": "心臟原因較不像主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即給氧、抬高床頭、抽吸口腔分泌物並監測呼吸",
+      "暫時禁食，評估意識與吞嚥安全",
+      "依感染徵象與嚴重度決定抗生素，通知麻醉/胸腔團隊評估"
+    ],
+    "disposition": "高依賴或加護監測，視氧合與意識",
+    "avoid": [
+      "勿立即恢復進食或平躺",
+      "勿鎮靜掩蓋呼吸惡化"
+    ],
+    "consultation": [
+      "麻醉科",
+      "胸腔科",
+      "語言治療師（吞嚥）"
+    ],
+    "followUp": [
+      "血氧、體溫與痰液趨勢",
+      "吞嚥評估與營養方式"
+    ],
+    "redFlags": [
+      "氧氣需求上升、意識更差",
+      "高燒、膿痰或血壓下降"
+    ]
+  },
+  "explanation": "嘔吐嗆咳後立即咳嗽低血氧、右下肺浸潤與吞嚥保護不足，指向吸入性肺炎/肺炎炎。醫院型肺炎時程較漸進；肺水腫有水分過量徵象；肺栓塞無嗆咳事件與局部浸潤；ARDS通常更廣泛低血氧。先確保氧合與氣道保護，再區分化學性發炎與感染。",
+  "sources": [
+    {
+      "title": "台灣肺炎診治指引",
+      "publisher": "台灣感染症醫學會/台灣胸腔暨重症加護醫學會",
+      "url": "https://pneumonia.idtaiwanguideline.org/guide/ch2-7.html",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

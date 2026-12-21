@@ -1,0 +1,291 @@
+{
+  "id": "inpatient-catalog-esophageal-leak-mediastinitis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "食道手術後心房顫動、引流混濁",
+  "chiefComplaint": "食道切除術後第 5 天病人突然心房顫動、胸痛，胸管引流變混濁，頸部傷口紅腫。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "吻合口",
+    "縱膈感染",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "食道切除術後第 5 天"
+    ],
+    "medications": [
+      "術後抗生素",
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "食道切除吻合術後第 5 天，病人發燒、心跳不規則快速，胸管引流液混濁帶食物殘渣，呼吸變喘。",
+    "vitals": {
+      "temp": [
+        38.5,
+        39.1
+      ],
+      "hr": [
+        124,
+        140
+      ],
+      "sbp": [
+        90,
+        110
+      ],
+      "dbp": [
+        52,
+        68
+      ],
+      "spo2": [
+        90,
+        93
+      ],
+      "rr": [
+        23,
+        29
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "心律變化",
+        "cost": 5,
+        "result": "今早突然心悸，心電圖監測顯示心房顫動。"
+      },
+      {
+        "id": "h2",
+        "label": "胸部症狀",
+        "cost": 5,
+        "result": "胸痛、呼吸喘，咳嗽有痰。"
+      },
+      {
+        "id": "h3",
+        "label": "引流變化",
+        "cost": 5,
+        "result": "胸管引流液變混濁，疑似食物殘渣。"
+      },
+      {
+        "id": "h4",
+        "label": "頸部傷口",
+        "cost": 5,
+        "result": "頸部切口紅腫、滲液增加。"
+      },
+      {
+        "id": "h5",
+        "label": "發燒症狀",
+        "cost": 5,
+        "result": "高燒寒顫，全身倦怠。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "頸部檢查",
+        "cost": 10,
+        "result": "頸切口紅腫壓痛，皮下捻髮音。"
+      },
+      {
+        "id": "e2",
+        "label": "胸部聽診",
+        "cost": 10,
+        "result": "呼吸音減弱，囉音，心律不規則。"
+      },
+      {
+        "id": "e3",
+        "label": "引流評估",
+        "cost": 10,
+        "result": "胸管引流混濁惡臭。"
+      },
+      {
+        "id": "e4",
+        "label": "灌流評估",
+        "cost": 10,
+        "result": "皮膚濕冷，尿量減少。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-esophageal-leak-mediastinitis-diff-1",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-esophageal-leak-mediastinitis-diff-2",
+      "name": "膿胸",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-esophageal-leak-mediastinitis-diff-3",
+      "name": "心肌梗塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-esophageal-leak-mediastinitis-diff-4",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "esophageal-leak-mediastinitis",
+    "name": "食道吻合口滲漏",
+    "englishName": "Esophageal anastomotic leak",
+    "keyClues": [
+      "POD4-7敗血症",
+      "頸傷口紅腫",
+      "病程時序與術後天數吻合"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "胸部電腦斷層（口服顯影）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "吻合口附近顯影劑外漏，縱膈積液積氣。",
+      "interpretation": "確認滲漏與縱膈感染範圍。"
+    },
+    {
+      "id": "inv2",
+      "name": "上消化道內視鏡評估",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 50,
+      "timeMinutes": 120,
+      "result": "外科與內視鏡團隊評估吻合口缺損大小。",
+      "interpretation": "決定支架、引流或手術策略。"
+    },
+    {
+      "id": "inv3",
+      "name": "引流液培養與分析",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "混合菌生長，澱粉酶上升。",
+      "interpretation": "支持消化液滲漏。"
+    },
+    {
+      "id": "inv4",
+      "name": "血液常規、CRP 與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "發炎指標大幅上升，乳酸上升。",
+      "interpretation": "敗血症嚴重度評估。"
+    },
+    {
+      "id": "inv5",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "心房顫動合併快速心室反應。",
+      "interpretation": "新發心房顫動常為滲漏早期警訊。"
+    },
+    {
+      "id": "inv6",
+      "name": "血液培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "培養送檢中。",
+      "interpretation": "評估血流感染。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即禁食、廣效抗生素與敗血症復甦處置。",
+      "緊急胸腔外科會診評估引流、支架或手術。",
+      "轉加護病房監測心律、呼吸與血流動力。"
+    ],
+    "avoid": [
+      "繼續經口進食",
+      "僅控制心率不找滲漏源"
+    ],
+    "consultation": [
+      "胸腔外科",
+      "重症醫學科",
+      "腸胃科"
+    ],
+    "disposition": "加護病房照護，源頭控制後長期營養支持。",
+    "followUp": [
+      "引流量與性質",
+      "營養路徑與吻合口癒合"
+    ],
+    "redFlags": [
+      "低血壓、呼吸衰竭",
+      "胸痛加劇",
+      "引流量暴增"
+    ]
+  },
+  "explanation": "食道吻合術後第 4–7 天新發心房顫動、發燒、胸痛與混濁引流液，是吻合口滲漏合併縱膈感染的典型警訊。肺炎無食物殘渣引流，心肌梗塞則有缺血心電圖與心肌酵素變化。處置為禁食、抗生素、引流評估與加護照護。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "食道癌術後照護",
+      "publisher": "衛生福利部桃園醫院",
+      "url": "https://www.tygh.mohw.gov.tw/?aid=53&pid=137&page_name=detail&iid=100",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

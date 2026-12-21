@@ -1,0 +1,291 @@
+{
+  "id": "emergency-catalog-em-med-03",
+  "version": 1,
+  "setting": "emergency",
+  "title": "新藥數週後臉腫全身疹",
+  "chiefComplaint": "「吃抗癲癇藥一個月，發燒、臉腫、全身紅疹、脖子淋巴結腫。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "藥物不良反應",
+    "DRESS",
+    "嗜伊紅性球",
+    "肝功能"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      70
+    ],
+    "sex": "any",
+    "background": [
+      "癲癇"
+    ],
+    "medications": [
+      "新抗癲癇藥（數週前開始）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病人新用抗癲癇藥數週後出現發燒、臉部水腫、廣泛紅疹與淋巴結腫大，合併倦怠食慾差。皮膚癢痛，但口腔潰瘍不明顯。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.2
+      ],
+      "hr": [
+        98,
+        118
+      ],
+      "sbp": [
+        104,
+        126
+      ],
+      "dbp": [
+        60,
+        78
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "用藥時間軸",
+        "cost": 5,
+        "result": "數週前開始新抗癲癇藥，近期未換藥。"
+      },
+      {
+        "id": "h2",
+        "label": "皮膚症狀",
+        "cost": 5,
+        "result": "廣泛紅疹逐漸擴大，臉部水腫。"
+      },
+      {
+        "id": "h3",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "發燒倦怠，淋巴結腫大。"
+      },
+      {
+        "id": "h4",
+        "label": "黏膜症狀",
+        "cost": 5,
+        "result": "口腔輕微不適，無明顯潰瘍水泡。"
+      },
+      {
+        "id": "h5",
+        "label": "器官症狀",
+        "cost": 5,
+        "result": "食慾差、右上腹悶，尿量正常。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "廣泛紅斑丘疹，臉部水腫，無表皮剝離。"
+      },
+      {
+        "id": "e2",
+        "label": "淋巴結",
+        "cost": 10,
+        "result": "頸部與腋下淋巴結腫大壓痛。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "肝臟輕微腫大壓痛。"
+      },
+      {
+        "id": "e4",
+        "label": "黏膜與眼睛",
+        "cost": 10,
+        "result": "黏膜大致完整，眼睛輕微充血。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-med-03-diff-1",
+      "name": "病毒感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與病毒感染重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-03-diff-2",
+      "name": "淋巴瘤",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與淋巴瘤重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-03-diff-3",
+      "name": "嗜伊紅性肺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與嗜伊紅性肺炎重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-03-diff-4",
+      "name": "SJS/TEN",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與SJS/TEN重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-med-03",
+    "name": "抗癲癇藥誘發DRESS症候群",
+    "englishName": "Antiepileptic drug-induced DRESS syndrome",
+    "keyClues": [
+      "延遲數週發作",
+      "嗜伊紅性白血球增加",
+      "肝功能異常與臉腫"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "CBC 分類",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "嗜伊紅性白血球顯著增加，非典型淋巴球出現。",
+      "interpretation": "延遲型藥物反應的重要線索。"
+    },
+    {
+      "id": "inv-2",
+      "name": "肝腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肝酵素明顯上升，腎功能輕度異常。",
+      "interpretation": "器官受累評估。"
+    },
+    {
+      "id": "inv-3",
+      "name": "皮膚檢查紀錄",
+      "category": "examination",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "紅疹範圍廣，臉腫，無水泡剝離。",
+      "interpretation": "與 SJS/TEN 型態區別。"
+    },
+    {
+      "id": "inv-4",
+      "name": "感染評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "病毒篩檢送驗，培養陰性趨勢。",
+      "interpretation": "排除感染模仿者。"
+    },
+    {
+      "id": "inv-5",
+      "name": "心肺評估（心電圖、胸部 X 光）",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "大致正常，持續監測。",
+      "interpretation": "心肺器官受累篩檢。"
+    },
+    {
+      "id": "inv-6",
+      "name": "甲狀腺功能（追蹤）",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "安排後續追蹤。",
+      "interpretation": "延遲自體免疫併發症監測。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用可疑藥物並記錄警示，避免同類藥再暴露。",
+      "監測肝腎心肺功能，支持治療與皮膚照護。",
+      "轉皮膚科與相關器官專科，通報藥物不良反應。"
+    ],
+    "avoid": [
+      "不要繼續用藥等待疹子消退",
+      "不要忽略停藥後仍可能惡化"
+    ],
+    "consultation": [
+      "皮膚科",
+      "肝膽腸胃科",
+      "神經科（替代抗癲癇藥）"
+    ],
+    "disposition": "急診評估後住院監測器官功能",
+    "followUp": [
+      "肝腎功能與血球追蹤",
+      "替代抗癲癇藥與過敏警示衛教"
+    ],
+    "redFlags": [
+      "黃疸加深或意識改變",
+      "呼吸喘、胸痛",
+      "皮膚水泡剝離出現"
+    ]
+  },
+  "explanation": "新用抗癲癇藥數週後延遲發作，發燒、臉腫、廣泛紅疹、淋巴結腫大、嗜伊紅性球增加與肝功能異常，符合 DRESS 症候群。病毒感染與淋巴瘤需鑑別，SJS/TEN 以黏膜糜爛水泡剝離為主。立即停藥、器官監測與專科照護是核心，停藥後仍可能惡化需追蹤。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "抗癲癇藥引致嚴重皮膚過敏反應",
+      "publisher": "藥學雜誌（台灣藥學會）",
+      "url": "https://jtp.taiwan-pharma.org.tw/122/012.html",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

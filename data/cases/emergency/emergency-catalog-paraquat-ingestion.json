@@ -1,0 +1,260 @@
+{
+  "id": "emergency-catalog-paraquat-ingestion",
+  "version": 1,
+  "setting": "emergency",
+  "title": "誤食除草劑口腔潰瘍",
+  "chiefComplaint": "家屬：「他誤喝除草劑後嘴巴破、一直吐，現在呼吸開始喘。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "中毒",
+    "口腔潰瘍",
+    "呼吸困難",
+    "trauma-special"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      70
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人誤食除草劑後口腔燒灼潰瘍、嘔吐，腎功能異常，數日後呼吸困難逐漸加劇。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.8
+      ],
+      "hr": [
+        98,
+        126
+      ],
+      "sbp": [
+        110,
+        140
+      ],
+      "dbp": [
+        65,
+        88
+      ],
+      "spo2": [
+        90,
+        96
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "暴露經過",
+        "cost": 5,
+        "result": "約兩天前誤飲裝在飲料瓶的除草劑，量約一口，容器已帶來。"
+      },
+      {
+        "id": "h2",
+        "label": "口腔與腸胃症狀",
+        "cost": 5,
+        "result": "口腔舌頭燒灼潰瘍、吞嚥痛，嘔吐腹痛。"
+      },
+      {
+        "id": "h3",
+        "label": "呼吸進展",
+        "cost": 5,
+        "result": "今日呼吸急促、乾咳，活動更喘。"
+      },
+      {
+        "id": "h4",
+        "label": "尿量變化",
+        "cost": 5,
+        "result": "尿量減少，尿色深。"
+      },
+      {
+        "id": "h5",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無肺腎疾病，未服其他藥物，情緒低落需評估安全。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "口腔檢查",
+        "cost": 10,
+        "result": "唇舌黏膜潰瘍白斑，吞嚥疼痛。"
+      },
+      {
+        "id": "e2",
+        "label": "呼吸檢查",
+        "cost": 10,
+        "result": "呼吸快，雙肺細囉音，血氧偏低。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "上腹壓痛，腸音減弱。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚與灌流",
+        "cost": 10,
+        "result": "皮膚乾燥，毛細血管回充正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-paraquat-ingestion-diff-1",
+      "name": "腐蝕劑中毒",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-paraquat-ingestion-diff-2",
+      "name": "肺炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-paraquat-ingestion-diff-3",
+      "name": "ARDS其他原因",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-paraquat-ingestion-diff-4",
+      "name": "腎衰竭其他原因",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "paraquat-ingestion",
+    "name": "巴拉刈中毒",
+    "englishName": "Paraquat poisoning",
+    "keyClues": [
+      "口腔燒灼",
+      "腎損傷",
+      "延遲肺纖維化"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "暴露量與成分確認",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 15,
+      "result": "容器確認為巴拉刈類除草劑，攝入時間與量已記錄。",
+      "interpretation": "劑量與時間決定預後與處置，立即毒物中心諮詢。"
+    },
+    {
+      "id": "inv-2",
+      "name": "腎功能與電解質趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐明顯上升，鉀離子異常。",
+      "interpretation": "腎損傷影響毒物清除與預後。"
+    },
+    {
+      "id": "inv-3",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "低氧血症，輕度酸中毒。",
+      "interpretation": "肺損傷進展指標，氧氣給予需謹慎評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "雙肺浸潤與間質變化增加。",
+      "interpretation": "監測延遲性肺損傷/纖維化進展。"
+    },
+    {
+      "id": "inv-5",
+      "name": "肝功能與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 35,
+      "result": "轉氨酶上升，凝血稍延長。",
+      "interpretation": "多器官損傷評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "尿液/血中濃度評估（毒物中心指導）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "濃度檢測已送，結果待回。",
+      "interpretation": "協助預後判斷，但不延誤支持治療。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即毒物中心諮詢，勿催吐，早期活性碳僅在時機與氣道安全下評估",
+      "支持治療：監測呼吸腎功能，氧氣給予依專家建議謹慎調整",
+      "評估自傷風險與安全，安排加護病房與家屬溝通預後"
+    ],
+    "disposition": "住院至加護病房監測肺腎功能",
+    "avoid": [
+      "勿催吐加重口腔食道損傷",
+      "勿在未諮詢毒物中心前給予高濃度氧氣常規處置"
+    ],
+    "consultation": [
+      "毒物科/毒物中心",
+      "重症醫學科",
+      "精神科（安全評估）"
+    ],
+    "followUp": [
+      "肺腎功能長期追蹤",
+      "除草劑安全存放衛教"
+    ],
+    "redFlags": [
+      "呼吸更喘、血氧下降",
+      "尿量持續減少或意識改變"
+    ]
+  },
+  "explanation": "除草劑暴露後口腔潰瘍、腎損傷與延遲呼吸困難是巴拉刈中毒典型病程，肺纖維化為晚期風險。腐蝕劑以局部燒傷為主；肺炎有感染徵象；其他ARDS需找誘因；其他腎衰竭無暴露與口腔病灶。毒物中心諮詢與支持治療是核心，預後溝通重要。",
+  "sources": [
+    {
+      "title": "台灣常見急性毒藥物中毒的處理",
+      "publisher": "林口長庚紀念醫院臨床毒物科",
+      "url": "https://www1.cgmh.org.tw/intr/intr2/c31570/greencross/www.greencross.org.tw/toxin/tox_in_taiwan.html",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

@@ -1,0 +1,266 @@
+{
+  "id": "inpatient-catalog-ng-tube-lung-misplacement",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "新鼻胃管灌食後咳嗽低血氧",
+  "chiefComplaint": "護理師：「鼻胃管剛放、開始灌食，他就咳不停、血氧掉了。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "管路/導管",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "中風後吞嚥困難",
+      "意識障礙"
+    ],
+    "medications": [
+      "鼻胃管灌食"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "吞嚥困難、意識較差的病患新置鼻胃管後開始灌食，隨即咳嗽、呼吸急促、低血氧並發燒，團隊立即停止灌食評估。",
+    "vitals": {
+      "temp": [
+        38,
+        38.8
+      ],
+      "hr": [
+        108,
+        126
+      ],
+      "sbp": [
+        112,
+        134
+      ],
+      "dbp": [
+        64,
+        82
+      ],
+      "spo2": [
+        86,
+        92
+      ],
+      "rr": [
+        26,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發作時間",
+        "cost": 5,
+        "result": "新管灌食後立即咳嗽惡化。"
+      },
+      {
+        "id": "h2",
+        "label": "位置確認",
+        "cost": 5,
+        "result": "置管後確認方法不完整，未影像確認。"
+      },
+      {
+        "id": "h3",
+        "label": "吞嚥意識",
+        "cost": 5,
+        "result": "鎮靜/意識差，咳嗽反射弱。"
+      },
+      {
+        "id": "h4",
+        "label": "灌食內容",
+        "cost": 5,
+        "result": "灌食液開始後症狀出現。"
+      },
+      {
+        "id": "h5",
+        "label": "既往肺部",
+        "cost": 5,
+        "result": "灌食前呼吸穩定。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "呼吸檢查",
+        "cost": 10,
+        "result": "呼吸急促，單側肺囉音。"
+      },
+      {
+        "id": "e2",
+        "label": "血氧狀態",
+        "cost": 10,
+        "result": "血氧下降，需氧氣。"
+      },
+      {
+        "id": "e3",
+        "label": "管路外觀",
+        "cost": 10,
+        "result": "管路固定刻度與紀錄不一致。"
+      },
+      {
+        "id": "e4",
+        "label": "口腔咽喉",
+        "cost": 10,
+        "result": "可見分泌物，咳嗽弱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-ng-tube-lung-misplacement-diff-1",
+      "name": "吸入性肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-ng-tube-lung-misplacement-diff-2",
+      "name": "肺水腫",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-ng-tube-lung-misplacement-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-ng-tube-lung-misplacement-diff-4",
+      "name": "院內肺炎",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "ng-tube-lung-misplacement",
+    "name": "鼻胃管誤入肺部灌食",
+    "englishName": "Nasogastric tube misplacement into lung",
+    "keyClues": [
+      "鎮靜/吞嚥差",
+      "位置確認不足",
+      "灌食後惡化",
+      "灌食後立即惡化",
+      "影像證實管路入肺"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "立即停灌並抽吸評估",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "停灌後咳嗽略緩，抽吸物性質異常。",
+      "interpretation": "先阻止更多灌食液入肺。"
+    },
+    {
+      "id": "inv-2",
+      "name": "胸部影像含管路走向",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "管路走向異常進入支氣管/肺部，合併浸潤。",
+      "interpretation": "直接證實誤置。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血氧與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血氧。",
+      "interpretation": "評估呼吸支持需求。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CBC、CRP 與培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "白血球上升，培養追蹤。",
+      "interpretation": "評估吸入後感染。"
+    },
+    {
+      "id": "inv-5",
+      "name": "管路位置確認流程核對",
+      "category": "history",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "確認步驟缺漏。",
+      "interpretation": "病安改善重點。"
+    },
+    {
+      "id": "inv-6",
+      "name": "吞嚥評估",
+      "category": "examination",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "吞嚥功能差。",
+      "interpretation": "後續營養路徑規劃。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停止灌食、抽吸並給氧，拔除誤置管路",
+      "評估抗生素與呼吸支持，監測肺炎進展",
+      "病安通報，重新置管須以可靠方法確認位置"
+    ],
+    "disposition": "高依賴監測，呼吸惡化轉加護單位",
+    "avoid": [
+      "勿繼續灌食或只調慢速度",
+      "勿僅靠聽診氣泡聲確認位置"
+    ],
+    "consultation": [
+      "胸腔科",
+      "語言治療/吞嚥團隊",
+      "病安團隊"
+    ],
+    "followUp": [
+      "血氧、體溫與影像追蹤",
+      "管路確認流程稽核"
+    ],
+    "redFlags": [
+      "氧合惡化、意識下降",
+      "高燒、膿痰、休克"
+    ]
+  },
+  "explanation": "新鼻胃管灌食後立即咳嗽低血氧，影像顯示管路入肺，符合誤置灌食。吸入性肺炎可併發但管路位置是源頭；肺水腫、肺栓塞與院內肺炎時間軸不符。停灌、拔管、氧療與病安通報為核心。",
+  "sources": [
+    {
+      "title": "加護病房鼻胃管照護的實證運用",
+      "publisher": "Resuscitation & Intensive Care Medicine",
+      "url": "https://www.seccm.org.tw/files/magN_pdf/201601_0303.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

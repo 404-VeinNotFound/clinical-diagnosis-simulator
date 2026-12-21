@@ -1,0 +1,262 @@
+{
+  "id": "emergency-catalog-neurotoxic-snakebite",
+  "version": 1,
+  "setting": "emergency",
+  "title": "夜間咬傷眼瞼下垂",
+  "chiefComplaint": "「半夜被咬後傷口不太痛，可是眼皮垂下來、吞口水困難、呼吸沒力。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "蛇咬傷",
+    "眼瞼下垂",
+    "呼吸無力",
+    "trauma-special"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      70
+    ],
+    "sex": "any",
+    "background": [
+      "夜間戶外活動"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人夜間疑似被雨傘節咬傷，局部症狀輕微，逐漸眼瞼下垂、吞嚥困難與呼吸無力。",
+    "vitals": {
+      "temp": [
+        36.3,
+        37.1
+      ],
+      "hr": [
+        78,
+        104
+      ],
+      "sbp": [
+        115,
+        145
+      ],
+      "dbp": [
+        68,
+        90
+      ],
+      "spo2": [
+        90,
+        96
+      ],
+      "rr": [
+        22,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "咬傷經過",
+        "cost": 5,
+        "result": "夜間赤腳外出被咬腳踝，蛇身黑白環紋，傷口疼痛輕微。"
+      },
+      {
+        "id": "h2",
+        "label": "神經症狀進展",
+        "cost": 5,
+        "result": "數小時後眼瞼下垂、複視，說話含糊、吞嚥困難。"
+      },
+      {
+        "id": "h3",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "呼吸淺、咳嗽無力，無法深呼吸。"
+      },
+      {
+        "id": "h4",
+        "label": "局部症狀",
+        "cost": 5,
+        "result": "咬傷處僅輕微腫痛，無明顯瘀青出血。"
+      },
+      {
+        "id": "h5",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無重症肌無力，未服鎮靜藥，鉀離子病史不明。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "眼部與顱神經",
+        "cost": 10,
+        "result": "雙側眼瞼下垂，眼球運動受限，瞳孔大致等大。"
+      },
+      {
+        "id": "e2",
+        "label": "呼吸與咳嗽",
+        "cost": 10,
+        "result": "呼吸淺快，咳嗽與吞嚥力量弱，分泌物處理差。"
+      },
+      {
+        "id": "e3",
+        "label": "四肢肌力",
+        "cost": 10,
+        "result": "四肢肌力普遍減退，腱反射減弱，感覺大致正常。"
+      },
+      {
+        "id": "e4",
+        "label": "咬傷處檢查",
+        "cost": 10,
+        "result": "腳踝兩個小牙痕，輕微腫脹，無瘀青擴大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-neurotoxic-snakebite-diff-1",
+      "name": "重症肌無力",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-neurotoxic-snakebite-diff-2",
+      "name": "腦幹中風",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-neurotoxic-snakebite-diff-3",
+      "name": "肉毒中毒",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-neurotoxic-snakebite-diff-4",
+      "name": "低血鉀麻痺",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "neurotoxic-snakebite",
+    "name": "神經性毒蛇咬傷",
+    "englishName": "Neurotoxic snakebite",
+    "keyClues": [
+      "局部症狀可輕微",
+      "神經肌肉麻痺進展",
+      "雨傘節/眼鏡蛇"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "呼吸功能（肺活量/負壓）趨勢",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 15,
+      "result": "肺活量下降，吸氣力量減弱。",
+      "interpretation": "量化呼吸肌麻痺，決定通氣支持時機。"
+    },
+    {
+      "id": "inv-2",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "二氧化碳上升，輕度低氧。",
+      "interpretation": "通氣不足警訊，需氣道評估。"
+    },
+    {
+      "id": "inv-3",
+      "name": "神經學檢查趨勢",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "眼瞼下垂與吞嚥無力進展。",
+      "interpretation": "進展速度影響血清與加護需求。"
+    },
+    {
+      "id": "inv-4",
+      "name": "凝血與CBC",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "凝血大致正常。",
+      "interpretation": "與出血性蛇咬區分並作基線。"
+    },
+    {
+      "id": "inv-5",
+      "name": "電解質（含鉀）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鉀離子正常。",
+      "interpretation": "排除低血鉀麻痺。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血糖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血糖正常。",
+      "interpretation": "排除低血糖無力。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "優先評估氣道與通氣支持，監測呼吸功能趨勢，準備插管",
+      "固定患肢、移除飾品，緊急評估抗蛇毒血清",
+      "安排加護病房監測延遲性呼吸麻痺，避免鎮靜藥加重呼吸抑制"
+    ],
+    "disposition": "住院至加護病房監測呼吸",
+    "avoid": [
+      "勿因局部傷口輕微而低估神經毒性",
+      "勿切開吸吮或綁止血帶"
+    ],
+    "consultation": [
+      "毒物科",
+      "重症醫學科",
+      "神經內科"
+    ],
+    "followUp": [
+      "呼吸與吞嚥功能恢復追蹤",
+      "夜間戶外防護衛教"
+    ],
+    "redFlags": [
+      "呼吸更淺、吞嚥嗆咳",
+      "意識下降或血氧降低"
+    ]
+  },
+  "explanation": "局部輕微但眼瞼下垂、吞嚥困難與呼吸肌無力進展是神經性蛇咬典型表現。重症肌無力有波動性與日夜差；腦幹中風局灶徵象與影像變化；肉毒中毒有食物史與自主神經症狀；低血鉀鉀值低。氣道通氣與血清評估不可等待。",
+  "sources": [
+    {
+      "title": "清明連假民眾如至野外山區，請慎防毒蛇咬傷",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Bulletin/Detail/Ak4JmpRWwG-UaG_wEDrKtg?typeid=9",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

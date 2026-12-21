@@ -1,0 +1,264 @@
+{
+  "id": "inpatient-catalog-pericardial-tamponade-post-cardiac",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "心臟手術後低血壓與引流驟減",
+  "chiefComplaint": "護理師：「血壓掉下來，胸管引流突然變很少，頸部血管很脹。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心臟",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "心臟手術後"
+    ],
+    "medications": [
+      "抗凝藥物評估中"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "心臟手術後第1天，病患低血壓、心跳快、頸靜脈怒張，胸管引流量驟減，尿量下降。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        116,
+        134
+      ],
+      "sbp": [
+        78,
+        98
+      ],
+      "dbp": [
+        52,
+        68
+      ],
+      "spo2": [
+        91,
+        95
+      ],
+      "rr": [
+        23,
+        29
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "手術時程",
+        "cost": 5,
+        "result": "心臟手術後第一天，近一小時惡化。"
+      },
+      {
+        "id": "h2",
+        "label": "引流變化",
+        "cost": 5,
+        "result": "胸管原本血性引流，突然量驟減。"
+      },
+      {
+        "id": "h3",
+        "label": "胸悶與喘",
+        "cost": 5,
+        "result": "胸悶喘，無法平躺。"
+      },
+      {
+        "id": "h4",
+        "label": "出血徵象",
+        "cost": 5,
+        "result": "傷口無大量外出血。"
+      },
+      {
+        "id": "h5",
+        "label": "尿量與意識",
+        "cost": 5,
+        "result": "少尿、焦慮昏沉。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "頸靜脈",
+        "cost": 10,
+        "result": "頸靜脈明顯怒張。"
+      },
+      {
+        "id": "e2",
+        "label": "心音與脈壓",
+        "cost": 10,
+        "result": "心音減弱，脈壓窄，吸氣時脈搏變弱。"
+      },
+      {
+        "id": "e3",
+        "label": "胸管檢查",
+        "cost": 10,
+        "result": "管內有血塊，引流量驟減。"
+      },
+      {
+        "id": "e4",
+        "label": "肺部檢查",
+        "cost": 10,
+        "result": "肺部呼吸音大致對稱，無單側消失。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-pericardial-tamponade-post-cardiac-diff-1",
+      "name": "出血休克",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-pericardial-tamponade-post-cardiac-diff-2",
+      "name": "心衰竭",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-pericardial-tamponade-post-cardiac-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-pericardial-tamponade-post-cardiac-diff-4",
+      "name": "張力氣胸",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "pericardial-tamponade-post-cardiac",
+    "name": "心臟手術後心包填塞",
+    "englishName": "Pericardial tamponade",
+    "keyClues": [
+      "心臟手術後低血壓頸靜脈怒張",
+      "引流驟減",
+      "脈壓窄與奇脈",
+      "心音減弱"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "床邊心臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 20,
+      "result": "心包積液合併右心腔受壓塌陷。",
+      "interpretation": "強烈支持心包填塞生理，需緊急外科處置。"
+    },
+    {
+      "id": "inv-2",
+      "name": "ECG",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心跳過速，電壓偏低。",
+      "interpretation": "支持積液影響，但不具專一性。"
+    },
+    {
+      "id": "inv-3",
+      "name": "中心靜脈壓趨勢",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 15,
+      "result": "CVP上升，血壓下降。",
+      "interpretation": "右心充盈受阻的生理表現。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CBC、凝血與血型",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 40,
+      "result": "血紅素下降，凝血異常待校正。",
+      "interpretation": "出血與手術準備評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "乳酸與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 35,
+      "result": "乳酸上升，肌酸酐上升。",
+      "interpretation": "灌流不足與器官壓力。"
+    },
+    {
+      "id": "inv-6",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "心影擴大，無張力氣胸徵象。",
+      "interpretation": "協助排除氣胸，不應延誤超音波/手術。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即通知心臟外科與重症團隊，準備緊急引流/再手術",
+      "輸液/輸血支持灌流，校正凝血，監測血壓尿量",
+      "避免正壓通氣加重填塞生理，麻醉團隊共同評估"
+    ],
+    "disposition": "加護單位，緊急手術評估",
+    "avoid": [
+      "勿僅升壓觀察而延誤引流",
+      "勿因引流變少就認為出血已停止"
+    ],
+    "consultation": [
+      "心臟外科",
+      "重症醫學科",
+      "麻醉科"
+    ],
+    "followUp": [
+      "血壓、CVP、尿量與引流量",
+      "凝血與血紅素趨勢"
+    ],
+    "redFlags": [
+      "血壓驟降、意識喪失",
+      "引流再驟減或喘加劇"
+    ]
+  },
+  "explanation": "心臟手術後低血壓、頸靜脈怒張、脈壓窄、奇脈與引流驟減，必須立即排除心包填塞，床邊超音波見右心受壓更支持。出血休克頸靜脈多塌陷；心衰竭充血但引流驟減不典型；肺栓塞右心負荷但無心包積液；張力氣胸單側呼吸音消失。緊急外科引流是關鍵。",
+  "sources": [
+    {
+      "title": "Taiwan Society of Cardiology Clinical Guidelines",
+      "publisher": "中華民國心臟學會",
+      "url": "https://www.tsoc.org.tw/index_en.php?action=guideline",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

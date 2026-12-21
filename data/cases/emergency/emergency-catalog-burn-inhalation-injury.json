@@ -1,0 +1,284 @@
+{
+  "id": "emergency-catalog-burn-inhalation-injury",
+  "version": 1,
+  "setting": "emergency",
+  "title": "火場救出臉部燒傷聲音沙啞",
+  "chiefComplaint": "從火場被救出來，臉被燒傷，聲音變沙啞、咳出黑痰。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "燒傷",
+    "吸入傷害",
+    "一氧化碳"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      70
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病患自密閉空間火災現場救出，臉部與頸部燒傷、鼻毛燒焦，聲音沙啞並咳出碳質痰，呼吸逐漸費力送急診。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.6
+      ],
+      "hr": [
+        108,
+        132
+      ],
+      "sbp": [
+        122,
+        148
+      ],
+      "dbp": [
+        74,
+        92
+      ],
+      "spo2": [
+        88,
+        94
+      ],
+      "rr": [
+        26,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "emergency-catalog-burn-inhalation-injury-h-1",
+        "label": "火災情境",
+        "cost": 5,
+        "result": "在密閉房間火災中受困約二十分鐘，濃煙明顯。"
+      },
+      {
+        "id": "emergency-catalog-burn-inhalation-injury-h-2",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "聲音沙啞、咳嗽有黑痰，呼吸越來越費力。"
+      },
+      {
+        "id": "emergency-catalog-burn-inhalation-injury-h-3",
+        "label": "燒傷範圍",
+        "cost": 5,
+        "result": "臉、頸與雙手燒傷，疼痛明顯。"
+      },
+      {
+        "id": "emergency-catalog-burn-inhalation-injury-h-4",
+        "label": "意識與全身",
+        "cost": 5,
+        "result": "頭暈噁心，曾短暫意識模糊。"
+      },
+      {
+        "id": "emergency-catalog-burn-inhalation-injury-h-5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "無氣喘或心肺疾病，無藥物過敏。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "emergency-catalog-burn-inhalation-injury-e-1",
+        "label": "臉部與口鼻",
+        "cost": 10,
+        "result": "臉部燒傷、鼻毛焦黑，口咽黏膜紅腫有碳粒。"
+      },
+      {
+        "id": "emergency-catalog-burn-inhalation-injury-e-2",
+        "label": "聲音與呼吸",
+        "cost": 10,
+        "result": "聲音沙啞，呼吸急促，肺部可聞喘鳴。"
+      },
+      {
+        "id": "emergency-catalog-burn-inhalation-injury-e-3",
+        "label": "燒傷評估",
+        "cost": 10,
+        "result": "臉頸與雙手二度燒傷，估計面積需正式計算。"
+      },
+      {
+        "id": "emergency-catalog-burn-inhalation-injury-e-4",
+        "label": "意識狀態",
+        "cost": 10,
+        "result": "意識略遲鈍，反應變慢。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-burn-inhalation-injury-diff-1",
+      "name": "氣喘",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與主訴或初步表現部分重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+      ]
+    },
+    {
+      "id": "emergency-catalog-burn-inhalation-injury-diff-2",
+      "name": "會厭炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與主訴或初步表現部分重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+      ]
+    },
+    {
+      "id": "emergency-catalog-burn-inhalation-injury-diff-3",
+      "name": "過敏水腫",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與主訴或初步表現部分重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+      ]
+    },
+    {
+      "id": "emergency-catalog-burn-inhalation-injury-diff-4",
+      "name": "肺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與主訴或初步表現部分重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "burn-inhalation-injury",
+    "name": "燒傷合併吸入性傷害",
+    "englishName": "Burn with inhalation injury",
+    "keyClues": [
+      "密閉空間火災",
+      "口咽水腫進展",
+      "CO中毒合併"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "emergency-catalog-burn-inhalation-injury-inv-1",
+      "name": "氣道評估與血氧",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "聲音沙啞、呼吸費力，血氧偏低。",
+      "interpretation": "口咽水腫可快速進展阻塞氣道。"
+    },
+    {
+      "id": "emergency-catalog-burn-inhalation-injury-inv-2",
+      "name": "一氧化碳血紅素（COHb）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "COHb明顯上升。",
+      "interpretation": "密閉火災需評估一氧化碳中毒，脈搏血氧不可靠。"
+    },
+    {
+      "id": "emergency-catalog-burn-inhalation-injury-inv-3",
+      "name": "動脈血液氣體與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "低氧合併乳酸上升。",
+      "interpretation": "評估氧合、通氣與組織灌流。"
+    },
+    {
+      "id": "emergency-catalog-burn-inhalation-injury-inv-4",
+      "name": "燒傷面積與深度評估",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "臉頸雙手二度燒傷，面積約需圖表計算。",
+      "interpretation": "決定輸液與轉介燒傷中心。"
+    },
+    {
+      "id": "emergency-catalog-burn-inhalation-injury-inv-5",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 40,
+      "result": "肺紋路增加，無明顯實質化。",
+      "interpretation": "早期正常不能排除吸入傷害。"
+    },
+    {
+      "id": "emergency-catalog-burn-inhalation-injury-inv-6",
+      "name": "血液常規與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血液濃縮，腎功能待追蹤。",
+      "interpretation": "監測輸液反應與器官功能。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "早期氣道評估，必要時在水腫惡化前建立確定氣道，給予高濃度氧氣。",
+      "依燒傷面積啟動輸液並監測尿量，傷口覆蓋保暖。",
+      "聯絡燒傷中心轉介，評估一氧化碳中毒後續處置。"
+    ],
+    "avoid": [
+      "不要等到喘鳴嚴重才處理氣道",
+      "不要只看脈搏血氧排除一氧化碳中毒"
+    ],
+    "consultation": [
+      "燒傷中心",
+      "麻醉科",
+      "加護病房"
+    ],
+    "disposition": "加護病房監測氣道與燒傷復甦，並轉介燒傷中心。",
+    "followUp": [
+      "燒傷傷口與復健追蹤",
+      "呼吸功能與心理支持追蹤"
+    ],
+    "redFlags": [
+      "聲音更沙啞或喘鳴出現",
+      "血氧下降或意識惡化",
+      "尿量減少"
+    ]
+  },
+  "explanation": "密閉空間火災、臉部燒傷、鼻毛焦、碳痰與聲音沙啞，指向吸入性傷害合併一氧化碳中毒風險。氣喘無燒傷與碳痰，會厭炎以喉痛流口水為主，過敏水腫有暴露與蕁麻疹，肺炎進展較慢。氣道水腫可延遲惡化，早期評估與氧氣、輸液、燒傷中心轉介是核心。",
+  "sources": [
+    {
+      "title": "各種燒燙傷急救處理",
+      "publisher": "中國醫藥大學附設醫院",
+      "url": "https://cmuh.org.tw/HealthEdus/Detail_EN?no=5946",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則，病例內容為合成原創敘述。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

@@ -1,0 +1,294 @@
+{
+  "id": "inpatient-catalog-malignant-hyperthermia-early",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "麻醉後體溫飆升、肌肉僵硬",
+  "chiefComplaint": "恢復室急call：全身麻醉後病人體溫快速升至 39.8°C、全身肌肉僵硬、心跳 140 下。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "麻醉併發症",
+    "高熱",
+    "急症",
+    "術後發燒",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      10,
+      60
+    ],
+    "sex": "any",
+    "background": [
+      "全身麻醉後",
+      "家族曾有麻醉後高燒史（家屬回憶）"
+    ],
+    "medications": [
+      "揮發性麻醉藥",
+      "去極化肌肉鬆弛劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年輕病人接受全身麻醉手術，術中呼氣末二氧化碳持續上升，術後體溫飆高、咬肌與四肢僵硬、尿色變深。",
+    "vitals": {
+      "temp": [
+        39.5,
+        40.1
+      ],
+      "hr": [
+        132,
+        148
+      ],
+      "sbp": [
+        140,
+        160
+      ],
+      "dbp": [
+        80,
+        96
+      ],
+      "spo2": [
+        92,
+        95
+      ],
+      "rr": [
+        25,
+        31
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "麻醉經過",
+        "cost": 5,
+        "result": "麻醉誘導後不久咬肌僵硬，術中二氧化碳排出量異常上升。"
+      },
+      {
+        "id": "h2",
+        "label": "體溫變化",
+        "cost": 5,
+        "result": "核心體溫在短時間內快速上升，退燒藥效果不佳。"
+      },
+      {
+        "id": "h3",
+        "label": "尿液變化",
+        "cost": 5,
+        "result": "尿液呈深茶色，量減少。"
+      },
+      {
+        "id": "h4",
+        "label": "家族史",
+        "cost": 5,
+        "result": "家屬回憶父親年輕時麻醉後曾高燒住院，細節不明。"
+      },
+      {
+        "id": "h5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "無皮疹、無輸血，無新感染徵象。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "肌肉檢查",
+        "cost": 10,
+        "result": "四肢與軀幹肌肉僵硬，肌張力明顯增加。"
+      },
+      {
+        "id": "e2",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "皮膚潮紅發熱、大量出汗，無蕁麻疹。"
+      },
+      {
+        "id": "e3",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心跳快，呼吸急促，肺音清楚。"
+      },
+      {
+        "id": "e4",
+        "label": "意識狀態",
+        "cost": 10,
+        "result": "麻醉甦醒延遲，對刺激反應遲鈍。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-malignant-hyperthermia-early-diff-1",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-malignant-hyperthermia-early-diff-2",
+      "name": "甲狀腺風暴",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-malignant-hyperthermia-early-diff-3",
+      "name": "血清素症候群",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-malignant-hyperthermia-early-diff-4",
+      "name": "輸血反應",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "malignant-hyperthermia-early",
+    "name": "惡性高熱早期辨識",
+    "englishName": "Malignant hyperthermia",
+    "keyClues": [
+      "EtCO2上升",
+      "高鉀",
+      "酸血症",
+      "尿色深"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "動脈血氣與呼氣末二氧化碳",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "代謝性合併呼吸性酸中毒，呼氣末二氧化碳持續偏高。",
+      "interpretation": "二氧化碳產生暴增是早期重要警訊，早於體溫上升。"
+    },
+    {
+      "id": "inv2",
+      "name": "血鉀與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "鉀離子 6.1 mmol/L，心電圖 T 波高尖。",
+      "interpretation": "高鉀可致命性心律不整，須立即處理。"
+    },
+    {
+      "id": "inv3",
+      "name": "肌酸激酶與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "CK 大幅上升，肌酸酐上升，尿液肌紅素陽性。",
+      "interpretation": "肌肉破壞與急性腎損傷風險高。"
+    },
+    {
+      "id": "inv4",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "PT/aPTT 延長，血小板下降。",
+      "interpretation": "高熱與肌肉壞死可引發凝血異常。"
+    },
+    {
+      "id": "inv5",
+      "name": "核心體溫連續監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "核心體溫持續上升至 40°C 以上。",
+      "interpretation": "需連續監測評估降溫與治療反應。"
+    },
+    {
+      "id": "inv6",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "竇性心搏過速合併高鉀變化。",
+      "interpretation": "監測心律不整與高鉀影響。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用觸發性麻醉藥物、改用安全麻醉方式並給予高流量氧氣與過度換氣。",
+      "緊急給予 dantrolene（依院內流程，不在此列劑量）並積極降溫。",
+      "處理高鉀與酸血症、大量輸液保護腎臟，轉加護病房並會診麻醉科。"
+    ],
+    "avoid": [
+      "繼續使用揮發性麻醉藥或去極化肌肉鬆弛劑",
+      "僅給退燒藥而延誤特異治療"
+    ],
+    "consultation": [
+      "麻醉科",
+      "重症醫學科"
+    ],
+    "disposition": "轉加護病房連續監測至少 24 小時，警戒復發。",
+    "followUp": [
+      "追蹤 CK、鉀、腎功能與凝血",
+      "家族遺傳諮詢與麻醉警示註記"
+    ],
+    "redFlags": [
+      "體溫再升或肌肉僵硬復發",
+      "心律不整、無尿",
+      "凝血異常出血"
+    ]
+  },
+  "explanation": "揮發性麻醉藥或去極化肌肉鬆弛劑暴露後出現呼氣末二氧化碳上升、肌肉僵硬、高熱、高鉀與酸血症，是惡性高熱的典型早期表現。敗血症與甲狀腺風暴不會有此麻醉時序與肌肉僵硬組合。關鍵在立即停觸發藥、給 dantrolene、降溫與處理高鉀。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "麻醉科與術後止痛/病人自控式止痛",
+      "publisher": "恩主公醫院",
+      "url": "https://www.eck.org.tw/medical_team/specialist/independent/%e9%ba%bb%e9%86%89%e7%a7%91/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "id": "family-medicine-catalog-cap-typical-older",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "發燒咳黃痰右胸痛呼吸快",
+  "chiefComplaint": "發燒兩天，咳黃痰，右邊胸口痛，呼吸變快，整個人很累",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "呼吸道",
+    "感染"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "糖尿病",
+      "高血壓"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年長成人發燒寒顫、咳膿痰、右胸痛兩天，呼吸急促，食慾差。家人說他比平常喘，爬樓梯就停下來。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.5
+      ],
+      "hr": [
+        102,
+        122
+      ],
+      "sbp": [
+        108,
+        132
+      ],
+      "dbp": [
+        64,
+        82
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發燒與咳嗽",
+        "cost": 5,
+        "result": "高燒寒顫兩天，咳黃綠膿痰，右胸呼吸時疼痛。"
+      },
+      {
+        "id": "history-2",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "呼吸快、活動喘，無端坐呼吸或咳血。"
+      },
+      {
+        "id": "history-3",
+        "label": "共病與疫苗",
+        "cost": 5,
+        "result": "糖尿病與高血壓，肺炎鏈球菌與流感疫苗接種不確定。"
+      },
+      {
+        "id": "history-4",
+        "label": "接觸與旅遊",
+        "cost": 5,
+        "result": "無結核接觸、無近期住院或抗生素使用。"
+      },
+      {
+        "id": "history-5",
+        "label": "全身狀態",
+        "cost": 5,
+        "result": "倦怠食慾差，尿量減少，無意識混亂。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "右下肺局部囉音與支氣管呼吸音，叩診濁音。"
+      },
+      {
+        "id": "exam-2",
+        "label": "一般與血氧",
+        "cost": 10,
+        "result": "呼吸急促，血氧下降，說話短句。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心臟與下肢",
+        "cost": 10,
+        "result": "心跳快，無明顯水腫或頸靜脈怒張。"
+      },
+      {
+        "id": "exam-4",
+        "label": "腹部與意識",
+        "cost": 10,
+        "result": "腹部柔軟，意識清楚但疲倦。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-cap-typical-older-diff-1",
+      "name": "急性支氣管炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-cap-typical-older-diff-2",
+      "name": "肺結核",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-cap-typical-older-diff-3",
+      "name": "心衰竭",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-cap-typical-older-diff-4",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "cap-typical-older",
+    "name": "社區型肺炎（典型）",
+    "englishName": "Community-acquired pneumonia, typical",
+    "keyClues": [
+      "局部囉音",
+      "發燒寒顫",
+      "呼吸急促",
+      "血氧下降"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-cap-typical-older-inv-1",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 30,
+      "result": "右下肺葉局部浸潤。",
+      "interpretation": "支持肺實質感染而非單純支氣管炎。"
+    },
+    {
+      "id": "family-medicine-catalog-cap-typical-older-inv-2",
+      "name": "血氧與嚴重度評估",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血氧下降、呼吸快，需嚴重度分級。",
+      "interpretation": "決定門診、住院或急診處置。"
+    },
+    {
+      "id": "family-medicine-catalog-cap-typical-older-inv-3",
+      "name": "CBC 與 CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球與 CRP 明顯上升。",
+      "interpretation": "支持急性細菌性發炎反應。"
+    },
+    {
+      "id": "family-medicine-catalog-cap-typical-older-inv-4",
+      "name": "痰液與血液培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 1440,
+      "result": "抗生素前留取，結果待回。",
+      "interpretation": "嚴重或住院者有助調整治療。"
+    },
+    {
+      "id": "family-medicine-catalog-cap-typical-older-inv-5",
+      "name": "腎功能電解質與血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "輕度脫水與血糖上升。",
+      "interpretation": "評估併發症與藥物安全。"
+    },
+    {
+      "id": "family-medicine-catalog-cap-typical-older-inv-6",
+      "name": "流感／新冠檢測",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 15,
+      "result": "陰性。",
+      "interpretation": "降低病毒性肺炎共同感染。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "給氧並監測血氧，依嚴重度經驗性抗生素治療評估",
+      "補液與退燒支持，評估敗血症徵象",
+      "安排急診／住院評估，不宜單純居家觀察"
+    ],
+    "disposition": "急診留觀並住院評估",
+    "avoid": [
+      "避免延誤抗生素與氧氣評估",
+      "避免只用止咳藥掩蓋呼吸惡化"
+    ],
+    "consultation": [
+      "胸腔科／感染科"
+    ],
+    "followUp": [
+      "住院追蹤血氧、影像與培養結果",
+      "出院後疫苗與共病管理"
+    ],
+    "redFlags": [
+      "血氧持續下降、意識改變",
+      "胸痛加劇、咳血或血壓下降"
+    ]
+  },
+  "explanation": "年長、發燒寒顫、膿痰、胸痛、局部囉音、血氧下降與影像局部浸潤，符合社區型肺炎。支氣管炎無局部浸潤，結核多慢性消耗，心衰竭有水腫與雙側徵象，肺栓塞胸痛喘但發燒膿痰較少。嚴重度評估決定住院。",
+  "sources": [
+    {
+      "title": "台灣肺炎指引發展歷程／台灣肺炎診治指引相關簡報",
+      "publisher": "台灣胸腔暨重症加護醫學會",
+      "url": "https://www.tspccm.org.tw/media/download/6427/?auth=e96939d6f8e445d607e78dd2ce3941a0",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為虛構合成，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

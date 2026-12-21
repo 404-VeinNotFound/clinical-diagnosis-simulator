@@ -1,0 +1,282 @@
+{
+  "id": "family-medicine-catalog-bacterial-vaginosis",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "灰白分泌物與魚腥味、搔癢不明顯",
+  "chiefComplaint": "「分泌物變多、灰灰的，有魚腥味，尤其親密後更明顯，但不太癢。」",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "婦科",
+    "陰道分泌物",
+    "異味"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      50
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位育齡女性因一週分泌物量增加與異味就診，搔癢與疼痛輕微，月經剛結束，擔心是否為性傳染病。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        110,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "分泌物特徵",
+        "cost": 5,
+        "result": "灰白、均質、量多，魚腥味明顯，性行為後加重。"
+      },
+      {
+        "id": "history-2",
+        "label": "搔癢與疼痛",
+        "cost": 5,
+        "result": "搔癢輕微，無外陰劇痛、排尿灼熱或下腹痛。"
+      },
+      {
+        "id": "history-3",
+        "label": "月經與懷孕",
+        "cost": 5,
+        "result": "月經規則，懷孕檢測待確認，無異常出血。"
+      },
+      {
+        "id": "history-4",
+        "label": "衛生與性行為",
+        "cost": 5,
+        "result": "偶爾陰道沖洗，固定伴侶，無新伴侶。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "曾有類似異味分泌物，治療後復發；無糖尿病。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般與腹部",
+        "cost": 10,
+        "result": "無發燒，下腹無壓痛。"
+      },
+      {
+        "id": "exam-2",
+        "label": "外陰檢查",
+        "cost": 10,
+        "result": "外陰無明顯紅腫潰瘍，分泌物均質附著陰道壁。"
+      },
+      {
+        "id": "exam-3",
+        "label": "陰道窺鏡檢查",
+        "cost": 10,
+        "result": "陰道黏膜無明顯發炎紅腫，子宮頸無膿性分泌物。"
+      },
+      {
+        "id": "exam-4",
+        "label": "骨盆雙合診",
+        "cost": 10,
+        "result": "子宮與附件無壓痛，子宮頸無舉痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-bacterial-vaginosis-diff-1",
+      "name": "念珠菌陰道炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "分泌物增加重疊"
+      ],
+      "opposingFeatures": [
+        "搔癢輕微、分泌物非乳酪狀"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-bacterial-vaginosis-diff-2",
+      "name": "滴蟲陰道炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "異味分泌物重疊"
+      ],
+      "opposingFeatures": [
+        "分泌物均質灰白，非黃綠泡沫狀"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-bacterial-vaginosis-diff-3",
+      "name": "子宮頸炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "分泌物重疊"
+      ],
+      "opposingFeatures": [
+        "無子宮頸膿性分泌物與骨盆壓痛"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-bacterial-vaginosis-diff-4",
+      "name": "萎縮性陰道炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "分泌物不適重疊"
+      ],
+      "opposingFeatures": [
+        "年齡與雌激素狀態不支持萎縮"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "bacterial-vaginosis",
+    "name": "細菌性陰道炎",
+    "englishName": "Bacterial vaginosis",
+    "keyClues": [
+      "均質分泌物",
+      "pH上升",
+      "線索細胞",
+      "胺味"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "陰道 pH 測量",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "陰道 pH 上升至 5.0。",
+      "interpretation": "支持陰道菌叢失衡。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "陰道分泌物顯微鏡檢查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "見線索細胞，白血球不多，未見明顯菌絲或活動滴蟲。",
+      "interpretation": "符合細菌性陰道炎型態。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "胺味試驗",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "加入鹼液後魚腥味加重。",
+      "interpretation": "輔助臨床診斷。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "披衣菌／淋病 NAAT",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 1440,
+      "result": "依風險檢測，結果陰性。",
+      "interpretation": "排除子宮頸炎病原。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "尿液懷孕檢測",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "陰性。",
+      "interpretation": "影響治療選擇。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "滴蟲 NAAT（必要時）",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 30,
+      "timeMinutes": 1440,
+      "result": "顯微鏡未見滴蟲，症狀持續再檢測。",
+      "interpretation": "排除滴蟲感染。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "給予抗生素原則治療並說明完成療程與復發可能",
+      "衛教避免陰道沖洗與過度清潔，性行為使用保險套",
+      "討論伴侶症狀與復發時性伴侶評估的共享決策"
+    ],
+    "avoid": [
+      "避免陰道沖洗與芳香產品",
+      "避免自行反覆使用抗黴菌藥"
+    ],
+    "consultation": [
+      "婦產科（懷孕、復發或骨盆痛）"
+    ],
+    "disposition": "門診治療，症狀持續或復發回診",
+    "followUp": [
+      "一至兩週症狀未改善回診",
+      "復發頻繁時討論維持策略"
+    ],
+    "redFlags": [
+      "下腹痛發燒、異常出血",
+      "懷孕合併分泌物或宮縮",
+      "外陰潰瘍劇痛"
+    ]
+  },
+  "explanation": "均質灰白分泌物、魚腥味、pH 上升與線索細胞，搔癢與發炎不明顯，符合細菌性陰道炎。念珠菌以劇癢與乳酪狀分泌物為主，滴蟲常黃綠泡沫狀，子宮頸炎需以 NAAT 排除。",
+  "sources": [
+    {
+      "title": "長庚醫訊：乳酸菌與婦女生殖健康",
+      "publisher": "長庚紀念醫院",
+      "url": "https://www.cgmh.org.tw/cgmn/category.asp?id_seq=1207012",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

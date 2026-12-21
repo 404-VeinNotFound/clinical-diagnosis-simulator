@@ -1,0 +1,296 @@
+{
+  "id": "inpatient-catalog-fall-anticoagulant-head",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "抗凝血藥跌倒撞頭後頭痛嘔吐嗜睡",
+  "chiefComplaint": "家屬：「跌倒撞頭後幾小時開始頭痛、吐，越來越想睡。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院",
+    "跌倒撞頭",
+    "頭痛嘔吐",
+    "嗜睡",
+    "跌倒",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      70,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "心房顫動",
+      "高血壓"
+    ],
+    "medications": [
+      "抗凝血劑（warfarin/DOAC 類）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "服用抗凝血劑的高齡住院病人跌倒撞頭，數小時後頭痛嘔吐、嗜睡，身上多處瘀青，意識逐漸下降。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        72,
+        94
+      ],
+      "sbp": [
+        142,
+        172
+      ],
+      "dbp": [
+        76,
+        96
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "跌倒經過",
+        "cost": 5,
+        "result": "浴室滑倒撞擊後腦，當下清醒。"
+      },
+      {
+        "id": "h2",
+        "label": "延遲症狀",
+        "cost": 5,
+        "result": "數小時後頭痛加劇、嘔吐、嗜睡。"
+      },
+      {
+        "id": "h3",
+        "label": "抗凝用藥",
+        "cost": 5,
+        "result": "規律服用抗凝血劑，近期劑量未變。"
+      },
+      {
+        "id": "h4",
+        "label": "瘀青出血",
+        "cost": 5,
+        "result": "手臂瘀青，牙齦輕微滲血。"
+      },
+      {
+        "id": "h5",
+        "label": "其他",
+        "cost": 5,
+        "result": "無冒冷汗，血糖平時控制可。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識瞳孔",
+        "cost": 10,
+        "result": "嗜睡、反應慢，瞳孔大小略不對稱。"
+      },
+      {
+        "id": "e2",
+        "label": "頭部",
+        "cost": 10,
+        "result": "枕部血腫壓痛。"
+      },
+      {
+        "id": "e3",
+        "label": "神經學",
+        "cost": 10,
+        "result": "一側肢體力量略弱。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "多處瘀青。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-fall-anticoagulant-head-diff-1",
+      "name": "腦震盪",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與腦震盪重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "延遲惡化與影像出血不像單純腦震盪"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fall-anticoagulant-head-diff-2",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與中風重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "局灶弱與出血影像更指向出血"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fall-anticoagulant-head-diff-3",
+      "name": "低血糖",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與低血糖重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "血糖正常"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fall-anticoagulant-head-diff-4",
+      "name": "譫妄",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與譫妄重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "意識下降有結構原因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "fall-anticoagulant-head",
+    "name": "抗凝血劑跌倒顱內出血",
+    "englishName": "Fall on anticoagulant with intracranial bleed",
+    "keyClues": [
+      "warfarin/DOAC使用",
+      "瘀青",
+      "意識下降"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "頭部 CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "顱內出血，佔位效應評估中。",
+      "interpretation": "直接顯示出血，需專科處置。"
+    },
+    {
+      "id": "inv-2",
+      "name": "凝血功能與藥物評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "凝血時間延長，腎功能影響藥物清除。",
+      "interpretation": "逆轉治療依據。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC 與血型",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素輕降，血小板正常。",
+      "interpretation": "輸血/手術準備。"
+    },
+    {
+      "id": "inv-4",
+      "name": "神經監測 GCS/瞳孔",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "意識下降趨勢。",
+      "interpretation": "惡化警訊需即時升級。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血糖電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "血糖正常。",
+      "interpretation": "排除低血糖模仿。"
+    },
+    {
+      "id": "inv-6",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "心房顫動，心率控制中。",
+      "interpretation": "抗凝背景與心律評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即神經監測，停抗凝並依藥物評估逆轉劑（專科決策）。",
+      "神經外科會診，控制血壓與顱內壓原則。",
+      "禁食、備血、防跌與一對一觀察。"
+    ],
+    "avoid": [
+      "不要延誤 CT 與專科會診",
+      "避免再給抗凝/抗血小板未評估",
+      "不要忽略延遲惡化"
+    ],
+    "consultation": [
+      "神經外科",
+      "重症醫學",
+      "血液科（視需要）"
+    ],
+    "disposition": "轉加護病房/手術評估，神經監測",
+    "followUp": [
+      "影像追蹤與抗凝重啟時機評估",
+      "復健與防跌計畫"
+    ],
+    "redFlags": [
+      "意識更差或瞳孔變化",
+      "嘔吐頭痛加劇",
+      "抽搐",
+      "肢體無力加重"
+    ]
+  },
+  "explanation": "抗凝血劑使用下跌倒撞頭，延遲頭痛嘔吐嗜睡與瘀青，高度警示顱內出血。CT 與凝血評估是關鍵，需與腦震盪、中風、低血糖、譫妄鑑別。處置是停抗凝、逆轉評估、神經外科與密切監測。",
+  "sources": [
+    {
+      "title": "服用抗凝血劑之居家照護",
+      "publisher": "臺北榮民總醫院",
+      "url": "https://ihealth.vghtpe.gov.tw/media/766",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

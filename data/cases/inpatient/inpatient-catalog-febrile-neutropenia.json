@@ -1,0 +1,266 @@
+{
+  "id": "inpatient-catalog-febrile-neutropenia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "化療後第八天發燒畏寒",
+  "chiefComplaint": "「化療後第八天發燒發冷，嘴巴也破得很痛。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "化療/免疫抑制",
+    "住院併發症",
+    "化療",
+    "感染",
+    "發燒"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "惡性腫瘤化療中",
+      "中心靜脈導管"
+    ],
+    "medications": [
+      "化療藥物",
+      "止吐藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "接受化療的住院病患第八天體溫上升、畏寒，口腔黏膜炎明顯，精神倦怠，中心導管留置中。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.6
+      ],
+      "hr": [
+        108,
+        132
+      ],
+      "sbp": [
+        98,
+        122
+      ],
+      "dbp": [
+        56,
+        74
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "化療時序",
+        "cost": 5,
+        "result": "化療後第八天，正值血球最低期。"
+      },
+      {
+        "id": "h2",
+        "label": "發燒與局部症狀",
+        "cost": 5,
+        "result": "畏寒，口腔潰瘍疼痛，無明顯咳嗽排尿痛。"
+      },
+      {
+        "id": "h3",
+        "label": "導管狀況",
+        "cost": 5,
+        "result": "導管出口無紅腫，但輸注時曾畏寒。"
+      },
+      {
+        "id": "h4",
+        "label": "接觸與其他原因",
+        "cost": 5,
+        "result": "無新藥、無近期輸血。"
+      },
+      {
+        "id": "h5",
+        "label": "腸胃症狀",
+        "cost": 5,
+        "result": "輕度腹瀉，無血便。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "全身與灌流",
+        "cost": 10,
+        "result": "發燒心跳快，皮膚溫暖。"
+      },
+      {
+        "id": "e2",
+        "label": "口腔黏膜",
+        "cost": 10,
+        "result": "多處潰瘍白斑。"
+      },
+      {
+        "id": "e3",
+        "label": "導管出口",
+        "cost": 10,
+        "result": "無紅腫分泌物。"
+      },
+      {
+        "id": "e4",
+        "label": "胸腹與皮膚",
+        "cost": 10,
+        "result": "肺部清澈，腹部柔軟，肛門周圍無膿腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-febrile-neutropenia-diff-1",
+      "name": "腫瘤熱",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-febrile-neutropenia-diff-2",
+      "name": "藥物熱",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-febrile-neutropenia-diff-3",
+      "name": "輸血反應",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-febrile-neutropenia-diff-4",
+      "name": "非感染發炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "febrile-neutropenia",
+    "name": "化療後發熱性嗜中性球低下",
+    "englishName": "Febrile neutropenia",
+    "keyClues": [
+      "化療後第八天發燒",
+      "ANC 低於 500",
+      "黏膜炎為感染入口",
+      "發燒可能是唯一徵象"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "CBC 與分類",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球極低，ANC 約200，血小板低。",
+      "interpretation": "確認嗜中性球低下程度。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血培養（周邊與導管）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "培養已抽取待結果。",
+      "interpretation": "抗生素前抽取，勿延誤給藥。"
+    },
+    {
+      "id": "inv-3",
+      "name": "乳酸與腎肝功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸輕升，腎功能正常。",
+      "interpretation": "評估敗血症嚴重度與藥物調整。"
+    },
+    {
+      "id": "inv-4",
+      "name": "感染源評估（尿液/胸部影像）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "尿液無膿尿，胸部無浸潤。",
+      "interpretation": "尋找感染灶。"
+    },
+    {
+      "id": "inv-5",
+      "name": "電解質與血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "鉀鎂偏低。",
+      "interpretation": "化療與腹瀉影響。"
+    },
+    {
+      "id": "inv-6",
+      "name": "導管出口與皮膚評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無出口感染徵象。",
+      "interpretation": "仍需監測導管相關感染。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "抽培養後一小時內給予抗綠膿桿菌經驗性抗生素",
+      "保護性隔離、嚴密監測血壓與意識，風險分層",
+      "尋找感染源，避免直腸量溫與侵入性處置"
+    ],
+    "disposition": "住院治療，血流動力不穩轉加護病房",
+    "avoid": [
+      "勿等待培養結果才給抗生素",
+      "勿使用退燒藥掩蓋而延誤評估"
+    ],
+    "consultation": [
+      "血液腫瘤科",
+      "感染科"
+    ],
+    "followUp": [
+      "每日血球與培養追蹤",
+      "抗生素降階與生長因子評估"
+    ],
+    "redFlags": [
+      "低血壓、意識改變、喘",
+      "持續發燒或新感染灶"
+    ]
+  },
+  "explanation": "化療後第八天發燒、ANC 200 與黏膜炎，符合發熱性嗜中性球低下，感染可能無局部徵象。腫瘤熱與藥物熱為排除性診斷；輸血反應時序不符；非感染發炎不能先假設。培養後一小時內抗綠膿桿菌抗生素是核心。",
+  "sources": [
+    {
+      "title": "Outpatient Management of Fever and Neutropenia in Adults Treated for Malignancy: ASCO and IDSA Clinical Practice Guideline Update",
+      "publisher": "PubMed / ASCO-IDSA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29461916/",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

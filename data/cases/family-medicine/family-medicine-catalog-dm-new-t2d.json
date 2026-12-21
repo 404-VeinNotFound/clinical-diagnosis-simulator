@@ -1,0 +1,288 @@
+{
+  "id": "family-medicine-catalog-dm-new-t2d",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "健檢血糖高、最近一直口渴多尿",
+  "chiefComplaint": "「健檢空腹血糖160，我最近又一直口渴、跑廁所。」",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "糖尿病",
+    "HbA1c",
+    "代謝症候群",
+    "衛教"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      65
+    ],
+    "sex": "any",
+    "background": [
+      "體重過重",
+      "糖尿病家族史"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "中年病患帶健檢報告就診，空腹血糖明顯偏高，近月口渴、多尿、疲倦，體重過重且有家族史，想知道是否已是糖尿病。",
+    "vitals": {
+      "temp": [
+        36.4,
+        36.9
+      ],
+      "hr": [
+        72,
+        88
+      ],
+      "sbp": [
+        130,
+        146
+      ],
+      "dbp": [
+        82,
+        92
+      ],
+      "spo2": [
+        98,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "症狀經過",
+        "cost": 5,
+        "result": "近兩個月口渴、多尿、夜尿增加，疲倦但無嘔吐腹痛。"
+      },
+      {
+        "id": "history-2",
+        "label": "體重與飲食",
+        "cost": 5,
+        "result": "體重過重、含糖飲料多、運動少，近期體重未快速下降。"
+      },
+      {
+        "id": "history-3",
+        "label": "家族史",
+        "cost": 5,
+        "result": "父母有第二型糖尿病。"
+      },
+      {
+        "id": "history-4",
+        "label": "用藥史",
+        "cost": 5,
+        "result": "未使用類固醇，無胰臟炎或胰臟手術史。"
+      },
+      {
+        "id": "history-5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "視力偶爾模糊，無足部傷口、麻木或反覆感染。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "體型與腰圍",
+        "cost": 10,
+        "result": "BMI與腰圍偏高，頸部有黑色棘皮症表現。"
+      },
+      {
+        "id": "exam-2",
+        "label": "血壓與脈搏",
+        "cost": 10,
+        "result": "血壓偏高，脈搏規則。"
+      },
+      {
+        "id": "exam-3",
+        "label": "足部檢查",
+        "cost": 10,
+        "result": "足部皮膚完整，脈搏可觸及，感覺大致正常。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心肺與腹部",
+        "cost": 10,
+        "result": "心肺無異常，腹部柔軟無壓痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-dm-new-t2d-diff-1",
+      "name": "糖尿病前期",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-dm-new-t2d-diff-2",
+      "name": "第一型糖尿病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-dm-new-t2d-diff-3",
+      "name": "胰臟疾病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-dm-new-t2d-diff-4",
+      "name": "類固醇高血糖",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "dm-new-t2d",
+    "name": "新診斷第二型糖尿病",
+    "englishName": "Newly diagnosed type 2 diabetes",
+    "keyClues": [
+      "HbA1c達糖尿病診斷標準",
+      "空腹血糖明顯升高合併口渴多尿",
+      "體重過重與家族史",
+      "無酮酸中毒症狀或快速消瘦"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "糖化血色素（HbA1c）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 120,
+      "result": "HbA1c達6.5%以上診斷範圍。",
+      "interpretation": "結合症狀與血糖，支持糖尿病診斷並作為控制基準。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "空腹血糖複檢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 60,
+      "result": "空腹血糖仍明顯偏高。",
+      "interpretation": "複檢確認，避免單次檢驗誤差。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "腎功能與UACR",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "腎功能正常，UACR未明顯升高。",
+      "interpretation": "建立腎臟併發症基準。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "血脂與肝功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "三酸甘油酯偏高，肝功能輕度異常。",
+      "interpretation": "評估心血管與脂肪肝風險。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "眼底檢查轉介評估",
+      "category": "ophthalmology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 10080,
+      "result": "安排散瞳眼底檢查建立基準。",
+      "interpretation": "篩檢視網膜病變。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "足部神經與血管評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "感覺與脈搏大致正常。",
+      "interpretation": "建立足部併發症基準與衛教。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "衛教飲食、運動、減重與含糖飲料戒除，安排糖尿病衛教與自我監測指導",
+      "依腎功能與共病評估metformin等第一線治療及心腎風險藥物"
+    ],
+    "avoid": [
+      "避免含糖飲料與自行購買降糖保健品取代治療",
+      "避免久坐與足部小傷口忽略"
+    ],
+    "consultation": [
+      "內分泌科",
+      "眼科",
+      "營養師/糖尿病衛教師"
+    ],
+    "disposition": "家庭醫學科門診長期追蹤，必要時轉介內分泌科、眼科與營養師",
+    "followUp": [
+      "HbA1c定期追蹤與居家血糖紀錄",
+      "年度腎臟、眼底、足部與心血管風險評估"
+    ],
+    "redFlags": [
+      "嘔吐腹痛、呼吸急促、意識改變或血糖極高應立即就醫"
+    ]
+  },
+  "explanation": "口渴多尿、空腹血糖與HbA1c達診斷標準，合併肥胖與家族史，最符合第二型糖尿病；快速消瘦、酮症或胰臟病史缺如，使第一型或胰臟性原因較不像。診斷後需同時評估腎臟、眼底、足部與心血管風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "糖尿病衛教傳單（參考2024中華民國糖尿病照護指引）",
+      "publisher": "國立臺灣大學醫學院附設醫院新竹臺大分院",
+      "url": "https://www.hch.gov.tw/public/hygiene/17605869944989.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、必要檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄（catalog）主題合成原創病例，病患敘述、檢查結果與數值皆為教學用虛構，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置建議。"
+  }
+}

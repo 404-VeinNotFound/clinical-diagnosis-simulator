@@ -1,0 +1,293 @@
+{
+  "id": "emergency-catalog-em-med-16",
+  "version": 1,
+  "setting": "emergency",
+  "title": "發燒喉嚨痛、口腔潰瘍且錯過抽血",
+  "chiefComplaint": "家屬：「他吃精神科藥幾週後發燒、喉嚨痛、嘴巴破，抽血也沒去。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "發燒",
+    "嗜中性球低下",
+    "藥物監測",
+    "口腔潰瘍"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      65
+    ],
+    "sex": "any",
+    "background": [
+      "思覺失調症，clozapine治療中"
+    ],
+    "medications": [
+      "clozapine"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一名思覺失調症病患使用clozapine數週後出現發燒、喉嚨痛與口腔潰瘍，且錯過定期抽血監測，家屬陪同就醫。",
+    "vitals": {
+      "temp": [
+        38.6,
+        39.8
+      ],
+      "hr": [
+        104,
+        128
+      ],
+      "sbp": [
+        96,
+        128
+      ],
+      "dbp": [
+        58,
+        84
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "兩天來發燒、喉嚨痛、口腔潰瘍，吞嚥疼痛。"
+      },
+      {
+        "id": "history-2",
+        "label": "用藥與監測",
+        "cost": 5,
+        "result": "clozapine服用約六週，近兩次定期抽血未到。"
+      },
+      {
+        "id": "history-3",
+        "label": "感染症狀",
+        "cost": 5,
+        "result": "無咳嗽、腹痛或排尿不適；無明顯膿痰。"
+      },
+      {
+        "id": "history-4",
+        "label": "其他藥物",
+        "cost": 5,
+        "result": "無新抗生素或化療藥，無保健食品。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去血液病史",
+        "cost": 5,
+        "result": "無已知骨髓疾病，過去抽血未被告知白血球異常。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "口腔與咽喉",
+        "cost": 10,
+        "result": "口腔多處潰瘍，咽喉紅腫，無明顯膿液。"
+      },
+      {
+        "id": "exam-2",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "無疹子、瘀青或出血點。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心跳快，肺部清晰。"
+      },
+      {
+        "id": "exam-4",
+        "label": "淋巴結與腹部",
+        "cost": 10,
+        "result": "頸部淋巴結輕微腫大，脾臟未明顯腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-med-16-diff-1",
+      "name": "一般病毒感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒喉嚨痛常見於病毒感染"
+      ],
+      "opposingFeatures": [
+        "合併口腔潰瘍與監測中斷，須先排除嗜中性球低下"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-16-diff-2",
+      "name": "其他骨髓抑制藥",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "其他藥物亦可抑制骨髓"
+      ],
+      "opposingFeatures": [
+        "藥袋核對主要暴露為clozapine"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-16-diff-3",
+      "name": "再生不良性貧血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "血球低下原因之一"
+      ],
+      "opposingFeatures": [
+        "發作與用藥時間軸吻合，仍須血液科評估"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-16-diff-4",
+      "name": "敗血症其他來源",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "敗血症來源需尋找"
+      ],
+      "opposingFeatures": [
+        "嗜中性球低下本身即為敗血症高風險背景"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-med-16",
+    "name": "Clozapine相關顆粒性白血球缺乏合併發燒",
+    "englishName": "Clozapine-associated agranulocytosis with fever",
+    "keyClues": [
+      "發燒合併感染徵象",
+      "ANC監測中斷",
+      "嗜中性白血球低下"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "CBC與絕對嗜中性球計數（ANC）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "白血球明顯下降，ANC極低。",
+      "interpretation": "證實嚴重嗜中性球低下，是本案核心異常。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "血液培養與感染源評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 60,
+      "result": "培養已送檢，初步未定位明確感染源。",
+      "interpretation": "嗜中性球低下發燒須視為急症併行處置。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "生命徵象與敗血症評估（乳酸等）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "乳酸輕度上升，血壓尚可。",
+      "interpretation": "評估敗血症嚴重度與灌流狀態。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "clozapine監測紀錄回顧",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "確認監測中斷且用藥約六週，屬高風險時期。",
+      "interpretation": "時間軸與監測缺口支持藥物相關事件。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "胸部影像與尿液檢查",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "胸部無明顯肺炎，尿液初步正常。",
+      "interpretation": "尋找感染源以調整處置。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "肝腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "大致正常。",
+      "interpretation": "評估器官功能與用藥背景。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用clozapine並註記，病患不可自行再挑戰。",
+      "依嗜中性球低下發燒流程進行敗血症處置與保護隔離。",
+      "會診血液科與精神科，規劃感染治療與替代精神科藥物。"
+    ],
+    "avoid": [
+      "不要繼續服用clozapine等待抽血結果",
+      "不要讓病患在未評估下回家觀察發燒",
+      "不要自行再挑戰同一藥物"
+    ],
+    "consultation": [
+      "血液科",
+      "精神科",
+      "感染科"
+    ],
+    "disposition": "住院隔離治療與監測血球恢復",
+    "followUp": [
+      "血液科追蹤ANC恢復",
+      "精神科規劃替代治療與監測衛教"
+    ],
+    "redFlags": [
+      "血壓下降或意識改變",
+      "呼吸困難",
+      "出血或新感染徵象"
+    ]
+  },
+  "explanation": "clozapine使用數週後發燒、喉嚨痛、口腔潰瘍且ANC監測中斷，抽血證實嚴重嗜中性球低下，符合clozapine相關顆粒性白血球缺乏合併感染風險。一般病毒感染無法解釋ANC極低；其他骨髓抑制藥與再生不良性貧血缺乏暴露與時間軸支持。處置為立即停藥、敗血症處置、保護隔離與跨科照護。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "克緒安錠100毫克（Clozapine）藥品仿單",
+      "publisher": "衛生福利部食品藥物管理署藥品仿單查詢平台",
+      "url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_bbc891a1-97b1-4b8e-9164-83771e51f3b0",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

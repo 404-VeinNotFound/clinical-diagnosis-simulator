@@ -1,0 +1,264 @@
+{
+  "id": "inpatient-catalog-hospital-acquired-pneumonia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院第五天咳嗽膿痰與發燒",
+  "chiefComplaint": "「住院幾天後開始一直咳，痰變黃綠色，還發燒喘起來。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肺部/發燒",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "住院中",
+      "糖尿病"
+    ],
+    "medications": [
+      "降血糖藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "因其他疾病住院第5天，病患新出現咳嗽、膿痰、發燒與血氧下降，原住院原因已逐步穩定。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.1
+      ],
+      "hr": [
+        104,
+        122
+      ],
+      "sbp": [
+        108,
+        132
+      ],
+      "dbp": [
+        62,
+        82
+      ],
+      "spo2": [
+        89,
+        93
+      ],
+      "rr": [
+        24,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "住院時程",
+        "cost": 5,
+        "result": "入院第5天才出現呼吸道症狀，入院時無肺炎。"
+      },
+      {
+        "id": "h2",
+        "label": "咳嗽與痰液",
+        "cost": 5,
+        "result": "咳嗽增加，痰黃綠色濃稠。"
+      },
+      {
+        "id": "h3",
+        "label": "發燒與喘",
+        "cost": 5,
+        "result": "高燒畏寒，活動時喘。"
+      },
+      {
+        "id": "h4",
+        "label": "胸痛與其他症狀",
+        "cost": 5,
+        "result": "咳嗽時胸口痛，無腿腫。"
+      },
+      {
+        "id": "h5",
+        "label": "抗生素與暴露",
+        "cost": 5,
+        "result": "近期使用過抗生素，臥床時間長。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "右下肺囉音與呼吸音減弱。"
+      },
+      {
+        "id": "e2",
+        "label": "呼吸狀態",
+        "cost": 10,
+        "result": "呼吸快，需氧氣維持血氧。"
+      },
+      {
+        "id": "e3",
+        "label": "痰液檢查",
+        "cost": 10,
+        "result": "膿性痰，量中等。"
+      },
+      {
+        "id": "e4",
+        "label": "水分狀態",
+        "cost": 10,
+        "result": "無明顯頸靜脈怒張或下肢水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-hospital-acquired-pneumonia-diff-1",
+      "name": "肺水腫",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-hospital-acquired-pneumonia-diff-2",
+      "name": "肺擴張不全",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-hospital-acquired-pneumonia-diff-3",
+      "name": "吸入性肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-hospital-acquired-pneumonia-diff-4",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "hospital-acquired-pneumonia",
+    "name": "醫院型肺炎",
+    "englishName": "Hospital-acquired pneumonia",
+    "keyClues": [
+      "住院第5天新發咳嗽膿痰",
+      "發燒與低血氧",
+      "新肺部浸潤",
+      "白血球上升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "右下肺新浸潤，入院影像無此變化。",
+      "interpretation": "支持新發肺部感染。"
+    },
+    {
+      "id": "inv-2",
+      "name": "痰液革蘭氏染色與培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "膿性痰，多形核白血球多，革蘭氏陰性桿菌。",
+      "interpretation": "指導抗生素並評估抗藥性風險。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "已抽取，結果待回報。",
+      "interpretation": "評估菌血症，抗生素前抽取較佳。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CBC、CRP與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 40,
+      "result": "白血球與CRP上升，乳酸輕升。",
+      "interpretation": "感染嚴重度與灌流評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血氧/動脈血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血氧，氧氣需求增加。",
+      "interpretation": "決定氧療與監測層級。"
+    },
+    {
+      "id": "inv-6",
+      "name": "呼吸道病毒與MRSA風險評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 120,
+      "result": "病毒檢測陰性，鼻腔篩檢待結果。",
+      "interpretation": "協助抗生素覆蓋決策。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "給氧、監測血氧與呼吸，協助痰液清除",
+      "培養抽取後依院內指引與抗藥風險給予抗生素",
+      "評估敗血症、隔離需求與吞嚥/吸入風險"
+    ],
+    "disposition": "病房或高依賴監測，視氧氣需求與灌流",
+    "avoid": [
+      "勿延遲培養與抗生素而僅退燒",
+      "勿忽略抗藥菌風險與近期抗生素暴露"
+    ],
+    "consultation": [
+      "感染科",
+      "胸腔科/呼吸治療師"
+    ],
+    "followUp": [
+      "體溫、血氧與痰量趨勢",
+      "培養結果與抗生素降階"
+    ],
+    "redFlags": [
+      "氧氣需求快速上升",
+      "血壓下降、意識改變"
+    ]
+  },
+  "explanation": "住院48小時後新咳嗽膿痰、發燒、低血氧與新浸潤，符合醫院型肺炎。肺水腫多有水分過量與雙側變化；肺擴張不全痰少且較早；吸入性肺炎與嗆咳吞嚥問題相關；肺栓塞浸潤與膿痰較少。培養後及時抗生素、氧療與痰液清除是重點。",
+  "sources": [
+    {
+      "title": "台灣肺炎診治指引",
+      "publisher": "台灣感染症醫學會/台灣胸腔暨重症加護醫學會",
+      "url": "https://pneumonia.idtaiwanguideline.org/guide/ch2-7.html",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

@@ -1,0 +1,283 @@
+{
+  "id": "family-medicine-catalog-cystitis-woman",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "頻尿尿急與解尿灼熱兩天",
+  "chiefComplaint": "「這兩天一直想尿尿，尿的時候刺痛，尿完沒多久又想去。」",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "泌尿",
+    "頻尿",
+    "解尿灼熱",
+    "女性泌尿"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      65
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位年輕女性因兩天頻尿、尿急與解尿灼熱來門診，每次尿量不多，恥骨上方悶悶的，但沒有發燒或腰痛。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        110,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "排尿症狀",
+        "cost": 5,
+        "result": "頻尿、尿急、解尿灼熱與尿不乾淨感，尿液略混濁，無明顯血尿。"
+      },
+      {
+        "id": "history-2",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "無發燒、寒顫、腰痛、噁心嘔吐。"
+      },
+      {
+        "id": "history-3",
+        "label": "婦科症狀",
+        "cost": 5,
+        "result": "無陰道分泌物增加、搔癢或異味，月經剛結束。"
+      },
+      {
+        "id": "history-4",
+        "label": "誘發與過去史",
+        "cost": 5,
+        "result": "近期工作忙、喝水少且常憋尿；過去曾有一次類似症狀。"
+      },
+      {
+        "id": "history-5",
+        "label": "性行為與避孕",
+        "cost": 5,
+        "result": "有固定伴侶，使用保險套；無新伴侶或殺精劑使用。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般檢查",
+        "cost": 10,
+        "result": "無發燒，神情穩定，無脫水徵象。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腹部與恥骨上區",
+        "cost": 10,
+        "result": "恥骨上方輕壓痛，腹部柔軟。"
+      },
+      {
+        "id": "exam-3",
+        "label": "肋脊角檢查",
+        "cost": 10,
+        "result": "雙側肋脊角無敲痛。"
+      },
+      {
+        "id": "exam-4",
+        "label": "外陰與分泌物",
+        "cost": 10,
+        "result": "外陰無明顯紅腫，分泌物量正常、無異味（依同意檢查）。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-cystitis-woman-diff-1",
+      "name": "陰道炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "可造成解尿不適"
+      ],
+      "opposingFeatures": [
+        "無分泌物、搔癢或異味"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-cystitis-woman-diff-2",
+      "name": "尿道炎（性傳染）",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "排尿灼熱重疊"
+      ],
+      "opposingFeatures": [
+        "無新伴侶、分泌物少，需視風險檢測"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-cystitis-woman-diff-3",
+      "name": "膀胱過動症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "頻尿尿急重疊"
+      ],
+      "opposingFeatures": [
+        "急性灼熱與混濁尿較支持感染"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-cystitis-woman-diff-4",
+      "name": "腎盂腎炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "同為泌尿感染"
+      ],
+      "opposingFeatures": [
+        "無發燒、腰痛或肋脊角壓痛"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "cystitis-woman",
+    "name": "急性膀胱炎（女性）",
+    "englishName": "Acute cystitis in women",
+    "keyClues": [
+      "下泌尿症狀",
+      "恥骨上不適",
+      "尿液混濁",
+      "無陰道分泌物"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "尿液分析與尿沉渣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球酯酶與亞硝酸鹽陽性，尿沉渣白血球明顯增加，少量紅血球。",
+      "interpretation": "支持下泌尿道細菌感染。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "尿液培養（治療前留取）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 2880,
+      "result": "培養長出單一革蘭氏陰性桿菌，菌量達感染標準，藥敏可供調整。",
+      "interpretation": "確認病原與抗藥性，復發或治療失敗時尤其重要。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "尿液懷孕檢測",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "陰性。",
+      "interpretation": "影響抗生素選擇與追蹤。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "腎功能正常。",
+      "interpretation": "無全身症狀時非必需，供用藥安全參考。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "血糖",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血糖正常。",
+      "interpretation": "排除高血糖誘發感染的背景。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "披衣菌／淋病 NAAT（依風險）",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 30,
+      "timeMinutes": 1440,
+      "result": "無高風險暴露，暫不列為首要；若症狀持續再檢測。",
+      "interpretation": "排除性傳染尿道炎。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依在地抗藥性與過敏史給予經驗性抗生素原則治療，並說明完成療程",
+      "鼓勵適量補水、勿憋尿，必要時短期止痛",
+      "衛教若發燒腰痛或症狀未改善需回診調整治療"
+    ],
+    "avoid": [
+      "避免自行購買抗生素或中斷療程",
+      "避免憋尿與過量咖啡因刺激"
+    ],
+    "consultation": [
+      "泌尿科（反覆發作或治療失敗時）"
+    ],
+    "disposition": "門診治療，三天內症狀未改善或惡化回診",
+    "followUp": [
+      "症狀持續超過三天回診並查看培養結果",
+      "反覆發作時討論預防策略"
+    ],
+    "redFlags": [
+      "發燒寒顫、腰痛或嘔吐",
+      "肉眼血尿加重、尿不出來",
+      "懷孕或症狀快速惡化"
+    ]
+  },
+  "explanation": "急性頻尿、尿急、解尿灼熱與恥骨上不適，無發燒腰痛與陰道分泌物，尿液分析呈膿尿與亞硝酸鹽陽性，符合女性單純性膀胱炎。腎盂腎炎通常有全身症狀；陰道炎與性傳染尿道炎則以分泌物與暴露史區分。",
+  "sources": [
+    {
+      "title": "泌尿道感染保健手冊",
+      "publisher": "台灣泌尿科醫學會／臺北榮民總醫院",
+      "url": "https://wd.vghtpe.gov.tw/gu/files/%E6%B3%8C%E5%B0%BF%E9%81%93%E6%84%9F%E6%9F%93%E4%BF%9D%E5%81%A5%E6%89%8B%E5%86%8A.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

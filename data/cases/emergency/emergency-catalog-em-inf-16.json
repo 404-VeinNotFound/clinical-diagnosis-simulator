@@ -1,0 +1,263 @@
+{
+  "id": "emergency-catalog-em-inf-16",
+  "version": 1,
+  "setting": "emergency",
+  "title": "化療後第八天高燒寒顫",
+  "chiefComplaint": "「醫生，我化療後第八天突然高燒打冷顫，嘴巴破、整個人很虛。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "chemotherapy",
+    "fever",
+    "infection",
+    "neutropenia",
+    "sepsis"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      80
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "癌症患者化療後第八天高燒寒顫、口腔黏膜炎，血壓偏低，家屬表示精神倦怠、尿量減少。",
+    "vitals": {
+      "temp": [
+        38.6,
+        39.8
+      ],
+      "hr": [
+        110,
+        132
+      ],
+      "sbp": [
+        88,
+        108
+      ],
+      "dbp": [
+        52,
+        68
+      ],
+      "spo2": [
+        94,
+        99
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "化療時程",
+        "cost": 5,
+        "result": "化療結束第八天，醫師曾提醒血球最低點約在此時。"
+      },
+      {
+        "id": "history-2",
+        "label": "發燒症狀",
+        "cost": 5,
+        "result": "今晨高燒寒顫，退燒藥後仍反覆，肌肉痠痛。"
+      },
+      {
+        "id": "history-3",
+        "label": "黏膜與導管",
+        "cost": 5,
+        "result": "口腔潰瘍疼痛，中心靜脈導管周圍輕微紅。"
+      },
+      {
+        "id": "history-4",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "輕微腹瀉、肛周不適，無咳嗽或排尿灼熱。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "淋巴瘤治療中，近期使用類固醇，預防性抗生素未規律服用。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "口腔與皮膚",
+        "cost": 10,
+        "result": "口腔黏膜炎多處潰瘍，皮膚蒼白，無皮疹。"
+      },
+      {
+        "id": "exam-2",
+        "label": "導管檢查",
+        "cost": 10,
+        "result": "導管出口輕微紅腫，無膿性分泌物。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心肺腹部",
+        "cost": 10,
+        "result": "心跳快、雙肺清晰，腹部柔軟，肛周輕微紅腫。"
+      },
+      {
+        "id": "exam-4",
+        "label": "意識灌流",
+        "cost": 10,
+        "result": "倦怠但意識清楚，四肢溫熱、脈搏弱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-inf-16-diff-1",
+      "name": "腫瘤熱",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-em-inf-16-diff-2",
+      "name": "藥物熱",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-em-inf-16-diff-3",
+      "name": "輸血反應",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-em-inf-16-diff-4",
+      "name": "病毒感染",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "em-inf-16",
+    "name": "化療後嗜中性白血球低下發燒",
+    "englishName": "Febrile neutropenia after chemotherapy",
+    "keyClues": [
+      "化療後發燒",
+      "ANC<500",
+      "黏膜屏障破損/導管"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血液常規與分類",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "白血球 600/µL，絕對嗜中性球數 180/µL，血小板偏低。",
+      "interpretation": "嚴重嗜中性球低下，感染風險極高。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 1440,
+      "result": "周邊與導管血液培養送驗，初步無生長。",
+      "interpretation": "抗生素前抽取，尋找菌血症來源。"
+    },
+    {
+      "id": "inv-3",
+      "name": "乳酸與肝腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "乳酸 3.0 mmol/L，肌酸酐輕升。",
+      "interpretation": "敗血症灌流與器官功能評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "尿液分析與培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 12,
+      "timeMinutes": 720,
+      "result": "尿液無膿尿，培養送驗中。",
+      "interpretation": "嗜中性球低下時膿尿可能缺如，不能排除感染。"
+    },
+    {
+      "id": "inv-5",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "肺部無大片浸潤，輕微間質影。",
+      "interpretation": "評估肺炎來源。"
+    },
+    {
+      "id": "inv-6",
+      "name": "導管與皮膚評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "導管出口紅腫，超音波無明顯血栓。",
+      "interpretation": "導管感染來源評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "一小時內抽培養後給予抗綠膿桿菌經驗性抗生素，不等待血球結果確認才治療。",
+      "敗血症復甦、住院隔離，腫瘤科與感染科共同照護。",
+      "避免肛溫、肛門指診與肌肉注射等增加感染出血風險的操作。"
+    ],
+    "avoid": [
+      "避免等待培養或退燒觀察而延遲抗生素。",
+      "不要使用肛溫或進行肛門侵入檢查。"
+    ],
+    "consultation": [
+      "腫瘤科",
+      "感染科",
+      "加護病房"
+    ],
+    "disposition": "住院隔離治療，血流不穩定者加護監測。",
+    "followUp": [
+      "追蹤血球恢復與培養結果調整抗生素。",
+      "衛教化療後發燒立即就醫並告知化療時程。"
+    ],
+    "redFlags": [
+      "血壓下降、意識改變或呼吸困難",
+      "出血、劇烈腹痛或導管化膿"
+    ]
+  },
+  "explanation": "化療後第八天高燒、黏膜屏障破損與絕對嗜中性球數極低，符合化療後嗜中性白血球低下發燒，是需一小時內抗生素的急症；發炎徵象可能不明顯，不能以無膿尿或無局部紅腫排除感染。需與腫瘤熱、藥物熱與輸血反應區分但治療不等待。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "嗜中性白血球減少症合併發燒治療介紹",
+      "publisher": "藥學雜誌",
+      "url": "https://jtp.taiwan-pharma.org.tw/114/013.html",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例情節為合成原創，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄的主題、關鍵線索與來源方向合成原創病例，病患情節為虛構且已去識別化，未複製來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

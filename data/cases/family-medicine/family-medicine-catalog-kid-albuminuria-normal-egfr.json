@@ -1,0 +1,290 @@
+{
+  "id": "family-medicine-catalog-kid-albuminuria-normal-egfr",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "尿有泡泡但腎功能正常",
+  "chiefComplaint": "「我尿尿泡泡很多，檢查說蛋白尿，但腎功能正常，這要緊嗎？」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腎臟",
+    "蛋白尿",
+    "糖尿病"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      65
+    ],
+    "sex": "any",
+    "background": [
+      "糖尿病",
+      "高血壓"
+    ],
+    "medications": [
+      "降血糖藥",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位中年病患有糖尿病與高血壓，發現尿泡泡增加，UACR 180。無水腫，擔心腎臟已壞掉。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        68,
+        82
+      ],
+      "sbp": [
+        134,
+        150
+      ],
+      "dbp": [
+        78,
+        92
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "尿液變化",
+        "cost": 5,
+        "result": "泡泡尿數月，沖水後不易消散，無血尿。"
+      },
+      {
+        "id": "history-2",
+        "label": "糖尿病控制",
+        "cost": 5,
+        "result": "HbA1c 偏高，偶漏藥。"
+      },
+      {
+        "id": "history-3",
+        "label": "眼底與神經",
+        "cost": 5,
+        "result": "曾被告知輕度視網膜病變，腳麻輕微。"
+      },
+      {
+        "id": "history-4",
+        "label": "感染與運動",
+        "cost": 5,
+        "result": "無排尿灼熱發燒，檢查前無劇烈運動。"
+      },
+      {
+        "id": "history-5",
+        "label": "水腫喘",
+        "cost": 5,
+        "result": "無明顯水腫或呼吸困難。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "血壓與水腫",
+        "cost": 10,
+        "result": "血壓偏高，下肢無水腫。"
+      },
+      {
+        "id": "exam-2",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心跳規則，肺部清晰。"
+      },
+      {
+        "id": "exam-3",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "無壓痛，膀胱無脹。"
+      },
+      {
+        "id": "exam-4",
+        "label": "足部檢查",
+        "cost": 10,
+        "result": "足背脈搏可觸及，感覺輕度減退。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-kid-albuminuria-normal-egfr-diff-1",
+      "name": "泌尿道感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「尿泡泡、UACR180」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-kid-albuminuria-normal-egfr-diff-2",
+      "name": "運動後蛋白尿",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「尿泡泡、UACR180」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-kid-albuminuria-normal-egfr-diff-3",
+      "name": "腎絲球腎炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「尿泡泡、UACR180」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-kid-albuminuria-normal-egfr-diff-4",
+      "name": "心衰",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「尿泡泡、UACR180」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "kid-albuminuria-normal-egfr",
+    "name": "白蛋白尿但eGFR正常",
+    "englishName": "Albuminuria with preserved eGFR",
+    "keyClues": [
+      "糖尿病高血壓",
+      "視網膜病變",
+      "尿泡泡、UACR180"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "UACR 複檢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "UACR 180 mg/g，複檢仍升高。",
+      "interpretation": "持續白蛋白尿，腎損傷證據。"
+    },
+    {
+      "id": "inv-2",
+      "name": "eGFR 與肌酸酐",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "eGFR 92，正常範圍。",
+      "interpretation": "腎功能保留但已有早期損傷。"
+    },
+    {
+      "id": "inv-3",
+      "name": "尿沉渣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無血尿圓柱體，白血球正常。",
+      "interpretation": "不支持感染或活動腎炎。"
+    },
+    {
+      "id": "inv-4",
+      "name": "HbA1c 與血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "HbA1c 8.1%，LDL 升高。",
+      "interpretation": "糖尿病控制不佳加重腎損傷。"
+    },
+    {
+      "id": "inv-5",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "大小正常，無阻塞。",
+      "interpretation": "排除結構問題。"
+    },
+    {
+      "id": "inv-6",
+      "name": "眼底檢查",
+      "category": "procedure",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "輕度糖尿病視網膜病變。",
+      "interpretation": "支持糖尿病微血管病變。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估 ACEi/ARB 與 SGLT2 抑制劑等腎心保護治療（監測鉀與肌酸酐）。",
+      "加強血糖血壓血脂控制、限鹽戒菸。",
+      "衛教白蛋白尿是心腎風險指標，需長期追蹤。"
+    ],
+    "avoid": [
+      "避免 NSAID 長期使用",
+      "避免自行停降壓藥"
+    ],
+    "consultation": [
+      "腎臟科（蛋白尿加重時）",
+      "眼科"
+    ],
+    "disposition": "門診治療追蹤，糖尿病共照。",
+    "followUp": [
+      "3個月追蹤 UACR/eGFR/鉀",
+      "定期眼底足部檢查"
+    ],
+    "redFlags": [
+      "水腫喘、尿量減",
+      "血尿或泡泡驟增",
+      "血糖血壓失控"
+    ]
+  },
+  "explanation": "eGFR 正常但 UACR 持續升高，仍屬早期慢性腎臟病與心血管高風險。泌尿道感染與運動後蛋白尿為暫時性，腎絲球腎炎常伴血尿，心衰則有水腫喘。下一步腎心保護藥物評估與三高控制。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "初期慢性腎臟病 (Early CKD) P4P",
+      "publisher": "台灣腎臟醫學會",
+      "url": "https://tsn.org.tw/archive/20260831/346588db-3c96-4b22-beb0-dbba628db95c/346588db-3c96-4b22-beb0-dbba628db95c.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

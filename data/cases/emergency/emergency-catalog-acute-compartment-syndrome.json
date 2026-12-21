@@ -1,0 +1,258 @@
+{
+  "id": "emergency-catalog-acute-compartment-syndrome",
+  "version": 1,
+  "setting": "emergency",
+  "title": "石膏後小腿劇痛",
+  "chiefComplaint": "「骨折打石膏後小腿越來越痛，吃止痛藥也沒用，腳趾碰到就麻。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肢體疼痛",
+    "骨折後疼痛",
+    "trauma-special"
+  ],
+  "patient": {
+    "ageRange": [
+      15,
+      50
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年輕病患脛骨骨折石膏固定後數小時，小腿疼痛不成比例加劇，腳趾麻木，止痛藥效果差。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        92,
+        118
+      ],
+      "sbp": [
+        125,
+        150
+      ],
+      "dbp": [
+        72,
+        90
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "骨折與固定經過",
+        "cost": 5,
+        "result": "昨日脛骨骨折閉合復位石膏固定，今晨疼痛急遽加劇。"
+      },
+      {
+        "id": "h2",
+        "label": "疼痛特徵",
+        "cost": 5,
+        "result": "小腿深部緊繃劇痛，止痛藥幾乎無效，腳趾被動伸展更痛。"
+      },
+      {
+        "id": "h3",
+        "label": "感覺與活動",
+        "cost": 5,
+        "result": "腳趾麻木刺痛，背屈力量變差。"
+      },
+      {
+        "id": "h4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無血管疾病，未服抗凝血藥。"
+      },
+      {
+        "id": "h5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無發燒，石膏外腳趾顏色尚可但腫脹。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "小腿觸診",
+        "cost": 10,
+        "result": "小腿腔室緊繃如木板，壓痛明顯，石膏壓迫感強。"
+      },
+      {
+        "id": "e2",
+        "label": "被動伸展測試",
+        "cost": 10,
+        "result": "被動伸展腳趾引發劇烈小腿痛。"
+      },
+      {
+        "id": "e3",
+        "label": "神經血管檢查",
+        "cost": 10,
+        "result": "腳趾感覺減退，足背脈搏仍可摸到，毛細血管回充稍延遲。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "無紅腫熱或傷口滲液，腳趾輕度腫脹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-acute-compartment-syndrome-diff-1",
+      "name": "骨折疼痛",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-acute-compartment-syndrome-diff-2",
+      "name": "深部靜脈栓塞",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-acute-compartment-syndrome-diff-3",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-acute-compartment-syndrome-diff-4",
+      "name": "血管損傷",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "acute-compartment-syndrome",
+    "name": "急性腔室症候群",
+    "englishName": "Acute compartment syndrome",
+    "keyClues": [
+      "疼痛超乎預期",
+      "腔室緊繃",
+      "感覺異常早於脈搏消失"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "臨床腔室評估與連續檢查",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "疼痛、緊繃、被動伸展痛與感覺異常持續進展。",
+      "interpretation": "臨床診斷為主，脈搏存在不能排除。"
+    },
+    {
+      "id": "inv-2",
+      "name": "腔室壓力測量（不確定時）",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 20,
+      "result": "前腔室壓力明顯升高，與舒張壓差縮小。",
+      "interpretation": "輔助不確定個案，但不得延誤明顯個案的處置。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CK與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 35,
+      "result": "CK上升，肌酸酐尚正常。",
+      "interpretation": "監測肌肉壞死與腎損傷風險。"
+    },
+    {
+      "id": "inv-4",
+      "name": "電解質與血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鉀離子輕度上升，輕度酸中毒。",
+      "interpretation": "肌肉缺血代謝後果評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "下肢X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 20,
+      "result": "脛骨骨折對位尚可，無新移位。",
+      "interpretation": "排除骨折移位為疼痛主因。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血管都卜勒",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 15,
+      "result": "動脈訊號存在但波形減弱。",
+      "interpretation": "脈搏存在常見，重點在腔室壓力而非大血管阻塞。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即移除/鬆開石膏與所有束縛，患肢與心臟同高（勿高舉過頭）",
+      "緊急骨科會診評估筋膜切開，禁食並準備手術",
+      "適當止痛、監測感覺運動與尿量，補液保護腎臟"
+    ],
+    "disposition": "緊急住院手術評估，術後病房/加護監測",
+    "avoid": [
+      "勿僅加強止痛或鎮靜掩蓋進展",
+      "勿將患肢高舉過心臟加重缺血，勿冰敷壓迫"
+    ],
+    "consultation": [
+      "骨科",
+      "麻醉科"
+    ],
+    "followUp": [
+      "傷口與骨折後續固定規劃",
+      "復健與神經功能追蹤"
+    ],
+    "redFlags": [
+      "疼痛再加劇、麻木擴大",
+      "腳趾蒼白冰冷或無法活動"
+    ]
+  },
+  "explanation": "骨折石膏後疼痛不成比例、被動伸展痛、腔室緊繃與感覺異常是早期警訊，脈搏消失是晚期表現。單純骨折痛止痛應有效；深部靜脈栓塞腫脹但無被動伸展劇痛；蜂窩組織炎有紅腫熱發燒；血管損傷脈搏消失更早。移除束縛與緊急筋膜切開評估不可等壓力測量延誤。",
+  "sources": [
+    {
+      "title": "Anatomy, Fascia Layers",
+      "publisher": "StatPearls",
+      "url": "https://www.statpearls.com/point-of-care/21624",
+      "sourceRegion": "global",
+      "country": "International",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

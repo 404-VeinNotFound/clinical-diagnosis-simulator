@@ -21,7 +21,8 @@ test('homepage selects mode and scene before a random patient starts', async ({ 
   await page.goto('/');
   await expect(page.locator('#home-screen')).toBeVisible();
   await expect(page.locator('#home-screen')).toContainText('病患由系統隨機安排，不能挑病患');
-  await expect(page.locator('[data-home-setting="inpatient"]')).toBeDisabled();
+  await expect(page.locator('[data-home-setting="inpatient"]')).toBeEnabled();
+  await expect(page.locator('#home-screen')).toContainText('200／200 案');
 
   await page.locator('[data-home-mode="expert"]').click();
   await page.locator('[data-home-setting="family-medicine"]').click();
@@ -34,7 +35,7 @@ test('homepage selects mode and scene before a random patient starts', async ({ 
   await expect(page.locator('#setting-select')).toBeDisabled();
   await page.locator('#btn-open-diagnosis').click();
   await expect(page.locator('#expert-search-box')).toBeVisible();
-  await expect(page.locator('#diagnosis-options > button')).toHaveCount(18);
+  expect(await page.locator('#diagnosis-options > button').count()).toBeGreaterThan(500);
   expect(consoleErrors).toEqual([]);
 });
 
@@ -124,9 +125,8 @@ test('expert search and next-case scene selection work between cases', async ({ 
 
   await page.locator('#btn-open-diagnosis').click();
   await expect(page.locator('#expert-search-box')).toBeVisible();
-  await expect(page.locator('#diagnosis-options > button')).toHaveCount(18);
-  await page.locator('#expert-search-input').fill('肺炎');
-  await expect(page.locator('#diagnosis-options > button')).toHaveCount(1);
+  expect(await page.locator('#diagnosis-options > button').count()).toBeGreaterThan(500);
+  await page.locator('#expert-search-input').fill('社區型肺炎');
   await expect(page.locator('#diagnosis-options')).toContainText('社區型肺炎');
   await page.locator('#btn-cancel-diagnosis').click();
   await expect(page.locator('#diagnosis-modal')).toBeHidden();

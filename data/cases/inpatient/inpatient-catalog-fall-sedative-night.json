@@ -1,0 +1,298 @@
+{
+  "id": "inpatient-catalog-fall-sedative-night",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "助眠藥後夜間下床跌倒撞頭",
+  "chiefComplaint": "家屬：「吃了助眠藥半夜自己下床，跌倒撞到頭，現在很想睡。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院",
+    "夜間跌倒",
+    "頭部撞傷",
+    "嗜睡",
+    "跌倒",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "失眠",
+      "高血壓"
+    ],
+    "medications": [
+      "助眠鎮靜藥",
+      "降血壓藥",
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡住院病人服用助眠藥後夜間下床跌倒、頭部撞傷，嗜睡步態不穩，多重用藥，家屬擔心意識變化。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        78,
+        98
+      ],
+      "sbp": [
+        118,
+        144
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "跌倒時序",
+        "cost": 5,
+        "result": "助眠藥服用後兩小時夜間下床跌倒。"
+      },
+      {
+        "id": "h2",
+        "label": "意識步態",
+        "cost": 5,
+        "result": "嗜睡、步態搖晃，反應慢。"
+      },
+      {
+        "id": "h3",
+        "label": "傷勢",
+        "cost": 5,
+        "result": "額頭腫包，無嘔吐，記得跌倒經過部分。"
+      },
+      {
+        "id": "h4",
+        "label": "多重用藥",
+        "cost": 5,
+        "result": "多種鎮靜與降壓藥併用。"
+      },
+      {
+        "id": "h5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "無胸痛心悸，無冒冷汗。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "神經學",
+        "cost": 10,
+        "result": "嗜睡可喚醒，瞳孔對稱，無局灶無力。"
+      },
+      {
+        "id": "e2",
+        "label": "頭部傷口",
+        "cost": 10,
+        "result": "額部血腫，輕壓痛。"
+      },
+      {
+        "id": "e3",
+        "label": "步態",
+        "cost": 10,
+        "result": "協助站立不穩，需扶持。"
+      },
+      {
+        "id": "e4",
+        "label": "心肺",
+        "cost": 10,
+        "result": "心律規則，肺部清澈。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-fall-sedative-night-diff-1",
+      "name": "譫妄",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與譫妄重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "嗜睡與藥物時序明確，注意力波動較少"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fall-sedative-night-diff-2",
+      "name": "低血壓",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與低血壓重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "臥立血壓差不明顯"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fall-sedative-night-diff-3",
+      "name": "低血糖",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與低血糖重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "血糖正常"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fall-sedative-night-diff-4",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與中風重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無局灶徵象，影像無梗塞"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "fall-sedative-night",
+    "name": "鎮靜安眠藥夜間跌倒",
+    "englishName": "Sedative-related night fall",
+    "keyClues": [
+      "嗜睡",
+      "步態不穩",
+      "多重用藥"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "神經學監測",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "意識逐漸清醒，GCS 接近正常。",
+      "interpretation": "頭傷後趨勢監測。"
+    },
+    {
+      "id": "inv-2",
+      "name": "頭部 CT（視風險）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "無急性顱內出血。",
+      "interpretation": "排除嚴重頭傷。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血糖與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血糖正常，電解質大致正常。",
+      "interpretation": "排除低血糖。"
+    },
+    {
+      "id": "inv-4",
+      "name": "藥物檢視",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鎮靜負荷高，與跌倒時序吻合。",
+      "interpretation": "調整用藥預防再跌。"
+    },
+    {
+      "id": "inv-5",
+      "name": "生命徵象與臥立血壓",
+      "category": "monitoring",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "血壓大致穩定。",
+      "interpretation": "較不支持姿勢性主因。"
+    },
+    {
+      "id": "inv-6",
+      "name": "CBC",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "血紅素正常。",
+      "interpretation": "出血量評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "頭傷監測與傷口處理，防跌陪同。",
+      "停/減鎮靜安眠藥，睡眠衛生與非藥物助眠。",
+      "夜間協助、呼叫鈴、床邊照明與如廁計畫。"
+    ],
+    "avoid": [
+      "避免再給鎮靜藥助眠",
+      "不要未協助下床",
+      "頭傷後避免忽略嘔吐意識變化"
+    ],
+    "consultation": [
+      "老年醫學",
+      "藥師",
+      "神經外科（視影像）"
+    ],
+    "disposition": "留院觀察頭傷與藥物調整",
+    "followUp": [
+      "認知與步態追蹤",
+      "出院用藥整理"
+    ],
+    "redFlags": [
+      "嘔吐或意識惡化",
+      "頭痛加劇",
+      "抽搐",
+      "再跌倒"
+    ]
+  },
+  "explanation": "助眠藥後夜間下床跌倒、嗜睡步態不穩與多重用藥，指向鎮靜藥相關跌倒。需排除譫妄、低血壓、低血糖與中風，並評估頭傷。處置是監測、減停鎮靜藥與夜間防跌照護。",
+  "sources": [
+    {
+      "title": "防跌五招+量六力　揪出長者隱形風險",
+      "publisher": "衛生福利部國民健康署",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=19872",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

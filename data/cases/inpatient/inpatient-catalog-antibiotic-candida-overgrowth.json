@@ -1,0 +1,267 @@
+{
+  "id": "inpatient-catalog-antibiotic-candida-overgrowth",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "長期抗生素與中心導管後持續發燒",
+  "chiefComplaint": "「燒了好幾天，抗生素換了還是退不下來。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "抗生素相關",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "腹部手術後",
+      "靜脈營養"
+    ],
+    "medications": [
+      "廣效抗生素多日",
+      "中心靜脈導管"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "腹部手術後長期使用廣效抗生素、留置中心導管並接受靜脈營養的病患，持續發燒寒顫，細菌培養未長菌，團隊重新評估感染源。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.4
+      ],
+      "hr": [
+        104,
+        122
+      ],
+      "sbp": [
+        102,
+        124
+      ],
+      "dbp": [
+        60,
+        76
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發燒型態",
+        "cost": 5,
+        "result": "持續高燒寒顫數日，對抗細菌藥反應差。"
+      },
+      {
+        "id": "h2",
+        "label": "導管與營養",
+        "cost": 5,
+        "result": "中心導管留置多日，正在接受 TPN。"
+      },
+      {
+        "id": "h3",
+        "label": "手術與腹部症狀",
+        "cost": 5,
+        "result": "腹部手術後，腹痛輕微、引流液無膿。"
+      },
+      {
+        "id": "h4",
+        "label": "免疫狀態",
+        "cost": 5,
+        "result": "近期使用類固醇，血糖控制不佳。"
+      },
+      {
+        "id": "h5",
+        "label": "其他感染源",
+        "cost": 5,
+        "result": "咳嗽痰少、排尿正常、傷口無化膿。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "導管出口",
+        "cost": 10,
+        "result": "出口輕微發紅，無明顯膿液。"
+      },
+      {
+        "id": "e2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "傷口癒合中，腹部柔軟、無腹膜徵象。"
+      },
+      {
+        "id": "e3",
+        "label": "肺部與心臟",
+        "cost": 10,
+        "result": "肺音清澈，無新心雜音。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚與眼睛初步",
+        "cost": 10,
+        "result": "無膿疱疹，視力無主訴變化。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-antibiotic-candida-overgrowth-diff-1",
+      "name": "細菌菌血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-antibiotic-candida-overgrowth-diff-2",
+      "name": "導管感染",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-antibiotic-candida-overgrowth-diff-3",
+      "name": "腹腔膿瘍",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-antibiotic-candida-overgrowth-diff-4",
+      "name": "藥物熱",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "antibiotic-candida-overgrowth",
+    "name": "廣效抗生素後念珠菌血流感染",
+    "englishName": "Candida bloodstream infection after broad-spectrum antibiotics",
+    "keyClues": [
+      "TPN",
+      "中心導管",
+      "腹部手術",
+      "免疫抑制",
+      "血培養酵母菌"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "周邊與導管成對血培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "兩組培養均長出酵母菌，導管組較早陽性。",
+      "interpretation": "指向念珠菌血流感染且導管可能為來源。"
+    },
+    {
+      "id": "inv-2",
+      "name": "CBC、CRP 與肝腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球上升，肝酵素輕升。",
+      "interpretation": "評估發炎與抗黴菌藥安全性。"
+    },
+    {
+      "id": "inv-3",
+      "name": "眼科擴瞳檢查",
+      "category": "ophthalmology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "視網膜未見明顯病灶（需追蹤）。",
+      "interpretation": "念珠菌血症需排除眼內侵犯。"
+    },
+    {
+      "id": "inv-4",
+      "name": "心臟超音波（視需要）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "未見明顯贅生物。",
+      "interpretation": "持續菌血症或心雜音時排除心內膜炎。"
+    },
+    {
+      "id": "inv-5",
+      "name": "腹部電腦斷層",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "無明確腹腔膿瘍或吻合處漏。",
+      "interpretation": "排除深部感染源。"
+    },
+    {
+      "id": "inv-6",
+      "name": "導管尖端培養（拔除後）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "尖端培養與血液菌種一致。",
+      "interpretation": "支持導管相關來源。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依感染科建議儘早開始抗黴菌治療並做菌種鑑定與藥敏",
+      "評估拔除或更換中心導管，減少不必要 TPN 暴露",
+      "重複血培養確認清除並安排眼科檢查"
+    ],
+    "disposition": "住院病房監測，血流動力不穩則轉加護單位",
+    "avoid": [
+      "勿將酵母菌血培養視為污染而忽略",
+      "勿保留可疑導管而不評估"
+    ],
+    "consultation": [
+      "感染科",
+      "眼科",
+      "外科團隊"
+    ],
+    "followUp": [
+      "血培養清除與菌種藥敏",
+      "導管照護與抗生素降階"
+    ],
+    "redFlags": [
+      "低血壓、意識改變",
+      "視力模糊或眼痛"
+    ]
+  },
+  "explanation": "長期廣效抗生素、中心導管、TPN 與腹部手術後持續發燒，血培養長酵母菌，符合念珠菌血流感染。細菌菌血症培養型態不同；腹腔膿瘍影像不支持；藥物熱不會有酵母菌培養。抗黴菌、導管處置與眼科評估缺一不可。",
+  "sources": [
+    {
+      "title": "醫療照護相關感染監測定義",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/cc55716e-e815-4677-8a32-40c902c6d793.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

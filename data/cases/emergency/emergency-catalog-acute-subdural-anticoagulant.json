@@ -1,0 +1,266 @@
+{
+  "id": "emergency-catalog-acute-subdural-anticoagulant",
+  "version": 1,
+  "setting": "emergency",
+  "title": "老人跌倒撞頭意識變差",
+  "chiefComplaint": "家屬：「她昨天跌倒撞到頭，今天越來越嗜睡，左手也比較沒力。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "頭部外傷",
+    "意識改變",
+    "抗凝血",
+    "trauma-special"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "心房顫動",
+      "高血壓"
+    ],
+    "medications": [
+      "抗凝血藥",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年長病患家中跌倒撞擊頭部，服用抗凝血藥，起初僅頭皮瘀青，隔日意識逐漸變差並出現單側無力。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.0
+      ],
+      "hr": [
+        64,
+        88
+      ],
+      "sbp": [
+        138,
+        170
+      ],
+      "dbp": [
+        74,
+        95
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        15,
+        21
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "跌倒機轉",
+        "cost": 5,
+        "result": "浴室滑倒後枕部撞擊磁磚，無昏迷，當下可自行起身。"
+      },
+      {
+        "id": "h2",
+        "label": "症狀進展",
+        "cost": 5,
+        "result": "昨晚頭痛，今晨嗜睡、答話遲緩，左手拿物不穩。"
+      },
+      {
+        "id": "h3",
+        "label": "用藥史",
+        "cost": 5,
+        "result": "因心房顫動服用抗凝血藥，今晨仍有服藥；另服降血壓藥。"
+      },
+      {
+        "id": "h4",
+        "label": "出血症狀",
+        "cost": 5,
+        "result": "牙齦無出血，尿色正常，無黑便，頭皮瘀青擴大。"
+      },
+      {
+        "id": "h5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "高血壓、心房顫動，無失智，平時生活自理。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識與GCS",
+        "cost": 10,
+        "result": "嗜睡但可喚醒，定向感差，GCS輕中度下降。"
+      },
+      {
+        "id": "e2",
+        "label": "瞳孔與眼球",
+        "cost": 10,
+        "result": "雙側瞳孔大致等大，右側光反射稍遲鈍。"
+      },
+      {
+        "id": "e3",
+        "label": "肢體肌力",
+        "cost": 10,
+        "result": "左側上下肢肌力減退，右側正常。"
+      },
+      {
+        "id": "e4",
+        "label": "頭皮與全身",
+        "cost": 10,
+        "result": "枕部頭皮血腫，無耳鼻流液，四肢無骨折變形。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-acute-subdural-anticoagulant-diff-1",
+      "name": "硬腦膜上血腫",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-acute-subdural-anticoagulant-diff-2",
+      "name": "腦內出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-acute-subdural-anticoagulant-diff-3",
+      "name": "慢性硬腦膜下血腫",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-acute-subdural-anticoagulant-diff-4",
+      "name": "缺血性中風",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "acute-subdural-anticoagulant",
+    "name": "急性硬腦膜下血腫（抗凝血）",
+    "englishName": "Acute subdural hematoma",
+    "keyClues": [
+      "跌倒機轉",
+      "抗凝血用藥",
+      "偏癱或瞳孔不等"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "頭部CT（無造影）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 20,
+      "result": "右側大腦半球新月形高密度血腫，合併中線偏移。",
+      "interpretation": "新月形血腫跨越顱縫，符合靜脈撕裂出血壓迫。"
+    },
+    {
+      "id": "inv-2",
+      "name": "凝血功能/INR與藥物濃度評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 35,
+      "result": "凝血時間延長，與抗凝血藥作用相符。",
+      "interpretation": "決定逆轉策略與手術出血風險。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC與血型",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素正常，血小板正常。",
+      "interpretation": "手術與輸血準備，評估貧血。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血糖與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 25,
+      "result": "血糖正常，鈉離子正常。",
+      "interpretation": "排除代謝因素加重意識障礙。"
+    },
+    {
+      "id": "inv-5",
+      "name": "ECG",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "心房顫動，心室率控制尚可。",
+      "interpretation": "評估栓塞與出血治療的平衡背景。"
+    },
+    {
+      "id": "inv-6",
+      "name": "頸椎影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無明顯骨折。",
+      "interpretation": "老人跌倒需排除合併頸椎損傷。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "維持ABC、監測意識瞳孔，避免低氧低血壓",
+      "依抗凝血藥種類與專家建議儘速逆轉抗凝血作用，緊急神經外科會診",
+      "禁食、頭部抬高，準備手術或加護監測"
+    ],
+    "disposition": "緊急住院至加護病房，神經外科手術評估",
+    "avoid": [
+      "勿繼續給予抗凝血藥",
+      "勿因初期清醒而低估延遲惡化風險"
+    ],
+    "consultation": [
+      "神經外科",
+      "血液科/藥師",
+      "心臟內科"
+    ],
+    "followUp": [
+      "血腫吸收與神經復健追蹤",
+      "重新評估抗凝血重啟時機"
+    ],
+    "redFlags": [
+      "意識驟降、瞳孔放大",
+      "抽搐、嘔吐或無力擴大"
+    ]
+  },
+  "explanation": "老人跌倒加抗凝血藥是高風險組合，意識漸差與偏癱提示顱內血腫擴大，CT新月形血腫為關鍵。硬腦膜上血腫多雙凸形伴骨折；腦內出血位於腦實質；慢性硬腦膜下多數週進展；缺血中風通常突發局灶缺損且無外傷。逆轉抗凝與神外評估須同步。",
+  "sources": [
+    {
+      "title": "Care for Head Injury 頭部外傷照護",
+      "publisher": "中國醫藥大學附設醫院",
+      "url": "https://cmuh.org.tw/HealthEdus/Detail_EN?no=9130",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

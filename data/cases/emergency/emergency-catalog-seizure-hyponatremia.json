@@ -1,0 +1,290 @@
+{
+  "id": "emergency-catalog-seizure-hyponatremia",
+  "version": 1,
+  "setting": "emergency",
+  "title": "噁心混亂後抽搐合併利尿劑使用",
+  "chiefComplaint": "家屬：「她這幾天噁心、人很混亂，剛剛抽搐了，她有在吃利尿劑降血壓。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "抽搐",
+    "電解質",
+    "意識改變",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "female",
+    "background": [
+      "高血壓"
+    ],
+    "medications": [
+      "thiazide 利尿劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡女性噁心混亂數日後抽搐送醫，服用 thiazide 利尿劑，食慾差、喝水多。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        84,
+        108
+      ],
+      "sbp": [
+        126,
+        152
+      ],
+      "dbp": [
+        70,
+        90
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        16,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "病程",
+        "cost": 5,
+        "result": "三天噁心疲倦、注意力差，今日抽搐一次。"
+      },
+      {
+        "id": "h2",
+        "label": "用藥史",
+        "cost": 5,
+        "result": "thiazide 利尿劑服用數月，近期劑量未變。"
+      },
+      {
+        "id": "h3",
+        "label": "飲食飲水",
+        "cost": 5,
+        "result": "食慾差、鹽分攝取少，口渴喝水多。"
+      },
+      {
+        "id": "h4",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "頭痛輕微，無發燒頸僵硬，無腹瀉嘔吐大量。"
+      },
+      {
+        "id": "h5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "高血壓，無癲癇史，無甲狀腺疾病已知。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識與神經",
+        "cost": 10,
+        "result": "抽搐後嗜睡混亂，無局灶無力。"
+      },
+      {
+        "id": "e2",
+        "label": "水分狀態",
+        "cost": 10,
+        "result": "黏膜稍乾，無明顯水腫，皮膚彈性尚可。"
+      },
+      {
+        "id": "e3",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心跳稍快，肺部清澈。"
+      },
+      {
+        "id": "e4",
+        "label": "頸部檢查",
+        "cost": 10,
+        "result": "頸部柔軟，無腦膜徵象。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-seizure-hyponatremia-diff-1",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與中風重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-seizure-hyponatremia-diff-2",
+      "name": "腦膜炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與腦膜炎重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-seizure-hyponatremia-diff-3",
+      "name": "低血糖",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與低血糖重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-seizure-hyponatremia-diff-4",
+      "name": "藥物中毒",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與藥物中毒重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "seizure-hyponatremia",
+    "name": "低血鈉癲癇意識改變",
+    "englishName": "Hyponatremic seizure",
+    "keyClues": [
+      "低血鈉",
+      "尿鈉評估",
+      "意識差"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "電解質與血漿滲透壓",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "血鈉 112 mmol/L，血漿滲透壓低。",
+      "interpretation": "嚴重低血鈉可造成腦水腫與抽搐。"
+    },
+    {
+      "id": "inv-2",
+      "name": "尿鈉與尿滲透壓",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "尿鈉偏高，尿滲透壓不適當濃縮。",
+      "interpretation": "協助鑑別利尿劑與抗利尿激素原因。"
+    },
+    {
+      "id": "inv-3",
+      "name": "床邊血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血糖正常。",
+      "interpretation": "排除低血糖抽搐。"
+    },
+    {
+      "id": "inv-4",
+      "name": "腎功能與甲狀腺／腎上腺評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "腎功能輕微異常，TSH 與皮質醇送檢。",
+      "interpretation": "排除內分泌原因。"
+    },
+    {
+      "id": "inv-5",
+      "name": "頭部 CT",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 20,
+      "result": "無急性出血或梗塞，輕微腦水腫徵象。",
+      "interpretation": "排除結構性抽搐原因。"
+    },
+    {
+      "id": "inv-6",
+      "name": "藥物史核對",
+      "category": "history",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "確認 thiazide 使用與低鹽飲食。",
+      "interpretation": "藥物為重要誘因，需停用評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "抽搐與嚴重症狀時，依專科建議給高張鹽水小幅提升血鈉，嚴格監測矯正速度。",
+      "停用 thiazide、限制自由水，頻繁監測血鈉與意識。",
+      "加護或密切觀察，避免矯正過快造成滲透壓脫髓鞘。"
+    ],
+    "avoid": [
+      "避免血鈉矯正過快",
+      "不要大量給低張輸液惡化低血鈉"
+    ],
+    "consultation": [
+      "腎臟科",
+      "神經內科"
+    ],
+    "disposition": "加護或密切監測病房住院，血鈉矯正監測",
+    "followUp": [
+      "血壓藥調整",
+      "血鈉與飲食衛教"
+    ],
+    "redFlags": [
+      "再次抽搐或意識惡化",
+      "頭痛嘔吐加劇",
+      "血鈉上升過快"
+    ]
+  },
+  "explanation": "高齡女性 thiazide 使用、低鹽飲食、噁心混亂後抽搐，血鈉 112 確立嚴重低血鈉腦病變。治療需小幅快速提升以止抽，同時嚴防矯正過快，停誘因與監測為核心。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2019 台灣急診醫學會可信賴專業活動(EPAs)第一版",
+      "publisher": "台灣急診醫學會",
+      "url": "https://tsem.blob.core.windows.net/newscontainer/%E5%8F%B0%E7%81%A3%E6%80%A5%E8%A8%BA%E9%86%AB%E5%AD%B8%E6%9C%83EPAs(%E5%85%AC%E5%91%8A).pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

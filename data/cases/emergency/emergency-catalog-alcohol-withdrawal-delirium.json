@@ -1,0 +1,289 @@
+{
+  "id": "emergency-catalog-alcohol-withdrawal-delirium",
+  "version": 1,
+  "setting": "emergency",
+  "title": "停酒兩天顫抖幻覺心跳快",
+  "chiefComplaint": "「他兩天沒喝酒，現在手抖得很厲害、出汗，說看到蟲在爬。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "精神行為",
+    "酒精戒斷",
+    "譫妄"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      70
+    ],
+    "sex": "any",
+    "background": [
+      "酒精使用障礙",
+      "肝功能異常"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "長期大量飲酒者停酒約兩天後出現顫抖、出汗、幻覺與躁動，心跳快、血壓高並發燒，家屬擔心抽搐送急診。",
+    "vitals": {
+      "temp": [
+        37.8,
+        39.2
+      ],
+      "hr": [
+        115,
+        145
+      ],
+      "sbp": [
+        150,
+        190
+      ],
+      "dbp": [
+        90,
+        115
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        22,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "飲酒與停酒時間",
+        "cost": 5,
+        "result": "每日大量飲酒多年，兩天前突然停酒，之後顫抖逐漸加重。"
+      },
+      {
+        "id": "history-2",
+        "label": "自主神經症狀",
+        "cost": 5,
+        "result": "出汗、心悸、噁心、手抖，睡不著。"
+      },
+      {
+        "id": "history-3",
+        "label": "幻覺與意識",
+        "cost": 5,
+        "result": "看到小動物爬行，混亂躁動，定向感差。"
+      },
+      {
+        "id": "history-4",
+        "label": "抽搐與外傷",
+        "cost": 5,
+        "result": "過去戒斷曾抽搐一次，本次尚未抽搐，無頭外傷。"
+      },
+      {
+        "id": "history-5",
+        "label": "營養與共病",
+        "cost": 5,
+        "result": "食慾差體重減輕，肝功能曾異常，無發燒咳嗽主訴。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "意識與精神",
+        "cost": 10,
+        "result": "混亂躁動，視幻覺，注意力差，顫抖明顯。"
+      },
+      {
+        "id": "exam-2",
+        "label": "自主神經",
+        "cost": 10,
+        "result": "出汗、瞳孔偏大，心跳快血壓高，體溫上升。"
+      },
+      {
+        "id": "exam-3",
+        "label": "神經學",
+        "cost": 10,
+        "result": "無局灶無力，反射亢進，無頸僵硬。"
+      },
+      {
+        "id": "exam-4",
+        "label": "肝臟與皮膚",
+        "cost": 10,
+        "result": "輕度黃疸，蜘蛛痣，無腹水明顯徵象。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-alcohol-withdrawal-delirium-diff-1",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒躁動可由感染造成"
+      ],
+      "opposingFeatures": [
+        "停酒時間軸與顫抖幻覺更指向戒斷，仍需找感染源"
+      ]
+    },
+    {
+      "id": "emergency-catalog-alcohol-withdrawal-delirium-diff-2",
+      "name": "甲狀腺風暴",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "心跳快高熱躁動可重疊"
+      ],
+      "opposingFeatures": [
+        "停酒史與顫抖幻覺較典型戒斷"
+      ]
+    },
+    {
+      "id": "emergency-catalog-alcohol-withdrawal-delirium-diff-3",
+      "name": "低血糖",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "混亂出汗可重疊"
+      ],
+      "opposingFeatures": [
+        "血糖檢測快速排除"
+      ]
+    },
+    {
+      "id": "emergency-catalog-alcohol-withdrawal-delirium-diff-4",
+      "name": "腦出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "混亂躁動需排除"
+      ],
+      "opposingFeatures": [
+        "無外傷局灶，仍依徵象影像"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "alcohol-withdrawal-delirium",
+    "name": "酒精戒斷譫妄",
+    "englishName": "Alcohol withdrawal delirium tremens",
+    "keyClues": [
+      "自主神經亢進",
+      "幻覺",
+      "抽搐風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血糖、電解質、鎂磷與鈣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血糖偏低邊緣，鎂磷偏低，鈉正常。",
+      "interpretation": "電解質異常增加抽搐與心律風險。"
+    },
+    {
+      "id": "inv-2",
+      "name": "肝功能、凝血與 CBC",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "轉氨酶上升，血小板偏低，凝血輕度異常。",
+      "interpretation": "評估肝病與出血風險。"
+    },
+    {
+      "id": "inv-3",
+      "name": "感染源評估：培養、尿液、胸部影像",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "培養送檢，胸部影像無大片浸潤，尿液大致正常。",
+      "interpretation": "感染可併存並誘發惡化。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CIWA 戒斷嚴重度評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "戒斷分數高，躁動幻覺明顯。",
+      "interpretation": "指導鎮靜滴定與監測頻率。"
+    },
+    {
+      "id": "inv-5",
+      "name": "心電圖 ECG",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "竇性心搏過速，QT 邊緣。",
+      "interpretation": "電解質與用藥監測。"
+    },
+    {
+      "id": "inv-6",
+      "name": "頭部 CT（依指徵）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 30,
+      "timeMinutes": 60,
+      "result": "無外傷局灶，暫緩並監測。",
+      "interpretation": "跌倒、抽搐或局灶時再做。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "苯二氮平類藥物依醫囑滴定控制戒斷，連續監測呼吸與意識",
+      "硫胺素補充、補液與電解質矯正，預防抽搐與心律不整",
+      "ICU 或高監測病房評估，尋找併存感染與肝病併發症"
+    ],
+    "avoid": [
+      "避免未給硫胺素前大量葡萄糖（依醫囑順序）",
+      "避免抗精神病藥單獨處理戒斷躁動"
+    ],
+    "consultation": [
+      "重症醫學",
+      "精神科/成癮醫學",
+      "肝膽腸胃科"
+    ],
+    "disposition": "住院至加護或高監測病房",
+    "followUp": [
+      "戒酒治療與支持團體轉介",
+      "營養與肝病追蹤"
+    ],
+    "redFlags": [
+      "抽搐、意識惡化",
+      "高熱、心律不整",
+      "嘔血或黑便"
+    ]
+  },
+  "explanation": "長期大量飲酒停酒 2 天後顫抖、出汗、幻覺、自主神經亢進與發燒，符合酒精戒斷譫妄，抽搐與死亡風險高。敗血症、甲狀腺風暴、低血糖與腦出血需同時排除。處置是鎮靜滴定、硫胺素、電解質矯正與高監測照護。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "整合型心理健康工作計畫說明書",
+      "publisher": "衛生福利部",
+      "url": "https://www.mohw.gov.tw/dl-56504-3bf10b05-51ea-4ce5-92e2-4f27e8cd6532.html",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與情境均為虛構合成，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與用藥處置原則。"
+  }
+}

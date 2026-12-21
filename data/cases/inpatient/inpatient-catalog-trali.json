@@ -1,0 +1,265 @@
+{
+  "id": "inpatient-catalog-trali",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "輸血後四小時嚴重低血氧",
+  "chiefComplaint": "「輸完血沒多久，喘到氧氣怎麼調都不夠。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "輸血",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "術後住院",
+      "貧血輸血"
+    ],
+    "medications": [
+      "紅血球/血漿輸注後"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病患輸血後約四小時出現嚴重呼吸困難與低血氧，胸部影像雙側浸潤，血壓偏低且有發燒，團隊評估肺水腫原因。",
+    "vitals": {
+      "temp": [
+        38,
+        38.9
+      ],
+      "hr": [
+        110,
+        130
+      ],
+      "sbp": [
+        92,
+        112
+      ],
+      "dbp": [
+        54,
+        70
+      ],
+      "spo2": [
+        82,
+        90
+      ],
+      "rr": [
+        28,
+        36
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發作時間",
+        "cost": 5,
+        "result": "輸血後四小時內急性呼吸惡化。"
+      },
+      {
+        "id": "h2",
+        "label": "充血症狀",
+        "cost": 5,
+        "result": "無端坐呼吸惡化史，體重與出入量無明顯正平衡。"
+      },
+      {
+        "id": "h3",
+        "label": "發燒與痰",
+        "cost": 5,
+        "result": "體溫上升，痰量少、非膿痰。"
+      },
+      {
+        "id": "h4",
+        "label": "胸痛",
+        "cost": 5,
+        "result": "無胸痛或單側腿腫。"
+      },
+      {
+        "id": "h5",
+        "label": "心臟病史",
+        "cost": 5,
+        "result": "無已知心衰竭，輸液量不高。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "雙肺囉音，呼吸費力。"
+      },
+      {
+        "id": "e2",
+        "label": "頸靜脈與水腫",
+        "cost": 10,
+        "result": "頸靜脈不怒張，無新下肢水腫。"
+      },
+      {
+        "id": "e3",
+        "label": "心臟檢查",
+        "cost": 10,
+        "result": "心跳快，無第三心音。"
+      },
+      {
+        "id": "e4",
+        "label": "灌流狀態",
+        "cost": 10,
+        "result": "血壓偏低，皮膚溫暖。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-trali-diff-1",
+      "name": "TACO",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-trali-diff-2",
+      "name": "ARDS",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-trali-diff-3",
+      "name": "肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-trali-diff-4",
+      "name": "心衰竭",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "trali",
+    "name": "輸血相關急性肺損傷 TRALI",
+    "englishName": "Transfusion-related acute lung injury",
+    "keyClues": [
+      "6小時內",
+      "無循環超載",
+      "發燒",
+      "輸血後六小時內發作",
+      "無循環超載徵象"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "嚴重低血氧，氧合指數明顯下降。",
+      "interpretation": "量化肺損傷嚴重度。"
+    },
+    {
+      "id": "inv-2",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "雙側肺浸潤，無心臟擴大或明顯肋膜積液。",
+      "interpretation": "支持非心因性肺水腫型態。"
+    },
+    {
+      "id": "inv-3",
+      "name": "BNP 與心臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "BNP 未明顯上升，心室充盈壓不高。",
+      "interpretation": "不支持循環超載為主因。"
+    },
+    {
+      "id": "inv-4",
+      "name": "體液平衡與輸血紀錄核對",
+      "category": "history",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "出入量接近平衡，症狀在輸血六小時內。",
+      "interpretation": "時間軸指向輸血相關肺損傷。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血庫通報與捐者調查",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血庫啟動反應調查與相關血品追蹤。",
+      "interpretation": "確認並預防其他受血者風險。"
+    },
+    {
+      "id": "inv-6",
+      "name": "培養與感染指標",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "培養初步陰性，發炎指標輕升。",
+      "interpretation": "排除肺炎為主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "停止相關輸血並立即通知血庫",
+      "氧氣與呼吸支持，必要時插管與肺保護通氣",
+      "維持灌流，避免誤用大量利尿劑"
+    ],
+    "disposition": "加護單位呼吸監測",
+    "avoid": [
+      "勿將所有輸血後肺水腫都當循環超載強力利尿",
+      "勿繼續輸注可疑血品"
+    ],
+    "consultation": [
+      "血庫/輸血醫學",
+      "胸腔科/加護醫學"
+    ],
+    "followUp": [
+      "氧合與影像追蹤",
+      "輸血反應調查結果"
+    ],
+    "redFlags": [
+      "氧合持續惡化",
+      "休克或多重器官功能異常"
+    ]
+  },
+  "explanation": "輸血六小時內嚴重低血氧、雙側浸潤、發燒與低血壓，且無循環超載證據，符合 TRALI。TACO 多高血壓、頸靜脈怒張與 BNP 上升；肺炎有感染證據；心衰竭充血徵象明顯。呼吸支持與血庫通報為核心。",
+  "sources": [
+    {
+      "title": "輸血相關急性肺損傷",
+      "publisher": "奇美醫院",
+      "url": "http://sub.chimei.org.tw/55399/images/PDF/05_Inspection/20140902_TRALI.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

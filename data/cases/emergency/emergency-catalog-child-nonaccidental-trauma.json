@@ -1,0 +1,263 @@
+{
+  "id": "emergency-catalog-child-nonaccidental-trauma",
+  "version": 1,
+  "setting": "emergency",
+  "title": "嬰兒瘀青嗜睡哭鬧",
+  "chiefComplaint": "照顧者：「寶寶一直哭又想睡，身上瘀青是自己撞到的。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "兒童外傷",
+    "瘀青",
+    "嗜睡",
+    "trauma-special"
+  ],
+  "patient": {
+    "ageRange": [
+      0,
+      3
+    ],
+    "sex": "any",
+    "background": [
+      "嬰幼兒"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "嬰兒哭鬧嗜睡，耳部與軀幹多處瘀青，照顧者說法與傷勢不符，送急診評估。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.5
+      ],
+      "hr": [
+        130,
+        165
+      ],
+      "sbp": [
+        78,
+        102
+      ],
+      "dbp": [
+        45,
+        65
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        28,
+        42
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "症狀經過",
+        "cost": 5,
+        "result": "今日嗜睡、餵食差、哭聲尖銳，偶有嘔吐。"
+      },
+      {
+        "id": "h2",
+        "label": "傷勢說法",
+        "cost": 5,
+        "result": "照顧者稱從沙發跌落，但時間與高度說法前後不一。"
+      },
+      {
+        "id": "h3",
+        "label": "發展能力",
+        "cost": 5,
+        "result": "尚未會翻身，無法自行造成多處瘀青位置。"
+      },
+      {
+        "id": "h4",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "足月出生，疫苗接種不完整，無已知凝血疾病。"
+      },
+      {
+        "id": "h5",
+        "label": "家庭狀況",
+        "cost": 5,
+        "result": "主要照顧者近期更換，家中壓力大，尚無社工介入。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識與神經檢查",
+        "cost": 10,
+        "result": "嗜睡、囟門稍膨，瞳孔等大但反應遲鈍。"
+      },
+      {
+        "id": "e2",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "耳廓、頸部與軀幹多處不同顏色瘀青。"
+      },
+      {
+        "id": "e3",
+        "label": "四肢與骨骼",
+        "cost": 10,
+        "result": "左大腿腫脹壓痛，活動減少，無明顯變形。"
+      },
+      {
+        "id": "e4",
+        "label": "心肺腹部",
+        "cost": 10,
+        "result": "呼吸稍快，腹部柔軟，無明顯外傷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-child-nonaccidental-trauma-diff-1",
+      "name": "意外跌倒",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-child-nonaccidental-trauma-diff-2",
+      "name": "凝血疾病",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-child-nonaccidental-trauma-diff-3",
+      "name": "代謝骨病",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-child-nonaccidental-trauma-diff-4",
+      "name": "感染性腦膜炎",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "child-nonaccidental-trauma",
+    "name": "兒童非意外外傷",
+    "englishName": "Non-accidental trauma in child",
+    "keyClues": [
+      "耳/頸/軀幹瘀青",
+      "多處不同癒合期骨折",
+      "視網膜出血評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "頭部影像（CT/MRI依穩定度）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 40,
+      "result": "硬腦膜下積血與腦水腫跡象。",
+      "interpretation": "嬰兒嗜睡合併瘀青需排除顱內損傷。"
+    },
+    {
+      "id": "inv-2",
+      "name": "骨骼調查X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 45,
+      "result": "多處不同癒合期骨折，含肋骨與長骨幹骺端變化。",
+      "interpretation": "不同時期骨折高度警示反覆外力傷害。"
+    },
+    {
+      "id": "inv-3",
+      "name": "眼底檢查",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "視網膜出血。",
+      "interpretation": "支持搖晃/加速減速機轉評估，需眼科確認。"
+    },
+    {
+      "id": "inv-4",
+      "name": "凝血與CBC、生化",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 35,
+      "result": "凝血大致正常，血紅素稍低。",
+      "interpretation": "排除凝血疾病並評估失血/器官損傷。"
+    },
+    {
+      "id": "inv-5",
+      "name": "肝功能與胰臟酵素",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 35,
+      "result": "轉氨酶上升。",
+      "interpretation": "篩檢隱匿腹部臟器損傷。"
+    },
+    {
+      "id": "inv-6",
+      "name": "社工與保護通報流程評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "已啟動兒童保護通報與多專科評估。",
+      "interpretation": "保護兒童與完整紀錄是處置核心之一。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "穩定ABC、監測意識與呼吸，治療顱內損傷並會診小兒神外/重症",
+      "保護兒童安全，依法通報並啟動社工與多專科評估，詳細客觀紀錄傷勢與說法",
+      "避免直接對質或指控家屬，安排安全住院觀察"
+    ],
+    "disposition": "住院治療與保護評估，不可逕行返家",
+    "avoid": [
+      "勿在未完成評估前讓兒童返回可能不安全環境",
+      "勿以單一跌倒說法解釋多處不同時期傷勢"
+    ],
+    "consultation": [
+      "兒科",
+      "小兒神經外科",
+      "眼科",
+      "社工/兒童保護團隊"
+    ],
+    "followUp": [
+      "安全安置與家庭支持評估",
+      "發展與神經追蹤"
+    ],
+    "redFlags": [
+      "意識更差、抽搐、呼吸異常",
+      "嘔吐加劇或囟門膨出"
+    ]
+  },
+  "explanation": "不會翻身嬰兒耳頸軀幹瘀青、病史不符、不同癒合期骨折與視網膜出血是高度警訊。意外跌倒傷勢應與機轉相符；凝血疾病需檢驗排除；代謝骨病影像型態不同；腦膜炎發燒與感染徵象較明顯。穩定、保護、通報與多專科評估並重。",
+  "sources": [
+    {
+      "title": "兒童外傷及虐待",
+      "publisher": "馬偕紀念醫院",
+      "url": "https://www.mmh.org.tw/know_health_view.php?docid=143",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

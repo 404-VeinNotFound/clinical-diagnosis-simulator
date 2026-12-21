@@ -1,0 +1,266 @@
+{
+  "id": "family-medicine-catalog-screening-breast-mammo",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "乳房攝影鈣化要召回",
+  "chiefComplaint": "摸不到腫塊被通知異常很怕癌症",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "篩檢",
+    "乳房"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      74
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "四十八歲乳攝鈣化召回無腫塊疼痛分泌物，焦慮問是否確定癌症要切片。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        112,
+        134
+      ],
+      "dbp": [
+        68,
+        86
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        19
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "篩檢",
+        "cost": 5,
+        "result": "鈣化需評估無既往異常。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀",
+        "cost": 5,
+        "result": "無腫塊疼痛皮膚分泌物。"
+      },
+      {
+        "id": "history-3",
+        "label": "家族",
+        "cost": 5,
+        "result": "母親無乳癌待詳查。"
+      },
+      {
+        "id": "history-4",
+        "label": "荷爾蒙",
+        "cost": 5,
+        "result": "月經規律未用藥。"
+      },
+      {
+        "id": "history-5",
+        "label": "情緒",
+        "cost": 5,
+        "result": "焦慮怕切片結果。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "乳房",
+        "cost": 10,
+        "result": "無腫塊皮膚乳頭正常。"
+      },
+      {
+        "id": "exam-2",
+        "label": "淋巴",
+        "cost": 10,
+        "result": "腋鎖骨無腫大。"
+      },
+      {
+        "id": "exam-3",
+        "label": "一般",
+        "cost": 10,
+        "result": "焦慮無發燒。"
+      },
+      {
+        "id": "exam-4",
+        "label": "胸部",
+        "cost": 10,
+        "result": "呼吸清無壓痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-screening-breast-mammo-diff-1",
+      "name": "乳腺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-screening-breast-mammo-diff-2",
+      "name": "纖維囊腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-screening-breast-mammo-diff-3",
+      "name": "乳癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-screening-breast-mammo-diff-4",
+      "name": "皮膚病灶",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "screening-breast-mammo",
+    "name": "乳房攝影異常召回",
+    "englishName": "Abnormal mammography recall",
+    "keyClues": [
+      "鈣化召回",
+      "無腫塊不排除",
+      "診斷影像評估",
+      "焦慮支持"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-screening-breast-mammo-inv-1",
+      "name": "報告核對",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "鈣化需放大評估。",
+      "interpretation": "決定影像切片。"
+    },
+    {
+      "id": "family-medicine-catalog-screening-breast-mammo-inv-2",
+      "name": "診斷乳攝",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 40,
+      "result": "局部放大。",
+      "interpretation": "評估分布型態。"
+    },
+    {
+      "id": "family-medicine-catalog-screening-breast-mammo-inv-3",
+      "name": "乳房超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 30,
+      "result": "評估腫塊囊腫。",
+      "interpretation": "區分囊實。"
+    },
+    {
+      "id": "family-medicine-catalog-screening-breast-mammo-inv-4",
+      "name": "家族風險",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "無高風險。",
+      "interpretation": "追蹤家人建議。"
+    },
+    {
+      "id": "family-medicine-catalog-screening-breast-mammo-inv-5",
+      "name": "切片轉介",
+      "category": "specialist",
+      "priority": "useful",
+      "cost": 60,
+      "timeMinutes": 60,
+      "result": "可疑安排切片。",
+      "interpretation": "病理確診。"
+    },
+    {
+      "id": "family-medicine-catalog-screening-breast-mammo-inv-6",
+      "name": "腫瘤標記",
+      "category": "laboratory",
+      "priority": "not-recommended",
+      "cost": 30,
+      "timeMinutes": 60,
+      "result": "未安排。",
+      "interpretation": "不取代影像病理。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "說明召回非癌症安排診斷乳攝超音波必要切片",
+      "情緒支持流程結果告知約定",
+      "自我覺察定期篩檢異常回診"
+    ],
+    "disposition": "門診轉介影像中心乳房外科",
+    "avoid": [
+      "觸診正常取消召回",
+      "未病理告知癌症"
+    ],
+    "consultation": [
+      "乳房外科",
+      "放射乳房影像"
+    ],
+    "followUp": [
+      "影像病理結果",
+      "追蹤間隔治療轉介"
+    ],
+    "redFlags": [
+      "新腫塊凹陷血分泌物",
+      "腋淋巴腫大",
+      "紅腫熱痛發燒"
+    ]
+  },
+  "explanation": "召回為診斷評估鈣化多良性需型態判斷。乳腺炎囊腫皮膚可異常，乳癌排除。下一步診斷影像超音波必要切片支持焦慮。",
+  "sources": [
+    {
+      "title": "擴大推動五癌篩檢 攜手共創你我健康",
+      "publisher": "衛生福利部朴子醫院",
+      "url": "https://www.puzih.mohw.gov.tw/?aid=504&pid=2&page_name=detail&iid=1404",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，敘述與數值虛構，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

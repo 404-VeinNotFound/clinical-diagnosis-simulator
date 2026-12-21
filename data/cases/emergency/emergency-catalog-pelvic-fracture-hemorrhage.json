@@ -1,0 +1,261 @@
+{
+  "id": "emergency-catalog-pelvic-fracture-hemorrhage",
+  "version": 1,
+  "setting": "emergency",
+  "title": "墜落骨盆痛休克",
+  "chiefComplaint": "「他從高處掉下來，骨盆痛到不能動，尿道口還有血，臉色越來越白。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "外傷",
+    "休克",
+    "骨盆痛",
+    "trauma-special"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      70
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人高處墜落後骨盆劇痛、會陰瘀青、血壓下降，尿道口見血，緊急送醫。",
+    "vitals": {
+      "temp": [
+        35.7,
+        36.5
+      ],
+      "hr": [
+        118,
+        144
+      ],
+      "sbp": [
+        70,
+        96
+      ],
+      "dbp": [
+        40,
+        58
+      ],
+      "spo2": [
+        93,
+        98
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "墜落機轉",
+        "cost": 5,
+        "result": "約三層樓高墜落，臀部與骨盆先著地，當場無法站立。"
+      },
+      {
+        "id": "h2",
+        "label": "疼痛與出血",
+        "cost": 5,
+        "result": "骨盆與下腹劇痛，會陰腫脹瘀青，尿道口滴血。"
+      },
+      {
+        "id": "h3",
+        "label": "排尿狀況",
+        "cost": 5,
+        "result": "無法自行排尿，下腹脹感。"
+      },
+      {
+        "id": "h4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無凝血疾病，未服抗凝血藥。"
+      },
+      {
+        "id": "h5",
+        "label": "其他外傷",
+        "cost": 5,
+        "result": "背痛、右腳踝腫痛，無頭部撞擊記憶。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "骨盆檢查",
+        "cost": 10,
+        "result": "骨盆不穩定感與壓痛，僅輕觸評估，不反覆搖晃；會陰瘀青。"
+      },
+      {
+        "id": "e2",
+        "label": "循環與皮膚",
+        "cost": 10,
+        "result": "蒼白濕冷、脈搏細快，毛細血管回充延長。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "下腹壓痛稍脹，無板狀腹。"
+      },
+      {
+        "id": "e4",
+        "label": "神經與四肢",
+        "cost": 10,
+        "result": "雙下肢感覺存在，右踝腫脹，足背脈搏可摸到。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-pelvic-fracture-hemorrhage-diff-1",
+      "name": "股骨骨折出血",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-pelvic-fracture-hemorrhage-diff-2",
+      "name": "腹腔內出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-pelvic-fracture-hemorrhage-diff-3",
+      "name": "膀胱破裂",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-pelvic-fracture-hemorrhage-diff-4",
+      "name": "腰椎骨折",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "pelvic-fracture-hemorrhage",
+    "name": "不穩定骨盆骨折合併出血",
+    "englishName": "Unstable pelvic fracture with hemorrhage",
+    "keyClues": [
+      "骨盆不穩定勿反覆搖晃",
+      "後腹腔出血",
+      "合併尿道損傷"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "骨盆X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 15,
+      "result": "骨盆環多處骨折，骨盆腔容積增大。",
+      "interpretation": "確認骨折型態並指導束帶與固定策略。"
+    },
+    {
+      "id": "inv-2",
+      "name": "FAST超音波",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 10,
+      "result": "腹腔少量游離液，量與休克程度不相稱。",
+      "interpretation": "提示出血主源可能在後腹腔/骨盆，而非腹腔內。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血型、乳酸與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 25,
+      "result": "乳酸明顯升高，已備血，凝血時間延長。",
+      "interpretation": "大量輸血與凝血矯正依據。"
+    },
+    {
+      "id": "inv-4",
+      "name": "骨盆CT（造影，穩定後）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 45,
+      "timeMinutes": 45,
+      "result": "骨盆骨折合併活動性出血點，膀胱周圍血腫。",
+      "interpretation": "定位出血以規劃栓塞或手術填塞。"
+    },
+    {
+      "id": "inv-5",
+      "name": "尿道/膀胱評估（逆行尿道攝影等）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 40,
+      "result": "尿道損傷跡象，需專科評估後再決定導尿方式。",
+      "interpretation": "尿道口血是盲目插管禁忌警訊。"
+    },
+    {
+      "id": "inv-6",
+      "name": "CBC與鈣離子趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素下降，離子鈣偏低。",
+      "interpretation": "監測失血與大量輸血併發症。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即骨盆束帶固定、建立大口徑靜脈通路並啟動輸血，依時機評估TXA",
+      "緊急骨科、介入放射與創傷外科會診，評估栓塞、填塞或外固定",
+      "尿道口有血時勿盲目插尿管，先泌尿科評估；保溫與矯正凝血"
+    ],
+    "disposition": "緊急住院，手術/栓塞後加護病房",
+    "avoid": [
+      "勿反覆搖晃骨盆測試穩定度",
+      "勿盲目插尿管加重尿道損傷"
+    ],
+    "consultation": [
+      "骨科",
+      "介入放射科",
+      "泌尿科",
+      "創傷外科"
+    ],
+    "followUp": [
+      "骨盆重建與復健規劃",
+      "泌尿功能追蹤"
+    ],
+    "redFlags": [
+      "血壓持續下降、腹脹加劇",
+      "尿量減少或會陰血腫擴大"
+    ]
+  },
+  "explanation": "高能量墜落、骨盆不穩定、休克與會陰瘀青指向骨盆骨折後腹腔出血，尿道口血提示合併尿道損傷。股骨骨折出血量通常較少且有大腿變形；腹腔出血FAST量大；膀胱破裂需影像區分；腰椎骨折不解釋休克。束帶、輸血與栓塞/填塞評估須快速並行。",
+  "sources": [
+    {
+      "title": "急症外科",
+      "publisher": "中國醫藥大學附設醫院",
+      "url": "https://www.cmuh.org.tw/Department/Advanced?depid=74",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

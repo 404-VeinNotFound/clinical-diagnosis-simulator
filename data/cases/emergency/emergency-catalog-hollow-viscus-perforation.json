@@ -1,0 +1,259 @@
+{
+  "id": "emergency-catalog-hollow-viscus-perforation",
+  "version": 1,
+  "setting": "emergency",
+  "title": "安全帶瘀青腹痛發燒",
+  "chiefComplaint": "「車禍後肚子有安全帶勒痕，本來只是痛，現在發燒、肚子硬硬的。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腹部外傷",
+    "腹痛",
+    "發燒",
+    "trauma-special"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      60
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人車禍安全帶勒傷腹部，初時腹痛輕微，隔日腹痛加劇、發燒並出現腹膜刺激徵象。",
+    "vitals": {
+      "temp": [
+        38.0,
+        39.2
+      ],
+      "hr": [
+        108,
+        134
+      ],
+      "sbp": [
+        102,
+        128
+      ],
+      "dbp": [
+        60,
+        80
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "受傷機轉",
+        "cost": 5,
+        "result": "高速追撞，腹部安全帶勒痕明顯，方向盤未撞擊。"
+      },
+      {
+        "id": "h2",
+        "label": "腹痛進展",
+        "cost": 5,
+        "result": "下腹痛逐漸擴散全腹，移動與咳嗽更痛，無法挺直腰。"
+      },
+      {
+        "id": "h3",
+        "label": "腸胃症狀",
+        "cost": 5,
+        "result": "噁心嘔吐、腹脹，未排氣排便，無血便。"
+      },
+      {
+        "id": "h4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無腹部手術史，未服抗凝血藥。"
+      },
+      {
+        "id": "h5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "發燒畏寒、心跳快，尿量減少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹壁安全帶瘀青，全腹壓痛、反彈痛與肌衛，腸音減弱。"
+      },
+      {
+        "id": "e2",
+        "label": "循環與皮膚",
+        "cost": 10,
+        "result": "皮膚濕熱、脈搏快，毛細血管回充稍延長。"
+      },
+      {
+        "id": "e3",
+        "label": "胸部聽診",
+        "cost": 10,
+        "result": "呼吸淺快，雙肺呼吸音清澈。"
+      },
+      {
+        "id": "e4",
+        "label": "骨盆與四肢",
+        "cost": 10,
+        "result": "骨盆穩定，四肢無變形，腰椎壓痛輕微。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-hollow-viscus-perforation-diff-1",
+      "name": "脾臟損傷",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-hollow-viscus-perforation-diff-2",
+      "name": "胰臟損傷",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-hollow-viscus-perforation-diff-3",
+      "name": "腹壁挫傷",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-hollow-viscus-perforation-diff-4",
+      "name": "膀胱破裂",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "hollow-viscus-perforation",
+    "name": "腸道破裂",
+    "englishName": "Hollow viscus perforation",
+    "keyClues": [
+      "腹壁瘀青",
+      "游離氣體",
+      "CT腸繫膜變化"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "腹部骨盆CT（造影）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 45,
+      "timeMinutes": 45,
+      "result": "腹腔游離氣體，小腸壁增厚與腸繫膜脂肪浸潤，少量腹水。",
+      "interpretation": "游離氣體與腸繫膜變化支持腸道破裂，需手術評估。"
+    },
+    {
+      "id": "inv-2",
+      "name": "FAST超音波",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 10,
+      "result": "少量游離液，無大量積血。",
+      "interpretation": "游離液量與腹膜炎不相稱時仍須考慮腸傷。"
+    },
+    {
+      "id": "inv-3",
+      "name": "乳酸與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "乳酸升高，輕度代謝性酸中毒。",
+      "interpretation": "評估敗血與灌流。"
+    },
+    {
+      "id": "inv-4",
+      "name": "WBC與CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 35,
+      "result": "白血球與CRP明顯上升。",
+      "interpretation": "支持腹腔感染/發炎進展。"
+    },
+    {
+      "id": "inv-5",
+      "name": "CBC、生化與血型",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 35,
+      "result": "肌酸酐輕度上升，已備血。",
+      "interpretation": "手術與輸液規劃。"
+    },
+    {
+      "id": "inv-6",
+      "name": "直立胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 15,
+      "result": "橫膈下少量游離氣體。",
+      "interpretation": "輔助確認腹腔游離氣體。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "禁食、建立靜脈通路輸液，儘早廣效抗生素",
+      "緊急一般外科會診手術評估，監測灌流與尿量",
+      "止痛止吐，放置鼻胃管減壓依外科建議"
+    ],
+    "disposition": "緊急住院手術，術後加護/病房監測",
+    "avoid": [
+      "勿因初期FAST陰性或疼痛輕微排除腸傷",
+      "勿進食或給口服藥加重污染"
+    ],
+    "consultation": [
+      "一般外科",
+      "重症醫學科"
+    ],
+    "followUp": [
+      "術後腸道功能與營養追蹤",
+      "傷口感染監測"
+    ],
+    "redFlags": [
+      "腹痛加劇、血壓下降",
+      "發燒更高或意識改變"
+    ]
+  },
+  "explanation": "安全帶徵、延遲腹膜炎與發燒是腸道破裂警訊，CT游離氣體與腸繫膜變化支持。脾傷以出血休克為主；胰臟傷上腹痛與酵素上升；腹壁挫傷無腹膜炎進展；膀胱破裂有排尿與骨盆骨折線索。禁食、抗生素與手術評估不可延誤。",
+  "sources": [
+    {
+      "title": "中級救護技術員教科書：常見創傷評估",
+      "publisher": "內政部消防署",
+      "url": "https://ebook.nfa.gov.tw/1100907/files/basic-html/page206.html",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

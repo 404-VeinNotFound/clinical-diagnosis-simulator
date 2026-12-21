@@ -1,0 +1,292 @@
+{
+  "id": "emergency-catalog-emerg-abd-gi-07",
+  "version": 1,
+  "setting": "emergency",
+  "title": "上腹劇痛嘔吐合併乳糜血清",
+  "chiefComplaint": "「上腹痛到背後，一直吐，抽血的人說我的血看起來像牛奶。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腹部",
+    "胰臟炎",
+    "代謝"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      60
+    ],
+    "sex": "any",
+    "background": [
+      "糖尿病",
+      "高三酸甘油脂"
+    ],
+    "medications": [
+      "降血糖藥（不規則）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "糖尿病控制不佳者上腹劇痛嘔吐，抽血呈乳糜狀，檢驗顯示三酸甘油脂極高，lipase 僅輕度上升。",
+    "vitals": {
+      "temp": [
+        37.0,
+        38.2
+      ],
+      "hr": [
+        105,
+        130
+      ],
+      "sbp": [
+        120,
+        160
+      ],
+      "dbp": [
+        70,
+        95
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "疼痛特徵",
+        "cost": 5,
+        "result": "上腹持續劇痛放射背部，前傾稍緩解，嘔吐多次。"
+      },
+      {
+        "id": "history-2",
+        "label": "代謝病史",
+        "cost": 5,
+        "result": "糖尿病控制差，高三酸甘油脂未規則治療，近期飲食油膩。"
+      },
+      {
+        "id": "history-3",
+        "label": "飲酒與膽石",
+        "cost": 5,
+        "result": "少量飲酒，無已知膽結石或膽絞痛。"
+      },
+      {
+        "id": "history-4",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "口渴尿多，呼吸較快，無胸痛。"
+      },
+      {
+        "id": "history-5",
+        "label": "藥物史",
+        "cost": 5,
+        "result": "降脂藥自行停用，無新藥。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "上腹壓痛，腸鳴減弱，無瀰漫反彈。"
+      },
+      {
+        "id": "exam-2",
+        "label": "皮膚與眼睛",
+        "cost": 10,
+        "result": "眼瞼黃色瘤，皮膚無疹，黏膜乾。"
+      },
+      {
+        "id": "exam-3",
+        "label": "呼吸與灌流",
+        "cost": 10,
+        "result": "呼吸快，灌流尚可。"
+      },
+      {
+        "id": "exam-4",
+        "label": "一般外觀",
+        "cost": 10,
+        "result": "痛苦表情，輕度脫水。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-emerg-abd-gi-07-diff-1",
+      "name": "膽石性胰臟炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "胰臟炎腹痛可重疊"
+      ],
+      "opposingFeatures": [
+        "無膽石、TG 極高指向代謝原因"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-07-diff-2",
+      "name": "酒精性胰臟炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "胰臟炎可由酒精造成"
+      ],
+      "opposingFeatures": [
+        "飲酒量少且 TG 極高"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-07-diff-3",
+      "name": "糖尿病酮酸中毒腹痛",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腹痛嘔吐血糖高可重疊"
+      ],
+      "opposingFeatures": [
+        "血氣酮體與影像區分"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-07-diff-4",
+      "name": "消化性潰瘍",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "上腹痛嘔吐可重疊"
+      ],
+      "opposingFeatures": [
+        "放射背部與影像發炎區分"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "emerg-abd-gi-07",
+    "name": "高三酸甘油脂性急性胰臟炎",
+    "englishName": "Hypertriglyceridemia-induced acute pancreatitis",
+    "keyClues": [
+      "TG大於1000 mg/dL與乳糜血清",
+      "糖尿病或代謝症候群",
+      "無膽結石與大量飲酒",
+      "酵素可能受高脂血干擾"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "三酸甘油脂與血脂",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "TG 超過 1000 mg/dL，血清乳糜狀。",
+      "interpretation": "高 TG 是胰臟炎病因線索。"
+    },
+    {
+      "id": "inv-2",
+      "name": "Lipase、血糖與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "lipase 輕度上升，血糖高，輕度酸中毒。",
+      "interpretation": "酵素受高脂血干擾，仍需評估 DKA。"
+    },
+    {
+      "id": "inv-3",
+      "name": "鈣、腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "鈣偏低邊緣，腎功能上升。",
+      "interpretation": "嚴重度與併發症評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "膽囊無結石，胰臟腫脹回音異常。",
+      "interpretation": "排除膽石性原因。"
+    },
+    {
+      "id": "inv-5",
+      "name": "腹部 CT（必要時）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 60,
+      "result": "胰臟腫脹與周圍積液，無壞死明顯。",
+      "interpretation": "嚴重或診斷不明時評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "心電圖 ECG",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "竇性心搏過速。",
+      "interpretation": "電解質與休克基線。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "輸液、初期禁食、止痛與血糖控制，監測器官功能",
+      "內分泌/腸胃科評估胰島素輸注降低 TG",
+      "嚴重者評估血漿分離術並規劃長期降脂治療"
+    ],
+    "avoid": [
+      "避免高脂飲食與未控制血糖",
+      "不可因 lipase 輕升就排除胰臟炎"
+    ],
+    "consultation": [
+      "腸胃科",
+      "內分泌科",
+      "重症醫學（必要時）"
+    ],
+    "disposition": "住院（內科病房，必要時加護）",
+    "followUp": [
+      "TG 與血糖長期控制",
+      "飲食與降脂藥衛教"
+    ],
+    "redFlags": [
+      "腹痛加劇、呼吸困難",
+      "尿量減少意識改變",
+      "持續嘔吐無法進食"
+    ]
+  },
+  "explanation": "上腹劇痛放射背部、糖尿病代謝症候群、乳糜血清與 TG>1000，指向高三酸甘油脂性胰臟炎；lipase 可受高脂血干擾而僅輕升。膽石與酒精原因較不支持，DKA 需血氣區分。處置是輸液、血糖與 TG 控制，嚴重者專科評估胰島素或血漿分離。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "高三酸甘油酯導致急性胰臟炎之成因與治療",
+      "publisher": "藥學雜誌／台灣藥學會",
+      "url": "https://www.taiwan-pharma.org.tw/magazine/111/025.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與情境均為虛構合成，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與用藥處置原則。"
+  }
+}

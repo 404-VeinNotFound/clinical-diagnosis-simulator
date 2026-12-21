@@ -1,0 +1,286 @@
+{
+  "id": "emergency-catalog-panic-attack-mimic",
+  "version": 1,
+  "setting": "emergency",
+  "title": "突發胸悶心悸手麻害怕死亡",
+  "chiefComplaint": "「我突然胸口悶、心跳超快、手麻，覺得自己快死了。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "精神行為",
+    "胸痛",
+    "恐慌"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      45
+    ],
+    "sex": "any",
+    "background": [
+      "焦慮症"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年輕成人突發胸悶、心悸、呼吸急促與手腳麻，強烈害怕死亡，約十分鐘達高峰後逐漸緩解，過去有類似發作。",
+    "vitals": {
+      "temp": [
+        36.3,
+        37.0
+      ],
+      "hr": [
+        105,
+        135
+      ],
+      "sbp": [
+        125,
+        160
+      ],
+      "dbp": [
+        75,
+        95
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發作時間軸",
+        "cost": 5,
+        "result": "突發，10 分鐘達高峰，現已緩解大半，無運動誘發。"
+      },
+      {
+        "id": "history-2",
+        "label": "胸痛特徵",
+        "cost": 5,
+        "result": "胸悶緊繃，非壓迫放射痛，無冒冷汗。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "心悸、過度換氣、手腳麻、頭暈、害怕失控。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去發作",
+        "cost": 5,
+        "result": "過去數次類似，檢查未見心臟異常，常在壓力後。"
+      },
+      {
+        "id": "history-5",
+        "label": "危險因子",
+        "cost": 5,
+        "result": "無高血壓糖尿病，不抽菸，無腿腫或咳血，無毒品。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般與呼吸",
+        "cost": 10,
+        "result": "焦慮、呼吸快淺，血氧正常，逐漸平穩。"
+      },
+      {
+        "id": "exam-2",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心跳快規律，無雜音，肺部清澈無喘鳴。"
+      },
+      {
+        "id": "exam-3",
+        "label": "胸壁與四肢",
+        "cost": 10,
+        "result": "胸壁無壓痛，手部輕微痙攣感，脈搏對稱。"
+      },
+      {
+        "id": "exam-4",
+        "label": "甲狀腺與神經",
+        "cost": 10,
+        "result": "無甲狀腺腫大手抖，意識清楚無局灶徵象。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-panic-attack-mimic-diff-1",
+      "name": "心肌梗塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "胸悶心悸需排除"
+      ],
+      "opposingFeatures": [
+        "年輕低風險、非典型痛與 ECG 正常"
+      ]
+    },
+    {
+      "id": "emergency-catalog-panic-attack-mimic-diff-2",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "胸悶呼吸快需排除"
+      ],
+      "opposingFeatures": [
+        "血氧正常、無腿腫咳血"
+      ]
+    },
+    {
+      "id": "emergency-catalog-panic-attack-mimic-diff-3",
+      "name": "氣胸",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "突發胸悶需排除"
+      ],
+      "opposingFeatures": [
+        "雙側呼吸音對稱、血氧正常"
+      ]
+    },
+    {
+      "id": "emergency-catalog-panic-attack-mimic-diff-4",
+      "name": "甲狀腺亢進",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "心悸焦慮可重疊"
+      ],
+      "opposingFeatures": [
+        "無體重減輕甲狀腺腫大，依指徵檢測"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "panic-attack-mimic",
+    "name": "恐慌發作（排除器質性）",
+    "englishName": "Panic attack",
+    "keyClues": [
+      "高峰10分鐘",
+      "過度換氣",
+      "反覆發作史"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "心電圖 ECG 與血氧",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "竇性心搏過速，無缺血變化，血氧正常。",
+      "interpretation": "胸痛先排除心臟與缺氧病因。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血糖與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "血糖與電解質正常。",
+      "interpretation": "排除代謝誘因。"
+    },
+    {
+      "id": "inv-3",
+      "name": "高敏感心肌酵素（依風險）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "心肌酵素正常。",
+      "interpretation": "依胸痛風險評估決定。"
+    },
+    {
+      "id": "inv-4",
+      "name": "胸部 X 光（依指徵）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無氣胸或浸潤。",
+      "interpretation": "呼吸症狀或理學異常時做。"
+    },
+    {
+      "id": "inv-5",
+      "name": "甲狀腺功能（依指徵）",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 90,
+      "result": "甲狀腺功能正常。",
+      "interpretation": "反覆心悸體重變化時評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "胸痛風險與焦慮評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "低心血管風險，反覆恐慌發作史。",
+      "interpretation": "整合器質排除與精神評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先排除危險病因並監測生命徵象，確認穩定後說明檢查結果",
+      "呼吸調節與放鬆技巧，避免過度換氣加重手麻",
+      "精神科/身心科轉介、安全計畫與回診警訊衛教"
+    ],
+    "avoid": [
+      "不可未排除心肺危險病因就歸因焦慮",
+      "避免長期依賴鎮靜安眠藥"
+    ],
+    "consultation": [
+      "身心科/精神科"
+    ],
+    "disposition": "急診觀察穩定後出院，門診身心科追蹤",
+    "followUp": [
+      "認知行為治療與焦慮治療評估",
+      "胸痛再發時就醫警訊"
+    ],
+    "redFlags": [
+      "壓迫性胸痛放射冒冷汗",
+      "呼吸困難血氧下降",
+      "昏厥或咳血腿腫"
+    ]
+  },
+  "explanation": "突發胸悶心悸、過度換氣、手麻與死亡恐懼在 10 分鐘達高峰，且反覆發作，符合恐慌發作；但診斷前提是排除心肌梗塞、肺栓塞與氣胸。本案低風險、ECG 與血氧正常支持此方向，下一步是衛教、呼吸調節與身心科追蹤。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "認識精神疾病",
+      "publisher": "臺中榮民總醫院",
+      "url": "https://www3.vghtc.gov.tw:8443/html/images/upimages/176094074E7.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與情境均為虛構合成，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與用藥處置原則。"
+  }
+}

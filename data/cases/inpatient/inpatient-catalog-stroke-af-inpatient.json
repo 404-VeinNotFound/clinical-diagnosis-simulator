@@ -1,0 +1,296 @@
+{
+  "id": "inpatient-catalog-stroke-af-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院中突發失語右側無力",
+  "chiefComplaint": "護理師發現病人突然說不出話，右手右腳沒力，心跳很不規則。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "中風",
+    "心房顫動",
+    "失語",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      70,
+      92
+    ],
+    "sex": "any",
+    "background": [
+      "心房顫動",
+      "高血壓",
+      "糖尿病"
+    ],
+    "medications": [
+      "降血壓藥",
+      "降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "心房顫動未規律抗凝的住院長者，突發失語與右側肢體無力，最後正常時間約 1 小時前。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        96,
+        128
+      ],
+      "sbp": [
+        142,
+        172
+      ],
+      "dbp": [
+        78,
+        98
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        15,
+        21
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發作時間",
+        "cost": 5,
+        "result": "1 小時前還能正常說話，之後突發失語。"
+      },
+      {
+        "id": "h2",
+        "label": "神經症狀",
+        "cost": 5,
+        "result": "右側手腳無力，臉部右側下垂。"
+      },
+      {
+        "id": "h3",
+        "label": "心律病史",
+        "cost": 5,
+        "result": "心房顫動多年，因擔心出血未規律抗凝。"
+      },
+      {
+        "id": "h4",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "無頭痛嘔吐、抽搐或外傷。"
+      },
+      {
+        "id": "h5",
+        "label": "用藥狀況",
+        "cost": 5,
+        "result": "未使用抗凝藥，血糖藥規律服用。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "神經檢查",
+        "cost": 10,
+        "result": "表達性失語，右側肌力明顯下降，感覺減退。"
+      },
+      {
+        "id": "e2",
+        "label": "心臟檢查",
+        "cost": 10,
+        "result": "心律絕對不規則，心跳快慢不一。"
+      },
+      {
+        "id": "e3",
+        "label": "血糖檢查",
+        "cost": 10,
+        "result": "床邊血糖正常。"
+      },
+      {
+        "id": "e4",
+        "label": "全身評估",
+        "cost": 10,
+        "result": "意識清楚但焦慮，呼吸平順。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-stroke-af-inpatient-diff-1",
+      "name": "腦出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-stroke-af-inpatient-diff-2",
+      "name": "低血糖",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-stroke-af-inpatient-diff-3",
+      "name": "癲癇後麻痺",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-stroke-af-inpatient-diff-4",
+      "name": "譫妄",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "stroke-af-inpatient",
+    "name": "住院中心房顫動栓塞性中風",
+    "englishName": "Cardioembolic stroke in AF",
+    "keyClues": [
+      "心律不整",
+      "神經缺損",
+      "高血壓糖尿病"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "頭部 CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "無腦出血，早期缺血變化不明顯。",
+      "interpretation": "排除出血以評估再灌注治療。"
+    },
+    {
+      "id": "inv2",
+      "name": "CT 血管攝影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "左中大腦動脈近端阻塞。",
+      "interpretation": "定位大血管阻塞，評估取栓。"
+    },
+    {
+      "id": "inv3",
+      "name": "心電圖",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "心房顫動，心室率偏快。",
+      "interpretation": "支持心源性栓塞來源。"
+    },
+    {
+      "id": "inv4",
+      "name": "血糖與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血糖正常，電解質無明顯異常。",
+      "interpretation": "排除低血糖模仿中風。"
+    },
+    {
+      "id": "inv5",
+      "name": "血液常規與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血小板與凝血功能正常。",
+      "interpretation": "溶栓／取栓前評估。"
+    },
+    {
+      "id": "inv6",
+      "name": "頭部 MRI（後續）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "左側島葉與基底核急性梗塞。",
+      "interpretation": "確認梗塞範圍。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即啟動中風團隊，確認最後正常時間並評估溶栓與取栓時窗。",
+      "維持氣道、血氧與血壓監測，禁食評估吞嚥。",
+      "後續由神經科與心臟科規劃抗凝時機與復健。"
+    ],
+    "avoid": [
+      "等待症狀自行改善才做影像",
+      "未排除出血就給抗凝或溶栓",
+      "讓病人進食未評估吞嚥"
+    ],
+    "consultation": [
+      "神經科／中風團隊",
+      "心臟科",
+      "復健科"
+    ],
+    "disposition": "轉中風單位或加護監測，再灌注治療後安排復健與二級預防。",
+    "followUp": [
+      "神經功能變化",
+      "吞嚥與吸入風險",
+      "抗凝開始時機"
+    ],
+    "redFlags": [
+      "意識惡化、頭痛嘔吐",
+      "肢體無力擴大",
+      "出血徵象"
+    ]
+  },
+  "explanation": "心房顫動未抗凝者突發失語與右側無力，CTA 顯示左中大腦動脈阻塞，符合心源性栓塞性中風。腦出血已由 CT 排除，低血糖與癲癇後麻痺較不符合。處置關鍵是把握溶栓／取栓時窗，後續再決定抗凝時機。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "服用抗凝血劑之居家照護",
+      "publisher": "臺北榮民總醫院",
+      "url": "https://ihealth.vghtpe.gov.tw/media/766",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

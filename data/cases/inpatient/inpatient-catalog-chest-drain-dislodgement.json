@@ -1,0 +1,264 @@
+{
+  "id": "inpatient-catalog-chest-drain-dislodgement",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "翻身後胸管滑出傷口漏氣",
+  "chiefComplaint": "護理師：「翻身後胸管滑出來了，傷口有嘶嘶聲。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "管路/導管",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "胸腔手術後",
+      "胸管留置"
+    ],
+    "medications": [
+      "胸腔引流管"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "胸管留置病患翻身後管路滑出，傷口漏氣、呼吸變喘，固定敷料鬆脫，團隊立即覆蓋傷口評估。",
+    "vitals": {
+      "temp": [
+        36.7,
+        37.4
+      ],
+      "hr": [
+        102,
+        120
+      ],
+      "sbp": [
+        112,
+        134
+      ],
+      "dbp": [
+        64,
+        82
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "事件經過",
+        "cost": 5,
+        "result": "翻身牽扯後管路滑出。"
+      },
+      {
+        "id": "h2",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "呼吸喘、胸部不適。"
+      },
+      {
+        "id": "h3",
+        "label": "固定狀況",
+        "cost": 5,
+        "result": "固定縫線/敷料鬆脫。"
+      },
+      {
+        "id": "h4",
+        "label": "引流變化",
+        "cost": 5,
+        "result": "原引流停止，傷口漏氣。"
+      },
+      {
+        "id": "h5",
+        "label": "發燒",
+        "cost": 5,
+        "result": "無發燒或傷口膿液。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "傷口檢查",
+        "cost": 10,
+        "result": "傷口嘶嘶漏氣，管路已在體外。"
+      },
+      {
+        "id": "e2",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "患側呼吸音減弱。"
+      },
+      {
+        "id": "e3",
+        "label": "皮下氣腫",
+        "cost": 10,
+        "result": "傷口周圍皮下氣腫。"
+      },
+      {
+        "id": "e4",
+        "label": "循環狀態",
+        "cost": 10,
+        "result": "血壓穩定，心跳快。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-chest-drain-dislodgement-diff-1",
+      "name": "氣胸復發",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-chest-drain-dislodgement-diff-2",
+      "name": "肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-chest-drain-dislodgement-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-chest-drain-dislodgement-diff-4",
+      "name": "傷口感染",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "chest-drain-dislodgement",
+    "name": "胸管意外脫落",
+    "englishName": "Accidental chest drain dislodgement",
+    "keyClues": [
+      "固定鬆脫",
+      "傷口嘶嘶聲",
+      "皮下氣腫",
+      "管路滑出後漏氣",
+      "呼吸喘合併皮下氣腫"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血氧與生命徵象監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血氧下降但血壓穩定。",
+      "interpretation": "評估氣胸嚴重度。"
+    },
+    {
+      "id": "inv-2",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "氣胸復發/擴大。",
+      "interpretation": "決定重新置管。"
+    },
+    {
+      "id": "inv-3",
+      "name": "傷口評估",
+      "category": "examination",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "傷口無化膿，漏氣明顯。",
+      "interpretation": "覆蓋密閉敷料的依據。"
+    },
+    {
+      "id": "inv-4",
+      "name": "床邊超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "患側肺滑動減弱。",
+      "interpretation": "快速評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "輕度低血氧。",
+      "interpretation": "氧療指導。"
+    },
+    {
+      "id": "inv-6",
+      "name": "管路固定流程核對",
+      "category": "history",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "固定鬆脫未及時發現。",
+      "interpretation": "病安改善。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即以密閉敷料覆蓋傷口並給氧監測",
+      "勿將已滑出原管推回體內",
+      "請胸腔外科評估重新置管與影像追蹤"
+    ],
+    "disposition": "住院高依賴監測至氣胸穩定",
+    "avoid": [
+      "勿把原管推回",
+      "勿讓傷口開放漏氣而不覆蓋"
+    ],
+    "consultation": [
+      "胸腔外科"
+    ],
+    "followUp": [
+      "血氧與影像追蹤",
+      "管路固定稽核"
+    ],
+    "redFlags": [
+      "呼吸困難惡化、低血壓",
+      "皮下氣腫擴大"
+    ]
+  },
+  "explanation": "翻身後胸管滑出、傷口漏氣與呼吸喘，影像氣胸擴大，符合胸管意外脫落。氣胸復發是結果而非源頭；肺炎、肺栓塞與傷口感染證據不足。密閉覆蓋、氧療與重新置管評估為原則。",
+  "sources": [
+    {
+      "title": "胸腔超音波指引胸腔引流管放置術後衛教說明",
+      "publisher": "中國醫藥大學附設醫院",
+      "url": "https://www.cmuh.cmu.edu.tw/HealthEdus/Detail?no=7063",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

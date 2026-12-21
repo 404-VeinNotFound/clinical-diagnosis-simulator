@@ -1,0 +1,292 @@
+{
+  "id": "inpatient-catalog-metabolic-acidosis-lactic",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "休克中呼吸深快血氣酸",
+  "chiefComplaint": "病人血壓低、呼吸深快，血氣 pH 7.18，乳酸很高。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "代謝性酸中毒",
+    "乳酸",
+    "休克",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      88
+    ],
+    "sex": "any",
+    "background": [
+      "肺炎合併敗血症"
+    ],
+    "medications": [
+      "抗生素",
+      "升壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "感染性休克住院病人低血壓、少尿、呼吸深快，血氣 pH 7.18、陰離子間隙高、乳酸 6 mmol/L。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.4
+      ],
+      "hr": [
+        116,
+        136
+      ],
+      "sbp": [
+        78,
+        98
+      ],
+      "dbp": [
+        42,
+        60
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        28,
+        38
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "病程變化",
+        "cost": 5,
+        "result": "肺炎治療中血壓下降，尿量減少。"
+      },
+      {
+        "id": "h2",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "呼吸深快，說話喘，無喘鳴。"
+      },
+      {
+        "id": "h3",
+        "label": "灌流症狀",
+        "cost": 5,
+        "result": "四肢冰冷、意識混亂。"
+      },
+      {
+        "id": "h4",
+        "label": "其他誘因",
+        "cost": 5,
+        "result": "無腹瀉，血糖不高，未服用不明藥物。"
+      },
+      {
+        "id": "h5",
+        "label": "感染背景",
+        "cost": 5,
+        "result": "高燒咳嗽，痰量增加。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "呼吸檢查",
+        "cost": 10,
+        "result": "深快呼吸，肺部囉音，血氧偏低。"
+      },
+      {
+        "id": "e2",
+        "label": "灌流評估",
+        "cost": 10,
+        "result": "皮膚斑駁冰冷，微血管回填延遲。"
+      },
+      {
+        "id": "e3",
+        "label": "意識狀態",
+        "cost": 10,
+        "result": "混亂嗜睡，對聲音有反應。"
+      },
+      {
+        "id": "e4",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無明顯壓痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-metabolic-acidosis-lactic-diff-1",
+      "name": "酮酸中毒",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-metabolic-acidosis-lactic-diff-2",
+      "name": "腎衰竭酸中毒",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-metabolic-acidosis-lactic-diff-3",
+      "name": "中毒",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-metabolic-acidosis-lactic-diff-4",
+      "name": "腹瀉碳酸氫流失",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "metabolic-acidosis-lactic",
+    "name": "乳酸性代謝酸中毒",
+    "englishName": "Lactic metabolic acidosis",
+    "keyClues": [
+      "乳酸6",
+      "低血壓少尿",
+      "灌流差"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "pH 7.18，碳酸氫根低，代償性低碳酸血症。",
+      "interpretation": "嚴重代謝性酸中毒。"
+    },
+    {
+      "id": "inv2",
+      "name": "乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "乳酸 6 mmol/L。",
+      "interpretation": "組織灌流不足的指標。"
+    },
+    {
+      "id": "inv3",
+      "name": "電解質與陰離子間隙",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "陰離子間隙明顯上升。",
+      "interpretation": "高間隙酸中毒型態。"
+    },
+    {
+      "id": "inv4",
+      "name": "血糖與酮體",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血糖正常，酮體陰性。",
+      "interpretation": "較不支持酮酸中毒。"
+    },
+    {
+      "id": "inv5",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐上升，少尿。",
+      "interpretation": "急性腎損傷參與但非唯一原因。"
+    },
+    {
+      "id": "inv6",
+      "name": "血液培養與感染評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "培養送驗，發炎指標高。",
+      "interpretation": "找休克病因並指導抗生素。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "優先恢復灌流：輸液、升壓藥與感染源控制，給氧通氣支持。",
+      "頻繁追蹤血氣、乳酸、尿量與意識變化。",
+      "碳酸氫鹽僅依嚴重度與專科評估使用，不取代病因治療。"
+    ],
+    "avoid": [
+      "只給碳酸氫鹽不處理休克病因",
+      "抑制代償性深快呼吸而不給通氣支持"
+    ],
+    "consultation": [
+      "重症醫學科",
+      "感染科"
+    ],
+    "disposition": "轉加護病房休克處置與通氣監測，病因控制後追蹤酸鹼恢復。",
+    "followUp": [
+      "乳酸清除與血壓",
+      "尿量與腎功能",
+      "呼吸與血氣"
+    ],
+    "redFlags": [
+      "血壓持續下降",
+      "意識惡化、呼吸疲乏",
+      "尿量無改善"
+    ]
+  },
+  "explanation": "休克、低灌流、pH 7.18、高陰離子間隙與乳酸 6，符合乳酸性代謝酸中毒。酮酸中毒、腹瀉碳酸氫流失與單純腎衰竭較不符合檢驗型態。處置核心是恢復灌流、控制感染與通氣支持，碳酸氫鹽僅選擇性評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Disorders of Acid-Base Balance",
+      "publisher": "Lumen Learning",
+      "url": "https://courses.lumenlearning.com/suny-ap2/chapter/disorders-of-acid-base-balance/",
+      "sourceRegion": "global",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-20",
+      "country": "Global",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

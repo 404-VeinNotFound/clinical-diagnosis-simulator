@@ -1,0 +1,294 @@
+{
+  "id": "inpatient-catalog-cancer-associated-vte",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "胰臟癌住院腿腫又喘",
+  "chiefComplaint": "胰臟癌住院病人左腿腫起來，這兩天走路也比較喘。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "癌症",
+    "血栓",
+    "肺栓塞",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "胰臟癌",
+      "化療中"
+    ],
+    "medications": [
+      "化療藥物",
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "接受化療的胰臟癌住院病人，左下肢腫痛並活動時喘，血小板偏低，留置中心導管。",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.6
+      ],
+      "hr": [
+        98,
+        116
+      ],
+      "sbp": [
+        106,
+        128
+      ],
+      "dbp": [
+        62,
+        80
+      ],
+      "spo2": [
+        92,
+        96
+      ],
+      "rr": [
+        20,
+        27
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "腿腫經過",
+        "cost": 5,
+        "result": "左大腿與小腿腫痛三天，逐漸加重。"
+      },
+      {
+        "id": "h2",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "走幾步就喘，無發燒或咳痰。"
+      },
+      {
+        "id": "h3",
+        "label": "癌症治療",
+        "cost": 5,
+        "result": "胰臟癌化療中，食慾差、體重下降。"
+      },
+      {
+        "id": "h4",
+        "label": "出血傾向",
+        "cost": 5,
+        "result": "牙齦偶滲血，無黑便或血尿。"
+      },
+      {
+        "id": "h5",
+        "label": "導管狀況",
+        "cost": 5,
+        "result": "右側中心導管輸液順暢，無紅腫。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "下肢檢查",
+        "cost": 10,
+        "result": "左下肢瀰漫腫脹壓痛，周徑明顯較右側大。"
+      },
+      {
+        "id": "e2",
+        "label": "肺部檢查",
+        "cost": 10,
+        "result": "呼吸稍快，肺音清晰。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "上腹輕壓痛，輕度腹水。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚黏膜",
+        "cost": 10,
+        "result": "臉色稍蒼白，無明顯瘀斑。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-cancer-associated-vte-diff-1",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-cancer-associated-vte-diff-2",
+      "name": "淋巴阻塞",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-cancer-associated-vte-diff-3",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-cancer-associated-vte-diff-4",
+      "name": "心衰竭",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "cancer-associated-vte",
+    "name": "癌症相關靜脈血栓",
+    "englishName": "Cancer-associated VTE",
+    "keyClues": [
+      "惡性腫瘤高凝",
+      "化療",
+      "中心導管"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "下肢靜脈超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "左股靜脈血栓形成。",
+      "interpretation": "證實近端深靜脈血栓。"
+    },
+    {
+      "id": "inv2",
+      "name": "CT 肺動脈攝影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "右下肺動脈分支充盈缺損。",
+      "interpretation": "合併肺栓塞，解釋喘。"
+    },
+    {
+      "id": "inv3",
+      "name": "血液常規",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血小板偏低，輕度貧血。",
+      "interpretation": "抗凝需權衡血小板與出血風險。"
+    },
+    {
+      "id": "inv4",
+      "name": "腎肝功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "膽紅素輕升，腎功能尚可。",
+      "interpretation": "影響抗凝藥物選擇。"
+    },
+    {
+      "id": "inv5",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "PT 輕度延長。",
+      "interpretation": "建立基線並評估肝功能影響。"
+    },
+    {
+      "id": "inv6",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "右心輕度負荷，無明顯擴大。",
+      "interpretation": "肺栓塞風險分層。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估血小板、出血與藥物交互作用後選擇抗凝方式。",
+      "給氧監測，觀察呼吸與腿腫變化。",
+      "與腫瘤科討論化療、導管與長期抗凝計畫。"
+    ],
+    "avoid": [
+      "忽略血小板偏低直接用高出血風險方案",
+      "未評估肺栓塞就只處理腿腫"
+    ],
+    "consultation": [
+      "腫瘤科",
+      "血液科",
+      "藥師"
+    ],
+    "disposition": "住院開始抗凝並監測出血，穩定後依癌症治療計畫長期追蹤。",
+    "followUp": [
+      "血小板與出血徵象",
+      "呼吸與腿腫",
+      "化療與抗凝交互作用"
+    ],
+    "redFlags": [
+      "喘加劇、胸痛",
+      "黑便、血尿或大量瘀斑",
+      "腿部劇痛蒼白"
+    ]
+  },
+  "explanation": "胰臟癌高凝狀態、化療與制動下出現近端下肢血栓合併肺栓塞，屬癌症相關靜脈血栓。蜂窩性組織炎、淋巴阻塞、肺炎與心衰竭較無法同時解釋影像結果。抗凝選擇需兼顧血小板、出血風險、肝腎功能與藥物交互作用。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "簡介深層靜脈栓塞 DVT 藥物治療",
+      "publisher": "中國醫藥大學附設醫院",
+      "url": "https://cmuh.cmu.edu.tw/FileUploads/FileUpload/27_1.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

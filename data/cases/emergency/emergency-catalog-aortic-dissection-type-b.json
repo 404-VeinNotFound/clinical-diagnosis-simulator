@@ -1,0 +1,295 @@
+{
+  "id": "emergency-catalog-aortic-dissection-type-b",
+  "version": 1,
+  "setting": "emergency",
+  "title": "撕裂性背痛合併腹痛",
+  "chiefComplaint": "「背痛像被撕開，現在肚子也開始痛，腳有點麻。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "背痛",
+    "腹痛",
+    "高血壓",
+    "大血管急症"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "抽菸史"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年長病患因突發背痛就醫，疼痛放射至腹部，血壓明顯偏高，右下肢脈搏較弱，尿量似乎減少。",
+    "vitals": {
+      "temp": [
+        36.2,
+        36.8
+      ],
+      "hr": [
+        84,
+        104
+      ],
+      "sbp": [
+        172,
+        210
+      ],
+      "dbp": [
+        94,
+        120
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "約兩小時前背部突然劇痛，瞬間達最強，之後疼痛往下移動至腹部。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀特徵",
+        "cost": 5,
+        "result": "撕裂感位於肩胛間與腰背，休息與止痛藥效果有限。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "伴隨噁心、右腳麻木與尿量減少；無血尿、發燒。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓多年、抽菸；無已知藥物過敏。"
+      },
+      {
+        "id": "history-5",
+        "label": "危險因子與接觸史",
+        "cost": 5,
+        "result": "無外傷、近期手術或搬重物拉傷的明確經過。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "血壓與脈搏",
+        "cost": 10,
+        "result": "血壓明顯升高，右下肢足背脈搏較左側弱，腳掌略涼。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，輕微瀰漫不適，無明顯壓痛、反彈痛或腫塊。"
+      },
+      {
+        "id": "exam-3",
+        "label": "神經學檢查",
+        "cost": 10,
+        "result": "意識清楚，右下肢肌力略減、感覺麻木，其餘肢體正常。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心跳略快，無明顯雜音，雙肺呼吸音清晰。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-aortic-dissection-type-b-diff-1",
+      "name": "腎絞痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-aortic-dissection-type-b-diff-2",
+      "name": "胰臟炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-aortic-dissection-type-b-diff-3",
+      "name": "STEMI",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-aortic-dissection-type-b-diff-4",
+      "name": "脊椎疾病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "aortic-dissection-type-b",
+    "name": "B型主動脈剝離",
+    "englishName": "Type B aortic dissection",
+    "keyClues": [
+      "撕裂背痛",
+      "腎功能惡化",
+      "血壓高",
+      "撕裂痛由背往腹移動",
+      "下肢脈搏減弱"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "胸腹電腦斷層血管攝影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "降主動脈自左鎖骨下動脈以遠可見內膜瓣，延伸至腹部主動脈與右髂動脈，升主動脈未受累。",
+      "interpretation": "確認剝離範圍與分支灌流，決定藥物或血管介入方向。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "肌酸酐上升，鉀離子正常。",
+      "interpretation": "提示腎臟灌流受影響，需監測尿量與腎功能趨勢。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "乳酸與血液氣體",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "乳酸上升，輕度代謝性酸中毒。",
+      "interpretation": "組織灌流不足的警訊，可能與下肢或內臟缺血有關。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "12導程心電圖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "左心室肥厚圖形，無急性 ST 變化。",
+      "interpretation": "不支持急性冠心症為主因。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "血液常規與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血紅素正常，凝血功能正常。",
+      "interpretation": "無明顯出血，作為介入或手術基準。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "胰臟與膽道未見明顯異常，腹主動脈管徑擴大。",
+      "interpretation": "不支持胰臟炎或膽道疾病，但不能取代血管攝影。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即監測並入住加護病房，依專科指示控制心率與血壓、降低主動脈壁剪力。",
+      "止痛、禁食、監測尿量與下肢灌流，連續追蹤乳酸與腎功能。",
+      "會診血管外科或心臟外科評估血管內介入時機，尤其出現器官缺血時。"
+    ],
+    "avoid": [
+      "避免抗凝或溶栓治療",
+      "不要把背痛單純歸因於肌肉拉傷或腎絞痛而延誤血管影像"
+    ],
+    "consultation": [
+      "血管外科",
+      "心臟外科",
+      "加護病房"
+    ],
+    "disposition": "加護病房監測，視灌流狀況介入",
+    "followUp": [
+      "連續影像追蹤剝離範圍",
+      "長期嚴格血壓控制與戒菸"
+    ],
+    "redFlags": [
+      "腹痛加劇、血便或乳酸持續上升",
+      "下肢冰冷疼痛或無力加重",
+      "尿量減少、意識改變或血壓失控"
+    ]
+  },
+  "explanation": "撕裂性背痛往下延伸、血壓極高、下肢脈搏減弱與腎功能惡化，指向降主動脈剝離合併分支灌流受影響。腎絞痛與胰臟炎通常有相應壓痛或檢查異常，脊椎疾病不會解釋脈搏差與乳酸上升。治療以降低剪力、加護監測為主，出現內臟或下肢缺血時需評估血管介入。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "胸痛的另一名殺手—主動脈剝離",
+      "publisher": "臺北市立聯合醫院陽明院區",
+      "url": "https://tpech.gov.taipei/mp109181/News_Content.aspx?n=80359412498D4193&sms=D6D8C221F7AECFEE&s=2F03B660E5986914",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

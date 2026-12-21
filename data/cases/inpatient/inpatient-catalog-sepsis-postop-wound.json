@@ -1,0 +1,271 @@
+{
+  "id": "inpatient-catalog-sepsis-postop-wound",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後第5天傷口滲液發燒腸蠕動未恢復",
+  "chiefComplaint": "手術後第五天傷口一直滲液、發燒，肚子還沒排氣。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "術後",
+    "傷口感染",
+    "敗血症"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "腹部手術後"
+    ],
+    "medications": [
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病人術後第5天傷口滲液增加、發燒、心跳快，腸蠕動未恢復，團隊需評估手術部位感染與深部併發症。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.6
+      ],
+      "hr": [
+        114,
+        138
+      ],
+      "sbp": [
+        98,
+        124
+      ],
+      "dbp": [
+        56,
+        74
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-sepsis-postop-wound-h-1",
+        "label": "傷口變化",
+        "cost": 5,
+        "result": "滲液由清澈變混濁，量增加。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-postop-wound-h-2",
+        "label": "發燒",
+        "cost": 5,
+        "result": "術後第5天新發高燒寒顫。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-postop-wound-h-3",
+        "label": "腸道功能",
+        "cost": 5,
+        "result": "仍腹脹未排氣。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-postop-wound-h-4",
+        "label": "疼痛",
+        "cost": 5,
+        "result": "傷口疼痛加劇。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-postop-wound-h-5",
+        "label": "呼吸尿量",
+        "cost": 5,
+        "result": "呼吸略快，尿量減少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-sepsis-postop-wound-e-1",
+        "label": "傷口檢查",
+        "cost": 10,
+        "result": "紅腫、滲液混濁，邊緣輕微分離。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-postop-wound-e-2",
+        "label": "腹部",
+        "cost": 10,
+        "result": "腹脹、壓痛，腸音減弱。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-postop-wound-e-3",
+        "label": "灌流",
+        "cost": 10,
+        "result": "皮膚溫熱，脈搏快。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-postop-wound-e-4",
+        "label": "肺部",
+        "cost": 10,
+        "result": "呼吸音略減弱，無明顯囉音。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-sepsis-postop-wound-diff-1",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-sepsis-postop-wound-diff-2",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-sepsis-postop-wound-diff-3",
+      "name": "尿道感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-sepsis-postop-wound-diff-4",
+      "name": "血腫感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "sepsis-postop-wound",
+    "name": "手術部位感染敗血症",
+    "englishName": "Surgical site infection with sepsis",
+    "keyClues": [
+      "術後第5天新發燒",
+      "傷口滲液混濁與紅腫",
+      "白血球上升、心跳快",
+      "腸蠕動未恢復"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-sepsis-postop-wound-inv-1",
+      "name": "傷口與血培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "培養送驗。",
+      "interpretation": "確認病原與菌血症。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-postop-wound-inv-2",
+      "name": "腹部CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "傷口深部積液，腹腔少量積液。",
+      "interpretation": "評估深部感染與膿瘍。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-postop-wound-inv-3",
+      "name": "乳酸與全血球",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球與乳酸上升。",
+      "interpretation": "嚴重度評估。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-postop-wound-inv-4",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升。",
+      "interpretation": "器官功能。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-postop-wound-inv-5",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無明顯肺炎浸潤。",
+      "interpretation": "排除肺部感染源。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-postop-wound-inv-6",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無膿尿。",
+      "interpretation": "排除泌尿道感染。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "外科評估打開傷口引流，培養後儘早抗生素",
+      "輸液復甦與灌流監測",
+      "禁食與腸道功能評估"
+    ],
+    "disposition": "病房高依賴或加護病房，外科共同照護",
+    "avoid": [
+      "僅換藥觀察全身感染",
+      "延遲影像與引流評估"
+    ],
+    "consultation": [
+      "外科原手術團隊",
+      "感染科"
+    ],
+    "followUp": [
+      "傷口引流量、乳酸與尿量",
+      "培養結果"
+    ],
+    "redFlags": [
+      "傷口裂開、腸內容物滲出",
+      "休克",
+      "腹膜徵象"
+    ]
+  },
+  "explanation": "術後第5天新發燒、傷口滲液混濁紅腫、白血球與乳酸上升，指向手術部位感染併敗血症。需與肺栓塞、肺炎、尿道感染與血腫感染區分。處置強調引流評估、抗生素、輸液與外科共同照護。",
+  "sources": [
+    {
+      "title": "台灣醫院感染管制與抗藥性監測管理系統監視報告",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/files/82319432-e318-43e0-873b-ba588b8f7b6c.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

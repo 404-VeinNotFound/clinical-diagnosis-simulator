@@ -1,0 +1,266 @@
+{
+  "id": "inpatient-catalog-central-line-arterial-puncture",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "頸部導管後搏動性血腫與聲音沙啞",
+  "chiefComplaint": "護理師：「導管放完沒多久，脖子腫得很快，聲音也啞了。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "管路/導管",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "重症住院",
+      "抗凝藥使用"
+    ],
+    "medications": [
+      "抗凝藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病患剛完成頸部中心導管置放，隨即頸部快速腫脹形成搏動性血腫，聲音沙啞、吞嚥不適，團隊緊急評估氣道。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.3
+      ],
+      "hr": [
+        102,
+        120
+      ],
+      "sbp": [
+        128,
+        152
+      ],
+      "dbp": [
+        72,
+        90
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發作時間",
+        "cost": 5,
+        "result": "置管後數分鐘至一小時快速腫脹。"
+      },
+      {
+        "id": "h2",
+        "label": "置管經過",
+        "cost": 5,
+        "result": "穿刺困難、多次嘗試，血液顏色鮮紅搏動。"
+      },
+      {
+        "id": "h3",
+        "label": "抗凝狀態",
+        "cost": 5,
+        "result": "正在使用抗凝藥，凝血功能待查。"
+      },
+      {
+        "id": "h4",
+        "label": "氣道症狀",
+        "cost": 5,
+        "result": "聲音沙啞、吞嚥不適、呼吸略費力。"
+      },
+      {
+        "id": "h5",
+        "label": "神經症狀",
+        "cost": 5,
+        "result": "無單側無力或意識改變。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "頸部檢查",
+        "cost": 10,
+        "result": "搏動性血腫擴大，局部壓痛。"
+      },
+      {
+        "id": "e2",
+        "label": "氣道評估",
+        "cost": 10,
+        "result": "聲音沙啞，無明顯喘鳴但需密切監測。"
+      },
+      {
+        "id": "e3",
+        "label": "導管回血",
+        "cost": 10,
+        "result": "回血鮮紅、壓力高，疑動脈血。"
+      },
+      {
+        "id": "e4",
+        "label": "神經學檢查",
+        "cost": 10,
+        "result": "意識清楚，四肢肌力正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-central-line-arterial-puncture-diff-1",
+      "name": "靜脈血腫",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-central-line-arterial-puncture-diff-2",
+      "name": "過敏水腫",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-central-line-arterial-puncture-diff-3",
+      "name": "感染",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-central-line-arterial-puncture-diff-4",
+      "name": "淋巴漏",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "central-line-arterial-puncture",
+    "name": "中心導管誤穿動脈血腫",
+    "englishName": "Arterial puncture during central line placement",
+    "keyClues": [
+      "血腫擴大",
+      "抗凝使用",
+      "氣道壓迫",
+      "置管後搏動性血腫擴大",
+      "聲音沙啞提示氣道壓迫"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "氣道與連續監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血氧尚可但血腫仍擴大。",
+      "interpretation": "氣道壓迫可快速惡化。"
+    },
+    {
+      "id": "inv-2",
+      "name": "頸部超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血腫與動脈穿刺處血流異常。",
+      "interpretation": "定位出血來源。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CT 血管攝影（穩定時）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "頸動脈分支損傷與血腫範圍。",
+      "interpretation": "規劃介入或手術修補。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血紅素與凝血功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素下降，凝血時間延長。",
+      "interpretation": "評估失血與抗凝影響。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血型與備血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "已備血待命。",
+      "interpretation": "因應出血擴大。"
+    },
+    {
+      "id": "inv-6",
+      "name": "導管血氣/壓力波形",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "呈動脈血氣與搏動波形。",
+      "interpretation": "確認誤入動脈，勿貿然拔除大口徑導管。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即壓迫、呼叫麻醉/血管外科/介入團隊並監測氣道",
+      "若導管疑在動脈內勿自行拔除，依專科指示處置",
+      "評估停抗凝/逆轉、備血與影像導引修補"
+    ],
+    "disposition": "加護或高依賴單位氣道與出血監測",
+    "avoid": [
+      "勿將疑似動脈內導管直接拔除後無壓迫計畫",
+      "勿忽略聲音沙啞的氣道警訊"
+    ],
+    "consultation": [
+      "血管外科",
+      "介入放射科",
+      "麻醉科"
+    ],
+    "followUp": [
+      "血腫大小、血紅素與氣道追蹤",
+      "神經學症狀監測"
+    ],
+    "redFlags": [
+      "呼吸困難、喘鳴、血腫快速擴大",
+      "意識改變或局灶神經缺損"
+    ]
+  },
+  "explanation": "置管後快速搏動性血腫、鮮紅搏動回血與聲音沙啞，符合誤穿動脈合併血腫壓迫。靜脈血腫較不搏動；過敏水腫無血腫；感染與淋巴漏時程不符。氣道監測、壓迫與血管專科處置最關鍵。",
+  "sources": [
+    {
+      "title": "醫療照護相關感染監測定義",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/cc55716e-e815-4677-8a32-40c902c6d793.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

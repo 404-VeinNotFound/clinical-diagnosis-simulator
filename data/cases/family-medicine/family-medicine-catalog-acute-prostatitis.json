@@ -1,0 +1,284 @@
+{
+  "id": "family-medicine-catalog-acute-prostatitis",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "發燒會陰痛合併排尿困難與尿流變弱",
+  "chiefComplaint": "「發燒兩天，會陰部悶痛，尿尿很困難、流很細，腰骶也痠痛。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "泌尿",
+    "發燒",
+    "會陰痛",
+    "男性泌尿"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      75
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位中年男性因發燒、會陰疼痛與排尿困難就診，頻尿尿急但每次量少，精神倦怠，擔心尿不出來。",
+    "vitals": {
+      "temp": [
+        38.0,
+        39.2
+      ],
+      "hr": [
+        96,
+        118
+      ],
+      "sbp": [
+        108,
+        130
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發燒與疼痛",
+        "cost": 5,
+        "result": "體溫 38.5 度以上，會陰與腰骶鈍痛，坐下時更不舒服。"
+      },
+      {
+        "id": "history-2",
+        "label": "排尿症狀",
+        "cost": 5,
+        "result": "頻尿、尿急、灼熱、尿流弱與排尿遲疑，尿液混濁。"
+      },
+      {
+        "id": "history-3",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "寒顫、肌肉痠痛、食慾差，無嘔吐。"
+      },
+      {
+        "id": "history-4",
+        "label": "誘發與過去史",
+        "cost": 5,
+        "result": "近期久坐與憋尿，無尿道分泌物或新性伴侶；過去無攝護腺手術。"
+      },
+      {
+        "id": "history-5",
+        "label": "藥物與過敏",
+        "cost": 5,
+        "result": "自行吃退燒藥效果短暫，無已知藥物過敏。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般與腹部",
+        "cost": 10,
+        "result": "發燒心跳快，下腹膀胱區輕度膨脹壓痛。"
+      },
+      {
+        "id": "exam-2",
+        "label": "肛門指診攝護腺",
+        "cost": 10,
+        "result": "攝護腺腫脹、溫熱且明顯壓痛，質地較軟；檢查輕柔，未用力按摩。"
+      },
+      {
+        "id": "exam-3",
+        "label": "外生殖器",
+        "cost": 10,
+        "result": "尿道口無分泌物，睪丸無腫痛。"
+      },
+      {
+        "id": "exam-4",
+        "label": "肋脊角檢查",
+        "cost": 10,
+        "result": "雙側輕微不適但無明顯單側敲痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-acute-prostatitis-diff-1",
+      "name": "膀胱炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "下泌尿症狀與發燒重疊"
+      ],
+      "opposingFeatures": [
+        "會陰痛與攝護腺腫脹壓痛突出"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-acute-prostatitis-diff-2",
+      "name": "攝護腺肥大",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "尿流弱重疊"
+      ],
+      "opposingFeatures": [
+        "急性發燒疼痛，病程短"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-acute-prostatitis-diff-3",
+      "name": "尿道炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "排尿灼熱重疊"
+      ],
+      "opposingFeatures": [
+        "無分泌物，會陰痛與發燒明顯"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-acute-prostatitis-diff-4",
+      "name": "腎盂腎炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒泌尿症狀重疊"
+      ],
+      "opposingFeatures": [
+        "肋脊角壓痛不明顯，攝護腺壓痛為主"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "acute-prostatitis",
+    "name": "急性細菌性攝護腺炎",
+    "englishName": "Acute bacterial prostatitis",
+    "keyClues": [
+      "發燒",
+      "攝護腺壓痛腫脹",
+      "下泌尿症狀",
+      "腰骶痛"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "膿尿、細菌尿與亞硝酸鹽陽性，少量血尿。",
+      "interpretation": "支持泌尿生殖道細菌感染。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "尿液培養與藥敏",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 2880,
+      "result": "培養長出大腸桿菌，藥敏供調整療程。",
+      "interpretation": "確認病原與抗藥性。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "血液常規、CRP 與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "白血球與 CRP 上升，腎功能正常。",
+      "interpretation": "評估全身發炎與用藥安全。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "血液培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 2880,
+      "result": "抗生素前抽取並追蹤。",
+      "interpretation": "評估菌血症。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "排尿後餘尿量",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "餘尿量增加，顯示排空不全。",
+      "interpretation": "監測尿滯留風險。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "骨盆超音波或影像（必要時）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 30,
+      "timeMinutes": 30,
+      "result": "若持續發燒或疼痛加劇，評估攝護腺膿瘍。",
+      "interpretation": "排除需引流的併發症。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "盡快開始能穿透攝護腺組織的抗生素原則治療，療程需足夠並依培養調整",
+      "退燒止痛、補水與監測排尿，尿滯留時急診處理",
+      "衛教敗血症警訊與避免攝護腺按摩"
+    ],
+    "avoid": [
+      "避免用力攝護腺按摩",
+      "避免自行停藥或只吃退燒藥"
+    ],
+    "consultation": [
+      "泌尿科",
+      "感染科（菌血症或抗藥性）"
+    ],
+    "disposition": "轉急診或住院評估視嚴重度；穩定者密切門診追蹤",
+    "followUp": [
+      "四十八小時追蹤退燒、排尿與培養",
+      "療程完成後評估復發與慢性症狀"
+    ],
+    "redFlags": [
+      "完全尿不出來",
+      "持續高燒寒顫、血壓低或意識混亂",
+      "會陰劇痛加劇或血尿"
+    ]
+  },
+  "explanation": "男性發燒、會陰痛、排尿困難與攝護腺腫脹壓痛，尿液呈膿尿，符合急性細菌性攝護腺炎。單純膀胱炎不會有攝護腺壓痛，攝護腺肥大病程慢性無發燒。重點是足夠療程抗生素、避免按摩與監測尿滯留及敗血症。",
+  "sources": [
+    {
+      "title": "泌尿道感染保健手冊",
+      "publisher": "台灣泌尿科醫學會／臺北榮民總醫院",
+      "url": "https://wd.vghtpe.gov.tw/gu/files/%E6%B3%8C%E5%B0%BF%E9%81%93%E6%84%9F%E6%9F%93%E4%BF%9D%E5%81%A5%E6%89%8B%E5%86%8A.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

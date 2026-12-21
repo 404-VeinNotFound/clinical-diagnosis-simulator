@@ -1,0 +1,297 @@
+{
+  "id": "inpatient-catalog-delirium-anticholinergic",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "新增膀胱助眠藥後口乾幻視尿滯留",
+  "chiefComplaint": "「看到牆上有蟲，口很乾，尿不出來，心跳很快。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院",
+    "幻視",
+    "口乾",
+    "尿滯留",
+    "譫妄",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "膀胱過動",
+      "失眠"
+    ],
+    "medications": [
+      "抗膽鹼膀胱藥（新增）",
+      "助眠藥（新增）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡住院病人新增膀胱與助眠藥後出現混亂、幻視、口乾、便秘與尿滯留，瞳孔偏大、皮膚乾燥。",
+    "vitals": {
+      "temp": [
+        37.2,
+        38.0
+      ],
+      "hr": [
+        108,
+        128
+      ],
+      "sbp": [
+        132,
+        156
+      ],
+      "dbp": [
+        74,
+        92
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "用藥時序",
+        "cost": 5,
+        "result": "新增兩種藥物後一兩天開始混亂。"
+      },
+      {
+        "id": "h2",
+        "label": "幻視行為",
+        "cost": 5,
+        "result": "看到不存在的人蟲，夜間躁動。"
+      },
+      {
+        "id": "h3",
+        "label": "自主症狀",
+        "cost": 5,
+        "result": "口乾、便秘、尿不出來、怕光。"
+      },
+      {
+        "id": "h4",
+        "label": "感染症狀",
+        "cost": 5,
+        "result": "無明顯發燒咳嗽，排尿困難為主。"
+      },
+      {
+        "id": "h5",
+        "label": "飲酒",
+        "cost": 5,
+        "result": "無大量飲酒中斷史。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "瞳孔皮膚",
+        "cost": 10,
+        "result": "瞳孔偏大，皮膚乾燥潮紅。"
+      },
+      {
+        "id": "e2",
+        "label": "膀胱腹部",
+        "cost": 10,
+        "result": "下腹脹滿，腸音弱。"
+      },
+      {
+        "id": "e3",
+        "label": "意識",
+        "cost": 10,
+        "result": "注意力差、定向混亂。"
+      },
+      {
+        "id": "e4",
+        "label": "心肺",
+        "cost": 10,
+        "result": "心跳快，肺部清澈。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-delirium-anticholinergic-diff-1",
+      "name": "感染譫妄",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與感染譫妄重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無發燒與感染證據，藥物時序明確"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-delirium-anticholinergic-diff-2",
+      "name": "失智",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與失智重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "急性變化不像失智"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-delirium-anticholinergic-diff-3",
+      "name": "精神病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與精神病重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "幻視伴自主徵象與注意力差，非原發精神病典型"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-delirium-anticholinergic-diff-4",
+      "name": "酒精戒斷",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與酒精戒斷重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無飲酒中斷與顫抖冒汗組合"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "delirium-anticholinergic",
+    "name": "抗膽鹼藥物譫妄",
+    "englishName": "Anticholinergic delirium",
+    "keyClues": [
+      "瞳孔大、皮膚乾",
+      "心跳快",
+      "便秘"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "藥物清單檢視",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "多種抗膽鹼負荷藥物疊加。",
+      "interpretation": "時序與症狀組合指向藥物誘因。"
+    },
+    {
+      "id": "inv-2",
+      "name": "膀胱掃描",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "大量尿滯留。",
+      "interpretation": "需處理並監測腎功能。"
+    },
+    {
+      "id": "inv-3",
+      "name": "電解質與血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "大致正常。",
+      "interpretation": "較不支持代謝主因。"
+    },
+    {
+      "id": "inv-4",
+      "name": "感染篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "白血球正常，尿液送檢。",
+      "interpretation": "排除感染譫妄。"
+    },
+    {
+      "id": "inv-5",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "竇性心搏過速。",
+      "interpretation": "自主神經表現監測。"
+    },
+    {
+      "id": "inv-6",
+      "name": "CAM 評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "CAM 陽性。",
+      "interpretation": "確認急性腦功能障礙。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "停用可疑抗膽鹼/鎮靜藥，藥師檢視替代方案。",
+      "導尿評估、通便、補水與定向支持照護。",
+      "監測心跳、體溫、意識，避免再加鎮靜。"
+    ],
+    "avoid": [
+      "避免再給抗膽鹼或鎮靜藥",
+      "不要約束加重躁動",
+      "慎用解毒藥需專科評估"
+    ],
+    "consultation": [
+      "老年醫學",
+      "藥師",
+      "泌尿科（視滯留）"
+    ],
+    "disposition": "留院監測意識與尿滯留改善",
+    "followUp": [
+      "認知恢復與用藥清單整理",
+      "膀胱症狀替代治療計畫"
+    ],
+    "redFlags": [
+      "高燒或血壓不穩",
+      "意識惡化",
+      "尿滯留合併腎功能惡化",
+      "心律不整"
+    ]
+  },
+  "explanation": "新增抗膽鹼負荷藥後口乾、瞳孔大、皮膚乾、心跳快、便秘、尿滯留與幻視混亂，組合指向藥物誘發譫妄。需排除感染、失智、精神病與戒斷。處置是停可疑藥、處理滯留便秘與支持照護。",
+  "sources": [
+    {
+      "title": "譫妄-照護注意事項",
+      "publisher": "義大醫院",
+      "url": "https://edhg.edah.org.tw/ori_web/ED/files/%E8%A1%9B%E6%95%99%E5%96%AE%E5%BC%B5/%E8%AD%B7%E7%90%86/HA-1-0216(2)%E8%AD%AB%E5%A6%84-%E7%85%A7%E8%AD%B7%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

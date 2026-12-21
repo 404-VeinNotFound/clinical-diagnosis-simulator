@@ -1,0 +1,262 @@
+{
+  "id": "emergency-catalog-electrical-injury-arrhythmia",
+  "version": 1,
+  "setting": "emergency",
+  "title": "觸電倒地胸悶心悸",
+  "chiefComplaint": "「他在工地觸電倒下，手掌有傷口，現在胸悶心悸。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "觸電",
+    "心悸",
+    "胸悶",
+    "trauma-special"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      60
+    ],
+    "sex": "any",
+    "background": [
+      "工地作業"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人工地觸電後倒地，手掌入口傷，胸悶心悸，電流路徑疑經胸部，送急診監測。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.2
+      ],
+      "hr": [
+        104,
+        140
+      ],
+      "sbp": [
+        100,
+        135
+      ],
+      "dbp": [
+        60,
+        85
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        20,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "觸電經過",
+        "cost": 5,
+        "result": "維修電箱時右手觸電，身體彈開倒地，短暫意識喪失。"
+      },
+      {
+        "id": "h2",
+        "label": "電流路徑",
+        "cost": 5,
+        "result": "右手掌入口傷，左腳底疼痛，路徑疑經胸部。"
+      },
+      {
+        "id": "h3",
+        "label": "心臟症狀",
+        "cost": 5,
+        "result": "胸悶、心悸、頭暈，無持續胸痛。"
+      },
+      {
+        "id": "h4",
+        "label": "肌肉與尿液",
+        "cost": 5,
+        "result": "全身肌肉痠痛，尿色變深。"
+      },
+      {
+        "id": "h5",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無心臟病，未服抗心律藥，破傷風史不明。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "傷口檢查",
+        "cost": 10,
+        "result": "右手掌焦痂入口傷，左腳底出口樣傷口，周圍腫脹。"
+      },
+      {
+        "id": "e2",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心跳快而不規則，雙肺呼吸音清澈。"
+      },
+      {
+        "id": "e3",
+        "label": "神經肌肉",
+        "cost": 10,
+        "result": "四肢肌力稍弱，右手感覺減退，無骨折變形。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚與灌流",
+        "cost": 10,
+        "result": "皮膚蒼白冒汗，毛細血管回充正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-electrical-injury-arrhythmia-diff-1",
+      "name": "燒傷",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-electrical-injury-arrhythmia-diff-2",
+      "name": "心肌梗塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-electrical-injury-arrhythmia-diff-3",
+      "name": "橫紋肌溶解",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-electrical-injury-arrhythmia-diff-4",
+      "name": "骨折",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "electrical-injury-arrhythmia",
+    "name": "電擊傷合併心律不整",
+    "englishName": "Electrical injury",
+    "keyClues": [
+      "電流路徑經胸",
+      "深部肌肉損傷大於皮膚",
+      "CK上升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "ECG與連續心律監測",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "竇性心搏過速伴偶發心室早期收縮。",
+      "interpretation": "電流經胸可致延遲心律不整，需監測。"
+    },
+    {
+      "id": "inv-2",
+      "name": "CK與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 35,
+      "result": "CK明顯上升，肌酸酐輕度上升。",
+      "interpretation": "深部肌肉損傷大於皮膚所見，監測腎損傷。"
+    },
+    {
+      "id": "inv-3",
+      "name": "電解質與鈣磷",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鉀離子上升，鈣離子偏低。",
+      "interpretation": "橫紋肌溶解電解質變化影響心律。"
+    },
+    {
+      "id": "inv-4",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "尿液潛血陽性、紅血球少，尿色深。",
+      "interpretation": "支持肌紅蛋白尿。"
+    },
+    {
+      "id": "inv-5",
+      "name": "肌鈣蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "輕度上升。",
+      "interpretation": "心肌損傷評估，需結合ECG趨勢。"
+    },
+    {
+      "id": "inv-6",
+      "name": "傷肢影像與腔室評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 25,
+      "result": "無骨折，軟組織腫脹。",
+      "interpretation": "排除骨折與腔室症候群風險。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "確認電源已切斷後急救，連續心律監測並建立靜脈通路",
+      "積極輸液保護腎臟，監測尿量、CK與電解質",
+      "燒傷/外科評估深部傷口與腔室，破傷風評估"
+    ],
+    "disposition": "住院監測心律與腎功能，必要時加護病房",
+    "avoid": [
+      "勿在未斷電時接觸病患",
+      "勿以皮膚傷口大小判斷深部損傷程度"
+    ],
+    "consultation": [
+      "燒傷科/整形外科",
+      "心臟內科",
+      "腎臟科"
+    ],
+    "followUp": [
+      "傷口與神經功能追蹤",
+      "職場用電安全衛教"
+    ],
+    "redFlags": [
+      "心悸加劇、胸痛、暈厥",
+      "尿量減少或患肢腫痛加劇"
+    ]
+  },
+  "explanation": "觸電路徑經胸、手掌入口傷與心悸提示心律與深部肌肉損傷，CK上升與深色尿支持。單純燒傷無電流路徑；心肌梗塞ECG缺血變化與胸痛型態不同；橫紋肌溶解可為併發症；骨折需影像排除。心律監測、輸液與傷口評估並重。",
+  "sources": [
+    {
+      "title": "各種燒燙傷急救處理",
+      "publisher": "中國醫藥大學附設醫院",
+      "url": "https://cmuh.org.tw/HealthEdus/Detail_EN?no=5946",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

@@ -1,0 +1,261 @@
+{
+  "id": "emergency-catalog-drowning-hypoxia",
+  "version": 1,
+  "setting": "emergency",
+  "title": "救起後咳嗽呼吸困難",
+  "chiefComplaint": "家屬：「他從泳池救起來後一直咳、呼吸困難，血氧也低。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "溺水",
+    "呼吸困難",
+    "低血氧",
+    "trauma-special"
+  ],
+  "patient": {
+    "ageRange": [
+      2,
+      30
+    ],
+    "sex": "any",
+    "background": [
+      "輕度氣喘"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年輕病患泳池溺水被救起，咳嗽呼吸困難、血氧偏低，觀察中呼吸逐漸惡化。",
+    "vitals": {
+      "temp": [
+        35.5,
+        36.8
+      ],
+      "hr": [
+        108,
+        140
+      ],
+      "sbp": [
+        95,
+        125
+      ],
+      "dbp": [
+        55,
+        78
+      ],
+      "spo2": [
+        86,
+        93
+      ],
+      "rr": [
+        28,
+        40
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "溺水經過",
+        "cost": 5,
+        "result": "泳池深水區沉沒約兩分鐘被救起，現場咳嗽嘔吐，無心跳停止。"
+      },
+      {
+        "id": "h2",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "持續咳嗽、呼吸急促，說話短句，胸口悶。"
+      },
+      {
+        "id": "h3",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "輕度氣喘，近期無感冒發燒。"
+      },
+      {
+        "id": "h4",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "頭暈、發抖，皮膚冰冷，無胸痛。"
+      },
+      {
+        "id": "h5",
+        "label": "現場處置",
+        "cost": 5,
+        "result": "已給氧氣，衣物潮濕，尚未保溫。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "呼吸檢查",
+        "cost": 10,
+        "result": "呼吸費力，雙肺濕囉音，血氧偏低。"
+      },
+      {
+        "id": "e2",
+        "label": "意識檢查",
+        "cost": 10,
+        "result": "清醒但焦躁，定向感大致正常。"
+      },
+      {
+        "id": "e3",
+        "label": "皮膚與體溫",
+        "cost": 10,
+        "result": "皮膚冰冷潮濕，嘴唇稍發紺。"
+      },
+      {
+        "id": "e4",
+        "label": "心臟聽診",
+        "cost": 10,
+        "result": "心跳快，無明顯雜音或奔馬律。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-drowning-hypoxia-diff-1",
+      "name": "氣喘",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-drowning-hypoxia-diff-2",
+      "name": "肺炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-drowning-hypoxia-diff-3",
+      "name": "心因性肺水腫",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-drowning-hypoxia-diff-4",
+      "name": "氣胸",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "drowning-hypoxia",
+    "name": "溺水後低氧",
+    "englishName": "Drowning with hypoxia",
+    "keyClues": [
+      "肺水腫延遲",
+      "低體溫",
+      "誤吸"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血氧與呼吸趨勢",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "給氧後血氧仍偏低，呼吸功增加。",
+      "interpretation": "肺水腫可延遲惡化，需持續監測。"
+    },
+    {
+      "id": "inv-2",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 20,
+      "result": "雙肺浸潤與肺水腫樣變化。",
+      "interpretation": "支持吸入水造成肺損傷。"
+    },
+    {
+      "id": "inv-3",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "低氧血症，輕度酸中毒。",
+      "interpretation": "指導氧氣/CPAP或插管評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "核心體溫與血糖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "體溫偏低，血糖正常。",
+      "interpretation": "低體溫與低血糖均需矯正。"
+    },
+    {
+      "id": "inv-5",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "電解質大致正常。",
+      "interpretation": "基線與輸液評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "ECG",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心搏過速。",
+      "interpretation": "低氧與低體溫下心律監測。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "維持氣道氧合，依血氧與呼吸功評估高流量氧氣/CPAP/插管",
+      "移除濕衣物保溫，監測體溫、血氧與意識趨勢",
+      "住院觀察肺部延遲惡化，避免過早出院"
+    ],
+    "disposition": "住院觀察，必要時加護病房呼吸支持",
+    "avoid": [
+      "勿因初期清醒就立即出院",
+      "避免不必要催吐或腹部擠壓排水"
+    ],
+    "consultation": [
+      "小兒科/重症醫學科",
+      "呼吸治療"
+    ],
+    "followUp": [
+      "肺功能與呼吸症狀追蹤",
+      "水域安全衛教"
+    ],
+    "redFlags": [
+      "血氧下降、呼吸更費力",
+      "嗜睡或咳嗽加劇"
+    ]
+  },
+  "explanation": "溺水後咳嗽、低氧與雙肺囉音源於吸入水造成肺水腫與肺損傷，常延遲惡化。氣喘喘鳴與支氣管收縮為主；肺炎有感染病程；心因性肺水腫有心臟病史與奔馬律；氣胸單側呼吸音消失。氧合支持、保溫與觀察是核心。",
+  "sources": [
+    {
+      "title": "Infectious disease management in natural disasters",
+      "publisher": "PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13760404/",
+      "sourceRegion": "global",
+      "country": "International",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

@@ -1,0 +1,293 @@
+{
+  "id": "family-medicine-catalog-obesity-bariatric-referral",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "BMI 38、糖尿病控制差想評估手術",
+  "chiefComplaint": "「我BMI 38，糖尿病一直控制不好，減重手術適合我嗎？」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肥胖",
+    "減重手術",
+    "糖尿病",
+    "轉介"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      55
+    ],
+    "sex": "any",
+    "background": [
+      "重度肥胖",
+      "糖尿病",
+      "高血壓"
+    ],
+    "medications": [
+      "降血糖藥",
+      "降壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "中年病患重度肥胖合併糖尿病、高血壓與睡眠呼吸中止疑慮，多次保守減重失敗，來門診詢問手術轉介。",
+    "vitals": {
+      "temp": [
+        36.4,
+        36.9
+      ],
+      "hr": [
+        76,
+        94
+      ],
+      "sbp": [
+        138,
+        156
+      ],
+      "dbp": [
+        86,
+        98
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        15,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "體重與共病",
+        "cost": 5,
+        "result": "BMI 38，糖尿病、高血壓、打鼾嗜睡，活動喘。"
+      },
+      {
+        "id": "history-2",
+        "label": "保守治療",
+        "cost": 5,
+        "result": "多次飲食運動與藥物諮詢，體重反覆上升。"
+      },
+      {
+        "id": "history-3",
+        "label": "飲食行為",
+        "cost": 5,
+        "result": "偶有暴食，無催吐，情緒低落時吃更多。"
+      },
+      {
+        "id": "history-4",
+        "label": "內分泌症狀",
+        "cost": 5,
+        "result": "無滿月臉紫紋、怕冷明顯表現。"
+      },
+      {
+        "id": "history-5",
+        "label": "手術期待",
+        "cost": 5,
+        "result": "希望改善糖尿病與活動力，了解需長期追蹤。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "BMI與腰圍",
+        "cost": 10,
+        "result": "BMI 38，腰圍明顯偏大。"
+      },
+      {
+        "id": "exam-2",
+        "label": "血壓與血氧",
+        "cost": 10,
+        "result": "血壓偏高，血氧下限。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "活動後喘，肺部無明顯囉音。"
+      },
+      {
+        "id": "exam-4",
+        "label": "腹部與皮膚",
+        "cost": 10,
+        "result": "腹部脂肪厚，皮膚皺褶處輕微發炎。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-obesity-bariatric-referral-diff-1",
+      "name": "飲食障礙",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-obesity-bariatric-referral-diff-2",
+      "name": "甲低",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-obesity-bariatric-referral-diff-3",
+      "name": "庫欣",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-obesity-bariatric-referral-diff-4",
+      "name": "藥物致胖",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "obesity-bariatric-referral",
+    "name": "減重手術轉介評估",
+    "englishName": "Bariatric surgery referral assessment",
+    "keyClues": [
+      "BMI 38合併多重共病",
+      "保守治療多次失敗",
+      "糖尿病控制差",
+      "需營養心理與內分泌評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "BMI與共病評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 15,
+      "result": "重度肥胖合併糖尿病高血壓，符合轉介評估脈絡。",
+      "interpretation": "手術適應症由多專科判定。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "HbA1c、血脂與肝腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 120,
+      "result": "HbA1c偏高，血脂異常，肝功能輕升。",
+      "interpretation": "共病嚴重度與手術風險基準。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "營養評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "蛋白與微量營養素攝取不均衡。",
+      "interpretation": "術前營養教育與缺乏篩檢。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "心理評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "情緒性進食，需心理支持評估。",
+      "interpretation": "飲食障礙與期待管理影響術後成效。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "內分泌篩檢（TSH等）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 120,
+      "result": "TSH正常，無庫欣明顯線索。",
+      "interpretation": "排除次發性肥胖主因。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "睡眠呼吸中止評估",
+      "category": "sleep",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 10080,
+      "result": "高風險，需睡眠檢查。",
+      "interpretation": "麻醉與心肺風險評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "轉介減重手術多專科團隊，術前生活型態、營養與心理準備",
+      "衛教術後飲食、維生素補充與長期追蹤的重要性，持續控制共病"
+    ],
+    "avoid": [
+      "避免把手術視為免追蹤的快速解法",
+      "避免術前暴食或極端節食"
+    ],
+    "consultation": [
+      "減重外科",
+      "內分泌科",
+      "營養師",
+      "心理師"
+    ],
+    "disposition": "轉介減重手術中心多專科評估，家庭醫學科持續共病追蹤",
+    "followUp": [
+      "術前評估進度與共病追蹤",
+      "術後體重、營養與血糖長期追蹤"
+    ],
+    "redFlags": [
+      "胸痛、呼吸困難或情緒危機應立即就醫"
+    ]
+  },
+  "explanation": "BMI 38合併糖尿病等共病且保守治療失敗，適合轉介多專科評估減重手術；飲食障礙、甲低、庫欣與藥物致胖需先排除或處理。手術成效取決於術前準備與終身追蹤，而非單次操作。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "成人肥胖防治實證指引",
+      "publisher": "衛生福利部國民健康署／台灣肥胖醫學會",
+      "url": "https://www.mleps.hlc.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1075&cat_sn=150&fn=%E6%88%90%E4%BA%BA%E8%82%A5%E8%83%96%E9%98%B2%E6%B2%BB%E5%AF%A6%E8%AD%89%E6%8C%87%E5%BC%95.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、必要檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄（catalog）主題合成原創病例，病患敘述、檢查結果與數值皆為教學用虛構，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置建議。"
+  }
+}

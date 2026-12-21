@@ -1,0 +1,292 @@
+{
+  "id": "family-medicine-catalog-cauda-equina-redflag",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "下背痛合併尿滯留與鞍部麻木",
+  "chiefComplaint": "「下背痛好幾天，現在尿不出來，屁股周圍麻麻的，雙腿也無力。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "下背痛",
+    "尿滯留",
+    "紅旗",
+    "急症",
+    "肌肉骨骼"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      70
+    ],
+    "sex": "any",
+    "background": [
+      "慢性下背痛"
+    ],
+    "medications": [
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位成人下背痛數日後出現尿滯留、鞍部麻木、雙腿無力與放射痛，排便感覺減弱。這是門診必須立即識別的紅旗情境。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        88,
+        108
+      ],
+      "sbp": [
+        128,
+        152
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "膀胱功能",
+        "cost": 5,
+        "result": "尿滯留、排尿無力，膀胱脹痛。"
+      },
+      {
+        "id": "history-2",
+        "label": "鞍部感覺",
+        "cost": 5,
+        "result": "會陰鞍部麻木，擦拭感覺減弱。"
+      },
+      {
+        "id": "history-3",
+        "label": "腿部症狀",
+        "cost": 5,
+        "result": "雙腿放射痛與無力，步行困難。"
+      },
+      {
+        "id": "history-4",
+        "label": "背痛型態",
+        "cost": 5,
+        "result": "下背痛加重，無外傷發燒。"
+      },
+      {
+        "id": "history-5",
+        "label": "排便性功能",
+        "cost": 5,
+        "result": "排便感覺減弱。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "下肢神經",
+        "cost": 10,
+        "result": "雙下肢肌力下降，反射減弱。"
+      },
+      {
+        "id": "exam-2",
+        "label": "鞍部感覺",
+        "cost": 10,
+        "result": "鞍部感覺缺損。"
+      },
+      {
+        "id": "exam-3",
+        "label": "肛門張力",
+        "cost": 10,
+        "result": "肛門括約肌張力減弱（專科評估）。"
+      },
+      {
+        "id": "exam-4",
+        "label": "膀胱",
+        "cost": 10,
+        "result": "下腹脹，膀胱可觸及。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-cauda-equina-redflag-diff-1",
+      "name": "非特異下背痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "下背痛"
+      ],
+      "opposingFeatures": [
+        "合併尿滯留鞍部麻木雙腿無力，非單純背痛"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-cauda-equina-redflag-diff-2",
+      "name": "攝護腺肥大",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "尿滯留"
+      ],
+      "opposingFeatures": [
+        "合併鞍部麻木與雙腿無力"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-cauda-equina-redflag-diff-3",
+      "name": "脊髓炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "背痛腿無力"
+      ],
+      "opposingFeatures": [
+        "需急診排除壓迫，影像鑑別"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-cauda-equina-redflag-diff-4",
+      "name": "功能性症狀",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "症狀主觀"
+      ],
+      "opposingFeatures": [
+        "有客觀神經與膀胱徵象"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "cauda-equina-redflag",
+    "name": "馬尾症候群紅旗辨識",
+    "englishName": "Cauda equina syndrome",
+    "keyClues": [
+      "膀胱功能障礙",
+      "鞍部感覺缺損",
+      "膀胱功能障礙尿滯留",
+      "雙腿無力",
+      "下背痛加重"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-cauda-equina-redflag-inv-1",
+      "name": "神經學檢查（肌力反射鞍部感覺）",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "雙腿無力、鞍部感覺缺損。",
+      "interpretation": "紅旗確認，立即轉診。"
+    },
+    {
+      "id": "family-medicine-catalog-cauda-equina-redflag-inv-2",
+      "name": "膀胱殘尿測量",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "殘尿量明顯增加。",
+      "interpretation": "客觀膀胱功能障礙證據。"
+    },
+    {
+      "id": "family-medicine-catalog-cauda-equina-redflag-inv-3",
+      "name": "肛門張力評估",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "張力減弱。",
+      "interpretation": "支持骶神經受累。"
+    },
+    {
+      "id": "family-medicine-catalog-cauda-equina-redflag-inv-4",
+      "name": "緊急腰椎 MRI",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 50,
+      "timeMinutes": 60,
+      "result": "急診安排中，疑大塊椎間盤壓迫。",
+      "interpretation": "確診與手術規劃，不可門診等待。"
+    },
+    {
+      "id": "family-medicine-catalog-cauda-equina-redflag-inv-5",
+      "name": "血液檢查",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "急診抽血中。",
+      "interpretation": "手術前基線與感染排除。"
+    },
+    {
+      "id": "family-medicine-catalog-cauda-equina-redflag-inv-6",
+      "name": "腰椎 X 光",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "不足以排除壓迫。",
+      "interpretation": "不可用 X 光取代 MRI。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即急診轉診，安排緊急 MRI 與神經外科／骨科評估",
+      "導尿緩解尿滯留（急診處置），禁食準備可能手術",
+      "勿門診觀察或只給止痛藥回家"
+    ],
+    "disposition": "立即急診住院，緊急手術評估",
+    "avoid": [
+      "避免門診觀察等待",
+      "避免推拿按摩延誤"
+    ],
+    "consultation": [
+      "神經外科",
+      "骨科脊椎專科",
+      "急診醫學科"
+    ],
+    "followUp": [
+      "術後膀胱與神經功能復健追蹤",
+      "排尿功能長期評估"
+    ],
+    "redFlags": [
+      "尿滯留加重",
+      "雙腿無力進展",
+      "鞍部麻木擴大"
+    ]
+  },
+  "explanation": "下背痛合併尿滯留、鞍部麻木、雙腿無力是馬尾症候群紅旗，需立即急診 MRI 與外科評估。膀胱功能障礙與鞍部感覺缺損是關鍵，延誤可能造成永久神經損傷。",
+  "sources": [
+    {
+      "title": "Low back pain and sciatica: management (NICE NG59 scope)",
+      "publisher": "National Institute for Health and Care Excellence",
+      "url": "https://www.nice.org.uk/guidance/NG59/documents/low-back-pain-and-sciatica-final-scope2",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "country": "Global",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源事實合成原創病例，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、藥物原則與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

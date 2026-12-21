@@ -1,0 +1,267 @@
+{
+  "id": "inpatient-catalog-cisplatin-nephro-oto",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "化療後耳鳴與多尿",
+  "chiefComplaint": "「化療後耳朵一直嗡嗡叫，尿很多但人很累。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "化療/免疫抑制",
+    "住院併發症",
+    "化療",
+    "腎毒性",
+    "電解質"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "惡性腫瘤化療中"
+    ],
+    "medications": [
+      "cisplatin 化療",
+      "止吐藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "接受含 cisplatin 化療病患數日後肌酸酐上升、多尿、噁心與耳鳴，電解質多項偏低。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        86,
+        106
+      ],
+      "sbp": [
+        112,
+        136
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "化療藥物時序",
+        "cost": 5,
+        "result": "cisplatin 後第四天症狀明顯。"
+      },
+      {
+        "id": "h2",
+        "label": "尿量與口渴",
+        "cost": 5,
+        "result": "多尿、口渴，體重下降。"
+      },
+      {
+        "id": "h3",
+        "label": "聽力變化",
+        "cost": 5,
+        "result": "耳鳴、高頻聽力下降。"
+      },
+      {
+        "id": "h4",
+        "label": "其他腎毒藥",
+        "cost": 5,
+        "result": "曾使用止痛藥與顯影劑。"
+      },
+      {
+        "id": "h5",
+        "label": "感染與阻塞",
+        "cost": 5,
+        "result": "無發燒、無排尿困難。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "體液狀態",
+        "cost": 10,
+        "result": "黏膜乾，皮膚彈性差。"
+      },
+      {
+        "id": "e2",
+        "label": "神經聽力",
+        "cost": 10,
+        "result": "耳鳴，耳語聽辨差。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部膀胱",
+        "cost": 10,
+        "result": "無膀胱脹，腹部柔軟。"
+      },
+      {
+        "id": "e4",
+        "label": "肌肉反射",
+        "cost": 10,
+        "result": "肌力減弱，反射偏低。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-cisplatin-nephro-oto-diff-1",
+      "name": "脫水 AKI",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-cisplatin-nephro-oto-diff-2",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-cisplatin-nephro-oto-diff-3",
+      "name": "其他腎毒藥",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-cisplatin-nephro-oto-diff-4",
+      "name": "阻塞",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "cisplatin-nephro-oto",
+    "name": "Cisplatin 腎毒性與低鎂",
+    "englishName": "Cisplatin nephrotoxicity and hypomagnesemia",
+    "keyClues": [
+      "cisplatin 後肌酸酐上升",
+      "多尿與鎂鉀流失",
+      "耳鳴聽力改變",
+      "腎小管損傷表現"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "腎功能與電解質（含鎂鈣磷）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升，鎂鉀鈣皆低。",
+      "interpretation": "典型腎小管流失型態。"
+    },
+    {
+      "id": "inv-2",
+      "name": "尿量與尿電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "多尿且尿鎂流失增加。",
+      "interpretation": "支持腎小管損傷而非單純脫水。"
+    },
+    {
+      "id": "inv-3",
+      "name": "聽力評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "高頻聽力下降。",
+      "interpretation": "記錄耳毒性影響後續劑量。"
+    },
+    {
+      "id": "inv-4",
+      "name": "尿液分析與超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "無阻塞，尿沉渣輕微異常。",
+      "interpretation": "排除阻塞與感染。"
+    },
+    {
+      "id": "inv-5",
+      "name": "心電圖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "低鉀低鎂相關變化。",
+      "interpretation": "監測心律風險。"
+    },
+    {
+      "id": "inv-6",
+      "name": "藥物清單核對",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "合併其他腎毒性藥物。",
+      "interpretation": "調整用藥避免加重。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "輸液與鎂鉀鈣補充，依檢驗頻繁調整",
+      "腫瘤科評估劑量調整或換藥，停用其他腎毒藥",
+      "聽力追蹤與衛教，避免噪音與耳毒藥"
+    ],
+    "disposition": "住院監測電解質與腎功能",
+    "avoid": [
+      "勿繼續腎毒性藥物與脫水狀態",
+      "勿忽略低鎂而只補鉀"
+    ],
+    "consultation": [
+      "血液腫瘤科",
+      "腎臟科",
+      "耳鼻喉科/聽力師"
+    ],
+    "followUp": [
+      "腎功能電解質與聽力追蹤",
+      "後續化療水化預防計畫"
+    ],
+    "redFlags": [
+      "尿量驟減或意識改變",
+      "心律不整、抽搐"
+    ]
+  },
+  "explanation": "cisplatin 後急性腎損傷、多尿、鎂鉀流失與耳鳴，符合其腎毒性與耳毒性。脫水 AKI 多尿量少；敗血症有發燒低血壓；其他腎毒藥可加重但時序與聽力變化指向 cisplatin；阻塞以超音波排除。補液補電解質與劑量調整是主軸。",
+  "sources": [
+    {
+      "title": "益彼欣注射液 EPICIN INJECTION 藥品仿單",
+      "publisher": "台灣東洋藥品工業股份有限公司",
+      "url": "https://www.tty.com.tw/rwd1181/store/F3/Epicin1.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

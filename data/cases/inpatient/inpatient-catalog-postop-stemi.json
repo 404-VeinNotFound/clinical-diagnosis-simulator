@@ -1,0 +1,265 @@
+{
+  "id": "inpatient-catalog-postop-stemi",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後胸痛冒汗與心電圖變化",
+  "chiefComplaint": "「胸口很悶痛，冒冷汗，喘不過氣。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心臟",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "冠心病",
+      "高血壓"
+    ],
+    "medications": [
+      "止痛藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "手術後第2天，病患突然胸痛冒汗、喘、血壓下降，ECG顯示ST上升。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        104,
+        126
+      ],
+      "sbp": [
+        88,
+        110
+      ],
+      "dbp": [
+        52,
+        70
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "胸痛特徵",
+        "cost": 5,
+        "result": "胸骨後壓迫痛放射左臂，冒冷汗。"
+      },
+      {
+        "id": "h2",
+        "label": "發作時程",
+        "cost": 5,
+        "result": "休息時突然發作，持續超過20分鐘。"
+      },
+      {
+        "id": "h3",
+        "label": "喘與心悸",
+        "cost": 5,
+        "result": "喘、心悸，無明顯咳嗽。"
+      },
+      {
+        "id": "h4",
+        "label": "手術與出血",
+        "cost": 5,
+        "result": "術後第2天，傷口少量滲血。"
+      },
+      {
+        "id": "h5",
+        "label": "心臟病史與用藥",
+        "cost": 5,
+        "result": "冠心病，術前抗血小板藥曾停用。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "全身狀態",
+        "cost": 10,
+        "result": "蒼白冒汗、焦慮。"
+      },
+      {
+        "id": "e2",
+        "label": "心臟檢查",
+        "cost": 10,
+        "result": "心跳快，節律大致規則。"
+      },
+      {
+        "id": "e3",
+        "label": "肺部檢查",
+        "cost": 10,
+        "result": "肺底輕囉音。"
+      },
+      {
+        "id": "e4",
+        "label": "傷口與灌流",
+        "cost": 10,
+        "result": "傷口少量滲血，末梢偏冷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-postop-stemi-diff-1",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-postop-stemi-diff-2",
+      "name": "主動脈剝離",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-postop-stemi-diff-3",
+      "name": "心包炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-postop-stemi-diff-4",
+      "name": "胃食道逆流",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "postop-stemi",
+    "name": "術後ST上升心肌梗塞",
+    "englishName": "Postoperative STEMI",
+    "keyClues": [
+      "術後胸痛冒汗",
+      "ECG ST上升",
+      "血壓下降",
+      "冠心病風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "12導程ECG",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 5,
+      "result": "前壁導程ST上升。",
+      "interpretation": "符合急性ST上升心肌梗塞，需立即再灌流評估。"
+    },
+    {
+      "id": "inv-2",
+      "name": "Troponin",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 40,
+      "result": "troponin明顯上升。",
+      "interpretation": "支持心肌壞死，但處置不應等待結果。"
+    },
+    {
+      "id": "inv-3",
+      "name": "床邊心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 35,
+      "timeMinutes": 30,
+      "result": "前壁局部運動減弱。",
+      "interpretation": "支持缺血區域並評估心功能。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CBC、凝血與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "血紅素穩定，腎功能尚可。",
+      "interpretation": "心導管與抗血栓治療前評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血氧、乳酸與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 18,
+      "timeMinutes": 35,
+      "result": "乳酸上升，鉀正常。",
+      "interpretation": "灌流與心律不整風險評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "肺部輕度充血，無氣胸。",
+      "interpretation": "排除部分肺部原因，不應延誤再灌流。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即監測心律血壓、給氧（低血氧時），通知心臟科與原手術團隊",
+      "緊急評估心導管再灌流與抗血小板/抗凝出血平衡",
+      "準備加護監測與心律不整/休克處置"
+    ],
+    "disposition": "加護單位，心導管評估後照護",
+    "avoid": [
+      "勿因剛手術就延遲心臟科評估",
+      "勿自行給予溶栓而未評估手術出血風險"
+    ],
+    "consultation": [
+      "心臟科",
+      "原手術團隊",
+      "重症醫學科"
+    ],
+    "followUp": [
+      "心律、血壓與出血監測",
+      "心臟復健與次級預防"
+    ],
+    "redFlags": [
+      "胸痛持續、暈厥",
+      "心律不整、血壓驟降"
+    ]
+  },
+  "explanation": "術後胸痛冒汗、ST上升與troponin上升，符合ST上升心肌梗塞，手術後出血風險使抗血栓與再灌流決策更複雜。肺栓塞ECG多非ST上升型態；主動脈剝離痛更撕裂放射背部；心包炎痛隨姿勢呼吸變化；逆流無此ECG。立即心臟科與手術團隊共同決策。",
+  "sources": [
+    {
+      "title": "缺血性心臟病-ST節段上升急性心肌梗塞治療指引",
+      "publisher": "中華民國心臟學會",
+      "url": "http://imohw.tmu.edu.tw/idohtmu/wp-content/uploads/2013/04/05%E7%BC%BA%E8%A1%80%E6%80%A7%E5%BF%83%E8%87%9F%E7%97%85-ST%E7%AF%80%E6%AE%B5%E4%B8%8A%E5%8D%87%E6%80%A5%E6%80%A7%E5%BF%83%E8%82%8C%E6%A2%97%E5%A1%9E%E6%B2%BB%E7%99%82%E6%8C%87%E5%BC%95.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

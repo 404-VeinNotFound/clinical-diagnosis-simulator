@@ -1,0 +1,265 @@
+{
+  "id": "inpatient-catalog-acute-heart-failure-fluid-overload",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後端坐呼吸與肺囉音",
+  "chiefComplaint": "「躺下就喘，要坐著才呼吸得過來。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心臟/肺部",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "心衰竭病史",
+      "高血壓",
+      "慢性腎病"
+    ],
+    "medications": [
+      "利尿劑（術後曾停用）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "手術後第3天，病患喘、端坐呼吸、肺囉音，術後水分正平衡明顯，體重增加。",
+    "vitals": {
+      "temp": [
+        36.7,
+        37.5
+      ],
+      "hr": [
+        104,
+        124
+      ],
+      "sbp": [
+        138,
+        164
+      ],
+      "dbp": [
+        76,
+        96
+      ],
+      "spo2": [
+        87,
+        92
+      ],
+      "rr": [
+        26,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "喘的時程",
+        "cost": 5,
+        "result": "兩天漸進，夜間平躺加重。"
+      },
+      {
+        "id": "h2",
+        "label": "水分平衡",
+        "cost": 5,
+        "result": "術後輸液多，尿量少於輸入。"
+      },
+      {
+        "id": "h3",
+        "label": "體重與水腫",
+        "cost": 5,
+        "result": "體重增加，下肢水腫。"
+      },
+      {
+        "id": "h4",
+        "label": "胸痛與痰",
+        "cost": 5,
+        "result": "無胸痛，咳粉紅泡沫痰少量。"
+      },
+      {
+        "id": "h5",
+        "label": "心臟病史",
+        "cost": 5,
+        "result": "已知心衰竭，利尿劑曾停用。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "雙肺廣泛囉音。"
+      },
+      {
+        "id": "e2",
+        "label": "頸靜脈與水腫",
+        "cost": 10,
+        "result": "頸靜脈怒張，下肢凹陷水腫。"
+      },
+      {
+        "id": "e3",
+        "label": "心臟檢查",
+        "cost": 10,
+        "result": "心跳快，可聞第三心音。"
+      },
+      {
+        "id": "e4",
+        "label": "呼吸狀態",
+        "cost": 10,
+        "result": "端坐呼吸，使用輔助肌。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-acute-heart-failure-fluid-overload-diff-1",
+      "name": "肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-acute-heart-failure-fluid-overload-diff-2",
+      "name": "ARDS",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-acute-heart-failure-fluid-overload-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-acute-heart-failure-fluid-overload-diff-4",
+      "name": "貧血",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "acute-heart-failure-fluid-overload",
+    "name": "術後急性心衰竭/輸液過量",
+    "englishName": "Acute heart failure/fluid overload",
+    "keyClues": [
+      "術後端坐呼吸與肺囉音",
+      "正水分平衡與體重增加",
+      "頸靜脈怒張水腫",
+      "心衰竭病史"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "雙側肺充血、肋膜積液與心臟擴大。",
+      "interpretation": "支持肺水腫/充血。"
+    },
+    {
+      "id": "inv-2",
+      "name": "BNP/NT-proBNP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "BNP明顯上升。",
+      "interpretation": "支持心臟充血，需結合腎功能判讀。"
+    },
+    {
+      "id": "inv-3",
+      "name": "ECG與troponin",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 45,
+      "result": "竇性心跳過速，troponin輕升。",
+      "interpretation": "評估缺血誘因與心臟壓力。"
+    },
+    {
+      "id": "inv-4",
+      "name": "腎功能、電解質與尿量",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "肌酸酐上升，鈉偏低。",
+      "interpretation": "利尿與腎功能需同步監測。"
+    },
+    {
+      "id": "inv-5",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 45,
+      "result": "左心射出分率降低，充血徵象。",
+      "interpretation": "確認心功能與瓣膜問題。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血氧/動脈血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血氧，二氧化碳正常。",
+      "interpretation": "氧療與非侵襲通氣評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "坐起給氧、監測血氧血壓，必要時非侵襲通氣評估",
+      "依血壓腎功能給予利尿並限制輸液，嚴格出入量",
+      "找誘因：缺血、心律不整、貧血、感染與藥物停用"
+    ],
+    "disposition": "高依賴或加護監測，視氧合",
+    "avoid": [
+      "勿繼續大量輸液",
+      "勿平躺進行檢查而加重喘"
+    ],
+    "consultation": [
+      "心臟科",
+      "腎臟科（視腎功能）"
+    ],
+    "followUp": [
+      "體重、出入量、腎功能電解質",
+      "心衰竭藥物重新調整"
+    ],
+    "redFlags": [
+      "氧氣需求上升、意識改變",
+      "胸痛、血壓下降或尿量驟減"
+    ]
+  },
+  "explanation": "術後端坐呼吸、雙肺囉音、正水分平衡、頸靜脈怒張與BNP上升，符合急性心衰竭/輸液過量。肺炎多發燒膿痰局部浸潤；ARDS低血氧更頑固且充血徵象少；肺栓塞突發且肺部較清澈；貧血可誘發但需血紅素證據。氧療、利尿限液與治誘因是核心。",
+  "sources": [
+    {
+      "title": "Taiwan Society of Cardiology Clinical Guidelines",
+      "publisher": "中華民國心臟學會",
+      "url": "https://www.tsoc.org.tw/index_en.php?action=guideline",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

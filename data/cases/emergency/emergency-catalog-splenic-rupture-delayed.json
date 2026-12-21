@@ -1,0 +1,259 @@
+{
+  "id": "emergency-catalog-splenic-rupture-delayed",
+  "version": 1,
+  "setting": "emergency",
+  "title": "左上腹撞擊後暈厥",
+  "chiefComplaint": "「我被撞到左邊肚子後本來還好，幾小時後左肩痛、頭暈到快昏倒。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腹部外傷",
+    "暈厥",
+    "腹痛",
+    "trauma-special"
+  ],
+  "patient": {
+    "ageRange": [
+      15,
+      50
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年輕病患車禍左上腹撞擊，起初僅輕微疼痛，數小時後左肩痛、頭暈冒冷汗並接近暈厥，送急診。",
+    "vitals": {
+      "temp": [
+        36.0,
+        36.8
+      ],
+      "hr": [
+        110,
+        136
+      ],
+      "sbp": [
+        82,
+        108
+      ],
+      "dbp": [
+        48,
+        66
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "受傷機轉",
+        "cost": 5,
+        "result": "騎車被側撞，左上腹撞到把手，無明顯外傷傷口。"
+      },
+      {
+        "id": "h2",
+        "label": "疼痛進展",
+        "cost": 5,
+        "result": "左上腹痛逐漸加劇，並放射至左肩尖，深呼吸更痛。"
+      },
+      {
+        "id": "h3",
+        "label": "灌流症狀",
+        "cost": 5,
+        "result": "頭暈、心悸、冒冷汗，站立時眼前發黑。"
+      },
+      {
+        "id": "h4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無肝脾疾病，未服抗凝血藥。"
+      },
+      {
+        "id": "h5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無嘔吐血、無血尿，左下肋骨壓痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "左上腹壓痛與輕度腹膜刺激，腹部稍脹。"
+      },
+      {
+        "id": "e2",
+        "label": "胸部與肋骨",
+        "cost": 10,
+        "result": "左下肋骨壓痛，呼吸音大致對稱。"
+      },
+      {
+        "id": "e3",
+        "label": "皮膚與灌流",
+        "cost": 10,
+        "result": "蒼白濕冷，脈搏快而細。"
+      },
+      {
+        "id": "e4",
+        "label": "骨盆與四肢",
+        "cost": 10,
+        "result": "骨盆穩定，四肢活動正常，無變形。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-splenic-rupture-delayed-diff-1",
+      "name": "肝臟裂傷",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-splenic-rupture-delayed-diff-2",
+      "name": "腎臟損傷",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-splenic-rupture-delayed-diff-3",
+      "name": "腸道破裂",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-splenic-rupture-delayed-diff-4",
+      "name": "肋骨骨折疼痛",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "splenic-rupture-delayed",
+    "name": "脾臟破裂",
+    "englishName": "Splenic rupture",
+    "keyClues": [
+      "左下肋骨骨折",
+      "Kehr徵",
+      "FAST游離液"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "FAST超音波",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 10,
+      "result": "脾周圍與骨盆腔游離液體。",
+      "interpretation": "腹腔游離液合併休克徵象支持腹腔內出血。"
+    },
+    {
+      "id": "inv-2",
+      "name": "腹部骨盆CT（造影，穩定時）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 45,
+      "timeMinutes": 45,
+      "result": "脾臟撕裂傷合併活動性出血與腹腔積血。",
+      "interpretation": "分級傷勢並決定栓塞、手術或觀察。"
+    },
+    {
+      "id": "inv-3",
+      "name": "Hb趨勢與CBC",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素較初次下降。",
+      "interpretation": "趨勢比單次值更能反映持續出血。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血型交叉",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 25,
+      "result": "已備血。",
+      "interpretation": "輸血與處置準備。"
+    },
+    {
+      "id": "inv-5",
+      "name": "乳酸與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 25,
+      "result": "乳酸升高，凝血大致正常。",
+      "interpretation": "評估休克與凝血狀態。"
+    },
+    {
+      "id": "inv-6",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "無明顯血尿。",
+      "interpretation": "降低腎臟損傷為主要來源的可能。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "維持ABC、建立大口徑靜脈通路，監測血壓與Hb趨勢，必要時輸血",
+      "禁食，緊急一般外科與介入放射科評估栓塞或手術",
+      "臥床監測，避免用力與再次撞擊，保溫"
+    ],
+    "disposition": "住院監測，必要時加護病房或手術/栓塞",
+    "avoid": [
+      "勿因初期血壓尚可就出院觀察不足",
+      "避免大量晶體液掩蓋出血趨勢"
+    ],
+    "consultation": [
+      "一般外科",
+      "介入放射科"
+    ],
+    "followUp": [
+      "脾臟保留後疫苗與感染衛教評估",
+      "活動限制與影像追蹤"
+    ],
+    "redFlags": [
+      "腹痛加劇、暈厥、血壓下降",
+      "左肩痛加劇或腹部膨脹"
+    ]
+  },
+  "explanation": "左上腹撞擊、左下肋骨痛、左肩放射痛（Kehr徵）與延遲低血壓是脾臟傷典型組合，FAST游離液與CT確認。肝裂傷多右上腹；腎損傷常血尿與腰痛；腸道破裂腹膜炎與游離氣體較明顯；單純肋骨痛不會造成休克與游離液。依穩定度決定栓塞、手術或密切觀察。",
+  "sources": [
+    {
+      "title": "中級救護技術員教科書：常見創傷評估",
+      "publisher": "內政部消防署",
+      "url": "https://ebook.nfa.gov.tw/1100907/files/basic-html/page206.html",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

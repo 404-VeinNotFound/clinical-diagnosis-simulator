@@ -1,0 +1,286 @@
+{
+  "id": "family-medicine-catalog-htn-new-home-bp",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "健檢血壓偏高、無症狀來確認",
+  "chiefComplaint": "「健檢說我血壓150/95，可是我完全沒感覺，真的要吃藥嗎？」",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "高血壓",
+    "居家血壓",
+    "722",
+    "初級預防"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      65
+    ],
+    "sex": "any",
+    "background": [
+      "腰圍偏大",
+      "父親有高血壓"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "中年病患帶著健檢報告來家庭醫學科門診，報告血壓偏高，但自述平時無頭痛、胸悶或呼吸喘，想確認是否只是緊張造成、需不需要長期治療。",
+    "vitals": {
+      "temp": [
+        36.4,
+        36.9
+      ],
+      "hr": [
+        68,
+        84
+      ],
+      "sbp": [
+        142,
+        156
+      ],
+      "dbp": [
+        88,
+        98
+      ],
+      "spo2": [
+        98,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "血壓偏高發現經過",
+        "cost": 5,
+        "result": "健檢首次量到150/95 mmHg，之後藥局量測也多在140/90上下，沒有胸痛或神經症狀。"
+      },
+      {
+        "id": "history-2",
+        "label": "生活型態",
+        "cost": 5,
+        "result": "外食頻繁、口味偏鹹，每週飲酒數次，運動量少，近三年體重逐漸增加。"
+      },
+      {
+        "id": "history-3",
+        "label": "家族與過去病史",
+        "cost": 5,
+        "result": "父親與兄長都有高血壓；本人無糖尿病、腎臟病或甲狀腺疾病史。"
+      },
+      {
+        "id": "history-4",
+        "label": "用藥與保健品",
+        "cost": 5,
+        "result": "未固定服藥，偶爾腰痠才吃止痛藥；無類固醇或避孕藥使用。"
+      },
+      {
+        "id": "history-5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無心悸、手抖、怕熱、盜汗、打鼾明顯或下肢水腫，排尿正常。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "血壓與脈搏",
+        "cost": 10,
+        "result": "休息後複量仍偏高，雙臂差距不大，脈搏規則。"
+      },
+      {
+        "id": "exam-2",
+        "label": "體型與腰圍",
+        "cost": 10,
+        "result": "體重過重，腰圍明顯增加，頸部無甲狀腺腫大。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心音規則、無明顯雜音，肺部呼吸音清晰。"
+      },
+      {
+        "id": "exam-4",
+        "label": "四肢與水腫",
+        "cost": 10,
+        "result": "下肢無水腫，足背脈搏可觸及，無庫欣氏外觀。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-htn-new-home-bp-diff-1",
+      "name": "白袍高血壓",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-htn-new-home-bp-diff-2",
+      "name": "甲狀腺亢進",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-htn-new-home-bp-diff-3",
+      "name": "原發性醛固酮增多症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-htn-new-home-bp-diff-4",
+      "name": "腎實質疾病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "htn-new-home-bp",
+    "name": "新診斷原發性高血壓",
+    "englishName": "Essential hypertension, newly diagnosed",
+    "keyClues": [
+      "居家722血壓平均仍達130/80 mmHg以上",
+      "健檢與診間血壓多次偏高且無症狀",
+      "腰圍偏大並有高血壓家族史",
+      "無陣發心悸、盜汗或明顯水腫等次發性線索"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "居家722血壓紀錄",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10080,
+      "result": "連續量測平均仍在130/80 mmHg以上，早晚皆偏高。",
+      "interpretation": "排除單次緊張影響，支持持續性血壓升高，需依指引確認與分級。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐與電解質在參考範圍內，血鉀正常。",
+      "interpretation": "無明顯腎功能異常或低血鉀線索，降低部分次發性原因可能。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "尿液白蛋白/肌酸酐比（UACR）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "UACR未達白蛋白尿標準，尿沉渣無明顯血尿。",
+      "interpretation": "目前無明顯腎臟標的器官損傷證據，仍需定期追蹤。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "空腹血糖與血脂",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血糖與血脂呈代謝風險偏高趨勢。",
+      "interpretation": "評估整體心血管風險，決定治療強度與生活型態介入重點。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "12導程心電圖（ECG）",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 15,
+      "result": "竇性心律，無明顯左心室肥厚或缺血變化。",
+      "interpretation": "無明顯心臟標的器官損傷或心律異常。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "甲狀腺功能（TSH）",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 120,
+      "result": "TSH在參考範圍內。",
+      "interpretation": "不支持甲狀腺亢進為血壓升高的主要原因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "以S-ABCDE原則衛教減鹽、減重、規律運動、戒菸限酒與飲食調整，並教導正確居家量測",
+      "依整體心血管風險與居家血壓平均，評估啟動一線降壓藥物並安排短期回診調整"
+    ],
+    "avoid": [
+      "避免只憑單次診間血壓就長期用藥",
+      "避免高鹽飲食、過量飲酒與自行停藥"
+    ],
+    "consultation": [
+      "心臟科（風險高或控制不佳時）"
+    ],
+    "disposition": "家庭醫學科門診追蹤，必要時轉介心臟科或腎臟科評估",
+    "followUp": [
+      "居家722紀錄回診判讀",
+      "定期追蹤腎功能、電解質、尿蛋白與代謝指標"
+    ],
+    "redFlags": [
+      "胸痛、呼吸困難、神經學症狀或血壓驟升伴不適應立即就醫"
+    ]
+  },
+  "explanation": "無症狀但診間與居家722平均都持續偏高，合併腰圍大與家族史，最符合原發性血壓升高；居家量測可區分白袍效應，腎功能、電解質、尿蛋白與ECG則協助排除次發性原因並評估標的器官損傷。下一步是生活型態介入、依風險決定藥物並以居家血壓追蹤。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2022 Guidelines of the Taiwan Society of Cardiology and the Taiwan Hypertension Society for the Management of Hypertension",
+      "publisher": "Taiwan Society of Cardiology / Taiwan Hypertension Society (via Chang Gung University)",
+      "url": "https://pure.lib.cgu.edu.tw/zh/publications/2022-guidelines-of-the-taiwan-society-of-cardiology-and-the-taiwa/",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、必要檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄（catalog）主題合成原創病例，病患敘述、檢查結果與數值皆為教學用虛構，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置建議。"
+  }
+}

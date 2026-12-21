@@ -1,0 +1,292 @@
+{
+  "id": "inpatient-catalog-ssri-serotonin-syndrome",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "新止痛抗生素後躁動發燒陣攣",
+  "chiefComplaint": "他變得很躁動、一直流汗，腳會自己抖動。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "藥物不良反應",
+    "高熱",
+    "陣攣",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "憂鬱症",
+      "感染住院"
+    ],
+    "medications": [
+      "抗憂鬱藥",
+      "新用止痛藥",
+      "新用抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院患者長期服用抗憂鬱藥，新增止痛藥與抗生素後，躁動、發燒、出汗、瞳孔放大與下肢陣攣。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.6
+      ],
+      "hr": [
+        118,
+        142
+      ],
+      "sbp": [
+        132,
+        160
+      ],
+      "dbp": [
+        76,
+        96
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "藥物時序",
+        "cost": 5,
+        "result": "長期抗憂鬱藥，2天內新增兩種可能交互作用藥物。"
+      },
+      {
+        "id": "h2",
+        "label": "精神症狀",
+        "cost": 5,
+        "result": "躁動不安、混亂、坐立難安。"
+      },
+      {
+        "id": "h3",
+        "label": "自主神經",
+        "cost": 5,
+        "result": "發燒、出汗、心跳快、腹瀉。"
+      },
+      {
+        "id": "h4",
+        "label": "神經肌肉",
+        "cost": 5,
+        "result": "下肢抖動抽動，肌肉張力增加。"
+      },
+      {
+        "id": "h5",
+        "label": "其他",
+        "cost": 5,
+        "result": "無麻醉暴露，無甲狀腺病史，感染治療中。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "神經肌肉",
+        "cost": 10,
+        "result": "下肢自發與誘發陣攣，腱反射亢進。"
+      },
+      {
+        "id": "e2",
+        "label": "瞳孔皮膚",
+        "cost": 10,
+        "result": "瞳孔放大，皮膚潮濕出汗。"
+      },
+      {
+        "id": "e3",
+        "label": "意識",
+        "cost": 10,
+        "result": "躁動混亂，定向差。"
+      },
+      {
+        "id": "e4",
+        "label": "腹部腸音",
+        "cost": 10,
+        "result": "腸音亢進，輕度腹瀉。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-ssri-serotonin-syndrome-diff-1",
+      "name": "惡性高熱",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-ssri-serotonin-syndrome-diff-2",
+      "name": "抗精神病藥惡性症候群",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-ssri-serotonin-syndrome-diff-3",
+      "name": "甲狀腺風暴",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-ssri-serotonin-syndrome-diff-4",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "ssri-serotonin-syndrome",
+    "name": "血清素症候群",
+    "englishName": "Serotonin syndrome",
+    "keyClues": [
+      "下肢陣攣",
+      "反射亢進",
+      "瞳孔放大",
+      "出汗"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "體溫與生命徵象",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "高燒、心搏過速、血壓偏高。",
+      "interpretation": "自主神經亢進需積極降溫監測。"
+    },
+    {
+      "id": "inv2",
+      "name": "藥物時序核對",
+      "category": "history",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "多種影響血清素藥物在短時間內疊加。",
+      "interpretation": "交互作用時序是診斷核心。"
+    },
+    {
+      "id": "inv3",
+      "name": "肌酸激酶CK",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "CK中度上升。",
+      "interpretation": "肌肉過度活動與橫紋肌溶解風險。"
+    },
+    {
+      "id": "inv4",
+      "name": "腎功能電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐輕升，鈉偏低。",
+      "interpretation": "監測器官併發症。"
+    },
+    {
+      "id": "inv5",
+      "name": "感染評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "培養與影像未顯示感染惡化足以解釋陣攣。",
+      "interpretation": "敗血症仍需並行排除。"
+    },
+    {
+      "id": "inv6",
+      "name": "甲狀腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "甲狀腺功能正常。",
+      "interpretation": "較不支持甲狀腺風暴。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用所有可疑血清素相關藥物，藥師全面核對",
+      "苯二氮平類鎮靜、積極降溫與支持治療，監測氣道",
+      "轉加護評估，處理橫紋肌溶解與電解質異常"
+    ],
+    "disposition": "轉加護病房密切監測體溫與神經肌肉症狀",
+    "avoid": [
+      "避免再給血清素相關止痛或止吐藥",
+      "避免身體約束加重肌肉活動產熱"
+    ],
+    "consultation": [
+      "重症醫學",
+      "藥師",
+      "精神科"
+    ],
+    "followUp": [
+      "藥物警示與替代止痛抗生素方案",
+      "體溫CK腎功能趨勢"
+    ],
+    "redFlags": [
+      "體溫持續升高",
+      "意識惡化或抽搐",
+      "尿量減少"
+    ]
+  },
+  "explanation": "多種血清素藥物疊加後出現躁動、自主神經亢進與下肢陣攣反射亢進，陣攣是與其他高熱症候群區分的關鍵；抗精神病藥惡性症候群多反射降低、鉛管僵硬且病程較慢。停藥、鎮靜降溫與加護支持為核心。",
+  "sources": [
+    {
+      "title": "采福適注射劑 ZYVOX Injection 藥品仿單",
+      "publisher": "國軍高雄總醫院左營分院",
+      "url": "https://802.mnd.gov.tw/02/Resource1_1685350621812.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

@@ -1,0 +1,294 @@
+{
+  "id": "inpatient-catalog-gi-bleed-stress-ulcer",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "加護病房病人吐血、黑便",
+  "chiefComplaint": "ICU 通報：呼吸器使用中病人鼻胃管引流出咖啡色液體，今早解黑便，血紅素下降。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "消化道出血",
+    "加護病房",
+    "出血",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "術後加護病房",
+      "呼吸器使用中",
+      "凝血異常"
+    ],
+    "medications": [
+      "類固醇",
+      "止痛藥含 NSAID 成分"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "術後住加護病房使用呼吸器第 6 天，病人近日凝血功能異常，鼻胃管出現血性引流，血壓偏低。",
+    "vitals": {
+      "temp": [
+        37.3,
+        37.9
+      ],
+      "hr": [
+        110,
+        126
+      ],
+      "sbp": [
+        86,
+        106
+      ],
+      "dbp": [
+        50,
+        66
+      ],
+      "spo2": [
+        92,
+        95
+      ],
+      "rr": [
+        21,
+        27
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "出血表現",
+        "cost": 5,
+        "result": "鼻胃管引流咖啡渣樣液體，糞便黑色黏稠。"
+      },
+      {
+        "id": "h2",
+        "label": "危險因子",
+        "cost": 5,
+        "result": "呼吸器使用超過 48 小時，合併凝血異常與類固醇使用。"
+      },
+      {
+        "id": "h3",
+        "label": "血流動力",
+        "cost": 5,
+        "result": "心跳加快，血壓較昨日下降，尿量減少。"
+      },
+      {
+        "id": "h4",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "無肝硬化或食道靜脈曲張病史，無大量飲酒。"
+      },
+      {
+        "id": "h5",
+        "label": "嘔吐經過",
+        "cost": 5,
+        "result": "出血前無劇烈嘔吐，鎮靜中無法主訴疼痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部柔軟輕脹，腸音弱，無明顯壓痛。"
+      },
+      {
+        "id": "e2",
+        "label": "肛門指診",
+        "cost": 10,
+        "result": "黑便，糞便潛血強陽性。"
+      },
+      {
+        "id": "e3",
+        "label": "皮膚評估",
+        "cost": 10,
+        "result": "臉色蒼白，無黃疸或蜘蛛痣。"
+      },
+      {
+        "id": "e4",
+        "label": "管路檢查",
+        "cost": 10,
+        "result": "鼻胃管位置正確，引流液血性。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-gi-bleed-stress-ulcer-diff-1",
+      "name": "吻合口出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-gi-bleed-stress-ulcer-diff-2",
+      "name": "食道靜脈曲張",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-gi-bleed-stress-ulcer-diff-3",
+      "name": "Mallory-Weiss",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-gi-bleed-stress-ulcer-diff-4",
+      "name": "下消化道出血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "gi-bleed-stress-ulcer",
+    "name": "壓力性潰瘍上消化道出血",
+    "englishName": "Stress ulcer upper GI bleeding",
+    "keyClues": [
+      "呼吸器",
+      "凝血異常",
+      "NSAID/類固醇"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "血液常規連續追蹤",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "Hb 由 10.2 降至 8.0 g/dL。",
+      "interpretation": "量化失血並指導輸血。"
+    },
+    {
+      "id": "inv2",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血小板偏低，PT 延長。",
+      "interpretation": "凝血異常加重出血，須矯正。"
+    },
+    {
+      "id": "inv3",
+      "name": "尿素氮與肌酸酐",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "BUN 上升幅度大於肌酸酐。",
+      "interpretation": "上消化道出血消化血液可使 BUN 上升。"
+    },
+    {
+      "id": "inv4",
+      "name": "上消化道內視鏡",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 50,
+      "timeMinutes": 120,
+      "result": "胃體多處淺潰瘍伴滲血，無靜脈曲張。",
+      "interpretation": "直接定位出血源並可同時止血。"
+    },
+    {
+      "id": "inv5",
+      "name": "血型交叉配血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "已備血並通知血庫。",
+      "interpretation": "活動性出血需預備輸血。"
+    },
+    {
+      "id": "inv6",
+      "name": "乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "乳酸 2.9 mmol/L。",
+      "interpretation": "評估灌流不足程度。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "積極復甦：大口徑通路、輸血評估、矯正凝血異常並監測血流動力。",
+      "靜脈給予質子幫浦抑制劑，停用 NSAID 等加重出血藥物。",
+      "安排緊急胃鏡定位與止血，會診腸胃科與外科備援。"
+    ],
+    "avoid": [
+      "血流動力不穩定時延誤復甦先做檢查",
+      "繼續使用 NSAID 止痛"
+    ],
+    "consultation": [
+      "腸胃科",
+      "重症醫學科",
+      "外科"
+    ],
+    "disposition": "繼續加護病房照護，止血後監測再出血。",
+    "followUp": [
+      "連續 Hb 與糞便顏色",
+      "評估潰瘍預防用藥"
+    ],
+    "redFlags": [
+      "再次吐血或血壓驟降",
+      "意識改變",
+      "腹痛加劇疑穿孔"
+    ]
+  },
+  "explanation": "呼吸器使用、凝血異常、類固醇與 NSAID 是壓力性潰瘍出血的危險組合；咖啡渣樣引流、黑便與胃鏡多處淺潰瘍支持此診斷。靜脈曲張通常有肝硬化背景，Mallory-Weiss 則在劇烈嘔吐後發生。處置為復甦、抑酸、停出血藥與內視鏡止血。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "敗血症存活陣營治療指引藥學整理",
+      "publisher": "藥學雜誌/台灣藥學會",
+      "url": "https://jtp.taiwan-pharma.org.tw/122/015.html",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "id": "emergency-catalog-schizophrenia-relapse-agitation",
+  "version": 1,
+  "setting": "emergency",
+  "title": "停藥後幻聽被害妄想拒食",
+  "chiefComplaint": "「他停藥後一直說有人要害他，聽到聲音叫他不要吃東西，還威脅我們。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "精神行為",
+    "思覺失調症",
+    "激躁"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      50
+    ],
+    "sex": "any",
+    "background": [
+      "思覺失調症"
+    ],
+    "medications": [
+      "抗精神病藥（已停用）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家屬陪同病患來急診，病患停用抗精神病藥數週後出現幻聽、被害妄想、拒食與威脅他人，顯得警戒激躁。",
+    "vitals": {
+      "temp": [
+        36.3,
+        37.2
+      ],
+      "hr": [
+        90,
+        120
+      ],
+      "sbp": [
+        120,
+        155
+      ],
+      "dbp": [
+        70,
+        95
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "症狀時間軸",
+        "cost": 5,
+        "result": "停藥數週後幻聽與被害妄想逐漸加重，近兩日拒食。"
+      },
+      {
+        "id": "history-2",
+        "label": "幻聽與妄想內容",
+        "cost": 5,
+        "result": "聽到批評命令聲音，堅信食物被下毒、鄰居監視。"
+      },
+      {
+        "id": "history-3",
+        "label": "風險行為",
+        "cost": 5,
+        "result": "威脅家人、摔東西，無明確自傷計畫。"
+      },
+      {
+        "id": "history-4",
+        "label": "物質與身體症狀",
+        "cost": 5,
+        "result": "否認毒品酒精，無發燒頭痛，無抽搐。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去治療",
+        "cost": 5,
+        "result": "過去服藥時穩定，病識感差，認為不需吃藥。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "精神狀態",
+        "cost": 10,
+        "result": "警戒、敵意，言語受妄想影響，幻聽表現，病識感差。"
+      },
+      {
+        "id": "exam-2",
+        "label": "意識與認知",
+        "cost": 10,
+        "result": "意識清楚，定向感大致正常，注意力受症狀干擾。"
+      },
+      {
+        "id": "exam-3",
+        "label": "神經學",
+        "cost": 10,
+        "result": "無局灶無力，瞳孔對稱，無頸僵硬。"
+      },
+      {
+        "id": "exam-4",
+        "label": "一般與營養",
+        "cost": 10,
+        "result": "輕度脫水，無發燒，皮膚無傷口。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-schizophrenia-relapse-agitation-diff-1",
+      "name": "躁症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "妄想激躁可重疊"
+      ],
+      "opposingFeatures": [
+        "幻聽被害妄想為主、情緒非高昂"
+      ]
+    },
+    {
+      "id": "emergency-catalog-schizophrenia-relapse-agitation-diff-2",
+      "name": "物質中毒",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "激躁妄想可由物質造成"
+      ],
+      "opposingFeatures": [
+        "需篩檢排除"
+      ]
+    },
+    {
+      "id": "emergency-catalog-schizophrenia-relapse-agitation-diff-3",
+      "name": "譫妄",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "混亂激躁可重疊"
+      ],
+      "opposingFeatures": [
+        "意識清楚且無注意力波動主徵"
+      ]
+    },
+    {
+      "id": "emergency-catalog-schizophrenia-relapse-agitation-diff-4",
+      "name": "腦炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "精神症狀可由腦炎造成"
+      ],
+      "opposingFeatures": [
+        "無發燒抽搐，仍需警覺"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "schizophrenia-relapse-agitation",
+    "name": "思覺失調症復發激躁",
+    "englishName": "Schizophrenia relapse",
+    "keyClues": [
+      "幻聽妄想",
+      "病識感差",
+      "停藥史"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "生命徵象、血糖與血氧",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "血糖正常，血氧正常，心跳偏快。",
+      "interpretation": "快速排除代謝與缺氧誘因。"
+    },
+    {
+      "id": "inv-2",
+      "name": "物質篩檢與酒精",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "常見毒物與酒精陰性。",
+      "interpretation": "排除物質中毒。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC、電解質與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "輕度脫水，感染指標不高。",
+      "interpretation": "用藥與身體狀態評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "感染徵象評估與體溫追蹤",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無發燒，無頸僵硬。",
+      "interpretation": "腦炎警訊監測。"
+    },
+    {
+      "id": "inv-5",
+      "name": "心電圖 ECG",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "竇性心律，QT 正常。",
+      "interpretation": "抗精神病藥使用前基線。"
+    },
+    {
+      "id": "inv-6",
+      "name": "頭部影像（依指徵）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 30,
+      "timeMinutes": 60,
+      "result": "無局灶或外傷，暫緩。",
+      "interpretation": "非典型病程時再做。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "安全環境與去激化，評估自傷傷人風險，移除危險物品",
+      "補液營養支持，抗精神病藥依精神科專科評估",
+      "精神科評估住院與強制就醫流程，家屬衛教停藥復發警訊"
+    ],
+    "avoid": [
+      "避免爭辯妄想或強迫進食引發衝突",
+      "避免未評估身體病因即鎮靜"
+    ],
+    "consultation": [
+      "精神科",
+      "社工"
+    ],
+    "disposition": "精神科住院評估（急診安全留觀）",
+    "followUp": [
+      "長效治療與服藥支持計畫",
+      "家屬支持與復發早期警訊"
+    ],
+    "redFlags": [
+      "命令幻聽要求傷人自傷",
+      "拒食脫水加重",
+      "發燒、抽搐或意識改變"
+    ]
+  },
+  "explanation": "停藥後幻聽、被害妄想、病識感差與功能退化符合思覺失調症復發。躁症、物質中毒、譫妄與腦炎需鑑別，意識清楚、無發燒與物質陰性較不支持後三者。處置是安全評估、去激化、專科用藥與住院評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "認識精神疾病",
+      "publisher": "臺中榮民總醫院",
+      "url": "https://www3.vghtc.gov.tw:8443/html/images/upimages/176094074E7.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與情境均為虛構合成，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與用藥處置原則。"
+  }
+}

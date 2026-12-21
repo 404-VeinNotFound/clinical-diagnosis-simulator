@@ -1,0 +1,287 @@
+{
+  "id": "emergency-catalog-herpes-encephalitis",
+  "version": 1,
+  "setting": "emergency",
+  "title": "發燒合併行為改變與抽搐",
+  "chiefComplaint": "家屬：「她這幾天發燒，人變得很奇怪，一直說聞到怪味道，剛剛還抽搐了。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腦炎",
+    "抽搐",
+    "意識改變",
+    "感染",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      75
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人發燒數日後出現行為改變、記憶混亂與一次全身抽搐，家屬注意到她反覆說聞到不存在的燒焦味。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.4
+      ],
+      "hr": [
+        96,
+        118
+      ],
+      "sbp": [
+        118,
+        142
+      ],
+      "dbp": [
+        70,
+        88
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "病程與發燒",
+        "cost": 5,
+        "result": "三天前發燒頭痛，逐漸變得健忘、答非所問。"
+      },
+      {
+        "id": "h2",
+        "label": "行為與認知",
+        "cost": 5,
+        "result": "情緒易怒、認人困難，短期記憶明顯變差。"
+      },
+      {
+        "id": "h3",
+        "label": "特殊感覺症狀",
+        "cost": 5,
+        "result": "反覆聞到燒焦味，嘴唇偶爾抽動，之後全身抽搐一次。"
+      },
+      {
+        "id": "h4",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "輕微頸痠，無明顯畏光或紫斑，無咳嗽腹瀉。"
+      },
+      {
+        "id": "h5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "偶有唇疱疹，無免疫抑制，未用新藥。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識與認知",
+        "cost": 10,
+        "result": "混亂、定向感差，短期記憶受損，言語偶有找詞困難。"
+      },
+      {
+        "id": "e2",
+        "label": "神經學檢查",
+        "cost": 10,
+        "result": "無明顯肢體無力，左側顏面輕微抽動，腱反射對稱。"
+      },
+      {
+        "id": "e3",
+        "label": "腦膜徵象",
+        "cost": 10,
+        "result": "頸部柔軟，Kernig 徵象陰性。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚與口腔",
+        "cost": 10,
+        "result": "唇邊有結痂小水泡，無全身皮疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-herpes-encephalitis-diff-1",
+      "name": "細菌腦膜炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與細菌腦膜炎重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-herpes-encephalitis-diff-2",
+      "name": "自體免疫腦炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與自體免疫腦炎重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-herpes-encephalitis-diff-3",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與中風重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-herpes-encephalitis-diff-4",
+      "name": "代謝異常",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與代謝異常重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "herpes-encephalitis",
+    "name": "疱疹性腦炎",
+    "englishName": "Herpes simplex encephalitis",
+    "keyClues": [
+      "顳葉徵象",
+      "意識改變",
+      "CSF淋巴球"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "腦部 MRI",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 60,
+      "result": "單側顳葉內側與島葉 T2/FLAIR 高訊號，伴腫脹。",
+      "interpretation": "顳葉受累支持疱疹病毒腦炎的典型分布。"
+    },
+    {
+      "id": "inv-2",
+      "name": "腰椎穿刺與 HSV PCR",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "腦脊髓液淋巴球 predominance、蛋白略高、糖正常，HSV PCR 陽性。",
+      "interpretation": "分子檢測確認病原，淋巴球型腦脊髓液區別細菌性。"
+    },
+    {
+      "id": "inv-3",
+      "name": "腦電圖 EEG",
+      "category": "neurophysiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "顳區週期性放電與慢波。",
+      "interpretation": "支持顳葉功能異常與癲癇風險。"
+    },
+    {
+      "id": "inv-4",
+      "name": "床邊血糖與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "血糖與鈉鉀大致正常。",
+      "interpretation": "排除常見代謝性意識改變。"
+    },
+    {
+      "id": "inv-5",
+      "name": "CBC 與生化",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "白血球輕微升高，腎功能正常。",
+      "interpretation": "作為抗病毒治療前基準。"
+    },
+    {
+      "id": "inv-6",
+      "name": "頭部 CT",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 20,
+      "result": "顳葉低密度變化不明顯，無出血。",
+      "interpretation": "CT 正常不能排除早期腦炎，MRI 更敏感。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "懷疑即儘早給經驗性抗病毒藥 acyclovir，不要等待 PCR 結果，並依腎功能調整。",
+      "處理抽搐與氣道，給抗癲癇藥評估並持續神經監測。",
+      "同時評估細菌性腦膜炎覆蓋與加護病房需求。"
+    ],
+    "avoid": [
+      "不要因等待 MRI／PCR 延誤抗病毒治療",
+      "避免只以精神症狀解釋而延誤神經評估"
+    ],
+    "consultation": [
+      "神經內科",
+      "感染科"
+    ],
+    "disposition": "住院，視意識與抽搐評估加護病房",
+    "followUp": [
+      "認知與記憶復健評估",
+      "抗癲癇藥與腦電圖追蹤"
+    ],
+    "redFlags": [
+      "反覆抽搐或意識惡化",
+      "高燒不退",
+      "新出現肢體無力"
+    ]
+  },
+  "explanation": "發燒加上行為與記憶改變、嗅覺異常與抽搐，指向顳葉受累的腦炎而非單純腦膜炎；MRI 顳葉病灶與腦脊髓液 HSV PCR 陽性確立診斷。早期 acyclovir 是預後關鍵，檢查不可延誤治療。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "日本腦炎防治工作手冊",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Category/MPage/3j1RMBZIiJURZV8hdvkDCA",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

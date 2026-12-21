@@ -1,0 +1,293 @@
+{
+  "id": "emergency-catalog-em-med-23",
+  "version": 1,
+  "setting": "emergency",
+  "title": "住院一週後單側腿腫痛、血小板下降",
+  "chiefComplaint": "「住院打針一週後，我的左腿腫起來又痛，醫師說血小板掉很多。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "血小板低下",
+    "血栓",
+    "肝素",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "住院中，肝素抗凝／預防血栓"
+    ],
+    "medications": [
+      "肝素（注射）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一名住院使用肝素約一週的病患，血小板下降超過一半，並出現單側腿腫痛而非出血，轉急診／會診評估。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.6
+      ],
+      "hr": [
+        88,
+        114
+      ],
+      "sbp": [
+        104,
+        140
+      ],
+      "dbp": [
+        64,
+        90
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "暴露時間軸",
+        "cost": 5,
+        "result": "肝素使用約八天後血小板明顯下降，腿部症狀隨後出現。"
+      },
+      {
+        "id": "history-2",
+        "label": "腿部症狀",
+        "cost": 5,
+        "result": "單側小腿腫脹疼痛，無外傷，活動後更脹。"
+      },
+      {
+        "id": "history-3",
+        "label": "出血徵象",
+        "cost": 5,
+        "result": "無牙齦出血、血尿或瘀青增加。"
+      },
+      {
+        "id": "history-4",
+        "label": "住院背景",
+        "cost": 5,
+        "result": "因內科疾病住院臥床，接受血栓預防。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去血小板紀錄",
+        "cost": 5,
+        "result": "入院時血小板正常，近期趨勢快速下降。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "下肢檢查",
+        "cost": 10,
+        "result": "單側小腿腫脹壓痛，周徑較對側增加，無明顯紅熱。"
+      },
+      {
+        "id": "exam-2",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "無瘀青、出血點或壞死。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "呼吸稍快，肺部清晰，無胸痛。"
+      },
+      {
+        "id": "exam-4",
+        "label": "腹部與其他",
+        "cost": 10,
+        "result": "腹部柔軟，無脾臟腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-med-23-diff-1",
+      "name": "敗血症DIC",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "血小板下降與血栓可見於DIC"
+      ],
+      "opposingFeatures": [
+        "無敗血症與出血圖像，時間軸與肝素暴露吻合"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-23-diff-2",
+      "name": "其他藥物血小板低下",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "其他藥物亦可致血小板低下"
+      ],
+      "opposingFeatures": [
+        "下降幅度與血栓矛盾現象較支持肝素相關機轉"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-23-diff-3",
+      "name": "術後血小板下降",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "術後血小板可暫時下降"
+      ],
+      "opposingFeatures": [
+        "降幅超過一半且合併新血栓，不宜僅歸因術後"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-23-diff-4",
+      "name": "抗磷脂症候群",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "血栓原因之一"
+      ],
+      "opposingFeatures": [
+        "急性時間軸與肝素暴露更吻合"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-med-23",
+    "name": "肝素誘發血小板低下合併血栓",
+    "englishName": "Heparin-induced thrombocytopenia with thrombosis",
+    "keyClues": [
+      "肝素暴露5至14天",
+      "血小板降幅大",
+      "矛盾性血栓"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "4Ts評分與血小板趨勢",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "血小板降幅超過一半，時機在暴露後5至14天，合併新血栓。",
+      "interpretation": "臨床評分高，須立即停用肝素並送檢確認。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "PF4-heparin抗體",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 1440,
+      "result": "抗體檢測陽性（結果回報後確認）。",
+      "interpretation": "支持免疫介導機轉；治療不應等待結果才啟動。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "功能試驗（專科送檢）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 50,
+      "timeMinutes": 2880,
+      "result": "送至專門實驗室確認血小板活化。",
+      "interpretation": "提高診斷特異性，供後續註記與衛教。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "下肢靜脈超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 45,
+      "result": "單側深部靜脈血栓形成。",
+      "interpretation": "證實矛盾性血栓，決定抗凝策略。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "CBC、凝血與纖維蛋白原",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 45,
+      "result": "血小板低，凝血與纖維蛋白原未呈DIC圖像。",
+      "interpretation": "不支持DIC為主因。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "肺栓塞評估（視症狀影像）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 50,
+      "timeMinutes": 60,
+      "result": "無胸痛與明顯缺氧，依臨床評估安排。",
+      "interpretation": "血栓病患須警覺肺栓塞。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用所有肝素來源，包括沖洗液與含肝素塗層器材。",
+      "勿常規輸血小板，會診血液科改用非肝素抗凝治療。",
+      "在病歷註記肝素相關不良反應，衛教病患日後主動告知。"
+    ],
+    "avoid": [
+      "不要繼續任何形式肝素暴露",
+      "不要常規輸血小板處理數字",
+      "不要使用warfarin單獨起始治療而不經專科評估"
+    ],
+    "consultation": [
+      "血液科",
+      "血管醫學／心臟科",
+      "藥師"
+    ],
+    "disposition": "住院抗凝治療與血栓監測",
+    "followUp": [
+      "血液科追蹤血小板恢復與抗凝期間",
+      "衛教避免肝素再暴露並攜帶註記卡"
+    ],
+    "redFlags": [
+      "胸痛、呼吸困難或咳血",
+      "腿部腫痛快速加重",
+      "出血徵象"
+    ]
+  },
+  "explanation": "肝素暴露5至14天後血小板下降超過一半，卻出現矛盾性靜脈血栓，符合肝素誘發血小板低下合併血栓。敗血症DIC多有感染與出血圖像；術後下降通常幅度較小且無新血栓；抗磷脂症候群缺乏急性時間軸。處置為停用所有肝素、避免常規輸血小板、血液科指導非肝素抗凝。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "American Society of Hematology 2018 guidelines: heparin-induced thrombocytopenia",
+      "publisher": "American Society of Hematology / Blood Advances",
+      "url": "https://ashpublications.org/bloodadvances/article/2/22/3360/16129/American-Society-of-Hematology-2018-guidelines-for",
+      "sourceRegion": "global",
+      "country": "Global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

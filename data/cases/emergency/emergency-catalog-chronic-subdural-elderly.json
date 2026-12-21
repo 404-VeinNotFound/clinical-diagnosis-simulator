@@ -1,0 +1,292 @@
+{
+  "id": "emergency-catalog-chronic-subdural-elderly",
+  "version": 1,
+  "setting": "emergency",
+  "title": "老人數週頭痛步態不穩",
+  "chiefComplaint": "「他這幾週走路越來越不穩，頭也悶悶痛，常常想睡覺。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "老年",
+    "神經",
+    "頭部外傷"
+  ],
+  "patient": {
+    "ageRange": [
+      70,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "心房顫動"
+    ],
+    "medications": [
+      "抗凝血藥",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡長者數週來漸進頭痛、步態不穩與嗜睡，家屬回想約一個月前曾輕微撞到頭，當時未就醫；近期記憶與反應也變慢。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.0
+      ],
+      "hr": [
+        62,
+        88
+      ],
+      "sbp": [
+        130,
+        170
+      ],
+      "dbp": [
+        70,
+        95
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "症狀時間軸",
+        "cost": 5,
+        "result": "頭痛與步態不穩已數週，逐漸加重，近幾日嗜睡。"
+      },
+      {
+        "id": "history-2",
+        "label": "外傷史",
+        "cost": 5,
+        "result": "約一個月前輕微撞擊頭部，無昏迷，未就醫。"
+      },
+      {
+        "id": "history-3",
+        "label": "用藥與酒精",
+        "cost": 5,
+        "result": "服用抗凝血藥，偶爾飲酒；近期無停藥。"
+      },
+      {
+        "id": "history-4",
+        "label": "神經症狀",
+        "cost": 5,
+        "result": "左側手腳較無力，反應慢，無抽搐。"
+      },
+      {
+        "id": "history-5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "無發燒，無體重明顯減輕，無嘔吐。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "意識與認知",
+        "cost": 10,
+        "result": "嗜睡但可喚醒，定向感差，注意力不集中。"
+      },
+      {
+        "id": "exam-2",
+        "label": "運動與步態",
+        "cost": 10,
+        "result": "左側肌力略弱，步態寬基不穩，需扶持。"
+      },
+      {
+        "id": "exam-3",
+        "label": "瞳孔與眼底評估",
+        "cost": 10,
+        "result": "瞳孔對稱對光反應存在，無明顯眼球偏斜。"
+      },
+      {
+        "id": "exam-4",
+        "label": "頭皮與一般",
+        "cost": 10,
+        "result": "頭皮無新傷口，心肺正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-chronic-subdural-elderly-diff-1",
+      "name": "失智症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "認知步態變差可重疊"
+      ],
+      "opposingFeatures": [
+        "數週進展與嗜睡頭痛不典型"
+      ]
+    },
+    {
+      "id": "emergency-catalog-chronic-subdural-elderly-diff-2",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "無力與認知變化可重疊"
+      ],
+      "opposingFeatures": [
+        "亞急性進展非突發血管事件"
+      ]
+    },
+    {
+      "id": "emergency-catalog-chronic-subdural-elderly-diff-3",
+      "name": "腦腫瘤",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "頭痛無力需考慮"
+      ],
+      "opposingFeatures": [
+        "外傷與抗凝血背景更指向出血"
+      ]
+    },
+    {
+      "id": "emergency-catalog-chronic-subdural-elderly-diff-4",
+      "name": "譫妄",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "混亂嗜睡可重疊"
+      ],
+      "opposingFeatures": [
+        "局灶無力與步態變化需影像排除"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "chronic-subdural-elderly",
+    "name": "慢性硬腦膜下血腫",
+    "englishName": "Chronic subdural hematoma",
+    "keyClues": [
+      "亞急性認知步態變化",
+      "抗凝血/酒精風險",
+      "高齡、輕微外傷數週後亞急性頭痛、認知步態變化與嗜睡，加上抗凝血風險，典型指向慢性硬腦膜下血腫"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "頭部 CT（無顯影）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 45,
+      "result": "右側新月形低密度至等密度積液，壓迫腦實質並中線偏移。",
+      "interpretation": "亞急性至慢性硬腦膜下積血典型影像。"
+    },
+    {
+      "id": "inv-2",
+      "name": "凝血功能與血小板",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "凝血時間延長，與抗凝血藥相關。",
+      "interpretation": "手術與逆轉評估所需。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC、電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血紅素尚可，腎功能輕度異常。",
+      "interpretation": "術前與用藥評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "心電圖 ECG",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "心房顫動，心室率控制尚可。",
+      "interpretation": "抗凝血決策與術前評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "腦部 MRI（必要時）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "CT 已足夠初步決策，MRI 依神外評估。",
+      "interpretation": "區分腫瘤或等密度血腫時有用。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血糖與血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血糖正常，無酸中毒。",
+      "interpretation": "排除代謝性意識改變。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "神經外科緊急會診，評估鑽孔引流等手術與觀察策略",
+      "依專科處理抗凝血藥與逆轉評估，監測意識與瞳孔",
+      "跌倒預防、頭部抬高與避免用力，監測神經惡化"
+    ],
+    "avoid": [
+      "避免未評估即自行停用或繼續抗凝血藥",
+      "避免鎮靜掩蓋神經變化"
+    ],
+    "consultation": [
+      "神經外科",
+      "心臟科（抗凝血）",
+      "老年醫學"
+    ],
+    "disposition": "住院（神經外科病房或加護監測）",
+    "followUp": [
+      "術後影像與復發監測",
+      "抗凝血恢復時機與跌倒預防計畫"
+    ],
+    "redFlags": [
+      "意識惡化、嘔吐、瞳孔不等大",
+      "抽搐或無力加重",
+      "劇烈頭痛"
+    ]
+  },
+  "explanation": "高齡、輕微外傷數週後亞急性頭痛、認知步態變化與嗜睡，加上抗凝血風險，典型指向慢性硬腦膜下血腫。CT 新月形積液與中線偏移支持診斷。失智、腫瘤與中風需鑑別，但時間軸與影像可區分；下一步神外評估引流與抗凝血處理。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Care for Head Injury 頭部外傷照護",
+      "publisher": "中國醫藥大學附設醫院",
+      "url": "https://cmuh.org.tw/HealthEdus/Detail_EN?no=9130",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與情境均為虛構合成，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與用藥處置原則。"
+  }
+}

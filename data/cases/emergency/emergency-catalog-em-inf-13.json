@@ -1,0 +1,263 @@
+{
+  "id": "emergency-catalog-em-inf-13",
+  "version": 1,
+  "setting": "emergency",
+  "title": "數週發燒新雜音與手指疼痛結節",
+  "chiefComplaint": "「醫生，我發燒好幾週了，手指長痛痛的結節，腰也痛、尿有血。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "blood-culture",
+    "embolism",
+    "fever",
+    "heart-murmur",
+    "infection"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      75
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "患者數週來反覆發燒、倦怠與體重下降，聽診發現新心雜音，手指疼痛結節，腰痛合併血尿。",
+    "vitals": {
+      "temp": [
+        37.8,
+        38.8
+      ],
+      "hr": [
+        96,
+        116
+      ],
+      "sbp": [
+        104,
+        128
+      ],
+      "dbp": [
+        62,
+        80
+      ],
+      "spo2": [
+        96,
+        100
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發燒病程",
+        "cost": 5,
+        "result": "三週來每日發燒至 38.5 度，夜間盜汗，體重下降。"
+      },
+      {
+        "id": "history-2",
+        "label": "心臟與牙科史",
+        "cost": 5,
+        "result": "已知二尖瓣脫垂，近期曾拔牙，未預防性抗生素。"
+      },
+      {
+        "id": "history-3",
+        "label": "皮膚與指甲",
+        "cost": 5,
+        "result": "手指指腹疼痛紅色結節，指甲下有線狀出血。"
+      },
+      {
+        "id": "history-4",
+        "label": "腰痛血尿",
+        "cost": 5,
+        "result": "左腰鈍痛兩天，尿液呈茶色，無排尿灼熱。"
+      },
+      {
+        "id": "history-5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "倦怠、食慾差，偶有左上腹痛，無咳嗽。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "心臟聽診",
+        "cost": 10,
+        "result": "心尖部新收縮期雜音，心跳偏快，無肺水腫。"
+      },
+      {
+        "id": "exam-2",
+        "label": "皮膚四肢",
+        "cost": 10,
+        "result": "指腹疼痛結節、甲下出血，手掌有無痛紅斑。"
+      },
+      {
+        "id": "exam-3",
+        "label": "腹部與腰部",
+        "cost": 10,
+        "result": "左肋脊角輕敲痛，脾臟可觸及。"
+      },
+      {
+        "id": "exam-4",
+        "label": "神經與眼睛",
+        "cost": 10,
+        "result": "意識清楚，無局部缺損，眼底見視網膜出血點。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-inf-13-diff-1",
+      "name": "腎盂腎炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-13-diff-2",
+      "name": "血管炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-em-inf-13-diff-3",
+      "name": "肺炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-em-inf-13-diff-4",
+      "name": "敗血症其他來源",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "em-inf-13",
+    "name": "感染性心內膜炎併栓塞",
+    "englishName": "Infective endocarditis with embolism",
+    "keyClues": [
+      "持續發燒與新雜音",
+      "Osler結節/甲下出血",
+      "栓塞症狀"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血液培養三套",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 1440,
+      "result": "抗生素前三套培養均長出草綠色鏈球菌。",
+      "interpretation": "持續菌血症是診斷核心，必須在抗生素前抽取。"
+    },
+    {
+      "id": "inv-2",
+      "name": "經胸心臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "二尖瓣贅生物約 1.2 公分，中度逆流。",
+      "interpretation": "確認瓣膜病灶與功能影響。"
+    },
+    {
+      "id": "inv-3",
+      "name": "經食道心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "贅生物活動性高，無瓣周膿瘍。",
+      "interpretation": "提高敏感度並評估手術適應症。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血液常規與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "貧血、白血球上升、CRP 高，肌酸酐輕升。",
+      "interpretation": "慢性感染與腎臟受累。"
+    },
+    {
+      "id": "inv-5",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血尿與蛋白尿，無膿尿。",
+      "interpretation": "栓塞或免疫複合體腎損傷可能。"
+    },
+    {
+      "id": "inv-6",
+      "name": "心電圖與栓塞影像",
+      "category": "cardiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 90,
+      "result": "心電圖竇性心搏過速，腹部 CT 見脾臟與腎臟梗塞灶。",
+      "interpretation": "評估傳導異常與栓塞範圍。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "抗生素前抽取三套血液培養，之後依嚴重度給予經驗性抗生素並依培養調整。",
+      "心臟科、感染科與心臟外科共同評估手術時機與栓塞風險。",
+      "監測心衰竭、傳導異常與新的栓塞症狀。"
+    ],
+    "avoid": [
+      "避免在抽培養前先給抗生素降低診斷率。",
+      "不要把持續發燒只歸因於泌尿道感染。"
+    ],
+    "consultation": [
+      "心臟科",
+      "感染科",
+      "心臟外科"
+    ],
+    "disposition": "住院治療，心臟外科評估手術適應症。",
+    "followUp": [
+      "完成完整抗生素療程並追蹤心臟超音波，牙科衛教。",
+      "衛教發燒時告知瓣膜病史並及早就醫。"
+    ],
+    "redFlags": [
+      "呼吸困難、胸痛或意識改變",
+      "肢體無力、劇烈腹痛或血尿加劇"
+    ]
+  },
+  "explanation": "數週發燒、新心雜音、指腹疼痛結節與甲下出血，加上脾腎栓塞表現，符合感染性心內膜炎併栓塞；持續菌血症與瓣膜贅生物是診斷支柱。需與血管炎、腎盂腎炎等區分，並及早多專科評估手術時機。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "以腰痛合併發燒表現之感染性心內膜炎病例討論",
+      "publisher": "台灣專科護理師學刊",
+      "url": "http://www.tnpa.org.tw/advanced/files/(5)97.pdf?v=20180830",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例情節為合成原創，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄的主題、關鍵線索與來源方向合成原創病例，病患情節為虛構且已去識別化，未複製來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

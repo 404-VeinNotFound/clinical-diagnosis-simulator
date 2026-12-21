@@ -1,0 +1,286 @@
+{
+  "id": "family-medicine-catalog-gross-hematuria-older",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "無痛肉眼血尿兩天、尿中有血塊",
+  "chiefComplaint": "「這兩天尿出來整泡都是紅的，還有小血塊，可是完全不會痛。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "泌尿",
+    "肉眼血尿",
+    "吸菸",
+    "癌症警訊"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "長期吸菸"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位老年病患因兩天無痛肉眼血尿就診，長期吸菸，排尿無灼熱也無頻尿，擔心只是吃太補或上火。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        110,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "血尿型態",
+        "cost": 5,
+        "result": "全程肉眼血尿，顏色鮮紅至暗紅，偶有小血塊，無排尿疼痛。"
+      },
+      {
+        "id": "history-2",
+        "label": "泌尿症狀",
+        "cost": 5,
+        "result": "無頻尿、尿急、灼熱、腰痛或尿流明顯變細。"
+      },
+      {
+        "id": "history-3",
+        "label": "暴露史",
+        "cost": 5,
+        "result": "吸菸數十年，過去工作曾接觸染料化學物質。"
+      },
+      {
+        "id": "history-4",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "無發燒、體重下降、水腫或泡沫尿明顯增加。"
+      },
+      {
+        "id": "history-5",
+        "label": "藥物與過去史",
+        "cost": 5,
+        "result": "未服用抗凝血藥，無腎結石或泌尿手術史。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般檢查",
+        "cost": 10,
+        "result": "生命徵象穩定，無明顯貧血外觀或水腫。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腹部與膀胱",
+        "cost": 10,
+        "result": "腹部柔軟，膀胱無膨脹，雙側肋脊角無敲痛。"
+      },
+      {
+        "id": "exam-3",
+        "label": "外生殖器與尿道口",
+        "cost": 10,
+        "result": "尿道口無分泌物或外傷。"
+      },
+      {
+        "id": "exam-4",
+        "label": "淋巴與皮膚",
+        "cost": 10,
+        "result": "無淋巴結腫大或紫斑。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-gross-hematuria-older-diff-1",
+      "name": "泌尿道感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "血尿常見原因"
+      ],
+      "opposingFeatures": [
+        "無灼熱頻尿發燒，不能以感染解釋而延誤"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-gross-hematuria-older-diff-2",
+      "name": "結石",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "可造成血尿"
+      ],
+      "opposingFeatures": [
+        "無絞痛，血塊與無痛表現需排除腫瘤"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-gross-hematuria-older-diff-3",
+      "name": "攝護腺肥大",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "老年排尿與血尿重疊"
+      ],
+      "opposingFeatures": [
+        "無阻塞症狀，仍需完整泌尿評估"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-gross-hematuria-older-diff-4",
+      "name": "腎絲球疾病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "血尿來源之一"
+      ],
+      "opposingFeatures": [
+        "無水腫高血壓泡沫尿，血塊較支持泌尿道來源"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "gross-hematuria-older",
+    "name": "肉眼血尿（老年）",
+    "englishName": "Gross hematuria in older adult",
+    "keyClues": [
+      "無痛血尿",
+      "血塊",
+      "吸菸/職業暴露",
+      "無感染症狀"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "尿液分析與尿沉渣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "紅血球大量增加，白血球與亞硝酸鹽不明顯，蛋白輕微。",
+      "interpretation": "確認血尿且感染證據不足。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "尿液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 2880,
+      "result": "培養無顯著菌生長。",
+      "interpretation": "不支持感染為唯一原因。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "腎功能與血液常規",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血紅素與肌酸酐大致正常。",
+      "interpretation": "評估出血量與腎功能。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "膀胱鏡檢查（泌尿科安排）",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 30,
+      "result": "膀胱內壁見局部異常隆起病灶，安排切片評估。",
+      "interpretation": "直接檢查下泌尿道腫瘤等病變。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "上泌尿道影像（CT 泌尿攝影等）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 45,
+      "timeMinutes": 45,
+      "result": "評估腎臟與輸尿管，未見明顯結石阻塞，等待專科判讀。",
+      "interpretation": "排除上泌尿道腫瘤與結石。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "尿液細胞學",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 2880,
+      "result": "檢體送驗追蹤，結果需結合膀胱鏡判讀。",
+      "interpretation": "輔助惡性細胞評估，不能取代內視鏡。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "明確說明無痛肉眼血尿需快速泌尿科評估，不以觀察或抗生素試驗取代檢查",
+      "衛教血塊阻塞、尿不出來或頭暈時立即急診",
+      "戒菸衛教並記錄職業暴露，安排膀胱鏡與上泌尿影像"
+    ],
+    "avoid": [
+      "避免自行服用止血藥或草藥延誤檢查",
+      "避免因血尿自行消失而取消評估"
+    ],
+    "consultation": [
+      "泌尿科",
+      "腎臟科（蛋白尿、腎功能異常或腎絲球徵象時）"
+    ],
+    "disposition": "門診快速轉介泌尿科；血塊滯留或大量出血轉急診",
+    "followUp": [
+      "一至兩週內完成泌尿科評估並追蹤切片影像",
+      "戒菸追蹤與血尿日誌"
+    ],
+    "redFlags": [
+      "尿不出來、下腹脹痛",
+      "大量血塊、頭暈心悸",
+      "腰痛發燒或尿量減少"
+    ]
+  },
+  "explanation": "老年、吸菸史合併無痛肉眼血尿與血塊，是泌尿道惡性腫瘤的重要警訊。即使感染、結石與攝護腺肥大也可能出血，無感染症狀時不可延誤。標準方向是尿檢培養、腎功能、膀胱鏡與上泌尿道影像的完整評估。",
+  "sources": [
+    {
+      "title": "泌尿部-常見病症",
+      "publisher": "臺北榮民總醫院泌尿部",
+      "url": "https://wd.vghtpe.gov.tw/gu/Fpage.action?muid=7",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

@@ -1,0 +1,291 @@
+{
+  "id": "inpatient-catalog-low-rectal-leak-pelvic-abscess",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "直腸手術後骨盆痛、肛門滲液",
+  "chiefComplaint": "低位直腸手術後第 7 天，病人骨盆疼痛、一直想解便、肛門滲出膿液又發燒。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "吻合口",
+    "骨盆膿瘍",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "低位直腸吻合術後第 7 天",
+      "保護性造口"
+    ],
+    "medications": [
+      "術後抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "低位直腸吻合術後第 7 天，病人裡急後重、尿頻，骨盆引流液變膿性，體溫反覆升高。",
+    "vitals": {
+      "temp": [
+        38.2,
+        38.8
+      ],
+      "hr": [
+        102,
+        118
+      ],
+      "sbp": [
+        102,
+        122
+      ],
+      "dbp": [
+        60,
+        76
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "骨盆症狀",
+        "cost": 5,
+        "result": "骨盆深部疼痛，裡急後重，一直有便意。"
+      },
+      {
+        "id": "h2",
+        "label": "肛門滲液",
+        "cost": 5,
+        "result": "肛門滲出膿性液體，量增加。"
+      },
+      {
+        "id": "h3",
+        "label": "泌尿症狀",
+        "cost": 5,
+        "result": "尿頻、解尿不適，無明顯尿痛。"
+      },
+      {
+        "id": "h4",
+        "label": "發燒症狀",
+        "cost": 5,
+        "result": "反覆發燒，食慾差。"
+      },
+      {
+        "id": "h5",
+        "label": "造口情形",
+        "cost": 5,
+        "result": "保護性造口輸出正常，腹部輕脹。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "下腹輕壓痛，無瀰漫腹膜炎。"
+      },
+      {
+        "id": "e2",
+        "label": "肛門檢查",
+        "cost": 10,
+        "result": "肛門口膿性滲液，吻合口觸診壓痛（外科評估）。"
+      },
+      {
+        "id": "e3",
+        "label": "引流評估",
+        "cost": 10,
+        "result": "骨盆引流液膿性混濁。"
+      },
+      {
+        "id": "e4",
+        "label": "造口檢查",
+        "cost": 10,
+        "result": "造口粉紅，輸出正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-low-rectal-leak-pelvic-abscess-diff-1",
+      "name": "泌尿道感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-low-rectal-leak-pelvic-abscess-diff-2",
+      "name": "SSI",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-low-rectal-leak-pelvic-abscess-diff-3",
+      "name": "腸阻塞",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-low-rectal-leak-pelvic-abscess-diff-4",
+      "name": "前列腺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "low-rectal-leak-pelvic-abscess",
+    "name": "低位直腸吻合漏合併骨盆膿瘍",
+    "englishName": "Low rectal leak with pelvic abscess",
+    "keyClues": [
+      "裡急後重",
+      "尿頻",
+      "引流膿性"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "骨盆電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "吻合口周圍積液積氣，骨盆膿瘍形成。",
+      "interpretation": "定位滲漏與膿瘍範圍。"
+    },
+    {
+      "id": "inv2",
+      "name": "骨盆磁振造影",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "膿瘍與吻合口關係清楚。",
+      "interpretation": "引流路徑規劃。"
+    },
+    {
+      "id": "inv3",
+      "name": "引流液培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "腸道混合菌生長。",
+      "interpretation": "指導抗生素。"
+    },
+    {
+      "id": "inv4",
+      "name": "血液常規與 CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "WBC 與 CRP 上升不降。",
+      "interpretation": "感染持續指標。"
+    },
+    {
+      "id": "inv5",
+      "name": "尿液常規與培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "尿液輕微發炎，培養無菌生長。",
+      "interpretation": "尿頻較可能源於骨盆刺激而非泌尿感染。"
+    },
+    {
+      "id": "inv6",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐正常。",
+      "interpretation": "用藥與造影評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "給予抗生素並外科評估經皮或經肛引流膿瘍。",
+      "評估保護性造口功能，必要時調整引流管。",
+      "監測發燒、骨盆痛與引流量，營養支持。"
+    ],
+    "avoid": [
+      "僅當泌尿道感染治療",
+      "未引流膿瘍僅用抗生素"
+    ],
+    "consultation": [
+      "大腸直腸外科",
+      "介入放射科",
+      "感染科"
+    ],
+    "disposition": "住院治療至膿瘍引流穩定後出院追蹤。",
+    "followUp": [
+      "引流量與體溫",
+      "吻合口癒合影像追蹤"
+    ],
+    "redFlags": [
+      "高燒低血壓",
+      "骨盆痛加劇或尿滯留",
+      "造口輸出異常"
+    ]
+  },
+  "explanation": "低位直腸吻合後骨盆痛、裡急後重、肛門膿性滲液與影像骨盆膿瘍，指向吻合口滲漏合併骨盆膿瘍。泌尿道感染培養通常陽性且無肛門膿液。處置為抗生素合併引流與造口評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "達文西大腸直腸手術：骨盆腔深處微創治療與神經功能保護",
+      "publisher": "臺北市立萬芳醫院",
+      "url": "https://www.wanfang.gov.tw/departments/education/post/1de875fd30bd0d9c",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

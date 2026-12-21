@@ -1,0 +1,284 @@
+{
+  "id": "family-medicine-catalog-bph-luts",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "夜尿多次、尿流變細與排尿遲疑數年",
+  "chiefComplaint": "「晚上要起來尿三四次，尿流很細，要等很久才尿得出來。」",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "泌尿",
+    "夜尿",
+    "老年男性",
+    "下泌尿症狀"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      90
+    ],
+    "sex": "male",
+    "background": [
+      "高血壓"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位老年男性因數年逐漸加重的夜尿、頻尿與尿流變細就診，白天常覺得尿不乾淨，擔心是否為攝護腺癌。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        110,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "排尿症狀型態",
+        "cost": 5,
+        "result": "夜尿三次、尿流細弱、排尿遲疑與間斷，尿後滴漏，逐年加重。"
+      },
+      {
+        "id": "history-2",
+        "label": "急迫與漏尿",
+        "cost": 5,
+        "result": "偶有尿急，但無明顯急迫性漏尿；咳嗽時不漏尿。"
+      },
+      {
+        "id": "history-3",
+        "label": "警訊症狀",
+        "cost": 5,
+        "result": "無血尿、發燒、排尿灼熱或完全尿不出來。"
+      },
+      {
+        "id": "history-4",
+        "label": "水分與藥物",
+        "cost": 5,
+        "result": "睡前喝茶，服用降血壓藥；無利尿劑或感冒藥誘發。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "無糖尿病、神經疾病或尿道手術，家族無攝護腺癌。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般與腹部",
+        "cost": 10,
+        "result": "下腹無明顯膀胱膨脹，腹部柔軟。"
+      },
+      {
+        "id": "exam-2",
+        "label": "肛門指診攝護腺",
+        "cost": 10,
+        "result": "攝護腺均勻增大、質地有彈性，無硬結節或壓痛。"
+      },
+      {
+        "id": "exam-3",
+        "label": "外生殖器與尿道口",
+        "cost": 10,
+        "result": "尿道口無分泌物或狹窄外觀。"
+      },
+      {
+        "id": "exam-4",
+        "label": "神經學檢查",
+        "cost": 10,
+        "result": "下肢肌力與會陰感覺正常，肛門括約肌張力正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-bph-luts-diff-1",
+      "name": "攝護腺癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "老年男性排尿症狀重疊"
+      ],
+      "opposingFeatures": [
+        "攝護腺均勻增大無硬結，但仍需共享決策評估"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-bph-luts-diff-2",
+      "name": "膀胱過動症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "尿急頻尿重疊"
+      ],
+      "opposingFeatures": [
+        "阻塞症狀與尿流細弱更突出"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-bph-luts-diff-3",
+      "name": "泌尿道感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "頻尿重疊"
+      ],
+      "opposingFeatures": [
+        "無灼熱發燒，病程數年緩慢"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-bph-luts-diff-4",
+      "name": "尿道狹窄",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "尿流細弱重疊"
+      ],
+      "opposingFeatures": [
+        "無尿道外傷或感染史，攝護腺增大"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "bph-luts",
+    "name": "良性攝護腺肥大",
+    "englishName": "Benign prostatic hyperplasia",
+    "keyClues": [
+      "阻塞與儲尿症狀",
+      "攝護腺增大",
+      "無血尿發燒"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "國際攝護腺症狀評分 IPSS",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "中重度症狀，夜尿與尿流弱為主要困擾，生活品質受影響。",
+      "interpretation": "量化嚴重度並追蹤治療反應。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無膿尿、血尿或亞硝酸鹽。",
+      "interpretation": "不支持感染或明顯血尿。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "排尿後餘尿量",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "餘尿量中度增加，但未達急性滯留程度。",
+      "interpretation": "評估排空不全與併發症風險。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐與電解質正常。",
+      "interpretation": "排除阻塞影響腎功能。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "PSA 檢測（共享決策）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "與病患討論利弊後檢測，結果輕度上升，需結合體積與年齡判讀。",
+      "interpretation": "協助攝護腺癌風險評估，非單獨診斷。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "攝護腺與腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "攝護腺體積增大，無水腎或膀胱結石。",
+      "interpretation": "支持良性增大並排除上泌尿阻塞。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "衛教睡前減少液體與咖啡因、定時排尿與避免憋尿",
+      "評估 α 阻斷劑等藥物治療原則，注意姿勢性低血壓與交互作用",
+      "說明尿滯留、血尿或反覆感染時需泌尿科轉介"
+    ],
+    "avoid": [
+      "避免自行服用含抗組織胺或去充血劑的感冒藥加重滯留",
+      "避免睡前大量飲水與酒精"
+    ],
+    "consultation": [
+      "泌尿科（症狀重、餘尿高、血尿或藥物無效）"
+    ],
+    "disposition": "門診治療與追蹤；急性尿滯留或腎功能異常轉急診／泌尿科",
+    "followUp": [
+      "四至六週追蹤 IPSS、夜尿與副作用",
+      "定期追蹤餘尿與腎功能"
+    ],
+    "redFlags": [
+      "完全尿不出來、下腹脹痛",
+      "肉眼血尿、發燒或腰痛",
+      "反覆泌尿感染"
+    ]
+  },
+  "explanation": "老年男性數年阻塞與儲尿症狀、攝護腺均勻增大、餘尿增加，符合良性攝護腺肥大。攝護腺癌需以指診與 PSA 共享決策評估；感染與尿道狹窄則缺乏支持證據。處置包括生活衛教、藥物評估與警訊轉介。",
+  "sources": [
+    {
+      "title": "攝護腺肥大症",
+      "publisher": "中國醫藥大學附設醫院",
+      "url": "https://www.cmuh.org.tw/HealthEdus/Detail?no=5644",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

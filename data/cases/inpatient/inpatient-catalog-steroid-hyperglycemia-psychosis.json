@@ -1,0 +1,288 @@
+{
+  "id": "inpatient-catalog-steroid-hyperglycemia-psychosis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "高劑量類固醇後血糖高失眠躁動",
+  "chiefComplaint": "這幾天完全睡不著、很亢奮，血糖也一直高。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "藥物不良反應",
+    "高血糖",
+    "精神症狀",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "自體免疫疾病住院"
+    ],
+    "medications": [
+      "高劑量類固醇"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院高劑量類固醇治療第3天，血糖明顯升高、失眠、情緒亢奮躁動，無發燒感染證據。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        96,
+        116
+      ],
+      "sbp": [
+        128,
+        152
+      ],
+      "dbp": [
+        74,
+        92
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "藥物時序",
+        "cost": 5,
+        "result": "高劑量類固醇第3天，症狀隨劑量出現。"
+      },
+      {
+        "id": "h2",
+        "label": "血糖",
+        "cost": 5,
+        "result": "血糖持續偏高，多尿口渴，過去無糖尿病。"
+      },
+      {
+        "id": "h3",
+        "label": "情緒睡眠",
+        "cost": 5,
+        "result": "失眠、亢奮、話多、易怒，偶有被害想法。"
+      },
+      {
+        "id": "h4",
+        "label": "感染徵象",
+        "cost": 5,
+        "result": "無發燒咳嗽排尿痛，傷口乾淨。"
+      },
+      {
+        "id": "h5",
+        "label": "過去精神史",
+        "cost": 5,
+        "result": "無原發精神病或躁期，甲狀腺正常。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "精神狀態",
+        "cost": 10,
+        "result": "亢奮躁動、注意力分散，定向大致正常。"
+      },
+      {
+        "id": "e2",
+        "label": "身體",
+        "cost": 10,
+        "result": "臉部潮紅，血壓偏高，無甲狀腺腫大。"
+      },
+      {
+        "id": "e3",
+        "label": "感染檢查",
+        "cost": 10,
+        "result": "肺部清澈，腹部柔軟，皮膚無感染。"
+      },
+      {
+        "id": "e4",
+        "label": "神經",
+        "cost": 10,
+        "result": "無局部缺損，無陣攣僵硬。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-steroid-hyperglycemia-psychosis-diff-1",
+      "name": "譫妄",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-steroid-hyperglycemia-psychosis-diff-2",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-steroid-hyperglycemia-psychosis-diff-3",
+      "name": "甲狀腺亢進",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-steroid-hyperglycemia-psychosis-diff-4",
+      "name": "原發精神病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "steroid-hyperglycemia-psychosis",
+    "name": "類固醇高血糖與精神症狀",
+    "englishName": "Steroid-induced hyperglycemia and psychosis",
+    "keyClues": [
+      "劑量相關",
+      "無感染證據",
+      "情緒/睡眠改變"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "血糖監測",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血糖持續300 mg/dL上下，酮體陰性。",
+      "interpretation": "高血糖與藥物時序吻合，無酮酸。"
+    },
+    {
+      "id": "inv2",
+      "name": "電解質腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "鉀偏低，腎功能正常。",
+      "interpretation": "類固醇相關代謝影響監測。"
+    },
+    {
+      "id": "inv3",
+      "name": "感染篩檢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球可因類固醇上升，CRP與培養未指向感染。",
+      "interpretation": "區分敗血症與藥物效應需綜合判讀。"
+    },
+    {
+      "id": "inv4",
+      "name": "藥物劑量核對",
+      "category": "history",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "高劑量且症狀在數日內出現。",
+      "interpretation": "劑量相關性支持因果。"
+    },
+    {
+      "id": "inv5",
+      "name": "甲狀腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "甲狀腺功能正常。",
+      "interpretation": "較不支持甲狀腺亢進。"
+    },
+    {
+      "id": "inv6",
+      "name": "譫妄評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "注意力波動但定向保留，情緒亢奮突出。",
+      "interpretation": "與單純譫妄型態部分重疊需追蹤。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "血糖監測與胰島素治療原則，監測鉀與容量",
+      "與原專科評估類固醇減量速度，不可驟停",
+      "安全環境、睡眠支持，精神科評估短期症狀治療"
+    ],
+    "disposition": "病房加強觀察，症狀嚴重或安全疑慮時轉專科病房",
+    "avoid": [
+      "避免突然停用類固醇",
+      "避免只鎮靜而忽略血糖與感染評估"
+    ],
+    "consultation": [
+      "原治療專科",
+      "精神科",
+      "內分泌科"
+    ],
+    "followUp": [
+      "血糖與情緒睡眠追蹤",
+      "類固醇漸減計畫衛教"
+    ],
+    "redFlags": [
+      "被害想法或衝動行為加重",
+      "血糖失控或酮體陽性",
+      "發燒感染徵象"
+    ]
+  },
+  "explanation": "高劑量類固醇數日內血糖升高合併失眠亢奮，劑量相關且無感染證據，指向藥物誘發代謝與精神症狀；譫妄與敗血症仍須排除，甲狀腺功能正常。處置需平衡原疾病治療、減量評估、血糖控制與安全監測。",
+  "sources": [
+    {
+      "title": "藥品嚴重不良反應通報辦法",
+      "publisher": "衛生福利部食品藥物管理署",
+      "url": "https://www.fda.gov.tw:443/TC/lawContent.aspx?cid=55&id=3568",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

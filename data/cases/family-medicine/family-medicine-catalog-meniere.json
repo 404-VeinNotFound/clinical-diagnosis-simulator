@@ -1,0 +1,285 @@
+{
+  "id": "family-medicine-catalog-meniere",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "反覆眩暈伴單側耳鳴耳悶",
+  "chiefComplaint": "「眩暈一發作就兩小時，右耳嗡嗡叫又悶悶的，聽力好像變差。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "眩暈",
+    "耳鳴",
+    "聽損",
+    "頭暈"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      60
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位成人反覆發作眩暈約2小時，伴單側耳鳴、耳悶與波動性聽力下降，發作時噁心嘔吐，發作間期逐漸恢復。已發作多次。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        68,
+        84
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "眩暈時長",
+        "cost": 5,
+        "result": "每次20分鐘至數小時，本次約2小時。"
+      },
+      {
+        "id": "history-2",
+        "label": "耳部症狀",
+        "cost": 5,
+        "result": "單側耳鳴、耳悶，聽力波動下降。"
+      },
+      {
+        "id": "history-3",
+        "label": "發作型態",
+        "cost": 5,
+        "result": "反覆發作，發作前耳悶加重。"
+      },
+      {
+        "id": "history-4",
+        "label": "神經症狀",
+        "cost": 5,
+        "result": "無複視、肢體無力或言語不清。"
+      },
+      {
+        "id": "history-5",
+        "label": "誘因",
+        "cost": 5,
+        "result": "壓力、睡眠不足、飲食偏鹹時較易發。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "耳鏡",
+        "cost": 10,
+        "result": "耳膜正常，無感染徵象。"
+      },
+      {
+        "id": "exam-2",
+        "label": "聽力粗測",
+        "cost": 10,
+        "result": "患側低頻聽力下降。"
+      },
+      {
+        "id": "exam-3",
+        "label": "眼振與神經",
+        "cost": 10,
+        "result": "發作期水平眼振，神經檢查無局灶缺損。"
+      },
+      {
+        "id": "exam-4",
+        "label": "步態",
+        "cost": 10,
+        "result": "發作時不穩，間期正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-meniere-diff-1",
+      "name": "BPPV",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "姿勢眩暈"
+      ],
+      "opposingFeatures": [
+        "眩暈持續數小時且合併耳鳴耳悶聽損"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-meniere-diff-2",
+      "name": "前庭性偏頭痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "眩暈伴偏頭痛特徵"
+      ],
+      "opposingFeatures": [
+        "有波動聽損與耳悶，偏頭痛特徵不明顯"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-meniere-diff-3",
+      "name": "突發性耳聾",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "單側聽損"
+      ],
+      "opposingFeatures": [
+        "聽損波動反覆而非突發持續"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-meniere-diff-4",
+      "name": "聽神經瘤",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "單側耳鳴聽損"
+      ],
+      "opposingFeatures": [
+        "需影像排除，但反覆波動型態較典型"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "meniere",
+    "name": "梅尼爾氏症",
+    "englishName": "Meniere disease",
+    "keyClues": [
+      "20分-12小時眩暈",
+      "低頻聽損",
+      "耳悶",
+      "眩暈20分鐘至12小時",
+      "單側耳鳴耳悶"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-meniere-inv-1",
+      "name": "純音聽力檢查",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "患側低頻感音神經性聽損。",
+      "interpretation": "低頻聽損是重要診斷線索並追蹤進展。"
+    },
+    {
+      "id": "family-medicine-catalog-meniere-inv-2",
+      "name": "耳鏡檢查",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "正常。",
+      "interpretation": "排除中耳炎、耳垢等原因。"
+    },
+    {
+      "id": "family-medicine-catalog-meniere-inv-3",
+      "name": "神經學檢查",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 15,
+      "result": "無局灶缺損。",
+      "interpretation": "排除中樞原因。"
+    },
+    {
+      "id": "family-medicine-catalog-meniere-inv-4",
+      "name": "眩暈耳症狀日記",
+      "category": "clinical",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "發作頻率與耳悶相關。",
+      "interpretation": "評估治療反應與誘因。"
+    },
+    {
+      "id": "family-medicine-catalog-meniere-inv-5",
+      "name": "內耳／腦部 MRI",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 50,
+      "timeMinutes": 120,
+      "result": "安排排除後顱窩病灶。",
+      "interpretation": "單側聽損需排除聽神經瘤等。"
+    },
+    {
+      "id": "family-medicine-catalog-meniere-inv-6",
+      "name": "甲狀腺與代謝檢查",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "大致正常。",
+      "interpretation": "依全身症狀排除代謝因素。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "急性發作短期止暈止吐，休息防跌倒",
+      "低鹽飲食、規律睡眠、避誘因衛教",
+      "轉耳鼻喉科規劃長期預防與聽力追蹤"
+    ],
+    "disposition": "門診追蹤轉介；持續嘔吐脫水或神經紅旗急診",
+    "avoid": [
+      "避免長期自行使用止暈藥",
+      "避免高鹽與過量咖啡因酒精"
+    ],
+    "consultation": [
+      "耳鼻喉科"
+    ],
+    "followUp": [
+      "聽力定期追蹤",
+      "發作日記與預防治療評估"
+    ],
+    "redFlags": [
+      "突發持續聽力喪失",
+      "複視肢體無力",
+      "持續嘔吐脫水"
+    ]
+  },
+  "explanation": "反覆20分鐘至12小時眩暈，合併單側耳鳴、耳悶與波動低頻聽損，最符合梅尼爾氏症。與 BPPV 差異在時長與耳部症狀。需聽力檢查、耳鼻喉轉介與排除聽神經瘤。",
+  "sources": [
+    {
+      "title": "暈眩症原因、看哪科、舒緩方法",
+      "publisher": "好醫師（台灣）",
+      "url": "https://www.haodoctors.com/vertigo/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源事實合成原創病例，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、藥物原則與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

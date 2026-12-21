@@ -1,0 +1,295 @@
+{
+  "id": "inpatient-catalog-hypercalcemia-malignancy",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "多尿便秘混亂血鈣高",
+  "chiefComplaint": "癌症病人多尿、便秘、混亂，血鈣 13.5，腎功能也變差。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "高血鈣",
+    "癌症",
+    "混亂",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "惡性腫瘤",
+      "骨轉移待評估"
+    ],
+    "medications": [
+      "止痛藥",
+      "鈣片"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "已知癌症住院病人多尿、口渴、便秘、腹痛與混亂，校正血鈣 13.5 mg/dL，急性腎損傷，骨痛明顯。",
+    "vitals": {
+      "temp": [
+        36.7,
+        37.5
+      ],
+      "hr": [
+        96,
+        114
+      ],
+      "sbp": [
+        108,
+        132
+      ],
+      "dbp": [
+        62,
+        80
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        16,
+        23
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "一週多尿口渴、疲倦混亂，家屬說反應變慢。"
+      },
+      {
+        "id": "h2",
+        "label": "腸胃症狀",
+        "cost": 5,
+        "result": "便秘、噁心、腹脹，食慾差。"
+      },
+      {
+        "id": "h3",
+        "label": "骨痛背景",
+        "cost": 5,
+        "result": "背部與肋骨疼痛，癌症治療中。"
+      },
+      {
+        "id": "h4",
+        "label": "用藥補充",
+        "cost": 5,
+        "result": "自行服用鈣片與維生素 D，未用 thiazide。"
+      },
+      {
+        "id": "h5",
+        "label": "水分狀態",
+        "cost": 5,
+        "result": "尿量先多後少，口乾明顯。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "容積評估",
+        "cost": 10,
+        "result": "黏膜乾，皮膚彈性差，血壓偏低。"
+      },
+      {
+        "id": "e2",
+        "label": "神經檢查",
+        "cost": 10,
+        "result": "輕度混亂，無局部缺損，反射減弱。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹脹，腸音減弱。"
+      },
+      {
+        "id": "e4",
+        "label": "骨骼檢查",
+        "cost": 10,
+        "result": "脊椎與肋骨壓痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-hypercalcemia-malignancy-diff-1",
+      "name": "副甲狀腺亢進",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hypercalcemia-malignancy-diff-2",
+      "name": "維生素D過量",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hypercalcemia-malignancy-diff-3",
+      "name": "多發性骨髓瘤",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hypercalcemia-malignancy-diff-4",
+      "name": "thiazide",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hypercalcemia-malignancy",
+    "name": "惡性腫瘤高血鈣",
+    "englishName": "Hypercalcemia of malignancy",
+    "keyClues": [
+      "骨痛/癌症",
+      "PTH受抑制",
+      "脫水"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "校正血鈣與白蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "校正血鈣 13.5 mg/dL。",
+      "interpretation": "嚴重高血鈣需緊急處理。"
+    },
+    {
+      "id": "inv2",
+      "name": "副甲狀腺素 PTH",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "PTH 受抑制。",
+      "interpretation": "較不支持副甲狀腺亢進。"
+    },
+    {
+      "id": "inv3",
+      "name": "維生素 D 代謝物",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "未明顯過量。",
+      "interpretation": "較不支持維生素 D 中毒主因。"
+    },
+    {
+      "id": "inv4",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐上升，磷偏低。",
+      "interpretation": "高血鈣造成腎損傷與脫水。"
+    },
+    {
+      "id": "inv5",
+      "name": "心電圖",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "QT 間期縮短。",
+      "interpretation": "高血鈣心臟表現，需監測。"
+    },
+    {
+      "id": "inv6",
+      "name": "蛋白電泳（視需要）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "無單株蛋白明顯上升。",
+      "interpretation": "較不支持多發性骨髓瘤為主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "積極輸液補充容積（依心腎功能調整）並心電監測。",
+      "停用鈣片、維生素 D 與可能誘因藥物。",
+      "與腫瘤科／內分泌科評估降鈣藥物與癌症治療。"
+    ],
+    "avoid": [
+      "只限制鈣攝取等待自行下降",
+      "未補容積就給利尿劑",
+      "繼續服用鈣與維生素 D"
+    ],
+    "consultation": [
+      "腫瘤科",
+      "內分泌科",
+      "腎臟科"
+    ],
+    "disposition": "住院監測血鈣、腎功能與心電圖，穩定後規劃癌症與骨病灶治療。",
+    "followUp": [
+      "血鈣與腎功能趨勢",
+      "意識與尿量",
+      "骨痛與癌症評估"
+    ],
+    "redFlags": [
+      "意識惡化、心律不整",
+      "尿量減少",
+      "腹痛嘔吐加劇"
+    ]
+  },
+  "explanation": "癌症背景、多尿便秘混亂、血鈣 13.5、PTH 受抑制與 AKI，符合惡性腫瘤高血鈣。副甲狀腺亢進 PTH 會上升，維生素 D 過量與骨髓瘤較缺乏支持。處置為輸液、停誘因、降鈣治療與專科評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "體液與電解質衛教平台",
+      "publisher": "財團法人陳萬裕教授學術基金會",
+      "url": "https://www.chenwy-kidney.org.tw/h/data?key=n6q0y&set=8&page=2",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

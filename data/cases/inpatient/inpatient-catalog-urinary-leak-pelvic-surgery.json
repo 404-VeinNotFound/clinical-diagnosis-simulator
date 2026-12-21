@@ -1,0 +1,264 @@
+{
+  "id": "inpatient-catalog-urinary-leak-pelvic-surgery",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "骨盆手術後引流增加與少尿",
+  "chiefComplaint": "「尿變很少，肚子脹，引流袋卻越來越多。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "吻合口/腎臟",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "骨盆腔腫瘤術後"
+    ],
+    "medications": [
+      "止痛藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "骨盆腔手術後第3天，病患尿量明顯減少、下腹脹，引流液量反而增加，血中肌酸酐上升。",
+    "vitals": {
+      "temp": [
+        37.2,
+        38.0
+      ],
+      "hr": [
+        92,
+        110
+      ],
+      "sbp": [
+        112,
+        136
+      ],
+      "dbp": [
+        64,
+        84
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        17,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "手術經過",
+        "cost": 5,
+        "result": "骨盆腔手術後留置導尿管與腹腔引流。"
+      },
+      {
+        "id": "h2",
+        "label": "尿量變化",
+        "cost": 5,
+        "result": "導尿袋尿量少，引流袋量增加。"
+      },
+      {
+        "id": "h3",
+        "label": "腹脹與疼痛",
+        "cost": 5,
+        "result": "下腹脹痛，排氣減少。"
+      },
+      {
+        "id": "h4",
+        "label": "發燒與傷口",
+        "cost": 5,
+        "result": "輕微發燒，傷口無大量滲液。"
+      },
+      {
+        "id": "h5",
+        "label": "過去腎臟病史",
+        "cost": 5,
+        "result": "術前腎功能正常，無已知尿路阻塞。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "下腹脹、輕壓痛，腸音減弱。"
+      },
+      {
+        "id": "e2",
+        "label": "導尿管檢查",
+        "cost": 10,
+        "result": "導尿管通暢，尿液量少且清澈。"
+      },
+      {
+        "id": "e3",
+        "label": "引流液外觀",
+        "cost": 10,
+        "result": "引流液淡黃色、量多，無糞臭。"
+      },
+      {
+        "id": "e4",
+        "label": "水腫與灌流",
+        "cost": 10,
+        "result": "輕度下肢水腫，血壓尚穩定。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-urinary-leak-pelvic-surgery-diff-1",
+      "name": "AKI",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-urinary-leak-pelvic-surgery-diff-2",
+      "name": "腸漏",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-urinary-leak-pelvic-surgery-diff-3",
+      "name": "淋巴囊腫",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-urinary-leak-pelvic-surgery-diff-4",
+      "name": "尿滯留",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "urinary-leak-pelvic-surgery",
+    "name": "骨盆手術後尿液滲漏",
+    "englishName": "Urinary leak after pelvic surgery",
+    "keyClues": [
+      "骨盆手術後引流量增加而尿量減少",
+      "肌酸酐上升",
+      "引流液肌酸酐遠高於血清",
+      "腹脹"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "引流液與血清肌酸酐比較",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "引流液肌酸酐遠高於血清。",
+      "interpretation": "強烈支持尿液進入腹腔/引流路徑。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血清腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "肌酸酐與尿素上升，鉀離子偏高。",
+      "interpretation": "尿液再吸收與腎功能受影響，需監測電解質。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CT尿路造影（延遲相）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 65,
+      "timeMinutes": 75,
+      "result": "一側輸尿管附近顯影劑外滲，腹腔有液體聚集。",
+      "interpretation": "定位滲漏側與程度，指導支架或引流。"
+    },
+    {
+      "id": "inv-4",
+      "name": "腎臟與膀胱超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "膀胱未過度脹滿，一側腎盂輕度擴張。",
+      "interpretation": "尿滯留較不像主因，需評估上尿路阻塞/滲漏。"
+    },
+    {
+      "id": "inv-5",
+      "name": "尿液與引流液培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "初步染色未見大量細菌。",
+      "interpretation": "感染尚未明確，仍需追蹤培養。"
+    },
+    {
+      "id": "inv-6",
+      "name": "CBC與CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 12,
+      "timeMinutes": 35,
+      "result": "白血球輕升，血紅素穩定。",
+      "interpretation": "出血或嚴重感染較不像目前主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "確認導尿管通暢以降低膀胱壓力，嚴格記錄出入量",
+      "監測腎功能與鉀離子，調整輸液與腎毒性藥物",
+      "緊急通知原手術團隊與泌尿科，評估輸尿管支架、腎造瘻或引流"
+    ],
+    "disposition": "病房密切監測；電解質或感染惡化時升級照護",
+    "avoid": [
+      "勿僅大量輸液而未查引流液成分",
+      "勿拔除引流或導尿管而未評估"
+    ],
+    "consultation": [
+      "泌尿科",
+      "原手術外科",
+      "介入性放射科"
+    ],
+    "followUp": [
+      "肌酸酐、鉀離子與引流量趨勢",
+      "支架/腎造瘻後續移除規劃"
+    ],
+    "redFlags": [
+      "尿量持續近乎無、呼吸困難",
+      "發燒、腹痛加劇或意識改變"
+    ]
+  },
+  "explanation": "骨盆手術後少尿但引流量增加、肌酸酐上升，引流肌酸酐遠高於血清，指向尿液滲漏。單純AKI不會有此引流成分；腸漏引流較混濁糞臭；淋巴囊腫液肌酸酐不高；尿滯留膀胱會脹且導尿後改善。減壓引流與泌尿科處置是關鍵。",
+  "sources": [
+    {
+      "title": "預防導尿管相關泌尿道感染組合式照護",
+      "publisher": "內科學誌/高雄醫學大學附設醫院",
+      "url": "http://icim2006-taipei.org.tw/journal/jour28-1/03.PDF",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

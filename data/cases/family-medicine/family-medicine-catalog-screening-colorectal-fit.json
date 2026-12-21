@@ -1,0 +1,265 @@
+{
+  "id": "family-medicine-catalog-screening-colorectal-fit",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "糞便潛血陽性沒症狀要大腸鏡嗎",
+  "chiefComplaint": "健檢糞便有血肚子不痛不想大腸鏡",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "篩檢",
+    "大腸預防"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      74
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "五十二歲糞便免疫檢查陽性無腹痛血便體重降，怕大腸鏡麻醉想再驗糞便或痔瘡藥。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        112,
+        134
+      ],
+      "dbp": [
+        68,
+        86
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        19
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "篩檢",
+        "cost": 5,
+        "result": "潛血陽性無肉眼血便。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀",
+        "cost": 5,
+        "result": "排便正常無腹痛腹瀉體重降。"
+      },
+      {
+        "id": "history-3",
+        "label": "家族",
+        "cost": 5,
+        "result": "父親息肉癌史待確認。"
+      },
+      {
+        "id": "history-4",
+        "label": "用藥",
+        "cost": 5,
+        "result": "偶止痛無抗凝黑便。"
+      },
+      {
+        "id": "history-5",
+        "label": "疑慮",
+        "cost": 5,
+        "result": "怕疼痛清腸麻醉。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般",
+        "cost": 10,
+        "result": "精神佳無貧血貌。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腹部",
+        "cost": 10,
+        "result": "柔軟無壓痛腫塊。"
+      },
+      {
+        "id": "exam-3",
+        "label": "肛門評估",
+        "cost": 10,
+        "result": "依同意無明顯外痔出血。"
+      },
+      {
+        "id": "exam-4",
+        "label": "淋巴",
+        "cost": 10,
+        "result": "無腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-screening-colorectal-fit-diff-1",
+      "name": "痔瘡出血",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-screening-colorectal-fit-diff-2",
+      "name": "發炎性腸病",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-screening-colorectal-fit-diff-3",
+      "name": "上消化道出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-screening-colorectal-fit-diff-4",
+      "name": "飲食偽陽性迷思",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "screening-colorectal-fit",
+    "name": "大腸癌糞便潛血陽性追蹤",
+    "englishName": "Positive FIT follow-up",
+    "keyClues": [
+      "潛血陽性",
+      "無症狀不排除病灶",
+      "家族息肉",
+      "需確診非重複篩檢"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-screening-colorectal-fit-inv-1",
+      "name": "報告核對",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "陽性檢體相符。",
+      "interpretation": "需診斷檢查來源。"
+    },
+    {
+      "id": "family-medicine-catalog-screening-colorectal-fit-inv-2",
+      "name": "CBC鐵蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "血紅素正常。",
+      "interpretation": "慢性出血貧血。"
+    },
+    {
+      "id": "family-medicine-catalog-screening-colorectal-fit-inv-3",
+      "name": "用藥抗凝",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "無抗凝偶止痛。",
+      "interpretation": "大腸鏡切片安全。"
+    },
+    {
+      "id": "family-medicine-catalog-screening-colorectal-fit-inv-4",
+      "name": "家族盤點",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "父親息肉。",
+      "interpretation": "家人篩檢建議。"
+    },
+    {
+      "id": "family-medicine-catalog-screening-colorectal-fit-inv-5",
+      "name": "大腸鏡轉介",
+      "category": "specialist",
+      "priority": "essential",
+      "cost": 60,
+      "timeMinutes": 90,
+      "result": "安排診斷大腸鏡。",
+      "interpretation": "觀察切片切息肉。"
+    },
+    {
+      "id": "family-medicine-catalog-screening-colorectal-fit-inv-6",
+      "name": "重複潛血",
+      "category": "laboratory",
+      "priority": "not-recommended",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "不取代確診。",
+      "interpretation": "陰性不排除延誤。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "說明陽性非癌症但須大腸鏡討論清腸鎮靜",
+      "檢視抗凝止痛依單位調整",
+      "衛教追陽家人篩檢未完成提醒"
+    ],
+    "disposition": "門診轉介大腸鏡病理追蹤間隔",
+    "avoid": [
+      "重複糞便取代大腸鏡",
+      "當痔瘡未確診"
+    ],
+    "consultation": [
+      "胃腸肝膽科"
+    ],
+    "followUp": [
+      "大腸鏡病理結果",
+      "息肉癌症後續"
+    ],
+    "redFlags": [
+      "大量血便黑便頭暈",
+      "腹痛嘔吐發燒",
+      "體重快速降"
+    ]
+  },
+  "explanation": "潛血陽性警訊無症狀仍可能息肉早期癌。痔瘡發炎上消化道出血可能，飲食迷思不適用免疫法。下一步診斷大腸鏡支持完成。",
+  "sources": [
+    {
+      "title": "定期癌篩 如有異常及早確診 醫療院所「主動追陽」助民眾就醫",
+      "publisher": "衛生福利部國民健康署",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4809&pid=17836",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，敘述與數值虛構，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

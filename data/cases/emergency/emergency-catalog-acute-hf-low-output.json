@@ -1,0 +1,294 @@
+{
+  "id": "emergency-catalog-acute-hf-low-output",
+  "version": 1,
+  "setting": "emergency",
+  "title": "喘、四肢冰冷、尿少與血壓偏低",
+  "chiefComplaint": "「喘、沒力氣，手腳冰冷，尿也變很少。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "呼吸困難",
+    "休克",
+    "心衰竭",
+    "尿少"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "慢性心臟衰竭",
+      "慢性腎臟病"
+    ],
+    "medications": [
+      "心衰竭藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年長心衰竭病患數日來漸進喘與疲倦，四肢冰冷、血壓偏低、尿量減少，頸靜脈怒張，顯得嗜睡。",
+    "vitals": {
+      "temp": [
+        36.0,
+        36.6
+      ],
+      "hr": [
+        104,
+        124
+      ],
+      "sbp": [
+        80,
+        100
+      ],
+      "dbp": [
+        50,
+        66
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "呼吸困難與疲倦約一週逐漸加重，活動耐受明顯下降。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀特徵",
+        "cost": 5,
+        "result": "輕微活動即喘，夜間需墊高枕頭，無撕裂胸痛。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "尿量明顯減少、食慾差、嗜睡；無發燒或咳痰增加。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "慢性心衰竭與腎臟病多年；無藥物過敏。"
+      },
+      {
+        "id": "history-5",
+        "label": "危險因子與接觸史",
+        "cost": 5,
+        "result": "近期無手術、出血或長途旅行；體重略增加。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "皮膚與四肢",
+        "cost": 10,
+        "result": "四肢冰冷、脈搏弱，微血管回填延遲，雙下肢水腫。"
+      },
+      {
+        "id": "exam-2",
+        "label": "頸部與心臟",
+        "cost": 10,
+        "result": "頸靜脈怒張，心跳快，可聞第三心音。"
+      },
+      {
+        "id": "exam-3",
+        "label": "肺部檢查",
+        "cost": 10,
+        "result": "雙肺底濕囉音，呼吸急促。"
+      },
+      {
+        "id": "exam-4",
+        "label": "腹部與神經",
+        "cost": 10,
+        "result": "肝臟腫大輕壓痛，意識嗜睡但可喚醒。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-acute-hf-low-output-diff-1",
+      "name": "敗血性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-acute-hf-low-output-diff-2",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-acute-hf-low-output-diff-3",
+      "name": "心包填塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-acute-hf-low-output-diff-4",
+      "name": "貧血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "acute-hf-low-output",
+    "name": "急性心衰竭低輸出型",
+    "englishName": "Acute HF low output",
+    "keyClues": [
+      "頸靜脈怒張",
+      "乳酸高",
+      "腎惡化",
+      "四肢冰冷合併尿少",
+      "乳酸上升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "左心室收縮功能嚴重減弱，心輸出量低，無大量心包積液。",
+      "interpretation": "低輸出狀態的心臟證據，並排除填塞。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "乳酸與血液氣體",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "乳酸明顯上升，代謝性酸中毒。",
+      "interpretation": "組織灌流不足，屬休克程度指標。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "BNP 與肌鈣蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "BNP 顯著上升，肌鈣蛋白輕升。",
+      "interpretation": "心衰竭壓力負荷與需求性損傷。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "腎功能、電解質與肝功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "肌酸酐與肝酵素上升。",
+      "interpretation": "心腎與心肝症候群的器官灌流受損。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "心影擴大，肺充血與少量肋膜積液。",
+      "interpretation": "心衰竭影像支持。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "血液常規與感染指標",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "輕度貧血，白血球正常，CRP 輕升。",
+      "interpretation": "貧血程度不足以單獨解釋休克，感染證據有限。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "入住加護病房監測，依專科評估升壓與強心藥物以維持器官灌流。",
+      "尋找並處理誘因，如缺血、心律不整、感染或藥物問題。",
+      "謹慎調整利尿與心衰竭藥物，監測尿量、乳酸與腎功能，避免過量輸液。"
+    ],
+    "avoid": [
+      "避免大量輸液加重肺水腫",
+      "避免在低灌流時積極使用降壓或抑制收縮藥物未經專科評估"
+    ],
+    "consultation": [
+      "心臟內科",
+      "重症醫學科"
+    ],
+    "disposition": "加護病房監測與灌流支持",
+    "followUp": [
+      "評估進階心衰竭治療與裝置適應症",
+      "腎功能、體重與藥物追蹤"
+    ],
+    "redFlags": [
+      "意識惡化、尿量再減少",
+      "喘加劇或血氧下降",
+      "胸痛或心律不整"
+    ]
+  },
+  "explanation": "冷濕皮膚、尿少、嗜睡、乳酸上升與腎功能惡化，顯示急性心衰竭已進入低輸出灌流不足狀態。敗血性休克多為溫暖皮膚與感染證據，肺栓塞與填塞需超音波排除，貧血程度不足以解釋。治療核心是加護灌流支持、找誘因並避免過量輸液。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "心臟衰竭治療新指引",
+      "publisher": "林口長庚醫院",
+      "url": "https://www.cgmh.org.tw/cgmn/cgmn_file/2307221.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

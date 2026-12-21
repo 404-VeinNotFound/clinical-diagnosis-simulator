@@ -1,0 +1,295 @@
+{
+  "id": "inpatient-catalog-asthma-near-fatal",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院中喘到說不出完整句子",
+  "chiefComplaint": "「我喘不過氣……只能講一兩個字，藥好像沒效了。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院惡化",
+    "呼吸衰竭",
+    "喘",
+    "沉默胸",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      60
+    ],
+    "sex": "any",
+    "background": [
+      "長期氣喘",
+      "曾因嚴重發作住加護病房"
+    ],
+    "medications": [
+      "吸入型控制藥物（近期使用不規律）",
+      "短效支氣管擴張劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "因呼吸道症狀住院的病人夜間突然更喘，坐在床邊前傾、說話斷續，護理師發現原本明顯的喘鳴反而變弱，血氧持續下降。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.4
+      ],
+      "hr": [
+        118,
+        138
+      ],
+      "sbp": [
+        128,
+        152
+      ],
+      "dbp": [
+        72,
+        90
+      ],
+      "spo2": [
+        86,
+        91
+      ],
+      "rr": [
+        30,
+        38
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發作病程",
+        "cost": 5,
+        "result": "兩天來咳嗽、胸悶加重，今晚數小時內快速惡化，吸入藥效果越來越短。"
+      },
+      {
+        "id": "h2",
+        "label": "說話與活動",
+        "cost": 5,
+        "result": "現在只能說單字，無法平躺，連走去廁所都喘。"
+      },
+      {
+        "id": "h3",
+        "label": "誘因",
+        "cost": 5,
+        "result": "近期感冒、睡眠差，控制型吸入藥常漏用；無新食物或藥物暴露。"
+      },
+      {
+        "id": "h4",
+        "label": "過去嚴重發作",
+        "cost": 5,
+        "result": "多年前曾插管並住加護病房，之後多次急診。"
+      },
+      {
+        "id": "h5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無蕁麻疹、嘴唇腫脹或胸痛；咳嗽痰量不多。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "呼吸型態",
+        "cost": 10,
+        "result": "呼吸急促、使用頸部與肋間輔助肌，胸廓起伏費力。"
+      },
+      {
+        "id": "e2",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "雙側呼吸音明顯減弱，僅 faint 喘鳴，呼氣延長。"
+      },
+      {
+        "id": "e3",
+        "label": "意識與皮膚",
+        "cost": 10,
+        "result": "焦躁疲倦、冒汗，嘴唇略發紺，無皮疹或血管性水腫。"
+      },
+      {
+        "id": "e4",
+        "label": "心臟與頸部",
+        "cost": 10,
+        "result": "心跳快、頸靜脈無明顯怒張，氣管居中。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-asthma-near-fatal-diff-1",
+      "name": "過敏性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與過敏性休克重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無過敏暴露、皮疹或血管水腫，血壓未下降"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-asthma-near-fatal-diff-2",
+      "name": "氣胸",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與氣胸重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "雙側呼吸音減弱而非單側消失，氣管居中"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-asthma-near-fatal-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與肺栓塞重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "以呼氣阻塞與既往病史為主，無單側腿腫"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-asthma-near-fatal-diff-4",
+      "name": "上呼吸道阻塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與上呼吸道阻塞重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無喘鳴音集中頸部或異物嗆入史"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "asthma-near-fatal",
+    "name": "重症氣喘呼吸衰竭",
+    "englishName": "Near-fatal asthma",
+    "keyClues": [
+      "輔助肌使用",
+      "沉默胸",
+      "既往ICU住院"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "動脈血氣分析",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "pH 偏低、PaCO2 由偏低轉為正常偏高，PaO2 低。",
+      "interpretation": "在嚴重阻塞時 CO2 不再偏低代表通氣衰竭，是危險訊號。"
+    },
+    {
+      "id": "inv-2",
+      "name": "連續血氧與呼吸監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "氧氣下 SpO2 仍偏低，呼吸費力。",
+      "interpretation": "顯示低氧未被一般氧療矯正，需升級處置。"
+    },
+    {
+      "id": "inv-3",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肺過度充氣，無大片浸潤或明顯氣胸。",
+      "interpretation": "較不支持肺炎或氣胸為主因。"
+    },
+    {
+      "id": "inv-4",
+      "name": "電解質與血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "鉀偏低，血糖略高。",
+      "interpretation": "支氣管擴張劑與類固醇治療期間需監測。"
+    },
+    {
+      "id": "inv-5",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "竇性心搏過速，無明顯缺血變化。",
+      "interpretation": "心跳快多為低氧與藥物影響，仍需排除心臟問題。"
+    },
+    {
+      "id": "inv-6",
+      "name": "全血球計數",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "白血球略高，嗜酸性球偏高。",
+      "interpretation": "可見發炎反應，但不單獨決定急性處置。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即給氧並連續監測，召集急救/重症團隊到床邊評估呼吸衰竭。",
+      "依指引給支氣管擴張劑、全身性類固醇並評估鎂劑等輔助治療（不寫精確劑量）。",
+      "準備非侵襲通氣或插管設備與人員，意識或 CO2 惡化時及早建立人工氣道。"
+    ],
+    "avoid": [
+      "不要因喘鳴變弱就以為改善",
+      "避免鎮靜藥壓抑呼吸驅動",
+      "不要延誤重症會診等待所有檢查"
+    ],
+    "consultation": [
+      "胸腔暨重症醫學",
+      "麻醉科（氣道評估）"
+    ],
+    "disposition": "轉加護病房密切監測，必要時插管通氣",
+    "followUp": [
+      "穩定後檢討吸入藥使用與控制計畫",
+      "安排氣喘衛教與回診追蹤"
+    ],
+    "redFlags": [
+      "意識嗜睡或混亂",
+      "血氧持續下降",
+      "呼吸變慢或 CO2 上升",
+      "說話更困難、呼吸音更弱"
+    ]
+  },
+  "explanation": "既往嚴重發作、輔助肌使用、說話困難與呼吸音減弱顯示氣流嚴重受限；血氣 CO2 由低轉正常/升高不是改善，而是疲乏與通氣衰竭。需與過敏、氣胸、肺栓塞及上呼吸道阻塞鑑別，處置重點是氧療、支氣管擴張與類固醇、重症監測與及早氣道準備。",
+  "sources": [
+    {
+      "title": "肺阻塞急性發作的處置與共病照護",
+      "publisher": "台灣氣喘暨慢性阻塞性肺病照護資源",
+      "url": "https://asthma-copd.tw/medical/content/%E7%AC%AC%E4%BA%94%E7%AB%A0_%E8%82%BA%E9%98%BB%E5%A1%9E%E6%80%A5%E6%80%A7%E7%99%BC%E4%BD%9C%E7%9A%84%E8%99%95%E7%BD%AE%E8%88%87%E5%85%B1%E7%97%85%E7%85%A7%E8%AD%B7.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "id": "inpatient-catalog-ici-pneumonitis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "免疫治療後乾咳喘",
+  "chiefComplaint": "「免疫治療幾週後一直乾咳，走路就喘。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "化療/免疫抑制",
+    "住院併發症",
+    "免疫治療",
+    "呼吸困難",
+    "肺部"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "肺癌免疫治療中"
+    ],
+    "medications": [
+      "免疫檢查點抑制劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "接受免疫檢查點抑制劑病患數週後乾咳、活動呼吸困難、血氧下降，胸部影像呈瀰漫磨玻璃浸潤。",
+    "vitals": {
+      "temp": [
+        37.0,
+        37.9
+      ],
+      "hr": [
+        98,
+        120
+      ],
+      "sbp": [
+        116,
+        140
+      ],
+      "dbp": [
+        68,
+        86
+      ],
+      "spo2": [
+        88,
+        94
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "治療時序",
+        "cost": 5,
+        "result": "免疫治療後約六週發病。"
+      },
+      {
+        "id": "h2",
+        "label": "咳嗽與痰",
+        "cost": 5,
+        "result": "乾咳為主，無膿痰。"
+      },
+      {
+        "id": "h3",
+        "label": "其他免疫副作用",
+        "cost": 5,
+        "result": "合併皮疹與甲狀腺功能異常。"
+      },
+      {
+        "id": "h4",
+        "label": "感染接觸",
+        "cost": 5,
+        "result": "無發燒畏寒或接觸史。"
+      },
+      {
+        "id": "h5",
+        "label": "心臟症狀",
+        "cost": 5,
+        "result": "無端坐呼吸或下肢水腫加重。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "雙肺細囉音，呼吸急促。"
+      },
+      {
+        "id": "e2",
+        "label": "血氧活動",
+        "cost": 10,
+        "result": "活動後血氧明顯下降。"
+      },
+      {
+        "id": "e3",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "軀幹紅疹。"
+      },
+      {
+        "id": "e4",
+        "label": "頸靜脈水腫",
+        "cost": 10,
+        "result": "無頸靜脈怒張，水腫輕微。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-ici-pneumonitis-diff-1",
+      "name": "院內肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-ici-pneumonitis-diff-2",
+      "name": "肺癌進展",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-ici-pneumonitis-diff-3",
+      "name": "心衰竭",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-ici-pneumonitis-diff-4",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "ici-pneumonitis",
+    "name": "免疫檢查點抑制劑肺炎",
+    "englishName": "Immune checkpoint inhibitor pneumonitis",
+    "keyClues": [
+      "免疫治療後數週發病",
+      "乾咳低血氧磨玻璃浸潤",
+      "合併其他免疫相關副作用",
+      "感染證據少"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "胸部 CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "雙側磨玻璃與機化性肺炎型態浸潤。",
+      "interpretation": "評估分布並排除腫瘤進展。"
+    },
+    {
+      "id": "inv-2",
+      "name": "感染篩檢（痰/病毒/培養）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "初步篩檢陰性。",
+      "interpretation": "類固醇前盡量排除感染。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血氧與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血氧，肺泡動脈梯度增加。",
+      "interpretation": "分級嚴重度。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CBC、CRP 與心臟指標",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "發炎指標中度上升，BNP 不高。",
+      "interpretation": "較不支持心衰竭。"
+    },
+    {
+      "id": "inv-5",
+      "name": "支氣管鏡灌洗（視需要）",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "淋巴球增多，培養陰性。",
+      "interpretation": "診斷不確定時協助排除感染。"
+    },
+    {
+      "id": "inv-6",
+      "name": "肺功能與 DLCO",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "擴散能力下降。",
+      "interpretation": "追蹤恢復。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "暫停免疫治療，依嚴重度給予類固醇並監測血氧",
+      "胸腔科與腫瘤科共同評估，排除感染後調整免疫抑制",
+      "氧療支持，監測血糖血壓與感染徵象"
+    ],
+    "disposition": "住院監測，低血氧明顯轉高依賴病房",
+    "avoid": [
+      "勿繼續免疫治療觀察",
+      "勿未排除感染即長期大劑量類固醇而不追蹤"
+    ],
+    "consultation": [
+      "胸腔科",
+      "血液腫瘤科",
+      "感染科（視需要）"
+    ],
+    "followUp": [
+      "影像血氧與類固醇減量追蹤",
+      "免疫治療再挑戰評估"
+    ],
+    "redFlags": [
+      "血氧持續下降",
+      "發燒膿痰提示感染"
+    ]
+  },
+  "explanation": "免疫治療後數週乾咳、低血氧、磨玻璃浸潤並合併其他免疫副作用，指向免疫相關肺炎。院內肺炎多發燒膿痰局部浸潤；腫瘤進展影像型態不同；心衰竭有充血；肺栓塞突發且肺部較清。停藥、類固醇分級與排除感染並行。",
+  "sources": [
+    {
+      "title": "抗癌免疫療法與免疫相關不良反應",
+      "publisher": "台灣免疫暨腫瘤學會",
+      "url": "https://www.tsitc.org.tw/uploads/guide_taiwan_file/1682072507_057c3cd5f6c92973a6cb.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

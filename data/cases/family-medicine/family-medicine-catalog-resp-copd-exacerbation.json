@@ -1,0 +1,291 @@
+{
+  "id": "family-medicine-catalog-resp-copd-exacerbation",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "痰變濃量增喘加劇",
+  "chiefComplaint": "「我痰變黃變多，喘比平常嚴重，講話很吃力。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "COPD",
+    "急性惡化",
+    "呼吸困難",
+    "氣喘/COPD"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      88
+    ],
+    "sex": "any",
+    "background": [
+      "COPD",
+      "高血壓"
+    ],
+    "medications": [
+      "長效吸入藥",
+      "SABA"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位 COPD 病患三天痰量增、變膿，喘加劇，血氧下降。曾因惡化住院，使用居家吸入藥。",
+    "vitals": {
+      "temp": [
+        37.4,
+        38.2
+      ],
+      "hr": [
+        102,
+        120
+      ],
+      "sbp": [
+        130,
+        150
+      ],
+      "dbp": [
+        76,
+        92
+      ],
+      "spo2": [
+        88,
+        93
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "惡化經過",
+        "cost": 5,
+        "result": "三天痰增變膿，喘與哮鳴加重。"
+      },
+      {
+        "id": "history-2",
+        "label": "感染誘因",
+        "cost": 5,
+        "result": "家人感冒，自身低燒喉嚨痛。"
+      },
+      {
+        "id": "history-3",
+        "label": "過去住院",
+        "cost": 5,
+        "result": "去年惡化住院一次，未插管。"
+      },
+      {
+        "id": "history-4",
+        "label": "胸痛水腫",
+        "cost": 5,
+        "result": "無胸痛，腳輕腫，體重穩定。"
+      },
+      {
+        "id": "history-5",
+        "label": "氧氣使用",
+        "cost": 5,
+        "result": "平時無居家氧氣，SABA 使用增加。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "呼吸狀態",
+        "cost": 10,
+        "result": "呼吸快，輔助肌使用，說話短句。"
+      },
+      {
+        "id": "exam-2",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "呼吸音減弱，哮鳴與囉音。"
+      },
+      {
+        "id": "exam-3",
+        "label": "血氧發紺",
+        "cost": 10,
+        "result": "血氧低，嘴唇輕發紺。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心臟水腫",
+        "cost": 10,
+        "result": "心跳快，下肢輕水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-resp-copd-exacerbation-diff-1",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「痰變濃量增、喘加劇」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-resp-copd-exacerbation-diff-2",
+      "name": "心衰",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「痰變濃量增、喘加劇」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-resp-copd-exacerbation-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「痰變濃量增、喘加劇」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-resp-copd-exacerbation-diff-4",
+      "name": "氣胸",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「痰變濃量增、喘加劇」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "resp-copd-exacerbation",
+    "name": "COPD急性惡化",
+    "englishName": "COPD exacerbation",
+    "keyClues": [
+      "感染誘發",
+      "血氧下降",
+      "曾住院"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血氧與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "SpO2 90%，PaCO2 輕升、pH 尚可。",
+      "interpretation": "評估呼吸衰竭與氧療目標。"
+    },
+    {
+      "id": "inv-2",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "肺過度充氣，無大葉肺炎或氣胸。",
+      "interpretation": "排除肺炎氣胸。"
+    },
+    {
+      "id": "inv-3",
+      "name": "痰培養與 CBC/CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球 CRP 上升，痰培養送驗。",
+      "interpretation": "感染評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "BNP 與心電圖",
+      "category": "cardiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "BNP 輕升，心電圖竇速。",
+      "interpretation": "區分心衰惡化。"
+    },
+    {
+      "id": "inv-5",
+      "name": "電解質腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "大致穩定。",
+      "interpretation": "類固醇抗生素監測。"
+    },
+    {
+      "id": "inv-6",
+      "name": "肺功能（穩定後）",
+      "category": "procedure",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "急性期不適合用力吹氣，延後。",
+      "interpretation": "避免急性期誤判。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "控制氧療目標、支氣管擴張、全身類固醇與抗生素依膿痰嚴重度評估。",
+      "血氧低、CO2 上升或意識改變立即急診住院。",
+      "穩定後檢視吸入藥、疫苗與行動計畫。"
+    ],
+    "avoid": [
+      "避免過量氧氣未監測",
+      "避免延遲就醫"
+    ],
+    "consultation": [
+      "急診",
+      "胸腔科"
+    ],
+    "disposition": "急診留觀或住院。",
+    "followUp": [
+      "出院後短期回診",
+      "肺復健與戒菸"
+    ],
+    "redFlags": [
+      "嗜睡意識改變",
+      "血氧持續下降",
+      "胸痛"
+    ]
+  },
+  "explanation": "痰增變膿、喘加劇、血氧下降，符合 COPD 急性惡化，多由感染誘發。肺炎、 心衰、肺栓塞、氣胸需影像與 BNP 等區分。下一步氧療、擴張、類固醇抗生素評估與急轉。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "台灣肺阻塞全方位照護手冊",
+      "publisher": "衛生福利部國民健康署／台灣胸腔暨重症加護醫學會",
+      "url": "https://www.pch.org.tw/doc/healthdoc/%E5%8F%B0%E7%81%A3%E8%82%BA%E9%98%BB%E5%A1%9E%E5%85%A8%E6%96%B9%E9%9D%A2%E7%85%A7%E8%AD%B7%E6%89%8B%E5%86%8A.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

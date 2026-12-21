@@ -1,0 +1,265 @@
+{
+  "id": "inpatient-catalog-chest-drain-blockage-tension",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "胸管無擺動後呼吸困難低血壓",
+  "chiefComplaint": "護理師：「胸管水封瓶不動了，他越來越喘、血壓也掉了。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "管路/導管",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "胸腔手術後",
+      "胸管留置"
+    ],
+    "medications": [
+      "胸腔引流管"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "胸腔手術後留置胸管的病患，胸管引流與擺動消失後出現呼吸困難、低血壓、頸靜脈怒張與皮下氣腫，團隊緊急評估。",
+    "vitals": {
+      "temp": [
+        36.7,
+        37.4
+      ],
+      "hr": [
+        118,
+        138
+      ],
+      "sbp": [
+        76,
+        98
+      ],
+      "dbp": [
+        44,
+        62
+      ],
+      "spo2": [
+        86,
+        92
+      ],
+      "rr": [
+        28,
+        36
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "管路變化",
+        "cost": 5,
+        "result": "引流停止、水封擺動消失。"
+      },
+      {
+        "id": "h2",
+        "label": "呼吸循環",
+        "cost": 5,
+        "result": "呼吸困難加重、頭暈。"
+      },
+      {
+        "id": "h3",
+        "label": "管路外觀",
+        "cost": 5,
+        "result": "管路扭折/血塊阻塞可能。"
+      },
+      {
+        "id": "h4",
+        "label": "胸痛",
+        "cost": 5,
+        "result": "胸部緊悶感。"
+      },
+      {
+        "id": "h5",
+        "label": "手術背景",
+        "cost": 5,
+        "result": "術後肺擴張原本穩定。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "頸部檢查",
+        "cost": 10,
+        "result": "頸靜脈怒張，氣管偏移。"
+      },
+      {
+        "id": "e2",
+        "label": "胸部聽診",
+        "cost": 10,
+        "result": "患側呼吸音明顯減弱。"
+      },
+      {
+        "id": "e3",
+        "label": "皮下氣腫",
+        "cost": 10,
+        "result": "頸胸部皮下氣腫擴大。"
+      },
+      {
+        "id": "e4",
+        "label": "管路檢查",
+        "cost": 10,
+        "result": "管內血塊，連接扭折。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-chest-drain-blockage-tension-diff-1",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-chest-drain-blockage-tension-diff-2",
+      "name": "心包填塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-chest-drain-blockage-tension-diff-3",
+      "name": "心肌梗塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-chest-drain-blockage-tension-diff-4",
+      "name": "胸管脫落",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "chest-drain-blockage-tension",
+    "name": "胸管阻塞張力性氣胸",
+    "englishName": "Chest drain blockage with tension pneumothorax",
+    "keyClues": [
+      "管路扭折/血塊",
+      "皮下氣腫",
+      "氣管偏移",
+      "胸管無擺動",
+      "低血壓合併頸靜脈怒張"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "ABC 與連續監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血壓低血氧，緊急處置後改善。",
+      "interpretation": "張力性生理需立即處理。"
+    },
+    {
+      "id": "inv-2",
+      "name": "床邊胸部超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "患側肺滑動消失。",
+      "interpretation": "快速支持氣胸。"
+    },
+    {
+      "id": "inv-3",
+      "name": "胸部 X 光（穩定後）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "大量氣胸、縱隔偏移，胸管位置待評估。",
+      "interpretation": "確認程度與管路。"
+    },
+    {
+      "id": "inv-4",
+      "name": "管路系統檢查",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血塊阻塞與扭折。",
+      "interpretation": "找出可逆原因。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血氣與乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "低血氧，乳酸上升。",
+      "interpretation": "灌流與氧合評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "竇性心跳過速，無缺血變化。",
+      "interpretation": "與心肌梗塞鑑別。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即呼叫胸腔外科，解除扭折/阻塞並評估更換胸管",
+      "若張力性生理明顯，依急救原則針刺減壓後置管",
+      "給氧、監測血壓血氧與皮下氣腫"
+    ],
+    "disposition": "加護或高依賴單位監測",
+    "avoid": [
+      "勿夾閉胸管後離開觀察",
+      "勿等待影像才處理張力性休克"
+    ],
+    "consultation": [
+      "胸腔外科",
+      "加護醫學"
+    ],
+    "followUp": [
+      "胸管通暢與引流監測",
+      "血壓血氧與影像追蹤"
+    ],
+    "redFlags": [
+      "血壓再降、意識改變",
+      "皮下氣腫快速擴大"
+    ]
+  },
+  "explanation": "胸管阻塞後呼吸困難、低血壓、頸靜脈怒張、氣管偏移與患側呼吸音消失，符合張力性氣胸。肺栓塞與心包填塞可致休克但胸管與氣胸徵象明確；心肌梗塞 ECG 不支持。解除阻塞/減壓與胸腔外科處置不可延誤。",
+  "sources": [
+    {
+      "title": "胸腔超音波指引胸腔引流管放置術後衛教說明",
+      "publisher": "中國醫藥大學附設醫院",
+      "url": "https://www.cmuh.cmu.edu.tw/HealthEdus/Detail?no=7063",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

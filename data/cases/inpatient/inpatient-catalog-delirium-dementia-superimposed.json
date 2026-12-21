@@ -1,0 +1,296 @@
+{
+  "id": "inpatient-catalog-delirium-dementia-superimposed",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "失智長者急性不認家人波動明顯",
+  "chiefComplaint": "家屬：「她本來記性差，但這兩天突然不認得我們，時好時壞。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院",
+    "急性混亂",
+    "不認家人",
+    "波動",
+    "譫妄",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      80,
+      98
+    ],
+    "sex": "any",
+    "background": [
+      "失智症",
+      "高血壓"
+    ],
+    "medications": [
+      "失智藥物",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "失智高齡住院病人急性惡化、不認家人、注意力差，波動明顯，近期有感染與脫水，家屬強調與平時基線不同。",
+    "vitals": {
+      "temp": [
+        37.6,
+        38.6
+      ],
+      "hr": [
+        96,
+        118
+      ],
+      "sbp": [
+        118,
+        144
+      ],
+      "dbp": [
+        64,
+        84
+      ],
+      "spo2": [
+        93,
+        96
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "基線與變化",
+        "cost": 5,
+        "result": "平時認得家人、需提醒，兩天內急性惡化。"
+      },
+      {
+        "id": "h2",
+        "label": "波動性",
+        "cost": 5,
+        "result": "上午較清醒，晚上混亂喊叫。"
+      },
+      {
+        "id": "h3",
+        "label": "誘因",
+        "cost": 5,
+        "result": "近期發燒、進食喝水差、尿量少。"
+      },
+      {
+        "id": "h4",
+        "label": "情緒",
+        "cost": 5,
+        "result": "無長期憂鬱主訴，食慾差為急性。"
+      },
+      {
+        "id": "h5",
+        "label": "外傷",
+        "cost": 5,
+        "result": "無跌倒撞頭，無單側無力。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "注意力意識",
+        "cost": 10,
+        "result": "注意力無法維持，定向嚴重混亂。"
+      },
+      {
+        "id": "e2",
+        "label": "脫水感染",
+        "cost": 10,
+        "result": "口乾、皮膚彈性差，肺部輕囉音。"
+      },
+      {
+        "id": "e3",
+        "label": "神經學",
+        "cost": 10,
+        "result": "無局灶無力，瞳孔對稱。"
+      },
+      {
+        "id": "e4",
+        "label": "行為",
+        "cost": 10,
+        "result": "躁動與嗜睡交替。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-delirium-dementia-superimposed-diff-1",
+      "name": "失智進展",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與失智進展重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "急性波動不像失智緩慢進展"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-delirium-dementia-superimposed-diff-2",
+      "name": "憂鬱",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與憂鬱重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "注意力障礙與波動更指向譫妄"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-delirium-dementia-superimposed-diff-3",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與中風重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "需排除，但無局灶徵象"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-delirium-dementia-superimposed-diff-4",
+      "name": "硬腦膜下血腫",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與硬腦膜下血腫重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無外傷史，影像無出血"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "delirium-dementia-superimposed",
+    "name": "失智疊加譫妄",
+    "englishName": "Delirium superimposed on dementia",
+    "keyClues": [
+      "急性變化",
+      "注意力差",
+      "近期感染/脫水"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "家屬病史與 CAM",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "CAM 陽性，急性波動明確。",
+      "interpretation": "區分急性譫妄與慢性失智。"
+    },
+    {
+      "id": "inv-2",
+      "name": "感染與電解質篩檢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球高，鈉略低，腎功能惡化。",
+      "interpretation": "找誘因。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血糖血氧",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "血糖正常，血氧略低。",
+      "interpretation": "排除低血糖低氧。"
+    },
+    {
+      "id": "inv-4",
+      "name": "尿液與培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "尿液混濁，培養送檢。",
+      "interpretation": "感染源評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "藥物檢視",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "新增助眠藥。",
+      "interpretation": "藥物誘因調整。"
+    },
+    {
+      "id": "inv-6",
+      "name": "頭部 CT（視需要）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "無急性出血。",
+      "interpretation": "外傷或局灶徵象時排除血腫。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先以譫妄處理：找並治療感染、脫水、藥物等誘因。",
+      "熟悉照顧者陪伴、定向、眼鏡助聽器、睡眠照護。",
+      "避免約束與不必要鎮靜，防跌監測。"
+    ],
+    "avoid": [
+      "不要把急性惡化只歸因失智",
+      "避免約束與抗膽鹼藥",
+      "不要忽略家屬提供的基線"
+    ],
+    "consultation": [
+      "老年醫學",
+      "神經內科（視需要）"
+    ],
+    "disposition": "留院譫妄照護與誘因治療",
+    "followUp": [
+      "認知回到基線追蹤",
+      "照顧者衛教與出院計畫"
+    ],
+    "redFlags": [
+      "意識更差",
+      "發燒血壓下降",
+      "跌倒",
+      "進食吞嚥困難"
+    ]
+  },
+  "explanation": "失智者急性惡化、不認家人、注意力差與波動明顯，合併感染脫水，符合失智疊加譫妄。關鍵是家屬提供的基線與急性變化。需排除失智進展、憂鬱、中風與硬腦膜下血腫；處置先找誘因並提供熟悉環境照護。",
+  "sources": [
+    {
+      "title": "譫妄的照護",
+      "publisher": "高雄醫學大學附設中和紀念醫院",
+      "url": "http://www.kmuh.org.tw/www/nurse/teach/2/%E8%AD%B7%E7%90%86-%E8%A1%9B%E6%95%99-2-001-%E8%AD%AB%E5%A6%84%E7%9A%84%E7%85%A7%E8%AD%B7.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

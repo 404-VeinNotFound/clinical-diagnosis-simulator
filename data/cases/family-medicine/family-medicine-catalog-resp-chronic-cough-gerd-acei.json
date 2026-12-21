@@ -1,0 +1,267 @@
+{
+  "id": "family-medicine-catalog-resp-chronic-cough-gerd-acei",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "乾咳三個月一直不好",
+  "chiefComplaint": "乾咳三個月，吃止咳藥也沒什麼用，晚上躺下還會胃酸逆流",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "呼吸道",
+    "慢性咳嗽"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓"
+    ],
+    "medications": [
+      "血管收縮素轉換酶抑制劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人病患因乾咳三個月就醫，咳到影響睡眠。他幾個月前因血壓開始一種新藥，之後不久咳嗽出現；同時夜間常有酸水逆流與喉嚨異物感，但沒有哮鳴或發燒。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        68,
+        84
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "咳嗽時間軸與新藥",
+        "cost": 5,
+        "result": "咳嗽約在開始服用血管收縮素轉換酶抑制劑後數週出現，乾咳為主，無痰或少量清痰。"
+      },
+      {
+        "id": "history-2",
+        "label": "逆流相關症狀",
+        "cost": 5,
+        "result": "晚餐後與平躺時胸口灼熱、酸水上湧，清晨聲音沙啞，咳嗽夜間加重。"
+      },
+      {
+        "id": "history-3",
+        "label": "鼻部與喉嚨症狀",
+        "cost": 5,
+        "result": "常清喉嚨、鼻後滴漏感，偶打噴嚏，無膿涕或臉部壓痛。"
+      },
+      {
+        "id": "history-4",
+        "label": "呼吸與紅旗",
+        "cost": 5,
+        "result": "無哮鳴、咳血、體重下降、夜汗或呼吸困難；未吸菸。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓控制中，否認氣喘；止咳藥與抗生素曾短暫使用無效。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "耳鼻喉檢查",
+        "cost": 10,
+        "result": "鼻黏膜輕度水腫，咽後壁見黏液附著，喉部輕度紅腫。"
+      },
+      {
+        "id": "exam-2",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "雙肺呼吸音清，無哮鳴或囉音。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心臟與下肢",
+        "cost": 10,
+        "result": "心律規則，無水腫或頸靜脈怒張。"
+      },
+      {
+        "id": "exam-4",
+        "label": "腹部與血壓",
+        "cost": 10,
+        "result": "上腹輕壓不適，血壓控制在目標附近。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-resp-chronic-cough-gerd-acei-diff-1",
+      "name": "氣喘",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-resp-chronic-cough-gerd-acei-diff-2",
+      "name": "COPD",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-resp-chronic-cough-gerd-acei-diff-3",
+      "name": "肺結核",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-resp-chronic-cough-gerd-acei-diff-4",
+      "name": "心衰",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "resp-chronic-cough-gerd-acei",
+    "name": "慢性咳嗽鑑別（ACEi/逆流）",
+    "englishName": "Chronic cough: ACE inhibitor / GERD",
+    "keyClues": [
+      "藥物時間",
+      "鼻後滴漏",
+      "無哮鳴"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-resp-chronic-cough-gerd-acei-inv-1",
+      "name": "用藥時間軸核對與血壓紀錄",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 15,
+      "result": "咳嗽起始與新降壓藥使用時間吻合，血壓目前穩定。",
+      "interpretation": "藥物誘發咳嗽需以停換藥後改善來支持，不可自行停藥。"
+    },
+    {
+      "id": "family-medicine-catalog-resp-chronic-cough-gerd-acei-inv-2",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 30,
+      "result": "肺野清晰，無浸潤、空洞或心臟擴大。",
+      "interpretation": "降低肺炎、結核與心衰竭可能性。"
+    },
+    {
+      "id": "family-medicine-catalog-resp-chronic-cough-gerd-acei-inv-3",
+      "name": "肺功能檢查",
+      "category": "pulmonary-function",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 45,
+      "result": "通氣功能大致正常，無明顯阻塞或可逆性。",
+      "interpretation": "較不支持氣喘或 COPD 為主因。"
+    },
+    {
+      "id": "family-medicine-catalog-resp-chronic-cough-gerd-acei-inv-4",
+      "name": "鼻咽與喉部評估",
+      "category": "specialist-exam",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 20,
+      "result": "鼻後滴漏與喉部刺激徵象，無膿性分泌物。",
+      "interpretation": "上呼吸道咳嗽症候群與逆流刺激可能共同參與。"
+    },
+    {
+      "id": "family-medicine-catalog-resp-chronic-cough-gerd-acei-inv-5",
+      "name": "CBC 與 CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血球與發炎指標大致正常。",
+      "interpretation": "不支持活動性感染。"
+    },
+    {
+      "id": "family-medicine-catalog-resp-chronic-cough-gerd-acei-inv-6",
+      "name": "痰液檢查（若咳痰增加）",
+      "category": "microbiology",
+      "priority": "optional",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "目前痰量極少，未取得合格檢體。",
+      "interpretation": "若出現咳血、夜汗或影像異常再優先送檢排除結核。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "與開藥醫師討論換用其他降壓藥並觀察咳嗽變化，不可自行停藥",
+      "逆流生活型態衛教：避免晚餐過飽、睡前進食與平躺，體重管理",
+      "停止不必要抗生素與反覆止咳藥，安排咳嗽日誌追蹤"
+    ],
+    "disposition": "門診追蹤，換藥後數週評估咳嗽是否改善",
+    "avoid": [
+      "避免未評估即長期使用抗生素或吸入性類固醇",
+      "避免自行停用降壓藥"
+    ],
+    "consultation": [
+      "必要時耳鼻喉科或胸腔科"
+    ],
+    "followUp": [
+      "換藥後 4 週回診評估咳嗽與血壓",
+      "若咳嗽持續再評估氣喘、鼻炎與逆流的逐步治療"
+    ],
+    "redFlags": [
+      "咳血、體重下降、夜汗或持續發燒",
+      "呼吸困難、哮鳴或胸痛"
+    ]
+  },
+  "explanation": "慢性乾咳需同時看藥物時間軸、逆流與鼻後滴漏。咳嗽在 ACEi 後出現、肺功能與影像正常、無哮鳴，使氣喘/COPD 較不像；夜間逆流與喉部刺激可加重咳嗽。換藥觀察是關鍵診斷步驟，同時保留結核與心衰竭紅旗追蹤。",
+  "sources": [
+    {
+      "title": "台灣肺阻塞全方位照護手冊",
+      "publisher": "衛生福利部國民健康署／台灣胸腔暨重症加護醫學會",
+      "url": "https://www.pch.org.tw/doc/healthdoc/%E5%8F%B0%E7%81%A3%E8%82%BA%E9%98%BB%E5%A1%9E%E5%85%A8%E6%96%B9%E9%9D%A2%E7%85%A7%E8%AD%B7%E6%89%8B%E5%86%8A.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為虛構合成，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

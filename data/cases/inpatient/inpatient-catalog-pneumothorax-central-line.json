@@ -1,0 +1,264 @@
+{
+  "id": "inpatient-catalog-pneumothorax-central-line",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "置管後胸痛與血氧下降",
+  "chiefComplaint": "「剛放完管子，胸口痛、越來越喘。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肺部",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "住院中",
+      "需中心導管治療"
+    ],
+    "medications": [
+      "鎮靜藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院病患接受右側中心靜脈導管置入後不久，出現右胸痛、呼吸困難與血氧下降。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.3
+      ],
+      "hr": [
+        108,
+        128
+      ],
+      "sbp": [
+        98,
+        122
+      ],
+      "dbp": [
+        58,
+        76
+      ],
+      "spo2": [
+        86,
+        92
+      ],
+      "rr": [
+        26,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "置管經過",
+        "cost": 5,
+        "result": "右頸部置管後數十分鐘症狀出現。"
+      },
+      {
+        "id": "h2",
+        "label": "胸痛與喘",
+        "cost": 5,
+        "result": "右胸刺痛，吸氣加重，喘快速增加。"
+      },
+      {
+        "id": "h3",
+        "label": "咳嗽與痰",
+        "cost": 5,
+        "result": "乾咳，無膿痰或發燒。"
+      },
+      {
+        "id": "h4",
+        "label": "置管困難度",
+        "cost": 5,
+        "result": "穿刺多次，過程中曾咳嗽。"
+      },
+      {
+        "id": "h5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "無腿腫，胸痛不放射手臂。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "右側呼吸音明顯減弱，左側清楚。"
+      },
+      {
+        "id": "e2",
+        "label": "敲診",
+        "cost": 10,
+        "result": "右側敲診過清音。"
+      },
+      {
+        "id": "e3",
+        "label": "頸靜脈與氣管",
+        "cost": 10,
+        "result": "頸靜脈稍怒張，氣管居中。"
+      },
+      {
+        "id": "e4",
+        "label": "置管部位",
+        "cost": 10,
+        "result": "穿刺處輕腫，無大量出血。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-pneumothorax-central-line-diff-1",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-pneumothorax-central-line-diff-2",
+      "name": "心肌梗塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-pneumothorax-central-line-diff-3",
+      "name": "肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-pneumothorax-central-line-diff-4",
+      "name": "肺水腫",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "pneumothorax-central-line",
+    "name": "中心導管後氣胸",
+    "englishName": "Iatrogenic pneumothorax",
+    "keyClues": [
+      "中心導管置入後立即胸痛喘",
+      "單側呼吸音減弱",
+      "血氧下降",
+      "敲診過清音"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "床邊胸部超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 10,
+      "result": "右側肺滑動消失，見肺點。",
+      "interpretation": "快速支持氣胸，適合不穩定病患。"
+    },
+    {
+      "id": "inv-2",
+      "name": "胸部X光（穩定時）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 15,
+      "result": "右側肋膜腔氣體，肺部分塌陷，導管位置待確認。",
+      "interpretation": "量化範圍並確認導管。"
+    },
+    {
+      "id": "inv-3",
+      "name": "脈搏血氧與生命徵象連續監測",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血氧低、心跳快，血壓邊緣。",
+      "interpretation": "警戒張力性變化。"
+    },
+    {
+      "id": "inv-4",
+      "name": "ECG與troponin",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 45,
+      "result": "竇性心跳過速，troponin未上升。",
+      "interpretation": "心肌梗塞較不像。"
+    },
+    {
+      "id": "inv-5",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 18,
+      "timeMinutes": 30,
+      "result": "低血氧，二氧化碳正常。",
+      "interpretation": "氧合嚴重度評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "CBC與凝血",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 12,
+      "timeMinutes": 35,
+      "result": "血紅素穩定。",
+      "interpretation": "出血併發症較不像主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即給氧、連續監測，若張力性徵象立即減壓處置",
+      "通知置管團隊與胸腔/外科評估胸管引流",
+      "確認導管是否可使用，避免經可疑導管輸注"
+    ],
+    "disposition": "高依賴監測，處置後病房或加護觀察",
+    "avoid": [
+      "勿等待完整影像才處理張力性不穩定",
+      "勿繼續使用位置未確認的導管"
+    ],
+    "consultation": [
+      "胸腔外科/胸腔科",
+      "重症醫學科"
+    ],
+    "followUp": [
+      "血氧、呼吸與引流氣體量",
+      "導管位置與後續血管通路"
+    ],
+    "redFlags": [
+      "血壓驟降、頸靜脈怒張加劇",
+      "喘與血氧快速惡化"
+    ]
+  },
+  "explanation": "中心導管置入後立即單側胸痛喘、呼吸音減弱、過清音與血氧下降，高度符合醫源性氣胸。肺栓塞肺部聽診多清澈；心肌梗塞有缺血表現；肺炎時程較慢；肺水腫雙側囉音。若出現張力性生理，須先減壓再完成影像。",
+  "sources": [
+    {
+      "title": "醫療照護相關感染監測定義",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/cc55716e-e815-4677-8a32-40c902c6d793.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

@@ -1,0 +1,285 @@
+{
+  "id": "family-medicine-catalog-asymptomatic-bacteriuria-pregnancy",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "產檢尿培養陽性但完全沒有排尿症狀",
+  "chiefComplaint": "「產檢說尿裡有細菌，可是我尿尿一點都不痛，也沒有頻尿。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "泌尿/婦科",
+    "懷孕",
+    "無症狀菌尿",
+    "產檢"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      45
+    ],
+    "sex": "female",
+    "background": [
+      "懷孕中期"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位懷孕中期的孕婦回診看產檢報告，中段尿培養呈陽性，但她自覺排尿完全正常、無發燒腰痛，詢問是否需要吃藥。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        110,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "排尿症狀",
+        "cost": 5,
+        "result": "無頻尿、尿急、灼熱、血尿或恥骨上疼痛。"
+      },
+      {
+        "id": "history-2",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "無發燒、寒顫、腰痛或嘔吐，胎動與產檢狀況穩定。"
+      },
+      {
+        "id": "history-3",
+        "label": "檢體留取",
+        "cost": 5,
+        "result": "產檢時依指示留中段尿，自述未碰觸容器內側。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去泌尿史",
+        "cost": 5,
+        "result": "懷孕前偶有膀胱炎，孕期至今無症狀發作。"
+      },
+      {
+        "id": "history-5",
+        "label": "藥物與過敏",
+        "cost": 5,
+        "result": "服用孕期維他命，無已知藥物過敏，無糖尿病。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般檢查",
+        "cost": 10,
+        "result": "生命徵象穩定，無發燒。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腹部與子宮",
+        "cost": 10,
+        "result": "子宮底高度與孕週相符，無壓痛或宮縮。"
+      },
+      {
+        "id": "exam-3",
+        "label": "肋脊角檢查",
+        "cost": 10,
+        "result": "雙側無敲痛。"
+      },
+      {
+        "id": "exam-4",
+        "label": "外陰與分泌物",
+        "cost": 10,
+        "result": "分泌物量正常，無搔癢異味。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-asymptomatic-bacteriuria-pregnancy-diff-1",
+      "name": "污染檢體",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "培養陽性可為污染"
+      ],
+      "opposingFeatures": [
+        "單一菌種高菌量且留取方式正確，較不支持污染"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-asymptomatic-bacteriuria-pregnancy-diff-2",
+      "name": "膀胱炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "同為尿中細菌"
+      ],
+      "opposingFeatures": [
+        "完全無下泌尿症狀"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-asymptomatic-bacteriuria-pregnancy-diff-3",
+      "name": "腎盂腎炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "孕期重要併發症"
+      ],
+      "opposingFeatures": [
+        "無發燒腰痛，但未治療可能進展"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-asymptomatic-bacteriuria-pregnancy-diff-4",
+      "name": "陰道分泌物污染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "可造成假陽性"
+      ],
+      "opposingFeatures": [
+        "無分泌物異常，培養為單一菌種"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "asymptomatic-bacteriuria-pregnancy",
+    "name": "孕婦無症狀菌尿",
+    "englishName": "Asymptomatic bacteriuria in pregnancy",
+    "keyClues": [
+      "無症狀",
+      "培養單一菌種高菌量",
+      "懷孕"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "中段尿培養確認",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 2880,
+      "result": "再次培養仍為單一菌種大腸桿菌，菌量達無症狀菌尿標準。",
+      "interpretation": "確認非污染，孕期需治療。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "抗生素藥敏試驗",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 2880,
+      "result": "菌株對孕期可使用的數種口服藥敏感。",
+      "interpretation": "選擇安全有效的治療。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "可見細菌與少量白血球，亞硝酸鹽陽性。",
+      "interpretation": "與培養結果一致。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "血糖或妊娠糖尿病篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "依產檢時程評估，初步血糖正常。",
+      "interpretation": "糖尿病會增加感染風險。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "腎臟超音波（反覆或異常時）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無腰痛血尿，暫不列首要；反覆陽性再評估。",
+      "interpretation": "排除結構異常或結石。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "產科超音波追蹤",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "胎兒生長與羊水量依產檢評估正常。",
+      "interpretation": "協調孕期追蹤。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依藥敏與孕期安全性給予抗生素原則治療，即使無症狀也不宜忽略",
+      "衛教適量補水、勿憋尿與正確留尿方式",
+      "與產科協調，治療後安排追蹤培養"
+    ],
+    "avoid": [
+      "避免自行購買抗生素或使用孕期不建議藥物",
+      "避免因無症狀而拒絕追蹤培養"
+    ],
+    "consultation": [
+      "婦產科",
+      "泌尿科（反覆陽性或結構異常）"
+    ],
+    "disposition": "門診治療並產科追蹤；出現發燒腰痛立即急診",
+    "followUp": [
+      "治療後一至兩週追蹤尿培養",
+      "產檢持續篩檢與症狀詢問"
+    ],
+    "redFlags": [
+      "發燒寒顫、腰痛、嘔吐",
+      "頻尿灼熱或血尿",
+      "宮縮、破水或胎動減少"
+    ]
+  },
+  "explanation": "懷孕期間中段尿培養單一菌種高菌量、但無任何排尿症狀，符合孕婦無症狀菌尿。與一般非孕成人不同，孕期未治療增加腎盂腎炎與不良妊娠結果風險，因此需依藥敏治療並追蹤培養，同時排除檢體污染。",
+  "sources": [
+    {
+      "title": "泌尿道感染保健手冊",
+      "publisher": "台灣泌尿科醫學會／臺北榮民總醫院",
+      "url": "https://wd.vghtpe.gov.tw/gu/files/%E6%B3%8C%E5%B0%BF%E9%81%93%E6%84%9F%E6%9F%93%E4%BF%9D%E5%81%A5%E6%89%8B%E5%86%8A.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

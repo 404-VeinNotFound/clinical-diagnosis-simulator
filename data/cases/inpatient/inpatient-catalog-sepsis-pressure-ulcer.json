@@ -1,0 +1,274 @@
+{
+  "id": "inpatient-catalog-sepsis-pressure-ulcer",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "長期臥床薦部傷口惡臭發燒嗜睡",
+  "chiefComplaint": "長期臥床，屁股傷口很臭、發燒，人變得很想睡。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "壓傷",
+    "敗血症",
+    "傷口"
+  ],
+  "patient": {
+    "ageRange": [
+      70,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "長期臥床",
+      "營養不良",
+      "失智"
+    ],
+    "medications": [
+      "營養補充"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "長期臥床高齡病人薦部壓傷傷口惡臭、周圍紅腫，合併發燒嗜睡，營養不良，團隊需評估傷口感染引發全身反應。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.4
+      ],
+      "hr": [
+        110,
+        134
+      ],
+      "sbp": [
+        92,
+        116
+      ],
+      "dbp": [
+        54,
+        72
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-sepsis-pressure-ulcer-h-1",
+        "label": "傷口病程",
+        "cost": 5,
+        "result": "薦部傷口數週，近期惡臭滲液增加。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-pressure-ulcer-h-2",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "發燒、嗜睡、食慾差。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-pressure-ulcer-h-3",
+        "label": "翻身照護",
+        "cost": 5,
+        "result": "翻身頻率不足，長時間壓迫。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-pressure-ulcer-h-4",
+        "label": "營養",
+        "cost": 5,
+        "result": "體重下降，蛋白質攝取少。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-pressure-ulcer-h-5",
+        "label": "其他感染源",
+        "cost": 5,
+        "result": "無咳嗽，尿液無明顯異常。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-sepsis-pressure-ulcer-e-1",
+        "label": "傷口檢查",
+        "cost": 10,
+        "result": "薦部深部傷口，壞死組織與惡臭滲液，周圍紅腫。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-pressure-ulcer-e-2",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "周圍蜂窩性發炎，皮膚脆弱。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-pressure-ulcer-e-3",
+        "label": "意識灌流",
+        "cost": 10,
+        "result": "嗜睡，皮膚溫熱脈搏快。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-pressure-ulcer-e-4",
+        "label": "營養狀態",
+        "cost": 10,
+        "result": "肌肉萎縮，皮下脂肪少。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-sepsis-pressure-ulcer-diff-1",
+      "name": "尿道感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-sepsis-pressure-ulcer-diff-2",
+      "name": "肺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-sepsis-pressure-ulcer-diff-3",
+      "name": "骨髓炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-sepsis-pressure-ulcer-diff-4",
+      "name": "脫水",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "sepsis-pressure-ulcer",
+    "name": "壓傷感染敗血症",
+    "englishName": "Sepsis from infected pressure injury",
+    "keyClues": [
+      "壓傷壞死組織與惡臭",
+      "周圍蜂窩性發炎",
+      "發燒嗜睡全身反應",
+      "營養不良與長期臥床"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-sepsis-pressure-ulcer-inv-1",
+      "name": "傷口深部與血培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "培養送驗。",
+      "interpretation": "指導抗生素。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-pressure-ulcer-inv-2",
+      "name": "乳酸與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "乳酸上升，肌酸酐上升。",
+      "interpretation": "嚴重度評估。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-pressure-ulcer-inv-3",
+      "name": "全血球與CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球與CRP上升。",
+      "interpretation": "發炎程度。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-pressure-ulcer-inv-4",
+      "name": "MRI骨盆",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 120,
+      "result": "軟組織發炎，骨髓訊號異常待判讀。",
+      "interpretation": "評估骨髓炎。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-pressure-ulcer-inv-5",
+      "name": "白蛋白與營養評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白蛋白低。",
+      "interpretation": "營養支持規劃。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-pressure-ulcer-inv-6",
+      "name": "尿液與胸部X光",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無明顯尿道或肺部感染。",
+      "interpretation": "排除其他感染源。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "清創與減壓評估，培養後抗生素",
+      "輸液、營養支持與翻身減壓計畫",
+      "傷口照護與感染管制"
+    ],
+    "disposition": "病房住院，休克時加護病房",
+    "avoid": [
+      "僅表面換藥不評估深部感染",
+      "持續壓迫傷口"
+    ],
+    "consultation": [
+      "整形外科/傷口團隊",
+      "感染科",
+      "營養團隊"
+    ],
+    "followUp": [
+      "傷口、乳酸與意識",
+      "營養與翻身執行"
+    ],
+    "redFlags": [
+      "紅腫快速擴散",
+      "休克",
+      "傷口出血或壞死擴大"
+    ]
+  },
+  "explanation": "長期臥床、薦部壓傷壞死惡臭、周圍蜂窩炎合併發燒嗜睡與乳酸上升，指向壓傷感染併敗血症。需與尿道感染、肺炎、骨髓炎與脫水區分。處置需清創減壓、抗生素、營養與翻身計畫並行。",
+  "sources": [
+    {
+      "title": "壓損傷口之照護",
+      "publisher": "臺北榮民總醫院",
+      "url": "https://ihealth.vghtpe.gov.tw/media/1177",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

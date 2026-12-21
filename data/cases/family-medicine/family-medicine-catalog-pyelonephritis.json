@@ -1,0 +1,284 @@
+{
+  "id": "family-medicine-catalog-pyelonephritis",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "發燒寒顫合併腰痛與頻尿灼熱",
+  "chiefComplaint": "「昨天開始發燒發冷，右邊腰很痛，尿尿也刺痛，一直想吐。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "泌尿",
+    "發燒",
+    "腰痛",
+    "上泌尿道感染"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      85
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位女性因一天高燒、寒顫、右腰痛與頻尿解尿灼熱就診，精神倦怠、食慾差，家人擔心感染擴散。",
+    "vitals": {
+      "temp": [
+        38.0,
+        39.2
+      ],
+      "hr": [
+        96,
+        118
+      ],
+      "sbp": [
+        108,
+        130
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發燒與全身症狀",
+        "cost": 5,
+        "result": "體溫達 39 度，寒顫、肌肉痠痛與倦怠，退燒後又再升高。"
+      },
+      {
+        "id": "history-2",
+        "label": "腰痛與排尿症狀",
+        "cost": 5,
+        "result": "右側腰部鈍痛，頻尿、尿急、灼熱，尿液混濁有異味。"
+      },
+      {
+        "id": "history-3",
+        "label": "腸胃症狀",
+        "cost": 5,
+        "result": "噁心、嘔吐一次，喝水量減少，無腹瀉。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去泌尿史",
+        "cost": 5,
+        "result": "兩週前曾有膀胱炎症狀自行緩解；無腎結石或糖尿病。"
+      },
+      {
+        "id": "history-5",
+        "label": "懷孕與用藥",
+        "cost": 5,
+        "result": "月經規則，初步懷孕檢測待確認；未服用抗生素。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般檢查",
+        "cost": 10,
+        "result": "發燒、心跳快，皮膚溫熱，略脫水。"
+      },
+      {
+        "id": "exam-2",
+        "label": "肋脊角與腹部",
+        "cost": 10,
+        "result": "右側肋脊角明顯敲痛，恥骨上輕壓痛，腹部無腹膜徵象。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "呼吸稍快，肺部無囉音，心律規則。"
+      },
+      {
+        "id": "exam-4",
+        "label": "骨盆與外陰",
+        "cost": 10,
+        "result": "無異常分泌物或子宮頸舉痛（依同意檢查）。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-pyelonephritis-diff-1",
+      "name": "膀胱炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "下泌尿症狀重疊"
+      ],
+      "opposingFeatures": [
+        "發燒寒顫與肋脊角壓痛顯示上泌尿道受累"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-pyelonephritis-diff-2",
+      "name": "腎結石",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腰痛與血尿可重疊"
+      ],
+      "opposingFeatures": [
+        "發燒與膿尿突出，疼痛非絞痛放射鼠蹊"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-pyelonephritis-diff-3",
+      "name": "肺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "發燒與腰背痛可混淆"
+      ],
+      "opposingFeatures": [
+        "無咳嗽呼吸困難，排尿症狀與肋脊角壓痛明顯"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-pyelonephritis-diff-4",
+      "name": "骨盆腔發炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "下腹痛發燒重疊"
+      ],
+      "opposingFeatures": [
+        "無分泌物與子宮頸舉痛，腰痛與排尿症狀為主"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "pyelonephritis",
+    "name": "急性腎盂腎炎",
+    "englishName": "Acute pyelonephritis",
+    "keyClues": [
+      "肋脊角壓痛",
+      "發燒",
+      "噁心嘔吐",
+      "下泌尿症狀"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球酯酶與亞硝酸鹽陽性，膿尿與細菌尿明顯，少量蛋白。",
+      "interpretation": "支持泌尿道細菌感染。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "尿液培養與藥敏",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 2880,
+      "result": "培養長出大腸桿菌，藥敏可供調整抗生素。",
+      "interpretation": "確認病原與抗藥性。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "血液常規、CRP 與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "白血球與 CRP 明顯上升，肌酸酐輕微上升。",
+      "interpretation": "顯示全身發炎與腎功能受影響。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "血液培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 2880,
+      "result": "抗生素前抽取，初步未長菌，持續追蹤。",
+      "interpretation": "評估菌血症風險。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "右腎稍腫大，無明顯水腎或膿瘍。",
+      "interpretation": "排除阻塞需緊急引流的情況。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "尿液懷孕檢測",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "陰性。",
+      "interpretation": "影響住院門檻與藥物選擇。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "盡快開始經驗性抗生素原則治療，依嚴重度、培養與在地抗藥性調整",
+      "補充水分、退燒止痛，監測血壓、尿量與意識",
+      "評估住院或轉急診需求，尤其嘔吐、脫水、懷孕或腎功能異常時"
+    ],
+    "avoid": [
+      "避免只用退燒藥延誤抗生素",
+      "避免自行服用止痛藥過量傷腎"
+    ],
+    "consultation": [
+      "泌尿科（阻塞、結石或膿瘍疑慮）",
+      "感染科（抗藥性或菌血症）"
+    ],
+    "disposition": "轉急診評估，視嚴重度住院治療；穩定且可口服者密切門診追蹤",
+    "followUp": [
+      "二十四至四十八小時追蹤退燒與培養結果",
+      "療程後追蹤腎功能與復發預防"
+    ],
+    "redFlags": [
+      "持續高燒、寒顫、血壓低或意識混亂",
+      "尿量明顯減少、無法進食嘔吐",
+      "腰痛加劇或肉眼血尿"
+    ]
+  },
+  "explanation": "發燒寒顫、肋脊角壓痛合併下泌尿症狀與膿尿，符合急性腎盂腎炎，而非單純膀胱炎。結石多為絞痛，肺炎與骨盆腔發炎則缺乏典型泌尿發現。重點是及時抗生素、補液與評估阻塞或敗血症。",
+  "sources": [
+    {
+      "title": "Urinary tract infection (lower): antimicrobial prescribing - Recommendations",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "url": "https://www.nice.org.uk/guidance/ng109/chapter/recommendations",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

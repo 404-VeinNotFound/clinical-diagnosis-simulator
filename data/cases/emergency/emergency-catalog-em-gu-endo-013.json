@@ -1,0 +1,288 @@
+{
+  "id": "emergency-catalog-em-gu-endo-013",
+  "version": 1,
+  "setting": "emergency",
+  "title": "腰痛發燒又尿不出來",
+  "chiefComplaint": "「他有結石，今天腰痛到不行又發燒，尿變很少。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "結石",
+    "尿路敗血症",
+    "泌尿科",
+    "引流"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "尿路結石"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "已知尿路結石的病人突發單側腰痛，合併發燒畏寒、尿量減少與頭暈。血壓偏低、心跳快，看起來比單純腎絞痛更嚴重。",
+    "vitals": {
+      "temp": [
+        38.5,
+        39.6
+      ],
+      "hr": [
+        112,
+        132
+      ],
+      "sbp": [
+        84,
+        104
+      ],
+      "dbp": [
+        48,
+        64
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        20,
+        27
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "疼痛經過",
+        "cost": 5,
+        "result": "今早突發左腰劇痛，放射至下腹。"
+      },
+      {
+        "id": "h2",
+        "label": "發燒情形",
+        "cost": 5,
+        "result": "下午開始高燒畏寒。"
+      },
+      {
+        "id": "h3",
+        "label": "尿量與尿色",
+        "cost": 5,
+        "result": "尿量明顯減少，尿液混濁。"
+      },
+      {
+        "id": "h4",
+        "label": "結石病史",
+        "cost": 5,
+        "result": "過去有輸尿管結石，未規律追蹤。"
+      },
+      {
+        "id": "h5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "噁心嘔吐，無腹瀉或胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腰部檢查",
+        "cost": 10,
+        "result": "左側肋脊角壓痛明顯。"
+      },
+      {
+        "id": "e2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "左下腹輕壓痛，無腹膜徵象。"
+      },
+      {
+        "id": "e3",
+        "label": "循環狀態",
+        "cost": 10,
+        "result": "皮膚濕涼，微血管回填延遲。"
+      },
+      {
+        "id": "e4",
+        "label": "意識狀態",
+        "cost": 10,
+        "result": "清醒但疲倦。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-gu-endo-013-diff-1",
+      "name": "單純腎盂腎炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與單純腎盂腎炎重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-013-diff-2",
+      "name": "腎絞痛無感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與腎絞痛無感染重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-013-diff-3",
+      "name": "膽囊炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與膽囊炎重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-013-diff-4",
+      "name": "主動脈剝離",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與主動脈剝離重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-gu-endo-013",
+    "name": "結石阻塞併尿路敗血症",
+    "englishName": "Obstructing ureteral stone with urosepsis",
+    "keyClues": [
+      "阻塞加感染",
+      "腎積水",
+      "敗血症"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "尿液與血液培養、乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "培養已抽取，乳酸升高。",
+      "interpretation": "感染合併灌流不足。"
+    },
+    {
+      "id": "inv-2",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升，血鉀偏高。",
+      "interpretation": "阻塞與感染影響腎功能。"
+    },
+    {
+      "id": "inv-3",
+      "name": "腹部骨盆電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "輸尿管結石合併同側腎積水與腎周邊發炎。",
+      "interpretation": "阻塞加感染的影像證據。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CBC、CRP 與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "發炎指標上升，凝血大致正常。",
+      "interpretation": "手術引流前評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "大量白血球與細菌。",
+      "interpretation": "支持尿路感染。"
+    },
+    {
+      "id": "inv-6",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心搏過速。",
+      "interpretation": "敗血症監測。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "抽培養後儘速廣效抗生素與輸液復甦。",
+      "緊急泌尿科會診，安排輸尿管支架或經皮腎造瘻減壓。",
+      "加護監測，避免在感染未控制時立即碎石。"
+    ],
+    "avoid": [
+      "不要只止痛放行",
+      "不要在敗血症時先做碎石而未減壓"
+    ],
+    "consultation": [
+      "泌尿科",
+      "重症醫學科"
+    ],
+    "disposition": "急診復甦後緊急減壓引流，住院或加護病房",
+    "followUp": [
+      "感染控制後結石 definitive 處理",
+      "腎功能追蹤"
+    ],
+    "redFlags": [
+      "血壓持續下降",
+      "尿量不恢復或高血鉀",
+      "意識改變"
+    ]
+  },
+  "explanation": "已知結石者腰痛、發燒、少尿、低血壓，影像見腎積水與輸尿管結石，符合結石阻塞併尿路敗血症。單純腎盂腎炎無阻塞，無感染的腎絞痛不會發燒休克，主動脈剝離疼痛型態不同。關鍵是抗生素復甦加緊急減壓引流，而非立即碎石。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Kidney stones cause repeated urinary tract infections",
+      "publisher": "衛生福利部苗栗醫院",
+      "url": "https://www.mil.mohw.gov.tw/english/?aid=302&page_name=detail&iid=7",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

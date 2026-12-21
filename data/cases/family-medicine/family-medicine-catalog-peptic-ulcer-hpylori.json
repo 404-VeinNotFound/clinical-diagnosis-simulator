@@ -1,0 +1,265 @@
+{
+  "id": "family-medicine-catalog-peptic-ulcer-hpylori",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "空腹上腹痛夜痛黑便一次",
+  "chiefComplaint": "肚子餓的時候上腹痛，半夜也會痛醒，前天大便黑黑的",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腸胃"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "長期 NSAID 使用"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人空腹上腹痛、夜痛數週，進食稍緩，日前黑便一次，頭暈疲倦。常服止痛藥，他擔心胃出血。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        88,
+        108
+      ],
+      "sbp": [
+        108,
+        130
+      ],
+      "dbp": [
+        64,
+        82
+      ],
+      "spo2": [
+        96,
+        100
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "疼痛節律",
+        "cost": 5,
+        "result": "空腹與夜間上腹痛，進食或制酸劑稍緩，持續數週。"
+      },
+      {
+        "id": "history-2",
+        "label": "出血徵象",
+        "cost": 5,
+        "result": "黑便一次，疲倦頭暈，無嘔血，站起時頭暈。"
+      },
+      {
+        "id": "history-3",
+        "label": "NSAID 與酒精",
+        "cost": 5,
+        "result": "因腰痛常服 NSAID，偶飲酒抽菸。"
+      },
+      {
+        "id": "history-4",
+        "label": "警訊",
+        "cost": 5,
+        "result": "食慾下降，無吞嚥困難，體重輕微下降。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "曾消化不良，未做胃鏡或除菌治療。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "上腹壓痛，無腹膜徵象或腫塊。"
+      },
+      {
+        "id": "exam-2",
+        "label": "一般與貧血",
+        "cost": 10,
+        "result": "臉色蒼白，心跳偏快，無意識改變。"
+      },
+      {
+        "id": "exam-3",
+        "label": "肛門指診",
+        "cost": 10,
+        "result": "糞便呈黑色柏油樣。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心律規則，肺部清。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-peptic-ulcer-hpylori-diff-1",
+      "name": "功能性消化不良",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-peptic-ulcer-hpylori-diff-2",
+      "name": "胃癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-peptic-ulcer-hpylori-diff-3",
+      "name": "胰臟炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-peptic-ulcer-hpylori-diff-4",
+      "name": "膽絞痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "peptic-ulcer-hpylori",
+    "name": "消化性潰瘍合併幽門螺旋桿菌",
+    "englishName": "Peptic ulcer with H. pylori",
+    "keyClues": [
+      "上腹痛與進食關係",
+      "NSAID史",
+      "貧血可能",
+      "幽門桿菌陽性"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-peptic-ulcer-hpylori-inv-1",
+      "name": "胃鏡",
+      "category": "specialist-exam",
+      "priority": "essential",
+      "cost": 80,
+      "timeMinutes": 30,
+      "result": "十二指腸潰瘍合併近期出血徵象，無活動性噴血。",
+      "interpretation": "確認潰瘍與出血風險，排除腫瘤。"
+    },
+    {
+      "id": "family-medicine-catalog-peptic-ulcer-hpylori-inv-2",
+      "name": "幽門螺旋桿菌檢測",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "快速尿素酶／組織檢測陽性。",
+      "interpretation": "除菌治療可降低復發。"
+    },
+    {
+      "id": "family-medicine-catalog-peptic-ulcer-hpylori-inv-3",
+      "name": "CBC 與鐵蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "血紅素下降，鐵蛋白偏低。",
+      "interpretation": "支持慢性／急性失血與貧血。"
+    },
+    {
+      "id": "family-medicine-catalog-peptic-ulcer-hpylori-inv-4",
+      "name": "糞便潛血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 60,
+      "result": "陽性。",
+      "interpretation": "與黑便互相支持。"
+    },
+    {
+      "id": "family-medicine-catalog-peptic-ulcer-hpylori-inv-5",
+      "name": "腎功能與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "作為出血與用藥安全基準。",
+      "interpretation": "評估住院與輸血門檻。"
+    },
+    {
+      "id": "family-medicine-catalog-peptic-ulcer-hpylori-inv-6",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 40,
+      "timeMinutes": 30,
+      "result": "無膽結石或胰臟腫脹。",
+      "interpretation": "降低膽絞痛與胰臟炎可能。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估出血嚴重度，PPI 治療並停用 NSAID",
+      "安排除菌療法評估與衛教完整療程",
+      "監測血紅素與生命徵象，出血惡化急診"
+    ],
+    "disposition": "急診／住院評估出血風險，穩定後門診除菌追蹤",
+    "avoid": [
+      "避免繼續 NSAID 與酒精",
+      "避免只止痛不除菌與不追蹤貧血"
+    ],
+    "consultation": [
+      "胃腸科"
+    ],
+    "followUp": [
+      "除菌後確認根除成功",
+      "追蹤血紅素與潰瘍癒合，必要時複查胃鏡"
+    ],
+    "redFlags": [
+      "嘔血、大量黑便、暈厥",
+      "劇烈腹痛或血壓下降"
+    ]
+  },
+  "explanation": "空腹夜痛、進食緩解、黑便貧血、NSAID 史與幽門桿菌陽性、胃鏡潰瘍，符合消化性潰瘍合併感染。功能性消化不良無出血貧血，胃癌需胃鏡排除，胰臟炎痛放射背部，膽絞痛右上腹。出血評估與除菌同等重要。",
+  "sources": [
+    {
+      "title": "胃幽門螺旋桿菌除菌藥物醫療科技評估報告補充資料",
+      "publisher": "財團法人醫藥品查驗中心／中央健康保險署",
+      "url": "https://www.nhi.gov.tw/ch/dl-71090-3586636c17f343ff931711be17c44e26-1.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為虛構合成，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

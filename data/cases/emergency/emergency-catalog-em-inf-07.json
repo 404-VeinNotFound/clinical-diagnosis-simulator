@@ -1,0 +1,263 @@
+{
+  "id": "emergency-catalog-em-inf-07",
+  "version": 1,
+  "setting": "emergency",
+  "title": "冬季高燒全身痠痛後呼吸困難",
+  "chiefComplaint": "「醫生，我前幾天突然高燒、全身痠痛咳嗽，現在越來越喘。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "elderly",
+    "hypoxemia",
+    "infection",
+    "influenza",
+    "pneumonia"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      95
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡慢性病患者冬季突發高燒、全身痠痛與咳嗽，數日後呼吸困難、血氧下降，痰中帶血絲。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.6
+      ],
+      "hr": [
+        106,
+        128
+      ],
+      "sbp": [
+        104,
+        130
+      ],
+      "dbp": [
+        62,
+        80
+      ],
+      "spo2": [
+        88,
+        94
+      ],
+      "rr": [
+        26,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "四天前突發高燒、畏寒、全身肌肉痠痛與極度疲倦。"
+      },
+      {
+        "id": "history-2",
+        "label": "呼吸變化",
+        "cost": 5,
+        "result": "乾咳漸轉濕咳，今日呼吸急促、胸悶，痰帶血絲。"
+      },
+      {
+        "id": "history-3",
+        "label": "慢性病史",
+        "cost": 5,
+        "result": "糖尿病與慢性肺病，吸菸多年，未接種本季疫苗。"
+      },
+      {
+        "id": "history-4",
+        "label": "接觸史",
+        "cost": 5,
+        "result": "同住家人上週有類似感冒症狀，社區流行中。"
+      },
+      {
+        "id": "history-5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "喉嚨痛、流鼻水輕微，無胸痛或下肢水腫。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "呼吸檢查",
+        "cost": 10,
+        "result": "呼吸急促、輔助肌使用，雙肺囉音，血氧偏低。"
+      },
+      {
+        "id": "exam-2",
+        "label": "全身外觀",
+        "cost": 10,
+        "result": "倦怠、皮膚溫熱，嘴唇略發紺。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心臟檢查",
+        "cost": 10,
+        "result": "心跳快、規律，無頸靜脈怒張或水腫。"
+      },
+      {
+        "id": "exam-4",
+        "label": "咽喉檢查",
+        "cost": 10,
+        "result": "咽部輕微充血，無扁桃腺化膿。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-inf-07-diff-1",
+      "name": "新冠肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-07-diff-2",
+      "name": "細菌性肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-07-diff-3",
+      "name": "急性心衰竭",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-07-diff-4",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "em-inf-07",
+    "name": "流感併發肺炎重症",
+    "englishName": "Severe influenza with pneumonia",
+    "keyClues": [
+      "一燒二痛三疲倦",
+      "呼吸急促/血痰/胸痛警訊",
+      "高風險慢性病"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "流感與新冠核酸檢測",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 180,
+      "result": "流感 A 型核酸陽性，新冠檢測陰性。",
+      "interpretation": "確認病毒病原並導引抗病毒與隔離。"
+    },
+    {
+      "id": "inv-2",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "雙側斑片浸潤，右下肺較緻密。",
+      "interpretation": "肺炎範圍與細菌重疊感染評估。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血液培養與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "乳酸 2.9 mmol/L，血液培養待回報。",
+      "interpretation": "抗生素前抽取，評估敗血症。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血液常規與 CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "白血球上升、淋巴球偏低，CRP 明顯上升。",
+      "interpretation": "病毒感染合併細菌感染可能。"
+    },
+    {
+      "id": "inv-5",
+      "name": "心電圖與肌鈣蛋白",
+      "category": "cardiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "竇性心搏過速，肌鈣蛋白輕升。",
+      "interpretation": "評估心臟負荷與缺血，避免漏診心臟事件。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血氣分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 12,
+      "timeMinutes": 30,
+      "result": "低血氧，呼吸性鹼中毒。",
+      "interpretation": "量化呼吸衰竭並導引氧氣治療。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即氧氣治療與呼吸監測，飛沫隔離並評估重症通報。",
+      "盡早給予抗病毒藥物，不因病程超過兩天而在重症者延遲；同時評估細菌重疊感染並給予抗生素。",
+      "輸液謹慎、監測血氧與意識，惡化時加護與呼吸支持。"
+    ],
+    "avoid": [
+      "避免只給退燒藥回家觀察高風險重症患者。",
+      "不要等待培養結果才給抗病毒或抗生素。"
+    ],
+    "consultation": [
+      "感染科",
+      "胸腔科",
+      "加護病房"
+    ],
+    "disposition": "住院治療，呼吸衰竭者加護病房。",
+    "followUp": [
+      "康復後接種流感與肺炎鏈球菌疫苗，慢性病追蹤。",
+      "衛教呼吸警訊與家人預防措施。"
+    ],
+    "redFlags": [
+      "血氧持續下降、咳血增加或意識改變",
+      "胸痛或呼吸困難突然加劇"
+    ]
+  },
+  "explanation": "冬季突發高燒、全身痠痛疲倦（「一燒二痛三疲倦」）後出現呼吸急促與血氧下降，在高齡慢性病者需警戒流感併發肺炎重症；需與新冠、細菌性肺炎、心衰竭與肺栓塞區分。早期抗病毒、氧氣、細菌感染覆蓋與隔離通報是核心。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "公費流感抗病毒藥劑使用條件說明",
+      "publisher": "衛生福利部／疾病管制署",
+      "url": "https://www.mohw.gov.tw/cp-7405-88604-1.html",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例情節為合成原創，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄的主題、關鍵線索與來源方向合成原創病例，病患情節為虛構且已去識別化，未複製來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

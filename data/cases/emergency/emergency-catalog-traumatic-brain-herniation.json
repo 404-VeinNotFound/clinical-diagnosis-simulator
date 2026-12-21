@@ -1,0 +1,260 @@
+{
+  "id": "emergency-catalog-traumatic-brain-herniation",
+  "version": 1,
+  "setting": "emergency",
+  "title": "頭傷後瞳孔放大昏迷",
+  "chiefComplaint": "家屬：「他撞到頭後突然叫不醒，一邊瞳孔變大，呼吸也變慢。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "頭部外傷",
+    "昏迷",
+    "瞳孔不等",
+    "trauma-special"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      70
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人頭部外傷後意識驟降，單側瞳孔固定放大，血壓升高心跳變慢，緊急送醫。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.4
+      ],
+      "hr": [
+        44,
+        60
+      ],
+      "sbp": [
+        160,
+        195
+      ],
+      "dbp": [
+        85,
+        110
+      ],
+      "spo2": [
+        92,
+        97
+      ],
+      "rr": [
+        8,
+        16
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "受傷機轉",
+        "cost": 5,
+        "result": "工地墜落頭部撞擊，現場曾嘔吐，意識逐漸變差。"
+      },
+      {
+        "id": "h2",
+        "label": "意識進展",
+        "cost": 5,
+        "result": "一小時內由躁動轉為昏迷，對疼痛反應減弱。"
+      },
+      {
+        "id": "h3",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無糖尿病，未服鎮靜藥或抗凝血藥，飲酒史不明。"
+      },
+      {
+        "id": "h4",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無抽搐目擊，耳部少量血跡。"
+      },
+      {
+        "id": "h5",
+        "label": "其他外傷",
+        "cost": 5,
+        "result": "無明顯胸腹出血，四肢無變形。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識與姿勢",
+        "cost": 10,
+        "result": "昏迷，GCS明顯下降，疼痛刺激出現異常伸展姿勢。"
+      },
+      {
+        "id": "e2",
+        "label": "瞳孔檢查",
+        "cost": 10,
+        "result": "右側瞳孔固定放大，左側較小、光反射遲鈍。"
+      },
+      {
+        "id": "e3",
+        "label": "呼吸與循環",
+        "cost": 10,
+        "result": "呼吸慢而不規則，血壓高、心跳慢。"
+      },
+      {
+        "id": "e4",
+        "label": "頭頸部",
+        "cost": 10,
+        "result": "頭皮血腫，頸圈固定，無明顯腦脊液漏。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-traumatic-brain-herniation-diff-1",
+      "name": "低血糖",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-traumatic-brain-herniation-diff-2",
+      "name": "藥物中毒",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-traumatic-brain-herniation-diff-3",
+      "name": "癲癇後狀態",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-traumatic-brain-herniation-diff-4",
+      "name": "腦中風",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "traumatic-brain-herniation",
+    "name": "創傷性腦疝徵象",
+    "englishName": "Traumatic brain herniation",
+    "keyClues": [
+      "Cushing反應",
+      "瞳孔固定放大",
+      "異常姿勢"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "床邊血糖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血糖正常。",
+      "interpretation": "排除低血糖昏迷。"
+    },
+    {
+      "id": "inv-2",
+      "name": "頭部CT（無造影）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 20,
+      "result": "大片顱內血腫合併腦組織移位，腦室受壓。",
+      "interpretation": "確認壓迫來源與手術目標。"
+    },
+    {
+      "id": "inv-3",
+      "name": "瞳孔/GCS趨勢",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "瞳孔放大與GCS下降持續。",
+      "interpretation": "趨勢提示顱內壓危機，需立即處置。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血氣與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 25,
+      "result": "二氧化碳上升，鈉離子正常。",
+      "interpretation": "通氣不足會加重腦壓，需矯正。"
+    },
+    {
+      "id": "inv-5",
+      "name": "凝血與血型",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "凝血正常，已備血。",
+      "interpretation": "手術準備。"
+    },
+    {
+      "id": "inv-6",
+      "name": "毒物/酒精篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 45,
+      "result": "酒精輕度陽性，不足以解釋瞳孔不等。",
+      "interpretation": "排除中毒共因，但不延誤影像與神外。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即保護氣道與通氣，維持氧合，避免低血壓與高二氧化碳",
+      "頭部抬高、頸部中線，依醫囑滲透壓治療，緊急神經外科會診",
+      "持續監測瞳孔、GCS與生命徵象，禁食準備手術"
+    ],
+    "disposition": "緊急住院手術後加護病房",
+    "avoid": [
+      "勿延誤CT與神外等待毒物結果",
+      "避免過度換氣常規使用，僅依專家指示短暫處置"
+    ],
+    "consultation": [
+      "神經外科",
+      "重症醫學科",
+      "麻醉科"
+    ],
+    "followUp": [
+      "術後顱內壓與神經功能監測",
+      "復健與家屬支持"
+    ],
+    "redFlags": [
+      "瞳孔雙側放大、呼吸停止傾向",
+      "血壓心跳劇烈變化"
+    ]
+  },
+  "explanation": "頭傷後GCS驟降、單側瞳孔固定放大、異常姿勢與高血壓慢心跳（Cushing反應）提示腦疝危機。低血糖與中毒瞳孔多對稱；癲癇後狀態逐漸恢復；中風無外傷病程。氣道、降腦壓措施與緊急神外手術評估須同步。",
+  "sources": [
+    {
+      "title": "頭部外傷之護理指導",
+      "publisher": "衛生福利部澎湖醫院",
+      "url": "https://www.pngh.mohw.gov.tw/?aid=524&pid=82&page_name=detail&iid=416",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

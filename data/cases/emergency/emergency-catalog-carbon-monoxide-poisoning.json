@@ -1,0 +1,287 @@
+{
+  "id": "emergency-catalog-carbon-monoxide-poisoning",
+  "version": 1,
+  "setting": "emergency",
+  "title": "冬季全家頭痛噁心合併意識混亂",
+  "chiefComplaint": "家屬：「我們全家昨晚洗澡後都頭痛想吐，他最嚴重，人都糊塗了。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "中毒",
+    "頭痛",
+    "意識改變",
+    "環境暴露",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      70
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "冬季夜間，一家人使用瓦斯熱水器後陸續頭痛噁心，其中一人意識混亂被送醫，同住者症狀較輕。",
+    "vitals": {
+      "temp": [
+        36.3,
+        37.1
+      ],
+      "hr": [
+        96,
+        122
+      ],
+      "sbp": [
+        118,
+        146
+      ],
+      "dbp": [
+        70,
+        90
+      ],
+      "spo2": [
+        96,
+        100
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "暴露經過",
+        "cost": 5,
+        "result": "浴室通風不良，瓦斯熱水器在室內，洗澡後症狀陸續出現。"
+      },
+      {
+        "id": "h2",
+        "label": "同住者症狀",
+        "cost": 5,
+        "result": "配偶與孩子也頭痛噁心，離開家後稍改善。"
+      },
+      {
+        "id": "h3",
+        "label": "神經症狀",
+        "cost": 5,
+        "result": "頭痛、頭暈、混亂、走路不穩，曾短暫昏厥。"
+      },
+      {
+        "id": "h4",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "噁心嘔吐、心悸，無發燒腹瀉。"
+      },
+      {
+        "id": "h5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "平時健康，無偏頭痛或藥物使用。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識與神經",
+        "cost": 10,
+        "result": "混亂嗜睡，定向感差，步態不穩，無局灶無力。"
+      },
+      {
+        "id": "e2",
+        "label": "皮膚與黏膜",
+        "cost": 10,
+        "result": "皮膚顏色大致正常，無可靠櫻桃紅表現。"
+      },
+      {
+        "id": "e3",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心跳快，呼吸稍快，肺部清澈。"
+      },
+      {
+        "id": "e4",
+        "label": "頸部檢查",
+        "cost": 10,
+        "result": "頸部柔軟，無腦膜徵象。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-carbon-monoxide-poisoning-diff-1",
+      "name": "偏頭痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與偏頭痛重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-carbon-monoxide-poisoning-diff-2",
+      "name": "食物中毒",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與食物中毒重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-carbon-monoxide-poisoning-diff-3",
+      "name": "腦膜炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與腦膜炎重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-carbon-monoxide-poisoning-diff-4",
+      "name": "低血糖",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與低血糖重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "carbon-monoxide-poisoning",
+    "name": "一氧化碳中毒",
+    "englishName": "Carbon monoxide poisoning",
+    "keyClues": [
+      "COHb高",
+      "血氧假正常",
+      "櫻桃紅不可靠"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血氣與碳氧血紅素 COHb",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "COHb 明顯升高，乳酸略升。",
+      "interpretation": "確認一氧化碳暴露；脈搏血氧可能假正常。"
+    },
+    {
+      "id": "inv-2",
+      "name": "ECG 與 troponin",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "竇性心動過速，troponin 輕微上升。",
+      "interpretation": "評估心肌缺氧損傷。"
+    },
+    {
+      "id": "inv-3",
+      "name": "床邊血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血糖正常。",
+      "interpretation": "排除低血糖混亂。"
+    },
+    {
+      "id": "inv-4",
+      "name": "電解質與生化",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "電解質大致正常，腎功能正常。",
+      "interpretation": "評估全身影響。"
+    },
+    {
+      "id": "inv-5",
+      "name": "頭部 CT",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 20,
+      "result": "無急性出血或梗塞。",
+      "interpretation": "意識未恢復時排除其他顱內原因。"
+    },
+    {
+      "id": "inv-6",
+      "name": "同住者 COHb 篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "同住者 COHb 亦升高但較輕。",
+      "interpretation": "共同暴露支持環境來源，需一併處理。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即移除暴露環境，給高流量氧氣並持續監測意識與心律。",
+      "評估高壓氧治療適應症（意識障礙、心肌損傷、懷孕等）並聯絡相關單位。",
+      "通知消防／瓦斯單位檢查熱水器，確保同住者一併就醫評估。"
+    ],
+    "avoid": [
+      "不要只看脈搏血氧正常就排除中毒",
+      "不要讓病人回到未檢查的暴露環境"
+    ],
+    "consultation": [
+      "毒物科／職業醫學",
+      "高壓氧中心評估"
+    ],
+    "disposition": "急診留觀至住院觀察，視意識與 COHb 下降決定",
+    "followUp": [
+      "遲發性神經精神症狀追蹤",
+      "居家熱水器與通風改善確認"
+    ],
+    "redFlags": [
+      "意識惡化或抽搐",
+      "胸痛或心律不整",
+      "頭痛嘔吐加劇"
+    ]
+  },
+  "explanation": "冬季室內熱水器、通風不良、同住者同時頭痛噁心是環境中毒線索；COHb 升高確認一氧化碳中毒，脈搏血氧假正常與櫻桃紅不可靠是陷阱。高流量氧、移除暴露與高壓氧評估為處置核心。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2019 台灣急診醫學會可信賴專業活動(EPAs)第一版",
+      "publisher": "台灣急診醫學會",
+      "url": "https://tsem.blob.core.windows.net/newscontainer/%E5%8F%B0%E7%81%A3%E6%80%A5%E8%A8%BA%E9%86%AB%E5%AD%B8%E6%9C%83EPAs(%E5%85%AC%E5%91%8A).pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

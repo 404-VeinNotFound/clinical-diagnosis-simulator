@@ -1,0 +1,263 @@
+{
+  "id": "inpatient-catalog-delayed-hemolytic-transfusion",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "輸血一週後黃疸與貧血加重",
+  "chiefComplaint": "「上週輸完血好一點，這兩天又累又黃。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "輸血",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "貧血治療中"
+    ],
+    "medications": [
+      "一週前紅血球輸注"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病患輸血後約一週回診追蹤時發現黃疸、疲倦，血紅素不升反降，無明顯出血，團隊回顧輸血與懷孕史。",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.6
+      ],
+      "hr": [
+        92,
+        108
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        64,
+        80
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "時程",
+        "cost": 5,
+        "result": "輸血後約七天逐漸黃疸疲倦。"
+      },
+      {
+        "id": "h2",
+        "label": "出血徵象",
+        "cost": 5,
+        "result": "無黑便、血尿或傷口出血。"
+      },
+      {
+        "id": "h3",
+        "label": "致敏史",
+        "cost": 5,
+        "result": "過去多次輸血，曾懷孕。"
+      },
+      {
+        "id": "h4",
+        "label": "尿色與發燒",
+        "cost": 5,
+        "result": "尿色偏深，輕微發燒。"
+      },
+      {
+        "id": "h5",
+        "label": "藥物",
+        "cost": 5,
+        "result": "無新溶血相關藥物。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "皮膚鞏膜",
+        "cost": 10,
+        "result": "鞏膜黃染，皮膚蒼白。"
+      },
+      {
+        "id": "e2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "脾臟輕度腫大，無壓痛。"
+      },
+      {
+        "id": "e3",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心跳快，肺音清澈。"
+      },
+      {
+        "id": "e4",
+        "label": "出血徵象",
+        "cost": 10,
+        "result": "無瘀斑或黏膜出血。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-delayed-hemolytic-transfusion-diff-1",
+      "name": "出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-delayed-hemolytic-transfusion-diff-2",
+      "name": "自體免疫溶血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-delayed-hemolytic-transfusion-diff-3",
+      "name": "肝炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-delayed-hemolytic-transfusion-diff-4",
+      "name": "骨髓抑制",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "delayed-hemolytic-transfusion",
+    "name": "遲發性溶血性輸血反應",
+    "englishName": "Delayed hemolytic transfusion reaction",
+    "keyClues": [
+      "既往輸血/懷孕致敏",
+      "抗體回憶反應",
+      "輸血後約一週發作",
+      "DAT 陽性合併溶血檢驗"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "CBC 與網狀紅血球",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素較輸血後下降，網狀紅血球上升。",
+      "interpretation": "提示紅血球破壞或流失。"
+    },
+    {
+      "id": "inv-2",
+      "name": "膽紅素、LDH、haptoglobin",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "間接膽紅素與 LDH 上升，haptoglobin 低。",
+      "interpretation": "符合溶血型態。"
+    },
+    {
+      "id": "inv-3",
+      "name": "DAT 與抗體篩檢鑑定",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "DAT 陽性，新出現紅血球同種抗體。",
+      "interpretation": "支持遲發性免疫溶血。"
+    },
+    {
+      "id": "inv-4",
+      "name": "腎功能與尿液分析",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐輕升，尿中有血紅素徵象。",
+      "interpretation": "監測腎損傷。"
+    },
+    {
+      "id": "inv-5",
+      "name": "出血評估與糞便潛血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無明顯腸胃出血證據。",
+      "interpretation": "降低出血為主因。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血庫紀錄核對",
+      "category": "history",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "既往輸血史與抗體紀錄需更新。",
+      "interpretation": "未來需抗原陰性血品。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即通知血庫並更新抗體紀錄",
+      "監測血紅素、腎功能與溶血指標，必要時支持治療",
+      "未來輸血使用抗原陰性、交叉相合血品"
+    ],
+    "disposition": "住院或門診密切追蹤，依貧血與腎功能決定",
+    "avoid": [
+      "勿未查抗體就再輸一般血品",
+      "勿將血紅素下降全歸因出血"
+    ],
+    "consultation": [
+      "血庫/輸血醫學",
+      "血液科"
+    ],
+    "followUp": [
+      "血紅素與溶血指標追蹤",
+      "抗體卡與衛教"
+    ],
+    "redFlags": [
+      "血紅素快速下降、喘或胸痛",
+      "無尿或黃疸急遽加重"
+    ]
+  },
+  "explanation": "輸血七天後黃疸、貧血加重、溶血檢驗與 DAT 陽性並出現新抗體，符合遲發性溶血反應，源於既往致敏的回憶反應。出血無證據；自體免疫溶血時間軸較不符；肝炎膽紅素型態不同。血庫通知與未來抗原陰性血品最重要。",
+  "sources": [
+    {
+      "title": "檢驗暨輸血手冊",
+      "publisher": "大林慈濟醫院",
+      "url": "https://dalin.tzuchi-healthcare.org.tw/images/42aaa/00C301_%E6%AA%A2%E9%A9%97%E6%9A%A8%E8%BC%B8%E8%A1%80%E6%89%8B%E5%86%8A-%E7%AC%AC11%E7%89%88_0f0a3.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

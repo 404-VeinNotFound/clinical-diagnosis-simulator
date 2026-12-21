@@ -1,0 +1,291 @@
+{
+  "id": "inpatient-catalog-anastomotic-bleed",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "大腸手術後解鮮血便",
+  "chiefComplaint": "術後第 2 天病人解了兩次鮮紅色血便，心跳 115 下，家屬很緊張。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "術後出血",
+    "大腸手術",
+    "出血",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "大腸切除吻合術後第 2 天"
+    ],
+    "medications": [
+      "術後止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "大腸切除吻合術後第 2 天，病人腹部輕脹，引流液淡血色，今早開始解鮮血便並頭暈。",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.4
+      ],
+      "hr": [
+        107,
+        123
+      ],
+      "sbp": [
+        92,
+        112
+      ],
+      "dbp": [
+        54,
+        70
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "血便經過",
+        "cost": 5,
+        "result": "術後第 2 天起解鮮紅血便兩次，每次約一碗量，含血塊。"
+      },
+      {
+        "id": "h2",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "頭暈、心悸，無胸痛或呼吸困難。"
+      },
+      {
+        "id": "h3",
+        "label": "腹部症狀",
+        "cost": 5,
+        "result": "輕微腹脹，傷口疼痛可忍受，無發燒。"
+      },
+      {
+        "id": "h4",
+        "label": "引流情形",
+        "cost": 5,
+        "result": "引流液淡血色、量中等，未突然暴增。"
+      },
+      {
+        "id": "h5",
+        "label": "用藥病史",
+        "cost": 5,
+        "result": "未使用抗凝藥，術前無痔瘡大量出血史。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部輕脹，切口無滲血，壓痛輕微。"
+      },
+      {
+        "id": "e2",
+        "label": "肛門檢查",
+        "cost": 10,
+        "result": "肛門口鮮血，無明顯外痔破裂或肛裂。"
+      },
+      {
+        "id": "e3",
+        "label": "灌流評估",
+        "cost": 10,
+        "result": "臉色蒼白，皮膚稍涼。"
+      },
+      {
+        "id": "e4",
+        "label": "傷口與引流",
+        "cost": 10,
+        "result": "引流液淡血色，無糞性或混濁液體。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-anastomotic-bleed-diff-1",
+      "name": "壓力性潰瘍",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-anastomotic-bleed-diff-2",
+      "name": "痔瘡出血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-anastomotic-bleed-diff-3",
+      "name": "缺血性腸炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-anastomotic-bleed-diff-4",
+      "name": "凝血異常",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "anastomotic-bleed",
+    "name": "吻合口出血",
+    "englishName": "Anastomotic bleeding",
+    "keyClues": [
+      "POD1-3鮮血便",
+      "引流血性",
+      "病程時序與術後天數吻合"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "血液常規連續追蹤",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "Hb 由 11.8 降至 9.6 g/dL。",
+      "interpretation": "證實急性失血並追蹤速度。"
+    },
+    {
+      "id": "inv2",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "PT/aPTT 與血小板正常。",
+      "interpretation": "排除凝血異常為主因。"
+    },
+    {
+      "id": "inv3",
+      "name": "電腦斷層血管攝影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "吻合口附近活動性顯影劑外漏。",
+      "interpretation": "定位出血點以決定內視鏡或栓塞處置。"
+    },
+    {
+      "id": "inv4",
+      "name": "血型交叉配血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "已備濃縮紅血球。",
+      "interpretation": "預備輸血避免延誤。"
+    },
+    {
+      "id": "inv5",
+      "name": "乳酸與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "乳酸輕度上升，腎功能正常。",
+      "interpretation": "評估灌流狀態。"
+    },
+    {
+      "id": "inv6",
+      "name": "大腸鏡評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 50,
+      "timeMinutes": 120,
+      "result": "外科評估後視穩定度安排，可見吻合口滲血點。",
+      "interpretation": "內視鏡可定位並嘗試止血，但需考量吻合口安全。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "輸液復甦、備血並連續監測血紅素與血流動力。",
+      "立即通知外科，評估內視鏡止血、血管栓塞或再手術。",
+      "禁食並停用可能加重出血的藥物。"
+    ],
+    "avoid": [
+      "未通知外科就安排侵入性檢查",
+      "僅觀察血便而不追蹤血紅素"
+    ],
+    "consultation": [
+      "外科",
+      "介入放射科",
+      "腸胃科"
+    ],
+    "disposition": "住院密切監測，止血後觀察再出血再逐步進食。",
+    "followUp": [
+      "糞便顏色與 Hb 趨勢",
+      "吻合口癒合評估"
+    ],
+    "redFlags": [
+      "血便量暴增或低血壓",
+      "腹痛加劇、發燒",
+      "引流液變混濁糞性"
+    ]
+  },
+  "explanation": "大腸吻合術後 1–3 天鮮血便、血紅素下降與影像顯示吻合口附近出血，指向吻合口出血。壓力性潰瘍多為黑便，痔瘡出血量通常較少且血紅素穩定。處置為復甦輸血與外科主導的止血評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Clinical Outcomes after Intracorporeal versus Extracorporeal Anastomosis in Laparoscopic Right Hemicolectomy",
+      "publisher": "Medicina (Changhua Christian Hospital, Taiwan)",
+      "url": "https://www.mdpi.com/1648-9144/60/7/1073",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

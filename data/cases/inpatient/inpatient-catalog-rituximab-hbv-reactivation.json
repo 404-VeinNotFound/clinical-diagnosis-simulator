@@ -1,0 +1,267 @@
+{
+  "id": "inpatient-catalog-rituximab-hbv-reactivation",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "淋巴瘤治療後黃疸",
+  "chiefComplaint": "「治療幾個月後眼睛變黃、尿色很深。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "化療/免疫抑制",
+    "住院併發症",
+    "免疫抑制",
+    "肝炎",
+    "黃疸"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "淋巴瘤免疫化療後",
+      "B 型肝炎帶原或曾感染"
+    ],
+    "medications": [
+      "rituximab",
+      "化療藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "淋巴瘤接受含 rituximab 治療數月後黃疸、疲倦、深色尿，肝指數大幅上升。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.5
+      ],
+      "hr": [
+        84,
+        104
+      ],
+      "sbp": [
+        112,
+        136
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "治療時序",
+        "cost": 5,
+        "result": "rituximab 後數月發病。"
+      },
+      {
+        "id": "h2",
+        "label": "肝炎病史",
+        "cost": 5,
+        "result": "HBsAg 或 anti-HBc 曾陽性，預防抗病毒藥未持續。"
+      },
+      {
+        "id": "h3",
+        "label": "黃疸症狀",
+        "cost": 5,
+        "result": "眼白黃、深色尿、食慾差。"
+      },
+      {
+        "id": "h4",
+        "label": "新藥與酒精",
+        "cost": 5,
+        "result": "無新藥、無大量飲酒。"
+      },
+      {
+        "id": "h5",
+        "label": "低血壓缺血",
+        "cost": 5,
+        "result": "無休克或心衰竭惡化。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "黃疸與肝臟",
+        "cost": 10,
+        "result": "鞏膜黃疸，肝臟輕度壓痛。"
+      },
+      {
+        "id": "e2",
+        "label": "意識",
+        "cost": 10,
+        "result": "清楚，無撲翼震顫。"
+      },
+      {
+        "id": "e3",
+        "label": "腹水水腫",
+        "cost": 10,
+        "result": "無明顯腹水。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "無新皮疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-rituximab-hbv-reactivation-diff-1",
+      "name": "藥物肝損傷",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-rituximab-hbv-reactivation-diff-2",
+      "name": "腫瘤侵犯",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-rituximab-hbv-reactivation-diff-3",
+      "name": "缺血肝炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-rituximab-hbv-reactivation-diff-4",
+      "name": "其他病毒肝炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "rituximab-hbv-reactivation",
+    "name": "Rituximab 後 B 型肝炎再活化",
+    "englishName": "Hepatitis B reactivation after rituximab",
+    "keyClues": [
+      "rituximab 後數月肝炎 flare",
+      "HBsAg/anti-HBc 陽性背景",
+      "ALT 飆高與黃疸",
+      "HBV DNA 上升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "HBV DNA 定量",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "病毒量大幅上升。",
+      "interpretation": "確認再活化。"
+    },
+    {
+      "id": "inv-2",
+      "name": "肝功能、膽紅素與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "ALT 極高，膽紅素上升，凝血延長。",
+      "interpretation": "評估肝衰竭風險。"
+    },
+    {
+      "id": "inv-3",
+      "name": "HBV 血清學",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "HBsAg 陽性或 anti-HBs 消失。",
+      "interpretation": "判讀再活化型態。"
+    },
+    {
+      "id": "inv-4",
+      "name": "其他病毒肝炎篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "HAV/HCV/HEV 陰性。",
+      "interpretation": "排除其他病毒。"
+    },
+    {
+      "id": "inv-5",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "肝實質發炎，無腫瘤侵犯或膽道阻塞。",
+      "interpretation": "排除腫瘤與阻塞。"
+    },
+    {
+      "id": "inv-6",
+      "name": "藥物清單核對",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無典型肝毒性新藥。",
+      "interpretation": "鑑別藥物肝損傷。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "儘速開始抗病毒藥物，肝膽科諮詢",
+      "監測凝血、意識與肝衰竭徵象，評估免疫抑制調整",
+      "檢討治療前篩檢與預防流程，避免後續漏失"
+    ],
+    "disposition": "住院監測肝功能與凝血",
+    "avoid": [
+      "勿等待病毒量結果才諮詢與評估抗病毒",
+      "勿繼續強免疫抑制而不評估肝臟"
+    ],
+    "consultation": [
+      "肝膽科",
+      "血液腫瘤科"
+    ],
+    "followUp": [
+      "HBV DNA 與肝功能追蹤",
+      "抗病毒療程與預防計畫"
+    ],
+    "redFlags": [
+      "意識混亂、凝血惡化",
+      "膽紅素快速上升"
+    ]
+  },
+  "explanation": "rituximab 後數月黃疸、ALT 飆高、HBV DNA 上升，符合 B 型肝炎再活化。藥物肝損傷病毒量不升；腫瘤侵犯影像可見；缺血肝炎有休克時序；其他病毒以篩檢排除。抗病毒與肝衰竭監測不可延誤，預防篩檢是根本。",
+  "sources": [
+    {
+      "title": "亞舍拉注射劑藥品仿單",
+      "publisher": "衛生福利部食品藥物管理署藥品仿單查詢",
+      "url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_60f359dc-5521-4734-8a93-8ea7a3b06da0",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

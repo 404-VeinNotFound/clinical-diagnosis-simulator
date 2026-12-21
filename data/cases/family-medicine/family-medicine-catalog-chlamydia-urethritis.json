@@ -1,0 +1,283 @@
+{
+  "id": "family-medicine-catalog-chlamydia-urethritis",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "排尿灼熱合併少量透明分泌物一週",
+  "chiefComplaint": "「尿尿刺痛一週，早上尿道口有一點透明分泌物。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "性傳染",
+    "尿道分泌物",
+    "排尿灼熱"
+  ],
+  "patient": {
+    "ageRange": [
+      16,
+      40
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位年輕成人因一週排尿灼熱與少量透明尿道分泌物就診，症狀輕微，近期有無套性行為，伴侶也曾有不適。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        110,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "排尿與分泌物",
+        "cost": 5,
+        "result": "解尿灼熱、尿道搔癢，晨起少量透明黏液分泌物。"
+      },
+      {
+        "id": "history-2",
+        "label": "性接觸史",
+        "cost": 5,
+        "result": "三週前與新伴侶無套性行為，伴侶曾排尿不適。"
+      },
+      {
+        "id": "history-3",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "無發燒、睪丸痛、下腹痛或關節痛。"
+      },
+      {
+        "id": "history-4",
+        "label": "泌尿症狀",
+        "cost": 5,
+        "result": "無頻尿尿急明顯，尿液不混濁。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去篩檢",
+        "cost": 5,
+        "result": "未曾做性傳染篩檢，無已知 HIV 或梅毒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般與腹部",
+        "cost": 10,
+        "result": "無發燒，下腹無壓痛。"
+      },
+      {
+        "id": "exam-2",
+        "label": "外生殖器",
+        "cost": 10,
+        "result": "尿道口輕微紅，擠壓見少量透明分泌物，無潰瘍水泡。"
+      },
+      {
+        "id": "exam-3",
+        "label": "睪丸與附睪／骨盆",
+        "cost": 10,
+        "result": "無腫痛壓痛（依性別評估）。"
+      },
+      {
+        "id": "exam-4",
+        "label": "淋巴結",
+        "cost": 10,
+        "result": "鼠蹊淋巴結未明顯腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-chlamydia-urethritis-diff-1",
+      "name": "淋病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "尿道炎重疊"
+      ],
+      "opposingFeatures": [
+        "分泌物少而透明、發病較緩"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-chlamydia-urethritis-diff-2",
+      "name": "膀胱炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "排尿灼熱重疊"
+      ],
+      "opposingFeatures": [
+        "分泌物與性接觸史突出，頻尿不明顯"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-chlamydia-urethritis-diff-3",
+      "name": "滴蟲感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "尿道炎重疊"
+      ],
+      "opposingFeatures": [
+        "需 NAAT 區分"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-chlamydia-urethritis-diff-4",
+      "name": "前列腺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "會陰排尿痛重疊"
+      ],
+      "opposingFeatures": [
+        "無發燒會陰痛，分泌物為主"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "chlamydia-urethritis",
+    "name": "披衣菌尿道炎",
+    "englishName": "Chlamydial urethritis",
+    "keyClues": [
+      "無套性行為",
+      "分泌物少",
+      "常無症狀",
+      "伴侶感染"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "披衣菌／淋病 NAAT",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 1440,
+      "result": "披衣菌陽性，淋病陰性。",
+      "interpretation": "確認尿道炎症病原。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "梅毒血清篩檢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "篩檢陰性，追蹤窗口期建議。",
+      "interpretation": "合併性傳染評估。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "HIV 篩檢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "經同意篩檢陰性。",
+      "interpretation": "整體性健康評估。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球增加，亞硝酸鹽陰性。",
+      "interpretation": "支持尿道發炎而非典型膀胱炎。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "尿液培養",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 20,
+      "timeMinutes": 2880,
+      "result": "無顯著菌生長。",
+      "interpretation": "排除一般泌尿感染。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "咽喉／直腸 NAAT（依暴露）",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 30,
+      "timeMinutes": 1440,
+      "result": "依暴露部位評估是否加驗。",
+      "interpretation": "避免漏診部位感染。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "給予抗生素原則治療並說明完成療程",
+      "通知伴侶檢查治療，治療完成與症狀消失前避免性行為",
+      "衛教保險套使用與再次篩檢時機"
+    ],
+    "avoid": [
+      "避免症狀輕微就自行停藥",
+      "避免未治療期間無套性行為"
+    ],
+    "consultation": [
+      "泌尿科／婦產科（併發症時）",
+      "感染科（合併感染或抗藥性疑慮）"
+    ],
+    "disposition": "門診治療與追蹤，伴侶同步評估",
+    "followUp": [
+      "三個月後再次篩檢再感染",
+      "症狀持續一週回診"
+    ],
+    "redFlags": [
+      "睪丸腫痛、下腹痛發燒",
+      "分泌物變膿、排尿困難",
+      "關節痛、眼睛紅痛"
+    ]
+  },
+  "explanation": "無套性行為後排尿灼熱與少量透明分泌物，NAAT 披衣菌陽性，符合披衣菌尿道炎。淋病分泌物通常濃稠膿性，膀胱炎頻尿急迫更突出。治療需同時處理伴侶、禁慾至完成治療與其他性傳染篩檢。",
+  "sources": [
+    {
+      "title": "Sexually transmitted infections (STIs)",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis)/",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

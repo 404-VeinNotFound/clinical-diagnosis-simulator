@@ -1,0 +1,288 @@
+{
+  "id": "inpatient-catalog-wound-seroma",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後傷口波動腫脹但不痛不燒",
+  "chiefComplaint": "術後第 10 天傷口下方腫起一包、摸起來波動，病人不發燒也不太痛。",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "傷口",
+    "術後照護",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "乳房手術後第 10 天"
+    ],
+    "medications": [
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "乳房手術後第 10 天回診，傷口下方隆起腫塊，皮膚顏色正常，病人擔心是不是感染或復發。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.1
+      ],
+      "hr": [
+        74,
+        90
+      ],
+      "sbp": [
+        110,
+        130
+      ],
+      "dbp": [
+        64,
+        80
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        12,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "腫塊變化",
+        "cost": 5,
+        "result": "術後一週逐漸腫起，大小穩定。"
+      },
+      {
+        "id": "h2",
+        "label": "疼痛發燒",
+        "cost": 5,
+        "result": "輕微脹感，無發燒、無紅熱疼痛。"
+      },
+      {
+        "id": "h3",
+        "label": "滲液情形",
+        "cost": 5,
+        "result": "傷口無滲液，敷料乾燥。"
+      },
+      {
+        "id": "h4",
+        "label": "活動情形",
+        "cost": 5,
+        "result": "手臂活動尚可，無麻木。"
+      },
+      {
+        "id": "h5",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "食慾精神正常。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "傷口視診",
+        "cost": 10,
+        "result": "傷口癒合良好，周圍皮膚無紅腫瘀青。"
+      },
+      {
+        "id": "e2",
+        "label": "觸診",
+        "cost": 10,
+        "result": "腫塊波動感明顯，無壓痛、無張力。"
+      },
+      {
+        "id": "e3",
+        "label": "皮膚溫度",
+        "cost": 10,
+        "result": "表面溫度正常。"
+      },
+      {
+        "id": "e4",
+        "label": "淋巴結",
+        "cost": 10,
+        "result": "腋下無明顯腫大壓痛淋巴結。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-wound-seroma-diff-1",
+      "name": "血腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-wound-seroma-diff-2",
+      "name": "膿瘍",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-wound-seroma-diff-3",
+      "name": "淋巴漏",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-wound-seroma-diff-4",
+      "name": "疝氣",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "wound-seroma",
+    "name": "傷口漿液腫",
+    "englishName": "Wound seroma",
+    "keyClues": [
+      "清亮滲液",
+      "無紅熱",
+      "病程時序與術後天數吻合"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "傷口超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "皮下清亮液體積聚，無碎屑或血流。",
+      "interpretation": "區分漿液腫、血腫與膿瘍。"
+    },
+    {
+      "id": "inv2",
+      "name": "抽吸液分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "清亮淡黃液體，細胞數低。",
+      "interpretation": "清亮液體支持漿液積聚而非膿液。"
+    },
+    {
+      "id": "inv3",
+      "name": "抽吸液培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "無菌生長。",
+      "interpretation": "排除感染。"
+    },
+    {
+      "id": "inv4",
+      "name": "血液常規與 CRP",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "WBC 與 CRP 正常。",
+      "interpretation": "無全身感染反應。"
+    },
+    {
+      "id": "inv5",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "凝血正常。",
+      "interpretation": "抽吸前評估。"
+    },
+    {
+      "id": "inv6",
+      "name": "傷口評估紀錄",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "腫塊大小標記追蹤。",
+      "interpretation": "連續比較變化。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "觀察與局部壓迫，多數可自行吸收。",
+      "腫塊大或不適時無菌抽吸，送液體分析培養。",
+      "衛教感染警訊與回診時機。"
+    ],
+    "avoid": [
+      "未消毒自行穿刺抽吸",
+      "腫塊無症狀就手術切除"
+    ],
+    "consultation": [
+      "外科"
+    ],
+    "disposition": "門診追蹤，腫塊縮小後常規回診。",
+    "followUp": [
+      "腫塊大小變化",
+      "傷口紅熱或發燒警訊"
+    ],
+    "redFlags": [
+      "腫塊快速變大變痛",
+      "發燒、皮膚紅熱",
+      "滲液變混濁"
+    ]
+  },
+  "explanation": "術後傷口波動腫脹、清亮液體、無紅熱發燒與培養陰性，符合漿液腫。血腫有瘀青與血性液體，膿瘍則紅熱疼痛合併膿液。處置以觀察壓迫為主，必要時無菌抽吸。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "傷口照護之護理指導",
+      "publisher": "臺北醫學大學附設醫院",
+      "url": "https://www.tmuh.org.tw/UploadFile/HE/E15.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

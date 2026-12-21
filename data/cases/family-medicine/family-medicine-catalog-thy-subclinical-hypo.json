@@ -1,0 +1,287 @@
+{
+  "id": "family-medicine-catalog-thy-subclinical-hypo",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "健檢 TSH 偏高但沒症狀",
+  "chiefComplaint": "「健檢說我的 TSH 是 7，可是我完全沒感覺，需要吃藥嗎？」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "甲狀腺",
+    "健檢異常",
+    "無症狀"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "血脂偏高"
+    ],
+    "medications": [
+      "無固定用藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位中年病患帶著健檢報告回診，精神食慾正常，無怕冷便秘。他擔心是不是甲狀腺壞掉、要終身吃藥。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        64,
+        78
+      ],
+      "sbp": [
+        118,
+        132
+      ],
+      "dbp": [
+        72,
+        86
+      ],
+      "spo2": [
+        98,
+        100
+      ],
+      "rr": [
+        12,
+        16
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "症狀回顧",
+        "cost": 5,
+        "result": "無疲倦、怕冷、便秘或體重明顯變化。"
+      },
+      {
+        "id": "history-2",
+        "label": "近期疾病",
+        "cost": 5,
+        "result": "近兩個月無重病、住院或病毒感染。"
+      },
+      {
+        "id": "history-3",
+        "label": "用藥與保健品",
+        "cost": 5,
+        "result": "偶服綜合維他命（含 biotin），未服鋰鹽或胺碘酮。"
+      },
+      {
+        "id": "history-4",
+        "label": "懷孕計畫",
+        "cost": 5,
+        "result": "目前未懷孕，近期無懷孕計畫（或伴侶狀態已確認）。"
+      },
+      {
+        "id": "history-5",
+        "label": "家族史",
+        "cost": 5,
+        "result": "母親有甲狀腺低下，自身無頸部手術或放射治療。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "頸部觸診",
+        "cost": 10,
+        "result": "甲狀腺大小正常，無結節或壓痛。"
+      },
+      {
+        "id": "exam-2",
+        "label": "皮膚與反射",
+        "cost": 10,
+        "result": "皮膚正常，反射速度正常。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心跳規則，肺部清晰。"
+      },
+      {
+        "id": "exam-4",
+        "label": "體重與水腫",
+        "cost": 10,
+        "result": "體重穩定，無浮腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-thy-subclinical-hypo-diff-1",
+      "name": "檢驗干擾",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「健檢TSH 7、無症狀」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-thy-subclinical-hypo-diff-2",
+      "name": "恢復期疾病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「健檢TSH 7、無症狀」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-thy-subclinical-hypo-diff-3",
+      "name": "藥物影響",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「健檢TSH 7、無症狀」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-thy-subclinical-hypo-diff-4",
+      "name": "懷孕",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「健檢TSH 7、無症狀」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "thy-subclinical-hypo",
+    "name": "亞臨床甲狀腺低下",
+    "englishName": "Subclinical hypothyroidism",
+    "keyClues": [
+      "freeT4正常",
+      "抗體可能陽性",
+      "健檢TSH 7、無症狀"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "複檢 TSH 與 free T4",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "TSH 6.8 mIU/L，free T4 在正常範圍。",
+      "interpretation": "符合亞臨床狀態：TSH 升、free T4 正常。"
+    },
+    {
+      "id": "inv-2",
+      "name": "Anti-TPO 抗體",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "anti-TPO 陽性。",
+      "interpretation": "未來進展為明顯低下的風險較高。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "LDL 輕度升高。",
+      "interpretation": "評估心血管風險與治療門檻參考。"
+    },
+    {
+      "id": "inv-4",
+      "name": "懷孕檢驗（視情況）",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "尿液 hCG 陰性。",
+      "interpretation": "懷孕時治療門檻不同，需先排除。"
+    },
+    {
+      "id": "inv-5",
+      "name": "CBC 與腎功能",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "大致正常。",
+      "interpretation": "排除其他疲倦或檢驗干擾因素。"
+    },
+    {
+      "id": "inv-6",
+      "name": "甲狀腺超音波",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "大小正常、回音略不均，無可疑結節。",
+      "interpretation": "無需因結節進一步處置。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先複檢確認持續性，排除檢驗干擾與恢復期影響，再決定治療或追蹤。",
+      "依 TSH 程度、抗體、症狀與懷孕狀態共同決策，衛教追蹤時機。",
+      "處理血脂與生活型態等心血管風險。"
+    ],
+    "avoid": [
+      "避免未複檢就自行開始或購買甲狀腺素",
+      "抽血前告知 biotin 等保健品使用"
+    ],
+    "consultation": [
+      "內分泌科（TSH 持續上升或懷孕時）"
+    ],
+    "disposition": "門診追蹤，定期複檢甲狀腺功能。",
+    "followUp": [
+      "6–12週或依醫囑複檢 TSH/free T4",
+      "之後每6–12個月追蹤"
+    ],
+    "redFlags": [
+      "出現明顯怕冷疲倦便秘",
+      "懷孕或計畫懷孕",
+      "TSH 升至10以上"
+    ]
+  },
+  "explanation": "無症狀、TSH 輕度升高而 free T4 正常，定義上屬亞臨床低下；抗體陽性提示進展風險。檢驗干擾、疾病恢復期與藥物都可造成暫時 TSH 上升，故需複檢；懷孕會改變治療門檻。下一步依數值與個人風險決定治療或觀察追蹤。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "甲狀腺機能異常與藥物治療",
+      "publisher": "國立臺灣大學醫學院附設醫院",
+      "url": "http://epaper.ntuh.gov.tw/health/201202/pdf/%E7%94%B2%E7%8B%80%E8%85%BA%E6%A9%9F%E8%83%BD%E7%95%B0%E5%B8%B8%E8%88%87%E8%97%A5%E7%89%A9%E6%B2%BB%E7%99%82.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

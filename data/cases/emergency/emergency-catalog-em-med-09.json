@@ -1,0 +1,294 @@
+{
+  "id": "emergency-catalog-em-med-09",
+  "version": 1,
+  "setting": "emergency",
+  "title": "感冒吃多種成藥後噁心、右上腹不適",
+  "chiefComplaint": "「感冒這幾天我吃了好幾種藥，現在噁心、右邊肚子悶悶的。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "藥物安全",
+    "肝損傷",
+    "複方感冒藥",
+    "成分重疊"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "近期上呼吸道感染"
+    ],
+    "medications": [
+      "多種複方感冒成藥",
+      "額外止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一名感冒數日的病患同時使用多種複方感冒藥與止痛藥，出現噁心與右上腹不適。家屬整理藥袋時發現多種藥物成分重複，擔心傷肝而送急診。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.6
+      ],
+      "hr": [
+        78,
+        102
+      ],
+      "sbp": [
+        104,
+        132
+      ],
+      "dbp": [
+        64,
+        86
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "用藥經過",
+        "cost": 5,
+        "result": "感冒三天來同時吃兩種複方感冒藥，頭痛時再加止痛藥，未注意成分。"
+      },
+      {
+        "id": "history-2",
+        "label": "成分重疊",
+        "cost": 5,
+        "result": "家屬比對藥盒發現多種藥物都含相同退燒止痛成分，總量難以估算。"
+      },
+      {
+        "id": "history-3",
+        "label": "症狀變化",
+        "cost": 5,
+        "result": "今天噁心、食慾差、右上腹悶痛；無黃疸、無意識改變。"
+      },
+      {
+        "id": "history-4",
+        "label": "暴露時間軸",
+        "cost": 5,
+        "result": "最後一次服藥約四小時前，連續多日多次服用，確切總量不清。"
+      },
+      {
+        "id": "history-5",
+        "label": "其他風險",
+        "cost": 5,
+        "result": "平日偶爾飲酒；無已知肝病，無服用中草藥或保健食品。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "右上腹輕微壓痛，無反彈痛，肝臟未明顯腫大。"
+      },
+      {
+        "id": "exam-2",
+        "label": "皮膚與眼睛",
+        "cost": 10,
+        "result": "鞏膜無黃染，皮膚無疹子或瘀青。"
+      },
+      {
+        "id": "exam-3",
+        "label": "意識狀態",
+        "cost": 10,
+        "result": "意識清楚，無嗜睡或混亂。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心肺檢查大致正常，無脫水徵象。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-med-09-diff-1",
+      "name": "病毒性肝炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "噁心與右上腹不適可重疊"
+      ],
+      "opposingFeatures": [
+        "有明確重複成分暴露，仍須以肝炎病毒檢查排除"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-09-diff-2",
+      "name": "膽道疾病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "右上腹痛需考慮膽道問題"
+      ],
+      "opposingFeatures": [
+        "無發燒、黃疸或墨菲氏徵象"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-09-diff-3",
+      "name": "酒精性肝炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "肝損傷原因之一"
+      ],
+      "opposingFeatures": [
+        "飲酒量不高且時間軸與藥物暴露吻合"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-09-diff-4",
+      "name": "其他藥物性肝損傷",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "其他藥物亦可傷肝"
+      ],
+      "opposingFeatures": [
+        "藥袋核對顯示主要重疊成分為乙醯胺酚"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-med-09",
+    "name": "乙醯胺酚重複成分攝入致肝損傷風險",
+    "englishName": "Acetaminophen duplicate-ingredient exposure with liver injury risk",
+    "keyClues": [
+      "多種複方藥成分重疊",
+      "早期症狀輕微易低估",
+      "暴露時間軸不清"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "藥袋與成分核對、暴露時間軸重建",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 15,
+      "result": "確認多種複方藥皆含乙醯胺酚，連續多日重複攝入，總量估計偏高。",
+      "interpretation": "暴露評估決定解毒治療與監測強度，是本案第一步。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "乙醯胺酚血中濃度",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "血中濃度可測得，須依暴露時間軸判讀。",
+      "interpretation": "重複攝入時單一濃度判讀較複雜，需毒物專家協助評估。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "肝功能與膽紅素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "肝酵素輕度上升，膽紅素尚正常。",
+      "interpretation": "早期症狀輕微不代表安全，須追蹤趨勢。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "凝血功能與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "凝血時間尚可，腎功能正常。",
+      "interpretation": "評估肝功能嚴重度與其他器官受累。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "妊娠評估與血糖電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "妊娠試驗陰性，血糖電解質大致正常。",
+      "interpretation": "完整評估處置考量與代謝狀態。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "膽囊與膽道無明顯阻塞，肝臟回音大致正常。",
+      "interpretation": "不支持膽道阻塞為右上腹不適主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停止所有含乙醯胺酚的重複暴露，保留藥盒供核對。",
+      "勿自行催吐；聯絡臨床毒物諮詢，評估解毒治療適應症與肝移植轉介時機。",
+      "留院監測肝功能、凝血與意識變化，依毒物專家建議追蹤濃度。"
+    ],
+    "avoid": [
+      "不要因症狀輕微就讓病患回家自行觀察",
+      "不要再給予含相同成分的退燒止痛藥",
+      "不要自行催吐或服用偏方解毒"
+    ],
+    "consultation": [
+      "臨床毒物科",
+      "肝膽腸胃科",
+      "藥師"
+    ],
+    "disposition": "住院監測肝功能與凝血，視趨勢決定後續治療與轉介",
+    "followUp": [
+      "出院衛教辨識複方藥成分與單一成分原則",
+      "門診追蹤肝功能至恢復"
+    ],
+    "redFlags": [
+      "黃疸、嗜睡或意識改變",
+      "嘔吐加劇、右上腹痛加重",
+      "出血傾向或尿量減少"
+    ]
+  },
+  "explanation": "多種複方感冒藥與止痛藥成分重疊，造成乙醯胺酚重複攝入；早期症狀常輕微，易被低估，但肝損傷可能延遲出現。病毒性肝炎、膽道疾病與酒精性肝炎缺乏此暴露時間軸。處置重點是停止暴露、重建時間軸、毒物諮詢評估解毒治療，並留院監測肝功能與凝血趨勢。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "乙醯胺酚高風險攝入及中毒之急性醫療處置介紹",
+      "publisher": "藥學雜誌（台灣藥學會）",
+      "url": "https://jtp.taiwan-pharma.org.tw/161/080-088.html",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

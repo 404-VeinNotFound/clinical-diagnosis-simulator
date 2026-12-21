@@ -1,0 +1,290 @@
+{
+  "id": "inpatient-catalog-ppi-hypomagnesemia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "長期胃藥住院抽筋心律不整",
+  "chiefComplaint": "手腳抽筋、心跳亂跳，長期吃胃藥。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "藥物不良反應",
+    "電解質",
+    "心律不整",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "胃食道逆流",
+      "高血壓"
+    ],
+    "medications": [
+      "長期抑酸胃藥",
+      "利尿劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡長期服用抑酸胃藥並用利尿劑，住院出現肌肉抽筋、心悸，心電圖QT延長。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        88,
+        122
+      ],
+      "sbp": [
+        116,
+        140
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "用藥背景",
+        "cost": 5,
+        "result": "抑酸胃藥服用多年，利尿劑長期使用。"
+      },
+      {
+        "id": "h2",
+        "label": "症狀",
+        "cost": 5,
+        "result": "手腳抽筋、肌肉無力、心悸頭暈。"
+      },
+      {
+        "id": "h3",
+        "label": "腸胃流失",
+        "cost": 5,
+        "result": "無明顯腹瀉嘔吐，食慾普通。"
+      },
+      {
+        "id": "h4",
+        "label": "酒精營養",
+        "cost": 5,
+        "result": "不飲酒，飲食均衡。"
+      },
+      {
+        "id": "h5",
+        "label": "其他",
+        "cost": 5,
+        "result": "無腎小管疾病史，未大量補充鈣。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "神經肌肉",
+        "cost": 10,
+        "result": "腱反射亢進，腕足痙攣傾向。"
+      },
+      {
+        "id": "e2",
+        "label": "心臟",
+        "cost": 10,
+        "result": "心律偶不規則，無胸痛。"
+      },
+      {
+        "id": "e3",
+        "label": "容量",
+        "cost": 10,
+        "result": "黏膜濕潤，無脫水。"
+      },
+      {
+        "id": "e4",
+        "label": "腹部",
+        "cost": 10,
+        "result": "柔軟無壓痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-ppi-hypomagnesemia-diff-1",
+      "name": "腹瀉流失",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-ppi-hypomagnesemia-diff-2",
+      "name": "酒精",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-ppi-hypomagnesemia-diff-3",
+      "name": "腎小管病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-ppi-hypomagnesemia-diff-4",
+      "name": "再餵食",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "ppi-hypomagnesemia",
+    "name": "PPI 低鎂血症致心律不整",
+    "englishName": "PPI-induced hypomagnesemia",
+    "keyClues": [
+      "鎂低合併低鈣低鉀",
+      "利尿劑併用",
+      "病程時序與住院背景吻合"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "鎂鈣鉀電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "鎂明顯偏低，合併低鈣與低鉀。",
+      "interpretation": "三者並存是重要線索，低鎂使低鉀低鈣難矯正。"
+    },
+    {
+      "id": "inv2",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "QT延長，偶發心室早期收縮。",
+      "interpretation": "心律風險需監測。"
+    },
+    {
+      "id": "inv3",
+      "name": "腎功能與尿鎂",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "腎功能尚可，尿鎂排泄不高。",
+      "interpretation": "指向腸道吸收問題而非腎流失。"
+    },
+    {
+      "id": "inv4",
+      "name": "藥物史核對",
+      "category": "history",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "長期抑酸藥合併利尿劑。",
+      "interpretation": "兩者共同增加流失或吸收不良。"
+    },
+    {
+      "id": "inv5",
+      "name": "副甲狀腺與維生素D",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "PTH反應不適當偏低，維生素D尚可。",
+      "interpretation": "低鎂抑制PTH分泌與作用。"
+    },
+    {
+      "id": "inv6",
+      "name": "血氣與腎小管評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "酸鹼大致正常，無明顯腎小管異常。",
+      "interpretation": "較不支持腎小管病主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "心律監測，補充鎂並同步矯正鉀與鈣",
+      "停用或更換抑酸胃藥，檢討利尿劑必要性",
+      "連續電解質與心電圖追蹤，評估抽筋與心律"
+    ],
+    "disposition": "病房心律監測，電解質與QT穩定後續住院或出院追蹤",
+    "avoid": [
+      "避免只補鉀鈣不補鎂",
+      "避免繼續長期抑酸藥未檢討適應症"
+    ],
+    "consultation": [
+      "腎臟科",
+      "心臟科",
+      "藥師"
+    ],
+    "followUp": [
+      "鎂鉀鈣與心電圖追蹤",
+      "胃藥替代與減藥計畫"
+    ],
+    "redFlags": [
+      "心律不整或昏厥",
+      "抽搐",
+      "QT持續延長"
+    ]
+  },
+  "explanation": "長期抑酸藥影響鎂吸收，合併利尿劑造成低鎂、低鈣、低鉀與QT延長；尿鎂不高指向腸道來源，無腹瀉酒精或再餵食背景。補鎂是矯正其他電解質的前提，並需停換致因藥物。",
+  "sources": [
+    {
+      "title": "Intravenous fluid therapy in adults in hospital: NICE Clinical Guidelines No. 174",
+      "publisher": "National Institute for Health and Care Excellence",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554180/",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

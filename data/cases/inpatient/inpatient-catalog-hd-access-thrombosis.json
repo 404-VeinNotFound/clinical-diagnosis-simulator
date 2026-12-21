@@ -1,0 +1,265 @@
+{
+  "id": "inpatient-catalog-hd-access-thrombosis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "瘻管摸不到震顫",
+  "chiefComplaint": "「今天摸不到瘻管的震動，手臂也腫痛。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "透析",
+    "住院併發症",
+    "血管通路",
+    "腎臟"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "末期腎臟病血液透析",
+      "瘻管狹窄病史"
+    ],
+    "medications": [
+      "降壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "血液透析病患準備上機時發現動靜脈瘻管震顫消失，血流不足無法透析，同側手臂腫脹疼痛。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.1
+      ],
+      "hr": [
+        82,
+        100
+      ],
+      "sbp": [
+        104,
+        128
+      ],
+      "dbp": [
+        62,
+        80
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "震顫變化",
+        "cost": 5,
+        "result": "昨日仍可摸到，今晨完全消失。"
+      },
+      {
+        "id": "h2",
+        "label": "近期低血壓",
+        "cost": 5,
+        "result": "上次透析中血壓偏低。"
+      },
+      {
+        "id": "h3",
+        "label": "狹窄病史",
+        "cost": 5,
+        "result": "曾因狹窄接受血管擴張。"
+      },
+      {
+        "id": "h4",
+        "label": "紅腫發燒",
+        "cost": 5,
+        "result": "無發燒，局部無膿。"
+      },
+      {
+        "id": "h5",
+        "label": "手部症狀",
+        "cost": 5,
+        "result": "手指溫暖，無蒼白劇痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "瘻管觸診聽診",
+        "cost": 10,
+        "result": "震顫與雜音皆消失，瘻管摸起來偏硬。"
+      },
+      {
+        "id": "e2",
+        "label": "手臂腫脹",
+        "cost": 10,
+        "result": "同側手臂輕中度腫脹。"
+      },
+      {
+        "id": "e3",
+        "label": "手部灌流",
+        "cost": 10,
+        "result": "手指溫暖，微血管回充正常。"
+      },
+      {
+        "id": "e4",
+        "label": "局部感染徵象",
+        "cost": 10,
+        "result": "無明顯紅熱或分泌物。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-hd-access-thrombosis-diff-1",
+      "name": "通路感染",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-hd-access-thrombosis-diff-2",
+      "name": "竊血症候群",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-hd-access-thrombosis-diff-3",
+      "name": "中心靜脈狹窄",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-hd-access-thrombosis-diff-4",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "hd-access-thrombosis",
+    "name": "動靜脈瘻管血栓",
+    "englishName": "Arteriovenous fistula thrombosis",
+    "keyClues": [
+      "瘻管 thrill/bruit 消失",
+      "透析血流不足",
+      "近期低血壓與狹窄病史",
+      "無發燒紅腫"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "通路超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "瘻管內血栓形成，近端狹窄。",
+      "interpretation": "確認阻塞位置與介入可行性。"
+    },
+    {
+      "id": "inv-2",
+      "name": "鉀離子與體液狀態",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鉀偏高，輕度體液過多。",
+      "interpretation": "決定透析急迫性。"
+    },
+    {
+      "id": "inv-3",
+      "name": "腎功能與酸鹼",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "尿素上升，輕度酸中毒。",
+      "interpretation": "評估替代透析需求。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CBC 與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無貧血惡化，凝血正常。",
+      "interpretation": "介入或抗凝前評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "心電圖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "高鉀相關變化不明顯。",
+      "interpretation": "高鉀時監測心臟影響。"
+    },
+    {
+      "id": "inv-6",
+      "name": "手部灌流評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "手指灌流尚可。",
+      "interpretation": "排除竊血造成缺血。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "緊急血管通路/介入諮詢，評估取栓或溶栓時機",
+      "評估高鉀與體液狀態，必要時安排暫時導管透析",
+      "保護瘻管手臂，避免壓迫與量血壓抽血"
+    ],
+    "disposition": "住院或透析中心緊急處置，視鉀與體液狀態決定",
+    "avoid": [
+      "勿在瘻管手臂量血壓或抽血",
+      "勿延誤評估而錯失通路挽救時機"
+    ],
+    "consultation": [
+      "腎臟科",
+      "血管外科/介入放射科"
+    ],
+    "followUp": [
+      "介入後震顫與透析血流追蹤",
+      "狹窄監測計畫"
+    ],
+    "redFlags": [
+      "胸悶喘、高鉀症狀",
+      "手部蒼白劇痛"
+    ]
+  },
+  "explanation": "震顫與雜音消失、血流不足，合併低血壓與狹窄病史，符合瘻管血栓。感染多有紅腫發燒；竊血以手部缺血為主；中心靜脈狹窄造成腫脹但震顫常仍在；蜂窩性組織炎有紅熱痛。把握時間介入並處理透析需求。",
+  "sources": [
+    {
+      "title": "末期腎臟疾病之治療模式選擇醫病共享決策輔助評估表",
+      "publisher": "高雄市立聯合醫院",
+      "url": "https://www.kmuh.gov.tw/Webadmin/CKE_Files/201807301609241638.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

@@ -1,0 +1,291 @@
+{
+  "id": "emergency-catalog-em-gu-endo-012",
+  "version": 1,
+  "setting": "emergency",
+  "title": "腰痛發燒治療卻越來越差",
+  "chiefComplaint": "「她腎臟發炎打抗生素兩天，還是高燒、血壓越來越低。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "糖尿病",
+    "腎臟感染",
+    "敗血症",
+    "泌尿科"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "糖尿病控制不佳"
+    ],
+    "medications": [
+      "口服降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "血糖控制差的糖尿病病人因發燒腰痛住院治療，抗生素使用後仍持續高燒、血壓下降、尿量減少，轉至急診評估。家屬說她越來越嗜睡。",
+    "vitals": {
+      "temp": [
+        38.7,
+        39.9
+      ],
+      "hr": [
+        118,
+        138
+      ],
+      "sbp": [
+        80,
+        100
+      ],
+      "dbp": [
+        44,
+        60
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "腰痛發燒",
+        "cost": 5,
+        "result": "三天前右腰痛、高燒、排尿灼痛。"
+      },
+      {
+        "id": "h2",
+        "label": "治療反應",
+        "cost": 5,
+        "result": "抗生素兩天仍高燒，血壓逐漸下降。"
+      },
+      {
+        "id": "h3",
+        "label": "糖尿病控制",
+        "cost": 5,
+        "result": "血糖長期偏高，近期常口渴多尿。"
+      },
+      {
+        "id": "h4",
+        "label": "尿量變化",
+        "cost": 5,
+        "result": "尿量明顯減少，尿液混濁。"
+      },
+      {
+        "id": "h5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "噁心嘔吐，無腹瀉。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腰部檢查",
+        "cost": 10,
+        "result": "右側肋脊角明顯壓痛。"
+      },
+      {
+        "id": "e2",
+        "label": "循環狀態",
+        "cost": 10,
+        "result": "皮膚濕涼，微血管回填延遲。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "右上腹輕壓痛，無腹膜徵象。"
+      },
+      {
+        "id": "e4",
+        "label": "意識狀態",
+        "cost": 10,
+        "result": "嗜睡，回答遲緩。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-gu-endo-012-diff-1",
+      "name": "腎膿瘍",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與腎膿瘍重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-012-diff-2",
+      "name": "阻塞性腎盂腎炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與阻塞性腎盂腎炎重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-012-diff-3",
+      "name": "腎梗塞",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與腎梗塞重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-012-diff-4",
+      "name": "腸穿孔",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與腸穿孔重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-gu-endo-012",
+    "name": "氣腫性腎盂腎炎",
+    "englishName": "Emphysematous pyelonephritis",
+    "keyClues": [
+      "糖尿病與嚴重腎盂腎炎",
+      "CT腎內氣體",
+      "敗血症與血小板低下"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "腹部骨盆電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "腎實質與集尿系統內可見氣體，腎臟腫大。",
+      "interpretation": "產氣性腎臟感染的關鍵影像。"
+    },
+    {
+      "id": "inv-2",
+      "name": "尿液與血液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "培養送檢，尿液大量白血球與細菌。",
+      "interpretation": "供抗生素調整。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血糖、腎功能與血小板",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血糖極高，肌酸酐上升，血小板低下。",
+      "interpretation": "嚴重感染與器官受影響指標。"
+    },
+    {
+      "id": "inv-4",
+      "name": "乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "乳酸升高。",
+      "interpretation": "灌流不足需復甦。"
+    },
+    {
+      "id": "inv-5",
+      "name": "CBC、CRP 與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "發炎指標顯著上升，凝血延長。",
+      "interpretation": "敗血症嚴重度評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "腎臟腫大伴強回音與後方陰影。",
+      "interpretation": "氣體干擾使超音波判讀受限，CT 較清楚。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "廣效抗生素、輸液與升壓復甦，嚴格血糖控制。",
+      "緊急泌尿科會診評估經皮引流或輸尿管支架減壓。",
+      "加護監測，治療反應不佳時評估腎切除。"
+    ],
+    "avoid": [
+      "不要只換抗生素而延誤引流評估",
+      "不要忽略血糖控制"
+    ],
+    "consultation": [
+      "泌尿科",
+      "重症醫學科",
+      "感染科"
+    ],
+    "disposition": "急診復甦後加護病房，緊急引流評估",
+    "followUp": [
+      "影像追蹤感染範圍",
+      "糖尿病長期控制衛教"
+    ],
+    "redFlags": [
+      "休克惡化或意識下降",
+      "血小板持續下降、出血",
+      "尿量不恢復"
+    ]
+  },
+  "explanation": "血糖控制差的糖尿病病人嚴重腎盂腎炎治療未改善、休克、血小板低下，CT 見腎實質氣體，符合氣腫性腎盂腎炎。腎膿瘍與阻塞性腎盂腎炎需鑑別，但腎內氣體是關鍵。處置是廣效抗生素、血糖控制、復甦與緊急泌尿科引流評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "氣腫性腎盂腎炎（emphysematous pyelonephritis）",
+      "publisher": "衛生福利部豐原醫院",
+      "url": "https://www.fyh.mohw.gov.tw/?aid=509&pid=0&page_name=detail&iid=483",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

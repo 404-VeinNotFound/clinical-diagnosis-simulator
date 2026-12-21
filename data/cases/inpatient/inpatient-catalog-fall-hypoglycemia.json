@@ -1,0 +1,296 @@
+{
+  "id": "inpatient-catalog-fall-hypoglycemia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "胰島素後冒冷汗顫抖跌倒",
+  "chiefComplaint": "「打完胰島素沒吃多少，冒冷汗、手抖，就跌倒了。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院",
+    "跌倒",
+    "冒冷汗",
+    "顫抖",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      88
+    ],
+    "sex": "any",
+    "background": [
+      "糖尿病",
+      "慢性腎臟病"
+    ],
+    "medications": [
+      "胰島素",
+      "降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "糖尿病住院病人胰島素後進食不足，出現冒冷汗、顫抖、心悸並跌倒，腎功能不佳，床邊血糖明顯偏低。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        104,
+        126
+      ],
+      "sbp": [
+        118,
+        146
+      ],
+      "dbp": [
+        68,
+        86
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "時序進食",
+        "cost": 5,
+        "result": "胰島素後午餐只吃一半，一小時後症狀。"
+      },
+      {
+        "id": "h2",
+        "label": "自律症狀",
+        "cost": 5,
+        "result": "冒冷汗、顫抖、心悸、飢餓感。"
+      },
+      {
+        "id": "h3",
+        "label": "跌倒傷勢",
+        "cost": 5,
+        "result": "膝部擦傷，無頭部撞擊，意識清楚。"
+      },
+      {
+        "id": "h4",
+        "label": "腎功能",
+        "cost": 5,
+        "result": "近期腎功能變差，藥物未調整。"
+      },
+      {
+        "id": "h5",
+        "label": "其他",
+        "cost": 5,
+        "result": "無胸痛、無單側無力。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "皮膚意識",
+        "cost": 10,
+        "result": "冒冷汗、焦躁，意識清楚但反應慢。"
+      },
+      {
+        "id": "e2",
+        "label": "神經學",
+        "cost": 10,
+        "result": "無局灶無力，言語清楚。"
+      },
+      {
+        "id": "e3",
+        "label": "傷勢",
+        "cost": 10,
+        "result": "膝部擦傷，無骨折徵象。"
+      },
+      {
+        "id": "e4",
+        "label": "心臟",
+        "cost": 10,
+        "result": "心跳快，律規則。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-fall-hypoglycemia-diff-1",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與中風重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無局灶徵象，補糖後改善"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fall-hypoglycemia-diff-2",
+      "name": "心律不整",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與心律不整重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "ECG 無傳導異常，有前驅冷汗顫抖"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fall-hypoglycemia-diff-3",
+      "name": "姿勢性低血壓",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與姿勢性低血壓重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "臥立血壓差不明顯"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fall-hypoglycemia-diff-4",
+      "name": "譫妄",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與譫妄重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "意識清楚，注意力隨血糖改善"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "fall-hypoglycemia",
+    "name": "低血糖跌倒",
+    "englishName": "Hypoglycemia-related fall",
+    "keyClues": [
+      "血糖48",
+      "進食不足",
+      "腎功能差"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "即時床邊血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血糖 48 mg/dL。",
+      "interpretation": "直接證據，需立即補糖。"
+    },
+    {
+      "id": "inv-2",
+      "name": "補糖後血糖趨勢",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "補糖後上升，仍需監測復發。",
+      "interpretation": "長效藥物可造成反覆低血糖。"
+    },
+    {
+      "id": "inv-3",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "腎功能惡化，鉀正常。",
+      "interpretation": "藥物清除下降。"
+    },
+    {
+      "id": "inv-4",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "竇性心搏過速。",
+      "interpretation": "排除心律不整跌倒。"
+    },
+    {
+      "id": "inv-5",
+      "name": "藥物與飲食檢視",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "胰島素劑量與進食量不匹配。",
+      "interpretation": "調整治療預防再發。"
+    },
+    {
+      "id": "inv-6",
+      "name": "CBC",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "血紅素正常。",
+      "interpretation": "傷勢出血評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即補充葡萄糖（依意識與吞嚥選擇途徑），監測復發。",
+      "檢視調整降糖藥與飲食，腎功能納入考量。",
+      "傷勢處理與防跌監測，衛教低血糖徵象。"
+    ],
+    "avoid": [
+      "不要只給胰島素未確認進食",
+      "意識不清避免經口給糖嗆咳",
+      "不要忽略長效藥復發監測"
+    ],
+    "consultation": [
+      "內分泌科",
+      "藥師",
+      "營養師"
+    ],
+    "disposition": "留院監測血糖趨勢與藥物調整",
+    "followUp": [
+      "血糖紀錄與用藥追蹤",
+      "低血糖衛教與防跌"
+    ],
+    "redFlags": [
+      "血糖再下降",
+      "意識改變抽搐",
+      "胸痛心悸",
+      "跌倒傷勢加重"
+    ]
+  },
+  "explanation": "胰島素後進食不足、腎功能差，冒冷汗顫抖跌倒且血糖 48，符合低血糖相關跌倒。需排除中風、心律不整、姿勢性低血壓與譫妄；補糖反應與 ECG 有助鑑別。處置是補糖、監測復發與調整藥物飲食。",
+  "sources": [
+    {
+      "title": "預防病人跌倒及降低傷害程度",
+      "publisher": "長庚紀念醫院",
+      "url": "https://www.cgmh.org.tw/cgmn/category.asp?id_seq=1402011",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "id": "inpatient-catalog-picc-thrombosis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "PICC 同側手臂腫脹疼痛",
+  "chiefComplaint": "「裝管子這隻手越來越腫，脖子邊的血管也鼓起來。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "管路/導管",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "癌症化療中",
+      "PICC 留置"
+    ],
+    "medications": [
+      "化療藥物經 PICC"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "癌症病患經 PICC 化療，近兩天同側上臂腫脹疼痛、頸部淺靜脈怒張，無發燒，團隊評估導管相關併發症。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.3
+      ],
+      "hr": [
+        88,
+        104
+      ],
+      "sbp": [
+        118,
+        138
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "腫脹時程",
+        "cost": 5,
+        "result": "PICC 側手臂兩天漸腫痛。"
+      },
+      {
+        "id": "h2",
+        "label": "發燒紅熱",
+        "cost": 5,
+        "result": "無發燒，皮膚無明顯發紅發熱。"
+      },
+      {
+        "id": "h3",
+        "label": "癌症與血栓史",
+        "cost": 5,
+        "result": "癌症治療中，過去無血栓。"
+      },
+      {
+        "id": "h4",
+        "label": "導管功能",
+        "cost": 5,
+        "result": "回血與輸注變慢。"
+      },
+      {
+        "id": "h5",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "無呼吸困難或胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "患肢檢查",
+        "cost": 10,
+        "result": "上臂周徑較對側大，壓痛輕微。"
+      },
+      {
+        "id": "e2",
+        "label": "頸部靜脈",
+        "cost": 10,
+        "result": "同側頸部淺靜脈怒張。"
+      },
+      {
+        "id": "e3",
+        "label": "導管出口",
+        "cost": 10,
+        "result": "出口乾淨無膿。"
+      },
+      {
+        "id": "e4",
+        "label": "臉部與對側肢",
+        "cost": 10,
+        "result": "臉無腫脹，對側手臂正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-picc-thrombosis-diff-1",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-picc-thrombosis-diff-2",
+      "name": "淋巴水腫",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-picc-thrombosis-diff-3",
+      "name": "導管感染",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-picc-thrombosis-diff-4",
+      "name": "上腔靜脈症候群",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "picc-thrombosis",
+    "name": "PICC 相關上肢深部靜脈血栓",
+    "englishName": "PICC-associated upper extremity DVT",
+    "keyClues": [
+      "導管側腫脹",
+      "癌症",
+      "導管位置/管徑",
+      "導管側腫脹疼痛",
+      "癌症與導管因素"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "上肢靜脈壓迫超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "腋-鎖骨下靜脈血栓，導管周圍血流受阻。",
+      "interpretation": "直接證實上肢深部靜脈血栓。"
+    },
+    {
+      "id": "inv-2",
+      "name": "導管位置影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "導管尖端位置大致適當。",
+      "interpretation": "排除位置異常主因。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC、凝血與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血小板與腎功能可接受抗凝評估。",
+      "interpretation": "抗凝前安全評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "出血風險評估",
+      "category": "history",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無近期出血或高風險手術。",
+      "interpretation": "決定抗凝強度與時機。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血培養（若發燒）",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無發燒，未見感染證據。",
+      "interpretation": "與導管感染鑑別。"
+    },
+    {
+      "id": "inv-6",
+      "name": "胸部影像（若呼吸症狀）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "無明顯異常。",
+      "interpretation": "評估肺栓塞需視症狀。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依出血風險開始抗凝治療評估",
+      "抬高患肢、止痛，監測腫脹與呼吸症狀",
+      "與腫瘤/血管團隊決定保留或拔除導管（仍需使用且功能可時常保留）"
+    ],
+    "disposition": "住院或門診抗凝追蹤，依症狀與癌症治療計畫",
+    "avoid": [
+      "勿按摩患肢或熱敷用力擠壓",
+      "勿未評估就拔管而失去治療通路"
+    ],
+    "consultation": [
+      "血液科/血管醫學",
+      "腫瘤科",
+      "介入放射科"
+    ],
+    "followUp": [
+      "抗凝療程與出血監測",
+      "導管功能與腫脹追蹤"
+    ],
+    "redFlags": [
+      "呼吸困難、胸痛",
+      "患肢劇痛、蒼白或腫脹快速惡化"
+    ]
+  },
+  "explanation": "PICC 同側手臂腫脹疼痛、淺靜脈怒張、超音波證實血栓，符合 PICC 相關上肢 DVT。蜂窩性組織炎有紅熱發燒；淋巴水腫較慢性；感染出口與培養不支持；上腔靜脈症候群多臉頸雙側腫脹。抗凝與導管決策為核心。",
+  "sources": [
+    {
+      "title": "醫療照護相關感染監測定義",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/cc55716e-e815-4677-8a32-40c902c6d793.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

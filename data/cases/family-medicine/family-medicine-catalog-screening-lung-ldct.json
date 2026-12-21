@@ -1,0 +1,269 @@
+{
+  "id": "family-medicine-catalog-screening-lung-ldct",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "肺斷層六毫米結節",
+  "chiefComplaint": "抽菸多年小結節很怕肺癌",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "篩檢",
+    "肺部",
+    "戒菸"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      74
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "五十八歲重度吸菸LDCT六毫米結節無咳嗽血痰體重降，焦慮開刀仍抽菸。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        72,
+        94
+      ],
+      "sbp": [
+        112,
+        134
+      ],
+      "dbp": [
+        68,
+        86
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        15,
+        21
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "吸菸",
+        "cost": 5,
+        "result": "每日一包三十年仍抽戒菸失敗。"
+      },
+      {
+        "id": "history-2",
+        "label": "篩檢",
+        "cost": 5,
+        "result": "單一六毫米型態待判。"
+      },
+      {
+        "id": "history-3",
+        "label": "症狀",
+        "cost": 5,
+        "result": "無咳血胸痛體重降喘輕。"
+      },
+      {
+        "id": "history-4",
+        "label": "家族暴露",
+        "cost": 5,
+        "result": "父親肺癌粉塵待查。"
+      },
+      {
+        "id": "history-5",
+        "label": "共病",
+        "cost": 5,
+        "result": "高血壓肺阻塞。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "呼吸",
+        "cost": 10,
+        "result": "略粗無哮鳴。"
+      },
+      {
+        "id": "exam-2",
+        "label": "一般",
+        "cost": 10,
+        "result": "焦慮無發燒。"
+      },
+      {
+        "id": "exam-3",
+        "label": "淋巴",
+        "cost": 10,
+        "result": "頸鎖骨無腫大。"
+      },
+      {
+        "id": "exam-4",
+        "label": "手指血氧",
+        "cost": 10,
+        "result": "無杵狀血氧尚可。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-screening-lung-ldct-diff-1",
+      "name": "感染結節",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-screening-lung-ldct-diff-2",
+      "name": "肺結核",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-screening-lung-ldct-diff-3",
+      "name": "肺癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-screening-lung-ldct-diff-4",
+      "name": "間質性肺病",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "screening-lung-ldct",
+    "name": "肺癌LDCT肺結節追蹤",
+    "englishName": "Lung cancer LDCT nodule",
+    "keyClues": [
+      "重度吸菸家族史",
+      "六毫米依型態追蹤",
+      "無症狀不排除早期",
+      "戒菸關鍵"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-screening-lung-ldct-inv-1",
+      "name": "報告型態核對",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 20,
+      "result": "六毫米實質邊緣待確認。",
+      "interpretation": "大小型態決定間隔。"
+    },
+    {
+      "id": "family-medicine-catalog-screening-lung-ldct-inv-2",
+      "name": "包年暴露",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "三十包年仍抽。",
+      "interpretation": "量化啟動戒菸。"
+    },
+    {
+      "id": "family-medicine-catalog-screening-lung-ldct-inv-3",
+      "name": "症狀感染史",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "無發燒近期肺炎。",
+      "interpretation": "感染結節隨時間變。"
+    },
+    {
+      "id": "family-medicine-catalog-screening-lung-ldct-inv-4",
+      "name": "肺功能血氧",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 20,
+      "result": "輕阻塞血氧尚可。",
+      "interpretation": "基線處置風險。"
+    },
+    {
+      "id": "family-medicine-catalog-screening-lung-ldct-inv-5",
+      "name": "胸腔轉介",
+      "category": "specialist",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 30,
+      "result": "安排追蹤計畫。",
+      "interpretation": "依指引複查進階。"
+    },
+    {
+      "id": "family-medicine-catalog-screening-lung-ldct-inv-6",
+      "name": "立即切片",
+      "category": "specialist",
+      "priority": "optional",
+      "cost": 80,
+      "timeMinutes": 90,
+      "result": "小結節先追蹤專科判。",
+      "interpretation": "避免不必要侵入。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "胸腔依大小型態追蹤影像說明多良性需追蹤",
+      "戒菸諮詢藥物評估資源",
+      "血痰體重紅旗追蹤不中斷"
+    ],
+    "disposition": "門診胸腔結節追蹤戒菸同步",
+    "avoid": [
+      "說沒事不追蹤",
+      "未評估立即開刀"
+    ],
+    "consultation": [
+      "胸腔科",
+      "戒菸門診"
+    ],
+    "followUp": [
+      "依指引複查LDCT",
+      "戒菸肺功能"
+    ],
+    "redFlags": [
+      "咳血胸痛呼吸困難",
+      "體重降發燒夜汗",
+      "結節快速增大"
+    ]
+  },
+  "explanation": "重度吸菸小結節依大小型態風險追蹤六毫米常影像追蹤非立即切片。感染結核間質可造成肺癌排除。下一步胸腔計畫積極戒菸。",
+  "sources": [
+    {
+      "title": "擴大推動五癌篩檢 攜手共創你我健康",
+      "publisher": "衛生福利部朴子醫院",
+      "url": "https://www.puzih.mohw.gov.tw/?aid=504&pid=2&page_name=detail&iid=1404",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，敘述與數值虛構，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

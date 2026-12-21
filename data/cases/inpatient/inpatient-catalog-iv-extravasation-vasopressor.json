@@ -1,0 +1,264 @@
+{
+  "id": "inpatient-catalog-iv-extravasation-vasopressor",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "周邊升壓藥處蒼白疼痛水泡",
+  "chiefComplaint": "「打藥這隻手越來越痛，皮膚變白還起水泡。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "管路/導管",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "敗血性休克",
+      "周邊靜脈輸注升壓藥"
+    ],
+    "medications": [
+      "norepinephrine 周邊輸注"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "休克病患經周邊小血管長時間輸注 norepinephrine，輸注處蒼白疼痛、回血差並出現水泡，團隊評估局部組織灌流。",
+    "vitals": {
+      "temp": [
+        37.5,
+        38.4
+      ],
+      "hr": [
+        108,
+        128
+      ],
+      "sbp": [
+        92,
+        112
+      ],
+      "dbp": [
+        54,
+        72
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "輸注時間",
+        "cost": 5,
+        "result": "周邊小血管輸注已多小時。"
+      },
+      {
+        "id": "h2",
+        "label": "局部症狀",
+        "cost": 5,
+        "result": "蒼白、疼痛、腫脹逐漸加重。"
+      },
+      {
+        "id": "h3",
+        "label": "回血狀況",
+        "cost": 5,
+        "result": "回血差、輸注阻力增加。"
+      },
+      {
+        "id": "h4",
+        "label": "藥物濃度",
+        "cost": 5,
+        "result": "濃度與速率紀錄需核對。"
+      },
+      {
+        "id": "h5",
+        "label": "全身狀態",
+        "cost": 5,
+        "result": "血壓靠升壓藥維持。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "局部皮膚",
+        "cost": 10,
+        "result": "蒼白冰冷、水泡形成，邊界清楚。"
+      },
+      {
+        "id": "e2",
+        "label": "灌流檢查",
+        "cost": 10,
+        "result": "毛細血管回充慢，脈搏可觸及。"
+      },
+      {
+        "id": "e3",
+        "label": "感覺運動",
+        "cost": 10,
+        "result": "疼痛明顯，手指活動尚可。"
+      },
+      {
+        "id": "e4",
+        "label": "紅熱徵象",
+        "cost": 10,
+        "result": "無明顯發紅發熱擴散。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-iv-extravasation-vasopressor-diff-1",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-iv-extravasation-vasopressor-diff-2",
+      "name": "動脈缺血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-iv-extravasation-vasopressor-diff-3",
+      "name": "壓傷",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-iv-extravasation-vasopressor-diff-4",
+      "name": "血栓靜脈炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "iv-extravasation-vasopressor",
+    "name": "升壓藥外滲組織壞死",
+    "englishName": "Vasopressor extravasation",
+    "keyClues": [
+      "周邊小血管長時間輸注",
+      "回血差",
+      "升壓藥輸注處蒼白水泡"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "局部灌流與範圍評估/拍照",
+      "category": "examination",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "蒼白範圍擴大，水泡形成。",
+      "interpretation": "量化組織損傷並追蹤。"
+    },
+    {
+      "id": "inv-2",
+      "name": "藥物濃度、速率與時間核對",
+      "category": "history",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "長時間周邊輸注。",
+      "interpretation": "外滲風險與處置依據。"
+    },
+    {
+      "id": "inv-3",
+      "name": "患肢血管超音波（視需要）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "主幹動脈血流存在。",
+      "interpretation": "與動脈缺血鑑別。"
+    },
+    {
+      "id": "inv-4",
+      "name": "乳酸與器官功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "乳酸下降中。",
+      "interpretation": "全身休克改善程度。"
+    },
+    {
+      "id": "inv-5",
+      "name": "傷口/整形外科評估",
+      "category": "consultation",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "需評估壞死風險與清創時機。",
+      "interpretation": "早期專科介入。"
+    },
+    {
+      "id": "inv-6",
+      "name": "中心導管置放評估",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "需建立可靠通路。",
+      "interpretation": "避免繼續周邊升壓藥。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停止該處輸注、保留針頭抽吸殘藥後依規範處理",
+      "抬高患肢、標記範圍拍照，請藥劑/整形外科評估 phentolamine 等處置",
+      "改以中心導管或可靠大血管輸注升壓藥"
+    ],
+    "disposition": "加護單位監測休克與患肢組織",
+    "avoid": [
+      "勿繼續在外滲處輸注",
+      "勿熱敷或擠壓水泡處"
+    ],
+    "consultation": [
+      "整形外科",
+      "藥劑科",
+      "加護醫學"
+    ],
+    "followUp": [
+      "患肢灌流與壞死範圍追蹤",
+      "升壓藥通路規劃"
+    ],
+    "redFlags": [
+      "疼痛加劇、皮膚變黑",
+      "手指蒼白無脈搏"
+    ]
+  },
+  "explanation": "周邊 norepinephrine 長時間輸注處蒼白疼痛水泡、回血差，符合升壓藥外滲組織損傷。蜂窩性組織炎以紅熱為主；動脈缺血脈搏與分布不同；壓傷與血栓靜脈炎型態不符。停輸抽吸、抬高、專科評估與換通路為核心。",
+  "sources": [
+    {
+      "title": "WHO Patient Safety Curriculum Guide: Improving medication safety",
+      "publisher": "World Health Organization",
+      "url": "https://resources.wfsahq.org/wp-content/uploads/WHO-patient-safety-curriculum-Guide-section-11-medication-safety.pdf",
+      "sourceRegion": "global",
+      "country": "Global",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

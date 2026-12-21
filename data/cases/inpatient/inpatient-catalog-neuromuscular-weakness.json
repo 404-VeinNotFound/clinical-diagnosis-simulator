@@ -1,0 +1,295 @@
+{
+  "id": "inpatient-catalog-neuromuscular-weakness",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "無力往上蔓延且咳嗽變弱",
+  "chiefComplaint": "「腳先沒力，現在手也抬不起來，咳痰咳不出來。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院惡化",
+    "無力",
+    "通氣衰竭",
+    "咳嗽弱",
+    "呼吸衰竭",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "近期腹瀉感染"
+    ],
+    "medications": [
+      "無規律鎮靜藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院病人數日內四肢無力由下往上進展，說話與吞嚥變吃力，血氧尚可但二氧化碳逐漸上升，護理師發現咳嗽聲越來越弱。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        92,
+        116
+      ],
+      "sbp": [
+        118,
+        146
+      ],
+      "dbp": [
+        70,
+        88
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "無力進展",
+        "cost": 5,
+        "result": "先雙腳無力、走路不穩，兩天內蔓延到雙手。"
+      },
+      {
+        "id": "h2",
+        "label": "球部症狀",
+        "cost": 5,
+        "result": "說話含糊、吞水易嗆，咳嗽力量弱。"
+      },
+      {
+        "id": "h3",
+        "label": "感覺症狀",
+        "cost": 5,
+        "result": "手腳麻木刺痛，背痛輕微。"
+      },
+      {
+        "id": "h4",
+        "label": "前驅感染",
+        "cost": 5,
+        "result": "約兩週前腹瀉數日，之後逐漸好轉。"
+      },
+      {
+        "id": "h5",
+        "label": "藥物與病史",
+        "cost": 5,
+        "result": "無新鎮靜藥，無單側臉歪或語言突然喪失。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "肌力與反射",
+        "cost": 10,
+        "result": "四肢對稱無力，下肢較重，深部肌腱反射減弱。"
+      },
+      {
+        "id": "e2",
+        "label": "呼吸與咳嗽",
+        "cost": 10,
+        "result": "呼吸淺快、咳嗽弱，說話音量小。"
+      },
+      {
+        "id": "e3",
+        "label": "顱神經",
+        "cost": 10,
+        "result": "雙側臉部力量略弱，無單側偏癱型態。"
+      },
+      {
+        "id": "e4",
+        "label": "自主神經",
+        "cost": 10,
+        "result": "心跳與血壓波動，出汗不穩。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-neuromuscular-weakness-diff-1",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與中風重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "對稱上升無力與反射減弱，不像單側中風"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-neuromuscular-weakness-diff-2",
+      "name": "電解質異常",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與電解質異常重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "電解質大致正常"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-neuromuscular-weakness-diff-3",
+      "name": "鎮靜藥作用",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與鎮靜藥作用重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無鎮靜藥暴露，意識清醒"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-neuromuscular-weakness-diff-4",
+      "name": "重症肌無力危象",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與重症肌無力危象重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "需專科區分，眼肌與波動性疲勞較不明顯"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "neuromuscular-weakness",
+    "name": "神經肌肉無力通氣衰竭",
+    "englishName": "Neuromuscular ventilatory failure",
+    "keyClues": [
+      "FVC下降",
+      "球部症狀",
+      "反射減弱"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "PaCO2 升高、pH 偏低，PaO2 尚可。",
+      "interpretation": "通氣不足先於嚴重低氧出現。"
+    },
+    {
+      "id": "inv-2",
+      "name": "床邊肺活量 FVC/NIF",
+      "category": "pulmonary",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "FVC 明顯下降且趨勢惡化。",
+      "interpretation": "客觀顯示呼吸肌無力與插管風險。"
+    },
+    {
+      "id": "inv-3",
+      "name": "電解質、CK 與血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鉀、鈣、血糖大致正常，CK 輕升。",
+      "interpretation": "較不支持電解質或低血糖造成無力。"
+    },
+    {
+      "id": "inv-4",
+      "name": "神經傳導檢查",
+      "category": "neurology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "周邊神經傳導異常，待專科判讀。",
+      "interpretation": "支持周邊神經病變方向。"
+    },
+    {
+      "id": "inv-5",
+      "name": "腦部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "無急性大血管梗塞。",
+      "interpretation": "較不支持中風解釋對稱上升無力。"
+    },
+    {
+      "id": "inv-6",
+      "name": "心電圖與連續監測",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "竇性心律，心率波動。",
+      "interpretation": "自主神經不穩需監測。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "密切監測通氣（血氣、FVC 趨勢），及早評估 NIV 或插管，不要等血氧崩落。",
+      "神經科評估病因治療（如免疫治療適應症）並監測自主神經。",
+      "吞嚥評估、防嗆咳與分泌物清除，復健與血栓預防。"
+    ],
+    "avoid": [
+      "避免鎮靜藥",
+      "不要只看 SpO2 忽略 CO2 與肺活量",
+      "避免經口進食未評估吞嚥"
+    ],
+    "consultation": [
+      "神經內科",
+      "重症醫學",
+      "復健科"
+    ],
+    "disposition": "轉加護/高依賴病房監測通氣與自主神經",
+    "followUp": [
+      "肌力與呼吸功能趨勢",
+      "復健與吞嚥追蹤"
+    ],
+    "redFlags": [
+      "CO2 上升或嗜睡",
+      "FVC 快速下降",
+      "吞嚥嗆咳",
+      "心率血壓劇烈波動"
+    ]
+  },
+  "explanation": "上升性對稱無力、反射減弱、球部症狀與 FVC 下降指向神經肌肉通氣衰竭；血氧尚可但 CO2 升高是早期警訊。與中風、電解質、鎮靜藥及肌無力危象鑑別需靠型態與專科檢查。重點是通氣監測、及早呼吸支持與病因治療評估。",
+  "sources": [
+    {
+      "title": "Surviving Sepsis Campaign Guidelines 2021",
+      "publisher": "Society of Critical Care Medicine",
+      "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021",
+      "sourceRegion": "global",
+      "country": "Global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

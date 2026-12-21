@@ -1,0 +1,282 @@
+{
+  "id": "family-medicine-catalog-primary-dysmenorrhea",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "青少年經期下腹絞痛、經後緩解",
+  "chiefComplaint": "「每次月經第一天肚子絞痛到想吐，請假休息，過兩天就好了。」",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "婦科",
+    "經痛",
+    "青少年",
+    "月經"
+  ],
+  "patient": {
+    "ageRange": [
+      13,
+      30
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位青少年女性因每次月經下腹絞痛就診，疼痛在經血來潮後最明顯，伴噁心與腰痠，經期結束後完全緩解。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        110,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "疼痛與月經關係",
+        "cost": 5,
+        "result": "初經後兩年開始，經期首一兩天下腹絞痛，放射腰部與大腿。"
+      },
+      {
+        "id": "history-2",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "噁心、疲倦、腹瀉感，無發燒或異常分泌物。"
+      },
+      {
+        "id": "history-3",
+        "label": "月經型態",
+        "cost": 5,
+        "result": "週期規則，經量中等，無經間出血。"
+      },
+      {
+        "id": "history-4",
+        "label": "性行為與懷孕風險",
+        "cost": 5,
+        "result": "無性行為，懷孕風險低；無骨盆感染史。"
+      },
+      {
+        "id": "history-5",
+        "label": "治療反應",
+        "cost": 5,
+        "result": "熱敷與止痛藥可緩解，但常因疼痛缺課。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般與腹部",
+        "cost": 10,
+        "result": "非經期就診，腹部柔軟無壓痛，無腫塊。"
+      },
+      {
+        "id": "exam-2",
+        "label": "外陰檢查",
+        "cost": 10,
+        "result": "外陰發育正常，無分泌物異常或潰瘍。"
+      },
+      {
+        "id": "exam-3",
+        "label": "骨盆評估",
+        "cost": 10,
+        "result": "依年齡與同意採非侵入評估，無骨盆壓痛徵象。"
+      },
+      {
+        "id": "exam-4",
+        "label": "肋脊角與泌尿",
+        "cost": 10,
+        "result": "無敲痛，排尿正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-primary-dysmenorrhea-diff-1",
+      "name": "子宮內膜異位症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "經痛重疊"
+      ],
+      "opposingFeatures": [
+        "年輕、疼痛與月經同步、無性交排便痛或不孕"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-primary-dysmenorrhea-diff-2",
+      "name": "骨盆腔發炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "下腹痛重疊"
+      ],
+      "opposingFeatures": [
+        "無發燒分泌物與性接觸風險"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-primary-dysmenorrhea-diff-3",
+      "name": "卵巢囊腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "下腹痛重疊"
+      ],
+      "opposingFeatures": [
+        "疼痛週期性、無突發單側劇痛腫塊"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-primary-dysmenorrhea-diff-4",
+      "name": "泌尿道感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "下腹不適重疊"
+      ],
+      "opposingFeatures": [
+        "無頻尿灼熱發燒"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "primary-dysmenorrhea",
+    "name": "原發性經痛",
+    "englishName": "Primary dysmenorrhea",
+    "keyClues": [
+      "初經後數年開始",
+      "疼痛與月經同步",
+      "骨盆檢查正常"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "尿液懷孕檢測（視情況）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "依病史評估，結果陰性。",
+      "interpretation": "排除懷孕相關腹痛。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "骨盆超音波（異常或治療無效時）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 30,
+      "result": "子宮卵巢外觀正常，無囊腫或明顯病灶。",
+      "interpretation": "排除器質性骨盆病變。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "血液常規",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血紅素正常。",
+      "interpretation": "經量正常時非必需。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無膿尿血尿。",
+      "interpretation": "不支持泌尿感染。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "疼痛與月經日誌",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "記錄顯示疼痛集中經期首兩天，止痛藥反應佳。",
+      "interpretation": "追蹤治療與警訊變化。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "披衣菌 NAAT（依風險）",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 30,
+      "timeMinutes": 1440,
+      "result": "無性接觸風險，暫不首要。",
+      "interpretation": "有風險時排除感染。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "衛教經期熱敷、活動與 NSAID 原則使用時機，注意腸胃與過敏史",
+      "疼痛影響生活或避孕需求時討論荷爾蒙避孕選項",
+      "說明逐年加重、非經期痛或異常出血需再評估"
+    ],
+    "avoid": [
+      "避免過量止痛藥或空腹服用傷胃",
+      "避免把所有經痛都視為正常而忽略變化"
+    ],
+    "consultation": [
+      "婦產科／青少年醫學（治療無效或異常）"
+    ],
+    "disposition": "門診追蹤，治療無效或警訊出現轉婦產科",
+    "followUp": [
+      "下次經期後追蹤疼痛日誌與缺課情形",
+      "三個月評估治療效果"
+    ],
+    "redFlags": [
+      "疼痛逐年加重或非經期骨盆痛",
+      "發燒、異常分泌物或出血",
+      "突發單側劇痛嘔吐"
+    ]
+  },
+  "explanation": "青少年初經後數年、疼痛與月經同步、經後緩解、檢查與超音波正常，符合原發性經痛。子宮內膜異位症多逐年加重並伴性交排便痛，感染與囊腫則有發燒分泌物或突發疼痛。治療以 NSAID、熱敷與必要時荷爾蒙選項為主。",
+  "sources": [
+    {
+      "title": "子宮內膜異位症之照護",
+      "publisher": "臺北榮總護理部健康e點通",
+      "url": "https://ihealth.vghtpe.gov.tw/media/614",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

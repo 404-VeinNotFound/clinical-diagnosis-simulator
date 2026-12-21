@@ -1,0 +1,273 @@
+{
+  "id": "inpatient-catalog-ards-sepsis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "敗血症治療中血氧持續下降雙側浸潤",
+  "chiefComplaint": "感染治療中血氧一直掉，呼吸越來越費力。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "呼吸衰竭",
+    "敗血症",
+    "低血氧"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "敗血症治療中"
+    ],
+    "medications": [
+      "抗生素",
+      "氧氣治療"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "敗血症病人治療中血氧持續下降、呼吸功增加，胸部影像雙側浸潤，氧氣需求快速上升，團隊需評估急性呼吸窘迫。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.4
+      ],
+      "hr": [
+        122,
+        146
+      ],
+      "sbp": [
+        92,
+        118
+      ],
+      "dbp": [
+        54,
+        72
+      ],
+      "spo2": [
+        82,
+        90
+      ],
+      "rr": [
+        30,
+        40
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-ards-sepsis-h-1",
+        "label": "呼吸變化",
+        "cost": 5,
+        "result": "血氧逐漸下降，氧氣流量不斷增加。"
+      },
+      {
+        "id": "inpatient-catalog-ards-sepsis-h-2",
+        "label": "感染病程",
+        "cost": 5,
+        "result": "敗血症治療第二天，發燒持續。"
+      },
+      {
+        "id": "inpatient-catalog-ards-sepsis-h-3",
+        "label": "胸痛水腫",
+        "cost": 5,
+        "result": "無明顯胸痛，下肢水腫輕微。"
+      },
+      {
+        "id": "inpatient-catalog-ards-sepsis-h-4",
+        "label": "輸血藥物",
+        "cost": 5,
+        "result": "近期無輸血。"
+      },
+      {
+        "id": "inpatient-catalog-ards-sepsis-h-5",
+        "label": "呼吸感受",
+        "cost": 5,
+        "result": "呼吸費力、無法平躺。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-ards-sepsis-e-1",
+        "label": "呼吸檢查",
+        "cost": 10,
+        "result": "呼吸急促，使用輔助肌，雙肺囉音。"
+      },
+      {
+        "id": "inpatient-catalog-ards-sepsis-e-2",
+        "label": "心臟頸靜脈",
+        "cost": 10,
+        "result": "頸靜脈未明顯怒張。"
+      },
+      {
+        "id": "inpatient-catalog-ards-sepsis-e-3",
+        "label": "灌流意識",
+        "cost": 10,
+        "result": "焦慮疲倦，皮膚溫熱。"
+      },
+      {
+        "id": "inpatient-catalog-ards-sepsis-e-4",
+        "label": "水腫",
+        "cost": 10,
+        "result": "輕微水腫，無明顯充血。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-ards-sepsis-diff-1",
+      "name": "心因性肺水腫",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-ards-sepsis-diff-2",
+      "name": "肺炎進展",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-ards-sepsis-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-ards-sepsis-diff-4",
+      "name": "輸血相關肺損傷",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "ards-sepsis",
+    "name": "敗血症引發ARDS",
+    "englishName": "ARDS secondary to sepsis",
+    "keyClues": [
+      "敗血症後急性低血氧",
+      "雙側肺浸潤",
+      "PaO2/FiO2明顯降低",
+      "非心因性水腫證據"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-ards-sepsis-inv-1",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "氧合指數明顯降低，二氧化碳偏低。",
+      "interpretation": "量化呼吸衰竭嚴重度。"
+    },
+    {
+      "id": "inpatient-catalog-ards-sepsis-inv-2",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "雙側瀰漫浸潤。",
+      "interpretation": "支持瀰漫肺損傷。"
+    },
+    {
+      "id": "inpatient-catalog-ards-sepsis-inv-3",
+      "name": "心臟超音波與BNP",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 60,
+      "result": "左心功能尚可，BNP輕微上升。",
+      "interpretation": "排除心因性肺水腫。"
+    },
+    {
+      "id": "inpatient-catalog-ards-sepsis-inv-4",
+      "name": "乳酸與培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "乳酸上升，培養追蹤中。",
+      "interpretation": "感染源控制評估。"
+    },
+    {
+      "id": "inpatient-catalog-ards-sepsis-inv-5",
+      "name": "全血球與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球上升，肌酸酐上升。",
+      "interpretation": "多器官功能。"
+    },
+    {
+      "id": "inpatient-catalog-ards-sepsis-inv-6",
+      "name": "胸部CT",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "雙側毛玻璃與實變。",
+      "interpretation": "必要時進一步評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "升級氧療，評估插管與肺保護通氣策略",
+      "俯臥通氣評估，保守輸液策略",
+      "持續治療感染源與敗血症支持"
+    ],
+    "disposition": "加護病房住院",
+    "avoid": [
+      "高潮氣量通氣",
+      "過量輸液加重肺水腫"
+    ],
+    "consultation": [
+      "重症醫學",
+      "胸腔科",
+      "感染科"
+    ],
+    "followUp": [
+      "氧合指數、呼吸功與乳酸",
+      "感染源控制"
+    ],
+    "redFlags": [
+      "血氧持續下降",
+      "意識惡化",
+      "血壓下降"
+    ]
+  },
+  "explanation": "敗血症後急性低血氧、雙側浸潤、氧合指數降低且非心因性水腫，符合急性呼吸窘迫症候群。需與心因性肺水腫、肺炎進展、肺栓塞與輸血相關肺損傷區分。處置以肺保護通氣、俯臥評估與感染源控制為核心。",
+  "sources": [
+    {
+      "title": "智護肺：急性呼吸窘迫症候群",
+      "publisher": "中國醫藥大學附設醫院",
+      "url": "https://cmuh.org.tw/CMUHPagesSubDetail/SmartMedical/%E9%9B%BB%E5%AD%90%E9%86%AB%E7%99%82%E7%B3%BB%E7%B5%B1/%E6%99%BA%E8%AD%B7%E8%82%BA",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

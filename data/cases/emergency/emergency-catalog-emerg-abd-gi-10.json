@@ -1,0 +1,288 @@
+{
+  "id": "emergency-catalog-emerg-abd-gi-10",
+  "version": 1,
+  "setting": "emergency",
+  "title": "劇烈乾嘔後嘔出鮮血",
+  "chiefComplaint": "「我喝酒吃太飽，乾嘔好幾次，後來吐出鮮血。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腹部",
+    "消化道出血",
+    "嘔吐"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      65
+    ],
+    "sex": "any",
+    "background": [
+      "飲酒習慣"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "飲酒暴食後先劇烈乾嘔數次，隨後嘔出鮮血，上腹輕痛，生命徵象穩定，來急診評估。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.1
+      ],
+      "hr": [
+        85,
+        110
+      ],
+      "sbp": [
+        110,
+        140
+      ],
+      "dbp": [
+        65,
+        90
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "嘔吐順序",
+        "cost": 5,
+        "result": "先劇烈乾嘔數次無血，之後嘔出鮮血約一杯。"
+      },
+      {
+        "id": "history-2",
+        "label": "誘因",
+        "cost": 5,
+        "result": "飲酒暴食後發生，過去有類似嘔吐但無出血。"
+      },
+      {
+        "id": "history-3",
+        "label": "腹痛與胸痛",
+        "cost": 5,
+        "result": "上腹輕痛，無劇烈胸痛或呼吸困難。"
+      },
+      {
+        "id": "history-4",
+        "label": "肝病與藥物",
+        "cost": 5,
+        "result": "無肝硬化黃疸，無 NSAID 長期使用。"
+      },
+      {
+        "id": "history-5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無黑便，頭暈輕微，無皮下氣腫感。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "灌流與一般",
+        "cost": 10,
+        "result": "意識清楚，灌流良好，輕度蒼白。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "上腹輕壓痛，無反彈。"
+      },
+      {
+        "id": "exam-3",
+        "label": "頸胸檢查",
+        "cost": 10,
+        "result": "無皮下氣腫，呼吸音對稱，無胸痛壓痛。"
+      },
+      {
+        "id": "exam-4",
+        "label": "肛門指診",
+        "cost": 10,
+        "result": "無黑便，糞便顏色正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-emerg-abd-gi-10-diff-1",
+      "name": "消化性潰瘍出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "嘔血可重疊"
+      ],
+      "opposingFeatures": [
+        "嘔吐在前嘔血在後較指向撕裂"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-10-diff-2",
+      "name": "食道靜脈曲張出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "嘔血可重疊"
+      ],
+      "opposingFeatures": [
+        "無肝硬化門脈高壓徵象"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-10-diff-3",
+      "name": "Boerhaave食道破裂",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "嘔吐後胸痛出血需排除破裂"
+      ],
+      "opposingFeatures": [
+        "無劇烈胸痛皮下氣腫，仍需警覺"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-10-diff-4",
+      "name": "糜爛性食道炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "上腹痛出血可重疊"
+      ],
+      "opposingFeatures": [
+        "急性嘔吐順序較典型撕裂"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "emerg-abd-gi-10",
+    "name": "Mallory-Weiss賁門黏膜撕裂出血",
+    "englishName": "Mallory-Weiss syndrome",
+    "keyClues": [
+      "嘔吐在前、嘔血在後",
+      "飲酒或暴食誘因",
+      "多為少量至中量出血",
+      "胃鏡見胃食道交界縱向撕裂"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "CBC、凝血與血型",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血紅素輕度下降，凝血正常，血型已備。",
+      "interpretation": "出血量與輸血準備。"
+    },
+    {
+      "id": "inv-2",
+      "name": "肝功能與腎功能電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "肝功能輕度異常，腎功能正常。",
+      "interpretation": "區分肝病與復甦評估。"
+    },
+    {
+      "id": "inv-3",
+      "name": "上消化道內視鏡",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 90,
+      "result": "胃食道交界縱向黏膜撕裂，少量滲血。",
+      "interpretation": "定位撕裂並評估止血需求。"
+    },
+    {
+      "id": "inv-4",
+      "name": "胸部 CT（胸痛或皮下氣腫時）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 30,
+      "timeMinutes": 60,
+      "result": "無胸痛氣腫，暫緩 CT 並監測。",
+      "interpretation": "懷疑食道破裂時優先。"
+    },
+    {
+      "id": "inv-5",
+      "name": "心電圖 ECG",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "竇性心律正常。",
+      "interpretation": "胸悶鑑別基線。"
+    },
+    {
+      "id": "inv-6",
+      "name": "乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "乳酸正常。",
+      "interpretation": "灌流評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "禁食、輸液與 PPI 依醫囑，監測再出血與血紅素",
+      "持續出血時內視鏡止血，評估輸血需求",
+      "戒酒衛教與嘔吐誘因處理"
+    ],
+    "avoid": [
+      "避免催吐與飲酒刺激",
+      "胸痛呼吸困難時不可只觀察"
+    ],
+    "consultation": [
+      "腸胃科",
+      "胸腔外科（疑破裂時）"
+    ],
+    "disposition": "急診留觀或住院觀察（腸胃科）",
+    "followUp": [
+      "血紅素追蹤與飲食恢復",
+      "酒精使用輔導"
+    ],
+    "redFlags": [
+      "再次嘔血量增加",
+      "劇烈胸痛呼吸困難皮下氣腫",
+      "頭暈昏厥黑便"
+    ]
+  },
+  "explanation": "嘔吐在前、嘔血在後，飲酒暴食誘因與胃鏡見胃食道交界縱向撕裂，符合 Mallory-Weiss 症候群，多為少量至中量出血。Boerhaave 破裂是最危險鑑別，無劇烈胸痛氣腫較不支持但需警覺。處置是禁食輸液、監測與必要內視鏡止血。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "熱天喝冷飲恐導致上食道出血事實查核",
+      "publisher": "台灣事實查核中心",
+      "url": "https://tfc-taiwan.org.tw/fact-check-reports/migration-10805/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與情境均為虛構合成，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與用藥處置原則。"
+  }
+}

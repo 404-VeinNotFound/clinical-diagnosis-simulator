@@ -1,0 +1,291 @@
+{
+  "id": "emergency-catalog-emerg-abd-gi-13",
+  "version": 1,
+  "setting": "emergency",
+  "title": "排便變細血便體重減輕合併腹脹無法排氣",
+  "chiefComplaint": "「這幾個月大便變細、有血，人瘦了，這三天肚子脹到放不出屁。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腹部",
+    "腸阻塞",
+    "腫瘤"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "貧血"
+    ],
+    "medications": [
+      "鐵劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡者數月排便變細、血便與體重減輕，近三日腹脹無法排氣，左下腹可觸及腫塊，送急診。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.6
+      ],
+      "hr": [
+        95,
+        125
+      ],
+      "sbp": [
+        105,
+        145
+      ],
+      "dbp": [
+        60,
+        90
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "排便改變",
+        "cost": 5,
+        "result": "數月排便變細、習慣改變，間歇血便。"
+      },
+      {
+        "id": "history-2",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "體重減輕、食慾差、疲倦貧血。"
+      },
+      {
+        "id": "history-3",
+        "label": "阻塞症狀",
+        "cost": 5,
+        "result": "三日腹脹、無法排氣、嘔吐少量。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "無大腸鏡篩檢，無發炎性腸病。"
+      },
+      {
+        "id": "history-5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "左下腹悶痛，無高燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹脹，左下腹可觸及腫塊壓痛，腸鳴高頻。"
+      },
+      {
+        "id": "exam-2",
+        "label": "肛門指診",
+        "cost": 10,
+        "result": "血便，腫塊高位觸不到。"
+      },
+      {
+        "id": "exam-3",
+        "label": "一般與營養",
+        "cost": 10,
+        "result": "消瘦蒼白，灌流尚可。"
+      },
+      {
+        "id": "exam-4",
+        "label": "淋巴檢查",
+        "cost": 10,
+        "result": "無明顯鎖骨上淋巴結腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-emerg-abd-gi-13-diff-1",
+      "name": "乙狀結腸扭轉",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "大腸阻塞可重疊"
+      ],
+      "opposingFeatures": [
+        "數月血便變細體重減輕指向腫瘤"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-13-diff-2",
+      "name": "憩室炎狹窄",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "狹窄阻塞可重疊"
+      ],
+      "opposingFeatures": [
+        "腫塊與全身症狀需影像切片"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-13-diff-3",
+      "name": "糞便嵌塞",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "便秘腹脹可重疊"
+      ],
+      "opposingFeatures": [
+        "血便貧血體重減輕不符單純嵌塞"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-13-diff-4",
+      "name": "發炎性腸道疾病狹窄",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "狹窄可重疊"
+      ],
+      "opposingFeatures": [
+        "年齡與腫塊影像區分"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "emerg-abd-gi-13",
+    "name": "大腸癌併大腸阻塞",
+    "englishName": "Obstructing colorectal cancer",
+    "keyClues": [
+      "排便習慣改變與糞便變細",
+      "血便、貧血、體重減輕",
+      "漸進腹脹與無法排氣",
+      "CT腸壁腫塊與近端擴張"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "CBC、電解質、腎功能與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "貧血，電解質異常，乳酸輕升。",
+      "interpretation": "出血阻塞與手術評估。"
+    },
+    {
+      "id": "inv-2",
+      "name": "腹部 CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 60,
+      "result": "乙狀結腸腸壁腫塊，近端大腸擴張，無穿孔。",
+      "interpretation": "定位阻塞與分期初步評估。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CEA（依情境）",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 90,
+      "result": "CEA 上升，待病理確認。",
+      "interpretation": "腫瘤標記輔助，不作單獨診斷。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血型凝血與心電圖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血型已備，ECG 竇性心搏過速。",
+      "interpretation": "手術準備。"
+    },
+    {
+      "id": "inv-5",
+      "name": "大腸鏡與切片（穩定後）",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 35,
+      "timeMinutes": 90,
+      "result": "阻塞急性期暫緩，穩定後安排。",
+      "interpretation": "病理確認與治療規劃。"
+    },
+    {
+      "id": "inv-6",
+      "name": "胸部影像（分期依團隊）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "依腫瘤團隊安排。",
+      "interpretation": "轉移評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "禁食、輸液、鼻胃管減壓，矯正電解質與貧血評估",
+      "外科與腫瘤團隊評估切除、造口或支架",
+      "監測穿孔與盲腸過度擴張，連續腹部檢查"
+    ],
+    "avoid": [
+      "避免口服瀉劑強行通便",
+      "不可延誤穿孔徵象評估"
+    ],
+    "consultation": [
+      "一般外科",
+      "腫瘤科",
+      "腸胃科"
+    ],
+    "disposition": "住院（一般外科病房）",
+    "followUp": [
+      "病理分期與治療計畫",
+      "營養與造口衛教（若需要）"
+    ],
+    "redFlags": [
+      "腹痛劇烈腹膜炎",
+      "發燒血壓下降",
+      "大量血便嘔吐加重"
+    ]
+  },
+  "explanation": "數月排便變細、血便、貧血體重減輕後急性大腸阻塞，左下腹腫塊與 CT 腸壁腫塊近端擴張，指向大腸癌併阻塞。扭轉、憩室狹窄與糞便嵌塞需鑑別。處置是減壓復甦與外科腫瘤團隊評估切除、造口或支架，監測穿孔。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "大腸直腸癌",
+      "publisher": "國泰綜合醫院",
+      "url": "https://www.cgh.org.tw/rwd1320/store/F4/605-07.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與情境均為虛構合成，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與用藥處置原則。"
+  }
+}

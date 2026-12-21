@@ -1,0 +1,289 @@
+{
+  "id": "emergency-catalog-myocarditis-shock",
+  "version": 1,
+  "setting": "emergency",
+  "title": "病毒感染後喘與胸痛合併低血壓",
+  "chiefComplaint": "「我感冒剛好一點，卻開始喘、胸口悶痛，站起來就頭暈快昏倒。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "胸痛",
+    "休克",
+    "心衰竭",
+    "心律不整",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      15,
+      40
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年輕成人病毒感染一週後出現呼吸困難、胸痛與低血壓，心律不整警報頻繁，皮膚濕冷。",
+    "vitals": {
+      "temp": [
+        37.2,
+        38.4
+      ],
+      "hr": [
+        118,
+        148
+      ],
+      "sbp": [
+        78,
+        96
+      ],
+      "dbp": [
+        46,
+        62
+      ],
+      "spo2": [
+        90,
+        96
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "前驅感染",
+        "cost": 5,
+        "result": "一週前發燒喉嚨痛咳嗽，之後逐漸喘與疲倦。"
+      },
+      {
+        "id": "h2",
+        "label": "胸痛與喘",
+        "cost": 5,
+        "result": "胸口悶痛、躺平更喘，夜間需坐起呼吸。"
+      },
+      {
+        "id": "h3",
+        "label": "暈厥前兆",
+        "cost": 5,
+        "result": "站立頭暈、心悸，曾短暫眼前發黑。"
+      },
+      {
+        "id": "h4",
+        "label": "危險因子",
+        "cost": 5,
+        "result": "年輕、無三高、不抽菸，無胸痛放射史。"
+      },
+      {
+        "id": "h5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "輕微發燒、肌肉痠痛，無腿腫。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "灌流與意識",
+        "cost": 10,
+        "result": "皮膚濕冷、微血管回充慢，意識清楚但疲倦。"
+      },
+      {
+        "id": "e2",
+        "label": "心臟聽診",
+        "cost": 10,
+        "result": "心跳快不規則，第三心音，頸靜脈怒張。"
+      },
+      {
+        "id": "e3",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "雙側肺底濕囉音，呼吸急促。"
+      },
+      {
+        "id": "e4",
+        "label": "四肢",
+        "cost": 10,
+        "result": "末梢冰冷，輕微水腫，無單側腿腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-myocarditis-shock-diff-1",
+      "name": "STEMI",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與STEMI重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-myocarditis-shock-diff-2",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與敗血症重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-myocarditis-shock-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與肺栓塞重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-myocarditis-shock-diff-4",
+      "name": "心包填塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與心包填塞重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "myocarditis-shock",
+    "name": "急性心肌炎心因性休克",
+    "englishName": "Fulminant myocarditis",
+    "keyClues": [
+      "troponin高",
+      "ECG異常",
+      "EF低",
+      "冠脈正常可能"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "ECG",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心動過速合併室性早期收縮，ST 段異常。",
+      "interpretation": "心律不整與心肌受損證據，需持續監測。"
+    },
+    {
+      "id": "inv-2",
+      "name": "Troponin 與 BNP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "Troponin 明顯升高，BNP 高。",
+      "interpretation": "心肌損傷與心衰竭，但需與冠脈阻塞鑑別。"
+    },
+    {
+      "id": "inv-3",
+      "name": "床邊心臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "左心室射出分率明顯降低，全心收縮減弱，心包少量積液。",
+      "interpretation": "支持瀰漫性心肌功能障礙與心因性休克。"
+    },
+    {
+      "id": "inv-4",
+      "name": "冠狀動脈評估",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 60,
+      "result": "冠脈影像無阻塞性狹窄。",
+      "interpretation": "排除 STEMI 冠脈阻塞，指向心肌發炎。"
+    },
+    {
+      "id": "inv-5",
+      "name": "心臟 MRI（穩定後）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 35,
+      "timeMinutes": 90,
+      "result": "心肌水腫與非缺血型延遲顯影。",
+      "interpretation": "支持心肌炎組織特徵。"
+    },
+    {
+      "id": "inv-6",
+      "name": "乳酸與生化",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸升高，腎肝功能異常。",
+      "interpretation": "休克造成器官灌流不足。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即監測心律、給氧，啟動休克處置並儘早重症與心臟科會診。",
+      "在排除急性冠脈阻塞同時，評估升壓／強心藥與機械循環支持需求。",
+      "避免過量輸液加重心衰竭，處理心律不整並準備轉送有支持設備中心。"
+    ],
+    "avoid": [
+      "不要因年輕就忽略 ACS 排除流程",
+      "避免大量輸液或延誤重症會診"
+    ],
+    "consultation": [
+      "心臟內科",
+      "重症醫學",
+      "心臟外科（機械支持）"
+    ],
+    "disposition": "加護病房住院，機械循環支持評估與轉送準備",
+    "followUp": [
+      "心臟功能與心律追蹤",
+      "運動限制與復健衛教"
+    ],
+    "redFlags": [
+      "心律不整或昏厥",
+      "血壓持續下降",
+      "喘與血氧惡化"
+    ]
+  },
+  "explanation": "年輕人病毒感染後快速心衰竭、休克、心律不整與 troponin 升高，冠脈無阻塞、超音波全心功能差，符合猛爆性心肌炎。與 STEMI 鑑別不可延誤，處置核心是重症監測、循環支持評估與轉送。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2019 台灣急診醫學會可信賴專業活動(EPAs)第一版",
+      "publisher": "台灣急診醫學會",
+      "url": "https://tsem.blob.core.windows.net/newscontainer/%E5%8F%B0%E7%81%A3%E6%80%A5%E8%A8%BA%E9%86%AB%E5%AD%B8%E6%9C%83EPAs(%E5%85%AC%E5%91%8A).pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "id": "emergency-catalog-em-inf-04",
+  "version": 1,
+  "setting": "emergency",
+  "title": "草叢活動後持續高燒與腋下黑痂",
+  "chiefComplaint": "「醫生，我去郊外草叢後一直高燒頭痛，腋下有一塊黑黑的不痛的痂。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "eschar",
+    "fever",
+    "infection",
+    "outdoor-exposure",
+    "rash"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      70
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "患者郊外草叢活動一週後持續高燒、頭痛與肌肉痠痛，軀幹紅疹，腋下發現無痛黑色焦痂。",
+    "vitals": {
+      "temp": [
+        38.6,
+        39.8
+      ],
+      "hr": [
+        100,
+        120
+      ],
+      "sbp": [
+        104,
+        126
+      ],
+      "dbp": [
+        62,
+        78
+      ],
+      "spo2": [
+        96,
+        100
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "戶外暴露",
+        "cost": 5,
+        "result": "十天前在郊外草地露營、坐臥草叢，未使用防蟲措施。"
+      },
+      {
+        "id": "history-2",
+        "label": "發燒與疼痛",
+        "cost": 5,
+        "result": "五天高燒不退，頭痛、肌肉痠痛，退燒藥效果短。"
+      },
+      {
+        "id": "history-3",
+        "label": "皮疹與焦痂",
+        "cost": 5,
+        "result": "軀幹紅疹，腋下黑痂不痛，自己原本沒注意到。"
+      },
+      {
+        "id": "history-4",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "輕微乾咳、倦怠，無腹瀉或黃疸。"
+      },
+      {
+        "id": "history-5",
+        "label": "接觸與旅遊",
+        "cost": 5,
+        "result": "同行者一人也發燒，無出國，無蚊蟲叮咬明顯腫塊。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "腋下約 1 公分黑色焦痂，周圍紅暈，軀幹散在紅斑。"
+      },
+      {
+        "id": "exam-2",
+        "label": "淋巴結檢查",
+        "cost": 10,
+        "result": "腋下與頸部淋巴結腫大壓痛。"
+      },
+      {
+        "id": "exam-3",
+        "label": "全身檢查",
+        "cost": 10,
+        "result": "皮膚溫熱，結膜輕微充血，無黃疸。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心肺腹部",
+        "cost": 10,
+        "result": "雙肺清晰，腹部柔軟，肝脾輕微腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-inf-04-diff-1",
+      "name": "登革熱",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-04-diff-2",
+      "name": "鉤端螺旋體病",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-04-diff-3",
+      "name": "Q熱",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-em-inf-04-diff-4",
+      "name": "病毒疹",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "em-inf-04",
+    "name": "恙蟲病",
+    "englishName": "Scrub typhus",
+    "keyClues": [
+      "草叢暴露",
+      "無痛焦痂",
+      "發燒、淋巴結腫大、紅疹"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血液常規與肝功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球正常偏低，血小板略低，轉氨酶中度上升，CRP 上升。",
+      "interpretation": "全身性感染伴肝臟受累，與登革熱有重疊需鑑別。"
+    },
+    {
+      "id": "inv-2",
+      "name": "焦痂與血液核酸檢測",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 720,
+      "result": "焦痂檢體核酸檢測陽性，血清抗體送驗中。",
+      "interpretation": "焦痂檢體敏感度高，結果不應延遲治療。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血液培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "培養無細菌生長。",
+      "interpretation": "排除一般菌血症來源。"
+    },
+    {
+      "id": "inv-4",
+      "name": "登革熱檢測",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 240,
+      "result": "登革熱 NS1 與抗體陰性。",
+      "interpretation": "降低登革熱可能性。"
+    },
+    {
+      "id": "inv-5",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 12,
+      "timeMinutes": 30,
+      "result": "肺部輕微間質影，無大片浸潤。",
+      "interpretation": "有咳嗽時評估肺炎合併症。"
+    },
+    {
+      "id": "inv-6",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 12,
+      "timeMinutes": 60,
+      "result": "肌酸酐輕升，鈉離子偏低。",
+      "interpretation": "評估器官受累與輸液需求。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "臨床高度懷疑時盡早給予 doxycycline，不要等待檢驗結果。",
+      "支持治療、退燒、輸液並監測肝腎與呼吸狀態，依法通報。",
+      "衛教焦痂勿自行摳除，觀察紅疹與淋巴結變化。"
+    ],
+    "avoid": [
+      "避免等待血清結果才開始治療。",
+      "不要只用一般抗生素而未涵蓋立克次體類病原。"
+    ],
+    "consultation": [
+      "感染科"
+    ],
+    "disposition": "住院或急診觀察治療，退燒且器官功能穩定後門診追蹤。",
+    "followUp": [
+      "完成療程並追蹤肝功能，戶外活動穿長袖長褲並使用防蟲劑。",
+      "發燒再起、喘或意識改變時立即回診。"
+    ],
+    "redFlags": [
+      "呼吸困難、低血壓或意識混亂",
+      "黃疸加深、尿量減少"
+    ]
+  },
+  "explanation": "草叢暴露後持續高燒、頭痛肌痛、紅疹淋巴結腫大，加上無痛黑色焦痂，是恙蟲病的特徵組合；需與登革熱、鉤端螺旋體病與 Q 熱鑑別。焦痂核酸檢測可確診，但治療應在臨床懷疑時立即開始並通報。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "恙蟲病之照護",
+      "publisher": "臺北榮民總醫院護理部健康e點通",
+      "url": "https://ihealth.vghtpe.gov.tw/media/1016",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例情節為合成原創，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄的主題、關鍵線索與來源方向合成原創病例，病患情節為虛構且已去識別化，未複製來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

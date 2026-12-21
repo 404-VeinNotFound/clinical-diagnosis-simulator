@@ -1,0 +1,288 @@
+{
+  "id": "family-medicine-catalog-osteoporosis-screen",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "停經後變矮與母親髖骨折",
+  "chiefComplaint": "「我好像比年輕時矮了四公分，媽媽跌倒就髖部骨折，我需要檢查嗎？」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "骨質疏鬆",
+    "跌倒預防",
+    "老年健康",
+    "肌肉骨骼"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      85
+    ],
+    "sex": "female",
+    "background": [
+      "停經多年",
+      "母親髖部骨折"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年長女性健康檢查時身高較年輕時減少四公分，母親曾髖骨折。曾輕微跌倒，無背痛或神經症狀。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        62,
+        88
+      ],
+      "sbp": [
+        112,
+        138
+      ],
+      "dbp": [
+        66,
+        86
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "骨折與跌倒",
+        "cost": 5,
+        "result": "無已知骨折，去年跌倒一次未受傷，家中浴室濕滑。"
+      },
+      {
+        "id": "history-2",
+        "label": "停經與荷爾蒙",
+        "cost": 5,
+        "result": "五十歲停經，未長期使用荷爾蒙或類固醇。"
+      },
+      {
+        "id": "history-3",
+        "label": "營養與運動",
+        "cost": 5,
+        "result": "乳製品少、少曬太陽，散步但無阻力訓練。"
+      },
+      {
+        "id": "history-4",
+        "label": "共病用藥",
+        "cost": 5,
+        "result": "無甲狀腺或腎病史，未服影響骨骼藥物。"
+      },
+      {
+        "id": "history-5",
+        "label": "體重與菸酒",
+        "cost": 5,
+        "result": "體型偏瘦，不抽菸，偶爾飲酒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "身高體重",
+        "cost": 10,
+        "result": "BMI 偏低，身高確較舊紀錄減少。"
+      },
+      {
+        "id": "exam-2",
+        "label": "脊柱姿勢",
+        "cost": 10,
+        "result": "輕微駝背，無局部壓痛。"
+      },
+      {
+        "id": "exam-3",
+        "label": "肌力步態",
+        "cost": 10,
+        "result": "起立稍慢，步態穩定。"
+      },
+      {
+        "id": "exam-4",
+        "label": "視力與平衡",
+        "cost": 10,
+        "result": "視力矯正後尚可，單腳站不穩。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-osteoporosis-screen-diff-1",
+      "name": "骨軟化症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「停經後變矮與母親髖骨折」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-osteoporosis-screen-diff-2",
+      "name": "多發性骨髓瘤",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「停經後變矮與母親髖骨折」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-osteoporosis-screen-diff-3",
+      "name": "甲狀旁腺亢進",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「停經後變矮與母親髖骨折」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-osteoporosis-screen-diff-4",
+      "name": "轉移癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「停經後變矮與母親髖骨折」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "osteoporosis-screen",
+    "name": "骨質疏鬆篩檢與骨折風險",
+    "englishName": "Osteoporosis screening",
+    "keyClues": [
+      "停經後身高減少",
+      "母親髖部骨折",
+      "低體重與跌倒風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "DXA 骨密度",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "腰椎與股骨頸 T 值均低於 -2.5。",
+      "interpretation": "符合骨密度診斷門檻，需結合骨折風險。"
+    },
+    {
+      "id": "inv-2",
+      "name": "FRAX 骨折風險評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "十年主要骨鬆骨折與髖骨折風險偏高。",
+      "interpretation": "協助治療決策。"
+    },
+    {
+      "id": "inv-3",
+      "name": "鈣磷、肌酸酐與 ALP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鈣磷與腎功能大致正常，ALP 輕升。",
+      "interpretation": "排除部分代謝性骨病。"
+    },
+    {
+      "id": "inv-4",
+      "name": "25-OH 維生素 D 與 PTH",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "維生素 D 不足，PTH 輕升。",
+      "interpretation": "評估繼發性副甲狀腺反應。"
+    },
+    {
+      "id": "inv-5",
+      "name": "TSH 與 CBC",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "甲狀腺功能與血紅素正常。",
+      "interpretation": "較不支持甲亢或骨髓疾病線索。"
+    },
+    {
+      "id": "inv-6",
+      "name": "胸腰椎側面影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "一節椎體高度輕度減少，無明顯破壞病灶。",
+      "interpretation": "評估無症狀椎體變形。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "衛教鈣與維生素 D 攝取、阻力與平衡運動，並做居家跌倒預防。",
+      "依骨密度與骨折風險評估抗骨鬆藥物，治療前檢查牙科與腎功能。",
+      "安排視力、用藥與居家環境檢視。"
+    ],
+    "avoid": [
+      "避免自行高劑量補鈣",
+      "避免久坐不動與高跌倒風險活動"
+    ],
+    "consultation": [
+      "骨鬆門診或內分泌科",
+      "牙科（藥物前評估）"
+    ],
+    "disposition": "門診追蹤與治療評估；新發劇烈背痛或跌倒受傷需急評估。",
+    "followUp": [
+      "追蹤身高、跌倒與藥物依從性",
+      "依醫囑定期複查骨密度"
+    ],
+    "redFlags": [
+      "跌倒後髖部或背部劇痛",
+      "身高快速減少",
+      "下肢無力或大小便異常"
+    ]
+  },
+  "explanation": "停經後身高減少、家族髖骨折與低骨密度顯示高骨折風險。骨軟化、骨髓瘤、副甲狀腺亢進與轉移癌需以實驗室與影像區分。處置同時處理骨骼強度與跌倒風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "骨質疏鬆的診斷與治療",
+      "publisher": "臺中市立老人復健綜合醫院",
+      "url": "https://www.tmgrgh.org.tw/HealthEdus/Detail?no=7528",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

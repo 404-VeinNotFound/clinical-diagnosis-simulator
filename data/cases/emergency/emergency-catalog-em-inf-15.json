@@ -1,0 +1,262 @@
+{
+  "id": "emergency-catalog-em-inf-15",
+  "version": 1,
+  "setting": "emergency",
+  "title": "咳嗽逾三週盜汗體重減輕與咳血",
+  "chiefComplaint": "「醫生，我咳嗽一個多月，晚上盜汗、體重一直掉，今天咳出血來。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "chronic-cough",
+    "hemoptysis",
+    "infection",
+    "isolation",
+    "night-sweats"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      85
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "患者咳嗽逾三週、夜間盜汗與體重減輕，今日咳血就醫，倦怠食慾差，家人擔心傳染。",
+    "vitals": {
+      "temp": [
+        37.4,
+        38.4
+      ],
+      "hr": [
+        92,
+        112
+      ],
+      "sbp": [
+        108,
+        132
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        93,
+        98
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "咳嗽病程",
+        "cost": 5,
+        "result": "咳嗽五週，痰黃帶血絲，今日咳出約一口鮮血。"
+      },
+      {
+        "id": "history-2",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "夜間盜汗、低燒、體重兩月下降五公斤。"
+      },
+      {
+        "id": "history-3",
+        "label": "接觸與風險",
+        "cost": 5,
+        "result": "家人曾有肺結核治療史，自己糖尿病控制不佳。"
+      },
+      {
+        "id": "history-4",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "活動時喘，右上胸悶痛，無下肢水腫。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去治療",
+        "cost": 5,
+        "result": "自行服用感冒藥與止咳藥未改善，未用抗生素。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "呼吸檢查",
+        "cost": 10,
+        "result": "右上肺呼吸音減弱、囉音，呼吸稍快。"
+      },
+      {
+        "id": "exam-2",
+        "label": "全身外觀",
+        "cost": 10,
+        "result": "消瘦、皮膚溫熱，無杵狀指明顯變化。"
+      },
+      {
+        "id": "exam-3",
+        "label": "淋巴結檢查",
+        "cost": 10,
+        "result": "頸部小淋巴結可觸及，無壓痛。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心臟檢查",
+        "cost": 10,
+        "result": "心跳偏快、規律，無雜音或水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-inf-15-diff-1",
+      "name": "社區型肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-15-diff-2",
+      "name": "肺癌",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-15-diff-3",
+      "name": "支氣管擴張",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-em-inf-15-diff-4",
+      "name": "非結核分枝桿菌",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "em-inf-15",
+    "name": "活動性肺結核併咳血",
+    "englishName": "Active pulmonary tuberculosis with hemoptysis",
+    "keyClues": [
+      "慢性咳嗽",
+      "盜汗體重減輕",
+      "咳血與上肺葉病灶"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右上肺葉浸潤合併空洞，左上肺斑片影。",
+      "interpretation": "上肺葉空洞是重要影像線索。"
+    },
+    {
+      "id": "inv-2",
+      "name": "痰耐酸染色與核酸檢測",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 360,
+      "result": "痰耐酸染色陽性，結核核酸增幅檢測陽性。",
+      "interpretation": "快速確認並評估傳染性，培養續追蹤藥敏。"
+    },
+    {
+      "id": "inv-3",
+      "name": "痰培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20160,
+      "result": "分枝桿菌培養送驗中，待藥敏結果。",
+      "interpretation": "確診與抗藥性評估的金標準。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血液常規與血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "貧血、CRP 上升，血糖偏高。",
+      "interpretation": "慢性感染與共病評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "HIV 檢測",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 12,
+      "timeMinutes": 240,
+      "result": "HIV 篩檢陰性。",
+      "interpretation": "評估免疫狀態與共感染。"
+    },
+    {
+      "id": "inv-6",
+      "name": "胸部 CT",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 90,
+      "result": "右上肺空洞與樹芽徵，支氣管擴張變化。",
+      "interpretation": "評估範圍與咳血來源。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即空氣隔離、佩戴口罩並依法通報，評估咳血量與氣道安全。",
+      "感染科與胸腔科評估抗結核治療與接觸者檢查。",
+      "大量咳血時側臥患側、氧氣與介入栓塞評估。"
+    ],
+    "avoid": [
+      "避免在一般候診區久留增加傳播。",
+      "不要只給一般肺炎抗生素而延遲痰液檢查。"
+    ],
+    "consultation": [
+      "胸腔科",
+      "感染科"
+    ],
+    "disposition": "隔離住院治療，傳染性降低後門診完成療程。",
+    "followUp": [
+      "完成完整療程與痰液追蹤，接觸者篩檢。",
+      "衛教咳嗽禮儀、營養與糖尿病控制。"
+    ],
+    "redFlags": [
+      "大量咳血、呼吸困難或血氧下降",
+      "高燒不退或意識改變"
+    ]
+  },
+  "explanation": "慢性咳嗽、盜汗、體重減輕與咳血，加上上肺葉空洞，是活動性肺結核的典型組合；痰耐酸染色與核酸檢測可快速支持診斷。需與肺炎、肺癌與支氣管擴張區分，處置首重空氣隔離、通報與抗結核治療評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "結核病診治指引第七版",
+      "publisher": "臺北榮民總醫院／疾管署指引檔案",
+      "url": "https://wd.vghtpe.gov.tw/cmd/files/%E7%B5%90%E6%A0%B8%E7%97%85%E8%A8%BA%E6%B2%BB%E6%8C%87%E5%BC%95%E7%AC%AC%E4%B8%83%E7%89%88(%E5%85%A8%E5%86%8A).pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例情節為合成原創，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄的主題、關鍵線索與來源方向合成原創病例，病患情節為虛構且已去識別化，未複製來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

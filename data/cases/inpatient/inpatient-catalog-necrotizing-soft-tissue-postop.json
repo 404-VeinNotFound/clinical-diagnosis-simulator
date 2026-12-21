@@ -1,0 +1,293 @@
+{
+  "id": "inpatient-catalog-necrotizing-soft-tissue-postop",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後傷口劇痛、紫斑水泡快速擴散",
+  "chiefComplaint": "術後 48 小時傷口痛到止痛藥壓不住，皮膚出現紫斑水泡，血壓下降。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "傷口急症",
+    "敗血症",
+    "傷口",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "下肢手術後 48 小時",
+      "糖尿病"
+    ],
+    "medications": [
+      "抗生素使用中",
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "下肢手術後第 2 天，傷口周圍紅腫快速擴散、出現紫色斑塊與水泡，病人劇痛、發燒、血壓偏低。",
+    "vitals": {
+      "temp": [
+        38.6,
+        39.2
+      ],
+      "hr": [
+        120,
+        136
+      ],
+      "sbp": [
+        82,
+        102
+      ],
+      "dbp": [
+        46,
+        62
+      ],
+      "spo2": [
+        93,
+        96
+      ],
+      "rr": [
+        21,
+        27
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "疼痛特徵",
+        "cost": 5,
+        "result": "疼痛程度遠超過傷口外觀，止痛藥效果差。"
+      },
+      {
+        "id": "h2",
+        "label": "皮膚變化",
+        "cost": 5,
+        "result": "紅腫數小時內擴散，出現紫斑與水泡。"
+      },
+      {
+        "id": "h3",
+        "label": "發燒症狀",
+        "cost": 5,
+        "result": "高燒寒顫，全身倦怠。"
+      },
+      {
+        "id": "h4",
+        "label": "滲液情形",
+        "cost": 5,
+        "result": "傷口滲出灰色惡臭液體。"
+      },
+      {
+        "id": "h5",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "頭暈、尿量減少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "傷口視診",
+        "cost": 10,
+        "result": "皮膚紫斑、水泡與壞死區，邊界快速擴大。"
+      },
+      {
+        "id": "e2",
+        "label": "觸診",
+        "cost": 10,
+        "result": "劇烈壓痛，皮下捻髮音，組織張力高。"
+      },
+      {
+        "id": "e3",
+        "label": "灌流評估",
+        "cost": 10,
+        "result": "皮膚濕冷，微血管回填延長。"
+      },
+      {
+        "id": "e4",
+        "label": "標記邊界",
+        "cost": 10,
+        "result": "紅腫邊界一小時內向外推進數公分。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-necrotizing-soft-tissue-postop-diff-1",
+      "name": "蜂窩組織炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-necrotizing-soft-tissue-postop-diff-2",
+      "name": "血腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-necrotizing-soft-tissue-postop-diff-3",
+      "name": "腔室症候群",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-necrotizing-soft-tissue-postop-diff-4",
+      "name": "深部SSI",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "necrotizing-soft-tissue-postop",
+    "name": "術後壞死性軟組織感染",
+    "englishName": "Necrotizing soft tissue infection",
+    "keyClues": [
+      "疼痛不成比例",
+      "低血壓",
+      "皮膚壞死"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "血乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "乳酸 4.2 mmol/L。",
+      "interpretation": "組織灌流不足與嚴重感染指標。"
+    },
+    {
+      "id": "inv2",
+      "name": "血液常規、CRP 與 CK",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "WBC 與 CRP 大幅上升，CK 上升。",
+      "interpretation": "深部組織壞死與全身反應。"
+    },
+    {
+      "id": "inv3",
+      "name": "血液與傷口培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "已採檢送培養。",
+      "interpretation": "指導抗生素，但不可延誤手術。"
+    },
+    {
+      "id": "inv4",
+      "name": "凝血與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血小板下降，肌酸酐上升。",
+      "interpretation": "器官功能障礙評估。"
+    },
+    {
+      "id": "inv5",
+      "name": "電腦斷層",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "筋膜層積氣積液（僅在不延誤手術時進行）。",
+      "interpretation": "影像不可延誤清創，臨床診斷優先。"
+    },
+    {
+      "id": "inv6",
+      "name": "血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血糖大幅偏高。",
+      "interpretation": "糖尿病加重感染，須控制。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即給予廣效抗生素並緊急外科清創，不等待影像。",
+      "積極輸液復甦、升壓劑評估，轉加護病房。",
+      "標記擴散邊界、連續監測，準備多次清創。"
+    ],
+    "avoid": [
+      "等待影像或培養才手術",
+      "僅換抗生素觀察"
+    ],
+    "consultation": [
+      "外科",
+      "重症醫學科",
+      "感染科"
+    ],
+    "disposition": "緊急清創後加護病房照護。",
+    "followUp": [
+      "傷口邊界與再次清創需求",
+      "器官功能與血糖"
+    ],
+    "redFlags": [
+      "紫斑持續擴散",
+      "血壓驟降、意識改變",
+      "無尿"
+    ]
+  },
+  "explanation": "術後 48 小時疼痛不成比例、皮膚紫斑水泡壞死、快速擴散合併低血壓，是壞死性軟組織感染的警訊。蜂窩組織炎進展較慢且無壞死水泡，深部傷口感染較局限。治療是立即抗生素加緊急清創。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Surviving Sepsis Campaign Guidelines 2021",
+      "publisher": "Society of Critical Care Medicine",
+      "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "country": "Global",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

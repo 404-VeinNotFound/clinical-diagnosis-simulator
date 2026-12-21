@@ -1,0 +1,294 @@
+{
+  "id": "emergency-catalog-pe-massive-shock",
+  "version": 1,
+  "setting": "emergency",
+  "title": "突發喘、暈厥與單側腿腫",
+  "chiefComplaint": "「剛剛突然喘不過氣，眼前一黑就倒下去了。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "呼吸困難",
+    "暈厥",
+    "休克",
+    "血栓"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "近期腹部手術後"
+    ],
+    "medications": [
+      "術後止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "術後約一週的病患在家中突發呼吸困難並暈厥，送達急診時血壓偏低、心跳快、血氧低，左小腿明顯腫脹。",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.9
+      ],
+      "hr": [
+        118,
+        138
+      ],
+      "sbp": [
+        76,
+        96
+      ],
+      "dbp": [
+        46,
+        62
+      ],
+      "spo2": [
+        86,
+        92
+      ],
+      "rr": [
+        26,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "約一小時前起身時突發喘與胸悶，隨即暈厥數十秒，清醒後仍喘。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀特徵",
+        "cost": 5,
+        "result": "呼吸困難在休息時也存在，吸氣時胸口刺痛，無明顯咳嗽痰。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "左小腿腫痛已兩天；無發燒、咳血或單側胸痛加劇的外傷史。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "一週前接受腹部手術，術後活動量少；無已知藥物過敏。"
+      },
+      {
+        "id": "history-5",
+        "label": "危險因子與接觸史",
+        "cost": 5,
+        "result": "近期臥床時間長，無長途飛行；家族無明顯血栓病史。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "呼吸與胸部",
+        "cost": 10,
+        "result": "呼吸急促，雙肺呼吸音大致對稱清晰，無喘鳴。"
+      },
+      {
+        "id": "exam-2",
+        "label": "頸部與心臟",
+        "cost": 10,
+        "result": "頸靜脈怒張，心跳快，肺動脈瓣區第二心音增強。"
+      },
+      {
+        "id": "exam-3",
+        "label": "下肢檢查",
+        "cost": 10,
+        "result": "左小腿腫脹、壓痛，圍度大於右側；雙足脈搏可觸及。"
+      },
+      {
+        "id": "exam-4",
+        "label": "皮膚與意識",
+        "cost": 10,
+        "result": "皮膚蒼白濕冷，意識清楚但焦躁，四肢末梢偏涼。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-pe-massive-shock-diff-1",
+      "name": "心肌梗塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-pe-massive-shock-diff-2",
+      "name": "張力性氣胸",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-pe-massive-shock-diff-3",
+      "name": "心包填塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-pe-massive-shock-diff-4",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "pe-massive-shock",
+    "name": "高風險肺栓塞合併休克",
+    "englishName": "High-risk pulmonary embolism",
+    "keyClues": [
+      "低血氧",
+      "心跳快",
+      "右心擴大",
+      "術後突發喘與暈厥",
+      "單側腿腫"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "床邊心臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "右心室明顯擴大、收縮減弱，室間隔受壓偏移；無心包積液。",
+      "interpretation": "右心壓力負荷過重的證據，支持阻塞性休克方向。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "電腦斷層肺血管攝影（穩定後）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "雙側肺動脈主幹可見大範圍充盈缺損。",
+      "interpretation": "證實肺動脈阻塞範圍；不穩定時不應為檢查延誤搶救。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "心肌肌鈣蛋白與 BNP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "兩者皆上升。",
+      "interpretation": "反映右心受損與壓力負荷，屬風險分層指標。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "乳酸與血液氣體",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "乳酸明顯上升，血氧低、二氧化碳偏低。",
+      "interpretation": "組織灌流不足與通氣灌流不匹配。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "12導程心電圖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心搏過速，右心負荷圖形，無 ST 上升。",
+      "interpretation": "不支持典型心肌梗塞圖形，但需持續監測。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "下肢靜脈超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "左側深部靜脈可見血栓、不可壓縮。",
+      "interpretation": "找到血栓來源，支持靜脈血栓栓塞整體判斷。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即給氧、監測並建立靜脈通路，血壓低時依專科指示使用升壓藥維持灌流。",
+      "在無出血禁忌下盡快抗凝，並緊急評估溶栓或導管介入的適應症與風險。",
+      "避免大量輸液加重右心負荷；會診重症與相關專科共同決策。"
+    ],
+    "avoid": [
+      "避免大量快速輸液",
+      "不要在血流動力學不穩定時長時間離開急診只為完成影像"
+    ],
+    "consultation": [
+      "重症醫學科",
+      "心臟內科",
+      "介入放射科"
+    ],
+    "disposition": "加護病房，視需要溶栓或介入治療",
+    "followUp": [
+      "抗凝治療與出血風險監測",
+      "出院後血栓原因評估與抗凝療程規劃"
+    ],
+    "redFlags": [
+      "血壓再下降或再次暈厥",
+      "血氧持續下降、意識改變",
+      "咳血或出血徵象"
+    ]
+  },
+  "explanation": "術後臥床、單側腿腫、突發喘與暈厥合併低血壓，構成高風險靜脈血栓栓塞的典型圖像；超音波右心擴大顯示阻塞性休克。心肌梗塞、張力性氣胸與心包填塞需排除，但肺部清晰、無心包積液與下肢血栓使方向更明確。核心是維持灌流、抗凝並迅速評估再灌流治療。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "超越Heparin：從急重症醫師視角看高風險性急性肺栓塞的治療決策新趨勢",
+      "publisher": "台灣急診醫學會",
+      "url": "https://www.sem.org.tw/EJournal/Detail/618",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

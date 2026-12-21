@@ -1,0 +1,264 @@
+{
+  "id": "inpatient-catalog-clabsi",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "中心導管第六天發燒寒顫",
+  "chiefComplaint": "「每次沖導管就發冷，燒一直退不下來。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "管路/導管",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "中心靜脈導管留置",
+      "術後住院"
+    ],
+    "medications": [
+      "靜脈輸液/藥物經中心導管"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "中心靜脈導管留置第六天的住院病患出現發燒寒顫，尤其導管沖洗或輸注時症狀加重，無明顯咳嗽、排尿疼痛或腹痛。",
+    "vitals": {
+      "temp": [
+        38.6,
+        39.5
+      ],
+      "hr": [
+        108,
+        126
+      ],
+      "sbp": [
+        100,
+        122
+      ],
+      "dbp": [
+        58,
+        74
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發燒時程",
+        "cost": 5,
+        "result": "導管留置數日後開始高燒寒顫。"
+      },
+      {
+        "id": "h2",
+        "label": "導管相關症狀",
+        "cost": 5,
+        "result": "沖洗或輸注時寒顫加重。"
+      },
+      {
+        "id": "h3",
+        "label": "其他感染源",
+        "cost": 5,
+        "result": "無咳嗽膿痰、排尿疼痛或腹痛。"
+      },
+      {
+        "id": "h4",
+        "label": "導管照護",
+        "cost": 5,
+        "result": "敷料曾潮濕，出口略紅。"
+      },
+      {
+        "id": "h5",
+        "label": "免疫與藥物",
+        "cost": 5,
+        "result": "使用廣效抗生素仍發燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "導管出口",
+        "cost": 10,
+        "result": "出口發紅、輕壓痛，無明顯膿。"
+      },
+      {
+        "id": "e2",
+        "label": "肺部檢查",
+        "cost": 10,
+        "result": "肺音清澈。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部與傷口",
+        "cost": 10,
+        "result": "傷口乾淨，腹部柔軟。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚與灌流",
+        "cost": 10,
+        "result": "皮膚溫暖，血壓尚穩定。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-clabsi-diff-1",
+      "name": "肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-clabsi-diff-2",
+      "name": "泌尿感染",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-clabsi-diff-3",
+      "name": "腹腔感染",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-clabsi-diff-4",
+      "name": "藥物熱",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "clabsi",
+    "name": "中心導管相關血流感染",
+    "englishName": "Central line-associated bloodstream infection",
+    "keyClues": [
+      "無其他感染源",
+      "導管與周邊培養時間差",
+      "導管沖洗時寒顫加重",
+      "成對培養時間差"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "成對血培養（導管與周邊）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "兩組同菌，導管組提早兩小時以上陽性。",
+      "interpretation": "培養時間差支持導管來源。"
+    },
+    {
+      "id": "inv-2",
+      "name": "乳酸與器官功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸輕升，腎功能穩定。",
+      "interpretation": "評估敗血症嚴重度。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC、CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "白血球與 CRP 上升。",
+      "interpretation": "發炎程度追蹤。"
+    },
+    {
+      "id": "inv-4",
+      "name": "尿液分析培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無泌尿感染證據。",
+      "interpretation": "排除泌尿來源。"
+    },
+    {
+      "id": "inv-5",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "無新肺浸潤。",
+      "interpretation": "排除肺炎。"
+    },
+    {
+      "id": "inv-6",
+      "name": "導管尖端培養（拔除後）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "尖端培養與血液菌種一致。",
+      "interpretation": "進一步確認來源。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "培養後儘早給經驗性抗生素，依菌種調整",
+      "評估拔除導管（尤其金黃色葡萄球菌、念珠菌或不穩時）",
+      "通知感染科與感控，檢視導管照護流程"
+    ],
+    "disposition": "住院病房監測，不穩則轉加護單位",
+    "avoid": [
+      "勿只換敷料而忽略血流感染評估",
+      "勿在未留培養前先給抗生素（若不延誤治療）"
+    ],
+    "consultation": [
+      "感染科",
+      "感控團隊"
+    ],
+    "followUp": [
+      "重複血培養確認清除",
+      "導管必要性每日評估"
+    ],
+    "redFlags": [
+      "低血壓、意識改變",
+      "持續菌血症或新心雜音"
+    ]
+  },
+  "explanation": "中心導管第六天發燒寒顫、沖洗加重、無他源且成對培養時間差，符合導管相關血流感染。肺炎、泌尿與腹腔感染檢查不支持；藥物熱不會有此培養型態。抗生素、拔管評估與感控通報為重點。",
+  "sources": [
+    {
+      "title": "醫療照護相關感染監測定義",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/cc55716e-e815-4677-8a32-40c902c6d793.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

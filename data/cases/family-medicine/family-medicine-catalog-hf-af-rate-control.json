@@ -1,0 +1,289 @@
+{
+  "id": "family-medicine-catalog-hf-af-rate-control",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "心悸喘脈搏不規則快速",
+  "chiefComplaint": "「我心跳又快又亂，還很喘，腳也腫起來。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心衰",
+    "心房顫動",
+    "心悸"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "心衰",
+      "高血壓"
+    ],
+    "medications": [
+      "心衰藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位年長病患已知心衰，近兩天心悸、喘、水腫加重，脈搏不規則快速。無胸痛發燒。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.4
+      ],
+      "hr": [
+        118,
+        142
+      ],
+      "sbp": [
+        122,
+        142
+      ],
+      "dbp": [
+        70,
+        86
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "心悸時間",
+        "cost": 5,
+        "result": "兩天持續心悸，活動喘加重。"
+      },
+      {
+        "id": "history-2",
+        "label": "誘因",
+        "cost": 5,
+        "result": "近期感冒、睡眠差，咖啡攝取增加。"
+      },
+      {
+        "id": "history-3",
+        "label": "甲亢症狀",
+        "cost": 5,
+        "result": "輕微怕熱手抖，體重略減。"
+      },
+      {
+        "id": "history-4",
+        "label": "出血風險",
+        "cost": 5,
+        "result": "無黑便瘀青，未服抗凝血藥。"
+      },
+      {
+        "id": "history-5",
+        "label": "胸痛暈厥",
+        "cost": 5,
+        "result": "無胸痛暈厥，頭輕微暈。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "脈搏血壓",
+        "cost": 10,
+        "result": "脈搏不規則快速，血壓尚穩定。"
+      },
+      {
+        "id": "exam-2",
+        "label": "頸靜脈水腫",
+        "cost": 10,
+        "result": "頸靜脈怒張，下肢水腫。"
+      },
+      {
+        "id": "exam-3",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "基底囉音。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心臟聽診",
+        "cost": 10,
+        "result": "心律絕對不規則，心率快。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-hf-af-rate-control-diff-1",
+      "name": "甲亢",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「心悸喘、脈搏不規則快速」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-hf-af-rate-control-diff-2",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「心悸喘、脈搏不規則快速」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-hf-af-rate-control-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「心悸喘、脈搏不規則快速」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-hf-af-rate-control-diff-4",
+      "name": "貧血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「心悸喘、脈搏不規則快速」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hf-af-rate-control",
+    "name": "心衰合併心房顫動",
+    "englishName": "HF with atrial fibrillation",
+    "keyClues": [
+      "AF快心室反應",
+      "甲亢或感染誘因",
+      "心悸喘、脈搏不規則快速"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "12 導程心電圖",
+      "category": "cardiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "心房顫動，心室率約135。",
+      "interpretation": "快心室反應加重心衰。"
+    },
+    {
+      "id": "inv-2",
+      "name": "TSH 與 free T4",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "TSH 偏低，free T4 高正常。",
+      "interpretation": "評估甲亢誘因。"
+    },
+    {
+      "id": "inv-3",
+      "name": "BNP 與心臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "BNP 升高，EF 降低、左心房擴大。",
+      "interpretation": "心衰背景與結構。"
+    },
+    {
+      "id": "inv-4",
+      "name": "電解質腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鉀鎂偏低，肌酸酐輕升。",
+      "interpretation": "心律治療前校正。"
+    },
+    {
+      "id": "inv-5",
+      "name": "CBC 與感染指標",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球輕升，CRP 上升。",
+      "interpretation": "感染誘因評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "肺充血，無明顯肺炎浸潤。",
+      "interpretation": "區分肺炎。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "心率控制並評估抗凝血（出血風險與中風風險）。",
+      "尋找誘因：甲亢、感染、電解質、缺血。",
+      "轉心臟科評估節律控制與心衰藥物。"
+    ],
+    "avoid": [
+      "避免自行服抗心律藥",
+      "避免過量咖啡酒精"
+    ],
+    "consultation": [
+      "心臟科",
+      "急診（不穩定時）"
+    ],
+    "disposition": "急診或門診急轉心臟科；血壓不穩住院。",
+    "followUp": [
+      "心率血壓記錄",
+      "抗凝血追蹤"
+    ],
+    "redFlags": [
+      "胸痛暈厥呼吸困難",
+      "單側無力言語不清（中風）",
+      "出血"
+    ]
+  },
+  "explanation": "心衰合併心房顫動快心室反應會縮短舒張充盈、加重充血。甲亢、敗血症、肺栓塞、貧血可誘發或模仿。下一步心率控制、抗凝評估、找誘因並轉心臟科。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "心臟衰竭治療新指引",
+      "publisher": "林口長庚紀念醫院",
+      "url": "https://www.cgmh.org.tw/cgmn/cgmn_file/2307221.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

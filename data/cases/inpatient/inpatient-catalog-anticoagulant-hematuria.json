@@ -1,0 +1,293 @@
+{
+  "id": "inpatient-catalog-anticoagulant-hematuria",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "肉眼血尿血塊阻塞尿不出來",
+  "chiefComplaint": "病人尿出鮮紅血尿還有血塊，膀胱脹痛尿不出來，臉色蒼白。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "血尿",
+    "抗凝藥",
+    "尿滯留",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      70,
+      92
+    ],
+    "sex": "any",
+    "background": [
+      "心房顫動",
+      "前列腺肥大"
+    ],
+    "medications": [
+      "抗凝藥",
+      "前列腺藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "服用抗凝藥的住院長者，肉眼血尿合併血塊，尿滯留、下腹脹痛，血紅素下降，有前列腺肥大病史。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.4
+      ],
+      "hr": [
+        98,
+        116
+      ],
+      "sbp": [
+        104,
+        126
+      ],
+      "dbp": [
+        60,
+        78
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        15,
+        21
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "血尿經過",
+        "cost": 5,
+        "result": "今日尿液鮮紅，含多個血塊，逐漸尿不出來。"
+      },
+      {
+        "id": "h2",
+        "label": "排尿症狀",
+        "cost": 5,
+        "result": "下腹脹痛，頻尿感但尿量少。"
+      },
+      {
+        "id": "h3",
+        "label": "用藥史",
+        "cost": 5,
+        "result": "抗凝藥規律服用，近期無劑量改變。"
+      },
+      {
+        "id": "h4",
+        "label": "感染症狀",
+        "cost": 5,
+        "result": "無發燒，排尿灼熱不明顯。"
+      },
+      {
+        "id": "h5",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "頭暈疲倦，無腰痛或黑便。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "下腹檢查",
+        "cost": 10,
+        "result": "膀胱膨隆壓痛，叩診濁音。"
+      },
+      {
+        "id": "e2",
+        "label": "尿液外觀",
+        "cost": 10,
+        "result": "鮮紅血尿含血塊。"
+      },
+      {
+        "id": "e3",
+        "label": "前列腺評估",
+        "cost": 10,
+        "result": "前列腺肥大，無明顯壓痛。"
+      },
+      {
+        "id": "e4",
+        "label": "灌流評估",
+        "cost": 10,
+        "result": "臉色稍蒼白，脈搏快。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-anticoagulant-hematuria-diff-1",
+      "name": "泌尿道感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-anticoagulant-hematuria-diff-2",
+      "name": "膀胱癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-anticoagulant-hematuria-diff-3",
+      "name": "結石",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-anticoagulant-hematuria-diff-4",
+      "name": "腎絲球腎炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "anticoagulant-hematuria",
+    "name": "抗凝血相關血尿與貧血",
+    "englishName": "Anticoagulant-associated hematuria",
+    "keyClues": [
+      "DOAC使用",
+      "尿滯留",
+      "前列腺肥大"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "尿液分析與培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "大量紅血球，白血球輕升，培養送驗。",
+      "interpretation": "評估感染是否並存。"
+    },
+    {
+      "id": "inv2",
+      "name": "血液常規",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "Hb 下降，血小板正常。",
+      "interpretation": "證實失血程度。"
+    },
+    {
+      "id": "inv3",
+      "name": "腎功能與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐上升，抗凝效應存在。",
+      "interpretation": "尿阻塞與抗凝評估。"
+    },
+    {
+      "id": "inv4",
+      "name": "膀胱超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "膀胱大量血塊與尿滯留，雙腎輕度水腎。",
+      "interpretation": "阻塞需立即解除。"
+    },
+    {
+      "id": "inv5",
+      "name": "泌尿道影像（視需要）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "穩定後安排 CT 評估腫瘤或結石。",
+      "interpretation": "抗凝血尿仍需排除結構病灶。"
+    },
+    {
+      "id": "inv6",
+      "name": "血型交叉配血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "已備血。",
+      "interpretation": "預備輸血。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "放置大口徑導尿管並膀胱沖洗，解除血塊阻塞。",
+      "評估暫停抗凝與輸血需求，監測尿量與血紅素。",
+      "安排泌尿科評估前列腺與膀胱病灶。"
+    ],
+    "avoid": [
+      "把血尿全歸因於抗凝藥而不查病灶",
+      "血塊阻塞時只觀察不沖洗"
+    ],
+    "consultation": [
+      "泌尿科",
+      "心臟科（抗凝評估）"
+    ],
+    "disposition": "住院沖洗監測至尿色轉清，穩定後完成泌尿道病灶評估。",
+    "followUp": [
+      "尿色、尿量與血紅素",
+      "腎功能恢復",
+      "抗凝恢復時機"
+    ],
+    "redFlags": [
+      "尿不出來、下腹劇痛",
+      "血尿加重、頭暈",
+      "發燒寒顫"
+    ]
+  },
+  "explanation": "抗凝藥使用下肉眼血尿、血塊阻塞與 Hb 下降，合併前列腺肥大，符合抗凝相關血尿合併阻塞。感染、結石與膀胱癌仍需排除，不能只歸因藥物。處置為膀胱沖洗、抗凝評估、輸血評估與泌尿科介入。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "服用抗凝血劑之居家照護",
+      "publisher": "臺北榮民總醫院",
+      "url": "https://ihealth.vghtpe.gov.tw/media/766",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

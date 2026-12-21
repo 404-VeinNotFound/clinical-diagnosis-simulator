@@ -1,0 +1,295 @@
+{
+  "id": "inpatient-catalog-pressure-stage4-osteomyelitis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "坐骨深傷口滲液惡臭又發燒",
+  "chiefComplaint": "長期坐輪椅的病人坐骨傷口越來越深，滲液有惡臭，今天開始發燒。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "壓傷",
+    "骨髓炎",
+    "脊髓損傷",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "脊髓損傷",
+      "長期輪椅使用"
+    ],
+    "medications": [
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "脊髓損傷、長期坐輪椅的住院病人，右坐骨傷口深及深層組織，換藥時探針可觸及堅硬組織，滲液惡臭並發燒。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.2
+      ],
+      "hr": [
+        104,
+        124
+      ],
+      "sbp": [
+        100,
+        122
+      ],
+      "dbp": [
+        58,
+        74
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "傷口病程",
+        "cost": 5,
+        "result": "坐骨傷口數月未癒，近兩週滲液與臭味明顯增加。"
+      },
+      {
+        "id": "h2",
+        "label": "坐姿與減壓",
+        "cost": 5,
+        "result": "每日久坐輪椅，減壓抬臀不規律，坐墊老舊。"
+      },
+      {
+        "id": "h3",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "今日發燒、疲倦，食慾下降。"
+      },
+      {
+        "id": "h4",
+        "label": "感覺狀況",
+        "cost": 5,
+        "result": "傷口部位感覺減退，疼痛不明顯。"
+      },
+      {
+        "id": "h5",
+        "label": "營養與共病",
+        "cost": 5,
+        "result": "體重下降，蛋白質攝取不足，無糖尿病。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "傷口檢查",
+        "cost": 10,
+        "result": "右坐骨深傷口，邊緣潛行，滲液混濁惡臭。"
+      },
+      {
+        "id": "e2",
+        "label": "探針檢查",
+        "cost": 10,
+        "result": "無菌探針可觸及堅硬骨面。"
+      },
+      {
+        "id": "e3",
+        "label": "周邊組織",
+        "cost": 10,
+        "result": "周邊紅腫溫熱，無明顯波動感膿包。"
+      },
+      {
+        "id": "e4",
+        "label": "全身評估",
+        "cost": 10,
+        "result": "發燒、心跳快，肺部與泌尿症狀不明顯。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-pressure-stage4-osteomyelitis-diff-1",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-pressure-stage4-osteomyelitis-diff-2",
+      "name": "膿瘍",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-pressure-stage4-osteomyelitis-diff-3",
+      "name": "敗血症其他源",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-pressure-stage4-osteomyelitis-diff-4",
+      "name": "血管潰瘍",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "pressure-stage4-osteomyelitis",
+    "name": "四級壓傷合併骨髓炎疑慮",
+    "englishName": "Stage 4 pressure injury with osteomyelitis concern",
+    "keyClues": [
+      "脊髓損傷",
+      "長期坐輪椅",
+      "白血球高"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "骨盆 MRI",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "坐骨骨髓訊號異常，鄰近軟組織發炎，無大膿瘍。",
+      "interpretation": "支持骨受累，需專科規劃療程。"
+    },
+    {
+      "id": "inv2",
+      "name": "深部組織培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "清創時取得深部檢體送培養。",
+      "interpretation": "比表面拭子更能指導抗生素。"
+    },
+    {
+      "id": "inv3",
+      "name": "血液常規與 CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球與 CRP 明顯上升。",
+      "interpretation": "支持深部感染與全身發炎。"
+    },
+    {
+      "id": "inv4",
+      "name": "血培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "發燒時已抽取，初步未長菌。",
+      "interpretation": "排除菌血症並指導治療。"
+    },
+    {
+      "id": "inv5",
+      "name": "營養評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白蛋白低、體重下降。",
+      "interpretation": "營養不良影響癒合與手術選擇。"
+    },
+    {
+      "id": "inv6",
+      "name": "骨盆 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "坐骨骨皮質不規則。",
+      "interpretation": "與慢性骨受累相符，但敏感度不如 MRI。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即完全減壓、避免久坐壓迫傷口，並評估敗血症嚴重度。",
+      "抽血培養後依感染嚴重度給予經驗性抗生素，安排外科清創評估。",
+      "加強營養支持與傷口滲液管理，規劃復健與坐墊調整。"
+    ],
+    "avoid": [
+      "只做表面拭子培養就決定長期抗生素",
+      "繼續久坐壓迫傷口",
+      "未評估骨受累就只換敷料"
+    ],
+    "consultation": [
+      "整形外科／一般外科",
+      "感染科",
+      "復健科",
+      "營養師"
+    ],
+    "disposition": "住院接受感染治療、清創評估與減壓，穩定後安排長期傷口與坐姿管理。",
+    "followUp": [
+      "發燒與發炎指標",
+      "傷口滲液與培養結果",
+      "坐墊與減壓計畫"
+    ],
+    "redFlags": [
+      "高燒、血壓下降",
+      "滲液暴增或組織壞死擴大",
+      "意識改變"
+    ]
+  },
+  "explanation": "深及骨面的坐骨傷口、探針觸骨、惡臭滲液與發燒，高度懷疑四級壓傷合併骨髓炎。蜂窩性組織炎或膿瘍可並存，但無法解釋探針觸骨與 MRI 骨髓異常。處置需減壓、深部培養、抗生素、外科與營養復健共同介入。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Pressure ulcers: prevention and management",
+      "publisher": "National Institute for Health and Care Excellence",
+      "url": "https://www.nice.org.uk/guidance/cg179/chapter/Recommendations",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "country": "Global",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

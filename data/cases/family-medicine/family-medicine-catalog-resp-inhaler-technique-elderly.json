@@ -1,0 +1,267 @@
+{
+  "id": "family-medicine-catalog-resp-inhaler-technique-elderly",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "吸入器越加越多還是喘",
+  "chiefComplaint": "藥一直加，但我還是喘，手也沒力氣按那個吸入器",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "呼吸道",
+    "高齡照護"
+  ],
+  "patient": {
+    "ageRange": [
+      70,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "慢性呼吸道疾病",
+      "高血壓"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡病患因慢性呼吸道疾病回診，抱怨吸入藥物種類增加仍常喘。他手部握力弱、視力不佳，家人說他常忘記步驟，也懷疑藥根本沒有吸進去。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        76,
+        92
+      ],
+      "sbp": [
+        126,
+        148
+      ],
+      "dbp": [
+        72,
+        88
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        18,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "症狀與用藥遵從",
+        "cost": 5,
+        "result": "自述每天都有用藥，但喘與夜間醒來仍頻繁，短效吸入劑使用次數增加。"
+      },
+      {
+        "id": "history-2",
+        "label": "實際操作困難",
+        "cost": 5,
+        "result": "手部關節僵硬、按壓力量不足，常在吸氣前就按下或吸得太快，協調困難。"
+      },
+      {
+        "id": "history-3",
+        "label": "認知與視力",
+        "cost": 5,
+        "result": "閱讀藥品標籤困難，偶忘記是否已用藥，家人需提醒。"
+      },
+      {
+        "id": "history-4",
+        "label": "惡化與紅旗",
+        "cost": 5,
+        "result": "無發燒、咳血或胸痛；痰量未明顯增加，無端坐呼吸。"
+      },
+      {
+        "id": "history-5",
+        "label": "其他共病",
+        "cost": 5,
+        "result": "有高血壓與膝關節退化，活動量低，體重逐漸下降。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "實際操作觀察",
+        "cost": 10,
+        "result": "使用安慰劑裝置示範時步驟順序錯誤，吸氣與按壓不同步，吸氣流速不足以啟動乾粉裝置。"
+      },
+      {
+        "id": "exam-2",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "呼氣期延長，散在哮鳴，無局部囉音。"
+      },
+      {
+        "id": "exam-3",
+        "label": "手部與肌力",
+        "cost": 10,
+        "result": "握力減弱，手指關節變形，精細動作緩慢。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心臟與下肢",
+        "cost": 10,
+        "result": "無明顯水腫，頸靜脈未怒張。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-resp-inhaler-technique-elderly-diff-1",
+      "name": "疾病進展",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-resp-inhaler-technique-elderly-diff-2",
+      "name": "心衰",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-resp-inhaler-technique-elderly-diff-3",
+      "name": "貧血",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-resp-inhaler-technique-elderly-diff-4",
+      "name": "焦慮",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "resp-inhaler-technique-elderly",
+    "name": "高齡吸入器技巧不佳",
+    "englishName": "Poor inhaler technique in older adult",
+    "keyClues": [
+      "操作步驟錯誤",
+      "認知視力問題",
+      "病程與檢查結果互相支持"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-resp-inhaler-technique-elderly-inv-1",
+      "name": "吸入器實際操作評估",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 15,
+      "result": "關鍵步驟多處錯誤，藥物沉積量預期不足。",
+      "interpretation": "症狀控制差可能源於給藥失敗，而非藥物本身無效。"
+    },
+    {
+      "id": "family-medicine-catalog-resp-inhaler-technique-elderly-inv-2",
+      "name": "肺功能檢查",
+      "category": "pulmonary-function",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 45,
+      "result": "阻塞性通氣障礙與既往相近，無大幅惡化。",
+      "interpretation": "疾病本身未明顯進展，支持先修正技巧與裝置。"
+    },
+    {
+      "id": "family-medicine-catalog-resp-inhaler-technique-elderly-inv-3",
+      "name": "認知與視力篩檢",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "輕度認知與視力困難影響標籤閱讀與步驟記憶。",
+      "interpretation": "裝置選擇需配合能力並納入照顧者。"
+    },
+    {
+      "id": "family-medicine-catalog-resp-inhaler-technique-elderly-inv-4",
+      "name": "血氧與步行評估",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "休息血氧略低，步行後下降有限。",
+      "interpretation": "評估功能狀態與復健需求。"
+    },
+    {
+      "id": "family-medicine-catalog-resp-inhaler-technique-elderly-inv-5",
+      "name": "CBC 與鐵蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 120,
+      "result": "血紅素大致正常。",
+      "interpretation": "較不支持貧血造成喘。"
+    },
+    {
+      "id": "family-medicine-catalog-resp-inhaler-technique-elderly-inv-6",
+      "name": "胸部 X 光與 BNP",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 35,
+      "timeMinutes": 60,
+      "result": "無肺水腫或浸潤，BNP 未明顯升高。",
+      "interpretation": "降低心衰竭或肺炎為主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "現場重新教導並回示範，考慮更換為較易操作的裝置或加用吸藥輔助器（spacer）",
+      "簡化療程、標示清楚並邀照顧者共同學習",
+      "在確認技巧前避免盲目升級藥物劑量"
+    ],
+    "disposition": "門診追蹤，短期回診再次觀察操作",
+    "avoid": [
+      "避免只加藥不看操作技巧",
+      "避免給予需高吸氣流速或複雜步驟的裝置"
+    ],
+    "consultation": [
+      "藥師衛教",
+      "必要時胸腔科與職能治療"
+    ],
+    "followUp": [
+      "1–2 週回診回示範吸入技巧",
+      "追蹤短效藥使用次數與夜間症狀"
+    ],
+    "redFlags": [
+      "休息喘、血氧下降或意識改變",
+      "發燒、痰變膿或胸痛"
+    ]
+  },
+  "explanation": "藥物升級仍控制差時，必須實際觀察吸入技巧。高齡、手部力量與認知視力限制造成步驟錯誤，肺功能未大幅惡化且無心衰/貧血證據，指向給藥失敗。換裝置、輔助器與照顧者衛教常比加藥更有效。",
+  "sources": [
+    {
+      "title": "Hypertension, Cardiovascular, Diabetes and Obesity Prevention and Management Guidelines",
+      "publisher": "World Health Organization",
+      "url": "https://extranet.who.int/ncdccs/Data/COK_D1_NCD%20guidelines%20Green%20book%202013%20final%20no%20cover.pdf",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為虛構合成，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

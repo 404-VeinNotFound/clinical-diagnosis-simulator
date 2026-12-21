@@ -1,0 +1,264 @@
+{
+  "id": "inpatient-catalog-complete-heart-block-postop",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "心臟手術後暈厥與心跳極慢",
+  "chiefComplaint": "「剛才頭暈差點昏倒，心跳變得很慢。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心臟",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "心臟手術後",
+      "傳導系統疾病風險"
+    ],
+    "medications": [
+      "β阻斷劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "心臟手術後第2天，病患暈厥前兆、血壓低，監測心跳約35且節律異常。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.4
+      ],
+      "hr": [
+        32,
+        42
+      ],
+      "sbp": [
+        82,
+        102
+      ],
+      "dbp": [
+        48,
+        64
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        16,
+        21
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發作經過",
+        "cost": 5,
+        "result": "起身時頭暈、眼前發黑。"
+      },
+      {
+        "id": "h2",
+        "label": "心跳感受",
+        "cost": 5,
+        "result": "心跳慢而有力，偶有漏跳感。"
+      },
+      {
+        "id": "h3",
+        "label": "胸痛與喘",
+        "cost": 5,
+        "result": "無胸痛，輕喘。"
+      },
+      {
+        "id": "h4",
+        "label": "用藥",
+        "cost": 5,
+        "result": "使用β阻斷劑與其他減慢心跳藥物。"
+      },
+      {
+        "id": "h5",
+        "label": "手術部位",
+        "cost": 5,
+        "result": "心臟手術接近傳導系統區域。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "脈搏檢查",
+        "cost": 10,
+        "result": "脈搏極慢，頸靜脈可見炮彈波。"
+      },
+      {
+        "id": "e2",
+        "label": "心臟聽診",
+        "cost": 10,
+        "result": "心音強度變化，節律慢。"
+      },
+      {
+        "id": "e3",
+        "label": "灌流狀態",
+        "cost": 10,
+        "result": "蒼白、末梢偏冷，尿量減少。"
+      },
+      {
+        "id": "e4",
+        "label": "肺部檢查",
+        "cost": 10,
+        "result": "肺部大致清澈。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-complete-heart-block-postop-diff-1",
+      "name": "竇性心搏過緩",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-complete-heart-block-postop-diff-2",
+      "name": "藥物作用",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-complete-heart-block-postop-diff-3",
+      "name": "高血鉀",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-complete-heart-block-postop-diff-4",
+      "name": "迷走反應",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "complete-heart-block-postop",
+    "name": "術後完全房室傳導阻滯",
+    "englishName": "Complete heart block",
+    "keyClues": [
+      "心臟手術後心跳約35暈厥",
+      "ECG房室分離",
+      "低血壓",
+      "傳導系統附近手術"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "12導程ECG",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 5,
+      "result": "P波與QRS無關聯，心室率約35。",
+      "interpretation": "符合完全房室傳導阻滯。"
+    },
+    {
+      "id": "inv-2",
+      "name": "電解質（鉀、鎂、鈣）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "鉀離子正常至輕升，鎂偏低。",
+      "interpretation": "高血鉀需排除並校正電解質。"
+    },
+    {
+      "id": "inv-3",
+      "name": "用藥檢視",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "使用β阻斷劑與地高辛類藥物待確認。",
+      "interpretation": "藥物可加重傳導阻滯，需停用評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "Troponin與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 18,
+      "timeMinutes": 45,
+      "result": "troponin輕升，肌酸酐輕升。",
+      "interpretation": "缺血與灌流不足評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "床邊心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 35,
+      "timeMinutes": 30,
+      "result": "心功能尚可，無心包填塞。",
+      "interpretation": "排除填塞與嚴重心衰竭。"
+    },
+    {
+      "id": "inv-6",
+      "name": "甲狀腺功能",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 18,
+      "timeMinutes": 90,
+      "result": "甲狀腺功能正常。",
+      "interpretation": "甲狀腺低下較不像主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即監測、停用加重傳導阻滯藥物，通知心臟科",
+      "準備經皮/經靜脈起搏評估，atropine反應有限時勿延誤起搏",
+      "校正電解質與缺血，評估暫時或永久起搏需求"
+    ],
+    "disposition": "加護或心律監測單位",
+    "avoid": [
+      "勿僅觀察暈厥與低血壓",
+      "勿繼續給予減慢房室傳導藥物"
+    ],
+    "consultation": [
+      "心臟科（電生理）",
+      "心臟外科"
+    ],
+    "followUp": [
+      "心律、血壓與起搏需求",
+      "藥物與電解質追蹤"
+    ],
+    "redFlags": [
+      "再次暈厥、血壓驟降",
+      "胸痛、喘或意識改變"
+    ]
+  },
+  "explanation": "心臟手術後心跳35、暈厥低血壓與ECG房室分離，符合完全房室傳導阻滯。竇性心搏過緩P波與QRS仍關聯；藥物作用需檢視但ECG型態更嚴重；高血鉀有典型ECG與鉀值；迷走反應多短暫。停阻滯藥、起搏評估與心臟科介入不可延誤。",
+  "sources": [
+    {
+      "title": "Taiwan Society of Cardiology Clinical Guidelines",
+      "publisher": "中華民國心臟學會",
+      "url": "https://www.tsoc.org.tw/index_en.php?action=guideline",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

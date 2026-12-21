@@ -1,0 +1,289 @@
+{
+  "id": "inpatient-catalog-insulin-hypoglycemia-npo",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "禁食檢查日冒汗意識混亂",
+  "chiefComplaint": "他突然冒冷汗、講話混亂，今天為了檢查沒吃東西。",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "藥物不良反應",
+    "低血糖",
+    "糖尿病",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "糖尿病",
+      "慢性腎臟病"
+    ],
+    "medications": [
+      "長效胰島素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "糖尿病住院患者今日禁食安排檢查，長效胰島素未調整，清晨冒汗、心悸、意識混亂，腎功能不佳。",
+    "vitals": {
+      "temp": [
+        36.3,
+        37.0
+      ],
+      "hr": [
+        104,
+        124
+      ],
+      "sbp": [
+        118,
+        142
+      ],
+      "dbp": [
+        68,
+        86
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "禁食經過",
+        "cost": 5,
+        "result": "午夜起禁食，檢查延後，至今未進食。"
+      },
+      {
+        "id": "h2",
+        "label": "胰島素醫囑",
+        "cost": 5,
+        "result": "長效胰島素照常施打，短效已停，劑量未減。"
+      },
+      {
+        "id": "h3",
+        "label": "症狀",
+        "cost": 5,
+        "result": "冒汗、心悸、手抖，隨後意識混亂答非所問。"
+      },
+      {
+        "id": "h4",
+        "label": "腎功能",
+        "cost": 5,
+        "result": "腎功能差，食慾本就不好。"
+      },
+      {
+        "id": "h5",
+        "label": "其他",
+        "cost": 5,
+        "result": "無飲酒、無發燒，昨晚血糖已偏低。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識",
+        "cost": 10,
+        "result": "混亂不安，對答不切題，無局部缺損。"
+      },
+      {
+        "id": "e2",
+        "label": "自主神經",
+        "cost": 10,
+        "result": "冒冷汗、皮膚濕冷、心跳快。"
+      },
+      {
+        "id": "e3",
+        "label": "神經",
+        "cost": 10,
+        "result": "肌力對稱，瞳孔正常，無抽搐。"
+      },
+      {
+        "id": "e4",
+        "label": "腹部",
+        "cost": 10,
+        "result": "柔軟，注射部位無脂肪增生明顯。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-insulin-hypoglycemia-npo-diff-1",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-insulin-hypoglycemia-npo-diff-2",
+      "name": "腎上腺不足",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-insulin-hypoglycemia-npo-diff-3",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-insulin-hypoglycemia-npo-diff-4",
+      "name": "酒精低血糖",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "insulin-hypoglycemia-npo",
+    "name": "禁食下胰島素低血糖",
+    "englishName": "Insulin-induced hypoglycemia during NPO",
+    "keyClues": [
+      "血糖低",
+      "腎功能差",
+      "進食中斷"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "即時血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血糖38 mg/dL。",
+      "interpretation": "低血糖可解釋自主神經與意識症狀。"
+    },
+    {
+      "id": "inv2",
+      "name": "胰島素種類與時間核對",
+      "category": "history",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "長效胰島素於禁食期間照常施打，作用持續中。",
+      "interpretation": "進食中斷與藥效持續不匹配。"
+    },
+    {
+      "id": "inv3",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐上升，鉀正常。",
+      "interpretation": "腎功能差延長胰島素作用。"
+    },
+    {
+      "id": "inv4",
+      "name": "重測血糖趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "治療後血糖回升，意識逐漸清楚。",
+      "interpretation": "症狀隨血糖矯正改善，支持因果。"
+    },
+    {
+      "id": "inv5",
+      "name": "感染與敗血症篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "體溫正常，白血球與乳酸正常。",
+      "interpretation": "較不支持敗血症主因。"
+    },
+    {
+      "id": "inv6",
+      "name": "皮質醇評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "晨間皮質醇正常，血壓不低。",
+      "interpretation": "較不支持腎上腺不足。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即依原則給予葡萄糖（意識不清以靜脈為主），重測血糖",
+      "長效胰島素作用期間持續監測，評估葡萄糖輸注防復發",
+      "調整禁食期間胰島素醫囑與檢查排程，檢討交班流程"
+    ],
+    "disposition": "病房密切監測血糖至長效胰島素作用消退，穩定後續住院",
+    "avoid": [
+      "避免意識不清時口服進食造成嗆咳",
+      "避免血糖回升一次即停止監測"
+    ],
+    "consultation": [
+      "內分泌科",
+      "藥師",
+      "護理團隊"
+    ],
+    "followUp": [
+      "禁食日血糖監測計畫",
+      "胰島素劑量依腎功能與進食調整"
+    ],
+    "redFlags": [
+      "血糖再次下降",
+      "意識未恢復",
+      "抽搐"
+    ]
+  },
+  "explanation": "禁食中斷碳水化合物攝取但長效胰島素持續作用，腎功能差又延長藥效，造成低血糖的自主神經與神經低糖症狀；血糖矯正後意識改善支持診斷。需防長效藥物造成的復發，並修正禁食醫囑流程。",
+  "sources": [
+    {
+      "title": "藥品嚴重不良反應通報辦法",
+      "publisher": "衛生福利部食品藥物管理署",
+      "url": "https://www.fda.gov.tw:443/TC/lawContent.aspx?cid=55&id=3568",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

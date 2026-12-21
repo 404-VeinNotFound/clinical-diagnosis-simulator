@@ -1,0 +1,290 @@
+{
+  "id": "inpatient-catalog-carbamazepine-sjs",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "新藥兩週後口腔潰瘍與疼痛水泡疹",
+  "chiefComplaint": "嘴巴破得很痛，眼睛紅，皮膚一碰就痛。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "藥物不良反應",
+    "皮膚",
+    "黏膜",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      70
+    ],
+    "sex": "any",
+    "background": [
+      "神經痛住院"
+    ],
+    "medications": [
+      "新用抗癲癇藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院第12天，因神經痛新用一種抗癲癇藥，今晨發燒、口腔潰瘍、結膜充血，軀幹出現疼痛性紅斑與水泡。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.2
+      ],
+      "hr": [
+        104,
+        124
+      ],
+      "sbp": [
+        108,
+        132
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "新藥時序",
+        "cost": 5,
+        "result": "12天前開始新藥，劑量逐步增加，過去未曾使用。"
+      },
+      {
+        "id": "h2",
+        "label": "黏膜症狀",
+        "cost": 5,
+        "result": "口腔與嘴唇潰瘍、吞嚥痛，眼睛紅痛畏光。"
+      },
+      {
+        "id": "h3",
+        "label": "皮膚症狀",
+        "cost": 5,
+        "result": "紅斑迅速擴大並起水泡，疼痛明顯大於搔癢。"
+      },
+      {
+        "id": "h4",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "發燒、倦怠，尿量略減。"
+      },
+      {
+        "id": "h5",
+        "label": "其他暴露",
+        "cost": 5,
+        "result": "無新食物或保健品，近期無明顯病毒感染症狀。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "軀幹與四肢靶樣紅斑、水泡，輕推表皮可剝離，剝落面積小於10%。"
+      },
+      {
+        "id": "e2",
+        "label": "黏膜",
+        "cost": 10,
+        "result": "口腔糜爛、嘴唇結痂，生殖器黏膜紅腫。"
+      },
+      {
+        "id": "e3",
+        "label": "眼睛",
+        "cost": 10,
+        "result": "雙眼結膜充血、分泌物，視力暫無明顯下降。"
+      },
+      {
+        "id": "e4",
+        "label": "全身",
+        "cost": 10,
+        "result": "淋巴結輕腫，肺部清澈。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-carbamazepine-sjs-diff-1",
+      "name": "毒性表皮溶解症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-carbamazepine-sjs-diff-2",
+      "name": "天疱瘡",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-carbamazepine-sjs-diff-3",
+      "name": "多形性紅斑",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-carbamazepine-sjs-diff-4",
+      "name": "病毒疹",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "carbamazepine-sjs",
+    "name": "Carbamazepine 引發史蒂文生-強生症候群",
+    "englishName": "Carbamazepine-induced Stevens-Johnson syndrome",
+    "keyClues": [
+      "黏膜侵犯",
+      "Nikolsky 徵象",
+      "新藥2週內",
+      "皮膚疼痛大於癢"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "皮膚科專科評估",
+      "category": "consultation",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "疼痛性水泡疹合併多處黏膜侵犯，表皮剝落小於10%。",
+      "interpretation": "面積與黏膜表現協助區分嚴重皮膚反應光譜。"
+    },
+    {
+      "id": "inv2",
+      "name": "完整藥物時序回顧",
+      "category": "history",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "新藥於症狀前12天開始，其他藥物長期未變。",
+      "interpretation": "潛伏期吻合藥物誘發反應。"
+    },
+    {
+      "id": "inv3",
+      "name": "全血球計數",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球上升，嗜伊紅球未明顯增加。",
+      "interpretation": "較不支持以嗜伊紅球為主的反應。"
+    },
+    {
+      "id": "inv4",
+      "name": "肝腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐略升，肝酵素輕升。",
+      "interpretation": "評估器官侵犯與液體流失。"
+    },
+    {
+      "id": "inv5",
+      "name": "皮膚切片",
+      "category": "pathology",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "表皮壞死與表皮下分離，發炎細胞相對少。",
+      "interpretation": "支持嚴重表皮壞死型反應。"
+    },
+    {
+      "id": "inv6",
+      "name": "眼科檢查",
+      "category": "consultation",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "結膜發炎與假膜形成，無角膜潰瘍。",
+      "interpretation": "需積極眼部照護以防後遺症。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用可疑新藥並記錄過敏警示，避免再暴露",
+      "傷口、黏膜與眼科照護，補液與疼痛控制，感染監測",
+      "儘速轉皮膚科與燒燙傷或加護團隊評估，通報藥物不良反應"
+    ],
+    "disposition": "轉加護或燒燙傷中心／皮膚科專科病房",
+    "avoid": [
+      "避免繼續可疑藥或換用結構相近藥物",
+      "避免自行撕除水泡表皮"
+    ],
+    "consultation": [
+      "皮膚科",
+      "眼科",
+      "燒燙傷團隊",
+      "藥師"
+    ],
+    "followUp": [
+      "皮膚剝落面積與感染徵象每日評估",
+      "出院後藥物過敏衛教與眼部追蹤"
+    ],
+    "redFlags": [
+      "剝落面積擴大",
+      "視力改變",
+      "敗血症徵象"
+    ]
+  },
+  "explanation": "新藥2週內出現發燒、疼痛性水泡疹、多處黏膜侵犯與表皮可剝離，是嚴重皮膚不良反應的警訊；剝落面積小於10%與更廣泛型態區分。病毒疹與多形性紅斑通常黏膜與表皮壞死較輕。首要是停藥、專科與眼部照護及支持治療。",
+  "sources": [
+    {
+      "title": "癲通長效膜衣錠藥品仿單",
+      "publisher": "衛生福利部食品藥物管理署藥品仿單查詢",
+      "url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_b3a54d7b-fd70-43b2-88d6-82c9e889e5a0?c=2",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

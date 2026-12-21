@@ -1,0 +1,286 @@
+{
+  "id": "emergency-catalog-em-gu-endo-022",
+  "version": 1,
+  "setting": "emergency",
+  "title": "單側骨盆劇痛到嘔吐",
+  "chiefComplaint": "「右下腹突然痛到吐，我知道我有卵巢囊腫。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "卵巢扭轉",
+    "婦產科",
+    "手術急症",
+    "腹痛"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      45
+    ],
+    "sex": "female",
+    "background": [
+      "卵巢囊腫"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "生育年齡女性已知卵巢囊腫，今早突發單側骨盆劇痛合併嘔吐，疼痛一陣陣加劇。她臉色蒼白，右下腹壓痛明顯。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        92,
+        112
+      ],
+      "sbp": [
+        110,
+        132
+      ],
+      "dbp": [
+        64,
+        82
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "疼痛發作",
+        "cost": 5,
+        "result": "突發右側骨盆劇痛，陣發加劇。"
+      },
+      {
+        "id": "h2",
+        "label": "嘔吐情形",
+        "cost": 5,
+        "result": "疼痛後嘔吐兩次。"
+      },
+      {
+        "id": "h3",
+        "label": "囊腫病史",
+        "cost": 5,
+        "result": "已知右卵巢囊腫，未手術。"
+      },
+      {
+        "id": "h4",
+        "label": "月經與驗孕",
+        "cost": 5,
+        "result": "月經規律，家中驗孕陰性。"
+      },
+      {
+        "id": "h5",
+        "label": "發燒分泌物",
+        "cost": 5,
+        "result": "無發燒，無異常分泌物。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "右下腹壓痛，無明顯反彈痛。"
+      },
+      {
+        "id": "e2",
+        "label": "骨盆檢查",
+        "cost": 10,
+        "result": "右附件壓痛，可觸及腫塊。"
+      },
+      {
+        "id": "e3",
+        "label": "全身狀態",
+        "cost": 10,
+        "result": "疼痛不安，血壓穩定。"
+      },
+      {
+        "id": "e4",
+        "label": "腸胃檢查",
+        "cost": 10,
+        "result": "腸音正常，無腹脹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-gu-endo-022-diff-1",
+      "name": "子宮外孕",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與子宮外孕重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-022-diff-2",
+      "name": "囊腫破裂",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與囊腫破裂重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-022-diff-3",
+      "name": "闌尾炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與闌尾炎重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-022-diff-4",
+      "name": "腎絞痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與腎絞痛重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-gu-endo-022",
+    "name": "卵巢扭轉",
+    "englishName": "Ovarian torsion",
+    "keyClues": [
+      "突發單側痛與嘔吐",
+      "附件腫塊/卵巢腫大",
+      "都卜勒有流不能排除"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "驗孕 β-hCG",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "陰性。",
+      "interpretation": "排除子宮外孕。"
+    },
+    {
+      "id": "inv-2",
+      "name": "骨盆超音波都卜勒",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "右卵巢腫大、位於中線附近，都卜勒仍有血流。",
+      "interpretation": "有血流不能排除扭轉，卵巢腫大是重要線索。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC 與 CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球輕度上升。",
+      "interpretation": "非特異性發炎反應。"
+    },
+    {
+      "id": "inv-4",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無血尿膿尿。",
+      "interpretation": "較不支持腎絞痛或感染。"
+    },
+    {
+      "id": "inv-5",
+      "name": "凝血與血型",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "大致正常，已備血型。",
+      "interpretation": "手術前準備。"
+    },
+    {
+      "id": "inv-6",
+      "name": "電腦斷層（選擇性）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "若診斷不明且不延誤手術才考慮。",
+      "interpretation": "影像不可取代手術評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "止痛止吐、禁食，緊急婦產科會診。",
+      "儘速腹腔鏡手術探查，扭轉復位並保留卵巢。",
+      "依術中發現處理囊腫，評估卵巢存活。"
+    ],
+    "avoid": [
+      "不要因都卜勒有血流就排除扭轉",
+      "不要長時間觀察等待疼痛自行緩解"
+    ],
+    "consultation": [
+      "婦產科（緊急）"
+    ],
+    "disposition": "急診直接安排手術，術後住院觀察",
+    "followUp": [
+      "病理報告與卵巢功能追蹤",
+      "復發預防衛教"
+    ],
+    "redFlags": [
+      "疼痛持續加劇",
+      "發燒或腹膜徵象",
+      "血壓下降"
+    ]
+  },
+  "explanation": "生育年齡女性已知卵巢囊腫，突發單側骨盆劇痛嘔吐，超音波卵巢腫大但都卜勒仍有血流，仍符合卵巢扭轉，因為血流存在不能排除。驗孕陰性排除子宮外孕，囊腫破裂與闌尾炎需鑑別。處置是緊急腹腔鏡復位保留卵巢。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Adnexal torsion: a review of diagnosis and management strategies",
+      "publisher": "PubMed / Current Opinion in Obstetrics and Gynecology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35895961/",
+      "sourceRegion": "global",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

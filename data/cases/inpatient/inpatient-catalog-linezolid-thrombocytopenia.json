@@ -1,0 +1,290 @@
+{
+  "id": "inpatient-catalog-linezolid-thrombocytopenia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "抗生素兩週後瘀青血小板漸降",
+  "chiefComplaint": "身上瘀青變多，牙齦容易流血。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "抗生素相關",
+    "血小板低下",
+    "骨髓抑制",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "抗藥性感染",
+      "憂鬱症"
+    ],
+    "medications": [
+      "抗生素",
+      "抗憂鬱藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院抗生素使用2週後血小板逐漸下降、貧血、乳酸上升，合併抗憂鬱藥使用。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.4
+      ],
+      "hr": [
+        92,
+        112
+      ],
+      "sbp": [
+        112,
+        136
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "治療經過",
+        "cost": 5,
+        "result": "抗生素使用14天，感染逐漸改善。"
+      },
+      {
+        "id": "h2",
+        "label": "出血症狀",
+        "cost": 5,
+        "result": "瘀青增加、牙齦滲血，無血尿黑便。"
+      },
+      {
+        "id": "h3",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "疲倦、食慾差，輕微噁心。"
+      },
+      {
+        "id": "h4",
+        "label": "合併藥物",
+        "cost": 5,
+        "result": "抗憂鬱藥持續使用，無化療藥。"
+      },
+      {
+        "id": "h5",
+        "label": "血栓徵象",
+        "cost": 5,
+        "result": "無新肢體腫痛或胸痛，肝素暴露少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "皮膚口腔",
+        "cost": 10,
+        "result": "多處瘀青，牙齦輕滲血，無紫斑壞死。"
+      },
+      {
+        "id": "e2",
+        "label": "腹部",
+        "cost": 10,
+        "result": "柔軟，脾臟不腫大。"
+      },
+      {
+        "id": "e3",
+        "label": "循環",
+        "cost": 10,
+        "result": "血壓穩定，心跳稍快。"
+      },
+      {
+        "id": "e4",
+        "label": "神經",
+        "cost": 10,
+        "result": "意識清楚，無陣攣躁動。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-linezolid-thrombocytopenia-diff-1",
+      "name": "HIT",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-linezolid-thrombocytopenia-diff-2",
+      "name": "DIC",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-linezolid-thrombocytopenia-diff-3",
+      "name": "敗血症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-linezolid-thrombocytopenia-diff-4",
+      "name": "化療抑制",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "linezolid-thrombocytopenia",
+    "name": "Linezolid 血小板低下與乳酸中毒",
+    "englishName": "Linezolid-induced thrombocytopenia",
+    "keyClues": [
+      "療程長",
+      "骨髓抑制",
+      "血清素藥併用風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "全血球趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血小板由正常漸降至低值，血紅素下降，白血球略低。",
+      "interpretation": "多系骨髓抑制型態。"
+    },
+    {
+      "id": "inv2",
+      "name": "乳酸與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "乳酸中度上升，輕度酸血症。",
+      "interpretation": "粒線體毒性相關線索。"
+    },
+    {
+      "id": "inv3",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "PT/aPTT與纖維蛋白原大致正常。",
+      "interpretation": "較不支持消耗性凝血病變。"
+    },
+    {
+      "id": "inv4",
+      "name": "藥物清單核對",
+      "category": "history",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "療程長，合併血清素藥物需警戒交互作用。",
+      "interpretation": "時序與交互作用風險並存。"
+    },
+    {
+      "id": "inv5",
+      "name": "周邊血抹片",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血小板減少，無明顯裂紅血球。",
+      "interpretation": "較不支持微血管病變。"
+    },
+    {
+      "id": "inv6",
+      "name": "感染評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "發炎指標下降，培養轉陰。",
+      "interpretation": "較不支持敗血症惡化主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "停用或更換可疑抗生素，感染科評估替代方案",
+      "出血監測與血球趨勢，評估輸血需求",
+      "藥師檢討血清素藥物交互作用，監測乳酸"
+    ],
+    "disposition": "病房密切監測血球與出血，穩定後續感染治療",
+    "avoid": [
+      "避免繼續長療程未監測血球",
+      "避免侵入處置未評估血小板"
+    ],
+    "consultation": [
+      "感染科",
+      "血液科",
+      "藥師"
+    ],
+    "followUp": [
+      "血小板血紅素與乳酸追蹤",
+      "替代抗生素療效"
+    ],
+    "redFlags": [
+      "活動性出血",
+      "血小板持續下降",
+      "躁動陣攣等交互作用徵象"
+    ]
+  },
+  "explanation": "抗生素療程2週後血小板漸降合併貧血與乳酸上升，凝血功能正常、感染改善，指向骨髓抑制與粒線體毒性；肝素相關血小板低下多伴血栓，消耗性凝血病變凝血異常明顯。停換藥與監測是核心。",
+  "sources": [
+    {
+      "title": "采福適注射劑 ZYVOX Injection 藥品仿單",
+      "publisher": "國軍高雄總醫院左營分院",
+      "url": "https://802.mnd.gov.tw/02/Resource1_1685350621812.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

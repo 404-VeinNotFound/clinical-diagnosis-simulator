@@ -1,0 +1,265 @@
+{
+  "id": "emergency-catalog-sepsis-elderly-afebrile",
+  "version": 1,
+  "setting": "emergency",
+  "title": "高齡譫妄跌倒尿少",
+  "chiefComplaint": "家屬：「她今天整個人糊塗了，還跌倒，尿也很少，可是沒有發燒。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "譫妄",
+    "感染",
+    "高齡",
+    "cardio-neuro"
+  ],
+  "patient": {
+    "ageRange": [
+      80,
+      98
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "輕度失智"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "八十多歲長者自昨日起嗜睡譫妄、食慾差並跌倒一次，尿量明顯減少；體溫不高但心跳呼吸偏快，家屬擔心是否中風。",
+    "vitals": {
+      "temp": [
+        36.0,
+        37.2
+      ],
+      "hr": [
+        98,
+        122
+      ],
+      "sbp": [
+        92,
+        115
+      ],
+      "dbp": [
+        52,
+        68
+      ],
+      "spo2": [
+        92,
+        96
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "意識與跌倒經過",
+        "cost": 5,
+        "result": "昨晚開始答非所問、夜間躁動，今晨起床跌倒，無頭部撞擊或抽搐。"
+      },
+      {
+        "id": "h2",
+        "label": "感染相關症狀",
+        "cost": 5,
+        "result": "無明顯咳嗽或排尿疼痛，但尿味變重、尿量減少，食慾差。"
+      },
+      {
+        "id": "h3",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、輕度失智，平時可自理；近期未新增鎮靜藥物。"
+      },
+      {
+        "id": "h4",
+        "label": "攝取與排出",
+        "cost": 5,
+        "result": "兩天喝水很少，昨日起幾乎未排尿，無腹瀉嘔吐。"
+      },
+      {
+        "id": "h5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無單側無力或臉歪，無胸痛；皮膚感覺偏乾。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識與神經學檢查",
+        "cost": 10,
+        "result": "譫妄、注意力不集中，四肢肌力對稱，無局灶神經缺損。"
+      },
+      {
+        "id": "e2",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心跳快、呼吸快，右下肺呼吸音稍減弱，未聞明顯囉音。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部與泌尿檢查",
+        "cost": 10,
+        "result": "下腹輕壓不適，恥骨上無明顯脹滿，腎區輕敲痛不明顯。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚與灌流",
+        "cost": 10,
+        "result": "皮膚乾燥、黏膜乾，毛細血管回充延長，四肢偏涼。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-sepsis-elderly-afebrile-diff-1",
+      "name": "中風",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-sepsis-elderly-afebrile-diff-2",
+      "name": "低血糖",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-sepsis-elderly-afebrile-diff-3",
+      "name": "脫水",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-sepsis-elderly-afebrile-diff-4",
+      "name": "藥物副作用",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "sepsis-elderly-afebrile",
+    "name": "高齡敗血症無發燒譫妄型",
+    "englishName": "Afebrile sepsis elderly",
+    "keyClues": [
+      "乳酸高",
+      "感染源不明",
+      "低血壓邊緣"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "乳酸與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "乳酸升高，輕度代謝性酸中毒。",
+      "interpretation": "高齡感染可無發燒，乳酸升高提示組織灌流不足與嚴重度。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血液培養與CBC、CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 45,
+      "result": "白血球偏高伴左移，CRP明顯上升；培養已抽取待結果。",
+      "interpretation": "支持細菌感染，培養須在抗生素前抽取但不得延誤給藥。"
+    },
+    {
+      "id": "inv-3",
+      "name": "尿液分析與尿培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "膿尿、亞硝酸鹽陽性，細菌量多。",
+      "interpretation": "指向泌尿道為可能感染源，仍需排除其他來源。"
+    },
+    {
+      "id": "inv-4",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 25,
+      "result": "右下肺輕度浸潤，無大量積液。",
+      "interpretation": "肺部也可能是感染源，影響抗生素覆蓋與呼吸監測。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血糖、電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血糖正常，肌酸酐上升、尿素氮偏高，鈉離子輕度異常。",
+      "interpretation": "排除低血糖譫妄，並評估急性腎損傷與脫水程度。"
+    },
+    {
+      "id": "inv-6",
+      "name": "ECG",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心搏過速，無急性缺血變化。",
+      "interpretation": "評估心律與灌流壓力下的心臟負荷。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "維持ABC、監測生命徵象與尿量，建立靜脈通路並依灌流狀況謹慎輸液",
+      "抽培養後儘早給予經驗性抗生素，積極尋找並控制感染源",
+      "譫妄照護：定向感、眼鏡助聽器、避免約束與不必要鎮靜，預防跌倒"
+    ],
+    "disposition": "住院治療，必要時加護病房監測灌流與意識",
+    "avoid": [
+      "勿因無發燒排除嚴重感染",
+      "避免過量輸液造成肺水腫，需反覆評估呼吸與灌流"
+    ],
+    "consultation": [
+      "老年醫學科",
+      "感染科",
+      "泌尿科（若阻塞）"
+    ],
+    "followUp": [
+      "追蹤腎功能、培養結果與抗生素降階",
+      "出院後認知與跌倒風險評估"
+    ],
+    "redFlags": [
+      "意識更差、呼吸喘、尿量持續減少",
+      "血壓下降或四肢冰冷"
+    ]
+  },
+  "explanation": "高齡者嚴重感染常以譫妄、跌倒、尿少表現而無發燒，心跳呼吸快與乳酸高是警訊。中風多有局灶缺損；低血糖須床邊排除；脫水可共存但不能解釋全部；藥物副作用需核對新藥。早期培養、抗生素、灌流支持與找感染源是核心。",
+  "sources": [
+    {
+      "title": "成人敗血症與敗血性休克之處置新知",
+      "publisher": "內科學誌",
+      "url": "https://www.tsim.org.tw/ehc-tsim/s/viewFile?documentId=c10caff2c4b747369989c303ec2f589f",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

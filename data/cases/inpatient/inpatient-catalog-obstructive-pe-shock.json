@@ -1,0 +1,295 @@
+{
+  "id": "inpatient-catalog-obstructive-pe-shock",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後突發喘與血壓下降",
+  "chiefComplaint": "「剛剛還好，突然喘不過氣、胸悶，頭很暈。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院惡化",
+    "術後",
+    "突發喘",
+    "休克",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "近期大手術",
+      "活動量低"
+    ],
+    "medications": [
+      "術後止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "手術後住院病人下床活動時突發呼吸急促與低血壓，頸靜脈怒張、血氧下降，單側小腿腫脹疼痛。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.4
+      ],
+      "hr": [
+        118,
+        140
+      ],
+      "sbp": [
+        74,
+        94
+      ],
+      "dbp": [
+        46,
+        62
+      ],
+      "spo2": [
+        84,
+        91
+      ],
+      "rr": [
+        28,
+        38
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "突發病程",
+        "cost": 5,
+        "result": "數分鐘內喘與胸悶，休息未改善。"
+      },
+      {
+        "id": "h2",
+        "label": "腿部症狀",
+        "cost": 5,
+        "result": "一側小腿腫痛兩天，以為術後痠痛。"
+      },
+      {
+        "id": "h3",
+        "label": "手術與活動",
+        "cost": 5,
+        "result": "術後臥床多日，今天首次較長距離行走。"
+      },
+      {
+        "id": "h4",
+        "label": "胸痛性質",
+        "cost": 5,
+        "result": "深呼吸加重，無壓迫放射左臂典型疼痛。"
+      },
+      {
+        "id": "h5",
+        "label": "出血症狀",
+        "cost": 5,
+        "result": "傷口無大量出血，無發燒寒顫。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "呼吸",
+        "cost": 10,
+        "result": "呼吸急促，肺部聽診大致清澈。"
+      },
+      {
+        "id": "e2",
+        "label": "頸靜脈與心臟",
+        "cost": 10,
+        "result": "頸靜脈怒張，心跳快，肺動脈第二心音增強。"
+      },
+      {
+        "id": "e3",
+        "label": "下肢",
+        "cost": 10,
+        "result": "單側小腿圍較大、壓痛。"
+      },
+      {
+        "id": "e4",
+        "label": "灌流",
+        "cost": 10,
+        "result": "皮膚涼、冒汗，意識焦躁。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-obstructive-pe-shock-diff-1",
+      "name": "心肌梗塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與心肌梗塞重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "疼痛型態與右心擴大較不像左心梗塞主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-obstructive-pe-shock-diff-2",
+      "name": "氣胸",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與氣胸重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "雙側呼吸音存在，氣管居中"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-obstructive-pe-shock-diff-3",
+      "name": "心包填塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與心包填塞重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "超音波以右心擴大為主，無大量心包積液"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-obstructive-pe-shock-diff-4",
+      "name": "敗血性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與敗血性休克重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無發燒感染源，突發性更明顯"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "obstructive-pe-shock",
+    "name": "大量肺栓塞阻塞性休克",
+    "englishName": "Obstructive shock from massive PE",
+    "keyClues": [
+      "右心擴大",
+      "單側腿腫",
+      "血氧低"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "CT 肺動脈攝影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肺動脈主幹/分支充盈缺損，右心擴大。",
+      "interpretation": "直接支持肺動脈阻塞，需立即專科處置。"
+    },
+    {
+      "id": "inv-2",
+      "name": "床邊心臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右心室擴大與功能下降，左心受壓。",
+      "interpretation": "阻塞性休克的血流動力證據。"
+    },
+    {
+      "id": "inv-3",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "竇性心搏過速，右心負荷型態。",
+      "interpretation": "輔助但不能單獨確診。"
+    },
+    {
+      "id": "inv-4",
+      "name": "肌鈣蛋白與乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "肌鈣蛋白輕升，乳酸升高。",
+      "interpretation": "右心壓力與灌流不足指標。"
+    },
+    {
+      "id": "inv-5",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "低氧與低碳酸。",
+      "interpretation": "通氣灌流不匹配表現。"
+    },
+    {
+      "id": "inv-6",
+      "name": "CBC 與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "血紅素穩定，凝血大致正常。",
+      "interpretation": "抗凝/溶栓評估前基線。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即給氧、監測並召集重症/心臟團隊，維持灌流壓。",
+      "依專科評估抗凝與溶栓或介入/手術取栓（權衡術後出血風險）。",
+      "謹慎輸液，避免右心過度負荷。"
+    ],
+    "avoid": [
+      "不要大量輸液加重右心衰竭",
+      "不要延誤影像與專科評估",
+      "溶栓前務必評估出血禁忌"
+    ],
+    "consultation": [
+      "心臟內科",
+      "重症醫學",
+      "介入放射/心臟外科"
+    ],
+    "disposition": "轉加護病房，必要時介入治療",
+    "followUp": [
+      "抗凝療程與出血監測",
+      "下肢血栓與復發預防評估"
+    ],
+    "redFlags": [
+      "血壓持續下降",
+      "意識喪失",
+      "血氧惡化",
+      "出血徵象"
+    ]
+  },
+  "explanation": "術後臥床、單側腿腫、突發喘、低血壓、頸靜脈怒張與右心擴大，指向肺動脈阻塞造成阻塞性休克。CT 肺動脈攝影與超音波可確認並排除心肌梗塞、氣胸、填塞與敗血。處置需平衡抗凝/再灌注與術後出血風險，由專科即時決策。",
+  "sources": [
+    {
+      "title": "2019 ESC Guidelines for the Diagnosis and Management of Acute PE",
+      "publisher": "American College of Cardiology",
+      "url": "https://www.ACC.org/latest-in-cardiology/articles/2020/07/10/08/44/2019-esc-guidelines-for-the-diagnosis-and-management-of-acute-pe",
+      "sourceRegion": "global",
+      "country": "Global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

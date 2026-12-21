@@ -1,0 +1,295 @@
+{
+  "id": "inpatient-catalog-covid-ards",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "病毒感染住院第 7 天血氧驟降",
+  "chiefComplaint": "「前幾天還好，今天一動就喘，氧氣怎麼一直往下掉？」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院惡化",
+    "低血氧",
+    "雙側浸潤",
+    "呼吸衰竭",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "糖尿病"
+    ],
+    "medications": [
+      "降血壓藥",
+      "降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "因病毒性呼吸道感染住院的病人病程第 7 天突然呼吸急促，即使提高氧氣流量血氧仍低，胸部影像呈雙側瀰漫變化。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.4
+      ],
+      "hr": [
+        112,
+        132
+      ],
+      "sbp": [
+        104,
+        128
+      ],
+      "dbp": [
+        62,
+        80
+      ],
+      "spo2": [
+        82,
+        89
+      ],
+      "rr": [
+        30,
+        40
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "病程變化",
+        "cost": 5,
+        "result": "發燒咳嗽一週，前半段穩定，今天血氧快速下降。"
+      },
+      {
+        "id": "h2",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "靜坐也喘，說話需停頓，無明顯胸痛。"
+      },
+      {
+        "id": "h3",
+        "label": "感染接觸",
+        "cost": 5,
+        "result": "同住家人近期也有發燒咳嗽，入院病毒檢測陽性。"
+      },
+      {
+        "id": "h4",
+        "label": "心臟症狀",
+        "cost": 5,
+        "result": "無端坐呼吸多年史，近期體重與水腫無明顯增加。"
+      },
+      {
+        "id": "h5",
+        "label": "用藥與暴露",
+        "cost": 5,
+        "result": "無新藥、無近期輸血，無單側腿痛腫脹。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "呼吸檢查",
+        "cost": 10,
+        "result": "呼吸急促、輔助肌使用，雙肺瀰漫囉音。"
+      },
+      {
+        "id": "e2",
+        "label": "血氧反應",
+        "cost": 10,
+        "result": "提高氧氣後 SpO2 改善有限。"
+      },
+      {
+        "id": "e3",
+        "label": "心臟與水腫",
+        "cost": 10,
+        "result": "心跳快，頸靜脈不怒張，下肢無明顯水腫。"
+      },
+      {
+        "id": "e4",
+        "label": "意識皮膚",
+        "cost": 10,
+        "result": "焦躁但清醒，四肢溫暖，無皮疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-covid-ards-diff-1",
+      "name": "細菌重複感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與細菌重複感染重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "培養與痰性狀未顯示明確細菌重複感染"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-covid-ards-diff-2",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與肺栓塞重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "雙側瀰漫影像與病程較典型，腿部無不對稱腫脹"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-covid-ards-diff-3",
+      "name": "心衰竭",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與心衰竭重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "頸靜脈與水腫不明顯，心功能保留"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-covid-ards-diff-4",
+      "name": "藥物肺損傷",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與藥物肺損傷重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無新藥暴露時序"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "covid-ards",
+    "name": "病毒性肺炎ARDS",
+    "englishName": "Viral pneumonia ARDS",
+    "keyClues": [
+      "淋巴球低",
+      "發燒咳嗽",
+      "氧合指數低"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "病毒核酸/抗原檢測複查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "呼吸道病毒檢測陽性。",
+      "interpretation": "支持病毒感染背景，仍需評估細菌重複感染。"
+    },
+    {
+      "id": "inv-2",
+      "name": "動脈血氣與氧合指數",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "PaO2/FiO2 明顯降低，呼吸性鹼中毒。",
+      "interpretation": "符合嚴重氧合障礙，需升級呼吸支持。"
+    },
+    {
+      "id": "inv-3",
+      "name": "胸部 CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "雙側瀰漫毛玻璃與實變，無大片單側膿胸。",
+      "interpretation": "瀰漫肺泡損傷型態較不支持單純心衰竭。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血液與痰液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "已送檢，初步未見細菌生長。",
+      "interpretation": "協助判斷是否合併細菌感染。"
+    },
+    {
+      "id": "inv-5",
+      "name": "D-dimer 與下肢評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "D-dimer 升高，雙腿對稱無腫脹。",
+      "interpretation": "發炎本身可升高，不能單獨診斷栓塞。"
+    },
+    {
+      "id": "inv-6",
+      "name": "心臟超音波與 BNP",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "左心功能大致保留，BNP 輕度升高。",
+      "interpretation": "較不支持心因性肺水腫為主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即升級氧療（高流量/非侵襲通氣評估）並轉重症監測。",
+      "依現行指引評估抗病毒與免疫調節治療，培養後視需要抗生素。",
+      "評估俯臥通氣與插管時機，採肺保護通氣原則。"
+    ],
+    "avoid": [
+      "避免過量輸液加重肺水腫",
+      "不要只靠 D-dimer 判定栓塞",
+      "不要延誤呼吸支持升級"
+    ],
+    "consultation": [
+      "胸腔暨重症醫學",
+      "感染科"
+    ],
+    "disposition": "轉加護病房，呼吸支持與隔離照護",
+    "followUp": [
+      "追蹤氧合、培養與影像變化",
+      "康復後肺功能與活動耐受追蹤"
+    ],
+    "redFlags": [
+      "血氧持續下降",
+      "意識改變",
+      "呼吸肌疲乏",
+      "血壓下降或少尿"
+    ]
+  },
+  "explanation": "病毒感染第 7 天惡化、雙側毛玻璃與氧合指數低，符合瀰漫肺泡損傷造成的低氧性呼吸衰竭。淋巴球低與發燒咳嗽支持病毒背景；仍須排除細菌重複感染、肺栓塞與心衰竭。下一步是升級氧療、重症照護、俯臥/插管評估與指引導向治療。",
+  "sources": [
+    {
+      "title": "新型冠狀病毒感染併發急性呼吸衰竭臨床處置指引",
+      "publisher": "台灣胸腔暨重症加護醫學會",
+      "url": "https://www.taccn.org.tw/files/news/1666922305311.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

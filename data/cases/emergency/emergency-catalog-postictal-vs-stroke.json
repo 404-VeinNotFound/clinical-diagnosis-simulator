@@ -1,0 +1,290 @@
+{
+  "id": "emergency-catalog-postictal-vs-stroke",
+  "version": 1,
+  "setting": "emergency",
+  "title": "抽搐後單側無力逐漸恢復",
+  "chiefComplaint": "家屬：「他剛剛抽搐完，右邊手腳沒力氣，我們很怕是中風。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "抽搐",
+    "單側無力",
+    "中風鑑別",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "癲癇"
+    ],
+    "medications": [
+      "抗癲癇藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人目擊全身抽搐約兩分鐘後右側肢體無力送醫，無力程度在觀察中逐漸改善，人逐漸清醒。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        84,
+        104
+      ],
+      "sbp": [
+        128,
+        152
+      ],
+      "dbp": [
+        76,
+        92
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "抽搐目擊經過",
+        "cost": 5,
+        "result": "家人目擊全身抽搐、舌咬傷與尿失禁，約兩分鐘停止。"
+      },
+      {
+        "id": "h2",
+        "label": "無力病程",
+        "cost": 5,
+        "result": "抽搐後右側無力最明顯，半小時內逐漸恢復。"
+      },
+      {
+        "id": "h3",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "癲癇多年，曾有抽搐後短暫無力；有高血壓。"
+      },
+      {
+        "id": "h4",
+        "label": "中風危險因子",
+        "cost": 5,
+        "result": "高血壓、抽菸，無心房顫動史。"
+      },
+      {
+        "id": "h5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "頭痛輕微、肌肉痠痛，無言語不清持續。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識與言語",
+        "cost": 10,
+        "result": "嗜睡逐漸清醒，言語清楚，定向感恢復中。"
+      },
+      {
+        "id": "e2",
+        "label": "肌力檢查",
+        "cost": 10,
+        "result": "右側上下肢肌力約 4 分，觀察中改善，左側正常。"
+      },
+      {
+        "id": "e3",
+        "label": "口腔與皮膚",
+        "cost": 10,
+        "result": "舌側咬傷，無頭部外傷痕跡。"
+      },
+      {
+        "id": "e4",
+        "label": "神經反射",
+        "cost": 10,
+        "result": "右側腱反射略弱，足底反射無明顯伸展。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-postictal-vs-stroke-diff-1",
+      "name": "缺血中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與缺血中風重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-postictal-vs-stroke-diff-2",
+      "name": "低血糖",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與低血糖重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-postictal-vs-stroke-diff-3",
+      "name": "偏頭痛先兆",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與偏頭痛先兆重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-postictal-vs-stroke-diff-4",
+      "name": "腦出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與腦出血重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "postictal-vs-stroke",
+    "name": "癲癇後麻痺似中風",
+    "englishName": "Postictal Todd paresis",
+    "keyClues": [
+      "目擊抽搐",
+      "舌咬傷",
+      "無力改善"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "床邊血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血糖正常。",
+      "interpretation": "排除低血糖造成的局灶無力。"
+    },
+    {
+      "id": "inv-2",
+      "name": "頭部非顯影 CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 20,
+      "result": "無急性出血，無明顯早期梗塞徵象。",
+      "interpretation": "溶栓決策前必須排除出血。"
+    },
+    {
+      "id": "inv-3",
+      "name": "頭頸部血管影像 CTA",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 30,
+      "result": "無大血管阻塞。",
+      "interpretation": "不支持大血管中風，影響溶栓／取栓判斷。"
+    },
+    {
+      "id": "inv-4",
+      "name": "電解質與生化",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "電解質與腎功能正常。",
+      "interpretation": "排除代謝誘因。"
+    },
+    {
+      "id": "inv-5",
+      "name": "腦電圖 EEG（評估）",
+      "category": "neurophysiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "左半球慢波，無持續癲癇放電。",
+      "interpretation": "支持抽搐後狀態，需排除非抽搐性癲癇重積。"
+    },
+    {
+      "id": "inv-6",
+      "name": "ECG",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心律，無心房顫動。",
+      "interpretation": "評估心源性栓塞風險。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "啟動中風流程但同步確認抽搐病史，儘速影像與神經專科共同判斷。",
+      "持續觀察肌力恢復與意識，監測抽搐復發並評估抗癲癇藥。",
+      "溶栓決策需影像與專家評估，避免誤溶栓出血風險。"
+    ],
+    "avoid": [
+      "不要在未排除抽搐後麻痺前貿然溶栓",
+      "不要因無力改善就忽略中風影像評估"
+    ],
+    "consultation": [
+      "神經內科",
+      "放射科"
+    ],
+    "disposition": "急診留觀至住院觀察，神經科評估",
+    "followUp": [
+      "癲癇藥調整與腦電圖",
+      "中風危險因子控制"
+    ],
+    "redFlags": [
+      "無力惡化或言語不清",
+      "再次抽搐",
+      "意識變差"
+    ]
+  },
+  "explanation": "目擊抽搐、舌咬傷後單側無力且逐漸恢復，符合癲癇後 Todd 麻痺；但與缺血性中風難以單靠臨床區分，必須血糖、CT/CTA 與專科共同判斷。無大血管阻塞與無力改善支持抽搐後狀態，避免誤溶栓。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "神經部癲癇衛教",
+      "publisher": "臺大醫院神經部",
+      "url": "https://www.ntuh.gov.tw/neur/Fpage.action?fid=4184",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

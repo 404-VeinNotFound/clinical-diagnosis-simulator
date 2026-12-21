@@ -1,0 +1,294 @@
+{
+  "id": "inpatient-catalog-portal-vein-thrombosis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "肝硬化住院腹痛腹水增加",
+  "chiefComplaint": "肝硬化病人這幾天肚子更痛更脹，腹水變多，還有點發燒。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肝硬化",
+    "腹痛",
+    "血栓",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "肝硬化",
+      "腹水",
+      "脾腫大"
+    ],
+    "medications": [
+      "利尿劑",
+      "抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "肝硬化住院病人腹痛惡化、腹水快速增加、低度發燒，脾臟腫大，近期曾有腹腔感染治療。",
+    "vitals": {
+      "temp": [
+        37.4,
+        38.4
+      ],
+      "hr": [
+        96,
+        114
+      ],
+      "sbp": [
+        104,
+        126
+      ],
+      "dbp": [
+        60,
+        78
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        17,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "腹痛變化",
+        "cost": 5,
+        "result": "上腹與右上腹悶痛三天，逐漸加重。"
+      },
+      {
+        "id": "h2",
+        "label": "腹水變化",
+        "cost": 5,
+        "result": "腹圍增加，體重上升，利尿效果變差。"
+      },
+      {
+        "id": "h3",
+        "label": "發燒情形",
+        "cost": 5,
+        "result": "低度發燒，無寒顫。"
+      },
+      {
+        "id": "h4",
+        "label": "出血症狀",
+        "cost": 5,
+        "result": "無吐血黑便，意識清楚。"
+      },
+      {
+        "id": "h5",
+        "label": "誘因背景",
+        "cost": 5,
+        "result": "近期腹腔感染，活動量低。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部膨隆、輕壓痛，無明顯反彈痛。"
+      },
+      {
+        "id": "e2",
+        "label": "脾臟檢查",
+        "cost": 10,
+        "result": "左上腹可觸及腫大脾臟。"
+      },
+      {
+        "id": "e3",
+        "label": "肝病徵象",
+        "cost": 10,
+        "result": "輕度黃疸，蜘蛛痣，下肢水腫。"
+      },
+      {
+        "id": "e4",
+        "label": "全身評估",
+        "cost": 10,
+        "result": "意識清楚，無撲翼震顫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-portal-vein-thrombosis-diff-1",
+      "name": "自發性細菌性腹膜炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-portal-vein-thrombosis-diff-2",
+      "name": "肝癌進展",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-portal-vein-thrombosis-diff-3",
+      "name": "膽管炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-portal-vein-thrombosis-diff-4",
+      "name": "腸缺血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "portal-vein-thrombosis",
+    "name": "門靜脈血栓腹痛惡化",
+    "englishName": "Portal vein thrombosis",
+    "keyClues": [
+      "脾腫大",
+      "腹水",
+      "高凝/感染"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "腹部 CT 靜脈相",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "門靜脈主幹充盈缺損，周邊側枝循環。",
+      "interpretation": "證實門靜脈血栓。"
+    },
+    {
+      "id": "inv2",
+      "name": "腹水分析",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "腹水嗜中性球未達感染標準，培養陰性。",
+      "interpretation": "目前較不支持自發性細菌性腹膜炎。"
+    },
+    {
+      "id": "inv3",
+      "name": "肝功能與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "膽紅素與 INR 上升，白蛋白低。",
+      "interpretation": "評估肝功能與抗凝出血風險。"
+    },
+    {
+      "id": "inv4",
+      "name": "血液常規與 CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血小板低，CRP 輕升。",
+      "interpretation": "脾亢與發炎狀態。"
+    },
+    {
+      "id": "inv5",
+      "name": "腹部超音波都卜勒",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "門靜脈血流減少。",
+      "interpretation": "輔助追蹤血流變化。"
+    },
+    {
+      "id": "inv6",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐輕升。",
+      "interpretation": "肝腎功能需密切監測。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估出血風險、靜脈曲張與血栓範圍後，與肝膽專科決定抗凝。",
+      "持續監測腹痛、腹水、腎功能與感染徵象。",
+      "避免加重肝腎負擔的藥物，調整利尿與營養支持。"
+    ],
+    "avoid": [
+      "未評估曲張出血風險就直接抗凝",
+      "只當腹水增加而忽略腹痛惡化"
+    ],
+    "consultation": [
+      "肝膽腸胃科",
+      "介入放射科"
+    ],
+    "disposition": "住院監測肝腎功能與腹水，抗凝決策與後續影像追蹤由專科共同規劃。",
+    "followUp": [
+      "腹痛與腹圍",
+      "肝腎功能",
+      "出血徵象"
+    ],
+    "redFlags": [
+      "劇烈腹痛、血便",
+      "吐血或意識改變",
+      "尿量明顯減少"
+    ]
+  },
+  "explanation": "肝硬化病人腹痛惡化、腹水增加，CT 靜脈相顯示門靜脈充盈缺損，符合門靜脈血栓。腹水分析較不支持自發性細菌性腹膜炎，膽管炎與腸缺血也需鑑別。抗凝需權衡血栓進展與曲張出血風險，由肝膽專科主導。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "簡介深層靜脈栓塞 DVT 藥物治療",
+      "publisher": "中國醫藥大學附設醫院",
+      "url": "https://cmuh.cmu.edu.tw/FileUploads/FileUpload/27_1.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

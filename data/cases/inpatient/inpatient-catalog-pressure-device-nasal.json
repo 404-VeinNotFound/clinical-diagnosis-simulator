@@ -1,0 +1,295 @@
+{
+  "id": "inpatient-catalog-pressure-device-nasal",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "氧氣面罩下鼻樑紅腫破皮",
+  "chiefComplaint": "護理師更換面罩時發現病人鼻樑紅腫破皮，病人說壓得很痛。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "壓傷",
+    "醫療裝置",
+    "氧氣面罩",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "肺炎",
+      "需氧氣治療"
+    ],
+    "medications": [
+      "抗生素",
+      "氧氣面罩",
+      "鼻胃管"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "因肺炎使用氧氣面罩與鼻胃管的住院病人，鼻樑與鼻翼出現與裝置形狀吻合的紅腫破皮，臉部有些水腫。",
+    "vitals": {
+      "temp": [
+        37.0,
+        37.9
+      ],
+      "hr": [
+        92,
+        110
+      ],
+      "sbp": [
+        118,
+        140
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        92,
+        96
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "裝置使用",
+        "cost": 5,
+        "result": "面罩連續配戴多日，固定帶拉得很緊以防漏氣。"
+      },
+      {
+        "id": "h2",
+        "label": "皮膚變化",
+        "cost": 5,
+        "result": "鼻樑先壓痕發紅，今日破皮滲液。"
+      },
+      {
+        "id": "h3",
+        "label": "水腫情形",
+        "cost": 5,
+        "result": "輸液後臉部與眼瞼水腫，皮膚較脆弱。"
+      },
+      {
+        "id": "h4",
+        "label": "呼吸狀況",
+        "cost": 5,
+        "result": "仍需氧氣，拿下面罩血氧會下降。"
+      },
+      {
+        "id": "h5",
+        "label": "過敏史",
+        "cost": 5,
+        "result": "無新藥或膠布過敏，癢感不明顯，主要是壓痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "鼻部皮膚",
+        "cost": 10,
+        "result": "鼻樑與鼻翼淺層破皮，形狀與面罩邊緣吻合。"
+      },
+      {
+        "id": "e2",
+        "label": "裝置檢查",
+        "cost": 10,
+        "result": "固定帶過緊，鼻胃管壓在同一側鼻翼。"
+      },
+      {
+        "id": "e3",
+        "label": "周邊組織",
+        "cost": 10,
+        "result": "輕紅腫，無膿液、熱感或擴散性紅斑。"
+      },
+      {
+        "id": "e4",
+        "label": "呼吸評估",
+        "cost": 10,
+        "result": "呼吸稍快，肺部囉音，血氧靠面罩維持。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-pressure-device-nasal-diff-1",
+      "name": "接觸性皮膚炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-pressure-device-nasal-diff-2",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-pressure-device-nasal-diff-3",
+      "name": "過敏",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-pressure-device-nasal-diff-4",
+      "name": "燒傷",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "pressure-device-nasal",
+    "name": "醫療裝置相關鼻部壓傷",
+    "englishName": "Device-related nasal pressure injury",
+    "keyClues": [
+      "裝置固定過緊",
+      "水腫",
+      "皮膚脆弱"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "皮膚與裝置檢查",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "壓痕與破皮完全對應面罩及管路接觸點。",
+      "interpretation": "分布型態支持裝置壓迫造成。"
+    },
+    {
+      "id": "inv2",
+      "name": "氧合評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "面罩下 SpO2 94%，短暫移除即下降。",
+      "interpretation": "仍需氧氣，須改用較不壓迫的方式。"
+    },
+    {
+      "id": "inv3",
+      "name": "傷口分級紀錄",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "淺層破皮、少量滲液，無壞死。",
+      "interpretation": "建立基線以追蹤是否惡化。"
+    },
+    {
+      "id": "inv4",
+      "name": "感染評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球與 CRP 隨肺炎治療下降。",
+      "interpretation": "較不支持蜂窩性組織炎。"
+    },
+    {
+      "id": "inv5",
+      "name": "營養與水腫評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白蛋白偏低，臉部水腫。",
+      "interpretation": "皮膚耐受度差，需加強保護。"
+    },
+    {
+      "id": "inv6",
+      "name": "胸部影像追蹤",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "肺炎浸潤較前改善。",
+      "interpretation": "可規劃逐步調降氧氣裝置。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "調整固定鬆緊、重新定位管路，改用尺寸合適或替代氧氣裝置。",
+      "在接觸點使用保護敷料，並定期檢查裝置下皮膚。",
+      "持續監測氧合，避免因移除裝置造成低血氧。"
+    ],
+    "avoid": [
+      "為了防漏氣把固定帶拉得更緊",
+      "直接停氧而不替代",
+      "在破皮處塗抹刺激性藥膏"
+    ],
+    "consultation": [
+      "呼吸治療師",
+      "傷口照護團隊"
+    ],
+    "disposition": "住院持續氧氣治療與皮膚保護，肺炎改善後逐步降階裝置。",
+    "followUp": [
+      "鼻部皮膚每日檢查",
+      "氧氣需求變化",
+      "水腫與營養"
+    ],
+    "redFlags": [
+      "破皮擴大或出現膿液",
+      "血氧持續下降",
+      "鼻部腫痛加劇"
+    ]
+  },
+  "explanation": "破皮形狀與面罩、管路接觸點完全吻合，合併固定過緊與水腫，符合醫療裝置相關壓傷。接觸性皮膚炎或過敏通常以癢與瀰漫紅疹為主，蜂窩性組織炎則會有擴散紅熱與感染徵象。處置是調整裝置、保護皮膚並維持氧合。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "壓力性損傷預防護理指導",
+      "publisher": "臺大醫院",
+      "url": "https://epaper.ntuh.gov.tw/health/202301/health_2.html",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

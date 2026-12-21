@@ -1,0 +1,289 @@
+{
+  "id": "emergency-catalog-acute-mania-psychosis",
+  "version": 1,
+  "setting": "emergency",
+  "title": "數日不睡話多誇大亂花錢",
+  "chiefComplaint": "「他三天幾乎沒睡，一直講自己要賺大錢，還刷爆卡、對人很兇。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "精神行為",
+    "躁症",
+    "激躁"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      45
+    ],
+    "sex": "any",
+    "background": [
+      "雙相情緒障礙病史"
+    ],
+    "medications": [
+      "情緒穩定劑（近期自行停藥）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家屬陪同病患來急診，病患數日睡眠需求明顯下降、話多誇大、亂花錢，情緒高昂易怒，對制止反應攻擊，認為自己有特殊能力。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.5
+      ],
+      "hr": [
+        95,
+        125
+      ],
+      "sbp": [
+        125,
+        160
+      ],
+      "dbp": [
+        75,
+        100
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "情緒與睡眠",
+        "cost": 5,
+        "result": "一週情緒異常高昂，三天幾乎不睡仍精力旺盛。"
+      },
+      {
+        "id": "history-2",
+        "label": "思維與行為",
+        "cost": 5,
+        "result": "誇大妄想、亂花錢、計畫多，話多難以打斷。"
+      },
+      {
+        "id": "history-3",
+        "label": "攻擊與風險",
+        "cost": 5,
+        "result": "對家屬叫罵推擠，無明確自傷計畫。"
+      },
+      {
+        "id": "history-4",
+        "label": "物質與藥物",
+        "cost": 5,
+        "result": "否認毒品，飲酒增加；情緒穩定劑自行停用。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "曾有類似發作與憂鬱期，無發燒或頭外傷。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "精神狀態",
+        "cost": 10,
+        "result": "情緒高昂易怒，言語快速跳躍，誇大妄想，病識感差。"
+      },
+      {
+        "id": "exam-2",
+        "label": "一般與灌流",
+        "cost": 10,
+        "result": "活動量大、出汗，心跳快，黏膜乾。"
+      },
+      {
+        "id": "exam-3",
+        "label": "神經學",
+        "cost": 10,
+        "result": "意識清楚，注意力分散，無局灶無力。"
+      },
+      {
+        "id": "exam-4",
+        "label": "甲狀腺與皮膚",
+        "cost": 10,
+        "result": "無明顯甲狀腺腫大或眼突，皮膚溫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-acute-mania-psychosis-diff-1",
+      "name": "思覺失調症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "妄想激躁可重疊"
+      ],
+      "opposingFeatures": [
+        "情緒高昂、睡眠需求下降與誇大為主"
+      ]
+    },
+    {
+      "id": "emergency-catalog-acute-mania-psychosis-diff-2",
+      "name": "物質誘發精神病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "激躁妄想可由物質造成"
+      ],
+      "opposingFeatures": [
+        "需物質史與篩檢排除"
+      ]
+    },
+    {
+      "id": "emergency-catalog-acute-mania-psychosis-diff-3",
+      "name": "甲狀腺亢進",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "躁動心跳快可重疊"
+      ],
+      "opposingFeatures": [
+        "無甲狀腺腫大眼突，仍需檢測"
+      ]
+    },
+    {
+      "id": "emergency-catalog-acute-mania-psychosis-diff-4",
+      "name": "譫妄",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "激躁混亂可重疊"
+      ],
+      "opposingFeatures": [
+        "意識清楚、注意力非波動性障礙為主"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "acute-mania-psychosis",
+    "name": "急性躁症合併精神病症狀",
+    "englishName": "Acute mania with psychosis",
+    "keyClues": [
+      "睡眠需求下降",
+      "誇大妄想",
+      "功能受損"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血糖、電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血糖正常，輕度脫水與電解質異常。",
+      "interpretation": "排除代謝誘因與用藥安全。"
+    },
+    {
+      "id": "inv-2",
+      "name": "甲狀腺功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 90,
+      "result": "甲狀腺功能正常。",
+      "interpretation": "排除甲狀腺亢進模仿躁症。"
+    },
+    {
+      "id": "inv-3",
+      "name": "物質篩檢與酒精濃度",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "酒精輕度上升，常見毒物陰性。",
+      "interpretation": "物質誘發需鑑別。"
+    },
+    {
+      "id": "inv-4",
+      "name": "生命徵象與心電圖",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "竇性心搏過速，QT 正常。",
+      "interpretation": "鎮靜用藥前基線。"
+    },
+    {
+      "id": "inv-5",
+      "name": "CBC 與感染指標",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "無明顯感染徵象。",
+      "interpretation": "排除感染誘發譫妄。"
+    },
+    {
+      "id": "inv-6",
+      "name": "頭部影像（依指徵）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 30,
+      "timeMinutes": 60,
+      "result": "無外傷局灶徵象，暫緩。",
+      "interpretation": "非典型或神經徵象時再做。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "安全環境、減少刺激、去激化溝通，移除危險物品並評估攻擊風險",
+      "補液、監測生命徵象，鎮靜或抗躁藥物依精神科醫囑",
+      "精神科緊急評估住院需求與強制就醫流程"
+    ],
+    "avoid": [
+      "避免與病患爭辯妄想或過度刺激",
+      "避免未監測的身體束縛"
+    ],
+    "consultation": [
+      "精神科",
+      "內科（必要時）"
+    ],
+    "disposition": "精神科住院評估（急診安全留觀）",
+    "followUp": [
+      "情緒穩定治療與停藥衛教",
+      "財務與家庭支持計畫"
+    ],
+    "redFlags": [
+      "攻擊行為升級",
+      "數日不睡不食脫水",
+      "自傷或傷人意圖"
+    ]
+  },
+  "explanation": "睡眠需求下降、情緒高昂、話多誇大、亂花錢與功能受損符合急性躁症，合併誇大妄想屬精神病症狀。物質、甲狀腺亢進與譫妄需排除，檢測未支持。處置重點是安全、去激化、醫療排除與精神科住院評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "認識精神疾病",
+      "publisher": "臺中榮民總醫院",
+      "url": "https://www3.vghtc.gov.tw:8443/html/images/upimages/176094074E7.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與情境均為虛構合成，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與用藥處置原則。"
+  }
+}

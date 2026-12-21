@@ -1,0 +1,293 @@
+{
+  "id": "emergency-catalog-em-med-22",
+  "version": 1,
+  "setting": "emergency",
+  "title": "口腔潰瘍、腹瀉發燒與瘀青",
+  "chiefComplaint": "家屬：「他嘴巴破、拉肚子又發燒，身上瘀青變多，藥盒好像分錯了。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "用藥錯誤",
+    "口腔潰瘍",
+    "骨髓抑制",
+    "每週藥物"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "類風濕性關節炎"
+    ],
+    "medications": [
+      "methotrexate（原為每週一次，誤服為每日）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一名類風濕性關節炎病患把每週一次的藥物放進每日藥盒，連續服用數日後出現口腔潰瘍、腹瀉、發燒與瘀青，家屬發現剩藥數量異常而送醫。",
+    "vitals": {
+      "temp": [
+        38.0,
+        39.2
+      ],
+      "hr": [
+        96,
+        122
+      ],
+      "sbp": [
+        98,
+        132
+      ],
+      "dbp": [
+        60,
+        86
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "用藥錯誤經過",
+        "cost": 5,
+        "result": "家人協助分藥時把每週一次藥放入每日格，連續服用約五天。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀變化",
+        "cost": 5,
+        "result": "口腔潰瘍、腹瀉、發燒與瘀青逐漸出現。"
+      },
+      {
+        "id": "history-3",
+        "label": "剩藥核對",
+        "cost": 5,
+        "result": "藥袋剩藥明顯少於預期，頻率標示為每週一次。"
+      },
+      {
+        "id": "history-4",
+        "label": "其他藥物",
+        "cost": 5,
+        "result": "無新化療藥；葉酸補充未規律服用。"
+      },
+      {
+        "id": "history-5",
+        "label": "感染線索",
+        "cost": 5,
+        "result": "無咳嗽或排尿不適，腹瀉無血便。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "口腔與皮膚",
+        "cost": 10,
+        "result": "口腔多處潰瘍，皮膚多處瘀青，無明顯疹子。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部輕壓痛，腸音亢進。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心跳快，肺部清晰。"
+      },
+      {
+        "id": "exam-4",
+        "label": "淋巴結",
+        "cost": 10,
+        "result": "無明顯淋巴結腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-med-22-diff-1",
+      "name": "病毒感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒腹瀉可見於病毒感染"
+      ],
+      "opposingFeatures": [
+        "合併黏膜潰瘍、瘀青與用藥錯誤時間軸，較不支持單純病毒感染"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-22-diff-2",
+      "name": "其他化療毒性",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "骨髓抑制原因之一"
+      ],
+      "opposingFeatures": [
+        "藥袋核對顯示明確誤服暴露"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-22-diff-3",
+      "name": "葉酸缺乏",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "黏膜與血球異常原因之一"
+      ],
+      "opposingFeatures": [
+        "急性誤服時間軸更吻合，仍可檢驗評估"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-22-diff-4",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒與血球低下需排除敗血症"
+      ],
+      "opposingFeatures": [
+        "骨髓抑制背景下須併行感染評估"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-med-22",
+    "name": "Methotrexate每週藥誤服為每日",
+    "englishName": "Daily instead of weekly methotrexate medication error",
+    "keyClues": [
+      "每週藥誤作每日",
+      "黏膜潰瘍與骨髓抑制",
+      "藥盒分裝錯誤"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "CBC與血球趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "白血球與血小板下降，血紅素輕度下降。",
+      "interpretation": "證實骨髓抑制，是本案核心異常。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "肝腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "肝酵素上升，腎功能輕度下降。",
+      "interpretation": "評估藥物清除與器官受累，影響救援決策。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "藥袋頻率與剩藥核對",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "確認每週藥誤作每日服用約五天，剩藥吻合。",
+      "interpretation": "用藥錯誤時間軸是診斷關鍵。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "口腔皮膚與感染評估、培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 60,
+      "result": "培養送檢，口腔潰瘍無明顯膿液。",
+      "interpretation": "骨髓抑制合併發燒須排除敗血症。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "methotrexate血中濃度（視需要）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "送檢供毒物專家評估救援治療。",
+      "interpretation": "濃度與腎功能共同決定處置強度。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "胸部影像與尿液檢查",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "未見明顯肺炎，尿液初步正常。",
+      "interpretation": "尋找感染源。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停藥並保留藥袋供核對，通報用藥錯誤事件。",
+      "聯絡臨床毒物科、風濕免疫科與血液科，評估救援治療與支持照護。",
+      "改用防錯包裝與衛教：每週藥物須與每日藥分開標示。"
+    ],
+    "avoid": [
+      "不要再服用該藥物或自行補服葉酸了事",
+      "不要讓病患回家觀察發燒與血球低下",
+      "不要責備家屬而忽略系統性防錯改善"
+    ],
+    "consultation": [
+      "臨床毒物科",
+      "風濕免疫科",
+      "血液科"
+    ],
+    "disposition": "住院治療與監測血球、肝腎功能",
+    "followUp": [
+      "追蹤血球與肝腎功能至恢復",
+      "門診重新衛教每週用藥與藥盒設計"
+    ],
+    "redFlags": [
+      "出血加重或血壓下降",
+      "呼吸困難",
+      "意識改變"
+    ]
+  },
+  "explanation": "每週一次的methotrexate誤服為每日，數日後出現黏膜潰瘍、腹瀉、發燒、瘀青與骨髓抑制，是典型用藥錯誤圖像。病毒感染、其他化療毒性與葉酸缺乏缺乏此暴露時間軸；敗血症須在骨髓抑制背景下併行排除。處置為停藥、毒物與專科評估救援治療，並以防錯包裝避免再發生。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Methotrexate Sodium Safety-related Labeling Changes",
+      "publisher": "U.S. Food and Drug Administration",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1479",
+      "sourceRegion": "global",
+      "country": "Global",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

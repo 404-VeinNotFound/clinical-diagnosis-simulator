@@ -1,0 +1,264 @@
+{
+  "id": "inpatient-catalog-duodenal-stump-leak",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "胃切除後引流液變色與腹痛",
+  "chiefComplaint": "「肚子痛越來越明顯，引流袋裡的液體變成黃綠色，還發燒。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "吻合口/腸胃",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "胃部腫瘤術後"
+    ],
+    "medications": [
+      "止痛藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "接受胃切除與重建手術後第5天，病患腹痛加劇、發燒，引流液由淡血色轉為黃綠色且量增加，護理師通知醫師評估。",
+    "vitals": {
+      "temp": [
+        38.0,
+        38.9
+      ],
+      "hr": [
+        108,
+        126
+      ],
+      "sbp": [
+        100,
+        122
+      ],
+      "dbp": [
+        58,
+        74
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "手術經過",
+        "cost": 5,
+        "result": "數日前胃切除，術後曾逐步恢復進食。"
+      },
+      {
+        "id": "h2",
+        "label": "疼痛變化",
+        "cost": 5,
+        "result": "右上腹與上腹痛擴大，移動時加重。"
+      },
+      {
+        "id": "h3",
+        "label": "引流液變化",
+        "cost": 5,
+        "result": "引流液量增加，顏色轉黃綠、較混濁。"
+      },
+      {
+        "id": "h4",
+        "label": "腸胃症狀",
+        "cost": 5,
+        "result": "噁心、腹脹，排氣減少。"
+      },
+      {
+        "id": "h5",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "發燒畏寒、口渴，尿量減少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "上腹壓痛與肌衛，腸音減弱。"
+      },
+      {
+        "id": "e2",
+        "label": "引流管檢查",
+        "cost": 10,
+        "result": "引流管通暢，袋內為黃綠色混濁液。"
+      },
+      {
+        "id": "e3",
+        "label": "生命徵象趨勢",
+        "cost": 10,
+        "result": "心跳快、體溫上升，血壓較昨日低。"
+      },
+      {
+        "id": "e4",
+        "label": "傷口檢查",
+        "cost": 10,
+        "result": "手術傷口周圍輕度紅，無大量滲液。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-duodenal-stump-leak-diff-1",
+      "name": "胰瘻",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-duodenal-stump-leak-diff-2",
+      "name": "膽漏",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-duodenal-stump-leak-diff-3",
+      "name": "腹腔膿瘍",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-duodenal-stump-leak-diff-4",
+      "name": "吻合口出血",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "duodenal-stump-leak",
+    "name": "十二指腸殘端滲漏",
+    "englishName": "Duodenal stump leak",
+    "keyClues": [
+      "胃切除後引流液呈膽汁樣",
+      "發燒與腹膜刺激徵象",
+      "引流量突然增加",
+      "腹痛與腸音減弱"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "腹部CT合併顯影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 60,
+      "timeMinutes": 60,
+      "result": "十二指腸殘端附近液體聚集與氣泡，引流管位於聚集旁。",
+      "interpretation": "支持殘端附近滲漏/污染，需外科與介入評估引流是否足夠。"
+    },
+    {
+      "id": "inv-2",
+      "name": "引流液膽紅素與澱粉酶",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "引流液膽紅素明顯高於血清，澱粉酶中度上升。",
+      "interpretation": "膽汁樣成分支持十二指腸內容物滲出；澱粉酶需與胰液來源鑑別。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC、CRP與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 40,
+      "result": "白血球、CRP上升，乳酸輕度上升。",
+      "interpretation": "符合感染與灌流壓力。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血清膽紅素與肝功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "總膽紅素輕度上升，轉胺酶近正常。",
+      "interpretation": "較不像單純膽道阻塞，仍需影像排除膽漏。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血紅素趨勢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 12,
+      "timeMinutes": 30,
+      "result": "血紅素穩定，無明顯下降。",
+      "interpretation": "吻合口大量出血較不像主因。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血液與引流液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 1440,
+      "result": "引流液革蘭氏染色見革蘭氏陰性桿菌，血培養進行中。",
+      "interpretation": "支持腹腔感染，指導抗生素調整。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "禁食、靜脈輸液與電解質校正，密切監測尿量",
+      "培養後給予廣效抗生素並通知原手術外科",
+      "確認引流管通暢與位置，評估追加引流或介入/手術"
+    ],
+    "disposition": "病房高依賴監測或加護單位，視感染與灌流狀態",
+    "avoid": [
+      "勿自行拔除引流管",
+      "勿恢復進食或僅觀察發燒"
+    ],
+    "consultation": [
+      "一般外科",
+      "介入性放射科",
+      "營養團隊"
+    ],
+    "followUp": [
+      "引流量與性質、感染指標趨勢",
+      "營養支持方式與皮膚保護"
+    ],
+    "redFlags": [
+      "血壓下降或腹痛擴散",
+      "引流突然停止但腹脹加劇"
+    ]
+  },
+  "explanation": "胃切除後引流液轉膽汁樣且量增，合併發燒腹痛，是十二指腸殘端滲漏的重要線索。胰瘻以引流澱粉酶極高為主；膽漏多與肝膽手術相關；膿瘍可為其後果；出血則血紅素下降與血性引流。處置核心是引流是否有效、感染控制與營養。",
+  "sources": [
+    {
+      "title": "達文西機械手臂胰十二指腸切除手術說明書",
+      "publisher": "臺北榮民總醫院",
+      "url": "https://wd.vghtpe.gov.tw/gs/files/pancreat_rober10308.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

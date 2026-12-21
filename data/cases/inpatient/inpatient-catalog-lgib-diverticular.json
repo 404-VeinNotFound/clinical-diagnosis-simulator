@@ -1,0 +1,293 @@
+{
+  "id": "inpatient-catalog-lgib-diverticular",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "無痛大量血便血壓下降",
+  "chiefComplaint": "病人突然解大量鮮紅血便，不太痛，但頭暈血壓下降。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "血便",
+    "下消化道出血",
+    "抗凝藥",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      92
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "心房顫動"
+    ],
+    "medications": [
+      "抗凝藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院長者突發無痛大量鮮紅血便多次，頭暈、心跳快、血壓下降，正在服用抗凝藥。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        108,
+        128
+      ],
+      "sbp": [
+        90,
+        110
+      ],
+      "dbp": [
+        52,
+        70
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        17,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "血便經過",
+        "cost": 5,
+        "result": "兩小時內解鮮紅血便四次，量多含血塊。"
+      },
+      {
+        "id": "h2",
+        "label": "腹痛情形",
+        "cost": 5,
+        "result": "腹部僅輕脹，無明顯疼痛或發燒。"
+      },
+      {
+        "id": "h3",
+        "label": "用藥史",
+        "cost": 5,
+        "result": "因心房顫動服用抗凝藥，近期劑量未變。"
+      },
+      {
+        "id": "h4",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "頭暈、心悸，無吐血或黑便。"
+      },
+      {
+        "id": "h5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "曾被告知大腸憩室，無大腸癌家族史。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "灌流評估",
+        "cost": 10,
+        "result": "臉色蒼白，皮膚涼，脈搏快弱。"
+      },
+      {
+        "id": "e2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，輕脹，無壓痛。"
+      },
+      {
+        "id": "e3",
+        "label": "肛門檢查",
+        "cost": 10,
+        "result": "肛門口鮮血，無明顯外痔破裂。"
+      },
+      {
+        "id": "e4",
+        "label": "腸音評估",
+        "cost": 10,
+        "result": "腸音稍快，無腹膜徵象。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-lgib-diverticular-diff-1",
+      "name": "痔瘡出血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-lgib-diverticular-diff-2",
+      "name": "缺血性大腸炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-lgib-diverticular-diff-3",
+      "name": "大腸癌",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-lgib-diverticular-diff-4",
+      "name": "上消化道大量出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "lgib-diverticular",
+    "name": "憩室下消化道出血",
+    "englishName": "Diverticular lower GI bleeding",
+    "keyClues": [
+      "抗凝血劑",
+      "鮮紅血便",
+      "無腹痛"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "血液常規與血型",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "Hb 短期下降，已備濃縮紅血球。",
+      "interpretation": "證實大量失血。"
+    },
+    {
+      "id": "inv2",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "抗凝藥效應存在，血小板正常。",
+      "interpretation": "評估停藥／逆轉需求。"
+    },
+    {
+      "id": "inv3",
+      "name": "腹部 CT 血管攝影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "乙狀結腸憩室附近活動性顯影劑外漏。",
+      "interpretation": "定位下消化道出血點。"
+    },
+    {
+      "id": "inv4",
+      "name": "腎功能與乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "乳酸上升，肌酸酐輕升。",
+      "interpretation": "灌流不足表現。"
+    },
+    {
+      "id": "inv5",
+      "name": "大腸鏡（穩定後）",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "穩定後安排評估憩室與其他病灶。",
+      "interpretation": "排除腫瘤等來源並視情況止血。"
+    },
+    {
+      "id": "inv6",
+      "name": "心電圖",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "心房顫動，心室率偏快。",
+      "interpretation": "貧血與低血容加重心率。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "建立大口徑靜脈通路，輸液並評估輸血與抗凝逆轉。",
+      "通知腸胃科與介入放射科，依影像安排栓塞或內視鏡止血。",
+      "禁食監測血便量、血壓與血紅素。"
+    ],
+    "avoid": [
+      "只當痔瘡出血觀察",
+      "未復甦就安排長時間大腸鏡"
+    ],
+    "consultation": [
+      "腸胃科",
+      "介入放射科",
+      "心臟科（抗凝評估）"
+    ],
+    "disposition": "住院或加護監測出血，止血穩定後安排大腸評估與抗凝恢復計畫。",
+    "followUp": [
+      "血便量與血紅素",
+      "抗凝恢復時機",
+      "大腸病灶追蹤"
+    ],
+    "redFlags": [
+      "血便暴增、低血壓",
+      "腹痛發燒",
+      "胸痛或意識改變"
+    ]
+  },
+  "explanation": "無痛大量鮮血便、血流動力不穩，CT 顯示憩室附近活動性出血，符合憩室下消化道出血。痔瘡出血量通常較少，缺血性大腸炎多伴腹痛，上消化道大量出血也需排除。處置為復甦、抗凝評估與介入止血。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "下消化道出血",
+      "publisher": "嘉義基督教醫院",
+      "url": "https://www.cych.org.tw/ndsec/health_education/C033%E4%B8%8B%E6%B6%88%E5%8C%96%E9%81%93%E5%87%BA%E8%A1%80.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "id": "inpatient-catalog-delirium-alcohol-withdrawal",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院第 3 天顫抖冒汗幻覺",
+  "chiefComplaint": "「手抖得很厲害，看到有人站在床邊，心跳很快。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院",
+    "顫抖",
+    "幻覺",
+    "冒汗",
+    "譫妄",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      70
+    ],
+    "sex": "any",
+    "background": [
+      "長期大量飲酒",
+      "肝功能異常"
+    ],
+    "medications": [
+      "住院治療藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "因其他疾病住院的病人第 3 天出現顫抖、冒汗、躁動、幻覺與高血壓心跳快，家人透露平時大量飲酒、住院後中斷。",
+    "vitals": {
+      "temp": [
+        37.8,
+        38.8
+      ],
+      "hr": [
+        118,
+        142
+      ],
+      "sbp": [
+        152,
+        182
+      ],
+      "dbp": [
+        88,
+        108
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "飲酒中斷",
+        "cost": 5,
+        "result": "平時每日大量飲酒，住院後完全停止第 3 天。"
+      },
+      {
+        "id": "h2",
+        "label": "自律症狀",
+        "cost": 5,
+        "result": "顫抖、冒汗、心悸、噁心。"
+      },
+      {
+        "id": "h3",
+        "label": "幻覺躁動",
+        "cost": 5,
+        "result": "看到人影、聽到聲音，夜間更嚴重。"
+      },
+      {
+        "id": "h4",
+        "label": "過去戒斷",
+        "cost": 5,
+        "result": "曾戒斷抽搐一次，未規律治療。"
+      },
+      {
+        "id": "h5",
+        "label": "感染症狀",
+        "cost": 5,
+        "result": "輕微發燒，無咳嗽排尿症狀。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "自律神經",
+        "cost": 10,
+        "result": "冒汗、顫抖、瞳孔偏大、心跳快。"
+      },
+      {
+        "id": "e2",
+        "label": "意識",
+        "cost": 10,
+        "result": "躁動混亂、注意力差。"
+      },
+      {
+        "id": "e3",
+        "label": "神經學",
+        "cost": 10,
+        "result": "無局灶無力，頸部柔軟。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚肝臟",
+        "cost": 10,
+        "result": "蜘蛛痣、黃疸輕微。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-delirium-alcohol-withdrawal-diff-1",
+      "name": "感染譫妄",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與感染譫妄重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "感染需排除，但飲酒中斷時序與自律過亢更典型"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-delirium-alcohol-withdrawal-diff-2",
+      "name": "甲狀腺危象",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與甲狀腺危象重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無甲狀腺腫大眼突等表現"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-delirium-alcohol-withdrawal-diff-3",
+      "name": "低血糖",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與低血糖重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "血糖正常"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-delirium-alcohol-withdrawal-diff-4",
+      "name": "腦炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與腦炎重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無頸僵硬與局灶徵象"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "delirium-alcohol-withdrawal",
+    "name": "酒精戒斷譫妄",
+    "englishName": "Alcohol withdrawal delirium",
+    "keyClues": [
+      "高血壓",
+      "躁動",
+      "飲酒史中斷"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "生命徵象與血糖",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "高血壓心跳快，血糖正常。",
+      "interpretation": "排除低血糖並監測自律過亢。"
+    },
+    {
+      "id": "inv-2",
+      "name": "電解質、鎂磷",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鎂磷偏低，鉀略低。",
+      "interpretation": "戒斷與營養不良常見，需矯正。"
+    },
+    {
+      "id": "inv-3",
+      "name": "肝功能與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "肝酵素高，白蛋白低。",
+      "interpretation": "用藥選擇與營養評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "感染篩檢與血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "白血球輕升，培養送檢。",
+      "interpretation": "排除感染誘因。"
+    },
+    {
+      "id": "inv-5",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "竇性心搏過速。",
+      "interpretation": "監測心律。"
+    },
+    {
+      "id": "inv-6",
+      "name": "頭部影像（視需要）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "無急性出血。",
+      "interpretation": "跌倒或局灶徵象時排除。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依症狀給 benzodiazepine 類治療（專科監測，不寫劑量），預防抽搐。",
+      "給 thiamine、矯正電解質與補水，連續監測。",
+      "安靜環境、防跌與一對一觀察，評估轉介戒酒資源。"
+    ],
+    "avoid": [
+      "避免只用抗精神病藥壓制而未治療戒斷",
+      "不要忽略 thiamine 與電解質",
+      "避免約束加重躁動"
+    ],
+    "consultation": [
+      "精神科/成癮醫學",
+      "重症醫學（視嚴重度）"
+    ],
+    "disposition": "轉高依賴/加護監測自律神經與意識",
+    "followUp": [
+      "戒酒計畫與營養追蹤",
+      "肝功能追蹤"
+    ],
+    "redFlags": [
+      "抽搐",
+      "高燒血壓心跳持續高",
+      "意識惡化",
+      "心律不整"
+    ]
+  },
+  "explanation": "住院第 3 天飲酒中斷後顫抖、冒汗、幻覺、躁動與高血壓心跳快，符合酒精戒斷譫妄的高風險時序。需排除感染、甲狀腺危象、低血糖與腦炎。處置是症狀導向鎮靜、thiamine、電解質矯正與密切監測。",
+  "sources": [
+    {
+      "title": "譫妄的照護",
+      "publisher": "高雄醫學大學附設中和紀念醫院",
+      "url": "http://www.kmuh.org.tw/www/nurse/teach/2/%E8%AD%B7%E7%90%86-%E8%A1%9B%E6%95%99-2-001-%E8%AD%AB%E5%A6%84%E7%9A%84%E7%85%A7%E8%AD%B7.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

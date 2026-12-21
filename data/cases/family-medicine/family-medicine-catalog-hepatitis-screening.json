@@ -1,0 +1,265 @@
+{
+  "id": "family-medicine-catalog-hepatitis-screening",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "健檢C肝抗體陽性肝會壞嗎",
+  "chiefComplaint": "沒症狀肝炎陽性家人要檢查嗎",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "篩檢",
+    "肝炎"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      79
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "五十五歲anti-HCV陽性無黃疸腹痛，擔心肝硬化傳染家人藥物治療B肝檢查。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        112,
+        134
+      ],
+      "dbp": [
+        68,
+        86
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        19
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "篩檢",
+        "cost": 5,
+        "result": "C肝抗體陽性肝指數待解讀。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀",
+        "cost": 5,
+        "result": "無黃疸腹水意識出血。"
+      },
+      {
+        "id": "history-3",
+        "label": "暴露",
+        "cost": 5,
+        "result": "輸血注射待查無共用針具。"
+      },
+      {
+        "id": "history-4",
+        "label": "酒代謝",
+        "cost": 5,
+        "result": "偶酒過重血糖高。"
+      },
+      {
+        "id": "history-5",
+        "label": "家人",
+        "cost": 5,
+        "result": "未篩檢B肝疫苗不清。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般",
+        "cost": 10,
+        "result": "佳無黃疸蜘蛛痣。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腹部",
+        "cost": 10,
+        "result": "柔軟肝脾未腫無腹水。"
+      },
+      {
+        "id": "exam-3",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "無掌紅水腫。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心肺",
+        "cost": 10,
+        "result": "清規則。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-hepatitis-screening-diff-1",
+      "name": "既往感染已清除",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-hepatitis-screening-diff-2",
+      "name": "偽陽性",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-hepatitis-screening-diff-3",
+      "name": "酒精性肝病",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-hepatitis-screening-diff-4",
+      "name": "脂肪肝",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "hepatitis-screening",
+    "name": "B/C肝篩檢陽性連結照護",
+    "englishName": "HBV/HCV screening linkage",
+    "keyClues": [
+      "抗體陽性確認病毒量",
+      "無症狀可能慢性",
+      "評估纖維化",
+      "家人篩檢疫苗"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-hepatitis-screening-inv-1",
+      "name": "HCV RNA",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 120,
+      "result": "確認活動感染。",
+      "interpretation": "抗體非仍有病毒需RNA。"
+    },
+    {
+      "id": "family-medicine-catalog-hepatitis-screening-inv-2",
+      "name": "HBsAg B肝指標",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 60,
+      "result": "安排B肝篩檢。",
+      "interpretation": "終身一次完整。"
+    },
+    {
+      "id": "family-medicine-catalog-hepatitis-screening-inv-3",
+      "name": "肝功能血小板",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "肝略高血小板待查。",
+      "interpretation": "活動纖維化線索。"
+    },
+    {
+      "id": "family-medicine-catalog-hepatitis-screening-inv-4",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 30,
+      "result": "評估型態腫瘤。",
+      "interpretation": "脂肪肝硬化腫塊。"
+    },
+    {
+      "id": "family-medicine-catalog-hepatitis-screening-inv-5",
+      "name": "纖維化評估",
+      "category": "specialist",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 30,
+      "result": "非侵入評估。",
+      "interpretation": "治療追蹤強度。"
+    },
+    {
+      "id": "family-medicine-catalog-hepatitis-screening-inv-6",
+      "name": "家人盤點",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "未篩疫苗不清。",
+      "interpretation": "家人檢查疫苗。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "HCV RNA B肝確認轉肝膽抗病毒評估",
+      "傳染途徑避共用針具用品家人篩檢",
+      "戒酒體重血糖肝癌追蹤盤點"
+    ],
+    "disposition": "門診轉肝膽連結照護家人篩檢",
+    "avoid": [
+      "只看抗體宣告硬化",
+      "保肝偏方延誤治療"
+    ],
+    "consultation": [
+      "肝膽胃腸科"
+    ],
+    "followUp": [
+      "病毒超音波治療評估",
+      "家人篩檢疫苗"
+    ],
+    "redFlags": [
+      "黃疸腹水意識變",
+      "吐血黑便",
+      "體重降右上腹腫塊"
+    ]
+  },
+  "explanation": "抗體曾暴露需RNA確認活動，既往清除偽陽性可能。酒精脂肪肝共存加重。下一步病毒B肝肝功能超音波纖維化家人照護，抗病毒可治癒多數。",
+  "sources": [
+    {
+      "title": "成人預防保健",
+      "publisher": "衛生福利部國民健康署",
+      "url": "https://www.hpa.gov.tw/189/s",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，敘述與數值虛構，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

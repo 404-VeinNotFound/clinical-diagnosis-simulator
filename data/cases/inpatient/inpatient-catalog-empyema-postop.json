@@ -1,0 +1,264 @@
+{
+  "id": "inpatient-catalog-empyema-postop",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "胸手術後持續發燒與引流膿性",
+  "chiefComplaint": "「手術後一直發燒，胸口痛，引流液變得很濁。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肺部/感染",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "胸腔手術後"
+    ],
+    "medications": [
+      "抗生素治療中"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "胸腔手術後第7天，病患持續發燒、胸痛、喘，胸管引流液混濁，白血球高。",
+    "vitals": {
+      "temp": [
+        38.3,
+        39.2
+      ],
+      "hr": [
+        108,
+        126
+      ],
+      "sbp": [
+        104,
+        128
+      ],
+      "dbp": [
+        60,
+        80
+      ],
+      "spo2": [
+        90,
+        94
+      ],
+      "rr": [
+        23,
+        29
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "手術與時程",
+        "cost": 5,
+        "result": "胸腔手術後一週，發燒未退。"
+      },
+      {
+        "id": "h2",
+        "label": "胸痛與喘",
+        "cost": 5,
+        "result": "右胸痛，呼吸淺快。"
+      },
+      {
+        "id": "h3",
+        "label": "引流變化",
+        "cost": 5,
+        "result": "胸管引流液混濁、量減少。"
+      },
+      {
+        "id": "h4",
+        "label": "咳嗽痰液",
+        "cost": 5,
+        "result": "咳嗽，痰黃綠色。"
+      },
+      {
+        "id": "h5",
+        "label": "抗生素反應",
+        "cost": 5,
+        "result": "已用抗生素仍高燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "右肺呼吸音減弱，局部囉音。"
+      },
+      {
+        "id": "e2",
+        "label": "胸管檢查",
+        "cost": 10,
+        "result": "引流液混濁膿樣，管路通暢性待確認。"
+      },
+      {
+        "id": "e3",
+        "label": "傷口檢查",
+        "cost": 10,
+        "result": "胸部傷口周圍紅腫壓痛。"
+      },
+      {
+        "id": "e4",
+        "label": "全身狀態",
+        "cost": 10,
+        "result": "發燒、心跳快，尿量稍減。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-empyema-postop-diff-1",
+      "name": "肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-empyema-postop-diff-2",
+      "name": "吻合口漏",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-empyema-postop-diff-3",
+      "name": "血胸",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-empyema-postop-diff-4",
+      "name": "肺膿瘍",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "empyema-postop",
+    "name": "術後膿胸",
+    "englishName": "Postoperative empyema",
+    "keyClues": [
+      "胸手術後持續發燒胸痛",
+      "引流液混濁膿樣",
+      "白血球高",
+      "抗生素後仍未改善"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "胸部CT合併顯影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 60,
+      "timeMinutes": 60,
+      "result": "右側肋膜腔分隔液體聚集，肋膜增厚，引流管未完全涵蓋。",
+      "interpretation": "評估未引流感染腔室與處置方式。"
+    },
+    {
+      "id": "inv-2",
+      "name": "肋膜液分析、革蘭氏染色與培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 1440,
+      "result": "液體混濁，白血球極高，染色見革蘭氏陽性球菌。",
+      "interpretation": "支持肋膜腔感染，指導抗生素。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC、CRP與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 40,
+      "result": "白血球與CRP高，乳酸輕升。",
+      "interpretation": "感染嚴重度評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "已抽取待結果。",
+      "interpretation": "評估菌血症。"
+    },
+    {
+      "id": "inv-5",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "右側液體與肺受壓。",
+      "interpretation": "追蹤液體與管路位置。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血氧/動脈血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "中度低血氧。",
+      "interpretation": "氧療與監測層級決策。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "給氧、監測敗血症徵象，培養後調整廣效抗生素",
+      "緊急胸外科評估引流是否足夠、追加引流或手術清創",
+      "確認胸管通暢與位置，記錄引流量"
+    ],
+    "disposition": "高依賴或加護監測，視氧合灌流",
+    "avoid": [
+      "勿僅換抗生素而不處理未引流腔室",
+      "勿自行拔除胸管"
+    ],
+    "consultation": [
+      "胸腔外科",
+      "感染科",
+      "介入性放射科"
+    ],
+    "followUp": [
+      "體溫、引流量與影像變化",
+      "培養與抗生素降階"
+    ],
+    "redFlags": [
+      "血壓下降、氧氣需求上升",
+      "引流突然停止且喘加劇"
+    ]
+  },
+  "explanation": "胸手術後持續發燒、胸痛、混濁膿樣引流與分隔液體，指向膿胸。肺炎浸潤在肺實質；吻合口漏需看手術部位與內容物；血胸液體血性；肺膿瘍在肺內。抗生素之外，有效引流與胸外科評估是來源控制核心。",
+  "sources": [
+    {
+      "title": "Surviving Sepsis Campaign Guidelines 2021",
+      "publisher": "Society of Critical Care Medicine",
+      "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021",
+      "sourceRegion": "global",
+      "country": "International",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

@@ -1,0 +1,273 @@
+{
+  "id": "inpatient-catalog-delayed-gastric-emptying",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "胰臟手術後持續嘔吐無法進食",
+  "chiefComplaint": "胰臟手術後吃什麼吐什麼，鼻胃管引流很多。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "術後",
+    "嘔吐",
+    "營養",
+    "腸胃"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "胰臟手術後"
+    ],
+    "medications": [
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病人胰臟手術後多日仍噁心嘔吐、無法進食，鼻胃管引流量高，團隊需區分胃排空延遲與吻合口狹窄、胰瘻或腹腔膿瘍。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.6
+      ],
+      "hr": [
+        92,
+        112
+      ],
+      "sbp": [
+        112,
+        138
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-delayed-gastric-emptying-h-1",
+        "label": "進食情形",
+        "cost": 5,
+        "result": "少量進食即嘔吐，數日無法建立飲食。"
+      },
+      {
+        "id": "inpatient-catalog-delayed-gastric-emptying-h-2",
+        "label": "鼻胃管量",
+        "cost": 5,
+        "result": "引流量高，夾管後腹脹嘔吐。"
+      },
+      {
+        "id": "inpatient-catalog-delayed-gastric-emptying-h-3",
+        "label": "腹痛",
+        "cost": 5,
+        "result": "上腹脹痛，無劇烈疼痛。"
+      },
+      {
+        "id": "inpatient-catalog-delayed-gastric-emptying-h-4",
+        "label": "發燒",
+        "cost": 5,
+        "result": "無高燒，傷口引流液無明顯異常。"
+      },
+      {
+        "id": "inpatient-catalog-delayed-gastric-emptying-h-5",
+        "label": "體重營養",
+        "cost": 5,
+        "result": "食慾差，體重下降。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-delayed-gastric-emptying-e-1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "上腹膨脹、壓痛輕微，腸音存在。"
+      },
+      {
+        "id": "inpatient-catalog-delayed-gastric-emptying-e-2",
+        "label": "傷口與引流",
+        "cost": 10,
+        "result": "傷口乾燥，引流液量中等、顏色淡。"
+      },
+      {
+        "id": "inpatient-catalog-delayed-gastric-emptying-e-3",
+        "label": "體液狀態",
+        "cost": 10,
+        "result": "黏膜略乾。"
+      },
+      {
+        "id": "inpatient-catalog-delayed-gastric-emptying-e-4",
+        "label": "全身",
+        "cost": 10,
+        "result": "疲倦，無黃疸加重。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-delayed-gastric-emptying-diff-1",
+      "name": "吻合口狹窄",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-delayed-gastric-emptying-diff-2",
+      "name": "腸麻痺",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-delayed-gastric-emptying-diff-3",
+      "name": "胰瘻",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-delayed-gastric-emptying-diff-4",
+      "name": "腹腔膿瘍",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "delayed-gastric-emptying",
+    "name": "胃排空延遲",
+    "englishName": "Delayed gastric emptying",
+    "keyClues": [
+      "胰臟手術後持續嘔吐",
+      "鼻胃管引流量高",
+      "影像無機械性狹窄",
+      "無高燒或膿瘍徵象"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-delayed-gastric-emptying-inv-1",
+      "name": "腹部CT/上消化道造影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "胃擴張、排空延遲，吻合口通暢，無膿瘍。",
+      "interpretation": "區分功能性排空延遲與狹窄。"
+    },
+    {
+      "id": "inpatient-catalog-delayed-gastric-emptying-inv-2",
+      "name": "電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "低鉀、低氯、代謝性鹼中毒傾向。",
+      "interpretation": "嘔吐與引流流失所致。"
+    },
+    {
+      "id": "inpatient-catalog-delayed-gastric-emptying-inv-3",
+      "name": "營養評估",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白蛋白偏低、攝取不足。",
+      "interpretation": "規劃營養支持。"
+    },
+    {
+      "id": "inpatient-catalog-delayed-gastric-emptying-inv-4",
+      "name": "引流液澱粉酶",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 60,
+      "result": "引流液澱粉酶未明顯升高。",
+      "interpretation": "降低胰瘻可能性。"
+    },
+    {
+      "id": "inpatient-catalog-delayed-gastric-emptying-inv-5",
+      "name": "全血球與CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "發炎指標輕微上升。",
+      "interpretation": "評估感染。"
+    },
+    {
+      "id": "inpatient-catalog-delayed-gastric-emptying-inv-6",
+      "name": "血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "血糖偏高。",
+      "interpretation": "高血糖會延遲胃排空。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "鼻胃管減壓、禁食或少量清流質，矯正電解質與血糖",
+      "營養支持評估，必要時腸道或靜脈營養",
+      "評估促蠕動藥物與逐步進食計畫"
+    ],
+    "disposition": "病房續住院，營養與外科共同照護",
+    "avoid": [
+      "強行大量進食",
+      "忽略電解質與血糖"
+    ],
+    "consultation": [
+      "外科原手術團隊",
+      "營養團隊",
+      "腸胃科"
+    ],
+    "followUp": [
+      "鼻胃管量與進食耐受度",
+      "電解質、血糖與體重"
+    ],
+    "redFlags": [
+      "高燒、腹痛惡化",
+      "引流液變混濁或量驟增",
+      "嘔吐物帶血"
+    ]
+  },
+  "explanation": "胰臟手術後持續嘔吐、鼻胃管量高，影像顯示胃擴張排空延遲但吻合口通暢，符合胃排空延遲。需排除吻合口狹窄、腸麻痺、胰瘻與膿瘍。處置以減壓、電解質與血糖矯正、營養支持為主，多數隨時間改善。",
+  "sources": [
+    {
+      "title": "達文西機械手臂胰十二指腸切除手術說明書",
+      "publisher": "臺北榮民總醫院",
+      "url": "https://wd.vghtpe.gov.tw/gs/files/pancreat_rober10308.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

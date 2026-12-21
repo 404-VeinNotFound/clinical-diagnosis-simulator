@@ -1,0 +1,295 @@
+{
+  "id": "emergency-catalog-cardiogenic-shock-mi",
+  "version": 1,
+  "setting": "emergency",
+  "title": "胸痛後血壓下降、肺水腫與意識差",
+  "chiefComplaint": "家屬表示：「胸痛之後越來越喘，人也叫不太醒。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "胸痛",
+    "休克",
+    "肺水腫",
+    "急性冠心症"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "糖尿病",
+      "抽菸史"
+    ],
+    "medications": [
+      "降血壓與降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年長病患胸痛數小時後血壓下降、呼吸困難，雙肺濕囉音，皮膚冷濕，意識遲鈍，被緊急送入急診。",
+    "vitals": {
+      "temp": [
+        36.0,
+        36.7
+      ],
+      "hr": [
+        110,
+        132
+      ],
+      "sbp": [
+        72,
+        92
+      ],
+      "dbp": [
+        46,
+        62
+      ],
+      "spo2": [
+        85,
+        92
+      ],
+      "rr": [
+        26,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "胸痛約四小時前開始，壓迫感放射至左臂，之後逐漸喘與頭暈。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀特徵",
+        "cost": 5,
+        "result": "疼痛持續未緩解，休息與胃藥無效。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "伴隨冒冷汗、噁心、呼吸困難，近一小時意識遲鈍。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、糖尿病、抽菸多年；無藥物過敏。"
+      },
+      {
+        "id": "history-5",
+        "label": "危險因子與接觸史",
+        "cost": 5,
+        "result": "無外傷、手術、長途旅行或下肢單側腫痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "皮膚與脈搏",
+        "cost": 10,
+        "result": "皮膚冷濕蒼白，脈搏快而弱，微血管回填延遲。"
+      },
+      {
+        "id": "exam-2",
+        "label": "肺部檢查",
+        "cost": 10,
+        "result": "雙肺滿布濕囉音，呼吸急促費力。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心臟與頸部",
+        "cost": 10,
+        "result": "心跳快，頸靜脈怒張，可聞第三心音。"
+      },
+      {
+        "id": "exam-4",
+        "label": "神經學檢查",
+        "cost": 10,
+        "result": "意識遲鈍，對呼喚反應慢，四肢肌力對稱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-cardiogenic-shock-mi-diff-1",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-cardiogenic-shock-mi-diff-2",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-cardiogenic-shock-mi-diff-3",
+      "name": "主動脈剝離",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-cardiogenic-shock-mi-diff-4",
+      "name": "出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "cardiogenic-shock-mi",
+    "name": "心肌梗塞後心因性休克",
+    "englishName": "Cardiogenic shock post-MI",
+    "keyClues": [
+      "冷濕皮膚",
+      "乳酸高",
+      "ECG缺血",
+      "胸痛後低血壓",
+      "冷濕皮膚與肺水腫"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "12導程心電圖與肌鈣蛋白",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "前壁導程 ST 上升，肌鈣蛋白顯著上升。",
+      "interpretation": "急性心肌缺血壞死的證據，需緊急再灌流。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "床邊心臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "左心室前壁運動消失，收縮功能嚴重減弱，無心包積液。",
+      "interpretation": "大範圍心肌受損解釋低輸出休克。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "乳酸與血液氣體",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "乳酸明顯上升，代謝性酸中毒，血氧低。",
+      "interpretation": "組織灌流不足與肺水腫嚴重度。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "血液常規、凝血與生化",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "腎功能上升，血糖高，凝血正常。",
+      "interpretation": "介入治療與器官灌流評估。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "雙側肺水腫，心影擴大，縱膈未變寬。",
+      "interpretation": "支持心因性肺水腫，不支持主動脈病變為主。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "連續監測與尿量",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "血壓低、尿量少，心電監測偶見心室早期收縮。",
+      "interpretation": "休克與心律不整風險監測。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即啟動緊急再灌流評估與心導管團隊，監測並建立靜脈通路。",
+      "依專科指示使用升壓藥維持灌流，評估呼吸支持與機械循環支持適應症。",
+      "入住加護病房，處理肺水腫、心律不整與器官灌流，備妥復甦設備。"
+    ],
+    "avoid": [
+      "不要因血壓低而延誤再灌流評估",
+      "避免大量輸液加重肺水腫"
+    ],
+    "consultation": [
+      "心臟內科（心導管團隊）",
+      "重症醫學科"
+    ],
+    "disposition": "緊急心導管後加護病房",
+    "followUp": [
+      "心衰竭與心律不整監測",
+      "二級預防藥物與復健規劃"
+    ],
+    "redFlags": [
+      "意識再惡化、心律不整",
+      "血氧下降或血壓再降",
+      "尿量減少、乳酸上升"
+    ]
+  },
+  "explanation": "持續壓迫性胸痛後出現低血壓、肺水腫、冷濕皮膚與意識差，顯示心肌梗塞已進展為心因性休克。敗血症、肺栓塞、主動脈剝離與出血皆可休克，但心電圖與肌鈣蛋白、超音波區域壁運動異常指向心肌大範圍受損。救命核心是盡快再灌流合併灌流與呼吸支持。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "高雄榮民總醫院重症醫學部-心臟重症",
+      "publisher": "高雄榮民總醫院",
+      "url": "https://org.vghks.gov.tw/ccm/cp.aspx?n=26D5C74C3EE14147",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

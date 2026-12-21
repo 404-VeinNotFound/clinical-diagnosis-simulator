@@ -1,0 +1,267 @@
+{
+  "id": "inpatient-catalog-tumor-lysis-syndrome",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "化療後少尿與心悸",
+  "chiefComplaint": "「化療後尿變很少，心跳怪怪的、全身無力。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "化療/免疫抑制",
+    "住院併發症",
+    "化療",
+    "電解質",
+    "急性腎損傷"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "淋巴瘤腫瘤負荷大",
+      "化療剛開始"
+    ],
+    "medications": [
+      "化療藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高腫瘤負荷淋巴瘤病患化療後兩天少尿、噁心無力，心電圖監測出現變化，檢驗顯示多項電解質異常。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.4
+      ],
+      "hr": [
+        96,
+        122
+      ],
+      "sbp": [
+        118,
+        142
+      ],
+      "dbp": [
+        68,
+        88
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "腫瘤與化療",
+        "cost": 5,
+        "result": "腫瘤體積大，化療後第二天發病。"
+      },
+      {
+        "id": "h2",
+        "label": "尿量變化",
+        "cost": 5,
+        "result": "尿量明顯減少，體重上升。"
+      },
+      {
+        "id": "h3",
+        "label": "肌肉症狀",
+        "cost": 5,
+        "result": "無力、肌肉抽痛，無大量運動或壓傷。"
+      },
+      {
+        "id": "h4",
+        "label": "預防措施",
+        "cost": 5,
+        "result": "輸液量不足，尿酸預防藥未規律。"
+      },
+      {
+        "id": "h5",
+        "label": "阻塞症狀",
+        "cost": 5,
+        "result": "無排尿困難或腰痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "體液狀態",
+        "cost": 10,
+        "result": "輕度水腫，頸靜脈飽滿。"
+      },
+      {
+        "id": "e2",
+        "label": "心臟節律",
+        "cost": 10,
+        "result": "心跳不規則感，脈搏快。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部淋巴結",
+        "cost": 10,
+        "result": "腹部腫塊與淋巴結腫大。"
+      },
+      {
+        "id": "e4",
+        "label": "神經肌肉",
+        "cost": 10,
+        "result": "肌力減弱，反射正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-tumor-lysis-syndrome-diff-1",
+      "name": "敗血症 AKI",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-tumor-lysis-syndrome-diff-2",
+      "name": "橫紋肌溶解",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-tumor-lysis-syndrome-diff-3",
+      "name": "藥物腎毒性",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-tumor-lysis-syndrome-diff-4",
+      "name": "阻塞性腎病",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "tumor-lysis-syndrome",
+    "name": "腫瘤溶解症候群",
+    "englishName": "Tumor lysis syndrome",
+    "keyClues": [
+      "高腫瘤負荷化療後發病",
+      "高鉀高磷低鈣高尿酸",
+      "肌酸酐上升少尿",
+      "LDH 高"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "電解質、鈣磷鎂",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鉀磷明顯上升，鈣下降。",
+      "interpretation": "典型代謝組合，需緊急矯正。"
+    },
+    {
+      "id": "inv-2",
+      "name": "尿酸與 LDH",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "尿酸與 LDH 極高。",
+      "interpretation": "支持大量腫瘤細胞溶解。"
+    },
+    {
+      "id": "inv-3",
+      "name": "腎功能與尿量",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐快速上升，少尿。",
+      "interpretation": "評估透析需求。"
+    },
+    {
+      "id": "inv-4",
+      "name": "心電圖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "高鉀相關 T 波變化。",
+      "interpretation": "監測致命心律不整。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血氣與 CBC",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "代謝性酸中毒。",
+      "interpretation": "酸中毒加重高鉀。"
+    },
+    {
+      "id": "inv-6",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "無腎盂積水。",
+      "interpretation": "排除阻塞性腎病。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "積極輸液（心腎功能許可下）並嚴密出入量與心電監測",
+      "緊急矯正高鉀，評估 rasburicase/allopurinol 與透析",
+      "每數小時追蹤電解質、尿酸與腎功能"
+    ],
+    "disposition": "加護或高依賴病房監測",
+    "avoid": [
+      "勿給含鉀輸液或腎毒性藥物",
+      "勿只補鈣而忽略高磷與整體代謝"
+    ],
+    "consultation": [
+      "血液腫瘤科",
+      "腎臟科",
+      "重症醫學科"
+    ],
+    "followUp": [
+      "電解質與腎功能趨勢",
+      "後續化療預防策略"
+    ],
+    "redFlags": [
+      "心律不整、尿量持續減少",
+      "鈣磷異常加重或抽搐"
+    ]
+  },
+  "explanation": "高腫瘤負荷化療後高鉀、高磷、低鈣、高尿酸與急性腎損傷，符合腫瘤溶解症候群。敗血症 AKI 無此代謝組合；橫紋肌溶解 CK 極高；藥物腎毒性與阻塞需病史影像排除。輸液、降尿酸、矯正電解質與透析評估須同步。",
+  "sources": [
+    {
+      "title": "亞舍拉注射劑藥品仿單",
+      "publisher": "衛生福利部食品藥物管理署藥品仿單查詢",
+      "url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_60f359dc-5521-4734-8a93-8ea7a3b06da0",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

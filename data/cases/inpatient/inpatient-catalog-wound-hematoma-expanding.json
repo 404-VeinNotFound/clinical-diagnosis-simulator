@@ -1,0 +1,290 @@
+{
+  "id": "inpatient-catalog-wound-hematoma-expanding",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "傷口腫痛瘀青一直擴大",
+  "chiefComplaint": "術後第 2 天傷口越來越腫、瘀青範圍擴大，病人說繃緊疼痛。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "傷口",
+    "出血",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "疝氣修補術後",
+      "心房顫動"
+    ],
+    "medications": [
+      "口服抗凝藥（術後已恢復）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "疝氣修補術後第 2 天，傷口下方腫塊逐漸變大、皮膚瘀青，敷料有少量滲血，病人有在服用抗凝藥。",
+    "vitals": {
+      "temp": [
+        36.9,
+        37.5
+      ],
+      "hr": [
+        88,
+        104
+      ],
+      "sbp": [
+        116,
+        136
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        13,
+        19
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "腫塊變化",
+        "cost": 5,
+        "result": "術後當晚小腫塊，兩天內逐漸擴大，疼痛繃緊。"
+      },
+      {
+        "id": "h2",
+        "label": "滲血情形",
+        "cost": 5,
+        "result": "敷料少量暗紅滲血，無膿液或異味。"
+      },
+      {
+        "id": "h3",
+        "label": "抗凝用藥",
+        "cost": 5,
+        "result": "術後第 1 天恢復口服抗凝藥，未曾漏服或加倍。"
+      },
+      {
+        "id": "h4",
+        "label": "發燒症狀",
+        "cost": 5,
+        "result": "無發燒寒顫，傷口不熱。"
+      },
+      {
+        "id": "h5",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "無頭暈心悸，尿量正常。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "傷口視診",
+        "cost": 10,
+        "result": "傷口下方隆起腫塊，瘀青擴及周圍皮膚。"
+      },
+      {
+        "id": "e2",
+        "label": "觸診",
+        "cost": 10,
+        "result": "腫塊張力高、壓痛，無波動感或捻髮音。"
+      },
+      {
+        "id": "e3",
+        "label": "皮膚溫度",
+        "cost": 10,
+        "result": "腫塊表面溫度正常，無明顯紅熱。"
+      },
+      {
+        "id": "e4",
+        "label": "全身評估",
+        "cost": 10,
+        "result": "臉色正常，四肢溫暖，無其他出血點。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-wound-hematoma-expanding-diff-1",
+      "name": "傷口感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-wound-hematoma-expanding-diff-2",
+      "name": "漿液腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-wound-hematoma-expanding-diff-3",
+      "name": "疝氣",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-wound-hematoma-expanding-diff-4",
+      "name": "蜂窩組織炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "wound-hematoma-expanding",
+    "name": "傷口血腫擴大",
+    "englishName": "Expanding wound hematoma",
+    "keyClues": [
+      "抗凝藥",
+      "傷口張力",
+      "滲血"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "血紅素趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "Hb 較術前下降 1.2 g/dL，目前穩定。",
+      "interpretation": "評估失血量與是否持續出血。"
+    },
+    {
+      "id": "inv2",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "凝血時間延長，與抗凝藥作用相符。",
+      "interpretation": "確認抗凝強度是否過高。"
+    },
+    {
+      "id": "inv3",
+      "name": "傷口超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "皮下液體積聚，內含回音碎屑，無明顯血流訊號。",
+      "interpretation": "區分血腫、漿液腫與膿瘍。"
+    },
+    {
+      "id": "inv4",
+      "name": "血液常規與 CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "WBC 正常，CRP 輕度上升。",
+      "interpretation": "不支持感染為主因。"
+    },
+    {
+      "id": "inv5",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐正常。",
+      "interpretation": "評估抗凝藥代謝與逆轉選項。"
+    },
+    {
+      "id": "inv6",
+      "name": "傷口滲液培養",
+      "category": "microbiology",
+      "priority": "optional",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "滲液送培養，無菌生長。",
+      "interpretation": "排除合併感染。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "局部壓迫並抬高、冰敷評估，標記腫塊範圍連續觀察。",
+      "與原團隊討論暫停或調整抗凝藥，評估是否需逆轉。",
+      "腫塊持續擴大、皮膚受壓或血紅素下降時，外科引流或探查止血。"
+    ],
+    "avoid": [
+      "未評估抗凝狀態就切開引流",
+      "熱敷腫塊加速擴大"
+    ],
+    "consultation": [
+      "外科",
+      "藥師"
+    ],
+    "disposition": "住院觀察腫塊與血紅素穩定後出院，門診追蹤傷口。",
+    "followUp": [
+      "傷口腫塊大小與瘀青變化",
+      "抗凝藥重新啟用時機"
+    ],
+    "redFlags": [
+      "腫塊快速擴大或皮膚發黑",
+      "頭暈低血壓",
+      "發燒、傷口紅熱滲膿"
+    ]
+  },
+  "explanation": "術後傷口腫塊張力高、瘀青擴大、滲血，合併抗凝藥使用與超音波液體積聚含碎屑，符合傷口血腫擴大。感染通常有紅熱、發燒與膿液，漿液腫則清亮無瘀青。處置重點是壓迫、抗凝評估與必要時引流。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "骨科傷口照護注意事項",
+      "publisher": "中國醫藥大學附設醫院",
+      "url": "https://www.cmuh.cmu.edu.tw/HealthEdus/Detail?no=7348",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

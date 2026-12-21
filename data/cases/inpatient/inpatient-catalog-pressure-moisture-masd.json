@@ -1,0 +1,293 @@
+{
+  "id": "inpatient-catalog-pressure-moisture-masd",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "腹瀉後臀部瀰漫紅疹",
+  "chiefComplaint": "長者腹瀉多日後臀部整片發紅破皮，家屬擔心是壓瘡惡化。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "皮膚損傷",
+    "失禁",
+    "腹瀉",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      75,
+      96
+    ],
+    "sex": "any",
+    "background": [
+      "腹瀉",
+      "尿糞失禁"
+    ],
+    "medications": [
+      "抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院長者因抗生素後腹瀉、失禁，臀部與會陰出現瀰漫不規則紅疹與淺層糜爛，但薦骨骨突處反而較輕。",
+    "vitals": {
+      "temp": [
+        36.7,
+        37.5
+      ],
+      "hr": [
+        84,
+        100
+      ],
+      "sbp": [
+        110,
+        130
+      ],
+      "dbp": [
+        62,
+        78
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        15,
+        21
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "腹瀉情形",
+        "cost": 5,
+        "result": "每日水瀉多次，糞便常沾染臀部皮膚。"
+      },
+      {
+        "id": "h2",
+        "label": "皮膚變化",
+        "cost": 5,
+        "result": "臀部整片發紅、刺痛，邊界不規則。"
+      },
+      {
+        "id": "h3",
+        "label": "翻身狀況",
+        "cost": 5,
+        "result": "有定時翻身，薦部受壓時間不長。"
+      },
+      {
+        "id": "h4",
+        "label": "用藥變化",
+        "cost": 5,
+        "result": "近期使用抗生素後開始腹瀉。"
+      },
+      {
+        "id": "h5",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "無發燒，食慾稍差，口渴增加。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "皮膚分布",
+        "cost": 10,
+        "result": "紅疹瀰漫於臀部、會陰與皮膚皺褶，呈不規則邊界。"
+      },
+      {
+        "id": "e2",
+        "label": "骨突處",
+        "cost": 10,
+        "result": "薦骨正上方僅輕微發紅，無深傷口。"
+      },
+      {
+        "id": "e3",
+        "label": "糜爛型態",
+        "cost": 10,
+        "result": "多處淺層糜爛、潮濕浸軟，無壞死組織。"
+      },
+      {
+        "id": "e4",
+        "label": "周邊徵象",
+        "cost": 10,
+        "result": "無明顯熱感、膿液或衛星膿疱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-pressure-moisture-masd-diff-1",
+      "name": "二級壓傷",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-pressure-moisture-masd-diff-2",
+      "name": "念珠菌感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-pressure-moisture-masd-diff-3",
+      "name": "接觸性皮膚炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-pressure-moisture-masd-diff-4",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "pressure-moisture-masd",
+    "name": "潮濕相關皮膚損傷與壓傷混淆",
+    "englishName": "Moisture-associated skin damage vs pressure injury",
+    "keyClues": [
+      "潮濕刺激",
+      "邊界不規則",
+      "腹瀉"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "皮膚分布評估",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "病灶以潮濕接觸區為主，骨突處較輕。",
+      "interpretation": "分布型態較符合潮濕刺激而非受壓。"
+    },
+    {
+      "id": "inv2",
+      "name": "糞便與腹瀉原因評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "糞便檢驗送驗，評估感染與藥物因素。",
+      "interpretation": "治療腹瀉源頭才能改善皮膚。"
+    },
+    {
+      "id": "inv3",
+      "name": "傷口分級",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "淺層糜爛，無深層組織缺損。",
+      "interpretation": "不宜直接以深級壓傷處理。"
+    },
+    {
+      "id": "inv4",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "鈉鉀輕度異常，肌酸酐上升。",
+      "interpretation": "腹瀉造成水分電解質流失。"
+    },
+    {
+      "id": "inv5",
+      "name": "皮膚真菌評估",
+      "category": "procedure",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "無典型衛星病灶。",
+      "interpretation": "目前較不支持念珠菌感染為主因。"
+    },
+    {
+      "id": "inv6",
+      "name": "營養評估",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白蛋白偏低。",
+      "interpretation": "營養支持有助皮膚修復。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "溫和清潔後使用皮膚隔離保護，減少糞尿接觸。",
+      "加強失禁管理與更換頻率，同時維持翻身減壓。",
+      "評估並治療腹瀉原因，補充水分電解質。"
+    ],
+    "avoid": [
+      "用力刷洗糜爛皮膚",
+      "把所有紅疹都當壓傷而忽略腹瀉",
+      "長時間包覆潮濕尿布"
+    ],
+    "consultation": [
+      "傷口照護團隊",
+      "腸胃科（視腹瀉原因）"
+    ],
+    "disposition": "住院治療腹瀉與皮膚損傷，改善後指導家屬失禁皮膚照護。",
+    "followUp": [
+      "腹瀉次數與皮膚範圍",
+      "水分電解質",
+      "失禁照護執行"
+    ],
+    "redFlags": [
+      "紅腫熱痛擴大、發燒",
+      "出現膿疱或深傷口",
+      "腹瀉加重、脫水"
+    ]
+  },
+  "explanation": "瀰漫不規則紅疹集中於潮濕接觸區、骨突處較輕，合併腹瀉失禁，符合潮濕相關皮膚損傷，而非典型壓傷。念珠菌感染常有衛星病灶，接觸性皮膚炎與新接觸物相關。處置核心是隔離保護、失禁管理、減壓並治療腹瀉。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Pressure ulcers: prevention and management",
+      "publisher": "National Institute for Health and Care Excellence",
+      "url": "https://www.nice.org.uk/guidance/cg179/chapter/Recommendations",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "country": "Global",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "id": "inpatient-catalog-post-biopsy-bleed",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "腎臟切片後腰痛血尿血壓降",
+  "chiefComplaint": "病人腎臟切片後腰痛、尿變紅，血壓也下降。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腎臟切片",
+    "出血",
+    "血尿",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "蛋白尿待查",
+      "高血壓"
+    ],
+    "medications": [
+      "抗血小板藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "接受腎臟切片的住院病人，術後數小時腰痛、肉眼血尿、血壓下降，術前抗血小板藥未完全停用。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        104,
+        124
+      ],
+      "sbp": [
+        92,
+        112
+      ],
+      "dbp": [
+        54,
+        70
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        23
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "切片經過",
+        "cost": 5,
+        "result": "下午完成腎臟切片，初期僅輕微腰痠。"
+      },
+      {
+        "id": "h2",
+        "label": "症狀變化",
+        "cost": 5,
+        "result": "晚間腰痛加重，尿液鮮紅含血塊。"
+      },
+      {
+        "id": "h3",
+        "label": "用藥狀況",
+        "cost": 5,
+        "result": "抗血小板藥僅停一天就接受切片。"
+      },
+      {
+        "id": "h4",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "頭暈、心悸，無發燒。"
+      },
+      {
+        "id": "h5",
+        "label": "尿量變化",
+        "cost": 5,
+        "result": "尿量減少，排尿時有血塊。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腰部檢查",
+        "cost": 10,
+        "result": "右腰壓痛，切片處無明顯外出血。"
+      },
+      {
+        "id": "e2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部輕脹，無反彈痛。"
+      },
+      {
+        "id": "e3",
+        "label": "尿液外觀",
+        "cost": 10,
+        "result": "鮮紅血尿。"
+      },
+      {
+        "id": "e4",
+        "label": "灌流評估",
+        "cost": 10,
+        "result": "臉色蒼白，皮膚稍涼。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-post-biopsy-bleed-diff-1",
+      "name": "尿道感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-post-biopsy-bleed-diff-2",
+      "name": "結石絞痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-post-biopsy-bleed-diff-3",
+      "name": "肌肉痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-post-biopsy-bleed-diff-4",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "post-biopsy-bleed",
+    "name": "腎臟切片後出血",
+    "englishName": "Post renal biopsy bleeding",
+    "keyClues": [
+      "血紅素下降",
+      "腎周血腫",
+      "抗血小板未停"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "血液常規",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "Hb 由 12.4 降至 9.8 g/dL。",
+      "interpretation": "證實急性失血。"
+    },
+    {
+      "id": "inv2",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐上升，鉀輕升。",
+      "interpretation": "腎功能受影響需監測。"
+    },
+    {
+      "id": "inv3",
+      "name": "腎臟超音波／CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "右腎周圍血腫，活動性出血徵象。",
+      "interpretation": "定位出血與血腫範圍。"
+    },
+    {
+      "id": "inv4",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "大量紅血球。",
+      "interpretation": "與血尿表現一致。"
+    },
+    {
+      "id": "inv5",
+      "name": "凝血功能與血型",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "凝血正常，已備血。",
+      "interpretation": "輸血與介入前準備。"
+    },
+    {
+      "id": "inv6",
+      "name": "尿量監測",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "每小時尿量減少。",
+      "interpretation": "評估阻塞與腎灌流。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "臥床休息、建立靜脈通路，評估輸液與輸血。",
+      "通知腎臟科與介入放射科，評估血管栓塞止血。",
+      "停用抗血小板藥，密切監測血壓、尿量與血紅素。"
+    ],
+    "avoid": [
+      "讓病人下床活動或用力咳嗽",
+      "只當肌肉痛給止痛藥觀察"
+    ],
+    "consultation": [
+      "腎臟科",
+      "介入放射科"
+    ],
+    "disposition": "住院密切監測，必要時栓塞止血，穩定後追蹤腎功能與切片結果。",
+    "followUp": [
+      "血紅素與血腫大小",
+      "尿量與腎功能",
+      "抗血小板藥恢復時機"
+    ],
+    "redFlags": [
+      "腰痛加劇、血壓下降",
+      "尿量驟減或血塊阻塞",
+      "頭暈意識改變"
+    ]
+  },
+  "explanation": "腎臟切片後腰痛、血尿、Hb 下降與腎周血腫，符合切片後出血。結石絞痛與肌肉痛無法解釋血紅素降幅，感染通常伴發燒。處置為臥床、輸血評估、監測尿量與介入栓塞評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "服用抗凝血劑之居家照護",
+      "publisher": "臺北榮民總醫院",
+      "url": "https://ihealth.vghtpe.gov.tw/media/766",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

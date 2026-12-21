@@ -1,0 +1,286 @@
+{
+  "id": "family-medicine-catalog-dm-prediabetes",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "健檢HbA1c 6.0%、沒有症狀",
+  "chiefComplaint": "「我沒什麼不舒服，健檢說糖化血色素6.0，這樣算糖尿病嗎？」",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "糖尿病",
+    "糖尿病前期",
+    "代謝症候群",
+    "預防",
+    "HbA1c"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      60
+    ],
+    "sex": "any",
+    "background": [
+      "腰圍偏大"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "中年病患健檢發現HbA1c輕度升高，無口渴多尿，體重與腰圍偏高，來門診詢問是否需要吃藥。",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.8
+      ],
+      "hr": [
+        68,
+        84
+      ],
+      "sbp": [
+        124,
+        140
+      ],
+      "dbp": [
+        78,
+        90
+      ],
+      "spo2": [
+        98,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "健檢結果",
+        "cost": 5,
+        "result": "HbA1c 6.0%，空腹血糖偏高但未達糖尿病標準。"
+      },
+      {
+        "id": "history-2",
+        "label": "生活型態",
+        "cost": 5,
+        "result": "久坐、外食多、含糖飲料頻繁，運動不足。"
+      },
+      {
+        "id": "history-3",
+        "label": "家族與妊娠史",
+        "cost": 5,
+        "result": "家人有糖尿病；若為女性曾詢問妊娠糖尿病史，本案無明確紀錄。"
+      },
+      {
+        "id": "history-4",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無口渴多尿、消瘦或反覆感染。"
+      },
+      {
+        "id": "history-5",
+        "label": "用藥史",
+        "cost": 5,
+        "result": "未使用類固醇，無貧血或輸血史。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "體型與腰圍",
+        "cost": 10,
+        "result": "體重過重、腰圍偏大。"
+      },
+      {
+        "id": "exam-2",
+        "label": "血壓量測",
+        "cost": 10,
+        "result": "血壓正常偏高。"
+      },
+      {
+        "id": "exam-3",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "頸部輕微黑色棘皮症。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心肺腹部",
+        "cost": 10,
+        "result": "心肺無異常，腹部柔軟。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-dm-prediabetes-diff-1",
+      "name": "糖尿病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-dm-prediabetes-diff-2",
+      "name": "甲亢",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-dm-prediabetes-diff-3",
+      "name": "貧血影響HbA1c",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-dm-prediabetes-diff-4",
+      "name": "妊娠糖尿病史",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "dm-prediabetes",
+    "name": "糖尿病前期",
+    "englishName": "Prediabetes",
+    "keyClues": [
+      "HbA1c在糖尿病前期範圍",
+      "空腹血糖介於100至125 mg/dL",
+      "代謝症候群特徵",
+      "無糖尿病典型症狀"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "糖化血色素（HbA1c）複檢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 120,
+      "result": "複檢仍在糖尿病前期範圍，未達糖尿病標準。",
+      "interpretation": "確認分類並排除檢驗波動。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "空腹血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 60,
+      "result": "空腹血糖在100至125 mg/dL之間。",
+      "interpretation": "與HbA1c一致，支持前期狀態。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "血壓、腰圍與血脂",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "腰圍與三酸甘油酯偏高，血壓偏高。",
+      "interpretation": "代謝症候群整體風險需介入。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "肝功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "ALT輕度升高。",
+      "interpretation": "提示脂肪肝可能，需生活型態與追蹤。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "全血球計數（CBC）",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 60,
+      "result": "血紅素正常。",
+      "interpretation": "排除貧血干擾HbA1c判讀。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "甲狀腺功能（TSH）",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 120,
+      "result": "TSH正常。",
+      "interpretation": "不支持甲亢造成血糖異常。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "以生活型態為主：減重目標約5至7%、每週規律有氧運動與飲食調整",
+      "控制血壓血脂與脂肪肝風險，安排定期血糖追蹤，藥物僅依風險評估"
+    ],
+    "avoid": [
+      "避免含糖飲料與極端節食",
+      "避免因無症狀就完全不追蹤"
+    ],
+    "consultation": [
+      "營養師"
+    ],
+    "disposition": "家庭醫學科門診追蹤，轉介營養與運動衛教",
+    "followUp": [
+      "每6至12個月追蹤HbA1c與代謝指標",
+      "體重、腰圍與血壓紀錄"
+    ],
+    "redFlags": [
+      "出現口渴多尿、消瘦或血糖明顯上升應回診"
+    ]
+  },
+  "explanation": "HbA1c與空腹血糖落在糖尿病前期範圍、無典型症狀且合併代謝症候群，重點是預防進展為糖尿病與心血管疾病；貧血、甲亢等因素未見。生活型態介入的效益明確，需長期追蹤而非只看單次數值。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "定期健康檢查 數據紅字莫慌張 三高異常、代謝症候群 讓專業醫事人員幫助您",
+      "publisher": "衛生福利部國民健康署",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4705&pid=17435",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、必要檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄（catalog）主題合成原創病例，病患敘述、檢查結果與數值皆為教學用虛構，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置建議。"
+  }
+}

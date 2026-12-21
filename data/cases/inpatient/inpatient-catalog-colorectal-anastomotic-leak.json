@@ -1,0 +1,290 @@
+{
+  "id": "inpatient-catalog-colorectal-anastomotic-leak",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後第 5 天心跳快、腸子不動",
+  "chiefComplaint": "大腸手術後第 5 天病人心跳 120 下、發燒腹痛，原本排氣了又脹起來，引流液混濁。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "吻合口",
+    "敗血症",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "大腸吻合術後第 5 天"
+    ],
+    "medications": [
+      "術後抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "大腸吻合術後第 5 天，病人原本恢復進食，昨起腹脹疼痛、腸麻痺未恢復，引流液變混濁，尿量減少。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.0
+      ],
+      "hr": [
+        112,
+        128
+      ],
+      "sbp": [
+        94,
+        114
+      ],
+      "dbp": [
+        54,
+        70
+      ],
+      "spo2": [
+        93,
+        96
+      ],
+      "rr": [
+        19,
+        25
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "恢復經過",
+        "cost": 5,
+        "result": "術後第 3 天排氣進食，第 5 天起腹脹疼痛、停止排氣。"
+      },
+      {
+        "id": "h2",
+        "label": "引流變化",
+        "cost": 5,
+        "result": "引流液由淡黃變混濁，帶異味，量增加。"
+      },
+      {
+        "id": "h3",
+        "label": "發燒症狀",
+        "cost": 5,
+        "result": "發燒寒顫，全身倦怠。"
+      },
+      {
+        "id": "h4",
+        "label": "尿量變化",
+        "cost": 5,
+        "result": "尿量明顯減少，口渴。"
+      },
+      {
+        "id": "h5",
+        "label": "腹部症狀",
+        "cost": 5,
+        "result": "全腹疼痛，噁心嘔吐。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹脹、瀰漫壓痛合併肌衛，腸音消失。"
+      },
+      {
+        "id": "e2",
+        "label": "引流評估",
+        "cost": 10,
+        "result": "引流液混濁，疑似糞性物質。"
+      },
+      {
+        "id": "e3",
+        "label": "傷口檢查",
+        "cost": 10,
+        "result": "傷口紅腫，少量滲液。"
+      },
+      {
+        "id": "e4",
+        "label": "灌流評估",
+        "cost": 10,
+        "result": "皮膚溫熱，心跳快，微血管回填延長。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-colorectal-anastomotic-leak-diff-1",
+      "name": "腹腔膿瘍",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-colorectal-anastomotic-leak-diff-2",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-colorectal-anastomotic-leak-diff-3",
+      "name": "SSI",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-colorectal-anastomotic-leak-diff-4",
+      "name": "腸阻塞",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "colorectal-anastomotic-leak",
+    "name": "大腸吻合口滲漏",
+    "englishName": "Colorectal anastomotic leak",
+    "keyClues": [
+      "引流混濁/糞性",
+      "CRP不降",
+      "少尿"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "腹部骨盆電腦斷層（靜脈顯影）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "吻合口周圍積液積氣，腹腔游離液體增加。",
+      "interpretation": "確認滲漏與腹腔感染範圍。"
+    },
+    {
+      "id": "inv2",
+      "name": "血液常規、CRP 與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "WBC 與 CRP 大幅上升且不降，乳酸 3.4 mmol/L。",
+      "interpretation": "CRP 不降與心跳快是早期警訊。"
+    },
+    {
+      "id": "inv3",
+      "name": "引流液分析與培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "引流液含腸道菌，肌酸酐不高。",
+      "interpretation": "支持腸內容物滲漏。"
+    },
+    {
+      "id": "inv4",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐上升。",
+      "interpretation": "急性腎損傷評估。"
+    },
+    {
+      "id": "inv5",
+      "name": "血液培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "培養送檢中。",
+      "interpretation": "評估血流感染。"
+    },
+    {
+      "id": "inv6",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "肺底擴張不全，無明確肺炎。",
+      "interpretation": "排除肺部感染為主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "禁食、輸液復甦並給予廣效抗生素，啟動敗血症處置。",
+      "緊急外科會診評估引流、再手術與造口。",
+      "密切監測血流動力、尿量與乳酸，必要時加護病房。"
+    ],
+    "avoid": [
+      "繼續進食觀察",
+      "僅升級抗生素不評估源頭控制"
+    ],
+    "consultation": [
+      "大腸直腸外科",
+      "重症醫學科",
+      "感染科"
+    ],
+    "disposition": "源頭控制後加護或高依賴病房監測。",
+    "followUp": [
+      "引流量與性質",
+      "腸道功能恢復與營養"
+    ],
+    "redFlags": [
+      "低血壓、意識改變",
+      "腹痛加劇",
+      "引流液糞性量暴增"
+    ]
+  },
+  "explanation": "大腸吻合術後第 5 天心跳快、發燒、腹痛、腸麻痺復發與混濁引流液，是吻合口滲漏的典型時序與表現。肺炎會有咳嗽與肺部影像變化，單純腸阻塞無混濁引流與敗血症徵象。處置為禁食、抗生素與外科源頭控制。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Transanal endoluminal repair for anastomotic leakage after low anterior resection",
+      "publisher": "BMC Surgery (China Medical University Hospital, Taiwan)",
+      "url": "https://link.springer.com/article/10.1186/s12893-022-01484-4",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

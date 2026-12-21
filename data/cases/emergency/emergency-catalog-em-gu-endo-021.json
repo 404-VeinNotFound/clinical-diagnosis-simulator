@@ -1,0 +1,291 @@
+{
+  "id": "emergency-catalog-em-gu-endo-021",
+  "version": 1,
+  "setting": "emergency",
+  "title": "腹瀉幾天後尿變很少",
+  "chiefComplaint": "「他腹瀉好幾天，藥照吃，現在尿很少、人很累。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "急性腎損傷",
+    "藥物安全",
+    "脫水",
+    "老年"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "慢性腎臟病早期"
+    ],
+    "medications": [
+      "NSAID",
+      "ACE 抑制劑",
+      "利尿劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "老年病人腹瀉期間持續服用止痛藥、降血壓藥與利尿劑，近兩天尿量明顯減少、倦怠噁心。家人帶來急診，發現他脫水且血壓偏低。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        96,
+        114
+      ],
+      "sbp": [
+        98,
+        118
+      ],
+      "dbp": [
+        56,
+        72
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "腹瀉經過",
+        "cost": 5,
+        "result": "腹瀉四天，進食喝水減少。"
+      },
+      {
+        "id": "h2",
+        "label": "用藥情形",
+        "cost": 5,
+        "result": "NSAID、ACE 抑制劑與利尿劑照常服用。"
+      },
+      {
+        "id": "h3",
+        "label": "尿量變化",
+        "cost": 5,
+        "result": "兩天尿量明顯減少，顏色深。"
+      },
+      {
+        "id": "h4",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "噁心倦怠，無血尿泡沫尿。"
+      },
+      {
+        "id": "h5",
+        "label": "過去腎功能",
+        "cost": 5,
+        "result": "過去肌酸酐輕度偏高，穩定追蹤。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "脫水徵象",
+        "cost": 10,
+        "result": "黏膜乾燥，皮膚彈性差。"
+      },
+      {
+        "id": "e2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，膀胱未膨脹。"
+      },
+      {
+        "id": "e3",
+        "label": "水腫與肺部",
+        "cost": 10,
+        "result": "無明顯水腫，肺部清晰。"
+      },
+      {
+        "id": "e4",
+        "label": "意識狀態",
+        "cost": 10,
+        "result": "清醒疲倦。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-gu-endo-021-diff-1",
+      "name": "慢性腎臟病進展",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與慢性腎臟病進展重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-021-diff-2",
+      "name": "尿路阻塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與尿路阻塞重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-021-diff-3",
+      "name": "腎絲球腎炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與腎絲球腎炎重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-021-diff-4",
+      "name": "橫紋肌溶解",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與橫紋肌溶解重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-gu-endo-021",
+    "name": "藥物與脫水所致急性腎損傷",
+    "englishName": "Acute kidney injury from drugs and hypovolemia",
+    "keyClues": [
+      "肌酸酐快速上升",
+      "腎毒性藥物組合",
+      "脫水與少尿"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "肌酸酐趨勢與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐 48 小時內明顯上升，血鉀偏高。",
+      "interpretation": "符合急性腎損傷。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血液氣體",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輕度代謝性酸中毒。",
+      "interpretation": "腎功能異常影響酸鹼。"
+    },
+    {
+      "id": "inv-3",
+      "name": "尿液試紙與沉渣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "尿液濃縮，沉渣無明顯紅血球圓柱體。",
+      "interpretation": "較不支持腎絲球腎炎。"
+    },
+    {
+      "id": "inv-4",
+      "name": "膀胱掃描與腎臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "殘尿少，腎臟無積水。",
+      "interpretation": "排除尿路阻塞。"
+    },
+    {
+      "id": "inv-5",
+      "name": "肌酸激酶",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "正常。",
+      "interpretation": "較不支持橫紋肌溶解。"
+    },
+    {
+      "id": "inv-6",
+      "name": "用藥回顧",
+      "category": "examination",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "確認三種影響腎灌流與腎毒性藥物併用。",
+      "interpretation": "藥物組合是關鍵線索。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "停用腎毒性與影響腎灌流的藥物。",
+      "謹慎輸液補充容量，監測尿量與心肺狀態。",
+      "處理高血鉀與酸中毒，評估透析指徵並會診腎臟科。"
+    ],
+    "avoid": [
+      "不要繼續 NSAID 止痛",
+      "不要過量輸液造成肺水腫"
+    ],
+    "consultation": [
+      "腎臟科"
+    ],
+    "disposition": "急診處置後住院監測腎功能與電解質",
+    "followUp": [
+      "腎功能恢復後用藥重新評估",
+      "生病期間停藥衛教（sick day rules）"
+    ],
+    "redFlags": [
+      "尿量不恢復或呼吸喘",
+      "高血鉀心電圖變化",
+      "意識改變"
+    ]
+  },
+  "explanation": "老年病人腹瀉脫水期間持續服用 NSAID、ACE 抑制劑與利尿劑，少尿且肌酸酐快速上升，符合藥物與脫水所致急性腎損傷。超音波無積水排除阻塞，尿沉渣不支持腎絲球腎炎，肌酸激酶正常較不支持橫紋肌溶解。處置是停藥、謹慎輸液與監測併發症。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Summary of NICE Guidelines: Acute kidney injury NG148",
+      "publisher": "NICE guideline summary via Association for Laboratory Medicine",
+      "url": "https://labmed.org.uk/static/67773610-ec05-451a-868393085b96a0ac/NG148-Acute-kidney-injury.pdf",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

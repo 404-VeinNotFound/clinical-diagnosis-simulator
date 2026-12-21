@@ -1,0 +1,294 @@
+{
+  "id": "emergency-catalog-em-med-07",
+  "version": 1,
+  "setting": "emergency",
+  "title": "吃了感冒藥後躁動顫抖、冒汗腹瀉",
+  "chiefComplaint": "「我昨晚吃了感冒藥，今天整個人很躁、一直抖、冒汗又拉肚子。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "躁動",
+    "顫抖",
+    "藥物交互作用",
+    "成藥安全"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      65
+    ],
+    "sex": "any",
+    "background": [
+      "憂鬱症，長期服用抗憂鬱藥"
+    ],
+    "medications": [
+      "選擇性血清素回收抑制劑類抗憂鬱藥",
+      "自行購買含右美沙芬的複方感冒藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一名長期服用抗憂鬱藥的病患，因感冒自行到藥局買複方感冒藥，數小時後出現躁動、冒汗、顫抖、腹瀉與肌肉抽動，家人陪同就醫。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.4
+      ],
+      "hr": [
+        108,
+        132
+      ],
+      "sbp": [
+        138,
+        172
+      ],
+      "dbp": [
+        80,
+        104
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發作時間軸",
+        "cost": 5,
+        "result": "昨晚服用感冒藥後約三小時開始躁動、冒汗與顫抖，症狀快速加重。"
+      },
+      {
+        "id": "history-2",
+        "label": "新藥內容",
+        "cost": 5,
+        "result": "感冒藥含右美沙芬；抗憂鬱藥劑量近期未變，無新增處方藥。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "腹瀉數次、瞳孔放大感、心悸；無高燒前驅的咳嗽或喉嚨痛加重。"
+      },
+      {
+        "id": "history-4",
+        "label": "其他暴露",
+        "cost": 5,
+        "result": "無飲酒戒斷、無毒品使用、無新保健食品或中草藥。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "無癲癇、甲狀腺疾病；過去感冒多自行買藥，未曾告知藥師抗憂鬱藥史。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "神經檢查",
+        "cost": 10,
+        "result": "下肢反射亢進，踝陣攣明顯，肌肉間歇抽動；肌張力下肢較高。"
+      },
+      {
+        "id": "exam-2",
+        "label": "精神與意識",
+        "cost": 10,
+        "result": "躁動不安、注意力差，但可對話，無明顯幻覺。"
+      },
+      {
+        "id": "exam-3",
+        "label": "皮膚與瞳孔",
+        "cost": 10,
+        "result": "皮膚潮濕冒汗，瞳孔放大，腸音亢進。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心跳快、血壓偏高，肺部清晰，無頸部僵硬。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-med-07-diff-1",
+      "name": "NMS",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "高燒、躁動與自律神經症狀重疊"
+      ],
+      "opposingFeatures": [
+        "數小時快速發作且有陣攣與反射亢進，較不支持NMS"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-07-diff-2",
+      "name": "甲狀腺風暴",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "冒汗、心跳快、顫抖可重疊"
+      ],
+      "opposingFeatures": [
+        "有明確新增血清素能藥物且陣攣明顯"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-07-diff-3",
+      "name": "酒精戒斷",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "躁動、冒汗、顫抖相似"
+      ],
+      "opposingFeatures": [
+        "無長期飲酒或停酒史，且有藥物交互作用時間軸"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-07-diff-4",
+      "name": "腦膜炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒與意識改變需排除"
+      ],
+      "opposingFeatures": [
+        "無頸部僵硬與畏光，且神經徵象以下肢陣攣為主"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-med-07",
+    "name": "血清素症候群",
+    "englishName": "Serotonin syndrome",
+    "keyClues": [
+      "新增血清素能藥物後快速發作",
+      "陣攣與反射亢進",
+      "自律神經亢進"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "體溫、心電圖與生命徵象監測",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "體溫上升、心跳快，心電圖為竇性心搏過速。",
+      "interpretation": "評估自律神經亢進程度並監測心律。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "CK、腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "CK輕至中度上升，腎功能尚可，鈉離子略低。",
+      "interpretation": "監測肌肉過度活動與橫紋肌溶解風險。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "完整處方與成藥清單核對",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "確認抗憂鬱藥與含右美沙芬感冒藥併用，無其他血清素能藥。",
+      "interpretation": "藥物時間軸是診斷核心，也決定停藥範圍。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "CBC與發炎指標",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "白血球輕度上升，CRP未明顯上升。",
+      "interpretation": "不支持嚴重細菌感染為主因。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "血氣與乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "輕度代謝性酸中毒，乳酸略升。",
+      "interpretation": "反映肌肉活動與灌流狀態，協助嚴重度分級。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "甲狀腺功能",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 20,
+      "timeMinutes": 90,
+      "result": "甲狀腺功能大致正常。",
+      "interpretation": "降低甲狀腺風暴的可能。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用所有血清素能藥物，包括抗憂鬱藥與含右美沙芬的感冒藥，並記錄交互作用。",
+      "依急診流程給予鎮靜與積極降溫、輸液支持，監測體溫與肌肉活動。",
+      "轉毒物諮詢／加護照護評估，衛教日後買成藥須主動告知藥師正在使用的處方藥。"
+    ],
+    "avoid": [
+      "不要再給予其他血清素能止吐或止痛藥",
+      "不要使用物理約束而未鎮靜，以免肌肉活動加重高燒",
+      "不要讓病患自行回家觀察而未監測體溫"
+    ],
+    "consultation": [
+      "臨床毒物科",
+      "精神科",
+      "藥師"
+    ],
+    "disposition": "住院監測（視嚴重度加護病房），待症狀消退後規劃抗憂鬱藥重啟時機",
+    "followUp": [
+      "精神科追蹤調整抗憂鬱治療並衛教成藥交互作用",
+      "出院衛教：感冒藥成分須經藥師核對"
+    ],
+    "redFlags": [
+      "體溫持續上升或意識惡化",
+      "肌肉僵硬加重、尿量減少",
+      "癲癇發作或心律不整"
+    ]
+  },
+  "explanation": "新增血清素能藥物後數小時快速發作，合併陣攣、反射亢進、自律神經亢進與腹瀉，是血清素症候群的典型圖像。NMS通常在多巴胺阻斷劑調整後數日緩慢出現且以鉛管狀僵硬為主；甲狀腺風暴與酒精戒斷缺乏此藥物時間軸與陣攣；腦膜炎無頸僵硬。處置為停用所有血清素能藥、鎮靜降溫與監測併發症。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "血清素(Serotonin)症候群",
+      "publisher": "台灣家庭醫學醫學會",
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/w/ebook/index_other/journalContent/66",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

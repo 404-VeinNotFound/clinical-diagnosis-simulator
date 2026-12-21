@@ -1,0 +1,289 @@
+{
+  "id": "inpatient-catalog-metabolic-alkalosis-vomiting",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "鼻胃管引流多日後全身無力",
+  "chiefComplaint": "住院中鼻胃管引流一直很多，今天手腳沒力、心悸。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "酸鹼異常",
+    "電解質",
+    "鼻胃管",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "腸阻塞住院",
+      "鼻胃管引流中"
+    ],
+    "medications": [
+      "靜脈輸液",
+      "抑酸藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "因腸阻塞住院置放鼻胃管引流第4天，每日引流量大，今晨全身無力、肌肉抽動，心跳不規則。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        88,
+        108
+      ],
+      "sbp": [
+        96,
+        118
+      ],
+      "dbp": [
+        58,
+        74
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "引流與嘔吐",
+        "cost": 5,
+        "result": "連續4天鼻胃管引流每日逾1.5公升，另有多次嘔吐，進食極少。"
+      },
+      {
+        "id": "h2",
+        "label": "無力症狀",
+        "cost": 5,
+        "result": "四肢無力、肌肉抽動，偶有手麻與心悸。"
+      },
+      {
+        "id": "h3",
+        "label": "尿量與口渴",
+        "cost": 5,
+        "result": "尿量減少、口乾，站起時頭暈。"
+      },
+      {
+        "id": "h4",
+        "label": "用藥史",
+        "cost": 5,
+        "result": "未使用利尿劑，未補充碳酸氫鈉；有使用抑酸藥。"
+      },
+      {
+        "id": "h5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "無高血壓或腎上腺疾病，血壓平時偏低。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "容量狀態",
+        "cost": 10,
+        "result": "黏膜乾燥、皮膚彈性差，頸靜脈扁平。"
+      },
+      {
+        "id": "e2",
+        "label": "神經肌肉",
+        "cost": 10,
+        "result": "肌力略降、腱反射亢進，偶見肌肉抽動。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部",
+        "cost": 10,
+        "result": "腹脹改善，腸音弱，引流液為胃液樣。"
+      },
+      {
+        "id": "e4",
+        "label": "心肺",
+        "cost": 10,
+        "result": "心律偶不規則，肺部清澈，無水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-metabolic-alkalosis-vomiting-diff-1",
+      "name": "利尿劑",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-metabolic-alkalosis-vomiting-diff-2",
+      "name": "礦物皮質過多",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-metabolic-alkalosis-vomiting-diff-3",
+      "name": "碳酸氫給予",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-metabolic-alkalosis-vomiting-diff-4",
+      "name": "呼吸性代償混淆",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "metabolic-alkalosis-vomiting",
+    "name": "嘔吐代謝性鹼中毒",
+    "englishName": "Metabolic alkalosis from vomiting",
+    "keyClues": [
+      "尿氯低",
+      "容量不足",
+      "心律風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "動脈血氣分析",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "pH 7.52，PaCO2 48 mmHg，HCO3- 38 mmol/L。",
+      "interpretation": "鹼血症以碳酸氫根升高為主，PaCO2上升符合呼吸代償。"
+    },
+    {
+      "id": "inv2",
+      "name": "血清電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "Na 138、K 2.9、Cl 88 mmol/L。",
+      "interpretation": "低鉀合併低氯，指向胃液流失與容量不足。"
+    },
+    {
+      "id": "inv3",
+      "name": "尿液氯離子",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "尿氯 8 mmol/L，明顯偏低。",
+      "interpretation": "腎臟努力保留氯，支持氯反應性病因，而非礦物皮質過多。"
+    },
+    {
+      "id": "inv4",
+      "name": "腎功能與鎂",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐略升，鎂偏低。",
+      "interpretation": "容量不足影響腎灌流，低鎂加重低鉀與心律風險。"
+    },
+    {
+      "id": "inv5",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "U波、QT延長，偶發心室早期收縮。",
+      "interpretation": "與低鉀相關，需持續監測。"
+    },
+    {
+      "id": "inv6",
+      "name": "醛固酮與血壓評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血壓不高，未見原發性礦物皮質過多證據。",
+      "interpretation": "降低礦物皮質過多為主因的可能。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "心律監測，矯正容量不足並補充含氯輸液（依心腎狀態調整）",
+      "積極補鉀與鎂，連續追蹤電解質與血氣",
+      "與外科討論減少鼻胃管引流損失、評估抑酸與腸阻塞處置"
+    ],
+    "disposition": "病房續住院治療與心律監測，電解質穩定後再調整引流計畫",
+    "avoid": [
+      "避免只補水不補氯與鉀",
+      "避免加重鹼中毒或低鉀的藥物"
+    ],
+    "consultation": [
+      "腎臟科",
+      "一般外科"
+    ],
+    "followUp": [
+      "每日電解質、血氣與出入量追蹤",
+      "引流量下降後逐步恢復進食評估"
+    ],
+    "redFlags": [
+      "心律不整",
+      "意識改變或抽搐",
+      "尿量持續減少"
+    ]
+  },
+  "explanation": "大量胃液經鼻胃管流失造成氫與氯流失、容量不足，腎臟保留碳酸氫根而維持鹼中毒；低尿氯、低鉀低氯與代償性PaCO2上升構成典型圖像。利尿劑與礦物皮質過多通常尿氯不低或合併高血壓。處置核心是補氯、補容量與補鉀鎂，並減少持續胃液損失。",
+  "sources": [
+    {
+      "title": "Disorders of Acid-Base Balance",
+      "publisher": "Lumen Learning",
+      "url": "https://courses.lumenlearning.com/suny-ap2/chapter/disorders-of-acid-base-balance/",
+      "sourceRegion": "global",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

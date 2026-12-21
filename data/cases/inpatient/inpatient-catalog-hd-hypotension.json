@@ -1,0 +1,266 @@
+{
+  "id": "inpatient-catalog-hd-hypotension",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "透析後段頭暈抽筋",
+  "chiefComplaint": "「透析到一半頭很暈、想吐，腳還抽筋。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "透析",
+    "住院併發症",
+    "低血壓",
+    "腎臟"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "末期腎臟病長期血液透析",
+      "糖尿病",
+      "高血壓"
+    ],
+    "medications": [
+      "降壓藥（透析前已服用）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "長期血液透析病患在透析後段出現頭暈、噁心與小腿抽筋，血壓較透析前明顯下降，透析護理師暫停超濾並通知評估。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        92,
+        118
+      ],
+      "sbp": [
+        78,
+        98
+      ],
+      "dbp": [
+        44,
+        60
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "脫水目標",
+        "cost": 5,
+        "result": "今日透析間體重增加多，設定脫水量大且速率快。"
+      },
+      {
+        "id": "h2",
+        "label": "乾體重變化",
+        "cost": 5,
+        "result": "近月食慾差、體重下降，乾體重未重新評估。"
+      },
+      {
+        "id": "h3",
+        "label": "透析前用藥",
+        "cost": 5,
+        "result": "透析前照常服用多種降壓藥。"
+      },
+      {
+        "id": "h4",
+        "label": "胸痛與出血",
+        "cost": 5,
+        "result": "無胸痛、無黑便或穿刺處大量出血。"
+      },
+      {
+        "id": "h5",
+        "label": "發燒與透析器反應",
+        "cost": 5,
+        "result": "無發燒、無喘鳴或全身搔癢皮疹。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "血壓與灌流",
+        "cost": 10,
+        "result": "臥位血壓低，皮膚濕冷，意識清楚但頭暈。"
+      },
+      {
+        "id": "e2",
+        "label": "體液狀態",
+        "cost": 10,
+        "result": "頸靜脈扁平，無肺囉音，下肢水腫已消退。"
+      },
+      {
+        "id": "e3",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心律規則，肺部清澈。"
+      },
+      {
+        "id": "e4",
+        "label": "透析通路",
+        "cost": 10,
+        "result": "瘻管震顫存在，穿刺處無明顯出血。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-hd-hypotension-diff-1",
+      "name": "心肌梗塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-hd-hypotension-diff-2",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-hd-hypotension-diff-3",
+      "name": "出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-hd-hypotension-diff-4",
+      "name": "透析器反應",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "hd-hypotension",
+    "name": "血液透析中低血壓",
+    "englishName": "Intradialytic hypotension",
+    "keyClues": [
+      "透析後段血壓驟降伴抽筋",
+      "超濾量大、脫水速率快",
+      "乾體重可能高估",
+      "透析前服用降壓藥"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血壓與超濾趨勢紀錄",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血壓隨超濾進行逐步下降，停超濾後回升。",
+      "interpretation": "支持容量移除過快所致。"
+    },
+    {
+      "id": "inv-2",
+      "name": "透析前後體重與乾體重核對",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "目前體重已低於原訂乾體重。",
+      "interpretation": "提示乾體重需下修評估。"
+    },
+    {
+      "id": "inv-3",
+      "name": "心電圖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "竇性心跳過速，無急性 ST 段變化。",
+      "interpretation": "協助排除心肌缺血誘因。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血紅素與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素與透析前相近，鉀已下降。",
+      "interpretation": "較不支持急性出血。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "血糖正常。",
+      "interpretation": "排除低血糖造成頭暈噁心。"
+    },
+    {
+      "id": "inv-6",
+      "name": "乳酸與感染評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "乳酸輕升，無發燒或感染灶。",
+      "interpretation": "若持續低血壓需再評估敗血症。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停止超濾，採頭低腳高並依醫囑給予輸液，持續監測血壓",
+      "評估胸痛、出血與感染等其他低血壓原因，必要時心電圖與抽血",
+      "與腎臟科調整乾體重、脫水速率與透析前降壓藥安排"
+    ],
+    "disposition": "透析室觀察至血壓穩定，症狀未緩解或疑其他病因則住院監測",
+    "avoid": [
+      "勿在低血壓時繼續超濾",
+      "勿未評估心臟與出血原因即歸因於脫水"
+    ],
+    "consultation": [
+      "腎臟科",
+      "心臟科（胸痛或心電圖異常時）"
+    ],
+    "followUp": [
+      "下次透析處方與乾體重重新評估",
+      "透析間體重與鹽分攝取衛教"
+    ],
+    "redFlags": [
+      "胸痛、呼吸困難或意識改變",
+      "血壓停超濾後仍不回升"
+    ]
+  },
+  "explanation": "透析後段血壓驟降、抽筋，合併大超濾量、乾體重高估與透析前降壓藥，符合透析中低血壓。心肌梗塞、敗血症、出血與透析器反應都可造成低血壓，須以症狀、心電圖、血紅素與反應時序排除。先停超濾穩定血壓，再調整透析處方。",
+  "sources": [
+    {
+      "title": "透析不適時之症狀與處理",
+      "publisher": "臺北榮民總醫院臺東分院",
+      "url": "https://org.vghtpe.gov.tw/vhtt/freePage/-1/59",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

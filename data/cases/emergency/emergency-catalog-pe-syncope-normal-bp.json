@@ -1,0 +1,286 @@
+{
+  "id": "emergency-catalog-pe-syncope-normal-bp",
+  "version": 1,
+  "setting": "emergency",
+  "title": "突發暈厥合併喘與單側腿腫",
+  "chiefComplaint": "家屬：「他站起來突然昏倒，醒來後一直喘、心跳很快，右小腿還腫腫的。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "暈厥",
+    "呼吸困難",
+    "血栓",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      75
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人突發暈厥送醫，血壓目前正常但心跳快、血氧偏低，右小腿腫脹疼痛，近期長途飛行。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        112,
+        138
+      ],
+      "sbp": [
+        108,
+        132
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        88,
+        94
+      ],
+      "rr": [
+        22,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "暈厥經過",
+        "cost": 5,
+        "result": "站起時突發暈厥約一分鐘，無抽搐，無前驅噁心冒汗。"
+      },
+      {
+        "id": "h2",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "醒後持續喘、胸口悶，深呼吸更痛。"
+      },
+      {
+        "id": "h3",
+        "label": "腿部症狀",
+        "cost": 5,
+        "result": "右小腿腫痛三天，近期長途飛行久坐。"
+      },
+      {
+        "id": "h4",
+        "label": "危險因子",
+        "cost": 5,
+        "result": "近期手術後活動少，抽菸，未用抗凝血藥。"
+      },
+      {
+        "id": "h5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "輕微咳血一次，無發燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識與灌流",
+        "cost": 10,
+        "result": "清醒，皮膚稍蒼白，血壓正常。"
+      },
+      {
+        "id": "e2",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心跳快，肺部呼吸音大致清澈，第二心音增強。"
+      },
+      {
+        "id": "e3",
+        "label": "下肢檢查",
+        "cost": 10,
+        "result": "右小腿腫脹壓痛，周徑較左側大。"
+      },
+      {
+        "id": "e4",
+        "label": "頸靜脈",
+        "cost": 10,
+        "result": "頸靜脈輕微怒張。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-pe-syncope-normal-bp-diff-1",
+      "name": "迷走暈厥",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與迷走暈厥重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-pe-syncope-normal-bp-diff-2",
+      "name": "心律不整",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與心律不整重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-pe-syncope-normal-bp-diff-3",
+      "name": "主動脈狹窄",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與主動脈狹窄重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-pe-syncope-normal-bp-diff-4",
+      "name": "出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與出血重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "pe-syncope-normal-bp",
+    "name": "肺栓塞暈厥血壓正常型",
+    "englishName": "PE presenting syncope",
+    "keyClues": [
+      "低血氧",
+      "右心負荷",
+      "D-dimer高"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "ECG",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心動過速，右心負荷徵象。",
+      "interpretation": "支持右心壓力增加，非特異性。"
+    },
+    {
+      "id": "inv-2",
+      "name": "Troponin 與 BNP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "Troponin 輕升，BNP 上升。",
+      "interpretation": "右心損傷與風險分層指標。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CT 肺動脈攝影 CTPA",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 40,
+      "result": "雙側肺動脈多處充盈缺損。",
+      "interpretation": "直接證實肺動脈栓塞。"
+    },
+    {
+      "id": "inv-4",
+      "name": "D-dimer",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "D-dimer 明顯升高。",
+      "interpretation": "高風險病人不可只靠 D-dimer 排除，影像為主。"
+    },
+    {
+      "id": "inv-5",
+      "name": "床邊心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "右心室擴大、收縮減弱。",
+      "interpretation": "評估右心負荷與風險。"
+    },
+    {
+      "id": "inv-6",
+      "name": "下肢靜脈超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 40,
+      "result": "右小腿深部靜脈血栓。",
+      "interpretation": "支持血栓來源。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "給氧監測，確認無出血禁忌後儘速抗凝血治療。",
+      "風險分層：監測血壓心律，評估溶栓或介入治療適應症（血壓惡化時）。",
+      "避免按摩腿部，安排住院與出血風險評估。"
+    ],
+    "avoid": [
+      "不要因血壓正常就低估風險",
+      "抗凝前確認近期出血與手術史"
+    ],
+    "consultation": [
+      "心臟內科",
+      "胸腔內科",
+      "介入放射科（評估）"
+    ],
+    "disposition": "住院監測，視右心負荷評估加護病房",
+    "followUp": [
+      "抗凝療程與出血衛教",
+      "血栓成因與癌症篩檢評估"
+    ],
+    "redFlags": [
+      "血壓下降或再次暈厥",
+      "喘與血氧惡化",
+      "咳血增加或胸痛加劇"
+    ]
+  },
+  "explanation": "突發暈厥、喘、心跳快、低血氧與單側腿腫，合併長途飛行與手術後不動，高度懷疑肺栓塞；CTPA 證實栓塞，troponin/BNP 與右心擴大協助風險分層。血壓正常不代表低風險，抗凝與監測不可延誤。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2019 ESC Guidelines for the Diagnosis and Management of Acute PE",
+      "publisher": "American College of Cardiology / ESC",
+      "url": "https://www.ACC.org/latest-in-cardiology/articles/2020/07/10/08/44/2019-esc-guidelines-for-the-diagnosis-and-management-of-acute-pe",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

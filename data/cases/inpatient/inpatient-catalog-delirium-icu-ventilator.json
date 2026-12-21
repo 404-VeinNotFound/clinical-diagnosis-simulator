@@ -1,0 +1,295 @@
+{
+  "id": "inpatient-catalog-delirium-icu-ventilator",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "呼吸器鎮靜減量後躁動不同步",
+  "chiefComplaint": "護理師紀錄：鎮靜減量後病人躁動、咬管、與呼吸器不同步。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "加護病房",
+    "呼吸器",
+    "躁動",
+    "不同步",
+    "譫妄",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "肺炎呼吸衰竭治療中"
+    ],
+    "medications": [
+      "鎮靜止痛藥輸注調整中"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "加護病房使用呼吸器的病人鎮靜減量後躁動不安，疼痛與睡眠剝奪明顯，評估顯示注意力無法維持，與呼吸器不同步。",
+    "vitals": {
+      "temp": [
+        37.4,
+        38.4
+      ],
+      "hr": [
+        108,
+        130
+      ],
+      "sbp": [
+        126,
+        154
+      ],
+      "dbp": [
+        70,
+        90
+      ],
+      "spo2": [
+        91,
+        95
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "鎮靜變化",
+        "cost": 5,
+        "result": "鎮靜減量後數小時躁動增加。"
+      },
+      {
+        "id": "h2",
+        "label": "疼痛睡眠",
+        "cost": 5,
+        "result": "傷口/管路疼痛，ICU 環境整夜未眠。"
+      },
+      {
+        "id": "h3",
+        "label": "呼吸狀態",
+        "cost": 5,
+        "result": "血氧略低，分泌物多，呼吸器不同步。"
+      },
+      {
+        "id": "h4",
+        "label": "感染病程",
+        "cost": 5,
+        "result": "肺炎治療中，發燒逐漸下降。"
+      },
+      {
+        "id": "h5",
+        "label": "飲酒藥物",
+        "cost": 5,
+        "result": "無明確戒斷史，鎮靜藥使用多日。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識評估",
+        "cost": 10,
+        "result": "無法維持注意力，指令跟隨差。"
+      },
+      {
+        "id": "e2",
+        "label": "呼吸",
+        "cost": 10,
+        "result": "呼吸急促，與呼吸器不同步，肺部囉音。"
+      },
+      {
+        "id": "e3",
+        "label": "疼痛行為",
+        "cost": 10,
+        "result": "皺眉、咬管、抓管路。"
+      },
+      {
+        "id": "e4",
+        "label": "神經學",
+        "cost": 10,
+        "result": "無單側無力，瞳孔對稱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-delirium-icu-ventilator-diff-1",
+      "name": "低血氧",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與低血氧重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "血氧僅略低，改善後躁動仍在"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-delirium-icu-ventilator-diff-2",
+      "name": "敗血症腦病變",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與敗血症腦病變重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "感染指標改善中"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-delirium-icu-ventilator-diff-3",
+      "name": "戒斷",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與戒斷重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無飲酒中斷典型自律過亢"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-delirium-icu-ventilator-diff-4",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與中風重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無局灶徵象"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "delirium-icu-ventilator",
+    "name": "ICU呼吸器譫妄",
+    "englishName": "ICU delirium on ventilator",
+    "keyClues": [
+      "CAM-ICU陽性",
+      "睡眠剝奪",
+      "疼痛"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "CAM-ICU 評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "CAM-ICU 陽性。",
+      "interpretation": "確認 ICU 譫妄表現。"
+    },
+    {
+      "id": "inv-2",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血氧略低，CO2 大致正常。",
+      "interpretation": "排除嚴重低氧/高碳酸主因。"
+    },
+    {
+      "id": "inv-3",
+      "name": "電解質與血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "鈉略低，血糖正常。",
+      "interpretation": "代謝誘因篩檢。"
+    },
+    {
+      "id": "inv-4",
+      "name": "鎮靜疼痛評估 RASS/CPOT",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "疼痛分數高，鎮靜偏淺躁動。",
+      "interpretation": "止痛優先原則依據。"
+    },
+    {
+      "id": "inv-5",
+      "name": "感染與培養趨勢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "發炎指標下降中。",
+      "interpretation": "敗血腦病變可能性降低但需追蹤。"
+    },
+    {
+      "id": "inv-6",
+      "name": "藥物檢視",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "抗膽鹼與鎮靜負荷高。",
+      "interpretation": "調整藥物減少譫妄。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "ABCDEF bundle：止痛優先、每日喚醒與呼吸評估、譫妄監測、早期活動。",
+      "睡眠照護、眼鏡助聽器、家屬參與與定向。",
+      "調整鎮靜藥物選擇，避免深度鎮靜與約束。"
+    ],
+    "avoid": [
+      "避免深度鎮靜延長呼吸器天數",
+      "不要只加鎮靜忽略疼痛",
+      "避免身體約束"
+    ],
+    "consultation": [
+      "重症醫學",
+      "呼吸治療",
+      "復健科"
+    ],
+    "disposition": "加護病房持續譫妄與呼吸器照護",
+    "followUp": [
+      "拔管與認知功能追蹤",
+      "ICU 後症候群評估"
+    ],
+    "redFlags": [
+      "血氧下降",
+      "自拔管",
+      "血壓心跳劇烈波動",
+      "意識更差"
+    ]
+  },
+  "explanation": "呼吸器病人鎮靜減量後躁動、不同步、CAM-ICU 陽性，合併疼痛與睡眠剝奪，符合 ICU 譫妄。需排除低血氧、敗血腦病變、戒斷與中風。處置依 ABCDEF bundle，止痛優先、輕鎮靜、早期活動與睡眠照護。",
+  "sources": [
+    {
+      "title": "New NICE guideline set to encourage healthcare professionals to 'think delirium'",
+      "publisher": "National Institute for Health and Care Excellence",
+      "url": "https://www.nice.org.uk/guidance/cg103/resources/new-nice-guideline-set-to-encourage-healthcare-professionals-to-think-delirium-and-take-steps-to-prevent-it3",
+      "sourceRegion": "global",
+      "country": "Global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

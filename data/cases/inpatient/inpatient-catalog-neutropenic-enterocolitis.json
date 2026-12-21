@@ -1,0 +1,265 @@
+{
+  "id": "inpatient-catalog-neutropenic-enterocolitis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "化療後右下腹痛腹瀉",
+  "chiefComplaint": "「化療後右下腹很痛、一直拉肚子又發燒。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "化療/免疫抑制",
+    "住院併發症",
+    "化療",
+    "腹痛",
+    "感染"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "白血病/淋巴瘤化療中"
+    ],
+    "medications": [
+      "化療藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "化療後嗜中性球低下病患出現右下腹疼痛、發燒與腹瀉，腹部脹，血小板低。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.3
+      ],
+      "hr": [
+        106,
+        130
+      ],
+      "sbp": [
+        100,
+        124
+      ],
+      "dbp": [
+        58,
+        76
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "化療與血球",
+        "cost": 5,
+        "result": "化療後第十天，ANC 與血小板皆低。"
+      },
+      {
+        "id": "h2",
+        "label": "腹痛位置",
+        "cost": 5,
+        "result": "右下腹持續痛，壓痛明顯。"
+      },
+      {
+        "id": "h3",
+        "label": "腹瀉性質",
+        "cost": 5,
+        "result": "水瀉多次，少量血絲。"
+      },
+      {
+        "id": "h4",
+        "label": "黏膜損傷",
+        "cost": 5,
+        "result": "口腔潰瘍，食慾差。"
+      },
+      {
+        "id": "h5",
+        "label": "抗生素使用",
+        "cost": 5,
+        "result": "已使用廣效抗生素兩天仍發燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "右下腹壓痛反彈痛，腹脹腸音減弱。"
+      },
+      {
+        "id": "e2",
+        "label": "全身灌流",
+        "cost": 10,
+        "result": "發燒心跳快，血壓尚穩。"
+      },
+      {
+        "id": "e3",
+        "label": "口腔黏膜",
+        "cost": 10,
+        "result": "潰瘍明顯。"
+      },
+      {
+        "id": "e4",
+        "label": "肛門周圍",
+        "cost": 10,
+        "result": "無膿腫，勿直腸指診。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-neutropenic-enterocolitis-diff-1",
+      "name": "闌尾炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-neutropenic-enterocolitis-diff-2",
+      "name": "困難梭菌",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-neutropenic-enterocolitis-diff-3",
+      "name": "缺血腸",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-neutropenic-enterocolitis-diff-4",
+      "name": "移植物抗宿主",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "neutropenic-enterocolitis",
+    "name": "嗜中性球低下腸炎",
+    "englishName": "Neutropenic enterocolitis (typhlitis)",
+    "keyClues": [
+      "嗜中性球低下合併右下腹痛",
+      "盲腸壁增厚",
+      "黏膜損傷與血小板低",
+      "發燒腹瀉"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "腹部 CT（顯影劑評估後）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "盲腸與升結腸壁增厚、水腫，周圍脂肪浸潤。",
+      "interpretation": "支持腸壁發炎並評估穿孔。"
+    },
+    {
+      "id": "inv-2",
+      "name": "CBC 與分類",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "ANC 與血小板極低。",
+      "interpretation": "手術與出血風險評估。"
+    },
+    {
+      "id": "inv-3",
+      "name": "乳酸與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸上升。",
+      "interpretation": "評估腸缺血與敗血症。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血培養與糞便困難梭菌檢測",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血培養待結果，困難梭菌陰性。",
+      "interpretation": "鑑別感染性腹瀉。"
+    },
+    {
+      "id": "inv-5",
+      "name": "凝血與血型",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "凝血輕度異常。",
+      "interpretation": "惡化需手術時準備。"
+    },
+    {
+      "id": "inv-6",
+      "name": "外科評估紀錄",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "建議保守治療密切觀察。",
+      "interpretation": "穿孔徵象出現時及時手術。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "禁食、輸液與廣效抗生素，矯正血小板與凝血",
+      "外科共同照護，監測穿孔與出血徵象",
+      "避免不必要手術與侵入性腸道檢查"
+    ],
+    "disposition": "住院高依賴監測，惡化轉加護病房",
+    "avoid": [
+      "勿貿然大腸鏡或鋇劑檢查",
+      "勿因右下腹痛直接假設闌尾炎開刀而不評估血球"
+    ],
+    "consultation": [
+      "血液腫瘤科",
+      "一般外科",
+      "感染科"
+    ],
+    "followUp": [
+      "腹部症狀與血球恢復追蹤",
+      "影像複查視臨床變化"
+    ],
+    "redFlags": [
+      "腹痛擴散、血壓下降",
+      "大量血便或游離空氣"
+    ]
+  },
+  "explanation": "化療後嗜中性球低下、右下腹痛、發燒腹瀉與盲腸壁增厚，符合嗜中性球低下腸炎。闌尾炎影像位置不同；困難梭菌檢測陰性；缺血腸多血管分布；移植物抗宿主需移植病史。保守支持與外科監測並行，穿孔才手術。",
+  "sources": [
+    {
+      "title": "Outpatient Management of Fever and Neutropenia in Adults Treated for Malignancy: ASCO and IDSA Clinical Practice Guideline Update",
+      "publisher": "PubMed / ASCO-IDSA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29461916/",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

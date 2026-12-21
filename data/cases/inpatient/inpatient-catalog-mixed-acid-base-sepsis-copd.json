@@ -1,0 +1,290 @@
+{
+  "id": "inpatient-catalog-mixed-acid-base-sepsis-copd",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "慢性肺病住院後嗜睡喘促",
+  "chiefComplaint": "爸爸越來越想睡，呼吸又快又費力。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "酸鹼異常",
+    "慢性肺病",
+    "敗血症",
+    "重症"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "慢性阻塞性肺病",
+      "肺炎合併敗血症"
+    ],
+    "medications": [
+      "支氣管擴張劑",
+      "抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡慢性阻塞性肺病患者因肺炎與敗血症住院，今晨嗜睡、呼吸費力，血氣pH接近正常但多項數值異常。",
+    "vitals": {
+      "temp": [
+        37.8,
+        38.8
+      ],
+      "hr": [
+        104,
+        126
+      ],
+      "sbp": [
+        92,
+        116
+      ],
+      "dbp": [
+        54,
+        72
+      ],
+      "spo2": [
+        86,
+        92
+      ],
+      "rr": [
+        26,
+        36
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "呼吸病史",
+        "cost": 5,
+        "result": "多年慢性肺病，過去血氣二氧化碳偏高。"
+      },
+      {
+        "id": "h2",
+        "label": "感染經過",
+        "cost": 5,
+        "result": "發燒、黃痰3天，今日痰量增加且意識變差。"
+      },
+      {
+        "id": "h3",
+        "label": "灌流症狀",
+        "cost": 5,
+        "result": "尿量減少、手腳冰冷，血壓較平時低。"
+      },
+      {
+        "id": "h4",
+        "label": "用藥與氧氣",
+        "cost": 5,
+        "result": "使用支氣管擴張劑與抗生素，氧氣流量未大幅調整。"
+      },
+      {
+        "id": "h5",
+        "label": "其他",
+        "cost": 5,
+        "result": "無腹瀉、無中毒藥物暴露，進食差。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識與呼吸",
+        "cost": 10,
+        "result": "嗜睡但可喚醒，呼吸深快、輔助肌使用，吐氣延長。"
+      },
+      {
+        "id": "e2",
+        "label": "肺部",
+        "cost": 10,
+        "result": "雙側喘鳴與濕囉音，痰黏稠。"
+      },
+      {
+        "id": "e3",
+        "label": "灌流",
+        "cost": 10,
+        "result": "四肢末梢涼，微血管回充慢，尿量少。"
+      },
+      {
+        "id": "e4",
+        "label": "心腹",
+        "cost": 10,
+        "result": "心跳快，腹部柔軟，無水腫加重。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-mixed-acid-base-sepsis-copd-diff-1",
+      "name": "單純呼吸酸中毒",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-mixed-acid-base-sepsis-copd-diff-2",
+      "name": "單純代謝酸中毒",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-mixed-acid-base-sepsis-copd-diff-3",
+      "name": "檢體錯誤",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-mixed-acid-base-sepsis-copd-diff-4",
+      "name": "慢性代償",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "mixed-acid-base-sepsis-copd",
+    "name": "混合型酸鹼異常",
+    "englishName": "Mixed acid-base disorder",
+    "keyClues": [
+      "代償不符預期",
+      "陰離子間隙高",
+      "意識差"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "動脈血氣分析",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "pH 7.36，PaCO2 68 mmHg，HCO3- 34 mmol/L。",
+      "interpretation": "pH近正常掩蓋二氧化碳滯留與代謝性酸負荷並存。"
+    },
+    {
+      "id": "inv2",
+      "name": "電解質與陰離子間隙",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "校正後陰離子間隙升高。",
+      "interpretation": "提示未測量陰離子累積，需找乳酸等來源。"
+    },
+    {
+      "id": "inv3",
+      "name": "乳酸與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "乳酸4.2 mmol/L，肌酸酐上升。",
+      "interpretation": "敗血症灌流不足造成乳酸累積並傷腎。"
+    },
+    {
+      "id": "inv4",
+      "name": "舊血氣比較",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "3個月前PaCO2 55、HCO3- 32、pH 7.38。",
+      "interpretation": "今日變化超出單純慢性代償。"
+    },
+    {
+      "id": "inv5",
+      "name": "胸部影像與培養",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "右下肺浸潤，痰與血培養送檢中。",
+      "interpretation": "支持感染來源，培養指引抗生素。"
+    },
+    {
+      "id": "inv6",
+      "name": "血糖與酮體",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血糖略高，酮體陰性。",
+      "interpretation": "排除酮酸為主要陰離子來源。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "同時處理通氣與灌流：控制氧氣目標、評估非侵襲通氣或插管時機",
+      "敗血症處置原則：培養後抗生素、輸液與升壓評估、乳酸趨勢",
+      "連續血氣與意識監測，依代償預期判讀而非只看pH"
+    ],
+    "disposition": "轉加護病房密切監測通氣與血流動力",
+    "avoid": [
+      "避免因pH正常而延誤呼吸支持",
+      "避免過高氧氣濃度加重二氧化碳滯留"
+    ],
+    "consultation": [
+      "胸腔科",
+      "重症醫學",
+      "感染科"
+    ],
+    "followUp": [
+      "血氣、乳酸與腎功能趨勢",
+      "穩定後吸入治療與復健"
+    ],
+    "redFlags": [
+      "意識惡化",
+      "血壓持續下降",
+      "血氧或二氧化碳快速惡化"
+    ]
+  },
+  "explanation": "慢性肺病造成慢性呼吸性酸中毒並代償，敗血症又加上乳酸性代謝酸中毒，兩者使pH看似接近正常；PaCO2、碳酸氫根與陰離子間隙不符合單一異常的預期代償。必須同時改善通氣與灌流，並以舊血氣與趨勢判讀。",
+  "sources": [
+    {
+      "title": "肺阻塞急性發作的處置與共病照護",
+      "publisher": "台灣氣喘暨慢性阻塞性肺病照護資源",
+      "url": "https://asthma-copd.tw/medical/content/%E7%AC%AC%E4%BA%94%E7%AB%A0_%E8%82%BA%E9%98%BB%E5%A1%9E%E6%80%A5%E6%80%A7%E7%99%BC%E4%BD%9C%E7%9A%84%E8%99%95%E7%BD%AE%E8%88%87%E5%85%B1%E7%97%85%E7%85%A7%E8%AD%B7.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

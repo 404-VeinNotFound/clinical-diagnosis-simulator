@@ -1,0 +1,266 @@
+{
+  "id": "emergency-catalog-stroke-thrombolysis-window",
+  "version": 1,
+  "setting": "emergency",
+  "title": "醒來發現單側無力",
+  "chiefComplaint": "「我早上醒來右手右腳就沒力，講話也怪怪的。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "中風",
+    "神經急症",
+    "時間窗",
+    "cardio-neuro"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "糖尿病"
+    ],
+    "medications": [
+      "降血壓藥",
+      "降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年長病患清晨醒來發現右側肢體無力與言語不清，家屬不清楚最後正常時間，立即送急診評估是否仍有治療機會。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.0
+      ],
+      "hr": [
+        72,
+        96
+      ],
+      "sbp": [
+        150,
+        185
+      ],
+      "dbp": [
+        80,
+        105
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "最後正常時間",
+        "cost": 5,
+        "result": "昨晚10點睡前一切正常，今晨6點醒來已無力；夜間是否起床無法確認。"
+      },
+      {
+        "id": "h2",
+        "label": "神經症狀經過",
+        "cost": 5,
+        "result": "右手拿不住杯子、右腳拖行，說話含糊但能理解指令，無抽搐。"
+      },
+      {
+        "id": "h3",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、糖尿病，未服用抗凝血藥，近期無手術或外傷。"
+      },
+      {
+        "id": "h4",
+        "label": "出血風險詢問",
+        "cost": 5,
+        "result": "無近期出血、黑便、頭部外傷或侵入性處置，無已知凝血疾病。"
+      },
+      {
+        "id": "h5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無頭痛嘔吐，無胸痛；血糖自測未做。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "神經學檢查與NIHSS",
+        "cost": 10,
+        "result": "右側上下肢肌力約3分，輕度構音障礙，NIHSS屬中度；意識清楚。"
+      },
+      {
+        "id": "e2",
+        "label": "瞳孔與眼球運動",
+        "cost": 10,
+        "result": "雙側瞳孔等大、光反射正常，無明顯凝視偏斜。"
+      },
+      {
+        "id": "e3",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心律規則，未聞明顯雜音，雙肺呼吸音清澈。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚與四肢",
+        "cost": 10,
+        "result": "無外傷瘀青，四肢溫暖，脈搏對稱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-stroke-thrombolysis-window-diff-1",
+      "name": "腦出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-stroke-thrombolysis-window-diff-2",
+      "name": "低血糖",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-stroke-thrombolysis-window-diff-3",
+      "name": "癲癇後",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-stroke-thrombolysis-window-diff-4",
+      "name": "偏頭痛",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "stroke-thrombolysis-window",
+    "name": "缺血中風溶栓時間窗決策",
+    "englishName": "Ischemic stroke thrombolysis decision",
+    "keyClues": [
+      "NIHSS中度",
+      "CT無出血",
+      "血糖正常"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "床邊血糖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血糖在正常範圍。",
+      "interpretation": "排除低血糖造成的類中風表現，是溶栓決策前必查項目。"
+    },
+    {
+      "id": "inv-2",
+      "name": "頭部CT（無造影）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 25,
+      "result": "無腦出血或明顯大範圍低密度，早期缺血變化不明顯。",
+      "interpretation": "排除出血後才能考慮溶栓；無低密度不代表無梗塞，需結合時間與臨床。"
+    },
+    {
+      "id": "inv-3",
+      "name": "頭頸部CTA",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 35,
+      "result": "左側中大腦動脈M1段阻塞，側枝循環尚存。",
+      "interpretation": "大血管阻塞提示可能適合取栓評估，需立即啟動中風團隊。"
+    },
+    {
+      "id": "inv-4",
+      "name": "凝血功能與CBC",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血小板與凝血時間正常。",
+      "interpretation": "評估溶栓出血風險與治療前基線。"
+    },
+    {
+      "id": "inv-5",
+      "name": "MRI DWI/FLAIR評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 50,
+      "timeMinutes": 60,
+      "result": "DWI顯示急性小範圍梗塞，FLAIR變化尚不明顯。",
+      "interpretation": "醒來中風時影像不一致可協助估計發病時間，但不得延誤已符合條件的治療。"
+    },
+    {
+      "id": "inv-6",
+      "name": "ECG與血壓趨勢",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心律，血壓偏高但穩定。",
+      "interpretation": "排除心房顫動等栓塞來源，血壓控制範圍影響溶栓安全性。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即啟動中風團隊，精確記錄最後正常、發現與到院時間，維持ABC與血氧",
+      "快速完成血糖、CT/CTA與出血風險評估，由專家決定溶栓與/或取栓",
+      "監測血壓與神經學變化，禁食至吞嚥評估完成"
+    ],
+    "disposition": "緊急住院至中風單位/加護病房，依專家評估進行溶栓或取栓",
+    "avoid": [
+      "勿在未排除出血與低血糖前給予溶栓或抗血小板藥",
+      "勿因等待進階影像延誤符合條件者的治療時機"
+    ],
+    "consultation": [
+      "神經內科",
+      "介入神經放射科",
+      "神經外科（備援）"
+    ],
+    "followUp": [
+      "吞嚥、復健與二級預防評估",
+      "查明栓塞來源與控制血管風險因子"
+    ],
+    "redFlags": [
+      "意識變差、頭痛嘔吐",
+      "肢體無力擴大或言語惡化"
+    ]
+  },
+  "explanation": "醒來中風的難題在最後正常時間不明，需以臨床缺損、血糖、CT排除出血與CTA找大血管阻塞來決策，必要時MRI協助估時。腦出血與低血糖必須先排除；癲癇後麻痺多有抽搐與逐漸恢復；偏頭痛先兆通常漸進且伴視覺症狀。時間紀錄與專家團隊評估決定溶栓/取栓機會。",
+  "sources": [
+    {
+      "title": "Acute care - National Clinical Guideline for Stroke",
+      "publisher": "National Clinical Guideline for Stroke",
+      "url": "https://www.strokeguideline.org/chapter/acute-care/",
+      "sourceRegion": "global",
+      "country": "International",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

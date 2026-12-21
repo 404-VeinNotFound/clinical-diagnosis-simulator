@@ -1,0 +1,263 @@
+{
+  "id": "emergency-catalog-em-inf-05",
+  "version": 1,
+  "setting": "emergency",
+  "title": "淹水接觸後發燒黃疸與少尿",
+  "chiefComplaint": "「醫生，我淹水時涉水清理，現在發燒、小腿痛到不行，眼睛紅、皮膚變黃，尿也很少。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "fever",
+    "flood-exposure",
+    "infection",
+    "jaundice",
+    "kidney-injury"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      65
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "患者淹水接觸污水後發燒、嚴重小腿肌痛、結膜充血，繼而黃疸與少尿，倦怠明顯。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.6
+      ],
+      "hr": [
+        104,
+        126
+      ],
+      "sbp": [
+        96,
+        118
+      ],
+      "dbp": [
+        58,
+        74
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "污水暴露",
+        "cost": 5,
+        "result": "一週前淹水涉水清理住家，小腿有傷口，附近有流浪動物。"
+      },
+      {
+        "id": "history-2",
+        "label": "肌痛與發燒",
+        "cost": 5,
+        "result": "高燒寒顫，小腿肌肉劇痛，頭痛與全身痠痛。"
+      },
+      {
+        "id": "history-3",
+        "label": "眼睛與黃疸",
+        "cost": 5,
+        "result": "雙眼發紅不癢，皮膚與眼白逐漸變黃。"
+      },
+      {
+        "id": "history-4",
+        "label": "尿量變化",
+        "cost": 5,
+        "result": "尿量明顯減少、顏色深，無排尿灼熱。"
+      },
+      {
+        "id": "history-5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "輕微咳嗽、噁心，無腹瀉，家人無類似症狀。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "眼睛與皮膚",
+        "cost": 10,
+        "result": "結膜充血無分泌物，鞏膜與皮膚黃染，無皮疹焦痂。"
+      },
+      {
+        "id": "exam-2",
+        "label": "肌肉檢查",
+        "cost": 10,
+        "result": "雙側小腿腓腸肌壓痛明顯，無腫脹或傷口化膿。"
+      },
+      {
+        "id": "exam-3",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "右上腹輕壓痛，肝臟可觸及，無墨菲氏徵象。"
+      },
+      {
+        "id": "exam-4",
+        "label": "呼吸與循環",
+        "cost": 10,
+        "result": "呼吸稍快，雙肺清晰，心跳快、血壓偏低。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-inf-05-diff-1",
+      "name": "病毒性肝炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-05-diff-2",
+      "name": "登革熱重症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-05-diff-3",
+      "name": "敗血症膽管炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-05-diff-4",
+      "name": "恙蟲病",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "em-inf-05",
+    "name": "鉤端螺旋體病（韋爾氏症）",
+    "englishName": "Leptospirosis, Weil disease",
+    "keyClues": [
+      "污水/動物尿液暴露",
+      "結膜充血與肌痛",
+      "黃疸合併急性腎損傷"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "肝腎功能與膽紅素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "膽紅素明顯上升，轉氨酶中度上升，肌酸酐上升、鉀偏低。",
+      "interpretation": "黃疸合併急性腎損傷的典型器官組合。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血液常規與 CK",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "白血球上升、血小板下降，肌酸激酶上升。",
+      "interpretation": "感染與肌肉受損並存。"
+    },
+    {
+      "id": "inv-3",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "蛋白尿、血尿與膽紅素尿，無大量膿尿。",
+      "interpretation": "腎臟受累而非單純泌尿道感染。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血清與核酸送驗",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 720,
+      "result": "血液核酸檢測陽性，血清抗體送疾管署確認。",
+      "interpretation": "確診並依法通報，治療不等待結果。"
+    },
+    {
+      "id": "inv-5",
+      "name": "乳酸與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 12,
+      "timeMinutes": 45,
+      "result": "乳酸上升，凝血時間延長。",
+      "interpretation": "評估敗血症與出血風險。"
+    },
+    {
+      "id": "inv-6",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "雙肺斑片影，疑似肺泡出血變化。",
+      "interpretation": "咳嗽喘時評估肺部合併症。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "抽培養與送驗後盡早給予抗生素（依嚴重度選擇 penicillin 或 doxycycline 等），並依法通報。",
+      "輸液與電解質校正，密切監測尿量，必要時腎臟科評估透析。",
+      "監測呼吸與出血徵象，必要時加護照護。"
+    ],
+    "avoid": [
+      "避免只當病毒性肝炎觀察而延遲抗生素。",
+      "不要忽略肺出血與腎衰竭的快速惡化。"
+    ],
+    "consultation": [
+      "感染科",
+      "腎臟科",
+      "加護病房"
+    ],
+    "disposition": "住院治療，重症者加護病房監測。",
+    "followUp": [
+      "追蹤肝腎功能恢復，衛教避免接觸污水與動物尿液、傷口保護。",
+      "完成通報與接觸者衛教。"
+    ],
+    "redFlags": [
+      "咳血、呼吸困難或尿量持續減少",
+      "意識混亂、出血或血壓下降"
+    ]
+  },
+  "explanation": "污水或動物尿液暴露後發燒、嚴重小腿肌痛、結膜充血，進展為黃疸合併急性腎損傷，是鉤端螺旋體病重症（韋爾氏症）的典型圖像；需與病毒性肝炎、登革熱重症與膽管炎區分。早期抗生素、器官支持與通報是關鍵。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "鉤端螺旋體病疾病介紹",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Category/Page/buGa60D_tAGGbJj_VhlzBA",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例情節為合成原創，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄的主題、關鍵線索與來源方向合成原創病例，病患情節為虛構且已去識別化，未複製來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

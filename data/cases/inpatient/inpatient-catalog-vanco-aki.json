@@ -1,0 +1,290 @@
+{
+  "id": "inpatient-catalog-vanco-aki",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "抗生素治療第五天尿量減少",
+  "chiefComplaint": "抗生素打到第五天，尿變少、腳腫。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "抗生素相關",
+    "腎損傷",
+    "藥物監測",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "嚴重皮膚感染"
+    ],
+    "medications": [
+      "靜脈抗生素",
+      "併用廣效抗生素",
+      "利尿劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院抗生素治療第5天肌酸酐上升、藥物濃度高，併用另一廣效抗生素與利尿劑，尿量減少。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.4
+      ],
+      "hr": [
+        88,
+        108
+      ],
+      "sbp": [
+        118,
+        142
+      ],
+      "dbp": [
+        68,
+        88
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "治療經過",
+        "cost": 5,
+        "result": "抗生素第5天，劑量依體重給予，濃度偏高。"
+      },
+      {
+        "id": "h2",
+        "label": "尿量變化",
+        "cost": 5,
+        "result": "尿量逐漸減少，體重增加腳腫。"
+      },
+      {
+        "id": "h3",
+        "label": "合併藥物",
+        "cost": 5,
+        "result": "併用另一廣效抗生素、利尿劑與止痛藥一次。"
+      },
+      {
+        "id": "h4",
+        "label": "灌流狀態",
+        "cost": 5,
+        "result": "血壓穩定，無發燒加重或休克。"
+      },
+      {
+        "id": "h5",
+        "label": "排尿症狀",
+        "cost": 5,
+        "result": "無排尿困難、血尿或腰痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "容量",
+        "cost": 10,
+        "result": "輕度下肢水腫，頸靜脈稍怒張，肺部清澈。"
+      },
+      {
+        "id": "e2",
+        "label": "腹部膀胱",
+        "cost": 10,
+        "result": "膀胱不脹，腹部柔軟。"
+      },
+      {
+        "id": "e3",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "感染傷口改善中，無新疹。"
+      },
+      {
+        "id": "e4",
+        "label": "循環",
+        "cost": 10,
+        "result": "血壓穩定，心跳正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-vanco-aki-diff-1",
+      "name": "敗血症 AKI",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-vanco-aki-diff-2",
+      "name": "阻塞",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-vanco-aki-diff-3",
+      "name": "顯影劑",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-vanco-aki-diff-4",
+      "name": "低血壓",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "vanco-aki",
+    "name": "Vancomycin 急性腎損傷",
+    "englishName": "Vancomycin-associated AKI",
+    "keyClues": [
+      "暴露量高",
+      "腎毒藥併用",
+      "尿量減少"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "肌酸酐趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐由基線上升逾50%。",
+      "interpretation": "治療數日後腎損傷時序吻合。"
+    },
+    {
+      "id": "inv2",
+      "name": "藥物暴露量評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "濃度與估計暴露量偏高。",
+      "interpretation": "高暴露增加腎毒性風險。"
+    },
+    {
+      "id": "inv3",
+      "name": "尿液檢查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "尿沉渣見顆粒圓柱，輕度蛋白尿。",
+      "interpretation": "支持腎小管損傷。"
+    },
+    {
+      "id": "inv4",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "無水腎阻塞。",
+      "interpretation": "排除阻塞原因。"
+    },
+    {
+      "id": "inv5",
+      "name": "藥物清單核對",
+      "category": "history",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "多種腎毒性或影響灌流藥物併用。",
+      "interpretation": "風險疊加需調整。"
+    },
+    {
+      "id": "inv6",
+      "name": "感染與灌流評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "發炎指標下降，乳酸正常。",
+      "interpretation": "較不支持敗血症惡化主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "調整或暫停可疑抗生素，藥師依暴露量重新評估劑量",
+      "輸液依容量狀態調整，停用其他腎毒藥",
+      "感染科評估換藥，監測肌酸酐尿量電解質"
+    ],
+    "disposition": "病房續住院監測腎功能，惡化時腎臟科共同照護",
+    "avoid": [
+      "避免繼續高暴露劑量未監測",
+      "避免腎毒藥併用未檢討"
+    ],
+    "consultation": [
+      "藥師",
+      "感染科",
+      "腎臟科"
+    ],
+    "followUp": [
+      "肌酸酐與藥物濃度趨勢",
+      "替代抗生素療效追蹤"
+    ],
+    "redFlags": [
+      "尿量持續減少",
+      "高鉀或肺水腫",
+      "感染惡化"
+    ]
+  },
+  "explanation": "治療第5天肌酸酐上升、高藥物暴露、腎毒藥併用與尿沉渣變化，時序指向抗生素相關腎損傷；感染改善且血壓穩定，較不支持敗血症主因。劑量監測、停腎毒藥與換藥評估是核心。",
+  "sources": [
+    {
+      "title": "Vancomycin 成分注射劑藥品安全資訊風險溝通表",
+      "publisher": "臺北市立萬芳醫院藥劑部",
+      "url": "https://www.tmuh.org.tw/UploadFile/files/%E8%97%A5%E5%8A%91%E9%83%A8/%E7%94%A8%E8%97%A5%E5%AE%89%E5%85%A8%E8%AD%A6%E8%A8%8A/106-22.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

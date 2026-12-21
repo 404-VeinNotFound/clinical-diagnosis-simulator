@@ -1,0 +1,265 @@
+{
+  "id": "inpatient-catalog-postop-hypertensive-emergency",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後血壓極高合併胸痛",
+  "chiefComplaint": "「頭很痛、胸口悶，血壓量起來很高。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心臟",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "慢性腎病"
+    ],
+    "medications": [
+      "降壓藥物（曾停用）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "手術後第1天，病患血壓220/120，合併胸痛與視力模糊，疼痛明顯、膀胱脹，術前降壓藥曾停用。",
+    "vitals": {
+      "temp": [
+        36.7,
+        37.5
+      ],
+      "hr": [
+        96,
+        118
+      ],
+      "sbp": [
+        205,
+        228
+      ],
+      "dbp": [
+        112,
+        132
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        19,
+        25
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "血壓與症狀",
+        "cost": 5,
+        "result": "血壓極高，頭痛、胸悶、視力模糊。"
+      },
+      {
+        "id": "h2",
+        "label": "疼痛與尿滯留",
+        "cost": 5,
+        "result": "傷口痛明顯，下腹脹、尿量少。"
+      },
+      {
+        "id": "h3",
+        "label": "降壓藥使用",
+        "cost": 5,
+        "result": "術前後降壓藥停用兩天。"
+      },
+      {
+        "id": "h4",
+        "label": "神經症狀",
+        "cost": 5,
+        "result": "無單側無力，說話清楚。"
+      },
+      {
+        "id": "h5",
+        "label": "胸痛特徵",
+        "cost": 5,
+        "result": "胸悶非撕裂痛，無放射背部。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "血壓複測",
+        "cost": 10,
+        "result": "雙臂血壓均極高，脈搏規則。"
+      },
+      {
+        "id": "e2",
+        "label": "神經檢查",
+        "cost": 10,
+        "result": "意識清楚，無局部無力，視野粗測正常。"
+      },
+      {
+        "id": "e3",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "肺底輕囉音，心跳稍快。"
+      },
+      {
+        "id": "e4",
+        "label": "腹部與膀胱",
+        "cost": 10,
+        "result": "下腹脹，膀胱可觸及。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-postop-hypertensive-emergency-diff-1",
+      "name": "疼痛反應",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-postop-hypertensive-emergency-diff-2",
+      "name": "中風",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-postop-hypertensive-emergency-diff-3",
+      "name": "心肌梗塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-postop-hypertensive-emergency-diff-4",
+      "name": "主動脈剝離",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "postop-hypertensive-emergency",
+    "name": "術後高血壓急症",
+    "englishName": "Postoperative hypertensive emergency",
+    "keyClues": [
+      "術後血壓約220/120",
+      "胸痛/視力症狀提示器官損傷",
+      "疼痛、尿滯留與停降壓藥誘因",
+      "需評估心腦腎損傷"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "ECG與troponin",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 45,
+      "result": "左心室肥厚，troponin輕升。",
+      "interpretation": "心臟受壓/缺血評估，需趨勢判讀。"
+    },
+    {
+      "id": "inv-2",
+      "name": "腎功能、電解質與尿液分析",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "肌酸酐上升，尿蛋白與少量紅血球。",
+      "interpretation": "腎臟器官損傷證據。"
+    },
+    {
+      "id": "inv-3",
+      "name": "神經影像評估（頭部CT）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 50,
+      "timeMinutes": 45,
+      "result": "無出血或大範圍梗塞。",
+      "interpretation": "排除急性腦出血/中風主因。"
+    },
+    {
+      "id": "inv-4",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "肺部輕度充血，無縱膈擴大。",
+      "interpretation": "主動脈剝離證據弱，仍依症狀判斷是否需CT血管攝影。"
+    },
+    {
+      "id": "inv-5",
+      "name": "眼底/視力評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "視網膜出血與滲出。",
+      "interpretation": "支持高血壓器官損傷。"
+    },
+    {
+      "id": "inv-6",
+      "name": "膀胱掃描與疼痛評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "膀胱尿量多，疼痛分數高。",
+      "interpretation": "可校正誘因：尿滯留與疼痛。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "監測血壓心律，處理疼痛與尿滯留，恢復降壓藥評估",
+      "在監測下謹慎逐步降壓，避免過快下降",
+      "完整評估心腦腎眼器官損傷，通知內科/心臟科與原手術團隊"
+    ],
+    "disposition": "高依賴監測，視器官損傷轉加護",
+    "avoid": [
+      "勿快速把血壓降至正常",
+      "勿僅止痛而不評估器官損傷"
+    ],
+    "consultation": [
+      "心臟科/內科",
+      "原手術團隊",
+      "腎臟科（視腎功能）"
+    ],
+    "followUp": [
+      "血壓趨勢與腎功能",
+      "降壓藥恢復與疼痛控制"
+    ],
+    "redFlags": [
+      "胸痛加劇、神經缺損",
+      "喘、視力惡化或尿量驟減"
+    ]
+  },
+  "explanation": "術後血壓極高合併胸痛、視力與腎臟損傷，符合高血壓急症而非單純疼痛反應；疼痛、尿滯留與停藥是誘因。中風、心肌梗塞與主動脈剝離都需依症狀排除。先處理誘因並在監測下謹慎降壓，避免器官灌流驟降。",
+  "sources": [
+    {
+      "title": "外科病人手術前後心血管風險評估及內科處理",
+      "publisher": "內科學誌",
+      "url": "http://211-20-8-125.hinet-ip.hinet.net/journal/jour23-6/05.PDF",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

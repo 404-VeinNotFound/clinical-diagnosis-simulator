@@ -1,0 +1,290 @@
+{
+  "id": "family-medicine-catalog-depression-elderly-somatic",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "長者多處痠痛退縮記憶抱怨",
+  "chiefComplaint": "「我全身痠、吃不下、記性變差，也不想出門見人了。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "老年憂鬱",
+    "身體化",
+    "認知",
+    "精神心理"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "喪偶",
+      "高血壓"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年長病患喪偶後數月多處痠痛、食慾差、記憶抱怨與社交退縮，家人擔心失智。無局灶神經症狀。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        62,
+        88
+      ],
+      "sbp": [
+        112,
+        138
+      ],
+      "dbp": [
+        66,
+        86
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "情緒興趣",
+        "cost": 5,
+        "result": "常說沒意思，不再參加聚會，否認明顯悲傷。"
+      },
+      {
+        "id": "history-2",
+        "label": "睡眠食慾",
+        "cost": 5,
+        "result": "早醒、食慾差、體重減輕。"
+      },
+      {
+        "id": "history-3",
+        "label": "記憶抱怨",
+        "cost": 5,
+        "result": "常說記不住，但提醒後多能想起，較少迷路。"
+      },
+      {
+        "id": "history-4",
+        "label": "身體症狀",
+        "cost": 5,
+        "result": "多處痠痛檢查未見明確原因，疲倦明顯。"
+      },
+      {
+        "id": "history-5",
+        "label": "生活事件",
+        "cost": 5,
+        "result": "喪偶後獨居，子女忙碌，孤獨感強。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "精神狀態",
+        "cost": 10,
+        "result": "情感平淡、反應慢，對問題常回答不知道。"
+      },
+      {
+        "id": "exam-2",
+        "label": "認知檢查",
+        "cost": 10,
+        "result": "注意力與努力程度波動，提示後表現改善。"
+      },
+      {
+        "id": "exam-3",
+        "label": "身體檢查",
+        "cost": 10,
+        "result": "無局灶神經缺損，體重下降。"
+      },
+      {
+        "id": "exam-4",
+        "label": "功能評估",
+        "cost": 10,
+        "result": "基本自理可，購物理財意願低。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-depression-elderly-somatic-diff-1",
+      "name": "失智症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「長者多處痠痛退縮記憶抱怨」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-depression-elderly-somatic-diff-2",
+      "name": "甲狀腺低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「長者多處痠痛退縮記憶抱怨」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-depression-elderly-somatic-diff-3",
+      "name": "癌症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「長者多處痠痛退縮記憶抱怨」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-depression-elderly-somatic-diff-4",
+      "name": "藥物副作用",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「長者多處痠痛退縮記憶抱怨」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "depression-elderly-somatic",
+    "name": "老年憂鬱以身體症狀表現",
+    "englishName": "Late-life depression",
+    "keyClues": [
+      "身體化症狀與退縮",
+      "記憶抱怨但提示可改善",
+      "喪偶孤獨與食慾睡眠改變"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "GDS 或 PHQ-9",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "憂鬱量表分數偏高。",
+      "interpretation": "協助辨識老年情緒症狀。"
+    },
+    {
+      "id": "inv-2",
+      "name": "認知測驗",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "注意力與執行表現波動，延遲回憶提示後改善。",
+      "interpretation": "較像情緒影響而非典型失智型態。"
+    },
+    {
+      "id": "inv-3",
+      "name": "TSH、B12 與 CBC",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "結果大致正常。",
+      "interpretation": "排除常見可逆因素。"
+    },
+    {
+      "id": "inv-4",
+      "name": "用藥檢視",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "有一種可能致嗜睡的藥物，劑量不高。",
+      "interpretation": "評估藥物貢獻。"
+    },
+    {
+      "id": "inv-5",
+      "name": "體重與癌症警訊評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "無血便、咳血或腫塊，近期篩檢已完成。",
+      "interpretation": "降低惡性腫瘤疑慮但仍追蹤。"
+    },
+    {
+      "id": "inv-6",
+      "name": "家屬功能史",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "退縮與興趣喪失先於記憶抱怨。",
+      "interpretation": "時間順序支持情緒主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估抗憂鬱治療與心理支持，考量年齡、共病與藥物交互作用。",
+      "安排規律社交、運動與照顧者支持，處理孤獨。",
+      "密切追蹤認知與體重，若持續惡化轉介記憶門診。"
+    ],
+    "avoid": [
+      "避免直接貼上失智標籤",
+      "避免鎮靜安眠藥加重認知問題"
+    ],
+    "consultation": [
+      "老年精神科或精神科",
+      "失智共照中心（需鑑別時）"
+    ],
+    "disposition": "門診追蹤；自殺風險、拒食或快速認知惡化需急評估。",
+    "followUp": [
+      "兩至四週追蹤情緒食慾體重",
+      "三個月後複測認知"
+    ],
+    "redFlags": [
+      "自殺意念",
+      "快速體重減輕",
+      "迷路或無法自理"
+    ]
+  },
+  "explanation": "老年憂鬱常以痠痛、食慾差與記憶抱怨呈現，退縮與喪偶背景重要。失智多漸進且提示幫助有限，甲低、癌症與藥物需排除。治療情緒後再複測認知可協助鑑別。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "憂鬱症認識與處理",
+      "publisher": "桃園市政府衛生局心理健康中心",
+      "url": "https://mental.tycg.gov.tw/News_Content.aspx?n=525&s=333518",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "id": "emergency-catalog-hypoglycemia-mimic-stroke",
+  "version": 1,
+  "setting": "emergency",
+  "title": "冒汗混亂合併單側無力",
+  "chiefComplaint": "家屬：「他突然冒冷汗、人很混亂，左邊手腳沒力，我們以為中風了。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "低血糖",
+    "單側無力",
+    "糖尿病",
+    "中風鑑別",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "糖尿病",
+      "高血壓"
+    ],
+    "medications": [
+      "口服降血糖藥（磺醯尿素類）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡糖尿病患者被送入急診，冒汗、顫抖、意識混亂且左側無力，家屬說他今天吃很少卻照常吃降血糖藥。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.0
+      ],
+      "hr": [
+        96,
+        122
+      ],
+      "sbp": [
+        138,
+        166
+      ],
+      "dbp": [
+        78,
+        96
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發作經過",
+        "cost": 5,
+        "result": "一小時前突然冒汗顫抖，接著混亂與左側無力。"
+      },
+      {
+        "id": "h2",
+        "label": "飲食與用藥",
+        "cost": 5,
+        "result": "今天幾乎沒吃東西，卻照常服用降血糖藥。"
+      },
+      {
+        "id": "h3",
+        "label": "糖尿病史",
+        "cost": 5,
+        "result": "糖尿病多年，腎功能不佳，過去曾低血糖送醫。"
+      },
+      {
+        "id": "h4",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "心悸、飢餓感、頭暈，無胸痛或發燒。"
+      },
+      {
+        "id": "h5",
+        "label": "其他病史",
+        "cost": 5,
+        "result": "高血壓，無心房顫動，未用抗凝血藥。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識與皮膚",
+        "cost": 10,
+        "result": "混亂嗜睡，皮膚濕冷冒汗，顫抖明顯。"
+      },
+      {
+        "id": "e2",
+        "label": "肌力檢查",
+        "cost": 10,
+        "result": "左側上下肢肌力約 3-4 分，右側正常。"
+      },
+      {
+        "id": "e3",
+        "label": "言語與顏面",
+        "cost": 10,
+        "result": "言語含糊，顏面對稱，無口角歪斜。"
+      },
+      {
+        "id": "e4",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心跳快，肺部清澈，無水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-hypoglycemia-mimic-stroke-diff-1",
+      "name": "缺血中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與缺血中風重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-hypoglycemia-mimic-stroke-diff-2",
+      "name": "癲癇",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與癲癇重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-hypoglycemia-mimic-stroke-diff-3",
+      "name": "敗血症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與敗血症重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-hypoglycemia-mimic-stroke-diff-4",
+      "name": "藥物中毒",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與藥物中毒重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hypoglycemia-mimic-stroke",
+    "name": "低血糖似中風",
+    "englishName": "Hypoglycemia stroke mimic",
+    "keyClues": [
+      "血糖低",
+      "交感症狀",
+      "補糖改善"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "床邊血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血糖 38 mg/dL。",
+      "interpretation": "嚴重低血糖可造成局灶神經缺損似中風，須立即校正。"
+    },
+    {
+      "id": "inv-2",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "肌酸酐上升，鉀正常。",
+      "interpretation": "腎功能差延長降血糖藥作用，復發風險高。"
+    },
+    {
+      "id": "inv-3",
+      "name": "頭部 CT",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 20,
+      "result": "補糖後無力改善，CT 無急性出血或梗塞。",
+      "interpretation": "無力未完全恢復時仍需排除中風。"
+    },
+    {
+      "id": "inv-4",
+      "name": "ECG",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心動過速，QT 略延長。",
+      "interpretation": "低血糖可伴心律異常，需監測。"
+    },
+    {
+      "id": "inv-5",
+      "name": "肝功能與生化",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "肝功能大致正常。",
+      "interpretation": "評估其他低血糖原因。"
+    },
+    {
+      "id": "inv-6",
+      "name": "藥物史核對",
+      "category": "history",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "確認服用長效磺醯尿素類降血糖藥，近期食量大減。",
+      "interpretation": "長效藥物造成反覆低血糖，需長時間觀察。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即靜脈給葡萄糖校正低血糖，並重複測血糖與神經檢查。",
+      "補糖後持續葡萄糖輸注與監測，預防長效降血糖藥造成的復發。",
+      "無力若未隨血糖恢復，立即啟動中風影像流程。"
+    ],
+    "avoid": [
+      "不要在未測血糖前直接溶栓",
+      "不要補糖一次就讓病人出院忽略復發"
+    ],
+    "consultation": [
+      "內分泌科",
+      "神經內科（無力未恢復時）"
+    ],
+    "disposition": "急診留觀至住院觀察至少監測復發，調整糖尿病藥物",
+    "followUp": [
+      "糖尿病藥物與飲食衛教",
+      "腎功能與血糖監測計畫"
+    ],
+    "redFlags": [
+      "再次冒汗混亂或血糖下降",
+      "無力未改善或惡化",
+      "意識變差"
+    ]
+  },
+  "explanation": "冒汗、顫抖等交感症狀加上進食減少卻服降血糖藥、血糖 38 與補糖後無力改善，確立低血糖似中風。床邊血糖是局灶無力病人的第一檢查；長效藥物與腎功能差使復發風險高，需長時間監測。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "認識低血糖",
+      "publisher": "衛生福利部澎湖醫院",
+      "url": "https://www.pngh.mohw.gov.tw/?aid=524&pid=83&page_name=detail&iid=68",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

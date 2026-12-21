@@ -1,0 +1,293 @@
+{
+  "id": "inpatient-catalog-hypernatremia-dehydration",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "失智長者嗜睡口乾血鈉高",
+  "chiefComplaint": "失智長者變得嗜睡、嘴唇很乾，尿量少，血鈉 158。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "高血鈉",
+    "脫水",
+    "失智",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      78,
+      98
+    ],
+    "sex": "any",
+    "background": [
+      "失智症",
+      "活動量低"
+    ],
+    "medications": [
+      "退燒藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "失智住院長者無法表達口渴，嗜睡、黏膜乾、尿量少，近期發燒腹瀉，血鈉 158 mmol/L。",
+    "vitals": {
+      "temp": [
+        37.6,
+        38.6
+      ],
+      "hr": [
+        98,
+        118
+      ],
+      "sbp": [
+        104,
+        128
+      ],
+      "dbp": [
+        60,
+        78
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        17,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "意識變化",
+        "cost": 5,
+        "result": "兩天嗜睡、反應變慢，家屬說不像平常。"
+      },
+      {
+        "id": "h2",
+        "label": "水分攝取",
+        "cost": 5,
+        "result": "無法自行喝水，照護時常忘記餵水。"
+      },
+      {
+        "id": "h3",
+        "label": "失水情形",
+        "cost": 5,
+        "result": "發燒、腹瀉多次，尿量明顯減少。"
+      },
+      {
+        "id": "h4",
+        "label": "口渴表達",
+        "cost": 5,
+        "result": "無法清楚表達口渴，嘴唇乾裂。"
+      },
+      {
+        "id": "h5",
+        "label": "用藥狀況",
+        "cost": 5,
+        "result": "未使用利尿劑，血糖藥規律。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "黏膜皮膚",
+        "cost": 10,
+        "result": "口腔黏膜乾，皮膚彈性差，眼窩稍凹。"
+      },
+      {
+        "id": "e2",
+        "label": "神經檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒，無局部缺損。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，腸音稍快。"
+      },
+      {
+        "id": "e4",
+        "label": "灌流評估",
+        "cost": 10,
+        "result": "脈搏快，血壓偏低。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-hypernatremia-dehydration-diff-1",
+      "name": "尿崩症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hypernatremia-dehydration-diff-2",
+      "name": "滲透性利尿",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hypernatremia-dehydration-diff-3",
+      "name": "高血糖",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hypernatremia-dehydration-diff-4",
+      "name": "鈉攝取過多",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hypernatremia-dehydration",
+    "name": "脫水高血鈉",
+    "englishName": "Hypernatremia from dehydration",
+    "keyClues": [
+      "黏膜乾",
+      "尿量少",
+      "發燒腹瀉"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "血鈉趨勢與血漿滲透壓",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血鈉 158，血漿滲透壓高。",
+      "interpretation": "高張性脫水。"
+    },
+    {
+      "id": "inv2",
+      "name": "尿滲透壓與尿量",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "尿量少，尿滲透壓高。",
+      "interpretation": "腎臟濃縮尿液，較不支持尿崩症。"
+    },
+    {
+      "id": "inv3",
+      "name": "血糖與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血糖正常，肌酸酐上升。",
+      "interpretation": "排除高血糖滲透利尿，評估腎損傷。"
+    },
+    {
+      "id": "inv4",
+      "name": "電解質與血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "鉀正常，輕度代謝異常。",
+      "interpretation": "補水計畫需監測。"
+    },
+    {
+      "id": "inv5",
+      "name": "感染評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球上升，糞便檢驗送驗。",
+      "interpretation": "找發燒腹瀉原因。"
+    },
+    {
+      "id": "inv6",
+      "name": "藥物與攝取檢視",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "無過量鈉攝取或利尿劑。",
+      "interpretation": "支持水分攝取不足為主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "制定自由水補充計畫，依意識與吞嚥選擇口服或靜脈途徑。",
+      "控制血鈉下降速度，頻繁複驗電解質。",
+      "治療發燒腹瀉原因，建立定時餵水與尿量紀錄。"
+    ],
+    "avoid": [
+      "快速大量補水使血鈉驟降",
+      "只給含鈉輸液不補自由水",
+      "忽略照護餵水計畫"
+    ],
+    "consultation": [
+      "腎臟科",
+      "老年醫學科"
+    ],
+    "disposition": "住院補水監測意識與血鈉，穩定後安排照護者水分攝取計畫。",
+    "followUp": [
+      "血鈉下降速度",
+      "意識與尿量",
+      "每日水分攝取"
+    ],
+    "redFlags": [
+      "意識惡化、抽搐",
+      "尿量持續減少",
+      "發燒腹瀉加重"
+    ]
+  },
+  "explanation": "失智無法表達口渴、水分攝取不足合併發燒腹瀉，血鈉 158、尿濃縮，符合脫水高血鈉。尿崩症尿液會稀釋，高血糖與鈉攝取過多缺乏證據。處置為計畫性自由水補充、控制矯正速度並處理失水原因。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "體液與電解質衛教平台",
+      "publisher": "財團法人陳萬裕教授學術基金會",
+      "url": "https://www.chenwy-kidney.org.tw/h/data?key=n6q0y&set=8&page=2",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

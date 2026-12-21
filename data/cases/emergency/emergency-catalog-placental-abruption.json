@@ -1,0 +1,285 @@
+{
+  "id": "emergency-catalog-placental-abruption",
+  "version": 1,
+  "setting": "emergency",
+  "title": "懷孕晚期腹痛子宮僵硬出血",
+  "chiefComplaint": "懷孕晚期肚子痛到發硬，下面出血，人也快暈倒。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "懷孕出血",
+    "腹痛",
+    "休克"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      45
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "懷孕三十五週孕婦突發持續腹痛，子宮僵硬如木板，陰道出血量看似不多但血壓下降、胎心異常，緊急送醫。",
+    "vitals": {
+      "temp": [
+        36.0,
+        38.8
+      ],
+      "hr": [
+        118,
+        142
+      ],
+      "sbp": [
+        76,
+        96
+      ],
+      "dbp": [
+        42,
+        60
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "emergency-catalog-placental-abruption-h-1",
+        "label": "腹痛經過",
+        "cost": 5,
+        "result": "一小時前突發持續腹痛，無間歇緩解。"
+      },
+      {
+        "id": "emergency-catalog-placental-abruption-h-2",
+        "label": "出血量",
+        "cost": 5,
+        "result": "陰道出血中等，但頭暈虛弱程度不成比例。"
+      },
+      {
+        "id": "emergency-catalog-placental-abruption-h-3",
+        "label": "胎動",
+        "cost": 5,
+        "result": "胎動明顯減少至幾乎感受不到。"
+      },
+      {
+        "id": "emergency-catalog-placental-abruption-h-4",
+        "label": "危險因子",
+        "cost": 5,
+        "result": "有高血壓，近期腹部曾受輕微撞擊。"
+      },
+      {
+        "id": "emergency-catalog-placental-abruption-h-5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "曾有妊娠高血壓，無凝血疾病。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "emergency-catalog-placental-abruption-e-1",
+        "label": "腹部觸診",
+        "cost": 10,
+        "result": "子宮僵硬、壓痛明顯，呈木板狀。"
+      },
+      {
+        "id": "emergency-catalog-placental-abruption-e-2",
+        "label": "生命徵象",
+        "cost": 10,
+        "result": "心跳快、血壓低，皮膚蒼白。"
+      },
+      {
+        "id": "emergency-catalog-placental-abruption-e-3",
+        "label": "陰道出血",
+        "cost": 10,
+        "result": "暗紅出血持續，未內診。"
+      },
+      {
+        "id": "emergency-catalog-placental-abruption-e-4",
+        "label": "胎兒狀態",
+        "cost": 10,
+        "result": "胎心減速，提示窘迫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-placental-abruption-diff-1",
+      "name": "前置胎盤",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與主訴或初步表現部分重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+      ]
+    },
+    {
+      "id": "emergency-catalog-placental-abruption-diff-2",
+      "name": "子宮破裂",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與主訴或初步表現部分重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+      ]
+    },
+    {
+      "id": "emergency-catalog-placental-abruption-diff-3",
+      "name": "早產陣痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與主訴或初步表現部分重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+      ]
+    },
+    {
+      "id": "emergency-catalog-placental-abruption-diff-4",
+      "name": "闌尾炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與主訴或初步表現部分重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "placental-abruption",
+    "name": "胎盤早期剝離",
+    "englishName": "Placental abruption",
+    "keyClues": [
+      "子宮壓痛僵硬",
+      "胎兒窘迫",
+      "DIC風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "emergency-catalog-placental-abruption-inv-1",
+      "name": "胎兒心跳監測",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "胎心反覆減速，變異減少。",
+      "interpretation": "胎兒窘迫需緊急生產評估。"
+    },
+    {
+      "id": "emergency-catalog-placental-abruption-inv-2",
+      "name": "血型、凝血與纖維蛋白原",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "纖維蛋白原下降，凝血時間延長。",
+      "interpretation": "評估DIC風險並指導輸血成分。"
+    },
+    {
+      "id": "emergency-catalog-placental-abruption-inv-3",
+      "name": "血液常規與交叉配血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血紅素下降，已備血。",
+      "interpretation": "隱性出血量常被低估。"
+    },
+    {
+      "id": "emergency-catalog-placental-abruption-inv-4",
+      "name": "產科超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 40,
+      "result": "胎盤後方見血腫，胎兒存活；超音波敏感度有限。",
+      "interpretation": "正常超音波不能排除臨床診斷。"
+    },
+    {
+      "id": "emergency-catalog-placental-abruption-inv-5",
+      "name": "腎功能與乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "乳酸上升，腎功能待追蹤。",
+      "interpretation": "評估休克與器官灌流。"
+    },
+    {
+      "id": "emergency-catalog-placental-abruption-inv-6",
+      "name": "尿蛋白與血壓趨勢",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血壓目前偏低，尿蛋白陽性。",
+      "interpretation": "評估妊娠高血壓背景。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即復甦輸液、備血與輸血成分準備，監測凝血。",
+      "婦產緊急評估生產方式，通常需快速剖腹。",
+      "持續胎兒監測並通知麻醉與新生兒團隊。"
+    ],
+    "avoid": [
+      "不要因出血量看似不多而低估休克",
+      "不要等待超音波確診才處置"
+    ],
+    "consultation": [
+      "婦產科",
+      "麻醉科",
+      "新生兒科",
+      "加護病房"
+    ],
+    "disposition": "手術室緊急生產評估，產後加護或高依賴監測。",
+    "followUp": [
+      "產後凝血與腎功能追蹤",
+      "未來懷孕風險衛教"
+    ],
+    "redFlags": [
+      "休克加劇或凝血異常",
+      "胎心消失",
+      "尿量減少或意識惡化"
+    ]
+  },
+  "explanation": "懷孕晚期持續腹痛、子宮木板狀僵硬、出血與休克不成比例合併胎兒窘迫與凝血異常，指向胎盤提前剝離與隱性出血。前置胎盤為無痛出血且子宮柔軟，子宮破裂常有剖腹史與胎位異常，早產宮縮有間歇，闌尾炎疼痛定位不同。復甦、輸血準備與緊急生產是核心。",
+  "sources": [
+    {
+      "title": "婦產科六大風險管控重點",
+      "publisher": "衛生福利部台灣病人安全資訊網",
+      "url": "https://www.patientsafety.mohw.gov.tw/xmdoc/cont?xsmsid=0M105593347872297444",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則，病例內容為合成原創敘述。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

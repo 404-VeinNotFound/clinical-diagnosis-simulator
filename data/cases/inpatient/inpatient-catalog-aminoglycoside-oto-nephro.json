@@ -1,0 +1,289 @@
+{
+  "id": "inpatient-catalog-aminoglycoside-oto-nephro",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "抗生素後耳鳴眩暈尿量減少",
+  "chiefComplaint": "耳朵一直嗡嗡叫、頭暈，尿也變少了。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "抗生素相關",
+    "耳毒性",
+    "腎損傷",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "嚴重感染住院"
+    ],
+    "medications": [
+      "抗生素",
+      "利尿劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院使用一種抗生素多日，累積劑量高，合併利尿劑，出現耳鳴、眩暈、步態不穩與肌酸酐上升。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        84,
+        104
+      ],
+      "sbp": [
+        116,
+        140
+      ],
+      "dbp": [
+        68,
+        86
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "治療背景",
+        "cost": 5,
+        "result": "抗生素使用逾一週，腎功能原已不佳，劑量調整不足。"
+      },
+      {
+        "id": "h2",
+        "label": "耳部症狀",
+        "cost": 5,
+        "result": "雙耳耳鳴、聽力變差，眩暈噁心。"
+      },
+      {
+        "id": "h3",
+        "label": "平衡症狀",
+        "cost": 5,
+        "result": "走路不穩，黑暗中更明顯。"
+      },
+      {
+        "id": "h4",
+        "label": "腎臟症狀",
+        "cost": 5,
+        "result": "尿量減少，腳輕腫。"
+      },
+      {
+        "id": "h5",
+        "label": "合併藥物",
+        "cost": 5,
+        "result": "併用利尿劑，無其他耳毒藥物。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "耳部神經",
+        "cost": 10,
+        "result": "耳膜正常，音叉檢查提示感音性聽力下降。"
+      },
+      {
+        "id": "e2",
+        "label": "前庭步態",
+        "cost": 10,
+        "result": "眼震輕微，步態寬基不穩。"
+      },
+      {
+        "id": "e3",
+        "label": "神經",
+        "cost": 10,
+        "result": "無肢體無力或言語障礙。"
+      },
+      {
+        "id": "e4",
+        "label": "容量",
+        "cost": 10,
+        "result": "輕度水腫，血壓穩定。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-aminoglycoside-oto-nephro-diff-1",
+      "name": "前庭神經炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-aminoglycoside-oto-nephro-diff-2",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-aminoglycoside-oto-nephro-diff-3",
+      "name": "梅尼爾氏症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-aminoglycoside-oto-nephro-diff-4",
+      "name": "敗血症 AKI",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "aminoglycoside-oto-nephro",
+    "name": "Aminoglycoside 耳毒性與腎毒性",
+    "englishName": "Aminoglycoside ototoxicity and nephrotoxicity",
+    "keyClues": [
+      "累積劑量",
+      "腎功能差",
+      "合併 loop 利尿劑"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "聽力檢查",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "高頻感音性聽力下降，雙側對稱。",
+      "interpretation": "支持耳毒性型態。"
+    },
+    {
+      "id": "inv2",
+      "name": "前庭功能評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "前庭反應降低，步態不穩。",
+      "interpretation": "前庭毒性可與耳蝸毒性並存。"
+    },
+    {
+      "id": "inv3",
+      "name": "藥物濃度與累積劑量",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "濃度偏高，累積暴露量大。",
+      "interpretation": "暴露與症狀時序吻合。"
+    },
+    {
+      "id": "inv4",
+      "name": "腎功能電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐上升，鎂鉀偏低。",
+      "interpretation": "腎毒性並存，電解質流失常見。"
+    },
+    {
+      "id": "inv5",
+      "name": "腦部影像評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "無小腦或腦幹梗塞。",
+      "interpretation": "眩暈合併步態不穩需排除中風。"
+    },
+    {
+      "id": "inv6",
+      "name": "尿液檢查",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "尿沉渣見圓柱，輕度蛋白尿。",
+      "interpretation": "支持腎小管損傷。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用可疑抗生素，感染科評估替代治療",
+      "避免其他耳腎毒性藥物，監測腎功能與電解質",
+      "耳鼻喉與腎臟科諮詢，跌倒預防與復健評估"
+    ],
+    "disposition": "病房續住院監測，眩暈步態不穩期間加強照護",
+    "avoid": [
+      "避免繼續累積耳腎毒性藥物",
+      "避免未評估中風即歸因藥物"
+    ],
+    "consultation": [
+      "感染科",
+      "耳鼻喉科",
+      "腎臟科"
+    ],
+    "followUp": [
+      "聽力前庭與腎功能追蹤",
+      "替代抗生素療效"
+    ],
+    "redFlags": [
+      "眩暈加重或嘔吐脫水",
+      "尿量持續減少",
+      "神經症狀出現"
+    ]
+  },
+  "explanation": "累積劑量高、腎功能差、合併利尿劑，耳鳴聽力下降、前庭不穩與腎損傷同時出現，指向同一抗生素的耳腎毒性；影像排除中風。停藥、避免再暴露與專科追蹤是核心，聽力損傷可能不可逆。",
+  "sources": [
+    {
+      "title": "抗生素抗藥性相關指引",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Category/MPage/tRoRqqryZLMXy9EKnoCjsA",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

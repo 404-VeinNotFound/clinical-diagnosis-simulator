@@ -1,0 +1,289 @@
+{
+  "id": "emergency-catalog-catatonia",
+  "version": 1,
+  "setting": "emergency",
+  "title": "不語不食僵硬蠟樣屈曲",
+  "chiefComplaint": "「她這幾天完全不說話、不吃東西，身體僵硬，擺什麼姿勢就停在那裡。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "精神行為",
+    "僵直症"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      60
+    ],
+    "sex": "any",
+    "background": [
+      "思覺失調症"
+    ],
+    "medications": [
+      "抗精神病藥（近期調整）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "精神病病史病患數日不語不食、僵硬拒絕配合，肢體被擺放後維持姿勢，家屬擔心脫水送急診。",
+    "vitals": {
+      "temp": [
+        36.5,
+        38.0
+      ],
+      "hr": [
+        85,
+        115
+      ],
+      "sbp": [
+        110,
+        145
+      ],
+      "dbp": [
+        65,
+        90
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "症狀時間軸",
+        "cost": 5,
+        "result": "數日逐漸不語、拒食、活動減少，近一日幾乎不動。"
+      },
+      {
+        "id": "history-2",
+        "label": "姿勢與反應",
+        "cost": 5,
+        "result": "肢體僵硬，被移動後維持姿勢，對指令無反應。"
+      },
+      {
+        "id": "history-3",
+        "label": "藥物史",
+        "cost": 5,
+        "result": "近期抗精神病藥調整，服藥順從性不確定。"
+      },
+      {
+        "id": "history-4",
+        "label": "身體症狀",
+        "cost": 5,
+        "result": "無明顯發燒主訴，尿量減少，無抽搐。"
+      },
+      {
+        "id": "history-5",
+        "label": "精神病史",
+        "cost": 5,
+        "result": "過去有幻聽妄想，近期情緒低落退縮。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "精神與運動",
+        "cost": 10,
+        "result": "緘默、木僵、拒絕配合，蠟樣屈曲與僵直。"
+      },
+      {
+        "id": "exam-2",
+        "label": "意識與神經",
+        "cost": 10,
+        "result": "眼睛睜開但無言語反應，無局灶無力，反射存在。"
+      },
+      {
+        "id": "exam-3",
+        "label": "一般與營養",
+        "cost": 10,
+        "result": "黏膜乾，皮膚彈性差，輕度脫水。"
+      },
+      {
+        "id": "exam-4",
+        "label": "肌肉與皮膚",
+        "cost": 10,
+        "result": "肌肉僵硬，無明顯壓瘡，無鉛管樣僵直合併高熱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-catatonia-diff-1",
+      "name": "譫妄",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "不語混亂可重疊"
+      ],
+      "opposingFeatures": [
+        "蠟樣屈曲與木僵為特徵"
+      ]
+    },
+    {
+      "id": "emergency-catalog-catatonia-diff-2",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "不動不語需排除"
+      ],
+      "opposingFeatures": [
+        "無局灶神經缺損"
+      ]
+    },
+    {
+      "id": "emergency-catalog-catatonia-diff-3",
+      "name": "惡性抗精神病藥症候群",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "僵硬發燒可重疊"
+      ],
+      "opposingFeatures": [
+        "需 CK 與體溫區分惡性症候群"
+      ]
+    },
+    {
+      "id": "emergency-catalog-catatonia-diff-4",
+      "name": "憂鬱木僵",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "退縮不食可重疊"
+      ],
+      "opposingFeatures": [
+        "僵直蠟樣屈曲不典型單純憂鬱"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "catatonia",
+    "name": "僵直症",
+    "englishName": "Catatonia",
+    "keyClues": [
+      "木僵緘默",
+      "蠟樣屈曲",
+      "惡性僵直高熱風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "生命徵象、CK 與電解質腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "CK 輕度上升，腎功能因脫水上升，電解質大致正常。",
+      "interpretation": "評估肌肉損傷、脫水與惡性僵直風險。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血糖與血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血糖正常，無明顯酸中毒。",
+      "interpretation": "排除代謝誘因。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC 與感染指標、尿液",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "無明顯感染徵象。",
+      "interpretation": "感染可誘發或併存。"
+    },
+    {
+      "id": "inv-4",
+      "name": "藥物史與抗精神病藥暴露回顧",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "近期藥物調整，需與惡性抗精神病藥症候群區分。",
+      "interpretation": "影響是否停藥與治療選擇。"
+    },
+    {
+      "id": "inv-5",
+      "name": "神經學檢查與腦部影像（依指徵）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 30,
+      "timeMinutes": 60,
+      "result": "無局灶徵象，影像依專科評估。",
+      "interpretation": "排除結構性病因。"
+    },
+    {
+      "id": "inv-6",
+      "name": "心電圖 ECG",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "竇性心律，QT 正常。",
+      "interpretation": "用藥安全基線。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "支持療法：補液、營養、預防血栓壓瘡，監測體溫與 CK",
+      "精神科會診，lorazepam 挑戰與後續治療依專科，評估 ECT 需求",
+      "避免貿然增加抗精神病藥，監測惡性僵直高熱"
+    ],
+    "avoid": [
+      "避免強行餵食造成嗆咳",
+      "避免未評估即使用抗精神病藥加重僵直"
+    ],
+    "consultation": [
+      "精神科",
+      "內科",
+      "營養師"
+    ],
+    "disposition": "住院（精神科合併內科監測）",
+    "followUp": [
+      "精神疾病治療整合",
+      "復健與營養追蹤"
+    ],
+    "redFlags": [
+      "高熱、肌肉僵硬加重",
+      "尿量減少、CK 飆升",
+      "呼吸困難或意識惡化"
+    ]
+  },
+  "explanation": "緘默、木僵、拒食、僵直與蠟樣屈曲是僵直症特徵，可見於精神病與情緒障礙，也需排除譫妄、中風與惡性抗精神病藥症候群。處置以支持療法、專科苯二氮平挑戰與 ECT 評估為主，避免貿然抗精神病藥。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "認識精神疾病",
+      "publisher": "臺中榮民總醫院",
+      "url": "https://www3.vghtc.gov.tw:8443/html/images/upimages/176094074E7.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與情境均為虛構合成，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與用藥處置原則。"
+  }
+}

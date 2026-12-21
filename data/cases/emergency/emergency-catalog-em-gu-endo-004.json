@@ -1,0 +1,291 @@
+{
+  "id": "emergency-catalog-em-gu-endo-004",
+  "version": 1,
+  "setting": "emergency",
+  "title": "手術禁食後噁心喘促",
+  "chiefComplaint": "「開完刀沒吃東西，卻一直想吐、肚子痛、呼吸很快。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "糖尿病",
+    "酮酸中毒",
+    "藥物安全",
+    "術後"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "第 2 型糖尿病",
+      "近期手術禁食"
+    ],
+    "medications": [
+      "SGLT2 抑制劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位服用新型降血糖藥的糖尿病病人，手術禁食後出現噁心、腹痛與呼吸急促。床邊血糖只有輕度升高，但呼吸深快、看起來脫水，讓團隊警覺不能只看血糖數字。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.6
+      ],
+      "hr": [
+        108,
+        128
+      ],
+      "sbp": [
+        100,
+        122
+      ],
+      "dbp": [
+        58,
+        74
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "用藥史",
+        "cost": 5,
+        "result": "長期服用 SGLT2 抑制劑，手術前後未停藥。"
+      },
+      {
+        "id": "h2",
+        "label": "禁食與壓力",
+        "cost": 5,
+        "result": "手術後禁食一天，進食量極少。"
+      },
+      {
+        "id": "h3",
+        "label": "腸胃症狀",
+        "cost": 5,
+        "result": "噁心、嘔吐與瀰漫性腹痛。"
+      },
+      {
+        "id": "h4",
+        "label": "呼吸變化",
+        "cost": 5,
+        "result": "呼吸變深變快，無胸痛。"
+      },
+      {
+        "id": "h5",
+        "label": "血糖紀錄",
+        "cost": 5,
+        "result": "家中血糖僅輕度偏高，家人以為控制尚可。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "呼吸型態",
+        "cost": 10,
+        "result": "深快呼吸，肺部聽診清晰。"
+      },
+      {
+        "id": "e2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "瀰漫輕壓痛，無腹膜徵象。"
+      },
+      {
+        "id": "e3",
+        "label": "脫水徵象",
+        "cost": 10,
+        "result": "黏膜乾燥、心跳快。"
+      },
+      {
+        "id": "e4",
+        "label": "意識狀態",
+        "cost": 10,
+        "result": "清醒但疲倦，定向感正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-gu-endo-004-diff-1",
+      "name": "胃腸炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與胃腸炎重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-004-diff-2",
+      "name": "乳酸酸中毒",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與乳酸酸中毒重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-004-diff-3",
+      "name": "酒精性酮酸中毒",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與酒精性酮酸中毒重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-004-diff-4",
+      "name": "急性腹症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與急性腹症重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-gu-endo-004",
+    "name": "SGLT2抑制劑相關正常血糖酮酸中毒",
+    "englishName": "SGLT2 inhibitor-associated euglycemic DKA",
+    "keyClues": [
+      "血糖不高仍有酮酸中毒",
+      "SGLT2抑制劑與禁食/疾病壓力",
+      "陰離子間隙上升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血酮",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血酮明顯升高。",
+      "interpretation": "血糖不高仍可能有嚴重酮症。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血液氣體與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "代謝性酸中毒，陰離子間隙上升。",
+      "interpretation": "符合酮酸中毒的酸鹼型態。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "僅輕度升高。",
+      "interpretation": "正常或輕高血糖不能排除此診斷。"
+    },
+    {
+      "id": "inv-4",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升。",
+      "interpretation": "脫水與藥物影響需監測。"
+    },
+    {
+      "id": "inv-5",
+      "name": "尿酮與尿液分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "尿酮陽性。",
+      "interpretation": "支持酮體生成增加。"
+    },
+    {
+      "id": "inv-6",
+      "name": "乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "乳酸未明顯升高。",
+      "interpretation": "較不支持乳酸酸中毒為主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用 SGLT2 抑制劑並通知手術與內分泌團隊。",
+      "給予含葡萄糖輸液合併胰島素，抑制酮體生成。",
+      "密切監測鉀離子、酸鹼與血糖，治療禁食與感染等誘因。"
+    ],
+    "avoid": [
+      "不要因血糖不高而排除酮酸中毒",
+      "不要只給不含葡萄糖輸液而無法安全使用胰島素"
+    ],
+    "consultation": [
+      "內分泌科",
+      "原手術團隊"
+    ],
+    "disposition": "急診處置後住院監測，酸中毒嚴重者評估加護病房",
+    "followUp": [
+      "術前停藥衛教與用藥警示",
+      "糖尿病用藥重新評估"
+    ],
+    "redFlags": [
+      "呼吸衰竭或意識下降",
+      "血鉀異常",
+      "腹痛加劇出現腹膜徵象"
+    ]
+  },
+  "explanation": "服用 SGLT2 抑制劑、手術禁食壓力下出現噁心腹痛、深快呼吸，血糖僅輕高卻有高血酮、陰離子間隙上升的代謝性酸中毒，符合正常血糖酮酸中毒。胃腸炎與急性腹症需鑑別，乳酸正常使乳酸酸中毒較不像。處置是停藥、含糖輸液加胰島素與補鉀監測。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "SGLT2 inhibitors藥品安全資訊風險溝通表",
+      "publisher": "衛生福利部食品藥物管理署（臺北榮總轉載）",
+      "url": "https://wd.vghtpe.gov.tw/pharm/files/5.4/SGLT2-2.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

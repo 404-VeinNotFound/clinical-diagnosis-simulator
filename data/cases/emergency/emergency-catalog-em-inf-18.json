@@ -1,0 +1,263 @@
+{
+  "id": "emergency-catalog-em-inf-18",
+  "version": 1,
+  "setting": "emergency",
+  "title": "出生數日新生兒嗜睡發紺呼吸困難",
+  "chiefComplaint": "「醫生，寶寶出生幾天，突然不吃奶、睡不醒，臉色發青、呼吸很費力。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "cyanosis",
+    "infection",
+    "newborn",
+    "nicu",
+    "shock"
+  ],
+  "patient": {
+    "ageRange": [
+      0,
+      0
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "出生數日新生兒嗜睡、活動力下降、發紺與呼吸困難，心搏偏慢，母親表示餵食量驟減。",
+    "vitals": {
+      "temp": [
+        36.0,
+        37.8
+      ],
+      "hr": [
+        90,
+        130
+      ],
+      "sbp": [
+        55,
+        75
+      ],
+      "dbp": [
+        32,
+        48
+      ],
+      "spo2": [
+        82,
+        92
+      ],
+      "rr": [
+        40,
+        65
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "出生與病程",
+        "cost": 5,
+        "result": "足月出生第五天，昨起嗜睡、吸吮弱，今日發紺。"
+      },
+      {
+        "id": "history-2",
+        "label": "餵食與活動",
+        "cost": 5,
+        "result": "奶量驟減、哭聲弱，尿布濕的次數減少。"
+      },
+      {
+        "id": "history-3",
+        "label": "家人症狀",
+        "cost": 5,
+        "result": "母親產前有發燒喉嚨痛，家中幼兒有手足口症狀。"
+      },
+      {
+        "id": "history-4",
+        "label": "發燒與皮疹",
+        "cost": 5,
+        "result": "體溫不穩，無明顯皮疹，水泡不明顯。"
+      },
+      {
+        "id": "history-5",
+        "label": "生產史",
+        "cost": 5,
+        "result": "自然產、出生體重正常，無產前感染已知。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "全身外觀",
+        "cost": 10,
+        "result": "活動力差、肌張力低，皮膚蒼白發紺、灌流差。"
+      },
+      {
+        "id": "exam-2",
+        "label": "呼吸檢查",
+        "cost": 10,
+        "result": "呼吸急促、肋間凹陷，雙肺呼吸音粗。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心臟檢查",
+        "cost": 10,
+        "result": "心搏偏慢、心音弱，肝臟腫大。"
+      },
+      {
+        "id": "exam-4",
+        "label": "神經檢查",
+        "cost": 10,
+        "result": "嗜睡、原始反射弱，前囟門平坦。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-inf-18-diff-1",
+      "name": "新生兒細菌敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-18-diff-2",
+      "name": "先天性心臟病",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-18-diff-3",
+      "name": "代謝疾病",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-em-inf-18-diff-4",
+      "name": "HSV感染",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "em-inf-18",
+    "name": "新生兒腸病毒重症",
+    "englishName": "Severe neonatal enterovirus infection",
+    "keyClues": [
+      "新生兒活力下降",
+      "心肌炎/肝炎/休克徵象",
+      "流行季與家人症狀"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血氧心電監測與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血氧偏低，代謝性酸中毒，乳酸上升。",
+      "interpretation": "休克與呼吸衰竭量化評估。"
+    },
+    {
+      "id": "inv-2",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "左心室收縮功能下降，無明顯先天結構異常。",
+      "interpretation": "心肌炎與先天心臟病鑑別。"
+    },
+    {
+      "id": "inv-3",
+      "name": "腸病毒核酸檢測",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 360,
+      "result": "血液與咽喉檢體腸病毒核酸陽性。",
+      "interpretation": "確認病原並依法通報隔離。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血液培養與肝功能凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 1440,
+      "result": "血液培養送驗，轉氨酶上升、凝血延長、血小板下降。",
+      "interpretation": "肝炎與凝血異常，同時排除細菌敗血症。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血糖與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 12,
+      "timeMinutes": 30,
+      "result": "血糖偏低，鈉離子異常。",
+      "interpretation": "新生兒代謝支持與治療導引。"
+    },
+    {
+      "id": "inv-6",
+      "name": "腰椎穿刺評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 120,
+      "result": "血流不穩定暫緩，穩定後評估腦脊髓液。",
+      "interpretation": "評估中樞感染，不延遲復甦與抗生素。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即新生兒加護照護：保溫、氧氣與呼吸支持、監測心律血壓。",
+      "不延誤細菌敗血症經驗性抗生素，同時送病毒檢測並依法通報隔離。",
+      "支持心臟功能、校正血糖電解質與凝血，評估免疫球蛋白等專科治療。"
+    ],
+    "avoid": [
+      "避免只等待病毒結果而延遲細菌感染治療。",
+      "不要讓不穩定新生兒離開監測做非緊急檢查。"
+    ],
+    "consultation": [
+      "新生兒科",
+      "小兒感染科",
+      "小兒心臟科"
+    ],
+    "disposition": "新生兒加護病房住院。",
+    "followUp": [
+      "追蹤心臟與肝功能，家人感染控制衛教。",
+      "接觸者症狀觀察與母乳哺餵諮詢。"
+    ],
+    "redFlags": [
+      "發紺加劇、心搏過緩或意識無反應",
+      "出血、抽搐或尿量驟減"
+    ]
+  },
+  "explanation": "出生數日新生兒活力下降、發紺、心搏過緩與呼吸困難，合併心肌炎、肝炎與休克徵象，流行季與家人症狀提示新生兒腸病毒重症；必須同時排除細菌敗血症、先天心臟病、代謝疾病與疱疹病毒感染。加護支持、通報隔離與不延誤抗生素是原則。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "新生兒腸病毒感染併發重症提醒",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Bulletin/Detail/OI5NhkID2CtOk21iLW2u7g?typeId=9",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例情節為合成原創，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄的主題、關鍵線索與來源方向合成原創病例，病患情節為虛構且已去識別化，未複製來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

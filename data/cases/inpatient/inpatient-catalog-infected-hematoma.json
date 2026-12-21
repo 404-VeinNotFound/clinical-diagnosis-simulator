@@ -1,0 +1,291 @@
+{
+  "id": "inpatient-catalog-infected-hematoma",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "血腫幾天後變熱、開始發燒",
+  "chiefComplaint": "術後血腫原本在觀察，第四天腫塊變熱變痛，病人燒到 38.5°C。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "傷口感染",
+    "血腫",
+    "傷口",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "腹股溝手術後",
+      "血腫觀察中"
+    ],
+    "medications": [
+      "抗凝藥暫停中"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "腹股溝手術後血腫觀察中，近日腫塊疼痛加劇、表面發熱，病人發燒倦怠，瘀青範圍未再擴大。",
+    "vitals": {
+      "temp": [
+        38.2,
+        38.8
+      ],
+      "hr": [
+        100,
+        116
+      ],
+      "sbp": [
+        106,
+        126
+      ],
+      "dbp": [
+        62,
+        78
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        15,
+        21
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "腫塊變化",
+        "cost": 5,
+        "result": "血腫前三天穩定，第四天起疼痛加劇、變熱。"
+      },
+      {
+        "id": "h2",
+        "label": "發燒症狀",
+        "cost": 5,
+        "result": "發燒寒顫，食慾下降。"
+      },
+      {
+        "id": "h3",
+        "label": "滲液情形",
+        "cost": 5,
+        "result": "傷口少量混濁滲液，輕微異味。"
+      },
+      {
+        "id": "h4",
+        "label": "抗凝情形",
+        "cost": 5,
+        "result": "抗凝藥已暫停，瘀青未擴大。"
+      },
+      {
+        "id": "h5",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "無頭暈，尿量正常。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "傷口視診",
+        "cost": 10,
+        "result": "瘀青腫塊表面紅熱，局部滲液混濁。"
+      },
+      {
+        "id": "e2",
+        "label": "觸診",
+        "cost": 10,
+        "result": "腫塊壓痛明顯，局部波動感增加。"
+      },
+      {
+        "id": "e3",
+        "label": "皮膚溫度",
+        "cost": 10,
+        "result": "腫塊表面溫度升高。"
+      },
+      {
+        "id": "e4",
+        "label": "全身評估",
+        "cost": 10,
+        "result": "皮膚溫熱，心跳快。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-infected-hematoma-diff-1",
+      "name": "SSI",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-infected-hematoma-diff-2",
+      "name": "漿液腫感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-infected-hematoma-diff-3",
+      "name": "蜂窩組織炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-infected-hematoma-diff-4",
+      "name": "深部膿瘍",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "infected-hematoma",
+    "name": "感染性血腫",
+    "englishName": "Infected hematoma",
+    "keyClues": [
+      "瘀青腫塊變熱",
+      "CRP上升",
+      "病程時序與術後天數吻合"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "傷口超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "液體積聚內含碎屑，周圍血流增加。",
+      "interpretation": "支持感染性積液而非單純血腫。"
+    },
+    {
+      "id": "inv2",
+      "name": "電腦斷層",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "深部積液範圍與周圍發炎。",
+      "interpretation": "評估引流路徑與深度。"
+    },
+    {
+      "id": "inv3",
+      "name": "抽吸液培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "培養長出細菌。",
+      "interpretation": "確認感染並指導抗生素。"
+    },
+    {
+      "id": "inv4",
+      "name": "血液常規與 CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "WBC 與 CRP 明顯上升。",
+      "interpretation": "全身感染反應。"
+    },
+    {
+      "id": "inv5",
+      "name": "血紅素與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "Hb 穩定，凝血恢復中。",
+      "interpretation": "評估出血風險與抗凝調整。"
+    },
+    {
+      "id": "inv6",
+      "name": "血液培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "培養送檢中。",
+      "interpretation": "評估血流感染。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "外科引流感染積液並送培養，給予抗生素。",
+      "調整抗凝藥重啟時機，平衡血栓與出血。",
+      "密切監測發燒與腫塊變化。"
+    ],
+    "avoid": [
+      "僅抗生素不引流感染血腫",
+      "過早恢復全劑量抗凝"
+    ],
+    "consultation": [
+      "外科",
+      "感染科"
+    ],
+    "disposition": "住院治療至發燒退、引流減少後出院追蹤。",
+    "followUp": [
+      "傷口引流與體溫",
+      "抗凝重啟計畫"
+    ],
+    "redFlags": [
+      "紅腫快速擴散或高燒",
+      "腫塊再擴大滲血",
+      "低血壓"
+    ]
+  },
+  "explanation": "血腫數日後由穩定轉為發熱、疼痛加劇、混濁滲液與發炎指標上升，符合血腫繼發感染。單純血腫無發燒紅熱，漿液腫液體清亮。處置需引流加抗生素並調整抗凝。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "骨科傷口照護注意事項",
+      "publisher": "中國醫藥大學附設醫院",
+      "url": "https://www.cmuh.cmu.edu.tw/HealthEdus/Detail?no=7348",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

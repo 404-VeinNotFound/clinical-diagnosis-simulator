@@ -1,0 +1,288 @@
+{
+  "id": "emergency-catalog-takotsubo-syndrome",
+  "version": 1,
+  "setting": "emergency",
+  "title": "情緒壓力後胸痛合併心電圖異常",
+  "chiefComplaint": "「家人過世後我胸口突然悶痛喘不過氣，冒冷汗，很怕是心肌梗塞。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "胸痛",
+    "心衰竭",
+    "情緒壓力",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      85
+    ],
+    "sex": "female",
+    "background": [
+      "高血壓"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "停經後女性在重大情緒壓力後胸痛呼吸困難送醫，心電圖 ST 段上升，血壓偏低。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        96,
+        122
+      ],
+      "sbp": [
+        92,
+        118
+      ],
+      "dbp": [
+        56,
+        74
+      ],
+      "spo2": [
+        93,
+        98
+      ],
+      "rr": [
+        18,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "誘發事件",
+        "cost": 5,
+        "result": "昨日家人驟逝，情緒激動後今晨胸痛發作。"
+      },
+      {
+        "id": "h2",
+        "label": "胸痛特徵",
+        "cost": 5,
+        "result": "胸骨後悶痛放射至背部，伴冒汗與喘。"
+      },
+      {
+        "id": "h3",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "高血壓，無糖尿病，膽固醇輕微高。"
+      },
+      {
+        "id": "h4",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "噁心、心悸，無發燒咳嗽。"
+      },
+      {
+        "id": "h5",
+        "label": "用藥史",
+        "cost": 5,
+        "result": "未用荷爾蒙藥物，無毒品使用。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "灌流與意識",
+        "cost": 10,
+        "result": "皮膚濕冷，意識清楚焦慮。"
+      },
+      {
+        "id": "e2",
+        "label": "心臟聽診",
+        "cost": 10,
+        "result": "心跳快，無明顯雜音，頸靜脈輕微怒張。"
+      },
+      {
+        "id": "e3",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "雙側肺底輕微濕囉音。"
+      },
+      {
+        "id": "e4",
+        "label": "四肢",
+        "cost": 10,
+        "result": "末梢稍冷，無腿腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-takotsubo-syndrome-diff-1",
+      "name": "STEMI",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與STEMI重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-takotsubo-syndrome-diff-2",
+      "name": "心肌炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與心肌炎重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-takotsubo-syndrome-diff-3",
+      "name": "主動脈剝離",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與主動脈剝離重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-takotsubo-syndrome-diff-4",
+      "name": "肺栓塞",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與肺栓塞重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "takotsubo-syndrome",
+    "name": "章魚壺心肌症",
+    "englishName": "Takotsubo syndrome",
+    "keyClues": [
+      "心尖氣球化",
+      "冠脈無阻塞",
+      "QT延長"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "ECG",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "前壁 ST 段上升，QT 延長。",
+      "interpretation": "需先以 STEMI 流程處理，不能靠臨床排除。"
+    },
+    {
+      "id": "inv-2",
+      "name": "Troponin 與 BNP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "Troponin 輕中度上升，BNP 明顯升高。",
+      "interpretation": "心肌損傷程度與心衰竭指標不成比例。"
+    },
+    {
+      "id": "inv-3",
+      "name": "緊急冠狀動脈造影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 60,
+      "result": "冠狀動脈無阻塞性狹窄，左心室造影心尖氣球化。",
+      "interpretation": "排除阻塞性冠脈病灶並見典型收縮型態。"
+    },
+    {
+      "id": "inv-4",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "心尖收縮消失、基底過度收縮，射出分率降低。",
+      "interpretation": "支持壓力性心肌病變型態。"
+    },
+    {
+      "id": "inv-5",
+      "name": "電解質與生化",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "鉀鎂正常，腎功能正常。",
+      "interpretation": "QT 延長時校正電解質。"
+    },
+    {
+      "id": "inv-6",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "肺門血管紋路增加，輕微肺水腫。",
+      "interpretation": "評估心衰竭程度。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先依 STEMI 流程啟動心導管排除冠脈阻塞，不可延誤。",
+      "確認後支持治療：監測心律、QT 與心衰竭，謹慎使用升壓藥。",
+      "評估左心室血栓與抗凝需求，安排心臟科住院。"
+    ],
+    "avoid": [
+      "不要因情緒誘因就跳過冠脈排除",
+      "避免 QT 延長藥物與電解質異常"
+    ],
+    "consultation": [
+      "心臟內科"
+    ],
+    "disposition": "加護或心臟科病房住院監測",
+    "followUp": [
+      "心臟功能恢復追蹤",
+      "情緒支持與壓力管理"
+    ],
+    "redFlags": [
+      "心律不整或昏厥",
+      "胸痛復發",
+      "喘與血氧惡化"
+    ]
+  },
+  "explanation": "停經後女性情緒壓力後胸痛、ST 上升但 troponin 僅輕升，造影冠脈無阻塞且心尖氣球化，符合章魚壺心肌症。診斷前提是先排除 STEMI，之後監測心衰竭、心律不整與血栓。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Chest pain of recent onset: assessment and diagnosis (NICE CG95 surveillance)",
+      "publisher": "NICE",
+      "url": "https://www.nice.org.uk/consultations/623/2/summary-of-evidence-from-surveillance",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

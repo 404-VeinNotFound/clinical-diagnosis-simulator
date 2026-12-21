@@ -1,0 +1,289 @@
+{
+  "id": "family-medicine-catalog-kid-ckd-anemia-mineral",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "腎功能差又貧血磷偏高",
+  "chiefComplaint": "「我腎功能不好，最近很累，抽血說貧血、磷和副甲狀腺都高。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腎臟",
+    "貧血",
+    "骨病變"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      88
+    ],
+    "sex": "any",
+    "background": [
+      "慢性腎臟病",
+      "高血壓"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位年長病患 CKD 追蹤中，eGFR 低於30，近月疲倦、食慾差、皮膚癢。無黑便或出血。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        72,
+        88
+      ],
+      "sbp": [
+        134,
+        152
+      ],
+      "dbp": [
+        74,
+        90
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "疲倦時間軸",
+        "cost": 5,
+        "result": "數月逐漸疲倦活動喘，無急性出血。"
+      },
+      {
+        "id": "history-2",
+        "label": "出血症狀",
+        "cost": 5,
+        "result": "無黑便血便、血尿或瘀青。"
+      },
+      {
+        "id": "history-3",
+        "label": "骨痛搔癢",
+        "cost": 5,
+        "result": "皮膚癢、骨頭痠痛，無骨折。"
+      },
+      {
+        "id": "history-4",
+        "label": "飲食",
+        "cost": 5,
+        "result": "磷攝取偏高，蛋白質攝取不穩定。"
+      },
+      {
+        "id": "history-5",
+        "label": "用藥",
+        "cost": 5,
+        "result": "未規律補鐵，未服 ESA。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "皮膚黏膜",
+        "cost": 10,
+        "result": "臉色蒼白，皮膚乾燥抓痕。"
+      },
+      {
+        "id": "exam-2",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心跳偏快，肺部清晰。"
+      },
+      {
+        "id": "exam-3",
+        "label": "水腫",
+        "cost": 10,
+        "result": "下肢輕度水腫。"
+      },
+      {
+        "id": "exam-4",
+        "label": "骨骼壓痛",
+        "cost": 10,
+        "result": "無局部明顯壓痛，肌力略弱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-kid-ckd-anemia-mineral-diff-1",
+      "name": "腸胃出血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「疲倦、Hb下降、磷高PTH高」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-kid-ckd-anemia-mineral-diff-2",
+      "name": "營養缺乏",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「疲倦、Hb下降、磷高PTH高」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-kid-ckd-anemia-mineral-diff-3",
+      "name": "多發性骨髓瘤",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「疲倦、Hb下降、磷高PTH高」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-kid-ckd-anemia-mineral-diff-4",
+      "name": "甲狀腺疾病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「疲倦、Hb下降、磷高PTH高」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "kid-ckd-anemia-mineral",
+    "name": "CKD貧血與礦物質骨病變",
+    "englishName": "CKD anemia and mineral bone disorder",
+    "keyClues": [
+      "eGFR<30",
+      "鐵質不足",
+      "鈣磷異常"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血色素與鐵質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "Hb 下降，鐵蛋白與 TSAT 偏低。",
+      "interpretation": "貧血合併缺鐵需處理。"
+    },
+    {
+      "id": "inv-2",
+      "name": "維生素 B12 與葉酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "大致正常。",
+      "interpretation": "不支持營養缺乏為主因。"
+    },
+    {
+      "id": "inv-3",
+      "name": "鈣磷 PTH 維生素D",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "磷高、PTH 高、維生素D 低，鈣低正常。",
+      "interpretation": "符合礦物質骨病變。"
+    },
+    {
+      "id": "inv-4",
+      "name": "eGFR 與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "eGFR 24，鉀偏高。",
+      "interpretation": "進階 CKD 併發症評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "糞便潛血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "陰性。",
+      "interpretation": "暫不支持腸胃出血。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血清蛋白電泳",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無單株異常。",
+      "interpretation": "降低骨髓瘤疑慮。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "轉腎臟共照，評估鐵劑與 ESA 需求及目標。",
+      "飲食磷控制、磷結合劑與維生素D 依專科評估。",
+      "衛教貧血與骨病變警訊，避免腎毒藥。"
+    ],
+    "avoid": [
+      "避免高磷加工食品與 NSAID",
+      "避免自行補鐵過量"
+    ],
+    "consultation": [
+      "腎臟科",
+      "營養師"
+    ],
+    "disposition": "門診腎臟共照追蹤。",
+    "followUp": [
+      "定期 Hb、鐵質、鈣磷 PTH",
+      "eGFR 與鉀追蹤"
+    ],
+    "redFlags": [
+      "胸痛喘加劇",
+      "黑便或出血",
+      "骨痛骨折"
+    ]
+  },
+  "explanation": "eGFR<30 合併貧血缺鐵、磷與 PTH 升高，符合 CKD 貧血與礦物質骨病變。腸胃出血、營養缺乏、骨髓瘤與甲狀腺疾病需排除。下一步腎臟共照處理鐵質、ESA 與鈣磷平衡。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "KDIGO 2024 clinical practice guideline on evaluation and management of chronic kidney disease: A primer",
+      "publisher": "KDIGO / American Journal of Health-System Pharmacy (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158546/",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

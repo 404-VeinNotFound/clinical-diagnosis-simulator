@@ -1,0 +1,272 @@
+{
+  "id": "inpatient-catalog-copd-hypercapnia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "喘嗜睡二氧化碳高酸血症",
+  "chiefComplaint": "肺阻塞病人很喘、想睡，早上頭痛，痰變多變黃。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肺阻塞",
+    "呼吸衰竭",
+    "高碳酸"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "慢性阻塞性肺病",
+      "長期吸菸"
+    ],
+    "medications": [
+      "吸入劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "慢性肺阻塞病人呼吸困難加重、嗜睡，痰量與膿痰增加，血氣顯示二氧化碳滯留與酸血症，團隊需評估通氣支持。",
+    "vitals": {
+      "temp": [
+        37.4,
+        38.4
+      ],
+      "hr": [
+        104,
+        128
+      ],
+      "sbp": [
+        138,
+        166
+      ],
+      "dbp": [
+        76,
+        94
+      ],
+      "spo2": [
+        86,
+        92
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-copd-hypercapnia-h-1",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "喘加重，說話斷續。"
+      },
+      {
+        "id": "inpatient-catalog-copd-hypercapnia-h-2",
+        "label": "痰液",
+        "cost": 5,
+        "result": "痰量增加、變黃綠色。"
+      },
+      {
+        "id": "inpatient-catalog-copd-hypercapnia-h-3",
+        "label": "意識頭痛",
+        "cost": 5,
+        "result": "嗜睡，晨起頭痛。"
+      },
+      {
+        "id": "inpatient-catalog-copd-hypercapnia-h-4",
+        "label": "誘因",
+        "cost": 5,
+        "result": "近期感冒，吸入劑使用不規律。"
+      },
+      {
+        "id": "inpatient-catalog-copd-hypercapnia-h-5",
+        "label": "胸痛水腫",
+        "cost": 5,
+        "result": "無胸痛，下肢輕微水腫。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-copd-hypercapnia-e-1",
+        "label": "胸部檢查",
+        "cost": 10,
+        "result": "桶狀胸，呼吸音減弱，哮鳴。"
+      },
+      {
+        "id": "inpatient-catalog-copd-hypercapnia-e-2",
+        "label": "呼吸型態",
+        "cost": 10,
+        "result": "使用輔助肌，吐氣延長。"
+      },
+      {
+        "id": "inpatient-catalog-copd-hypercapnia-e-3",
+        "label": "意識",
+        "cost": 10,
+        "result": "嗜睡但可喚醒。"
+      },
+      {
+        "id": "inpatient-catalog-copd-hypercapnia-e-4",
+        "label": "心臟",
+        "cost": 10,
+        "result": "頸靜脈略怒張。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-copd-hypercapnia-diff-1",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-copd-hypercapnia-diff-2",
+      "name": "心衰竭",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-copd-hypercapnia-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-copd-hypercapnia-diff-4",
+      "name": "氣胸",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "copd-hypercapnia",
+    "name": "肺阻塞急性惡化高碳酸呼吸衰竭",
+    "englishName": "COPD exacerbation hypercapnic failure",
+    "keyClues": [
+      "肺阻塞急性惡化",
+      "二氧化碳滯留與酸血症",
+      "膿痰增加",
+      "嗜睡與晨起頭痛"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-copd-hypercapnia-inv-1",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "二氧化碳升高、酸血症、低血氧。",
+      "interpretation": "評估通氣衰竭與NIV需求。"
+    },
+    {
+      "id": "inpatient-catalog-copd-hypercapnia-inv-2",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "過度充氣，無明顯肺炎浸潤或氣胸。",
+      "interpretation": "排除肺炎與氣胸。"
+    },
+    {
+      "id": "inpatient-catalog-copd-hypercapnia-inv-3",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心搏過速，右心負荷徵象。",
+      "interpretation": "評估心臟併發症。"
+    },
+    {
+      "id": "inpatient-catalog-copd-hypercapnia-inv-4",
+      "name": "全血球計數",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球上升。",
+      "interpretation": "感染評估。"
+    },
+    {
+      "id": "inpatient-catalog-copd-hypercapnia-inv-5",
+      "name": "電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "碳酸氫根上升。",
+      "interpretation": "慢性二氧化碳滯留代償。"
+    },
+    {
+      "id": "inpatient-catalog-copd-hypercapnia-inv-6",
+      "name": "痰培養",
+      "category": "microbiology",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "培養送驗。",
+      "interpretation": "指導抗生素。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "控制氧氣目標約88-92%，避免過度給氧加重二氧化碳滯留",
+      "支氣管擴張劑、類固醇與抗生素評估",
+      "非侵襲通氣評估並密切監測血氣與意識"
+    ],
+    "disposition": "病房高依賴或加護病房監測",
+    "avoid": [
+      "無監測高流量氧氣使血氧過高",
+      "鎮靜藥抑制呼吸"
+    ],
+    "consultation": [
+      "胸腔科",
+      "重症醫學"
+    ],
+    "followUp": [
+      "血氣、意識與呼吸功",
+      "吸入劑衛教"
+    ],
+    "redFlags": [
+      "意識昏迷",
+      "酸血症惡化",
+      "血氧持續下降"
+    ]
+  },
+  "explanation": "肺阻塞病人喘、膿痰增加、嗜睡，血氣二氧化碳高且酸血症，符合急性惡化合併高碳酸呼吸衰竭。需與肺炎、心衰竭、肺栓塞與氣胸區分。控制氧目標、支氣管擴張劑、類固醇與非侵襲通氣評估是重點。",
+  "sources": [
+    {
+      "title": "肺阻塞急性發作的處置與共病照護",
+      "publisher": "台灣氣喘暨慢性阻塞性肺病照護資源",
+      "url": "https://asthma-copd.tw/medical/content/%E7%AC%AC%E4%BA%94%E7%AB%A0_%E8%82%BA%E9%98%BB%E5%A1%9E%E6%80%A5%E6%80%A7%E7%99%BC%E4%BD%9C%E7%9A%84%E8%99%95%E7%BD%AE%E8%88%87%E5%85%B1%E7%97%85%E7%85%A7%E8%AD%B7.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

@@ -1,0 +1,266 @@
+{
+  "id": "inpatient-catalog-enteral-aspiration",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "管灌中嘔吐平躺後血氧下降",
+  "chiefComplaint": "護理師：「灌食到一半他吐了，躺著血氧就掉下來。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "管路/導管",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "失智/意識障礙",
+      "吞嚥困難"
+    ],
+    "medications": [
+      "鼻胃管管灌"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "意識差、管灌營養中的年長病患在平躺灌食時嘔吐，隨後咳嗽、血氧下降，胸部影像出現新浸潤。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39
+      ],
+      "hr": [
+        104,
+        122
+      ],
+      "sbp": [
+        110,
+        132
+      ],
+      "dbp": [
+        62,
+        80
+      ],
+      "spo2": [
+        88,
+        93
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "灌食情境",
+        "cost": 5,
+        "result": "平躺灌食，床頭未抬高。"
+      },
+      {
+        "id": "h2",
+        "label": "嘔吐與殘餘",
+        "cost": 5,
+        "result": "嘔吐，胃殘餘量多。"
+      },
+      {
+        "id": "h3",
+        "label": "意識吞嚥",
+        "cost": 5,
+        "result": "意識差、咳嗽反射弱。"
+      },
+      {
+        "id": "h4",
+        "label": "管路位置",
+        "cost": 5,
+        "result": "管路位置先前已確認在胃內。"
+      },
+      {
+        "id": "h5",
+        "label": "發作時程",
+        "cost": 5,
+        "result": "嘔吐後數小時發燒喘。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "右下肺囉音較明顯。"
+      },
+      {
+        "id": "e2",
+        "label": "呼吸狀態",
+        "cost": 10,
+        "result": "呼吸急促，需氧氣。"
+      },
+      {
+        "id": "e3",
+        "label": "口腔檢查",
+        "cost": 10,
+        "result": "口腔有灌食液殘留。"
+      },
+      {
+        "id": "e4",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹脹，腸音弱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-enteral-aspiration-diff-1",
+      "name": "心衰竭",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-enteral-aspiration-diff-2",
+      "name": "院內肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-enteral-aspiration-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-enteral-aspiration-diff-4",
+      "name": "ARDS",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "enteral-aspiration",
+    "name": "管灌營養吸入性肺炎",
+    "englishName": "Enteral feeding aspiration pneumonia",
+    "keyClues": [
+      "胃殘餘/嘔吐",
+      "意識差",
+      "平躺灌食",
+      "嘔吐後新浸潤",
+      "平躺灌食與意識差"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "右下肺新浸潤。",
+      "interpretation": "符合吸入分布。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血氧與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血氧。",
+      "interpretation": "呼吸支持評估。"
+    },
+    {
+      "id": "inv-3",
+      "name": "管路位置確認",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "管尖在胃內。",
+      "interpretation": "排除誤入肺部。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CBC、CRP 與痰培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "白血球上升，培養追蹤。",
+      "interpretation": "感染評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "吞嚥與意識評估",
+      "category": "examination",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "吞嚥保護差。",
+      "interpretation": "調整營養路徑與姿勢。"
+    },
+    {
+      "id": "inv-6",
+      "name": "胃腸功能評估",
+      "category": "history",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "腹脹、殘餘多，排便少。",
+      "interpretation": "灌食速度與腸胃蠕動問題。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "暫停或減慢灌食，抬高床頭並抽吸口腔分泌物",
+      "給氧，依肺炎嚴重度評估抗生素",
+      "檢討灌食姿勢、速度與營養路徑"
+    ],
+    "disposition": "住院病房監測，氧合惡化升級照護",
+    "avoid": [
+      "勿平躺繼續灌食",
+      "勿在嘔吐後立即加速灌食"
+    ],
+    "consultation": [
+      "胸腔科",
+      "營養團隊",
+      "語言治療"
+    ],
+    "followUp": [
+      "血氧體溫與影像追蹤",
+      "灌食耐受與姿勢稽核"
+    ],
+    "redFlags": [
+      "氧合惡化、意識下降",
+      "反覆嘔吐吸入"
+    ]
+  },
+  "explanation": "管灌中嘔吐、平躺、意識差後新浸潤與低血氧，管路位置正確，符合管灌吸入性肺炎。心衰竭充血徵象少；院內肺炎與吸入可重疊但事件明確；肺栓塞與 ARDS 證據不足。停減灌食、抬高床頭與肺炎治療評估為重點。",
+  "sources": [
+    {
+      "title": "2017 台灣成人重症營養臨床照護共識",
+      "publisher": "中華民國重症醫學會與台灣靜脈暨腸道營養醫學會",
+      "url": "https://www.tsccm.org.tw/upload/publication/N2025116122445_20170901.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

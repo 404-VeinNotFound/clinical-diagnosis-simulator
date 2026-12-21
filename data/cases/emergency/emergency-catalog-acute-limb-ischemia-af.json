@@ -1,0 +1,265 @@
+{
+  "id": "emergency-catalog-acute-limb-ischemia-af",
+  "version": 1,
+  "setting": "emergency",
+  "title": "突發單腿劇痛蒼白",
+  "chiefComplaint": "「我右腳突然痛到受不了，整隻腳又冰又白。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肢體疼痛",
+    "血管急症",
+    "心房顫動",
+    "cardio-neuro"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "心房顫動",
+      "高血壓"
+    ],
+    "medications": [
+      "抗凝血藥自行停用"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年長病患約一小時前在家中突發右下肢劇痛，疼痛迅速加劇且腳掌冰冷蒼白，由家人緊急送醫；過去心律不整但未規律服藥。",
+    "vitals": {
+      "temp": [
+        36.0,
+        36.8
+      ],
+      "hr": [
+        88,
+        112
+      ],
+      "sbp": [
+        130,
+        165
+      ],
+      "dbp": [
+        75,
+        95
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發作時間與疼痛特徵",
+        "cost": 5,
+        "result": "約1小時前突然發作，右小腿至腳掌劇烈疼痛，休息與抬高都無法緩解，近半小時腳趾開始麻木。"
+      },
+      {
+        "id": "h2",
+        "label": "肢體顏色與溫度變化",
+        "cost": 5,
+        "result": "右腳明顯比左腳蒼白冰冷，家人摸不到腳背脈搏；左腳溫暖、顏色正常。"
+      },
+      {
+        "id": "h3",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "已知心房顫動多年，因怕出血自行停用抗凝血藥數月；有高血壓。"
+      },
+      {
+        "id": "h4",
+        "label": "外傷與活動史",
+        "cost": 5,
+        "result": "近期無外傷、無長時間臥床或長途旅行，發作前只是坐在沙發上。"
+      },
+      {
+        "id": "h5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛喘促，無發燒；右腳輕觸即痛，腳趾活動變差。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "雙下肢視診與觸診",
+        "cost": 10,
+        "result": "右下肢蒼白冰冷，毛細血管回充明顯延遲；左下肢溫暖紅潤。"
+      },
+      {
+        "id": "e2",
+        "label": "周邊脈搏與感覺運動",
+        "cost": 10,
+        "result": "右足背與脛後脈搏摸不到，腳趾感覺減退、背屈無力；左側脈搏正常。"
+      },
+      {
+        "id": "e3",
+        "label": "心臟聽診",
+        "cost": 10,
+        "result": "心律不規則、快慢不一，未聞明顯雜音。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚與軟組織",
+        "cost": 10,
+        "result": "右小腿無紅腫熱痛或傷口，無明顯腫脹，與對側圍度相近。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-acute-limb-ischemia-af-diff-1",
+      "name": "深部靜脈栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-acute-limb-ischemia-af-diff-2",
+      "name": "蜂窩組織炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-acute-limb-ischemia-af-diff-3",
+      "name": "神經壓迫",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-acute-limb-ischemia-af-diff-4",
+      "name": "動脈剝離",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "acute-limb-ischemia-af",
+    "name": "心房顫動急性肢體缺血",
+    "englishName": "Acute limb ischemia AF",
+    "keyClues": [
+      "6P徵象",
+      "AF",
+      "乳酸高"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "床邊脈搏都卜勒",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "右足背與脛後動脈無都卜勒訊號，右膕動脈訊號微弱；左側三相波正常。",
+      "interpretation": "單側動脈訊號消失支持急性動脈阻塞，需立即影像與血管專科評估，勿等待症狀自行緩解。"
+    },
+    {
+      "id": "inv-2",
+      "name": "下肢動脈CTA",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 45,
+      "result": "右膕動脈近端突然截斷，遠端僅少量側枝顯影，無明顯慢性狹窄或鈣化。",
+      "interpretation": "突然截斷且缺乏慢性側枝，符合栓塞型阻塞；同時可規劃取栓或手術路徑。"
+    },
+    {
+      "id": "inv-3",
+      "name": "乳酸與動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "乳酸升高，輕度代謝性酸中毒。",
+      "interpretation": "提示組織缺血已造成代謝壓力，數值與時間是肢體存活與再灌流風險的重要指標。"
+    },
+    {
+      "id": "inv-4",
+      "name": "凝血功能與CBC",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血小板與凝血時間大致正常，血紅素正常。",
+      "interpretation": "作為抗凝與手術前基線，也排除明顯出血傾向。"
+    },
+    {
+      "id": "inv-5",
+      "name": "12導程ECG",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "心房顫動，心室率約100次/分，無明顯ST段變化。",
+      "interpretation": "支持栓子來源為心房顫動相關血栓，並評估心肌缺血。"
+    },
+    {
+      "id": "inv-6",
+      "name": "肌酸激酶與腎功能、電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "CK輕度上升，肌酸酐與鉀離子尚在正常範圍。",
+      "interpretation": "監測肌肉壞死與再灌流後高血鉀、急性腎損傷風險。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即建立靜脈通路、心電監測，評估ABC與肢體缺血時間，勿延誤血管專科會診",
+      "依醫囑儘早給予抗凝血治療（無禁忌時），患肢保持水平、避免加壓與直接加熱",
+      "適當止痛，記錄感覺、運動、脈搏與疼痛變化，準備取栓/手術評估"
+    ],
+    "disposition": "緊急住院並由血管外科/介入團隊處置，必要時手術室或導管室",
+    "avoid": [
+      "勿以抬高患肢或熱敷處理，勿因等待完整檢查延誤再灌流評估",
+      "避免在缺血肢體量測血壓或建立不必要侵入性處置"
+    ],
+    "consultation": [
+      "血管外科",
+      "介入放射科",
+      "心臟內科"
+    ],
+    "followUp": [
+      "再灌流後監測腔室症候群、腎功能與電解質",
+      "長期評估抗凝血與心房顫動中風預防"
+    ],
+    "redFlags": [
+      "疼痛加劇、麻木擴大、腳趾無法活動",
+      "皮膚出現水泡、斑駁或壞死"
+    ]
+  },
+  "explanation": "突發單側下肢劇痛、蒼白、冰冷、無脈與感覺運動異常是急性肢體缺血的6P徵象；未抗凝的心房顫動提供栓子來源。深部靜脈栓塞通常腫脹溫暖、脈搏存在；蜂窩組織炎有紅腫熱與發燒；神經壓迫不會造成無脈冰冷；主動脈剝離需留意胸背痛與雙側血壓差。關鍵是記錄缺血時間、儘早抗凝並緊急血管專科再灌流評估。",
+  "sources": [
+    {
+      "title": "Atrial Fibrillation, Screening and Diagnosis: Global Guideline Comparison",
+      "publisher": "Medscape / ESC",
+      "url": "https://reference.medscape.com/cc2/p10/guideline-essentials-atrial-fibrillation-screening-diagnosis-2023a1000qkg",
+      "sourceRegion": "global",
+      "country": "International",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

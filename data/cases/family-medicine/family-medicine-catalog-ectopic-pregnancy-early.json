@@ -1,0 +1,286 @@
+{
+  "id": "family-medicine-catalog-ectopic-pregnancy-early",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "月經遲來、單側下腹痛與少量出血頭暈",
+  "chiefComplaint": "「月經遲到十天，右下腹痛、有一點出血，站起來頭暈肩膀也痛。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "婦科",
+    "月經遲來",
+    "下腹痛",
+    "急症",
+    "懷孕"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      45
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位育齡女性因月經遲來、右下腹痛與少量陰道出血就診，站立時頭暈，右肩尖疼痛，神情不安。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.2
+      ],
+      "hr": [
+        104,
+        128
+      ],
+      "sbp": [
+        92,
+        112
+      ],
+      "dbp": [
+        56,
+        74
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "月經與懷孕可能",
+        "cost": 5,
+        "result": "月經遲來十天，近期未避孕，尚未驗孕。"
+      },
+      {
+        "id": "history-2",
+        "label": "腹痛型態",
+        "cost": 5,
+        "result": "右下腹持續痛逐漸加重，活動時更痛，無腹瀉。"
+      },
+      {
+        "id": "history-3",
+        "label": "出血與暈厥",
+        "cost": 5,
+        "result": "少量暗紅色出血，頭暈、冒冷汗，差點暈倒。"
+      },
+      {
+        "id": "history-4",
+        "label": "肩痛與腹膜症狀",
+        "cost": 5,
+        "result": "右肩尖痛，平躺較緩解，腹部脹痛。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去風險",
+        "cost": 5,
+        "result": "曾有骨盆腔發炎，無輸卵管手術；無發燒分泌物。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般與生命徵象",
+        "cost": 10,
+        "result": "臉色蒼白、心跳快、血壓偏低，站立頭暈。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "右下腹壓痛與反彈痛，腹部輕度膨脹。"
+      },
+      {
+        "id": "exam-3",
+        "label": "骨盆檢查",
+        "cost": 10,
+        "result": "子宮頸舉痛，右側附件壓痛，少量暗紅出血。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "呼吸稍快，肺部清晰，心律快而規則。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-ectopic-pregnancy-early-diff-1",
+      "name": "流產",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "懷孕出血腹痛重疊"
+      ],
+      "opposingFeatures": [
+        "單側痛、肩痛與血流不穩更危險"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-ectopic-pregnancy-early-diff-2",
+      "name": "黃體囊腫破裂",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "急性下腹痛重疊"
+      ],
+      "opposingFeatures": [
+        "月經遲來與出血，須先驗孕"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-ectopic-pregnancy-early-diff-3",
+      "name": "骨盆腔發炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "下腹痛重疊"
+      ],
+      "opposingFeatures": [
+        "無發燒分泌物，血流不穩突出"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-ectopic-pregnancy-early-diff-4",
+      "name": "闌尾炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "右下腹痛重疊"
+      ],
+      "opposingFeatures": [
+        "月經遲來出血與肩痛，不可先假設闌尾炎"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "ectopic-pregnancy-early",
+    "name": "子宮外孕（早期）",
+    "englishName": "Ectopic pregnancy",
+    "keyClues": [
+      "懷孕陽性",
+      "單側痛",
+      "出血",
+      "暈厥/腹膜徵象可能"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "尿液與血清 hCG",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "hCG 陽性，血清數值與停經週數不完全相符。",
+      "interpretation": "確認懷孕並需定位妊娠位置。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "經陰道超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 30,
+      "result": "子宮內未見妊娠囊，右側附件見異常包塊，骨盆積液。",
+      "interpretation": "高度懷疑子宮外妊娠合併內出血。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "血液常規與血型",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血紅素下降，血型已確認備血。",
+      "interpretation": "評估失血與輸血準備。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "凝血與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "凝血大致正常，腎功能正常。",
+      "interpretation": "手術或治療前評估。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "生命徵象連續監測",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "心跳快、血壓偏低，持續監測。",
+      "interpretation": "判斷休克進展。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "腹部超音波快速評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 15,
+      "result": "腹腔游離液體增加。",
+      "interpretation": "支持內出血，需緊急處置。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即轉急診婦產科，禁食、建立靜脈通路並監測生命徵象",
+      "不要等待門診追蹤，準備輸血與手術評估",
+      "衛教避免自行開車前往，請家人陪同或叫救護車"
+    ],
+    "avoid": [
+      "避免止痛後回家觀察",
+      "避免進食飲水以免延誤麻醉手術"
+    ],
+    "consultation": [
+      "婦產科",
+      "急診醫學科",
+      "麻醉科（手術需要時）"
+    ],
+    "disposition": "緊急轉急診／住院，婦產科緊急處置",
+    "followUp": [
+      "住院治療後追蹤 hCG 至陰性",
+      "未來懷孕早期超音波確認位置"
+    ],
+    "redFlags": [
+      "暈厥、肩痛加劇、腹痛劇烈",
+      "大量出血或血壓下降",
+      "意識混亂、冒冷汗"
+    ]
+  },
+  "explanation": "月經遲來、hCG 陽性、單側下腹痛、少量出血、肩痛與血流不穩，超音波子宮內無妊娠囊而附件包塊與積液，符合子宮外孕合併內出血。這是急症，流產、囊腫破裂、骨盆發炎與闌尾炎都不能延誤緊急轉診。",
+  "sources": [
+    {
+      "title": "婦產部衛教資訊：多囊性卵巢、子宮異常出血等",
+      "publisher": "臺大醫院婦產部",
+      "url": "https://www.ntuh.gov.tw/obgy/Faq.action",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

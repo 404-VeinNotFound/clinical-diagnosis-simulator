@@ -1,0 +1,290 @@
+{
+  "id": "inpatient-catalog-contrast-aki",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "顯影檢查兩天後尿量減少",
+  "chiefComplaint": "做完電腦斷層兩天，尿變很少，腳有點腫。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "藥物不良反應",
+    "腎損傷",
+    "顯影劑",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "糖尿病",
+      "慢性腎臟病"
+    ],
+    "medications": [
+      "降血壓藥",
+      "口服降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡糖尿病與慢性腎臟病患者接受顯影劑電腦斷層，48小時後肌酸酐上升、尿量減少，期間血壓曾偏低。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        84,
+        104
+      ],
+      "sbp": [
+        122,
+        148
+      ],
+      "dbp": [
+        70,
+        88
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "檢查時序",
+        "cost": 5,
+        "result": "48小時前顯影劑檢查，之後尿量逐漸減少。"
+      },
+      {
+        "id": "h2",
+        "label": "腎臟背景",
+        "cost": 5,
+        "result": "糖尿病與慢性腎臟病，基線肌酸酐已偏高。"
+      },
+      {
+        "id": "h3",
+        "label": "血壓與容量",
+        "cost": 5,
+        "result": "檢查前禁食、進水少，血壓曾偏低。"
+      },
+      {
+        "id": "h4",
+        "label": "合併藥物",
+        "cost": 5,
+        "result": "使用影響腎血流藥物與止痛藥一次。"
+      },
+      {
+        "id": "h5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "無發燒皮疹，輕微腳腫，無排尿困難。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "容量狀態",
+        "cost": 10,
+        "result": "黏膜稍乾，頸靜脈不怒張，輕度下肢水腫。"
+      },
+      {
+        "id": "e2",
+        "label": "肺部",
+        "cost": 10,
+        "result": "呼吸音清澈，無濕囉音。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部膀胱",
+        "cost": 10,
+        "result": "膀胱不脹，無壓痛。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "無網狀青斑或足趾缺血。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-contrast-aki-diff-1",
+      "name": "急性腎小管壞死",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-contrast-aki-diff-2",
+      "name": "阻塞性腎病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-contrast-aki-diff-3",
+      "name": "心腎症候群",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-contrast-aki-diff-4",
+      "name": "膽固醇栓塞",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "contrast-aki",
+    "name": "顯影劑後急性腎損傷",
+    "englishName": "Contrast-associated acute kidney injury",
+    "keyClues": [
+      "時序吻合",
+      "糖尿病/CKD",
+      "低血壓或腎毒藥併用"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "肌酸酐趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐由基線1.4升至2.3 mg/dL。",
+      "interpretation": "檢查後48小時上升，時序吻合。"
+    },
+    {
+      "id": "inv2",
+      "name": "電解質與酸鹼",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "鉀輕升，碳酸氫根略低。",
+      "interpretation": "監測腎損傷併發症。"
+    },
+    {
+      "id": "inv3",
+      "name": "尿液檢查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "尿沉渣大致平淡，無明顯血尿蛋白尿。",
+      "interpretation": "較不支持腎絲球或間質發炎主因。"
+    },
+    {
+      "id": "inv4",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "腎臟大小正常，無水腎阻塞。",
+      "interpretation": "排除阻塞性腎病。"
+    },
+    {
+      "id": "inv5",
+      "name": "藥物與血壓回顧",
+      "category": "history",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "禁食脫水、低血壓與腎毒藥併用。",
+      "interpretation": "多重風險因子疊加。"
+    },
+    {
+      "id": "inv6",
+      "name": "嗜伊紅球與皮膚評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "嗜伊紅球正常，無青斑。",
+      "interpretation": "較不支持膽固醇栓塞。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依心腎狀態給予輸液，停用腎毒性藥物並檢討相關醫囑",
+      "監測尿量、電解質、酸鹼與肌酸酐趨勢",
+      "評估口服降血糖藥等經腎清除藥物調整，避免再次顯影暴露"
+    ],
+    "disposition": "病房續住院監測腎功能，惡化或併發症時腎臟科共同照護",
+    "avoid": [
+      "避免腎毒性藥物與脫水",
+      "避免未評估心衰即大量輸液"
+    ],
+    "consultation": [
+      "腎臟科",
+      "放射科",
+      "藥師"
+    ],
+    "followUp": [
+      "肌酸酐與電解質追蹤至回基線",
+      "未來顯影檢查預防計畫"
+    ],
+    "redFlags": [
+      "尿量持續減少",
+      "高鉀或肺水腫",
+      "意識改變"
+    ]
+  },
+  "explanation": "顯影後48小時肌酸酐上升，背景有糖尿病、慢性腎臟病、脫水低血壓與腎毒藥併用，時序與風險因子吻合；超音波排除阻塞，尿沉渣平淡、無栓塞徵象。處置以容量、停腎毒藥與趨勢監測為主。",
+  "sources": [
+    {
+      "title": "藥品嚴重不良反應通報辦法",
+      "publisher": "衛生福利部食品藥物管理署",
+      "url": "https://www.fda.gov.tw:443/TC/lawContent.aspx?cid=55&id=3568",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

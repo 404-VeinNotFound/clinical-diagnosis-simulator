@@ -1,0 +1,297 @@
+{
+  "id": "inpatient-catalog-delirium-postop-hip",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "髖部手術後夜間躁動拔管",
+  "chiefComplaint": "家屬：「白天還認得人，晚上一直喊、要拔管、日夜顛倒。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院",
+    "術後",
+    "夜間躁動",
+    "注意力差",
+    "譫妄",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      75,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "骨質疏鬆",
+      "輕度認知退化"
+    ],
+    "medications": [
+      "術後止痛藥",
+      "安眠藥（偶用）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡病人髖部骨折手術後第二夜躁動不安、注意力無法集中，試圖拔除管路，疼痛明顯，睡眠破碎。",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.6
+      ],
+      "hr": [
+        92,
+        112
+      ],
+      "sbp": [
+        128,
+        152
+      ],
+      "dbp": [
+        68,
+        86
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "急性變化",
+        "cost": 5,
+        "result": "術後一兩天內突然混亂，夜間更嚴重。"
+      },
+      {
+        "id": "h2",
+        "label": "注意力",
+        "cost": 5,
+        "result": "說話跳躍、無法跟隨指令，時好時壞。"
+      },
+      {
+        "id": "h3",
+        "label": "疼痛睡眠",
+        "cost": 5,
+        "result": "髖部疼痛未控制，整夜幾乎未睡。"
+      },
+      {
+        "id": "h4",
+        "label": "基線認知",
+        "cost": 5,
+        "result": "平時生活自理，記憶輕微退化但認得家人。"
+      },
+      {
+        "id": "h5",
+        "label": "飲酒藥物",
+        "cost": 5,
+        "result": "無長期大量飲酒，無新鎮靜藥大量使用。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識注意力",
+        "cost": 10,
+        "result": "躁動、注意力不集中，定向感差。"
+      },
+      {
+        "id": "e2",
+        "label": "神經學",
+        "cost": 10,
+        "result": "無單側無力，瞳孔對稱。"
+      },
+      {
+        "id": "e3",
+        "label": "傷口與疼痛",
+        "cost": 10,
+        "result": "髖部壓痛，活動時皺眉喊痛。"
+      },
+      {
+        "id": "e4",
+        "label": "膀胱腸道",
+        "cost": 10,
+        "result": "下腹略脹，排尿量少，便秘。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-delirium-postop-hip-diff-1",
+      "name": "失智症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與失智症重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "急性波動與注意力差不像慢性失智進展"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-delirium-postop-hip-diff-2",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與中風重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無局灶神經徵象"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-delirium-postop-hip-diff-3",
+      "name": "低血鈉",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與低血鈉重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "鈉僅略低，不足以完全解釋"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-delirium-postop-hip-diff-4",
+      "name": "酒精戒斷",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與酒精戒斷重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無飲酒中斷與自律神經過亢"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "delirium-postop-hip",
+    "name": "髖部骨折術後譫妄",
+    "englishName": "Postoperative delirium after hip fracture",
+    "keyClues": [
+      "注意力不集中",
+      "波動性意識",
+      "疼痛未控制"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "CAM 譫妄評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "CAM 陽性：急性波動、注意力不集中。",
+      "interpretation": "支持急性腦功能障礙而非單純失智。"
+    },
+    {
+      "id": "inv-2",
+      "name": "電解質、血糖、血氧",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鈉略低，血糖正常，血氧正常。",
+      "interpretation": "找可逆誘因。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC 與感染篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "白血球輕升，尿液混濁送檢。",
+      "interpretation": "術後感染需排除。"
+    },
+    {
+      "id": "inv-4",
+      "name": "藥物檢視",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "止痛與安眠藥合併，抗膽鹼負荷高。",
+      "interpretation": "藥物是常見誘因。"
+    },
+    {
+      "id": "inv-5",
+      "name": "膀胱掃描",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "尿滯留中量。",
+      "interpretation": "疼痛與滯留可誘發躁動。"
+    },
+    {
+      "id": "inv-6",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "竇性心律。",
+      "interpretation": "排除心律相關低灌流。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "治療誘因：止痛、補水、處理尿滯留便秘與感染評估。",
+      "定向、眼鏡助聽器、睡眠照護與早期活動，家屬陪伴。",
+      "避免約束與抗膽鹼藥，必要時專科評估藥物。"
+    ],
+    "avoid": [
+      "避免身體約束加重躁動",
+      "不要只給鎮靜掩蓋誘因",
+      "避免夜間頻繁吵醒"
+    ],
+    "consultation": [
+      "老年醫學",
+      "骨科",
+      "麻醉/疼痛團隊"
+    ],
+    "disposition": "留院病房譫妄照護與防跌監測",
+    "followUp": [
+      "認知恢復追蹤",
+      "復健與出院防跌計畫"
+    ],
+    "redFlags": [
+      "意識更差或嗜睡",
+      "發燒血壓下降",
+      "傷口紅腫滲液",
+      "跌倒或拔管出血"
+    ]
+  },
+  "explanation": "術後急性波動、注意力不集中、日夜顛倒與疼痛未控制，符合術後譫妄而非失智本身。需排除中風、低血鈉與酒精戒斷，並找疼痛、尿滯留、感染、藥物等誘因。處置以非藥物照護、止痛與誘因治療為主，避免約束。",
+  "sources": [
+    {
+      "title": "譫妄症之照護",
+      "publisher": "臺北榮民總醫院",
+      "url": "https://ihealth.vghtpe.gov.tw/media/867",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

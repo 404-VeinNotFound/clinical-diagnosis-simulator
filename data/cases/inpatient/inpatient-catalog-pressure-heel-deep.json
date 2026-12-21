@@ -1,0 +1,295 @@
+{
+  "id": "inpatient-catalog-pressure-heel-deep",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "糖尿病長者足跟紫色血泡",
+  "chiefComplaint": "病人說右腳跟很痛，掀開被子看到一大片紫色血泡。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "壓傷",
+    "足跟",
+    "糖尿病",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      92
+    ],
+    "sex": "any",
+    "background": [
+      "糖尿病",
+      "周邊動脈疾病"
+    ],
+    "medications": [
+      "降血糖藥",
+      "抗血小板藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "糖尿病合併周邊血管病變的長者臥床數日後，右足跟出現紫紅色血泡與疼痛，足背脈搏微弱。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.4
+      ],
+      "hr": [
+        84,
+        100
+      ],
+      "sbp": [
+        124,
+        148
+      ],
+      "dbp": [
+        68,
+        86
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "受壓經過",
+        "cost": 5,
+        "result": "臥床時足跟長時間壓在床面，少用枕頭懸空。"
+      },
+      {
+        "id": "h2",
+        "label": "疼痛變化",
+        "cost": 5,
+        "result": "足跟先痠痛，今日出現紫色血泡，觸碰更痛。"
+      },
+      {
+        "id": "h3",
+        "label": "感覺與循環",
+        "cost": 5,
+        "result": "雙腳麻木多年，走路小腿易痠，休息改善。"
+      },
+      {
+        "id": "h4",
+        "label": "外傷感染",
+        "cost": 5,
+        "result": "無刺傷或新鞋磨破，無發燒。"
+      },
+      {
+        "id": "h5",
+        "label": "血糖控制",
+        "cost": 5,
+        "result": "近期血糖偏高，足部照護不規律。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "足跟傷口",
+        "cost": 10,
+        "result": "右足跟完整紫紅色血泡，周邊皮膚變色，無開放潰瘍。"
+      },
+      {
+        "id": "e2",
+        "label": "血管檢查",
+        "cost": 10,
+        "result": "右足背與後脛動脈脈搏微弱，足部稍涼。"
+      },
+      {
+        "id": "e3",
+        "label": "感覺檢查",
+        "cost": 10,
+        "result": "足底保護性感覺減退。"
+      },
+      {
+        "id": "e4",
+        "label": "其他部位",
+        "cost": 10,
+        "result": "左足跟輕紅，趾間無糜爛，無小腿紅腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-pressure-heel-deep-diff-1",
+      "name": "糖尿病足潰瘍",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-pressure-heel-deep-diff-2",
+      "name": "動脈缺血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-pressure-heel-deep-diff-3",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-pressure-heel-deep-diff-4",
+      "name": "血腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "pressure-heel-deep",
+    "name": "足跟深部組織損傷",
+    "englishName": "Heel deep tissue pressure injury",
+    "keyClues": [
+      "足跟受壓",
+      "脈搏弱",
+      "感覺差"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "足部血管評估／ABI",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "右側 ABI 明顯降低，波形平坦。",
+      "interpretation": "周邊動脈灌流不足，傷口癒合風險高。"
+    },
+    {
+      "id": "inv2",
+      "name": "傷口評估與紀錄",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "完整血泡、紫色變色，深度尚無法由表面判斷。",
+      "interpretation": "符合深部組織損傷表現，需追蹤演變。"
+    },
+    {
+      "id": "inv3",
+      "name": "血糖與 HbA1c",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血糖偏高，HbA1c 高於目標。",
+      "interpretation": "需優化控制以利癒合。"
+    },
+    {
+      "id": "inv4",
+      "name": "感染指標",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球與 CRP 輕升，無高燒。",
+      "interpretation": "目前無明確全身感染，但需監測。"
+    },
+    {
+      "id": "inv5",
+      "name": "足部 X 光（視需要）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "無明顯骨破壞或氣體。",
+      "interpretation": "未見急性骨髓炎或產氣感染徵象。"
+    },
+    {
+      "id": "inv6",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐輕升。",
+      "interpretation": "影響藥物與顯影檢查選擇。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即讓足跟完全懸空減壓，避免壓迫與摩擦。",
+      "保持血泡完整、保護敷料覆蓋，密切觀察顏色與疼痛變化。",
+      "安排血管與傷口專科評估灌流與後續清創時機。"
+    ],
+    "avoid": [
+      "按摩或熱敷足跟",
+      "自行刺破血泡",
+      "未評估血流就積極清創"
+    ],
+    "consultation": [
+      "血管外科",
+      "傷口照護團隊",
+      "糖尿病／內分泌科"
+    ],
+    "disposition": "住院減壓觀察並完成血管評估，依灌流狀況決定門診傷口追蹤或介入。",
+    "followUp": [
+      "血泡演變與是否破皮",
+      "足部灌流與疼痛",
+      "血糖控制"
+    ],
+    "redFlags": [
+      "血泡破裂流膿或惡臭",
+      "疼痛暴增、足趾變黑",
+      "發燒或紅腫擴大"
+    ]
+  },
+  "explanation": "足跟持續受壓後出現紫色完整血泡，合併糖尿病、感覺減退與脈搏弱，指向深部組織壓力損傷且灌流不良。單純血腫較難解釋受壓時序，動脈缺血是重要共存因子而非全貌。處置重點是懸空減壓、保護血泡並評估血管。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "壓力性損傷之護理指導",
+      "publisher": "國立臺灣大學醫學院附設醫院新竹臺大分院",
+      "url": "https://www.hch.gov.tw/?aid=626&pid=95&page_name=detail&iid=798",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

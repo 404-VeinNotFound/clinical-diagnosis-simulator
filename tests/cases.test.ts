@@ -4,16 +4,16 @@ import { scoreDiagnosis } from '../src/scoring';
 import { ShuffleBag } from '../src/random';
 
 describe('migrated cases', () => {
-  it('loads the 18 prototype cases from JSON', () => {
-    expect(cases).toHaveLength(18);
+  it('loads 600 playable cases from JSON', () => {
+    expect(cases).toHaveLength(600);
     expect(caseCounts()).toEqual({
-      emergency: 15,
-      'family-medicine': 3,
-      inpatient: 0,
+      emergency: 200,
+      'family-medicine': 200,
+      inpatient: 200,
     });
   });
 
-  it('keeps migrated cases in needs-review status', () => {
+  it('keeps cases in needs-review status before human medical review', () => {
     expect(cases.every((clinicalCase) => clinicalCase.review.status === 'needs-review')).toBe(true);
   });
 });

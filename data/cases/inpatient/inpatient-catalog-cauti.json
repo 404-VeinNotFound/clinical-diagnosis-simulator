@@ -1,0 +1,264 @@
+{
+  "id": "inpatient-catalog-cauti",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "留置尿管第五天發燒與恥骨上痛",
+  "chiefComplaint": "「下腹脹痛，尿看起來很混濁，還一直發燒。」",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "管路/導管",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "術後住院",
+      "糖尿病"
+    ],
+    "medications": [
+      "留置導尿管"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "留置導尿管第五天的年長住院病患出現發燒、恥骨上疼痛與混濁尿，無咳嗽腹瀉，團隊評估發燒來源。",
+    "vitals": {
+      "temp": [
+        38.3,
+        39.2
+      ],
+      "hr": [
+        100,
+        116
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        64,
+        80
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發燒時程",
+        "cost": 5,
+        "result": "尿管留置第五天開始發燒。"
+      },
+      {
+        "id": "h2",
+        "label": "泌尿症狀",
+        "cost": 5,
+        "result": "恥骨上疼痛、尿混濁沉澱。"
+      },
+      {
+        "id": "h3",
+        "label": "尿管功能",
+        "cost": 5,
+        "result": "尿量減少，管路有沉澱物。"
+      },
+      {
+        "id": "h4",
+        "label": "其他感染源",
+        "cost": 5,
+        "result": "無咳嗽膿痰、腹痛腹瀉或傷口化膿。"
+      },
+      {
+        "id": "h5",
+        "label": "既往泌尿史",
+        "cost": 5,
+        "result": "過去曾泌尿道感染。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "恥骨上檢查",
+        "cost": 10,
+        "result": "恥骨上壓痛，膀胱無明顯脹大。"
+      },
+      {
+        "id": "e2",
+        "label": "腰部檢查",
+        "cost": 10,
+        "result": "肋脊角輕壓痛。"
+      },
+      {
+        "id": "e3",
+        "label": "尿管與尿袋",
+        "cost": 10,
+        "result": "尿混濁，管路沉澱，尿袋位置適當。"
+      },
+      {
+        "id": "e4",
+        "label": "肺部腹部",
+        "cost": 10,
+        "result": "肺音清澈，腹部柔軟。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-cauti-diff-1",
+      "name": "肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-cauti-diff-2",
+      "name": "菌血症他源",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-cauti-diff-3",
+      "name": "前列腺炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-cauti-diff-4",
+      "name": "藥物熱",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "cauti",
+    "name": "導尿管相關泌尿道感染",
+    "englishName": "Catheter-associated urinary tract infection",
+    "keyClues": [
+      "無其他發燒源",
+      "尿管阻塞/沉澱",
+      "尿管留置後發燒",
+      "恥骨上疼痛與混濁尿"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "換管後尿液分析與培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球酯酶與亞硝酸鹽陽性，培養長單一菌種。",
+      "interpretation": "換管後採檢減少舊管定殖干擾。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "初步陰性，追蹤中。",
+      "interpretation": "評估菌血症。"
+    },
+    {
+      "id": "inv-3",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐輕升。",
+      "interpretation": "評估腎損傷與藥物劑量。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CBC、CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "白血球與 CRP 上升。",
+      "interpretation": "發炎程度。"
+    },
+    {
+      "id": "inv-5",
+      "name": "膀胱/腎臟超音波（視需要）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "無明顯阻塞或膿瘍。",
+      "interpretation": "症狀持續或阻塞時排除併發症。"
+    },
+    {
+      "id": "inv-6",
+      "name": "尿管必要性評估",
+      "category": "history",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "尿管仍留置，適應症需重新確認。",
+      "interpretation": "能拔則拔是預防核心。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "更換或拔除尿管後採檢，依培養與嚴重度給抗生素",
+      "確保尿流通暢、補充水分並監測尿量",
+      "每日評估尿管必要性與照護流程"
+    ],
+    "disposition": "住院病房監測，敗血症徵象則升級照護",
+    "avoid": [
+      "勿只驗舊尿袋尿液就下診斷",
+      "勿長期保留無適應症尿管"
+    ],
+    "consultation": [
+      "感染科",
+      "泌尿科（阻塞/膿瘍時）"
+    ],
+    "followUp": [
+      "體溫、尿量與培養藥敏追蹤",
+      "尿管拔除計畫"
+    ],
+    "redFlags": [
+      "低血壓、意識混亂",
+      "腰痛加劇、無尿"
+    ]
+  },
+  "explanation": "尿管第五天發燒、恥骨上痛、混濁尿且無他源，換管後培養陽性，符合導尿管相關泌尿道感染。肺炎與他源菌血症檢查不支持；前列腺炎需局部評估；藥物熱不會有此尿液培養型態。換拔管與抗生素為重點。",
+  "sources": [
+    {
+      "title": "醫療照護相關感染監測定義",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/cc55716e-e815-4677-8a32-40c902c6d793.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

@@ -1,0 +1,265 @@
+{
+  "id": "inpatient-catalog-enterocutaneous-fistula",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "腹手術後傷口流出腸液",
+  "chiefComplaint": "「傷口一直流出黃綠色液體，皮膚都被泡爛了，吃東西就更多。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "吻合口/傷口",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "腹腔手術後",
+      "營養不良風險"
+    ],
+    "medications": [
+      "止痛藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "腹部手術後第8天，傷口出現持續滲液，進食後量增加，周圍皮膚糜爛，病患口渴、體重下降。",
+    "vitals": {
+      "temp": [
+        37.0,
+        37.9
+      ],
+      "hr": [
+        98,
+        116
+      ],
+      "sbp": [
+        102,
+        124
+      ],
+      "dbp": [
+        60,
+        78
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        18,
+        23
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "手術與傷口經過",
+        "cost": 5,
+        "result": "腹手術後傷口先滲液，近兩日量明顯增加。"
+      },
+      {
+        "id": "h2",
+        "label": "滲液特徵",
+        "cost": 5,
+        "result": "黃綠色、帶腸內容物氣味，進食後增加。"
+      },
+      {
+        "id": "h3",
+        "label": "輸出量與口渴",
+        "cost": 5,
+        "result": "每日滲液量多，口渴、尿量減少。"
+      },
+      {
+        "id": "h4",
+        "label": "營養與體重",
+        "cost": 5,
+        "result": "食慾差，體重下降，虛弱。"
+      },
+      {
+        "id": "h5",
+        "label": "發燒與腹痛",
+        "cost": 5,
+        "result": "低燒，傷口周圍痛，無廣泛腹痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "傷口檢查",
+        "cost": 10,
+        "result": "傷口小開口持續流出黃綠色液，周圍皮膚糜爛。"
+      },
+      {
+        "id": "e2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹軟、輕壓痛，無廣泛肌衛。"
+      },
+      {
+        "id": "e3",
+        "label": "水分狀態",
+        "cost": 10,
+        "result": "黏膜乾燥，皮膚彈性差。"
+      },
+      {
+        "id": "e4",
+        "label": "造口/其他引流",
+        "cost": 10,
+        "result": "無造口，其他引流管已移除。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-enterocutaneous-fistula-diff-1",
+      "name": "SSI引流",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-enterocutaneous-fistula-diff-2",
+      "name": "造口問題",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-enterocutaneous-fistula-diff-3",
+      "name": "傷口裂開",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-enterocutaneous-fistula-diff-4",
+      "name": "膿瘍",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "enterocutaneous-fistula",
+    "name": "腸皮膚瘻管",
+    "englishName": "Enterocutaneous fistula",
+    "keyClues": [
+      "傷口流出腸液樣液體",
+      "進食後輸出增加",
+      "高輸出合併脫水/電解質異常",
+      "周圍皮膚糜爛"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "傷口滲液量與成分記錄",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "24小時輸出量高，液體含腸內容物成分。",
+      "interpretation": "量化輸出以評估水分、電解質與營養流失。"
+    },
+    {
+      "id": "inv-2",
+      "name": "電解質、腎功能與酸鹼",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 40,
+      "result": "鈉、鉀、鎂偏低，肌酸酐上升，代謝性酸中毒。",
+      "interpretation": "高輸出腸液流失的典型後果，需積極校正。"
+    },
+    {
+      "id": "inv-3",
+      "name": "腹部CT合併顯影/瘻管造影評估",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 60,
+      "timeMinutes": 70,
+      "result": "傷口下方與小腸相通的通道，腹腔無大型未引流膿瘍。",
+      "interpretation": "定位來源腸段並排除需先引流的感染聚集。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CBC、CRP與培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "白血球輕升，滲液培養有多種腸道菌。",
+      "interpretation": "評估感染與敗血症來源。"
+    },
+    {
+      "id": "inv-5",
+      "name": "營養評估（白蛋白、前白蛋白趨勢）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "白蛋白低，近期體重明顯下降。",
+      "interpretation": "營養不良影響癒合，需營養團隊介入。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血糖與微量元素評估",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血糖偏高，鋅等微量元素待補充評估。",
+      "interpretation": "長期高輸出需完整營養監測。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "保護皮膚、收集並量化滲液，避免皮膚持續浸泡",
+      "輸液與電解質校正，監測尿量與酸鹼",
+      "通知外科與營養團隊，評估禁食/腸道休息、營養支持與感染來源控制"
+    ],
+    "disposition": "病房治療，必要時轉至有傷口與營養專長單位",
+    "avoid": [
+      "勿強行縫合傷口掩蓋輸出",
+      "勿未量化輸出就大量進食刺激分泌"
+    ],
+    "consultation": [
+      "一般外科",
+      "傷口造口護理師",
+      "營養團隊"
+    ],
+    "followUp": [
+      "輸出量、電解質與體重趨勢",
+      "皮膚癒合與手術時機評估"
+    ],
+    "redFlags": [
+      "發燒、腹痛擴大或血壓下降",
+      "輸出驟增、尿量減少或意識改變"
+    ]
+  },
+  "explanation": "腹手術傷口流出腸液、進食後增加、皮膚糜爛與高輸出脫水，符合腸皮膚瘻管。SSI引流多為膿性且量較少；造口問題位置在造口；傷口裂開可見組織外露；膿瘍需影像排除未引流聚集。先控制感染、保護皮膚、校正水分電解質與營養，再規劃確定性處置。",
+  "sources": [
+    {
+      "title": "Clinical Outcomes after Intracorporeal versus Extracorporeal Anastomosis in Laparoscopic Right Hemicolectomy",
+      "publisher": "Medicina (Changhua Christian Hospital, Taiwan)",
+      "url": "https://www.mdpi.com/1648-9144/60/7/1073",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

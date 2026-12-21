@@ -1,0 +1,293 @@
+{
+  "id": "emergency-catalog-em-med-06",
+  "version": 1,
+  "setting": "emergency",
+  "title": "高燒、全身僵硬又意識混亂",
+  "chiefComplaint": "家屬：「他這兩天燒很高，身體僵硬得像木板，講話也糊塗了。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "高燒",
+    "肌肉僵硬",
+    "藥物安全",
+    "抗精神病藥"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      70
+    ],
+    "sex": "any",
+    "background": [
+      "思覺失調症，近期調整抗精神病藥物"
+    ],
+    "medications": [
+      "近期新調整的抗精神病藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一名近期調整精神科藥物的病患被家屬送來：連續高燒、全身肌肉僵硬、冒汗、血壓忽高忽低，意識混亂且反應遲鈍。家屬表示症狀在換藥後數日逐漸出現。",
+    "vitals": {
+      "temp": [
+        39.2,
+        40.5
+      ],
+      "hr": [
+        112,
+        138
+      ],
+      "sbp": [
+        96,
+        168
+      ],
+      "dbp": [
+        58,
+        102
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "換藥後約三天開始發燒、動作變慢，接著全身僵硬、意識混亂。"
+      },
+      {
+        "id": "history-2",
+        "label": "用藥變更",
+        "cost": 5,
+        "result": "精神科門診近期提高抗精神病藥劑量並新增長效針劑；無自行服用其他藥物。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "大量冒汗、流涎、尿量減少；無腹瀉、無明顯肌肉抽動。"
+      },
+      {
+        "id": "history-4",
+        "label": "感染線索",
+        "cost": 5,
+        "result": "無咳嗽、喉嚨痛、腹痛或排尿不適；家中無人有類似發燒。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "無癲癇、甲狀腺疾病；近期無手術、麻醉或熱暴露。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "神經與肌肉",
+        "cost": 10,
+        "result": "全身鉛管狀僵硬，肌張力普遍上升，反射未亢進，無陣攣。"
+      },
+      {
+        "id": "exam-2",
+        "label": "皮膚與自律神經",
+        "cost": 10,
+        "result": "皮膚濕熱、大量出汗，瞳孔大小正常。"
+      },
+      {
+        "id": "exam-3",
+        "label": "意識狀態",
+        "cost": 10,
+        "result": "嗜睡混亂，對呼喚反應遲鈍，無局部神經學缺損。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心肺與腹部",
+        "cost": 10,
+        "result": "心跳快、血壓波動，肺部清晰，腹部柔軟。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-med-06-diff-1",
+      "name": "血清素症候群",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "高燒、意識改變與自律神經失調重疊"
+      ],
+      "opposingFeatures": [
+        "反射未亢進、無陣攣，且發作較緩慢，較不支持血清素症候群"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-06-diff-2",
+      "name": "惡性高熱",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "高燒與肌肉僵硬相似"
+      ],
+      "opposingFeatures": [
+        "無麻醉藥或去極化肌肉鬆弛劑暴露，發作非術中"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-06-diff-3",
+      "name": "腦膜炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "高燒與意識混亂需排除"
+      ],
+      "opposingFeatures": [
+        "無頸部僵硬、畏光或皮疹，但仍須檢查排除"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-06-diff-4",
+      "name": "甲狀腺風暴",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "高燒、心跳快、冒汗可重疊"
+      ],
+      "opposingFeatures": [
+        "以鉛管狀僵硬為主，無甲狀腺腫大、顫抖或眼球突出"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-med-06",
+    "name": "抗精神病藥物惡性症候群",
+    "englishName": "Neuroleptic malignant syndrome",
+    "keyClues": [
+      "鉛管狀僵硬",
+      "高燒與自律神經失調",
+      "近期多巴胺阻斷劑暴露"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "核心體溫與心肺連續監測",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 5,
+      "result": "核心體溫接近40°C，心跳快且血壓波動。",
+      "interpretation": "高燒與自律神經失調需立即降溫與加護監測。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "CK、腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "CK明顯上升，肌酸酐上升，鉀離子偏高。",
+      "interpretation": "支持肌肉僵硬造成的橫紋肌溶解與急性腎損傷風險。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "CBC與發炎指標",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "白血球上升，CRP輕至中度上升。",
+      "interpretation": "此症候群本身可使白血球上升，仍需同時排除感染。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "感染排除：培養、尿液與胸部影像",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 60,
+      "result": "初步尿液與胸部影像未見明確感染源，培養送檢中。",
+      "interpretation": "降低敗血症或肺炎為主因的可能，但結果未回前不可鬆懈。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "腦部影像與腰椎穿刺評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "腦部影像無出血或大範圍病灶；依臨床判斷評估腰椎穿刺時機。",
+      "interpretation": "排除中樞感染或結構病灶，須先確認安全性。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "甲狀腺功能與血氣分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "甲狀腺功能未見風暴型變化，血氣顯示代謝性酸中毒傾向。",
+      "interpretation": "不支持甲狀腺風暴，並評估酸鹼與灌流狀態。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用所有多巴胺阻斷劑類藥物，並通知精神科共同評估後續用藥。",
+      "積極降溫、靜脈輸液支持並監測腎功能與電解質，處理橫紋肌溶解風險。",
+      "轉加護病房連續監測體溫、心律與血壓，必要時依專科建議使用肌肉鬆弛或特定藥物治療。"
+    ],
+    "avoid": [
+      "不要再給予抗精神病藥物控制躁動",
+      "不要僅以退燒藥處理而不積極物理降溫與監測",
+      "不要忽略腎功能與高血鉀併發症"
+    ],
+    "consultation": [
+      "精神科",
+      "加護醫學科",
+      "腎臟科"
+    ],
+    "disposition": "住院加護病房治療與監測",
+    "followUp": [
+      "出院後精神科規劃替代藥物與再挑戰風險評估",
+      "追蹤腎功能與CK至恢復"
+    ],
+    "redFlags": [
+      "體溫持續上升或意識惡化",
+      "尿量明顯減少、深色尿",
+      "心律不整或血壓驟降"
+    ]
+  },
+  "explanation": "近期多巴胺阻斷劑調整後數日出現鉛管狀僵硬、高燒、意識改變與自律神經失調，是抗精神病藥物惡性症候群的典型組合，CK上升與腎損傷為重要併發症。血清素症候群多在新增血清素能藥後數小時發作並有陣攣與反射亢進；惡性高熱與麻醉暴露相關；腦膜炎與甲狀腺風暴仍須主動排除。立即停藥、降溫、輸液與加護監測是處置主軸。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "警覺藥物罕見副作用：認識抗精神病藥物惡性症候群 (NMS)",
+      "publisher": "衛生福利部草屯療養院",
+      "url": "https://www.ttpc.mohw.gov.tw/?aid=509&pid=110&page_name=detail&iid=1394",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

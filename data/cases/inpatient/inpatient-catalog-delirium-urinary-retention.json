@@ -1,0 +1,296 @@
+{
+  "id": "inpatient-catalog-delirium-urinary-retention",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "夜間躁動下腹脹數日未排便",
+  "chiefComplaint": "家屬：「晚上一直喊痛、想下床，肚子脹，尿不出來。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院",
+    "夜間躁動",
+    "下腹脹",
+    "未排便",
+    "譫妄",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      75,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "前列腺肥大",
+      "便秘"
+    ],
+    "medications": [
+      "止痛藥",
+      "膀胱藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡男性住院病人夜間躁動、下腹脹滿，數日未排便，疼痛表情明顯，有前列腺肥大病史，排尿量極少。",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.6
+      ],
+      "hr": [
+        96,
+        118
+      ],
+      "sbp": [
+        138,
+        164
+      ],
+      "dbp": [
+        76,
+        94
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "排尿排便",
+        "cost": 5,
+        "result": "兩天尿量少、排尿困難，四天未排便。"
+      },
+      {
+        "id": "h2",
+        "label": "夜間行為",
+        "cost": 5,
+        "result": "躁動喊叫、試圖下床，白天較安靜。"
+      },
+      {
+        "id": "h3",
+        "label": "疼痛",
+        "cost": 5,
+        "result": "下腹脹痛，無法清楚表達。"
+      },
+      {
+        "id": "h4",
+        "label": "基線",
+        "cost": 5,
+        "result": "平時認知大致正常，近期急性變化。"
+      },
+      {
+        "id": "h5",
+        "label": "感染症狀",
+        "cost": 5,
+        "result": "無明顯發燒咳嗽。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腹部膀胱",
+        "cost": 10,
+        "result": "下腹脹滿可觸及膀胱，腸道糞便堆積。"
+      },
+      {
+        "id": "e2",
+        "label": "意識",
+        "cost": 10,
+        "result": "注意力差、躁動，定向混亂。"
+      },
+      {
+        "id": "e3",
+        "label": "直腸/前列腺評估",
+        "cost": 10,
+        "result": "糞便阻塞，前列腺肥大（專科評估）。"
+      },
+      {
+        "id": "e4",
+        "label": "神經學",
+        "cost": 10,
+        "result": "無單側無力，血氧正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-delirium-urinary-retention-diff-1",
+      "name": "感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與感染重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "感染需排除，但滯留便秘證據明確"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-delirium-urinary-retention-diff-2",
+      "name": "低血氧",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與低血氧重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "血氧正常"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-delirium-urinary-retention-diff-3",
+      "name": "藥物作用",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與藥物作用重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "藥物為加重因子而非單一解釋"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-delirium-urinary-retention-diff-4",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與中風重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無局灶神經徵象"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "delirium-urinary-retention",
+    "name": "尿滯留便秘誘發譫妄",
+    "englishName": "Delirium from retention and constipation",
+    "keyClues": [
+      "膀胱脹滿",
+      "前列腺肥大",
+      "疼痛表情"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "膀胱掃描",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "大量尿滯留。",
+      "interpretation": "直接誘因，需立即處理。"
+    },
+    {
+      "id": "inv-2",
+      "name": "腹部檢查/X 光（視需要）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "糞便堆積，無明顯阻塞穿孔徵象。",
+      "interpretation": "便秘程度評估。"
+    },
+    {
+      "id": "inv-3",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐升高，鉀略高。",
+      "interpretation": "滯留造成腎後性影響。"
+    },
+    {
+      "id": "inv-4",
+      "name": "藥物檢視",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "止痛與抗膽鹼藥加重滯留便秘。",
+      "interpretation": "藥物誘因需調整。"
+    },
+    {
+      "id": "inv-5",
+      "name": "感染篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "白血球輕升，尿液送檢。",
+      "interpretation": "排除感染合併。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血糖血氧",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "大致正常。",
+      "interpretation": "排除低血糖低氧。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "導尿解除滯留並監測尿量與腎功能。",
+      "通便、止痛、調整致滯留藥物。",
+      "定向、睡眠與防跌照護，家屬陪伴。"
+    ],
+    "avoid": [
+      "避免約束與鎮靜掩蓋疼痛",
+      "不要忽略膀胱與腸道檢查",
+      "導尿注意感染控制"
+    ],
+    "consultation": [
+      "泌尿科",
+      "老年醫學"
+    ],
+    "disposition": "留院病房監測排尿排便與意識改善",
+    "followUp": [
+      "前列腺與便秘長期計畫",
+      "認知恢復追蹤"
+    ],
+    "redFlags": [
+      "無尿或腎功能惡化",
+      "發燒腹痛加劇",
+      "意識更差",
+      "跌倒"
+    ]
+  },
+  "explanation": "夜間躁動、下腹脹、膀胱脹滿、前列腺肥大與數日未排便，顯示疼痛性尿滯留與便秘誘發譫妄。需排除感染、低血氧、藥物與中風。解除滯留、通便、止痛與藥物調整常可改善意識。",
+  "sources": [
+    {
+      "title": "譫妄症之照護",
+      "publisher": "臺北榮民總醫院",
+      "url": "https://ihealth.vghtpe.gov.tw/media/867",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

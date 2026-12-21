@@ -1,0 +1,263 @@
+{
+  "id": "emergency-catalog-emerg-abd-gi-23",
+  "version": 1,
+  "setting": "emergency",
+  "title": "每日多次血便合併發燒心跳快",
+  "chiefComplaint": "「醫生，我這幾天一天拉十幾次血便，肚子痛又發燒，整個人沒力氣。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "abdomen-gi",
+    "anemia",
+    "bloody-diarrhea",
+    "colitis",
+    "hospitalization"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      60
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "已知潰瘍性結腸炎患者近日每日十次以上血便，伴腹痛、發燒與心跳快，臉色蒼白，口服藥物控制不佳。",
+    "vitals": {
+      "temp": [
+        38.0,
+        39.0
+      ],
+      "hr": [
+        108,
+        128
+      ],
+      "sbp": [
+        100,
+        122
+      ],
+      "dbp": [
+        60,
+        76
+      ],
+      "spo2": [
+        96,
+        100
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "血便頻率",
+        "cost": 5,
+        "result": "五天來每日十次以上血便夾黏液，夜間也頻繁起床。"
+      },
+      {
+        "id": "history-2",
+        "label": "結腸炎病史",
+        "cost": 5,
+        "result": "潰瘍性結腸炎多年，近期自行減藥，過去曾住院治療。"
+      },
+      {
+        "id": "history-3",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "發燒、倦怠、食慾差，體重一週下降兩公斤。"
+      },
+      {
+        "id": "history-4",
+        "label": "腹痛與腹脹",
+        "cost": 5,
+        "result": "左下腹絞痛，今日腹脹加重，排氣減少。"
+      },
+      {
+        "id": "history-5",
+        "label": "感染與用藥",
+        "cost": 5,
+        "result": "近期無抗生素使用，無旅遊，家人無腹瀉。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部膨脹、左下腹壓痛，腸音減弱，無板狀腹。"
+      },
+      {
+        "id": "exam-2",
+        "label": "全身外觀",
+        "cost": 10,
+        "result": "臉色蒼白、皮膚溫熱，黏膜乾燥。"
+      },
+      {
+        "id": "exam-3",
+        "label": "肛門指診",
+        "cost": 10,
+        "result": "指套沾鮮血與黏液，無腫塊。"
+      },
+      {
+        "id": "exam-4",
+        "label": "腸外表現",
+        "cost": 10,
+        "result": "小腿有疼痛紅色結節，關節輕微痠痛，無眼紅。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-emerg-abd-gi-23-diff-1",
+      "name": "困難梭菌感染",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-23-diff-2",
+      "name": "感染性大腸炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-23-diff-3",
+      "name": "克隆氏症",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-23-diff-4",
+      "name": "缺血性大腸炎",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "emerg-abd-gi-23",
+    "name": "急性重症潰瘍性結腸炎",
+    "englishName": "Acute severe ulcerative colitis",
+    "keyClues": [
+      "每日至少6次血便合併全身毒性",
+      "貧血、發燒、心搏過速",
+      "需排除困難梭菌與CMV",
+      "腹脹警戒毒性巨結腸"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血液常規與 CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血紅素 9.2 g/dL，白血球上升，CRP 96 mg/L，白蛋白偏低。",
+      "interpretation": "貧血與高度發炎符合重症活動期。"
+    },
+    {
+      "id": "inv-2",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "鉀與鎂偏低，肌酸酐輕升。",
+      "interpretation": "腹瀉流失與脫水，需補充並監測。"
+    },
+    {
+      "id": "inv-3",
+      "name": "糞便感染檢查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 360,
+      "result": "糞便毒素檢測陰性，培養未長出常見病原。",
+      "interpretation": "排除感染誘發或合併感染後才能安全加強免疫抑制。"
+    },
+    {
+      "id": "inv-4",
+      "name": "腹部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 12,
+      "timeMinutes": 30,
+      "result": "橫結腸擴張約 5.5 公分，腸壁水腫，無游離空氣。",
+      "interpretation": "警戒毒性巨結腸，需連續追蹤腹圍與影像。"
+    },
+    {
+      "id": "inv-5",
+      "name": "有限乙狀結腸鏡與切片",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 180,
+      "result": "黏膜瀰漫充血、潰瘍與自發出血，切片送驗排除病毒感染。",
+      "interpretation": "評估嚴重度並排除巨細胞病毒等合併感染，避免全大腸鏡風險。"
+    },
+    {
+      "id": "inv-6",
+      "name": "凝血與血型",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 12,
+      "timeMinutes": 45,
+      "result": "凝血正常，已備血。",
+      "interpretation": "貧血與可能手術前的準備。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "住院、禁食或低渣、輸液並校正電解質，給予血栓預防且避免抗蠕動藥與鴉片類掩蓋腹脹。",
+      "排除感染後由腸胃科主導靜脈類固醇治療，密切監測血便次數、CRP 與腹圍。",
+      "早期外科會診，第三天評估救援治療或結腸切除時機。"
+    ],
+    "avoid": [
+      "避免抗蠕動藥、強力止瀉與不必要的全大腸鏡檢查。",
+      "不要在未排除感染前貿然加強免疫抑制。"
+    ],
+    "consultation": [
+      "腸胃科",
+      "大腸直腸外科",
+      "感染科"
+    ],
+    "disposition": "住院治療，必要時加護監測與手術評估。",
+    "followUp": [
+      "出院後維持治療與大腸癌篩檢計畫，衛教不可自行減藥。",
+      "血便增加、腹脹或發燒時立即回診。"
+    ],
+    "redFlags": [
+      "腹脹加劇、劇痛或停止排氣",
+      "大量血便、低血壓或高燒不退"
+    ]
+  },
+  "explanation": "已知潰瘍性結腸炎者每日至少六次血便合併發燒、心搏過速、貧血與 CRP 上升，符合急性重症活動期；必須同時排除困難梭菌與巨細胞病毒感染，並警戒毒性巨結腸。住院、靜脈類固醇、第三天救援評估與早期外科介入可降低穿孔與死亡風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "ACG Guideline Highlights: Management of Ulcerative Colitis in Adults",
+      "publisher": "American College of Gastroenterology",
+      "url": "https://webfiles.gi.org/GuidelineHighlights/UC-highlights-final.pdf",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例情節為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄的主題、關鍵線索與來源方向合成原創病例，病患情節為虛構且已去識別化，未複製來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

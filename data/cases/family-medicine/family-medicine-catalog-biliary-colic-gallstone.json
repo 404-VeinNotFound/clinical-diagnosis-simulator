@@ -1,0 +1,286 @@
+{
+  "id": "family-medicine-catalog-biliary-colic-gallstone",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "油膩餐後右上腹陣痛放射右肩",
+  "chiefComplaint": "「昨晚吃完炸雞後右上腹痛到冒汗，痛到右肩，幾個小時後自己好了。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腸胃",
+    "右上腹痛",
+    "膽結石",
+    "餐後痛"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "體重過重"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位中年女性描述近兩個月已有三次類似發作，常在晚餐吃得油膩後出現右上腹悶脹劇痛與噁心，疼痛約兩三小時緩解，今天來門診希望找出原因。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.4
+      ],
+      "hr": [
+        88,
+        112
+      ],
+      "sbp": [
+        128,
+        152
+      ],
+      "dbp": [
+        78,
+        94
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "疼痛特徵與放射",
+        "cost": 5,
+        "result": "右上腹持續性絞痛，逐漸加重後維持數小時，放射至右肩胛，無法靠姿勢緩解。"
+      },
+      {
+        "id": "history-2",
+        "label": "誘發與緩解因素",
+        "cost": 5,
+        "result": "多在油膩大餐後一至兩小時發作，禁食與休息後慢慢緩解，制酸劑效果不明顯。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "噁心、冒汗與食慾差，無嘔血、黑便或胸悶喘不過氣。"
+      },
+      {
+        "id": "history-4",
+        "label": "發燒與黃疸",
+        "cost": 5,
+        "result": "三次發作都沒有發燒、寒顫、眼睛變黃或茶色尿。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "有高血脂，月經規則；無胃潰瘍、胰臟炎或心臟病史，疼痛時無用力誘發。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般與生命徵象",
+        "cost": 10,
+        "result": "目前疼痛已緩解，神情穩定，無黃疸。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "右上腹輕微壓痛，深吸氣時壓痛未明顯加劇，Murphy 徵象陰性或僅輕微。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心律規則、無雜音，肺部呼吸音清晰。"
+      },
+      {
+        "id": "exam-4",
+        "label": "皮膚與鞏膜",
+        "cost": 10,
+        "result": "鞏膜無黃染，皮膚無疹，糞便顏色自述正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-biliary-colic-gallstone-diff-1",
+      "name": "急性膽囊炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "同為右上腹痛與噁心"
+      ],
+      "opposingFeatures": [
+        "無發燒、疼痛數小時自行緩解、Murphy 徵象不顯著，較不支持急性發炎"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-biliary-colic-gallstone-diff-2",
+      "name": "消化性潰瘍",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "上腹痛與餐後不適重疊"
+      ],
+      "opposingFeatures": [
+        "疼痛偏右上腹並放射右肩，制酸劑無效"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-biliary-colic-gallstone-diff-3",
+      "name": "胰臟炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "上腹痛與噁心重疊"
+      ],
+      "opposingFeatures": [
+        "疼痛未放射背部、無持續嘔吐，需以脂肪酶排除"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-biliary-colic-gallstone-diff-4",
+      "name": "心絞痛",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "上腹痛可為心臟缺血表現"
+      ],
+      "opposingFeatures": [
+        "與油膩餐相關、持續數小時且無胸悶冒冷汗模式，但仍須警覺"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "biliary-colic-gallstone",
+    "name": "膽結石膽絞痛",
+    "englishName": "Biliary colic from gallstones",
+    "keyClues": [
+      "餐後痛",
+      "噁心",
+      "無發燒黃疸",
+      "Murphy徵象陰性或輕"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "膽囊內見多顆強回音結石伴聲影，膽囊壁未增厚，周圍無積液，膽管未擴張。",
+      "interpretation": "支持結石造成陣發阻塞，但無急性膽囊發炎影像。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "肝功能與膽紅素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "AST、ALT、鹼性磷酸酶與膽紅素均在正常範圍。",
+      "interpretation": "不支持膽道阻塞或肝炎。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "血清脂肪酶",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "脂肪酶正常。",
+      "interpretation": "使急性胰臟炎較不可能。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "血液常規與 CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球與 CRP 正常。",
+      "interpretation": "無明顯全身發炎或感染。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "12 導程心電圖 ECG",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 15,
+      "result": "正常竇性心律，無缺血性 ST 變化。",
+      "interpretation": "降低心絞痛可能性，但症狀再發仍需評估。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "上消化道內視鏡（症狀不典型時）",
+      "category": "procedure",
+      "priority": "optional",
+      "cost": 35,
+      "timeMinutes": 45,
+      "result": "未安排為第一線；若上腹灼熱或黑便再評估。",
+      "interpretation": "用於排除消化性潰瘍，非本案首要檢查。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "急性疼痛時給予止痛與止吐處置並觀察症狀是否持續或出現發燒黃疸",
+      "衛教低脂、少量多餐，避免一次大量油膩食物",
+      "轉介一般外科討論反覆發作的膽囊切除時機與風險"
+    ],
+    "avoid": [
+      "避免自行長期服用止痛藥掩蓋持續疼痛",
+      "避免高脂大餐"
+    ],
+    "consultation": [
+      "一般外科",
+      "腸胃科（影像或肝功能異常時）"
+    ],
+    "disposition": "症狀緩解後門診追蹤並轉介外科；疼痛持續、發燒或黃疸則急診",
+    "followUp": [
+      "一至兩週回診確認外科轉介與疼痛日誌",
+      "追蹤血脂與體重管理"
+    ],
+    "redFlags": [
+      "右上腹痛持續超過六小時",
+      "發燒寒顫、黃疸、茶色尿或灰白便",
+      "胸痛、冒冷汗或呼吸困難"
+    ]
+  },
+  "explanation": "油膩餐後右上腹痛放射右肩、持續數小時後緩解，且無發燒黃疸，超音波見結石但膽囊壁未增厚，符合膽結石引起的膽絞痛。急性膽囊炎通常疼痛持續並伴發燒與 Murphy 徵象；心絞痛與胰臟炎則以病史、ECG 與脂肪酶協助排除。",
+  "sources": [
+    {
+      "title": "胃腸肝膽科常見疾病與症狀",
+      "publisher": "馬偕紀念醫院胃腸肝膽科",
+      "url": "https://www.mmh.org.tw/gi/patient_corner/health/gi_ds.htm",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

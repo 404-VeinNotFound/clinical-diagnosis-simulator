@@ -1,0 +1,287 @@
+{
+  "id": "family-medicine-catalog-kid-hematuria-glomerular",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "感冒後茶色尿又水腫",
+  "chiefComplaint": "「我感冒好沒多久，尿變成茶色，臉腫起來，血壓也變高。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腎臟",
+    "血尿",
+    "水腫"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      45
+    ],
+    "sex": "any",
+    "background": [
+      "近期上呼吸道感染"
+    ],
+    "medications": [
+      "無固定用藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位年輕成人上呼吸道感染後出現茶色尿，晨起眼皮腫，居家血壓升高。無排尿疼痛。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.4
+      ],
+      "hr": [
+        76,
+        92
+      ],
+      "sbp": [
+        140,
+        158
+      ],
+      "dbp": [
+        84,
+        98
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "尿色變化",
+        "cost": 5,
+        "result": "茶色/可樂色尿三天，無血塊。"
+      },
+      {
+        "id": "history-2",
+        "label": "感染時序",
+        "cost": 5,
+        "result": "喉嚨痛流鼻水約一週前，尿色隨後改變。"
+      },
+      {
+        "id": "history-3",
+        "label": "水腫血壓",
+        "cost": 5,
+        "result": "眼皮與腳輕腫，血壓比平常高。"
+      },
+      {
+        "id": "history-4",
+        "label": "泌尿症狀",
+        "cost": 5,
+        "result": "無排尿灼熱、頻尿或腰痛。"
+      },
+      {
+        "id": "history-5",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "輕微疲倦，無皮疹關節痛或咳血。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "血壓與水腫",
+        "cost": 10,
+        "result": "血壓升高，眼瞼輕腫，下肢輕度水腫。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腎區檢查",
+        "cost": 10,
+        "result": "腎區無敲痛，腹部柔軟。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "肺部清晰，心跳規則。"
+      },
+      {
+        "id": "exam-4",
+        "label": "皮膚關節",
+        "cost": 10,
+        "result": "無紫斑皮疹，關節無腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-kid-hematuria-glomerular-diff-1",
+      "name": "泌尿道感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「茶色尿、水腫血壓升、上呼吸道感染後」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-kid-hematuria-glomerular-diff-2",
+      "name": "腎結石",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「茶色尿、水腫血壓升、上呼吸道感染後」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-kid-hematuria-glomerular-diff-3",
+      "name": "膀胱癌",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「茶色尿、水腫血壓升、上呼吸道感染後」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-kid-hematuria-glomerular-diff-4",
+      "name": "IgA腎病以外腎炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「茶色尿、水腫血壓升、上呼吸道感染後」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "kid-hematuria-glomerular",
+    "name": "腎絲球性血尿",
+    "englishName": "Glomerular hematuria",
+    "keyClues": [
+      "紅血球圓柱",
+      "蛋白尿",
+      "creatinine升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "尿沉渣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "變形紅血球與紅血球圓柱體。",
+      "interpretation": "指向腎絲球來源血尿。"
+    },
+    {
+      "id": "inv-2",
+      "name": "尿蛋白定量 UPCR",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "蛋白尿中度升高。",
+      "interpretation": "伴隨腎絲球損傷。"
+    },
+    {
+      "id": "inv-3",
+      "name": "肌酸酐與 eGFR",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升，eGFR 下降。",
+      "interpretation": "腎功能受影響需急評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "補體與免疫檢查",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "補體與自體免疫指標送驗中，部分異常。",
+      "interpretation": "協助區分腎炎病因。"
+    },
+    {
+      "id": "inv-5",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "雙腎大小正常，無結石阻塞。",
+      "interpretation": "不支持結石或阻塞。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血壓與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "鉀正常，鈉正常。",
+      "interpretation": "監測併發症。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "儘速轉腎臟科，評估是否需腎臟切片。",
+      "控制血壓、限鹽，避免 NSAID 等腎毒藥。",
+      "監測尿量體重與腎功能變化。"
+    ],
+    "avoid": [
+      "避免 NSAID 與不明草藥",
+      "避免劇烈運動至評估完成"
+    ],
+    "consultation": [
+      "腎臟科"
+    ],
+    "disposition": "儘速轉診腎臟科；尿量減、喘或血壓失控急診。",
+    "followUp": [
+      "短期複檢腎功能尿液",
+      "血壓記錄"
+    ],
+    "redFlags": [
+      "尿量驟減呼吸困難",
+      "血壓極高頭痛視力模糊",
+      "咳血皮疹"
+    ]
+  },
+  "explanation": "茶色尿、變形紅血球與紅血球圓柱、蛋白尿、水腫高血壓，指向腎絲球發炎。泌尿道感染多有排尿症狀與白血球，結石為絞痛與同形紅血球，膀胱癌多無痛血尿無圓柱。下一步儘速腎臟轉診與血壓控制。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "護腎知識",
+      "publisher": "台灣腎臟醫學會-腎利人生",
+      "url": "https://www.ckd-tsn.org.tw/topic.php?sn=2",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

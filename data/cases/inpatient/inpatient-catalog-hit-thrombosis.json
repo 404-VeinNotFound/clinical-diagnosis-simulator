@@ -1,0 +1,293 @@
+{
+  "id": "inpatient-catalog-hit-thrombosis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "肝素第七天血小板驟降又腿腫",
+  "chiefComplaint": "病人打肝素一週，血小板掉了一半多，今天小腿又腫痛。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "血小板低下",
+    "肝素",
+    "血栓",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "術後住院",
+      "肝素暴露"
+    ],
+    "medications": [
+      "肝素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "術後接受肝素預防的住院病人，第 7 天血小板由 26 萬降至 11 萬，並出現新發左小腿腫痛，無明顯出血。",
+    "vitals": {
+      "temp": [
+        36.7,
+        37.5
+      ],
+      "hr": [
+        92,
+        110
+      ],
+      "sbp": [
+        114,
+        138
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        15,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "肝素使用",
+        "cost": 5,
+        "result": "術後第 1 天起使用肝素預防血栓，含沖管液。"
+      },
+      {
+        "id": "h2",
+        "label": "血小板變化",
+        "cost": 5,
+        "result": "血小板一週內下降超過 50%。"
+      },
+      {
+        "id": "h3",
+        "label": "新發症狀",
+        "cost": 5,
+        "result": "今日左小腿腫痛，無外傷。"
+      },
+      {
+        "id": "h4",
+        "label": "出血情形",
+        "cost": 5,
+        "result": "傷口無滲血，無血尿黑便。"
+      },
+      {
+        "id": "h5",
+        "label": "感染狀況",
+        "cost": 5,
+        "result": "無高燒，傷口乾淨，未使用新抗生素。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "下肢檢查",
+        "cost": 10,
+        "result": "左小腿腫脹壓痛，周徑較右側大。"
+      },
+      {
+        "id": "e2",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "注射部位無壞死，無明顯瘀斑擴大。"
+      },
+      {
+        "id": "e3",
+        "label": "傷口檢查",
+        "cost": 10,
+        "result": "手術傷口乾淨，無膿液。"
+      },
+      {
+        "id": "e4",
+        "label": "全身評估",
+        "cost": 10,
+        "result": "意識清楚，呼吸平順。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-hit-thrombosis-diff-1",
+      "name": "敗血症DIC",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hit-thrombosis-diff-2",
+      "name": "藥物血小板低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hit-thrombosis-diff-3",
+      "name": "TTP",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hit-thrombosis-diff-4",
+      "name": "出血消耗",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hit-thrombosis",
+    "name": "肝素誘發血小板低下併血栓",
+    "englishName": "Heparin-induced thrombocytopenia with thrombosis",
+    "keyClues": [
+      "4Ts高分",
+      "血栓新發",
+      "肝素暴露"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "血小板趨勢與 4Ts 評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "下降幅度、時序與新血栓使 4Ts 為高分。",
+      "interpretation": "臨床機率高，需立即處置不等抗體結果。"
+    },
+    {
+      "id": "inv2",
+      "name": "PF4 抗體檢測",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "抗肝素/PF4 抗體陽性。",
+      "interpretation": "支持免疫性血小板低下機轉。"
+    },
+    {
+      "id": "inv3",
+      "name": "下肢靜脈超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "左膕靜脈新發血栓。",
+      "interpretation": "證實血栓併發症。"
+    },
+    {
+      "id": "inv4",
+      "name": "凝血功能與纖維蛋白原",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "纖維蛋白原正常，D-dimer 上升。",
+      "interpretation": "較不支持 DIC 為主因。"
+    },
+    {
+      "id": "inv5",
+      "name": "血液抹片",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "無明顯裂紅血球。",
+      "interpretation": "較不支持 TTP。"
+    },
+    {
+      "id": "inv6",
+      "name": "腎肝功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "腎功能正常。",
+      "interpretation": "選擇非肝素抗凝藥物前評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用所有形式肝素，包括沖管與含肝素塗層裝置。",
+      "在血液科指導下改用非肝素抗凝，監測血栓與出血。",
+      "避免預防性血小板輸注，並標記肝素過敏警示。"
+    ],
+    "avoid": [
+      "繼續使用低分子量肝素替代",
+      "未出血就預防性輸血小板",
+      "等抗體結果才停肝素"
+    ],
+    "consultation": [
+      "血液科",
+      "藥師"
+    ],
+    "disposition": "住院密切監測血小板、血栓與出血，抗凝穩定後再出院追蹤。",
+    "followUp": [
+      "血小板趨勢",
+      "新發血栓症狀",
+      "肝素暴露警示"
+    ],
+    "redFlags": [
+      "腿腫加劇或突然喘",
+      "出血、黑便血尿",
+      "肢體蒼白劇痛"
+    ]
+  },
+  "explanation": "肝素暴露第 7 天血小板下降超過 50% 並新發血栓，4Ts 高分與 PF4 抗體陽性，符合肝素誘發血小板低下併血栓。敗血症 DIC、TTP 與單純藥物血小板低下較不符合時序與血栓表現。關鍵是立即停所有肝素並改非肝素抗凝。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "服用抗凝血劑之居家照護",
+      "publisher": "臺北榮民總醫院",
+      "url": "https://ihealth.vghtpe.gov.tw/media/766",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

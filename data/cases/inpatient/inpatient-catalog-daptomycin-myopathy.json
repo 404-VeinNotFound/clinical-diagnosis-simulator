@@ -1,0 +1,290 @@
+{
+  "id": "inpatient-catalog-daptomycin-myopathy",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "抗生素後肌肉痠痛無力",
+  "chiefComplaint": "大腿肌肉痠痛、爬樓梯沒力。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "抗生素相關",
+    "肌肉病變",
+    "橫紋肌溶解",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "血流感染",
+      "高血脂"
+    ],
+    "medications": [
+      "抗生素",
+      "降血脂藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院抗生素治療約10天，合併降血脂藥，出現肌肉痠痛無力、尿色變深，肌酸激酶明顯上升。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        88,
+        108
+      ],
+      "sbp": [
+        116,
+        140
+      ],
+      "dbp": [
+        68,
+        86
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "治療背景",
+        "cost": 5,
+        "result": "抗生素第10天，降血脂藥持續使用。"
+      },
+      {
+        "id": "h2",
+        "label": "肌肉症狀",
+        "cost": 5,
+        "result": "大腿與肩部痠痛無力，爬樓梯困難。"
+      },
+      {
+        "id": "h3",
+        "label": "尿液變化",
+        "cost": 5,
+        "result": "尿色變深，尿量略減。"
+      },
+      {
+        "id": "h4",
+        "label": "其他誘因",
+        "cost": 5,
+        "result": "無外傷、劇烈運動或抽搐，甲狀腺正常。"
+      },
+      {
+        "id": "h5",
+        "label": "感染狀態",
+        "cost": 5,
+        "result": "發燒改善，培養轉陰。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "肌肉",
+        "cost": 10,
+        "result": "近端肌群壓痛，肌力輕度下降。"
+      },
+      {
+        "id": "e2",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "無皮疹或肌肉腫脹壞死。"
+      },
+      {
+        "id": "e3",
+        "label": "容量",
+        "cost": 10,
+        "result": "黏膜稍乾，輕度水腫。"
+      },
+      {
+        "id": "e4",
+        "label": "神經",
+        "cost": 10,
+        "result": "反射正常，感覺正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-daptomycin-myopathy-diff-1",
+      "name": "橫紋肌溶解其他因",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-daptomycin-myopathy-diff-2",
+      "name": "甲狀腺低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-daptomycin-myopathy-diff-3",
+      "name": "病毒肌炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-daptomycin-myopathy-diff-4",
+      "name": "外傷",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "daptomycin-myopathy",
+    "name": "Daptomycin 肌病變",
+    "englishName": "Daptomycin-induced myopathy",
+    "keyClues": [
+      "CK >5倍",
+      "肌肉症狀",
+      "statin 併用"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "肌酸激酶CK",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "CK上升逾正常上限5倍以上。",
+      "interpretation": "肌肉損傷程度需停藥評估。"
+    },
+    {
+      "id": "inv2",
+      "name": "腎功能電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐輕升，鉀正常。",
+      "interpretation": "橫紋肌溶解腎損傷監測。"
+    },
+    {
+      "id": "inv3",
+      "name": "尿液檢查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "尿潛血陽性但紅血球少，色素尿。",
+      "interpretation": "支持肌紅蛋白尿。"
+    },
+    {
+      "id": "inv4",
+      "name": "藥物史核對",
+      "category": "history",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "抗生素與降血脂藥併用，症狀於治療後出現。",
+      "interpretation": "併用增加肌肉毒性風險。"
+    },
+    {
+      "id": "inv5",
+      "name": "甲狀腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "甲狀腺功能正常。",
+      "interpretation": "較不支持甲狀腺低下主因。"
+    },
+    {
+      "id": "inv6",
+      "name": "感染與發炎指標",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "發炎指標下降，無新感染灶。",
+      "interpretation": "較不支持病毒肌炎或敗血症主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "停用可疑抗生素並評估暫停降血脂藥，感染科換藥",
+      "輸液依心腎狀態調整，監測CK、腎功能與電解質",
+      "肌肉症狀與尿量追蹤，復健評估"
+    ],
+    "disposition": "病房續住院監測CK與腎功能，惡化時轉高依賴照護",
+    "avoid": [
+      "避免繼續肌肉毒性藥物組合",
+      "避免劇烈運動加重肌肉損傷"
+    ],
+    "consultation": [
+      "感染科",
+      "腎臟科",
+      "藥師"
+    ],
+    "followUp": [
+      "CK與腎功能趨勢至下降",
+      "替代抗生素療效"
+    ],
+    "redFlags": [
+      "尿量持續減少",
+      "肌肉無力加重",
+      "高鉀或心律不整"
+    ]
+  },
+  "explanation": "抗生素治療後肌肉痠痛無力、CK逾5倍上升、色素尿，合併降血脂藥使用，時序指向藥物肌肉毒性；甲狀腺正常、無外傷感染惡化。停藥、輸液與腎功能監測可防橫紋肌溶解併發症。",
+  "sources": [
+    {
+      "title": "Cubicin 藥品仿單",
+      "publisher": "台灣東洋藥品工業股份有限公司",
+      "url": "https://ch.tty.com.tw/rwd1181/store/F3/Cubicin.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

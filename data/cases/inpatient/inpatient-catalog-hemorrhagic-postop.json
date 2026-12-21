@@ -1,0 +1,296 @@
+{
+  "id": "inpatient-catalog-hemorrhagic-postop",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後引流血量增加臉色蒼白",
+  "chiefComplaint": "「引流袋一下子滿了，我頭暈、心跳很快。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院惡化",
+    "術後",
+    "引流血",
+    "低血壓",
+    "休克",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "近期腹部大手術"
+    ],
+    "medications": [
+      "術後止痛藥",
+      "抗凝預防（評估中）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "腹部手術後住院病人引流液轉為鮮血且量快速增加，血壓下降、心跳快、臉色蒼白，腹部逐漸脹起，尿量減少。",
+    "vitals": {
+      "temp": [
+        36.0,
+        36.8
+      ],
+      "hr": [
+        118,
+        140
+      ],
+      "sbp": [
+        76,
+        96
+      ],
+      "dbp": [
+        44,
+        60
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "引流變化",
+        "cost": 5,
+        "result": "兩小時內引流鮮血量明顯增加。"
+      },
+      {
+        "id": "h2",
+        "label": "灌流症狀",
+        "cost": 5,
+        "result": "頭暈、口渴、冒冷汗、尿少。"
+      },
+      {
+        "id": "h3",
+        "label": "傷口腹部",
+        "cost": 5,
+        "result": "腹部脹、傷口敷料滲血。"
+      },
+      {
+        "id": "h4",
+        "label": "發燒",
+        "cost": 5,
+        "result": "無高燒寒顫，疼痛逐漸加重。"
+      },
+      {
+        "id": "h5",
+        "label": "用藥",
+        "cost": 5,
+        "result": "近期使用抗凝預防，凝血功能待查。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "蒼白濕冷，微血管回填延遲。"
+      },
+      {
+        "id": "e2",
+        "label": "腹部傷口",
+        "cost": 10,
+        "result": "腹脹壓痛，引流鮮血，敷料滲濕。"
+      },
+      {
+        "id": "e3",
+        "label": "心肺",
+        "cost": 10,
+        "result": "心跳快，肺部清澈，頸靜脈扁平。"
+      },
+      {
+        "id": "e4",
+        "label": "意識",
+        "cost": 10,
+        "result": "焦躁口渴，反應尚可。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-hemorrhagic-postop-diff-1",
+      "name": "敗血性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與敗血性休克重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "引流鮮血與血紅素下降更指向失血"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hemorrhagic-postop-diff-2",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與肺栓塞重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無突發喘與右心徵象"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hemorrhagic-postop-diff-3",
+      "name": "心因性休克",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與心因性休克重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "頸靜脈扁平、肺清澈較不像心因性"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hemorrhagic-postop-diff-4",
+      "name": "藥物低血壓",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與藥物低血壓重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "停藥後血壓未恢復且有出血證據"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hemorrhagic-postop",
+    "name": "術後出血性休克",
+    "englishName": "Postoperative hemorrhagic shock",
+    "keyClues": [
+      "血紅素下降",
+      "腹脹或傷口腫脹",
+      "少尿"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "CBC 趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素快速下降。",
+      "interpretation": "急性失血證據，需連續追蹤。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血型交叉與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "已備血，凝血時間延長。",
+      "interpretation": "輸血與矯正凝血依據。"
+    },
+    {
+      "id": "inv-3",
+      "name": "乳酸與血氣、鈣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸高，鈣偏低。",
+      "interpretation": "休克與大量輸血監測。"
+    },
+    {
+      "id": "inv-4",
+      "name": "床邊超音波/CT（穩定度許可）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "腹腔積液增加，疑血腫。",
+      "interpretation": "找出血位置，但不延誤止血。"
+    },
+    {
+      "id": "inv-5",
+      "name": "引流量與尿量監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "引流持續鮮血，少尿。",
+      "interpretation": "出血速度與灌流指標。"
+    },
+    {
+      "id": "inv-6",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "竇性心搏過速。",
+      "interpretation": "排除原發心律問題。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "大口徑靜脈通路，啟動輸血流程並監測鈣、體溫、凝血。",
+      "立即外科評估止血/再手術或介入栓塞，停抗凝評估。",
+      "連續監測血壓、尿量、引流與血紅素趨勢。"
+    ],
+    "avoid": [
+      "不要只輸晶體液延誤輸血與止血",
+      "避免低體溫與低鈣未處理",
+      "不要等待影像才通知外科"
+    ],
+    "consultation": [
+      "外科",
+      "重症醫學",
+      "介入放射"
+    ],
+    "disposition": "轉加護病房/手術室止血評估",
+    "followUp": [
+      "血紅素與凝血追蹤",
+      "傷口與感染監測"
+    ],
+    "redFlags": [
+      "引流再加速",
+      "血壓下降意識改變",
+      "腹脹加劇",
+      "無尿"
+    ]
+  },
+  "explanation": "術後引流鮮血增加、心跳快、血壓降、蒼白、腹脹、少尿與血紅素下降，符合術後出血造成低血容休克。需與敗血、肺栓塞、心因性與藥物低血壓鑑別。處置核心是輸血復甦、凝血/鈣/體溫管理與儘速止血決策。",
+  "sources": [
+    {
+      "title": "腸胃道出血",
+      "publisher": "臺北榮民總醫院臺東分院",
+      "url": "https://org.vghtpe.gov.tw:443/vhtt/freePage/-1/44",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

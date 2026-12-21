@@ -1,0 +1,265 @@
+{
+  "id": "inpatient-catalog-pulmonary-embolism-postop",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後突然喘與胸痛",
+  "chiefComplaint": "「剛才突然很喘，胸口痛，心跳好快。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肺部/心臟",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "重大手術後",
+      "癌症病史"
+    ],
+    "medications": [
+      "止痛藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "重大手術後第4天，病患下床時突然呼吸困難、胸痛、心跳快、血氧下降，單側小腿腫脹。",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.6
+      ],
+      "hr": [
+        116,
+        134
+      ],
+      "sbp": [
+        96,
+        118
+      ],
+      "dbp": [
+        56,
+        74
+      ],
+      "spo2": [
+        86,
+        92
+      ],
+      "rr": [
+        26,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發作經過",
+        "cost": 5,
+        "result": "活動時突然喘，數分鐘內加重。"
+      },
+      {
+        "id": "h2",
+        "label": "胸痛特徵",
+        "cost": 5,
+        "result": "吸氣時胸痛，無放射至手臂。"
+      },
+      {
+        "id": "h3",
+        "label": "腿部症狀",
+        "cost": 5,
+        "result": "一側小腿腫痛兩天。"
+      },
+      {
+        "id": "h4",
+        "label": "出血風險",
+        "cost": 5,
+        "result": "術後傷口少量滲血，未大量出血。"
+      },
+      {
+        "id": "h5",
+        "label": "臥床與癌症",
+        "cost": 5,
+        "result": "術後臥床多日，有癌症病史。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "呼吸檢查",
+        "cost": 10,
+        "result": "呼吸快、血氧低，肺部聽診大致清澈。"
+      },
+      {
+        "id": "e2",
+        "label": "心臟檢查",
+        "cost": 10,
+        "result": "心跳快，頸靜脈稍怒張。"
+      },
+      {
+        "id": "e3",
+        "label": "下肢檢查",
+        "cost": 10,
+        "result": "單側小腿腫脹壓痛，周徑較大。"
+      },
+      {
+        "id": "e4",
+        "label": "傷口檢查",
+        "cost": 10,
+        "result": "傷口無大量出血或血腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-pulmonary-embolism-postop-diff-1",
+      "name": "心肌梗塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-pulmonary-embolism-postop-diff-2",
+      "name": "肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-pulmonary-embolism-postop-diff-3",
+      "name": "氣胸",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-pulmonary-embolism-postop-diff-4",
+      "name": "肺水腫",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "pulmonary-embolism-postop",
+    "name": "術後肺栓塞",
+    "englishName": "Postoperative pulmonary embolism",
+    "keyClues": [
+      "術後突發喘與胸痛",
+      "低血氧與心跳快",
+      "單側腿腫",
+      "癌症/臥床風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "CT肺血管攝影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 70,
+      "timeMinutes": 60,
+      "result": "雙側肺動脈多處充盈缺損，右心負荷增加。",
+      "interpretation": "確認肺動脈阻塞並評估嚴重度。"
+    },
+    {
+      "id": "inv-2",
+      "name": "ECG",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心跳過速，右心勞損型態，無ST上升。",
+      "interpretation": "心肌梗塞較不像，支持右心壓力。"
+    },
+    {
+      "id": "inv-3",
+      "name": "Troponin與BNP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 45,
+      "result": "troponin輕升，BNP上升。",
+      "interpretation": "右心受壓可造成上升，需與心肌梗塞區分。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血氧/動脈血氣與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 30,
+      "result": "低血氧，乳酸輕升。",
+      "interpretation": "評估灌流與嚴重度。"
+    },
+    {
+      "id": "inv-5",
+      "name": "下肢靜脈超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 40,
+      "result": "同側股靜脈血栓。",
+      "interpretation": "支持靜脈血栓栓塞來源。"
+    },
+    {
+      "id": "inv-6",
+      "name": "CBC、凝血與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "血紅素穩定，腎功能可接受顯影劑評估。",
+      "interpretation": "抗凝前出血與腎功能評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "給氧、監測血壓血氧，建立靜脈通路",
+      "緊急評估抗凝與出血風險，通知原手術團隊",
+      "血流動力不穩時評估溶栓/介入與加護支持"
+    ],
+    "disposition": "加護或高依賴監測",
+    "avoid": [
+      "勿僅以止痛鎮靜處理突發喘",
+      "勿未評估出血就忽略抗凝決策"
+    ],
+    "consultation": [
+      "胸腔/心臟科",
+      "原手術團隊",
+      "介入性放射科"
+    ],
+    "followUp": [
+      "血壓、血氧與右心負荷趨勢",
+      "抗凝療程與出血監測"
+    ],
+    "redFlags": [
+      "血壓下降、暈厥",
+      "胸痛加劇、血氧持續下降"
+    ]
+  },
+  "explanation": "術後突發喘胸痛、低血氧、心跳快、腿腫與癌症臥床風險，肺栓塞必須優先排除並已由影像支持。心肌梗塞多有缺血ECG/troponin型態；肺炎有發燒膿痰浸潤；氣胸單側呼吸音消失；肺水腫有囉音水分過量。抗凝與出血平衡需與手術團隊共同決策。",
+  "sources": [
+    {
+      "title": "Published guidance: NG125 Surgical site infections; NG89 Venous thromboembolism",
+      "publisher": "NICE",
+      "url": "https://www.nice.org.uk/guidance/published?ps=2500&sp=on&ngt=Clinical%20guidelines&ngt=Diagnostics%20guidance&ngt=Highly%20specialised%20technologies%20guidance&ngt=Medical%20technologies%20guidance&ngt=Public%20health%20guidelines",
+      "sourceRegion": "global",
+      "country": "International",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

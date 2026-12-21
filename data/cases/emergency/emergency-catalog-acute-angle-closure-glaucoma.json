@@ -1,0 +1,260 @@
+{
+  "id": "emergency-catalog-acute-angle-closure-glaucoma",
+  "version": 1,
+  "setting": "emergency",
+  "title": "眼痛頭痛看燈虹暈",
+  "chiefComplaint": "「我右眼痛到頭也痛、想吐，看燈有一圈虹暈，視力霧霧的。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "眼痛",
+    "頭痛",
+    "視力模糊",
+    "trauma-special"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "female",
+    "background": [
+      "遠視"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "中年女性突發右眼劇痛、頭痛噁心，看燈有虹暈，瞳孔半放大，送急診。",
+    "vitals": {
+      "temp": [
+        36.3,
+        37.1
+      ],
+      "hr": [
+        78,
+        102
+      ],
+      "sbp": [
+        135,
+        165
+      ],
+      "dbp": [
+        78,
+        98
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "眼痛經過",
+        "cost": 5,
+        "result": "傍晚在暗處看電視後右眼脹痛，逐漸加劇至頭痛。"
+      },
+      {
+        "id": "h2",
+        "label": "視力變化",
+        "cost": 5,
+        "result": "右眼視力模糊，看燈光有彩虹圈，左眼正常。"
+      },
+      {
+        "id": "h3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "噁心嘔吐一次，無腹瀉，無發燒。"
+      },
+      {
+        "id": "h4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "遠視，近期曾服感冒藥，偶用眼藥水不明。"
+      },
+      {
+        "id": "h5",
+        "label": "神經症狀",
+        "cost": 5,
+        "result": "無肢體無力、言語不清，無外傷。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "瞳孔檢查",
+        "cost": 10,
+        "result": "右側瞳孔半放大、固定，對光反應差；左側正常。"
+      },
+      {
+        "id": "e2",
+        "label": "眼部視診",
+        "cost": 10,
+        "result": "右眼結膜充血，角膜霧狀混濁，眼球觸感偏硬。"
+      },
+      {
+        "id": "e3",
+        "label": "視力檢查",
+        "cost": 10,
+        "result": "右眼視力明顯下降，左眼大致正常。"
+      },
+      {
+        "id": "e4",
+        "label": "神經檢查",
+        "cost": 10,
+        "result": "意識清楚，四肢肌力對稱，無頸部僵硬。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-acute-angle-closure-glaucoma-diff-1",
+      "name": "偏頭痛",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-acute-angle-closure-glaucoma-diff-2",
+      "name": "腸胃炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-acute-angle-closure-glaucoma-diff-3",
+      "name": "虹彩炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-acute-angle-closure-glaucoma-diff-4",
+      "name": "顱內出血",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "acute-angle-closure-glaucoma",
+    "name": "急性隅角閉鎖型青光眼",
+    "englishName": "Acute angle-closure glaucoma",
+    "keyClues": [
+      "眼壓高",
+      "角膜霧",
+      "固定半放大瞳孔"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "眼壓測量",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 10,
+      "result": "右眼眼壓明顯升高，左眼正常。",
+      "interpretation": "眼壓高合併症狀是緊急降壓依據。"
+    },
+    {
+      "id": "inv-2",
+      "name": "視力與視野初步評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "右眼視力下降，視野縮小。",
+      "interpretation": "基線評估視神經受損程度。"
+    },
+    {
+      "id": "inv-3",
+      "name": "裂隙燈檢查（眼科）",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 25,
+      "result": "角膜水腫，前房淺，隅角閉鎖跡象。",
+      "interpretation": "確認機轉並規劃雷射/手術。"
+    },
+    {
+      "id": "inv-4",
+      "name": "瞳孔與前房深度評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "右瞳孔半放大固定，前房淺。",
+      "interpretation": "與虹彩炎小瞳孔區分。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血糖與血壓",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "血糖正常，血壓偏高。",
+      "interpretation": "治療前基線與頭痛鑑別。"
+    },
+    {
+      "id": "inv-6",
+      "name": "頭部影像（神經徵象時）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 35,
+      "timeMinutes": 30,
+      "result": "無神經缺損，暫緩影像優先眼科處置。",
+      "interpretation": "避免延誤降眼壓；有局灶徵象再影像。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "緊急眼科會診，依醫囑給予降眼壓藥物與止吐止痛",
+      "避免散瞳藥物與暗處停留，監測視力與眼壓變化",
+      "評估對側眼預防處置與雷射虹膜切開時機"
+    ],
+    "disposition": "急診處置後眼科住院/門診密切追蹤，依眼壓與視力決定",
+    "avoid": [
+      "勿給散瞳眼藥水加重隅角閉鎖",
+      "勿僅以偏頭痛或腸胃炎止吐處理而延誤眼壓測量"
+    ],
+    "consultation": [
+      "眼科"
+    ],
+    "followUp": [
+      "雷射/手術後眼壓追蹤",
+      "對側眼預防評估與用藥衛教"
+    ],
+    "redFlags": [
+      "視力再下降、眼痛加劇",
+      "噁心嘔吐持續或另一眼疼痛"
+    ]
+  },
+  "explanation": "中年女性眼痛頭痛噁心、虹暈、角膜霧與固定半放大瞳孔指向急性隅角閉鎖，眼壓高確認。偏頭痛瞳孔與眼壓正常；腸胃炎無眼部徵象；虹彩炎瞳孔小、畏光；顱內出血有神經徵象。緊急降眼壓與眼科處置是視力關鍵。",
+  "sources": [
+    {
+      "title": "眼外傷的處置",
+      "publisher": "臺大醫院眼科部",
+      "url": "https://epaper.ntuh.gov.tw/health/201211/project_1.html",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

@@ -1,0 +1,285 @@
+{
+  "id": "emergency-catalog-bppv-vertigo",
+  "version": 1,
+  "setting": "emergency",
+  "title": "翻身時短暫天旋地轉",
+  "chiefComplaint": "「我一翻身或躺下就天旋地轉，不到一分鐘就好，但很怕跌倒。」",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "眩暈",
+    "姿勢性",
+    "防跌",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      80
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "中高齡女性翻身、躺下時短暫眩暈，每次不到一分鐘，無聽力改變與神經缺損，坐起休息後緩解。",
+    "vitals": {
+      "temp": [
+        36.3,
+        37.1
+      ],
+      "hr": [
+        68,
+        90
+      ],
+      "sbp": [
+        116,
+        140
+      ],
+      "dbp": [
+        68,
+        86
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        12,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發作型態",
+        "cost": 5,
+        "result": "翻身、躺下、抬頭時誘發，持續約三十秒自行緩解。"
+      },
+      {
+        "id": "h2",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "輕微噁心，無嘔吐持續，無頭痛。"
+      },
+      {
+        "id": "h3",
+        "label": "聽力症狀",
+        "cost": 5,
+        "result": "無耳鳴、聽力下降或耳脹。"
+      },
+      {
+        "id": "h4",
+        "label": "神經症狀",
+        "cost": 5,
+        "result": "無複視、言語不清、肢體無力或步態不穩持續。"
+      },
+      {
+        "id": "h5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "無中風史，血壓正常，近期輕微頭部碰撞。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "Dix-Hallpike 試驗",
+        "cost": 10,
+        "result": "右側試驗誘發短暫扭轉性眼震與眩暈，潛伏期後出現並疲勞。"
+      },
+      {
+        "id": "e2",
+        "label": "神經學檢查",
+        "cost": 10,
+        "result": "意識清楚，肌力感覺正常，共濟協調正常。"
+      },
+      {
+        "id": "e3",
+        "label": "步態檢查",
+        "cost": 10,
+        "result": "站立步態穩定，無軀幹失調。"
+      },
+      {
+        "id": "e4",
+        "label": "耳部檢查",
+        "cost": 10,
+        "result": "耳膜正常，無分泌物。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-bppv-vertigo-diff-1",
+      "name": "中樞眩暈",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與中樞眩暈重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-bppv-vertigo-diff-2",
+      "name": "前庭神經炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與前庭神經炎重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-bppv-vertigo-diff-3",
+      "name": "梅尼爾",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與梅尼爾重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-bppv-vertigo-diff-4",
+      "name": "低血壓",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與低血壓重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "bppv-vertigo",
+    "name": "良性陣發性姿勢性眩暈",
+    "englishName": "BPPV",
+    "keyClues": [
+      "Dix-Hallpike陽性",
+      "發作短",
+      "聽力正常"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "姿勢試驗 Dix-Hallpike",
+      "category": "examination",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "右後半規管型陽性眼震，持續 <1 分鐘。",
+      "interpretation": "典型位置性眼震支持耳石症。"
+    },
+    {
+      "id": "inv-2",
+      "name": "神經學檢查",
+      "category": "examination",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "無中樞神經缺損，HINTS 非中樞型。",
+      "interpretation": "排除中樞眩暈紅旗。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血糖與血壓（姿勢性）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "血糖正常，姿勢性血壓無明顯下降。",
+      "interpretation": "排除低血糖與姿勢性低血壓。"
+    },
+    {
+      "id": "inv-4",
+      "name": "ECG",
+      "category": "cardiac",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心律正常。",
+      "interpretation": "暈眩鑑別評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "頭部影像（選擇性）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 20,
+      "result": "無紅旗，未立即執行影像。",
+      "interpretation": "無神經缺損時影像非必要。"
+    },
+    {
+      "id": "inv-6",
+      "name": "聽力篩檢",
+      "category": "examination",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "聽力大致正常。",
+      "interpretation": "區別梅尼爾氏症等內耳疾病。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "確認無中樞紅旗後，執行 Epley 耳石復位手法並觀察。",
+      "衛教起身動作、防跌與復發時自我復位注意事項。",
+      "給予短期止暈止吐評估，避免長期鎮靜藥。"
+    ],
+    "avoid": [
+      "有中樞紅旗時不要只做復位手法",
+      "避免長期臥床不動加重失衡"
+    ],
+    "consultation": [
+      "耳鼻喉科（門診）"
+    ],
+    "disposition": "急診觀察症狀改善後出院，耳鼻喉科／神經科門診追蹤",
+    "followUp": [
+      "復發時復位治療",
+      "平衡與防跌衛教"
+    ],
+    "redFlags": [
+      "眩暈持續不緩解或無法站立",
+      "複視、言語不清、肢體無力",
+      "聽力突然下降或劇烈頭痛"
+    ]
+  },
+  "explanation": "姿勢誘發、持續不到一分鐘、Dix-Hallpike 典型眼震且無神經缺損，符合良性陣發性姿勢性眩暈。與中樞眩暈區別在發作短、姿勢相關與步態正常。Epley 手法與紅旗衛教為處置。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2019 台灣急診醫學會可信賴專業活動(EPAs)第一版",
+      "publisher": "台灣急診醫學會",
+      "url": "https://tsem.blob.core.windows.net/newscontainer/%E5%8F%B0%E7%81%A3%E6%80%A5%E8%A8%BA%E9%86%AB%E5%AD%B8%E6%9C%83EPAs(%E5%85%AC%E5%91%8A).pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

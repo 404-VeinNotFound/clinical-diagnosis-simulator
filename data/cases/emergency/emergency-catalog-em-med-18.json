@@ -1,0 +1,294 @@
+{
+  "id": "emergency-catalog-em-med-18",
+  "version": 1,
+  "setting": "emergency",
+  "title": "牙齦出血、血尿與瘀青增加",
+  "chiefComplaint": "「最近牙齦一直流血，尿是紅的，身上也多了很多瘀青。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "出血",
+    "抗凝",
+    "藥物交互作用",
+    "血尿"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "心房顫動，長期抗凝治療"
+    ],
+    "medications": [
+      "warfarin",
+      "近期新增抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一名心房顫動病患新增抗生素數日後出現牙齦出血、血尿與瘀青，抽血顯示INR明顯高於目標範圍，就醫評估。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        76,
+        104
+      ],
+      "sbp": [
+        108,
+        142
+      ],
+      "dbp": [
+        64,
+        88
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "出血經過",
+        "cost": 5,
+        "result": "三天來牙齦出血不易止、尿液呈紅色，手臂瘀青增加。"
+      },
+      {
+        "id": "history-2",
+        "label": "新藥時間軸",
+        "cost": 5,
+        "result": "一週前因感染新增抗生素，warfarin劑量未調整。"
+      },
+      {
+        "id": "history-3",
+        "label": "飲食變化",
+        "cost": 5,
+        "result": "近幾天食慾差、綠色蔬菜吃得少，無新增保健食品。"
+      },
+      {
+        "id": "history-4",
+        "label": "其他出血徵象",
+        "cost": 5,
+        "result": "無嘔血、黑便或頭痛；輕微碰撞即瘀青。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去抗凝紀錄",
+        "cost": 5,
+        "result": "過去INR大致穩定，無重大出血史。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "口腔與皮膚",
+        "cost": 10,
+        "result": "牙齦滲血，多處瘀青，無明顯血腫。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腹部與泌尿",
+        "cost": 10,
+        "result": "腹部柔軟，尿液呈血色，無排尿疼痛。"
+      },
+      {
+        "id": "exam-3",
+        "label": "神經檢查",
+        "cost": 10,
+        "result": "意識清楚，無局部缺損。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心律不規則與心房顫動相符，肺部清晰。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-med-18-diff-1",
+      "name": "血小板低下",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "出血原因之一"
+      ],
+      "opposingFeatures": [
+        "須以血小板計數排除"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-18-diff-2",
+      "name": "肝功能異常",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "凝血異常原因之一"
+      ],
+      "opposingFeatures": [
+        "肝功能檢查可協助鑑別"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-18-diff-3",
+      "name": "瀰漫性血管內凝血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "出血合併凝血異常需排除"
+      ],
+      "opposingFeatures": [
+        "無敗血症或多器官衰竭圖像"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-18-diff-4",
+      "name": "泌尿道感染合併血尿",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "血尿原因之一"
+      ],
+      "opposingFeatures": [
+        "合併全身出血徵象與INR過高，較不支持單純感染"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-med-18",
+    "name": "Warfarin交互作用致INR過高與出血",
+    "englishName": "Warfarin interaction with supratherapeutic INR and bleeding",
+    "keyClues": [
+      "新增交互作用藥物",
+      "進食減少或營養不良",
+      "出血徵象"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "INR與凝血功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "INR明顯高於目標範圍。",
+      "interpretation": "證實抗凝過度，是出血的核心異常。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "CBC與血小板",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血紅素輕度下降，血小板正常。",
+      "interpretation": "不支持血小板低下為出血主因，並評估失血程度。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "腎肝功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "肝功能大致正常，腎功能輕度下降。",
+      "interpretation": "排除肝功能異常為凝血異常主因。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "出血部位評估（尿液與糞便潛血等）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "尿液證實血尿，糞便潛血陰性。",
+      "interpretation": "定位出血並評估嚴重度。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "飲食、保健食品與新藥核對",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "確認新增抗生素且進食減少，無其他交互作用物質。",
+      "interpretation": "交互作用與維生素K攝取減少共同推高INR。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "頭部影像（視症狀）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 40,
+      "timeMinutes": 60,
+      "result": "無頭痛或神經症狀，暫未安排；衛教警訊。",
+      "interpretation": "抗凝過度時須警覺顱內出血，依症狀決定影像。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "暫停warfarin與交互作用藥物，評估出血嚴重度與血流動力學。",
+      "依專科建議決定是否需要逆轉治療，並監測INR與血紅素趨勢。",
+      "會診血液科、心臟科與藥師，規劃恢復抗凝的時機與替代抗生素。"
+    ],
+    "avoid": [
+      "不要繼續服用warfarin與交互作用藥",
+      "不要自行服用止血偏方或新增止痛藥",
+      "不要忽略頭痛、黑便等內出血警訊"
+    ],
+    "consultation": [
+      "血液科",
+      "心臟科",
+      "藥師"
+    ],
+    "disposition": "住院監測出血與INR，待穩定後規劃抗凝重啟",
+    "followUp": [
+      "出院後密切追蹤INR",
+      "衛教新藥與飲食變化時須告知抗凝門診"
+    ],
+    "redFlags": [
+      "嘔血、黑便或頭痛嘔吐",
+      "血壓下降、頭暈加劇",
+      "血尿加重或尿滯留"
+    ]
+  },
+  "explanation": "warfarin使用者新增抗生素並進食減少後INR明顯過高，出現牙齦出血、血尿與瘀青，符合藥物交互作用致抗凝過度。血小板低下、肝功能異常與DIC以檢驗排除；泌尿道感染無法解釋全身出血徵象。處置為暫停相關藥物、評估出血嚴重度、專科決定逆轉與恢復抗凝時機。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Warfarin使用後INR波動的臨床處置",
+      "publisher": "藥學雜誌（台灣藥學會）",
+      "url": "https://www.taiwan-pharma.org.tw/magazine/114/020.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

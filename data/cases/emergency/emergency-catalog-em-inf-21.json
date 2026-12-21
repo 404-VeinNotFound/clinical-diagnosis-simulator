@@ -1,0 +1,261 @@
+{
+  "id": "emergency-catalog-em-inf-21",
+  "version": 1,
+  "setting": "emergency",
+  "title": "發燒意識混亂呼吸急促少尿",
+  "chiefComplaint": "「醫生，他發燒、講話混亂、呼吸很快，尿很少，我們不知道感染在哪裡。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "hypotension",
+    "icu",
+    "infection",
+    "lactate",
+    "septic-shock"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      90
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "患者發燒、意識混亂、呼吸急促與少尿，血壓偏低，初步檢查未找到明確感染來源，家屬焦急。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.8
+      ],
+      "hr": [
+        112,
+        138
+      ],
+      "sbp": [
+        78,
+        98
+      ],
+      "dbp": [
+        44,
+        60
+      ],
+      "spo2": [
+        90,
+        96
+      ],
+      "rr": [
+        26,
+        36
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "兩天發燒倦怠，今日意識混亂、呼吸急促。"
+      },
+      {
+        "id": "history-2",
+        "label": "來源症狀",
+        "cost": 5,
+        "result": "無明顯咳嗽、腹痛、排尿灼熱或傷口紅腫。"
+      },
+      {
+        "id": "history-3",
+        "label": "尿量變化",
+        "cost": 5,
+        "result": "尿量明顯減少，口乾、皮膚溫熱。"
+      },
+      {
+        "id": "history-4",
+        "label": "共病與用藥",
+        "cost": 5,
+        "result": "糖尿病與慢性腎病，近期未住院、無導管。"
+      },
+      {
+        "id": "history-5",
+        "label": "接觸與旅遊",
+        "cost": 5,
+        "result": "無旅遊或群聚接觸，無新藥物或過敏。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "意識與呼吸",
+        "cost": 10,
+        "result": "意識混亂、呼吸急促，雙肺輕微囉音。"
+      },
+      {
+        "id": "exam-2",
+        "label": "循環檢查",
+        "cost": 10,
+        "result": "血壓低、心跳快，四肢溫熱但脈搏弱，毛細血管回填慢。"
+      },
+      {
+        "id": "exam-3",
+        "label": "全身來源檢查",
+        "cost": 10,
+        "result": "皮膚無傷口紅腫，腹部柔軟，肋脊角無敲痛，頸部柔軟。"
+      },
+      {
+        "id": "exam-4",
+        "label": "四肢檢查",
+        "cost": 10,
+        "result": "無單側腫脹，足部無潰瘍，脈搏可觸及。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-inf-21-diff-1",
+      "name": "心因性休克",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-21-diff-2",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-21-diff-3",
+      "name": "出血性休克",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-21-diff-4",
+      "name": "過敏性休克",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "em-inf-21",
+    "name": "不明來源敗血性休克",
+    "englishName": "Septic shock of unknown source",
+    "keyClues": [
+      "感染疑似加器官失能",
+      "乳酸>2與低血壓",
+      "需系統性找來源"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "乳酸與重測",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸 4.9 mmol/L，復甦後重測仍偏高。",
+      "interpretation": "組織灌流不足，導引復甦強度。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血液培養兩套",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 1440,
+      "result": "抗生素前兩套培養送驗，初步革蘭氏染色待回報。",
+      "interpretation": "尋找病原與來源，不延遲抗生素。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血液常規與器官功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球上升、血小板下降，肌酸酐與膽紅素上升，凝血延長。",
+      "interpretation": "多器官失能評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "尿液分析與培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 12,
+      "timeMinutes": 720,
+      "result": "尿液輕微膿尿，培養送驗中。",
+      "interpretation": "泌尿來源評估，結果需臨床判讀。"
+    },
+    {
+      "id": "inv-5",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "雙肺斑片影，無大片浸潤或氣胸。",
+      "interpretation": "肺部來源與呼吸衰竭評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "腹部與軟組織影像評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "腹部超音波無膽囊炎或膿瘍，軟組織無明顯積液。",
+      "interpretation": "系統性尋找可引流來源。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "一小時內完成乳酸、培養、廣效抗生素與輸液復甦，持續監測平均動脈壓與尿量。",
+      "輸液後仍低血壓時使用去甲腎上腺素維持灌流，並積極尋找與控制感染來源。",
+      "加護病房照護，連續評估器官功能並依培養降階抗生素。"
+    ],
+    "avoid": [
+      "避免等待來源確認才給抗生素與復甦。",
+      "不要忽略心因性、出血性與過敏性休克的鑑別。"
+    ],
+    "consultation": [
+      "加護病房",
+      "感染科"
+    ],
+    "disposition": "加護病房住院治療。",
+    "followUp": [
+      "來源確認後完成療程與器官功能追蹤。",
+      "衛教敗血症警訊與慢性病控制。"
+    ],
+    "redFlags": [
+      "血壓持續下降、意識惡化或無尿",
+      "呼吸衰竭或出血徵象"
+    ]
+  },
+  "explanation": "疑似感染合併器官失能、乳酸升高與低血壓，符合敗血性休克，即使來源未明也不能等待；需系統性檢查肺、尿、腹、軟組織與導管，同時與心因性、肺栓塞、出血性與過敏性休克區分。早期培養、抗生素、輸液、血管收縮劑與來源控制是存活關鍵。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Surviving Sepsis Campaign International Guidelines 2021",
+      "publisher": "Critical Care Medicine / SCCM-ESICM",
+      "url": "https://journals.lww.com/ccmjournal/fulltext/10.1097/ccm.0000000000005337~surviving-sepsis-campaign-international-guidelines-for?year=2021&issue=11000&article=00021&type=Fulltext",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例情節為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄的主題、關鍵線索與來源方向合成原創病例，病患情節為虛構且已去識別化，未複製來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

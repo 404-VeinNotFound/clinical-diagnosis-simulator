@@ -1,0 +1,291 @@
+{
+  "id": "emergency-catalog-status-epilepticus",
+  "version": 1,
+  "setting": "emergency",
+  "title": "全身抽搐持續超過五分鐘",
+  "chiefComplaint": "家屬：「他抽搐已經超過十分鐘了，中間都沒有醒過來，嘴唇還發紫。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "抽搐",
+    "神經急症",
+    "意識改變",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "癲癇"
+    ],
+    "medications": [
+      "抗癲癇藥（近期自行停藥）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人被救護車送入，仍在全身強直陣攣抽搐，意識未恢復，血氧偏低，家屬說他最近自行停了抗癲癇藥。",
+    "vitals": {
+      "temp": [
+        37.0,
+        38.2
+      ],
+      "hr": [
+        118,
+        146
+      ],
+      "sbp": [
+        132,
+        168
+      ],
+      "dbp": [
+        78,
+        102
+      ],
+      "spo2": [
+        84,
+        92
+      ],
+      "rr": [
+        24,
+        36
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "抽搐病程",
+        "cost": 5,
+        "result": "抽搐持續超過十分鐘，中間未恢復意識，伴尿失禁。"
+      },
+      {
+        "id": "h2",
+        "label": "誘發因素",
+        "cost": 5,
+        "result": "一週前自行停抗癲癇藥，昨晚睡眠不足、喝酒。"
+      },
+      {
+        "id": "h3",
+        "label": "過去癲癇史",
+        "cost": 5,
+        "result": "癲癇多年，平時偶發作，停藥後頻率增加。"
+      },
+      {
+        "id": "h4",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "抽搐前無發燒頭痛，無頭部外傷。"
+      },
+      {
+        "id": "h5",
+        "label": "用藥與物質",
+        "cost": 5,
+        "result": "無新藥，酒精使用量增加，無毒品。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "氣道與呼吸",
+        "cost": 10,
+        "result": "抽搐中，分泌物多，呼吸不規則，嘴唇發紺。"
+      },
+      {
+        "id": "e2",
+        "label": "意識與瞳孔",
+        "cost": 10,
+        "result": "意識喪失，瞳孔對光反應遲鈍。"
+      },
+      {
+        "id": "e3",
+        "label": "神經與肌肉",
+        "cost": 10,
+        "result": "全身強直陣攣，舌側咬傷，四肢對稱抽動。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚與灌流",
+        "cost": 10,
+        "result": "皮膚濕冷，無紫斑或針痕。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-status-epilepticus-diff-1",
+      "name": "心因性非癲癇",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與心因性非癲癇重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-status-epilepticus-diff-2",
+      "name": "暈厥",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與暈厥重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-status-epilepticus-diff-3",
+      "name": "低血糖",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與低血糖重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-status-epilepticus-diff-4",
+      "name": "酒精戒斷",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與酒精戒斷重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "status-epilepticus",
+    "name": "癲癇重積狀態",
+    "englishName": "Status epilepticus",
+    "keyClues": [
+      "持續抽搐",
+      "低血氧",
+      "乳酸高"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "床邊血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血糖正常偏高。",
+      "interpretation": "排除低血糖為抽搐原因。"
+    },
+    {
+      "id": "inv-2",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "鈉鉀鈣大致正常，肌酸酐輕微上升。",
+      "interpretation": "排除電解質誘發並評估橫紋肌溶解風險。"
+    },
+    {
+      "id": "inv-3",
+      "name": "靜脈血氣與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "乳酸明顯升高，酸血症。",
+      "interpretation": "長時間抽搐造成乳酸堆積，需追蹤清除。"
+    },
+    {
+      "id": "inv-4",
+      "name": "抗癲癇藥濃度",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 90,
+      "result": "藥物濃度低於治療範圍。",
+      "interpretation": "支持停藥為誘因。"
+    },
+    {
+      "id": "inv-5",
+      "name": "頭部 CT",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 20,
+      "result": "無急性出血或大範圍梗塞。",
+      "interpretation": "排除結構性急性病灶。"
+    },
+    {
+      "id": "inv-6",
+      "name": "CBC 與肌酸激酶",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "CK 上升，白血球輕微升高。",
+      "interpretation": "評估肌肉損傷與感染。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即保護氣道、給氧、側臥防嗆，持續監測血氧與心律。",
+      "第一線給 benzodiazepine 類藥物止抽，效果不佳時依流程給第二線抗癲癇藥。",
+      "抽血查血糖電解質並處理誘因，抽搐停止後評估插管與加護病房。"
+    ],
+    "avoid": [
+      "不要塞物品入口腔或強行壓制抽搐肢體",
+      "不要延誤第一線止抽藥等待檢查"
+    ],
+    "consultation": [
+      "神經內科",
+      "重症醫學",
+      "麻醉科（氣道評估）"
+    ],
+    "disposition": "加護病房住院，持續腦波與呼吸監測評估",
+    "followUp": [
+      "抗癲癇藥調整與服藥衛教",
+      "腦電圖與病因追蹤"
+    ],
+    "redFlags": [
+      "抽搐復發或超過五分鐘",
+      "血氧下降或呼吸停止",
+      "意識長時間未恢復"
+    ]
+  },
+  "explanation": "抽搐超過五分鐘且未恢復意識即為癲癇重積狀態，停藥與睡眠不足、酒精為常見誘因；低血糖已被排除。治療依時間軸：氣道氧氣、benzodiazepine 第一線、第二線藥物與加護監測，避免腦損傷與呼吸衰竭。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "神經部癲癇衛教",
+      "publisher": "臺大醫院神經部",
+      "url": "https://www.ntuh.gov.tw/neur/Fpage.action?fid=4184",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

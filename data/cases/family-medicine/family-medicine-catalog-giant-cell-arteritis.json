@@ -1,0 +1,291 @@
+{
+  "id": "family-medicine-catalog-giant-cell-arteritis",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "高齡新發顳部頭痛與視力模糊",
+  "chiefComplaint": "「這兩週太陽穴一直痛，梳頭碰到頭皮就痛，咬東西下巴也痠，眼睛有點模糊。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "頭痛",
+    "視力模糊",
+    "高齡",
+    "急症"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位70歲長者新發顳部頭痛兩週，頭皮壓痛、咀嚼時下巴痠痛需停下休息，近日視力模糊，伴倦怠、體重減輕與肩頸痠痛。",
+    "vitals": {
+      "temp": [
+        37.2,
+        38.0
+      ],
+      "hr": [
+        68,
+        84
+      ],
+      "sbp": [
+        132,
+        156
+      ],
+      "dbp": [
+        74,
+        90
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "頭痛新發",
+        "cost": 5,
+        "result": "65歲後新發顳部頭痛，型態與以往不同。"
+      },
+      {
+        "id": "history-2",
+        "label": "咀嚼與頭皮",
+        "cost": 5,
+        "result": "咀嚼痛、頭皮壓痛，梳頭疼痛。"
+      },
+      {
+        "id": "history-3",
+        "label": "視力症狀",
+        "cost": 5,
+        "result": "短暫視力模糊，無眼紅劇痛。"
+      },
+      {
+        "id": "history-4",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "倦怠、食慾差、體重減輕，肩頸痠痛晨僵。"
+      },
+      {
+        "id": "history-5",
+        "label": "紅旗",
+        "cost": 5,
+        "result": "無雷擊頭痛、發燒或肢體無力。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "顳動脈",
+        "cost": 10,
+        "result": "顳動脈增厚壓痛，脈搏減弱。"
+      },
+      {
+        "id": "exam-2",
+        "label": "視力與眼部",
+        "cost": 10,
+        "result": "視力下降，視野粗測缺損，眼球活動正常。"
+      },
+      {
+        "id": "exam-3",
+        "label": "神經學檢查",
+        "cost": 10,
+        "result": "無肢體無力，言語正常。"
+      },
+      {
+        "id": "exam-4",
+        "label": "肩頸肌肉",
+        "cost": 10,
+        "result": "肩頸活動受限壓痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-giant-cell-arteritis-diff-1",
+      "name": "偏頭痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "頭痛"
+      ],
+      "opposingFeatures": [
+        "高齡新發且合併咀嚼痛、頭皮壓痛與視力症狀"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-giant-cell-arteritis-diff-2",
+      "name": "顳顎關節痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "咀嚼痛"
+      ],
+      "opposingFeatures": [
+        "咀嚼痛伴全身症狀與顳動脈異常"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-giant-cell-arteritis-diff-3",
+      "name": "帶狀疱疹",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "頭皮痛"
+      ],
+      "opposingFeatures": [
+        "無皮疹水泡分布"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-giant-cell-arteritis-diff-4",
+      "name": "腦中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "視力模糊與頭痛"
+      ],
+      "opposingFeatures": [
+        "需同時排除，但咀嚼痛與顳動脈異常指向血管炎"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "giant-cell-arteritis",
+    "name": "巨細胞動脈炎",
+    "englishName": "Giant cell arteritis",
+    "keyClues": [
+      "年齡>50",
+      "ESR/CRP高",
+      "顳動脈異常",
+      "年齡>50新發顳部頭痛",
+      "咀嚼痛與頭皮壓痛"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-giant-cell-arteritis-inv-1",
+      "name": "ESR 與 CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 120,
+      "result": "兩者明顯上升。",
+      "interpretation": "高度支持全身發炎，但正常也不能完全排除。"
+    },
+    {
+      "id": "family-medicine-catalog-giant-cell-arteritis-inv-2",
+      "name": "全血球計數",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 60,
+      "result": "輕度貧血、血小板上升。",
+      "interpretation": "慢性發炎表現，作為治療基線。"
+    },
+    {
+      "id": "family-medicine-catalog-giant-cell-arteritis-inv-3",
+      "name": "視力與眼底評估",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "視力下降，疑視神經缺血。",
+      "interpretation": "視力威脅需立即處置與眼科會診。"
+    },
+    {
+      "id": "family-medicine-catalog-giant-cell-arteritis-inv-4",
+      "name": "顳動脈超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 60,
+      "result": "血管壁增厚暈輪徵象。",
+      "interpretation": "支持診斷，但不可因此延誤類固醇。"
+    },
+    {
+      "id": "family-medicine-catalog-giant-cell-arteritis-inv-5",
+      "name": "顳動脈切片",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 1440,
+      "result": "安排中，不等待結果先治療。",
+      "interpretation": "確診工具，治療後仍有診斷價值窗口。"
+    },
+    {
+      "id": "family-medicine-catalog-giant-cell-arteritis-inv-6",
+      "name": "血糖血壓與骨質基線",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血糖偏高。",
+      "interpretation": "類固醇治療前基線與副作用預防。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "疑似即立即給予高劑量類固醇治療（依指引與專科），不要等待切片",
+      "同日急轉急診／風濕免疫科與眼科，保護視力",
+      "監測血糖血壓，規劃骨質與胃部保護"
+    ],
+    "disposition": "立即急診轉診住院評估，不宜門診觀察",
+    "avoid": [
+      "避免等待切片或檢驗才治療",
+      "避免只給止痛藥回家"
+    ],
+    "consultation": [
+      "風濕免疫科",
+      "眼科",
+      "神經科（視力或中風疑慮）"
+    ],
+    "followUp": [
+      "專科追蹤發炎指標與類固醇減量",
+      "視力與副作用監測"
+    ],
+    "redFlags": [
+      "視力突然喪失",
+      "肢體無力言語困難",
+      "頭痛劇烈加重"
+    ]
+  },
+  "explanation": "65歲以上新發顳部頭痛，合併咀嚼痛、頭皮壓痛、顳動脈異常、視力模糊與發炎指標上升，最符合巨細胞動脈炎。這是視力急症：疑似即給類固醇並急轉診，勿等切片結果。",
+  "sources": [
+    {
+      "title": "Pain, chronic — Treatment summaries",
+      "publisher": "BNF / NICE",
+      "url": "https://bnf.nice.org.uk/treatment-summaries/pain-chronic/",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "country": "Global",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源事實合成原創病例，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、藥物原則與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

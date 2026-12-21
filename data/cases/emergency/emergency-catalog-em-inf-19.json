@@ -1,0 +1,261 @@
+{
+  "id": "emergency-catalog-em-inf-19",
+  "version": 1,
+  "setting": "emergency",
+  "title": "畜牧工作者高燒乾咳肝酵素上升",
+  "chiefComplaint": "「醫生，我在牧場工作，突然高燒頭痛、全身痠，乾咳好幾天。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "fever",
+    "hepatitis",
+    "infection",
+    "livestock-exposure",
+    "pneumonia"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      65
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "畜牧工作者高燒、頭痛、肌肉痠痛與乾咳數日，倦怠食慾差，近期協助家畜分娩。",
+    "vitals": {
+      "temp": [
+        38.6,
+        39.8
+      ],
+      "hr": [
+        72,
+        96
+      ],
+      "sbp": [
+        108,
+        132
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        94,
+        99
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "畜牧暴露",
+        "cost": 5,
+        "result": "牧場工作，兩週前協助羊隻分娩，接觸胎盤與羊水。"
+      },
+      {
+        "id": "history-2",
+        "label": "發燒疼痛",
+        "cost": 5,
+        "result": "五天高燒，頭痛、肌肉痠痛，退燒藥效果短。"
+      },
+      {
+        "id": "history-3",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "乾咳、輕微胸悶，無痰血或呼吸困難明顯。"
+      },
+      {
+        "id": "history-4",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "倦怠、食慾差，右上腹輕微不適，無黃疸。"
+      },
+      {
+        "id": "history-5",
+        "label": "接觸者",
+        "cost": 5,
+        "result": "同事一人也有類似發燒，無蚊蟲叮咬焦痂。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "全身外觀",
+        "cost": 10,
+        "result": "皮膚溫熱、倦怠，結膜輕微充血，無焦痂皮疹。"
+      },
+      {
+        "id": "exam-2",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心跳相對不快，雙肺輕微囉音。"
+      },
+      {
+        "id": "exam-3",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "肝臟輕微腫大壓痛，無脾腫大明顯。"
+      },
+      {
+        "id": "exam-4",
+        "label": "淋巴結檢查",
+        "cost": 10,
+        "result": "無明顯淋巴結腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-inf-19-diff-1",
+      "name": "流感",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-19-diff-2",
+      "name": "恙蟲病",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-19-diff-3",
+      "name": "鉤端螺旋體病",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-19-diff-4",
+      "name": "病毒性肝炎",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "em-inf-19",
+    "name": "急性Q熱",
+    "englishName": "Acute Q fever",
+    "keyClues": [
+      "家畜分娩/農場暴露",
+      "類流感加肺炎肝炎",
+      "相對心搏徐緩"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血液常規與肝功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球正常，血小板略低，轉氨酶中度上升，CRP 上升。",
+      "interpretation": "類流感合併肝炎的實驗室圖像。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血清抗體送驗",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 720,
+      "result": "急性期血清送疾管署，抗體效價上升中。",
+      "interpretation": "確診需配對血清，治療不等待。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血液培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "一般血液培養無生長。",
+      "interpretation": "細胞內病原不易培養，排除一般菌血症。"
+    },
+    {
+      "id": "inv-4",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "雙側斑片浸潤，無空洞或積液。",
+      "interpretation": "肺炎範圍評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "流感與恙蟲檢測",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 360,
+      "result": "流感核酸陰性，無焦痂檢體可送。",
+      "interpretation": "與流感、恙蟲病鑑別。"
+    },
+    {
+      "id": "inv-6",
+      "name": "心臟超音波評估",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "無瓣膜贅生物，瓣膜功能正常。",
+      "interpretation": "評估慢性感染風險因子。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "臨床懷疑時盡早給予 doxycycline，並依法通報。",
+      "支持治療、退燒輸液，監測肝功能與呼吸狀態。",
+      "追蹤慢性感染風險（瓣膜疾病、免疫低下、懷孕）。"
+    ],
+    "avoid": [
+      "避免等待配對血清結果才治療。",
+      "不要忽略職業暴露史詢問。"
+    ],
+    "consultation": [
+      "感染科"
+    ],
+    "disposition": "住院或急診觀察治療，穩定後門診追蹤血清。",
+    "followUp": [
+      "完成療程並追蹤肝功能與抗體，工作防護衛教。",
+      "高風險者長期追蹤慢性病程徵象。"
+    ],
+    "redFlags": [
+      "呼吸困難、胸痛或意識改變",
+      "黃疸加深或持續高燒"
+    ]
+  },
+  "explanation": "家畜分娩暴露後高燒、頭痛肌痛、乾咳肺炎合併肝酵素上升與相對心搏徐緩，符合急性 Q 熱；需與流感、恙蟲病、鉤端螺旋體病與病毒性肝炎區分。血清送驗確診，但 doxycycline 與通報應依臨床懷疑及早進行。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Q熱重要指引及教材",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Category/MPage/bjvFtPK05MiHwXanxhEDPQ",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例情節為合成原創，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄的主題、關鍵線索與來源方向合成原創病例，病患情節為虛構且已去識別化，未複製來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

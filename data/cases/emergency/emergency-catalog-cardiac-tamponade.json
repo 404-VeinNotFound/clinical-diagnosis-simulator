@@ -1,0 +1,294 @@
+{
+  "id": "emergency-catalog-cardiac-tamponade",
+  "version": 1,
+  "setting": "emergency",
+  "title": "喘、低血壓與頸靜脈怒張",
+  "chiefComplaint": "「越來越喘，躺不平，頭很暈。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "呼吸困難",
+    "低血壓",
+    "休克",
+    "心包"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "惡性腫瘤治療中"
+    ],
+    "medications": [
+      "化學治療相關藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "癌症治療中的年長病患因漸進呼吸困難就醫，血壓偏低、心跳快、頸靜脈怒張，心音聽起來遙遠，吸氣時脈搏明顯變弱。",
+    "vitals": {
+      "temp": [
+        36.2,
+        36.9
+      ],
+      "hr": [
+        112,
+        132
+      ],
+      "sbp": [
+        78,
+        98
+      ],
+      "dbp": [
+        52,
+        68
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "呼吸困難約一週逐漸加重，近兩天無法平躺、活動即喘。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀特徵",
+        "cost": 5,
+        "result": "胸口悶脹感，吸氣時更不舒服，無撕裂痛或放射痛。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "伴隨頭暈、疲倦與尿量減少；無發燒、咳嗽痰。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "有惡性腫瘤並接受治療；無已知藥物過敏。"
+      },
+      {
+        "id": "history-5",
+        "label": "危險因子與接觸史",
+        "cost": 5,
+        "result": "近期無手術、外傷或長途旅行；下肢無單側腫痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "頸部與脈搏",
+        "cost": 10,
+        "result": "頸靜脈明顯怒張，吸氣時橈動脈脈搏明顯減弱。"
+      },
+      {
+        "id": "exam-2",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心音遙遠低沉，雙肺呼吸音大致清晰，無喘鳴。"
+      },
+      {
+        "id": "exam-3",
+        "label": "四肢與皮膚",
+        "cost": 10,
+        "result": "四肢末梢偏涼，脈搏弱，輕度下肢水腫。"
+      },
+      {
+        "id": "exam-4",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "肝臟略腫大、輕壓痛，腹部無反彈痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-cardiac-tamponade-diff-1",
+      "name": "張力性氣胸",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-cardiac-tamponade-diff-2",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-cardiac-tamponade-diff-3",
+      "name": "心衰竭",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-cardiac-tamponade-diff-4",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "cardiac-tamponade",
+    "name": "心包填塞",
+    "englishName": "Cardiac tamponade",
+    "keyClues": [
+      "Beck三徵",
+      "心音遠",
+      "超音波右心塌陷",
+      "Beck 三徵",
+      "奇脈"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "床邊心臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "大量心包積液，右心房與右心室舒張期塌陷，下腔靜脈擴張不塌陷。",
+      "interpretation": "心包壓力升高阻礙心臟充盈的直接證據。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "12導程心電圖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "低電壓，電交替現象，心跳快。",
+      "interpretation": "大量積液的典型但非敏感徵象。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "血壓與奇脈評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "吸氣時收縮壓下降幅度明顯。",
+      "interpretation": "支持心包壓力影響心輸出。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "血液常規、凝血與生化",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "輕度貧血，凝血大致正常，腎功能略差。",
+      "interpretation": "穿刺引流前基準與器官灌流評估。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "心影擴大呈水壺狀，肺野大致清晰。",
+      "interpretation": "支持大量積液而非肺部病變為主。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "心包液分析（引流後）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血性液體，送細胞學與培養檢查。",
+      "interpretation": "協助釐清腫瘤、感染等病因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即監測、給氧並建立靜脈通路，緊急會診心臟內科進行心包穿刺引流評估。",
+      "引流前謹慎輸液作為橋接，維持心臟充盈壓。",
+      "引流後加護監測，送檢心包液並追蹤積液再累積。"
+    ],
+    "avoid": [
+      "避免利尿劑與降低前負荷的藥物",
+      "不要因等待完整檢查而延誤引流評估"
+    ],
+    "consultation": [
+      "心臟內科",
+      "重症醫學科",
+      "腫瘤科"
+    ],
+    "disposition": "緊急引流後入住加護病房",
+    "followUp": [
+      "追蹤心包積液量與原發疾病治療",
+      "評估是否需心包開窗等長期處置"
+    ],
+    "redFlags": [
+      "血壓再下降、意識改變",
+      "喘加劇或血氧下降",
+      "引流管阻塞或積液快速再累積"
+    ]
+  },
+  "explanation": "低血壓、頸靜脈怒張、心音遙遠（Beck 三徵）合併奇脈，指向心包積液壓迫心臟造成填塞；超音波右心塌陷證實充盈受阻。張力性氣胸與肺栓塞同屬阻塞性休克，但雙肺清晰與大量積液使方向明確。救命處置是緊急引流，輸液僅為橋接，利尿會惡化。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "急性心包膜炎",
+      "publisher": "三軍總醫院心臟內科",
+      "url": "https://wwwv.tsgh.ndmutsgh.edu.tw/unit/10012/12858",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

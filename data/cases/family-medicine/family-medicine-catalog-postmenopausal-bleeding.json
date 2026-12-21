@@ -1,0 +1,283 @@
+{
+  "id": "family-medicine-catalog-postmenopausal-bleeding",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "停經兩年後突然陰道出血",
+  "chiefComplaint": "「停經兩年了，昨天突然出血，量不多但嚇到我了。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "婦科",
+    "停經後出血",
+    "癌症警訊"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "female",
+    "background": [
+      "體重過重"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位停經後女性因昨天無痛陰道出血就診，量如月經第一天，無外傷或性交後才發生，擔心是否為癌症。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        110,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "出血型態",
+        "cost": 5,
+        "result": "停經兩年後首次出血，鮮紅色、少量血塊，無疼痛。"
+      },
+      {
+        "id": "history-2",
+        "label": "荷爾蒙與藥物",
+        "cost": 5,
+        "result": "未使用荷爾蒙補充或抗凝血藥，偶用保健品。"
+      },
+      {
+        "id": "history-3",
+        "label": "婦科症狀",
+        "cost": 5,
+        "result": "無分泌物異味、搔癢或性交痛，子宮頸抹片多年未做。"
+      },
+      {
+        "id": "history-4",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "無體重下降、發燒或腹痛。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "有高血壓與糖尿病前期，家族無婦科癌症。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般與腹部",
+        "cost": 10,
+        "result": "生命徵象穩定，腹部柔軟無腫塊。"
+      },
+      {
+        "id": "exam-2",
+        "label": "外陰與陰道",
+        "cost": 10,
+        "result": "陰道黏膜較薄乾燥，無明顯撕裂或腫瘤。"
+      },
+      {
+        "id": "exam-3",
+        "label": "子宮頸檢查",
+        "cost": 10,
+        "result": "子宮頸外觀大致正常，少量血跡自子宮頸口流出。"
+      },
+      {
+        "id": "exam-4",
+        "label": "骨盆雙合診",
+        "cost": 10,
+        "result": "子宮大小正常，附件無腫塊壓痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-postmenopausal-bleeding-diff-1",
+      "name": "萎縮性陰道炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "停經後出血常見原因"
+      ],
+      "opposingFeatures": [
+        "黏膜萎縮可出血，但不能未檢查就歸因"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-postmenopausal-bleeding-diff-2",
+      "name": "子宮內膜息肉",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "出血重疊"
+      ],
+      "opposingFeatures": [
+        "需超音波與內膜評估區分"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-postmenopausal-bleeding-diff-3",
+      "name": "子宮內膜癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "不可漏的惡性原因"
+      ],
+      "opposingFeatures": [
+        "停經後出血必須快速排除"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-postmenopausal-bleeding-diff-4",
+      "name": "子宮頸病變",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "出血重疊"
+      ],
+      "opposingFeatures": [
+        "子宮頸外觀正常仍需抹片 HPV 評估"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "postmenopausal-bleeding",
+    "name": "停經後出血",
+    "englishName": "Postmenopausal bleeding",
+    "keyClues": [
+      "停經後任何出血",
+      "肥胖/荷爾蒙使用",
+      "無痛"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "經陰道超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 30,
+      "result": "子宮內膜厚度增加，子宮大小正常，卵巢無明顯腫塊。",
+      "interpretation": "內膜增厚需進一步取樣評估。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "子宮內膜取樣（婦產科）",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 30,
+      "result": "安排門診取樣，病理結果追蹤中。",
+      "interpretation": "排除內膜增生與癌的關鍵檢查。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "子宮頸抹片／HPV（視情況）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 2880,
+      "result": "依篩檢紀錄安排，結果追蹤。",
+      "interpretation": "評估子宮頸病變。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "血液常規與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血紅素與凝血大致正常。",
+      "interpretation": "評估失血與全身因素。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "血糖與血壓評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血糖偏高、血壓需追蹤。",
+      "interpretation": "代謝風險與內膜病變相關。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "骨盆 MRI（必要時）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 50,
+      "timeMinutes": 60,
+      "result": "病理或超音波異常時由專科安排。",
+      "interpretation": "評估病灶範圍。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "明確安排快速婦產科評估、經陰道超音波與內膜取樣，不以觀察取代檢查",
+      "衛教出血量增加或頭暈時急診",
+      "更新子宮頸篩檢與代謝風險管理"
+    ],
+    "avoid": [
+      "避免自行使用荷爾蒙或止血藥掩蓋出血",
+      "避免因出血停止而取消檢查"
+    ],
+    "consultation": [
+      "婦產科"
+    ],
+    "disposition": "門診快速轉介婦產科；大量出血轉急診",
+    "followUp": [
+      "一至兩週內完成婦科評估並追蹤病理",
+      "抹片 HPV 結果追蹤"
+    ],
+    "redFlags": [
+      "大量出血血塊、頭暈",
+      "下腹劇痛發燒",
+      "出血反覆發生"
+    ]
+  },
+  "explanation": "停經後任何陰道出血都需視為警訊。萎縮性陰道炎與息肉常見，但子宮內膜癌不可漏，尤其合併肥胖與代謝風險。處置核心是快速婦科評估、經陰道超音波與內膜取樣，而非觀察等待。",
+  "sources": [
+    {
+      "title": "擴大推動五癌篩檢 攜手共創你我健康",
+      "publisher": "衛生福利部國民健康署",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=19088",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

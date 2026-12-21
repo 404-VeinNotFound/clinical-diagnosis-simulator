@@ -1,0 +1,290 @@
+{
+  "id": "inpatient-catalog-digoxin-toxicity-aki",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "腎功能惡化後噁心黃綠視覺心跳慢",
+  "chiefComplaint": "噁心想吐，看東西黃黃綠綠的，心跳很慢。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "藥物不良反應",
+    "心律不整",
+    "腎損傷",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      70,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "心衰竭",
+      "慢性腎臟病"
+    ],
+    "medications": [
+      "心臟藥物",
+      "利尿劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡心衰竭長期服用心臟藥，腎功能惡化後噁心、食慾差、黃綠視覺與房室傳導阻滯，合併低鉀低鎂。",
+    "vitals": {
+      "temp": [
+        36.3,
+        37.1
+      ],
+      "hr": [
+        42,
+        58
+      ],
+      "sbp": [
+        104,
+        130
+      ],
+      "dbp": [
+        60,
+        80
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "藥物背景",
+        "cost": 5,
+        "result": "該心臟藥長期服用，腎功能惡化後劑量未調整。"
+      },
+      {
+        "id": "h2",
+        "label": "腸胃症狀",
+        "cost": 5,
+        "result": "噁心、食慾差、腹瀉輕微。"
+      },
+      {
+        "id": "h3",
+        "label": "視覺症狀",
+        "cost": 5,
+        "result": "看東西偏黃綠色，畏光。"
+      },
+      {
+        "id": "h4",
+        "label": "心臟症狀",
+        "cost": 5,
+        "result": "頭暈、心跳慢，偶心悸。"
+      },
+      {
+        "id": "h5",
+        "label": "誘因",
+        "cost": 5,
+        "result": "利尿後進食差，鉀鎂偏低。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "心臟",
+        "cost": 10,
+        "result": "心跳慢而不規則，頸靜脈略怒張。"
+      },
+      {
+        "id": "e2",
+        "label": "眼睛",
+        "cost": 10,
+        "result": "視力模糊，無眼痛紅眼。"
+      },
+      {
+        "id": "e3",
+        "label": "容量",
+        "cost": 10,
+        "result": "黏膜稍乾，輕度水腫。"
+      },
+      {
+        "id": "e4",
+        "label": "神經",
+        "cost": 10,
+        "result": "倦怠，定向正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-digoxin-toxicity-aki-diff-1",
+      "name": "心肌梗塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-digoxin-toxicity-aki-diff-2",
+      "name": "高血鉀",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-digoxin-toxicity-aki-diff-3",
+      "name": "beta blocker 中毒",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-digoxin-toxicity-aki-diff-4",
+      "name": "甲狀腺低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "digoxin-toxicity-aki",
+    "name": "Digoxin 中毒",
+    "englishName": "Digoxin toxicity in AKI",
+    "keyClues": [
+      "AKI",
+      "低鉀/低鎂",
+      "ECG 變化"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "房室傳導阻滯合併心室早期收縮。",
+      "interpretation": "傳導阻滯與異位搏動並存具提示性。"
+    },
+    {
+      "id": "inv2",
+      "name": "藥物血中濃度",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "濃度明顯高於治療範圍。",
+      "interpretation": "支持藥物累積，但需結合臨床。"
+    },
+    {
+      "id": "inv3",
+      "name": "電解質腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐上升，鉀與鎂偏低。",
+      "interpretation": "腎清除下降與電解質異常增加敏感性。"
+    },
+    {
+      "id": "inv4",
+      "name": "肌鈣蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "輕微上升，無典型缺血變化。",
+      "interpretation": "心肌梗塞仍需鑑別但非主因。"
+    },
+    {
+      "id": "inv5",
+      "name": "甲狀腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "甲狀腺功能正常。",
+      "interpretation": "較不支持甲狀腺低下主因。"
+    },
+    {
+      "id": "inv6",
+      "name": "藥物清單核對",
+      "category": "history",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "近期新增可能交互作用藥物。",
+      "interpretation": "找出濃度上升原因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停藥，心律監測並矯正鉀鎂與腎灌流",
+      "心臟科評估傳導阻滯處置與解毒抗體適應症",
+      "避免加重傳導阻滯藥物，監測濃度與腎功能趨勢"
+    ],
+    "disposition": "轉加護或心臟監測病房，穩定後重新規劃心衰竭治療",
+    "avoid": [
+      "避免繼續該藥或加用抑制傳導藥物",
+      "避免只看濃度忽略電解質與臨床"
+    ],
+    "consultation": [
+      "心臟科",
+      "腎臟科",
+      "藥師"
+    ],
+    "followUp": [
+      "心電圖、電解質、腎功能追蹤",
+      "出院藥物劑量依腎功能調整"
+    ],
+    "redFlags": [
+      "心跳更慢或昏厥",
+      "心室心律不整",
+      "高鉀或意識改變"
+    ]
+  },
+  "explanation": "腎損傷使藥物累積，低鉀低鎂增加心肌敏感性，出現噁心、黃綠視覺與傳導阻滯合併異位搏動的典型組合。停藥、監測、矯正電解質並評估解毒抗體是核心。",
+  "sources": [
+    {
+      "title": "WHO Patient Safety Curriculum Guide: Improving medication safety",
+      "publisher": "World Health Organization",
+      "url": "https://resources.wfsahq.org/wp-content/uploads/WHO-patient-safety-curriculum-Guide-section-11-medication-safety.pdf",
+      "sourceRegion": "global",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

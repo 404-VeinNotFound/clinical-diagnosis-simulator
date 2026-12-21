@@ -1,0 +1,291 @@
+{
+  "id": "emergency-catalog-sepsis-atypical-elderly",
+  "version": 1,
+  "setting": "emergency",
+  "title": "老人無發燒但虛弱跌倒呼吸快",
+  "chiefComplaint": "「他沒有發燒，可是這兩天整個人虛弱到跌倒，呼吸也變快。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "老年",
+    "敗血症",
+    "非典型表現"
+  ],
+  "patient": {
+    "ageRange": [
+      75,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "糖尿病",
+      "慢性腎臟病"
+    ],
+    "medications": [
+      "降血糖藥",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡長者兩日內功能驟降、跌倒與食慾差，體溫不高但呼吸急促、心跳快，家屬說尿味較重且咳嗽增加。",
+    "vitals": {
+      "temp": [
+        36.0,
+        37.4
+      ],
+      "hr": [
+        105,
+        130
+      ],
+      "sbp": [
+        95,
+        125
+      ],
+      "dbp": [
+        55,
+        75
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "功能變化",
+        "cost": 5,
+        "result": "兩天內從可自理變為需扶持，跌倒一次，無明顯外傷。"
+      },
+      {
+        "id": "history-2",
+        "label": "感染線索",
+        "cost": 5,
+        "result": "尿頻尿味重、輕咳痰多，體溫未高，無寒顫。"
+      },
+      {
+        "id": "history-3",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "糖尿病與腎功能不佳，免疫反應可能較弱。"
+      },
+      {
+        "id": "history-4",
+        "label": "用藥與攝取",
+        "cost": 5,
+        "result": "食慾差喝水少，降血糖藥仍照常服用。"
+      },
+      {
+        "id": "history-5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "無胸痛，無腹痛，意識較遲鈍。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般與灌流",
+        "cost": 10,
+        "result": "虛弱嗜睡，皮膚溫但微血管回填延長。"
+      },
+      {
+        "id": "exam-2",
+        "label": "呼吸與肺部",
+        "cost": 10,
+        "result": "呼吸急促，右下肺囉音，血氧偏低。"
+      },
+      {
+        "id": "exam-3",
+        "label": "腹部與泌尿",
+        "cost": 10,
+        "result": "下腹輕壓痛，無肋脊角明顯敲痛。"
+      },
+      {
+        "id": "exam-4",
+        "label": "皮膚與四肢",
+        "cost": 10,
+        "result": "小腿有小傷口紅腫，無大片壞死。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-sepsis-atypical-elderly-diff-1",
+      "name": "脫水",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "虛弱跌倒可由脫水造成"
+      ],
+      "opposingFeatures": [
+        "呼吸快、乳酸與感染線索不支持單純脫水"
+      ]
+    },
+    {
+      "id": "emergency-catalog-sepsis-atypical-elderly-diff-2",
+      "name": "心衰竭",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "呼吸快血氧低可重疊"
+      ],
+      "opposingFeatures": [
+        "感染源線索與灌流差需先處理"
+      ]
+    },
+    {
+      "id": "emergency-catalog-sepsis-atypical-elderly-diff-3",
+      "name": "藥物副作用",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "虛弱嗜睡可重疊"
+      ],
+      "opposingFeatures": [
+        "多系統感染徵象與乳酸上升"
+      ]
+    },
+    {
+      "id": "emergency-catalog-sepsis-atypical-elderly-diff-4",
+      "name": "譫妄其他原因",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "意識遲鈍可重疊"
+      ],
+      "opposingFeatures": [
+        "需找感染等器質性誘因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "sepsis-atypical-elderly",
+    "name": "老年敗血症非典型表現",
+    "englishName": "Sepsis in older adult",
+    "keyClues": [
+      "發燒可缺席",
+      "功能驟降",
+      "感染源尿肺皮膚"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "乳酸、血培養與血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 45,
+      "result": "乳酸上升，血糖偏高，血培養送檢。",
+      "interpretation": "高乳酸提示組織灌流不足，培養不可延誤抗生素。"
+    },
+    {
+      "id": "inv-2",
+      "name": "尿液常規與培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "膿尿與細菌尿，培養送檢。",
+      "interpretation": "泌尿道是常見感染源，需與症狀整合。"
+    },
+    {
+      "id": "inv-3",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右下肺浸潤。",
+      "interpretation": "支持肺部感染源。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CBC、CRP、腎功能電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球與 CRP 上升，腎功能惡化。",
+      "interpretation": "評估感染與器官功能。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血氣分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "輕度代謝性酸中毒，氧合下降。",
+      "interpretation": "評估呼吸與灌流。"
+    },
+    {
+      "id": "inv-6",
+      "name": "心電圖 ECG",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "竇性心搏過速，無急性缺血。",
+      "interpretation": "排除心因性呼吸困難。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "早期抗生素與謹慎輸液復甦，監測血壓、尿量、乳酸與血氧",
+      "尋找感染源（尿、肺、皮膚），必要時氧氣支持",
+      "ICU 評估與器官功能監測，調整腎毒性與降血糖藥物"
+    ],
+    "avoid": [
+      "不可因無發燒就排除嚴重感染",
+      "避免輸液過量未評估心肺狀態"
+    ],
+    "consultation": [
+      "感染科",
+      "重症醫學",
+      "老年醫學"
+    ],
+    "disposition": "住院（內科病房，必要時加護病房）",
+    "followUp": [
+      "培養結果與抗生素降階",
+      "功能復健與跌倒預防"
+    ],
+    "redFlags": [
+      "呼吸更喘或血氧下降",
+      "血壓下降、尿量減少",
+      "意識惡化"
+    ]
+  },
+  "explanation": "老年嚴重感染常無發燒，以虛弱、跌倒、功能驟降與呼吸快表現。本案乳酸上升、肺浸潤與尿液異常指向感染合併器官功能受損。脫水、心衰與藥物副作用需鑑別，但不可延誤早期抗生素、復甦與感染源搜尋。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Suspected sepsis in under 16s: recognition, diagnosis and early management",
+      "publisher": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng254/chapter/Managing-suspected-sepsis",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與情境均為虛構合成，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與用藥處置原則。"
+  }
+}

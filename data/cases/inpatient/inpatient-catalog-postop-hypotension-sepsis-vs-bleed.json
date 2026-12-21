@@ -1,0 +1,265 @@
+{
+  "id": "inpatient-catalog-postop-hypotension-sepsis-vs-bleed",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後血壓下降與少尿",
+  "chiefComplaint": "護理師：「血壓一直掉，尿變少，人也比較昏沉。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心臟/出血",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "腹部手術後",
+      "糖尿病"
+    ],
+    "medications": [
+      "抗生素治療中"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "腹部手術後第3天，病患血壓下降、心跳快、少尿、意識改變，同時有發燒與引流液混濁，團隊需快速區分出血、感染、心臟與肺部原因。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.3
+      ],
+      "hr": [
+        118,
+        136
+      ],
+      "sbp": [
+        78,
+        96
+      ],
+      "dbp": [
+        44,
+        60
+      ],
+      "spo2": [
+        92,
+        96
+      ],
+      "rr": [
+        24,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "時程變化",
+        "cost": 5,
+        "result": "今日血壓逐步下降，發燒上升。"
+      },
+      {
+        "id": "h2",
+        "label": "出血徵象",
+        "cost": 5,
+        "result": "無吐血黑便，引流液非鮮紅。"
+      },
+      {
+        "id": "h3",
+        "label": "感染徵象",
+        "cost": 5,
+        "result": "腹痛、引流混濁、畏寒。"
+      },
+      {
+        "id": "h4",
+        "label": "胸痛與喘",
+        "cost": 5,
+        "result": "無胸痛，輕喘無腿腫。"
+      },
+      {
+        "id": "h5",
+        "label": "尿量與意識",
+        "cost": 5,
+        "result": "少尿、昏沉、口渴。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "灌流檢查",
+        "cost": 10,
+        "result": "末梢溫暖但脈搏快弱，微血管回充延遲。"
+      },
+      {
+        "id": "e2",
+        "label": "腹部與引流",
+        "cost": 10,
+        "result": "腹壓痛，引流液混濁量增。"
+      },
+      {
+        "id": "e3",
+        "label": "肺部檢查",
+        "cost": 10,
+        "result": "肺底呼吸音弱，無廣泛囉音。"
+      },
+      {
+        "id": "e4",
+        "label": "傷口與下肢",
+        "cost": 10,
+        "result": "傷口紅腫，雙腿無明顯腫脹差異。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-postop-hypotension-sepsis-vs-bleed-diff-1",
+      "name": "出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-postop-hypotension-sepsis-vs-bleed-diff-2",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-postop-hypotension-sepsis-vs-bleed-diff-3",
+      "name": "心肌梗塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-postop-hypotension-sepsis-vs-bleed-diff-4",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "postop-hypotension-sepsis-vs-bleed",
+    "name": "術後低血壓鑑別",
+    "englishName": "Postoperative hypotension",
+    "keyClues": [
+      "術後低血壓少尿意識改變",
+      "發燒與混濁引流",
+      "需平行排除出血/心因/肺栓塞",
+      "乳酸上升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "乳酸與動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 30,
+      "result": "乳酸明顯上升，代謝性酸中毒。",
+      "interpretation": "組織灌流不足，需立即復甦與找源頭。"
+    },
+    {
+      "id": "inv-2",
+      "name": "CBC與血紅素趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 12,
+      "timeMinutes": 30,
+      "result": "白血球高，血紅素穩定。",
+      "interpretation": "感染較支持，出血較不像主因但仍需監測。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血液與引流液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 1440,
+      "result": "引流液染色見革蘭氏陰性菌，血培養待結果。",
+      "interpretation": "支持腹腔感染來源。"
+    },
+    {
+      "id": "inv-4",
+      "name": "ECG與troponin",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 45,
+      "result": "竇性心跳過速，troponin輕升。",
+      "interpretation": "心肌梗塞不像主因，輕升可由休克壓力造成。"
+    },
+    {
+      "id": "inv-5",
+      "name": "床邊超音波（心臟/下腔靜脈/腹腔）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 30,
+      "result": "心臟收縮亢進，下腔靜脈塌陷，腹腔液體聚集。",
+      "interpretation": "較符合分布性/低容積混合，而非心因性。"
+    },
+    {
+      "id": "inv-6",
+      "name": "腹部CT（穩定後）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 60,
+      "timeMinutes": 60,
+      "result": "腹腔液體聚集與氣泡，引流未完全涵蓋。",
+      "interpretation": "定位感染來源以利引流/手術。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "ABC評估、給氧、建立通路，依灌流給予輸液並評估升壓藥",
+      "培養後及早廣效抗生素，通知原手術與重症團隊找感染源",
+      "平行監測血紅素、ECG與氧合，排除出血/心肌梗塞/肺栓塞"
+    ],
+    "disposition": "加護單位監測與來源控制評估",
+    "avoid": [
+      "勿只輸液觀察而不找源頭",
+      "勿因血紅素穩定就完全排除出血趨勢"
+    ],
+    "consultation": [
+      "重症醫學科",
+      "原手術團隊",
+      "感染科"
+    ],
+    "followUp": [
+      "乳酸清除、尿量與血壓趨勢",
+      "培養與來源控制結果"
+    ],
+    "redFlags": [
+      "血壓持續下降、意識惡化",
+      "引流變血性、胸痛或血氧驟降"
+    ]
+  },
+  "explanation": "術後低血壓是症候群而非單一病因；本案發燒、混濁引流、白血球高、血紅素穩定與超音波型態使感染性休克最優先，但出血、心肌梗塞與肺栓塞都必須平行排除。復甦、抗生素與來源控制需同時進行，不能等所有檢查完成。",
+  "sources": [
+    {
+      "title": "敗血症存活陣營治療指引藥學整理",
+      "publisher": "藥學雜誌/台灣藥學會",
+      "url": "https://jtp.taiwan-pharma.org.tw/122/015.html",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

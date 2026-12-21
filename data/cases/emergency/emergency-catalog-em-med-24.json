@@ -1,0 +1,294 @@
+{
+  "id": "emergency-catalog-em-med-24",
+  "version": 1,
+  "setting": "emergency",
+  "title": "開始利尿劑數週後噁心、走路不穩又混亂",
+  "chiefComplaint": "家屬：「她吃新的血壓藥幾週後想吐、走路搖晃，講話也糊塗。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "低血鈉",
+    "混亂",
+    "利尿劑",
+    "老年"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      95
+    ],
+    "sex": "female",
+    "background": [
+      "高血壓，近期新增利尿劑",
+      "體重較輕"
+    ],
+    "medications": [
+      "thiazide類利尿劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一名老年女性開始利尿劑數週後出現噁心、步態不穩與混亂，抽血顯示血鈉明顯低下，家屬陪同就醫。",
+    "vitals": {
+      "temp": [
+        36.3,
+        37.1
+      ],
+      "hr": [
+        72,
+        98
+      ],
+      "sbp": [
+        118,
+        152
+      ],
+      "dbp": [
+        66,
+        90
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "用藥時間軸",
+        "cost": 5,
+        "result": "約三週前開始新的利尿劑，症狀在一週內逐漸出現。"
+      },
+      {
+        "id": "history-2",
+        "label": "神經症狀",
+        "cost": 5,
+        "result": "噁心、步態不穩、注意力差與混亂，無單側無力。"
+      },
+      {
+        "id": "history-3",
+        "label": "飲食與水分",
+        "cost": 5,
+        "result": "食慾差、鹽分攝取少，喝水量與平常相近。"
+      },
+      {
+        "id": "history-4",
+        "label": "其他藥物",
+        "cost": 5,
+        "result": "無新抗憂鬱藥或抗癲癇藥，無保健食品。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "無甲狀腺或腎上腺疾病，無已知低血鈉紀錄。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "神經與步態",
+        "cost": 10,
+        "result": "步態不穩、反應遲鈍，無局部神經缺損。"
+      },
+      {
+        "id": "exam-2",
+        "label": "體液狀態",
+        "cost": 10,
+        "result": "黏膜略乾燥，無明顯水腫，頸靜脈未怒張。"
+      },
+      {
+        "id": "exam-3",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "皮膚彈性略差，無色素沉著。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心肺腹部",
+        "cost": 10,
+        "result": "心肺大致正常，腹部柔軟。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-med-24-diff-1",
+      "name": "SIADH其他原因",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低血鈉原因眾多"
+      ],
+      "opposingFeatures": [
+        "新開始thiazide的時間軸最吻合，仍須排除其他SIADH原因"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-24-diff-2",
+      "name": "甲狀腺功能低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "低血鈉原因之一"
+      ],
+      "opposingFeatures": [
+        "以甲狀腺功能檢驗排除"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-24-diff-3",
+      "name": "腎上腺功能不全",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低血鈉與混亂原因之一"
+      ],
+      "opposingFeatures": [
+        "以皮質醇評估排除"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-24-diff-4",
+      "name": "脫水",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "脫水可影響血鈉"
+      ],
+      "opposingFeatures": [
+        "體液狀態未呈明顯脫水，且血鈉低下程度顯著"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-med-24",
+    "name": "Thiazide相關低血鈉",
+    "englishName": "Thiazide-associated hyponatremia",
+    "keyClues": [
+      "新開始thiazide",
+      "老年低體重風險",
+      "低血鈉神經症狀"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "血鈉與血漿滲透壓",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血鈉明顯低下，血漿滲透壓低。",
+      "interpretation": "證實低張性低血鈉，與神經症狀相符。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "尿鈉與尿滲透壓",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "尿鈉未被適當抑制，尿液未充分稀釋。",
+      "interpretation": "協助區分腎臟鈉流失與其他機轉。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "鉀、腎功能與血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "鉀離子偏低，腎功能大致正常，血糖正常。",
+      "interpretation": "利尿劑效應與矯正安全評估。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "甲狀腺與腎上腺評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 120,
+      "result": "甲狀腺功能與皮質醇未顯示明顯異常。",
+      "interpretation": "排除甲狀腺低下與腎上腺功能不全。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "體液狀態與用藥史核對",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "確認thiazide新開始約三週，體重輕、鹽分攝取少。",
+      "interpretation": "老年低體重與新藥時間軸是關鍵風險組合。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "腦部影像（視需要）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 60,
+      "result": "無急性出血或大範圍梗塞。",
+      "interpretation": "排除結構病灶作為混亂原因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "停用thiazide利尿劑，並記錄不良反應。",
+      "依嚴重度謹慎矯正血鈉，頻繁監測矯正速度避免過快。",
+      "會診腎臟科／內分泌科，規劃監測與替代降血壓藥。"
+    ],
+    "avoid": [
+      "不要快速大量矯正血鈉",
+      "不要繼續服用thiazide",
+      "不要僅限制水分而不監測血鈉趨勢"
+    ],
+    "consultation": [
+      "腎臟科",
+      "內分泌科",
+      "藥師"
+    ],
+    "disposition": "住院監測血鈉矯正與神經症狀",
+    "followUp": [
+      "出院後追蹤血鈉與血壓藥調整",
+      "衛教新藥後頭暈混亂須及早就醫"
+    ],
+    "redFlags": [
+      "意識惡化或癲癇",
+      "嘔吐加劇",
+      "步態不穩導致跌倒"
+    ]
+  },
+  "explanation": "老年低體重女性新開始thiazide數週後出現噁心、步態不穩、混亂與明顯低血鈉，符合thiazide相關低血鈉。其他SIADH原因、甲狀腺低下與腎上腺功能不全以檢驗排除；單純脫水無法解釋程度。處置為停藥、謹慎矯正血鈉並監測速度，避免過快矯正造成神經傷害。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Thiazide-associated hyponatremia in the elderly: what the clinician needs to know",
+      "publisher": "PMC / Journal of Geriatric Cardiology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4854958/",
+      "sourceRegion": "global",
+      "country": "Global",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

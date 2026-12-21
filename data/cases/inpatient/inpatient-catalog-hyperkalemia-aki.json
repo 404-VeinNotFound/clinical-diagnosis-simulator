@@ -1,0 +1,295 @@
+{
+  "id": "inpatient-catalog-hyperkalemia-aki",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "少尿無力心電圖高尖T波",
+  "chiefComplaint": "病人尿量變少、全身無力，心電圖出現高尖 T 波，血鉀很高。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "高血鉀",
+    "急性腎損傷",
+    "心電圖",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "慢性腎臟病",
+      "心衰竭",
+      "糖尿病"
+    ],
+    "medications": [
+      "ACE 抑制劑",
+      "保鉀利尿劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急性腎損傷住院病人少尿、肌肉無力，心電圖高尖 T 波，檢驗血鉀 6.8 mmol/L，服用 ACE 抑制劑與保鉀利尿劑。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        52,
+        72
+      ],
+      "sbp": [
+        132,
+        156
+      ],
+      "dbp": [
+        72,
+        90
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        15,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "尿量變化",
+        "cost": 5,
+        "result": "兩天尿量明顯減少，下肢水腫增加。"
+      },
+      {
+        "id": "h2",
+        "label": "無力症狀",
+        "cost": 5,
+        "result": "全身無力、走路不穩，無抽搐。"
+      },
+      {
+        "id": "h3",
+        "label": "用藥狀況",
+        "cost": 5,
+        "result": "ACE 抑制劑與保鉀藥持續服用，近期食慾差。"
+      },
+      {
+        "id": "h4",
+        "label": "誘因背景",
+        "cost": 5,
+        "result": "腹瀉後水分攝取不足，血壓偏低過。"
+      },
+      {
+        "id": "h5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "噁心、呼吸稍喘，無胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "心臟檢查",
+        "cost": 10,
+        "result": "心跳偏慢，節律尚規則。"
+      },
+      {
+        "id": "e2",
+        "label": "水腫評估",
+        "cost": 10,
+        "result": "下肢水腫，肺部輕囉音。"
+      },
+      {
+        "id": "e3",
+        "label": "神經肌肉",
+        "cost": 10,
+        "result": "四肢肌力下降，反射減弱。"
+      },
+      {
+        "id": "e4",
+        "label": "灌流評估",
+        "cost": 10,
+        "result": "黏膜稍乾，意識清楚。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-hyperkalemia-aki-diff-1",
+      "name": "假性高血鉀溶血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hyperkalemia-aki-diff-2",
+      "name": "腫瘤溶解",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hyperkalemia-aki-diff-3",
+      "name": "橫紋肌溶解",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hyperkalemia-aki-diff-4",
+      "name": "腎上腺低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hyperkalemia-aki",
+    "name": "急性腎損傷高血鉀",
+    "englishName": "Hyperkalemia in AKI",
+    "keyClues": [
+      "ACEi/ARB與保鉀藥",
+      "代謝性酸中毒",
+      "肌肉無力"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "心電圖",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "高尖 T 波，QRS 稍寬。",
+      "interpretation": "高血鉀心臟毒性徵象，需緊急處理。"
+    },
+    {
+      "id": "inv2",
+      "name": "重驗血鉀與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血鉀 6.8 mmol/L，代謝性酸中毒。",
+      "interpretation": "排除溶血假性上升並評估酸鹼。"
+    },
+    {
+      "id": "inv3",
+      "name": "腎功能與尿素氮",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐大幅上升，少尿。",
+      "interpretation": "急性腎損傷使鉀排出減少。"
+    },
+    {
+      "id": "inv4",
+      "name": "鈣磷鎂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "鈣偏低、磷上升。",
+      "interpretation": "影響心臟穩定與透析評估。"
+    },
+    {
+      "id": "inv5",
+      "name": "血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血糖偏高。",
+      "interpretation": "胰島素治療前基線。"
+    },
+    {
+      "id": "inv6",
+      "name": "尿量與膀胱評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "膀胱無尿滯留，每小時尿量少。",
+      "interpretation": "排除阻塞性原因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即心電監測，依醫囑給予鈣劑保護心臟並採取移鉀措施。",
+      "停用 ACE 抑制劑、保鉀藥與含鉀輸液，限制鉀攝取。",
+      "安排排鉀治療與透析評估，頻繁複驗血鉀與心電圖。"
+    ],
+    "avoid": [
+      "只限制飲食等待血鉀自行下降",
+      "繼續服用保鉀藥物",
+      "未監測心電就延遲處理"
+    ],
+    "consultation": [
+      "腎臟科",
+      "重症醫學科"
+    ],
+    "disposition": "轉高依賴或加護監測，血鉀與腎功能穩定後再調整長期用藥。",
+    "followUp": [
+      "血鉀與心電圖趨勢",
+      "尿量與腎功能",
+      "誘因藥物調整"
+    ],
+    "redFlags": [
+      "心跳變慢或心律不整",
+      "呼吸困難、意識改變",
+      "尿量持續減少"
+    ]
+  },
+  "explanation": "急性腎損傷少尿、保鉀藥物、血鉀 6.8 與高尖 T 波，符合危險高血鉀。假性高血鉀已由重驗與心電圖排除，腫瘤溶解與橫紋肌溶解缺乏背景。處置為護心、移鉀、排鉀／透析評估並停誘因藥。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "高血鉀的藥物治療",
+      "publisher": "臺大醫院",
+      "url": "https://epaper.ntuh.gov.tw/health/202506/project_3.html",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

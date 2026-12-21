@@ -1,0 +1,291 @@
+{
+  "id": "inpatient-catalog-drug-fever-postop",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後第 8 天燒不退，人卻不難受",
+  "chiefComplaint": "術後第 8 天仍每天燒到 38.6°C，但病人精神食慾都不錯，傷口也看起來沒事。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "術後發燒",
+    "藥物不良反應",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "腹腔手術後第 8 天"
+    ],
+    "medications": [
+      "術後第 3 天起使用新一代頭孢菌素",
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病人術後恢復順利、已能下床進食，卻從第 5 天起反覆發燒。多次培養陰性，抗生素換了兩輪仍退不了燒，今早軀幹出現淡淡紅疹。",
+    "vitals": {
+      "temp": [
+        38.3,
+        38.9
+      ],
+      "hr": [
+        90,
+        106
+      ],
+      "sbp": [
+        108,
+        128
+      ],
+      "dbp": [
+        62,
+        78
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發燒與用藥時序",
+        "cost": 5,
+        "result": "發燒始於新抗生素使用後約 48 小時，每日午後升高，退燒藥可暫時壓下。"
+      },
+      {
+        "id": "h2",
+        "label": "全身感受",
+        "cost": 5,
+        "result": "發燒時自覺相對舒適，無寒顫，食慾與活動力維持不錯。"
+      },
+      {
+        "id": "h3",
+        "label": "皮膚症狀",
+        "cost": 5,
+        "result": "軀幹出現淡紅色斑丘疹，輕微搔癢，無水泡或黏膜破損。"
+      },
+      {
+        "id": "h4",
+        "label": "感染相關症狀",
+        "cost": 5,
+        "result": "無咳嗽、尿痛、腹瀉，傷口無疼痛加劇或滲液。"
+      },
+      {
+        "id": "h5",
+        "label": "過去藥物反應",
+        "cost": 5,
+        "result": "過去曾對某類抗生素起疹子，但未曾呼吸困難或臉部腫脹。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "傷口檢查",
+        "cost": 10,
+        "result": "傷口癒合良好，無紅腫、滲液或壓痛加劇。"
+      },
+      {
+        "id": "e2",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "軀幹散布淡紅斑丘疹，四肢較少，無紫斑或水泡。"
+      },
+      {
+        "id": "e3",
+        "label": "心肺與腹部",
+        "cost": 10,
+        "result": "肺音清楚，心音規律，腹部柔軟無壓痛。"
+      },
+      {
+        "id": "e4",
+        "label": "管路檢查",
+        "cost": 10,
+        "result": "周邊靜脈管路處輕微紅，但無膿液或沿靜脈壓痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-drug-fever-postop-diff-1",
+      "name": "傷口感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-drug-fever-postop-diff-2",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-drug-fever-postop-diff-3",
+      "name": "血栓",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-drug-fever-postop-diff-4",
+      "name": "困難梭菌感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "drug-fever-postop",
+    "name": "住院藥物熱",
+    "englishName": "Drug fever",
+    "keyClues": [
+      "新藥後發燒",
+      "皮疹/嗜酸性球上升",
+      "培養陰性"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "用藥時序重建",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 15,
+      "result": "逐日核對醫囑：發燒與皮疹皆在新抗生素啟用後出現，其他新藥時間不吻合。",
+      "interpretation": "藥物與症狀的時序關聯是判斷關鍵，須逐項核對所有新藥。"
+    },
+    {
+      "id": "inv2",
+      "name": "血液常規與分類",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "WBC 9,800/µL，嗜酸性球 9% 明顯上升。",
+      "interpretation": "嗜酸性球上升支持藥物過敏反應，但非特異性。"
+    },
+    {
+      "id": "inv3",
+      "name": "血液與尿液培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "多套血液培養與尿液培養均無菌生長。",
+      "interpretation": "反覆陰性培養降低細菌感染可能性。"
+    },
+    {
+      "id": "inv4",
+      "name": "肝腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "轉氨酶輕度上升，肌酸酐正常。",
+      "interpretation": "藥物反應可伴輕度肝功能異常，須追蹤是否惡化。"
+    },
+    {
+      "id": "inv5",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "無浸潤或積液。",
+      "interpretation": "不支持肺炎為發燒來源。"
+    },
+    {
+      "id": "inv6",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "無腹腔積液或膿瘍。",
+      "interpretation": "排除深部感染灶後，更支持非感染性原因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "在排除感染源後，與藥師及原團隊討論停用最可疑藥物並觀察體溫變化。",
+      "給予退燒與皮膚症狀支持治療，密切監測皮疹、肝腎功能與生命徵象。",
+      "不盲目升級抗生素；若停藥後仍高燒或惡化，立即重新搜尋感染源。"
+    ],
+    "avoid": [
+      "未核對用藥時序就反覆升級抗生素",
+      "停藥後未監測即假設已排除感染"
+    ],
+    "consultation": [
+      "藥師",
+      "感染科",
+      "原手術團隊"
+    ],
+    "disposition": "繼續住院觀察停藥後體溫趨勢，穩定後依術後計畫出院並註記藥物反應。",
+    "followUp": [
+      "記錄可疑藥物於病歷與過敏欄位",
+      "出院衛教避免自行再用同類藥物"
+    ],
+    "redFlags": [
+      "皮疹擴大、水泡或黏膜破損",
+      "黃疸、少尿或呼吸困難",
+      "寒顫低血壓等敗血症徵象"
+    ]
+  },
+  "explanation": "術後第 8 天持續發燒但病人相對舒適、培養反覆陰性、傷口與肺部無感染證據，加上新藥啟用後發燒、皮疹與嗜酸性球上升，指向藥物引起的發燒。傷口感染與肺炎通常伴隨局部症狀或培養陽性。處置核心是核對用藥時序、停用可疑藥並觀察，同時保留對感染的警覺。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "抗生素管理與感染管制(IPCAS)指標執行手冊",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "http://www.cdc.gov.tw/Uploads/71047aef-99d7-416d-9297-999206618a4d.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

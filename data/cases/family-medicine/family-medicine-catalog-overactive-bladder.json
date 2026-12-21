@@ -1,0 +1,284 @@
+{
+  "id": "family-medicine-catalog-overactive-bladder",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "突然尿急頻尿、來不及到廁所就漏尿",
+  "chiefComplaint": "「常常突然很急想尿，跑到廁所前就漏出來，晚上也要起來好幾次。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "泌尿",
+    "尿急",
+    "急迫性漏尿",
+    "夜尿"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位中老年病患因一年多尿急、頻尿與夜尿就診，每次尿量不多，喝咖啡後更明顯，無解尿疼痛，希望改善生活品質。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        110,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "尿急與漏尿型態",
+        "cost": 5,
+        "result": "突發強烈尿意難以忍耐，偶有急迫性漏尿，咳嗽或提重物時不漏。"
+      },
+      {
+        "id": "history-2",
+        "label": "頻尿與夜尿",
+        "cost": 5,
+        "result": "白天排尿次數多、每次量少，夜尿兩三次。"
+      },
+      {
+        "id": "history-3",
+        "label": "感染與疼痛症狀",
+        "cost": 5,
+        "result": "無灼熱、發燒、腰痛或血尿，尿液清澈。"
+      },
+      {
+        "id": "history-4",
+        "label": "誘發因素",
+        "cost": 5,
+        "result": "咖啡、茶與睡前飲水會加重；便秘時也較明顯。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去病史與藥物",
+        "cost": 5,
+        "result": "無糖尿病、神經疾病或泌尿手術，服用藥物無明顯利尿作用。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般與腹部",
+        "cost": 10,
+        "result": "腹部柔軟，膀胱區無膨脹壓痛。"
+      },
+      {
+        "id": "exam-2",
+        "label": "骨盆底與外陰／攝護腺評估",
+        "cost": 10,
+        "result": "骨盆底肌力稍弱，無明顯脫垂；依性別評估無感染徵象。"
+      },
+      {
+        "id": "exam-3",
+        "label": "肋脊角檢查",
+        "cost": 10,
+        "result": "雙側無敲痛。"
+      },
+      {
+        "id": "exam-4",
+        "label": "神經學檢查",
+        "cost": 10,
+        "result": "下肢肌力、感覺與步態正常，無脊髓病變徵象。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-overactive-bladder-diff-1",
+      "name": "泌尿道感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "頻尿尿急重疊"
+      ],
+      "opposingFeatures": [
+        "無灼熱膿尿，病程慢性且尿量小"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-overactive-bladder-diff-2",
+      "name": "糖尿病多尿",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "多尿頻尿重疊"
+      ],
+      "opposingFeatures": [
+        "每次尿量少、急迫突出，非大量多尿"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-overactive-bladder-diff-3",
+      "name": "攝護腺肥大",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "夜尿頻尿重疊"
+      ],
+      "opposingFeatures": [
+        "急迫性漏尿為主，無尿流細弱遲疑"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-overactive-bladder-diff-4",
+      "name": "膀胱結石",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "頻尿急迫重疊"
+      ],
+      "opposingFeatures": [
+        "無血尿疼痛，需尿檢與餘尿排除"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "overactive-bladder",
+    "name": "膀胱過動症",
+    "englishName": "Overactive bladder",
+    "keyClues": [
+      "急迫感突出",
+      "無灼熱發燒",
+      "尿量小",
+      "咖啡因誘發"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "排尿日誌（三天）",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "記錄顯示頻尿、尿量小、急迫發作與咖啡因相關，夜尿兩次。",
+      "interpretation": "量化症狀並找出誘因。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無膿尿、血尿或亞硝酸鹽。",
+      "interpretation": "不支持泌尿感染。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "空腹血糖或 HbA1c",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血糖正常。",
+      "interpretation": "排除糖尿病多尿。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "排尿後餘尿量",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "餘尿量低。",
+      "interpretation": "不支持排空不全或滯留。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "腎功能正常。",
+      "interpretation": "用藥前安全評估。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "膀胱超音波",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "膀胱壁未明顯增厚，無結石或腫塊。",
+      "interpretation": "血尿或治療無效時排除結構病變。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "膀胱訓練、定時排尿與骨盆底運動衛教",
+      "調整咖啡因、酒精與睡前液體攝取，處理便秘",
+      "行為治療不足時評估藥物選項與副作用，如口乾、便秘或認知影響"
+    ],
+    "avoid": [
+      "避免過量咖啡因與睡前大量飲水",
+      "避免自行長期使用抗膽鹼藥未評估認知與餘尿"
+    ],
+    "consultation": [
+      "泌尿科（血尿、餘尿高或治療無效）",
+      "婦產科／骨盆底物理治療（脫垂或漏尿明顯）"
+    ],
+    "disposition": "門診追蹤與行為治療，症狀影響生活時調整藥物",
+    "followUp": [
+      "四至八週追蹤排尿日誌與漏尿次數",
+      "評估藥物副作用與餘尿"
+    ],
+    "redFlags": [
+      "肉眼血尿、排尿灼熱發燒",
+      "尿不出來或下腹脹痛",
+      "下肢無力、會陰麻木等神經症狀"
+    ]
+  },
+  "explanation": "以突發尿急為核心，合併頻尿、夜尿與急迫性漏尿，尿檢無感染、餘尿低，符合膀胱過動症。感染通常急性灼熱，糖尿病為大量多尿，攝護腺肥大以阻塞症狀為主。治療先行為調整與膀胱訓練，再評估藥物。",
+  "sources": [
+    {
+      "title": "泌尿部-常見病症",
+      "publisher": "臺北榮民總醫院泌尿部",
+      "url": "https://wd.vghtpe.gov.tw/gu/Fpage.action?muid=7",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

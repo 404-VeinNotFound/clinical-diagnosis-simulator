@@ -1,0 +1,287 @@
+{
+  "id": "emergency-catalog-em-inf-23",
+  "version": 1,
+  "setting": "emergency",
+  "title": "產後幾天發燒又頭暈",
+  "chiefComplaint": "「生完寶寶第四天開始發燒，下腹痛，惡露味道怪怪的。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "產後",
+    "感染",
+    "敗血症",
+    "婦產科"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      45
+    ],
+    "sex": "female",
+    "background": [
+      "產後數日"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位產後數日的產婦因高燒、下腹疼痛被送來急診，惡露量不多但氣味明顯異常。她臉色蒼白、心跳很快，站起來就頭暈，尿量也比平常少。",
+    "vitals": {
+      "temp": [
+        38.6,
+        39.8
+      ],
+      "hr": [
+        118,
+        138
+      ],
+      "sbp": [
+        84,
+        104
+      ],
+      "dbp": [
+        48,
+        64
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "生產經過",
+        "cost": 5,
+        "result": "數日前陰道生產，產程偏長，產後曾有胎盤剝離較慢的紀錄。"
+      },
+      {
+        "id": "h2",
+        "label": "發燒與腹痛",
+        "cost": 5,
+        "result": "昨天起發燒畏寒，下腹持續悶痛並逐漸加重。"
+      },
+      {
+        "id": "h3",
+        "label": "惡露情形",
+        "cost": 5,
+        "result": "惡露顏色混濁、氣味明顯異常，量未大量增加。"
+      },
+      {
+        "id": "h4",
+        "label": "泌尿與乳房症狀",
+        "cost": 5,
+        "result": "排尿輕微不適，乳房無局部紅腫熱痛。"
+      },
+      {
+        "id": "h5",
+        "label": "出血與頭暈",
+        "cost": 5,
+        "result": "無大量陰道出血，但站立頭暈、尿量減少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腹部與子宮",
+        "cost": 10,
+        "result": "下腹壓痛，子宮底觸診明顯壓痛、收縮偏軟。"
+      },
+      {
+        "id": "e2",
+        "label": "會陰與傷口",
+        "cost": 10,
+        "result": "會陰傷口輕微紅腫，無大量膿液。"
+      },
+      {
+        "id": "e3",
+        "label": "循環狀態",
+        "cost": 10,
+        "result": "皮膚濕涼，微血管回填延遲。"
+      },
+      {
+        "id": "e4",
+        "label": "乳房檢查",
+        "cost": 10,
+        "result": "雙側乳房柔軟，無局部硬塊紅腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-inf-23-diff-1",
+      "name": "乳腺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與乳腺炎重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-inf-23-diff-2",
+      "name": "泌尿道感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與泌尿道感染重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-inf-23-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與肺栓塞重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-inf-23-diff-4",
+      "name": "產後出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與產後出血重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-inf-23",
+    "name": "產後敗血症",
+    "englishName": "Postpartum sepsis",
+    "keyClues": [
+      "產後發燒",
+      "子宮壓痛惡露異味",
+      "低血壓少尿"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血液培養與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "培養已抽取，乳酸升高。",
+      "interpretation": "支持嚴重感染合併灌流不足。"
+    },
+    {
+      "id": "inv-2",
+      "name": "CBC 與凝血功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球上升，血小板偏低，凝血時間延長。",
+      "interpretation": "需警惕凝血異常與出血風險。"
+    },
+    {
+      "id": "inv-3",
+      "name": "骨盆超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "子宮腔內有不均勻回音物質，疑殘留組織。",
+      "interpretation": "可能為感染來源，需產科評估清除。"
+    },
+    {
+      "id": "inv-4",
+      "name": "尿液分析與尿培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輕微膿尿，培養待回。",
+      "interpretation": "泌尿感染可能共存，但不足以解釋全貌。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血型與交叉配血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "已備血並完成血型確認。",
+      "interpretation": "低血壓與產後狀態需預備輸血。"
+    },
+    {
+      "id": "inv-6",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升，符合急性腎損傷趨勢。",
+      "interpretation": "器官功能受影響，需監測尿量。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即復甦：監測、給氧、靜脈輸液並評估升壓需求。",
+      "抽培養後儘速給予涵蓋產後感染的廣效抗生素。",
+      "緊急產科會診評估子宮腔殘留與來源控制，同步評估加護需求。"
+    ],
+    "avoid": [
+      "不要只當乳腺炎或泌尿感染門診治療",
+      "不要延誤來源控制評估"
+    ],
+    "consultation": [
+      "婦產科",
+      "重症醫學科"
+    ],
+    "disposition": "急診復甦後住院，優先評估加護病房與手術來源控制",
+    "followUp": [
+      "追蹤培養、凝血與腎功能",
+      "產後出血與哺乳用藥衛教"
+    ],
+    "redFlags": [
+      "血壓持續下降或大量出血",
+      "意識改變、少尿惡化",
+      "腹痛加劇或腹膜徵象"
+    ]
+  },
+  "explanation": "產後數日發燒、子宮壓痛、惡露異味加上低血壓、少尿與乳酸升高，符合產後敗血症，子宮腔殘留可能是來源。乳腺炎無乳房局部徵象，泌尿感染難以解釋子宮壓痛與休克，肺栓塞與產後出血仍須鑑別但感染線索最強。下一步是復甦、廣效抗生素與產科來源控制。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Sepsis fact sheet",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/NEWS-ROOM/FACT-SHEETS/DETAIL/SEPSIS",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

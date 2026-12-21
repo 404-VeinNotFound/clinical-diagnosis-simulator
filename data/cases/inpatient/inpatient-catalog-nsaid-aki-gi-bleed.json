@@ -1,0 +1,291 @@
+{
+  "id": "inpatient-catalog-nsaid-aki-gi-bleed",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "止痛藥後尿少黑便血壓下降",
+  "chiefComplaint": "吃了止痛藥後尿變少，大便黑黑的，頭很暈。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "藥物不良反應",
+    "腎損傷",
+    "消化道出血",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "關節痛",
+      "高血壓"
+    ],
+    "medications": [
+      "消炎止痛藥",
+      "利尿劑",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡住院患者因關節痛連續使用消炎止痛藥，合併利尿劑與血壓藥，今晨尿量減少、黑便與頭暈。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        104,
+        124
+      ],
+      "sbp": [
+        92,
+        114
+      ],
+      "dbp": [
+        54,
+        72
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "止痛藥使用",
+        "cost": 5,
+        "result": "連續5天規律使用消炎止痛藥，劑量偏高。"
+      },
+      {
+        "id": "h2",
+        "label": "尿量變化",
+        "cost": 5,
+        "result": "尿量明顯減少，腳踝水腫消退，口渴。"
+      },
+      {
+        "id": "h3",
+        "label": "黑便症狀",
+        "cost": 5,
+        "result": "黑便2次，上腹悶痛，無吐血。"
+      },
+      {
+        "id": "h4",
+        "label": "合併用藥",
+        "cost": 5,
+        "result": "同時使用利尿劑與影響腎血流的血壓藥。"
+      },
+      {
+        "id": "h5",
+        "label": "其他",
+        "cost": 5,
+        "result": "無發燒、無抗凝藥，食慾差進水少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "容量與灌流",
+        "cost": 10,
+        "result": "黏膜乾燥、皮膚彈性差，站立頭暈。"
+      },
+      {
+        "id": "e2",
+        "label": "腹部",
+        "cost": 10,
+        "result": "上腹輕壓痛，無反彈痛，腸音正常。"
+      },
+      {
+        "id": "e3",
+        "label": "肛門指診",
+        "cost": 10,
+        "result": "黑便，糞便潛血外觀典型。"
+      },
+      {
+        "id": "e4",
+        "label": "水腫心肺",
+        "cost": 10,
+        "result": "無明顯水腫，肺部清澈，心跳快。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-nsaid-aki-gi-bleed-diff-1",
+      "name": "敗血症 AKI",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-nsaid-aki-gi-bleed-diff-2",
+      "name": "腎前性脫水",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-nsaid-aki-gi-bleed-diff-3",
+      "name": "潰瘍出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-nsaid-aki-gi-bleed-diff-4",
+      "name": "抗凝出血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "nsaid-aki-gi-bleed",
+    "name": "NSAID 急性腎損傷合併消化道出血",
+    "englishName": "NSAID-induced AKI with GI bleeding",
+    "keyClues": [
+      "肌酸酐上升",
+      "貧血",
+      "合併利尿劑/ACEi 三重打擊"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "全血球計數",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血紅素下降，血小板正常。",
+      "interpretation": "急性失血合併貧血。"
+    },
+    {
+      "id": "inv2",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐與尿素氮上升，鉀偏高。",
+      "interpretation": "腎損傷與上消化道出血吸收血液蛋白均可推高尿素氮。"
+    },
+    {
+      "id": "inv3",
+      "name": "糞便潛血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "強陽性。",
+      "interpretation": "支持消化道出血。"
+    },
+    {
+      "id": "inv4",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "PT/aPTT正常。",
+      "interpretation": "較不支持凝血異常或抗凝出血主因。"
+    },
+    {
+      "id": "inv5",
+      "name": "上消化道內視鏡評估",
+      "category": "endoscopy",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "胃竇多處糜爛與潰瘍，見血痂。",
+      "interpretation": "找到出血來源並評估止血需求。"
+    },
+    {
+      "id": "inv6",
+      "name": "尿液與腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "尿沉渣大致平淡，腎臟大小正常無阻塞。",
+      "interpretation": "較不支持阻塞或腎絲球疾病。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用消炎止痛藥，評估暫停利尿劑與相關血壓藥",
+      "輸液、抑酸治療、輸血評估與連續血紅素腎功能監測",
+      "腸胃科評估內視鏡時機，監測尿量與電解質"
+    ],
+    "disposition": "病房高依賴照護，血流動力或腎功能惡化時轉加護",
+    "avoid": [
+      "避免繼續止痛藥或腎毒性藥物",
+      "避免未評估容量即利尿"
+    ],
+    "consultation": [
+      "腸胃科",
+      "腎臟科",
+      "藥師"
+    ],
+    "followUp": [
+      "腎功能、血紅素與黑便追蹤",
+      "替代止痛與血壓藥調整"
+    ],
+    "redFlags": [
+      "吐血或血壓持續下降",
+      "尿量持續減少或高鉀",
+      "意識改變"
+    ]
+  },
+  "explanation": "消炎止痛藥同時傷害胃黏膜與腎臟前列腺素保護，合併利尿劑與影響腎血流藥物形成三重打擊，造成腎損傷與消化道出血並存；黑便、貧血、肌酸酐上升與用藥時序吻合。停藥、輸液抑酸與監測是核心。",
+  "sources": [
+    {
+      "title": "WHO Patient Safety Curriculum Guide: Improving medication safety",
+      "publisher": "World Health Organization",
+      "url": "https://resources.wfsahq.org/wp-content/uploads/WHO-patient-safety-curriculum-Guide-section-11-medication-safety.pdf",
+      "sourceRegion": "global",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

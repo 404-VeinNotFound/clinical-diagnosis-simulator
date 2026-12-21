@@ -1,0 +1,274 @@
+{
+  "id": "inpatient-catalog-cdiff-colitis-postop",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "抗生素後頻繁水瀉腹痛白血球高",
+  "chiefComplaint": "打抗生素後一直拉水便，肚子痛，跑廁所跑不停。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腹瀉",
+    "抗生素",
+    "感染管制",
+    "腸胃/感染"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "近期廣效抗生素",
+      "使用制酸藥"
+    ],
+    "medications": [
+      "廣效抗生素",
+      "質子幫浦抑制劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "老年住院病人接受廣效抗生素後出現頻繁水瀉、腹痛與白血球上升，團隊需評估抗生素相關腸道感染並實施感染管制。",
+    "vitals": {
+      "temp": [
+        37.8,
+        38.8
+      ],
+      "hr": [
+        100,
+        122
+      ],
+      "sbp": [
+        104,
+        132
+      ],
+      "dbp": [
+        60,
+        80
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-cdiff-colitis-postop-h-1",
+        "label": "腹瀉型態",
+        "cost": 5,
+        "result": "每日多次水便，無明顯血便。"
+      },
+      {
+        "id": "inpatient-catalog-cdiff-colitis-postop-h-2",
+        "label": "抗生素時序",
+        "cost": 5,
+        "result": "腹瀉在抗生素使用數日後開始。"
+      },
+      {
+        "id": "inpatient-catalog-cdiff-colitis-postop-h-3",
+        "label": "腹痛與發燒",
+        "cost": 5,
+        "result": "下腹絞痛合併發燒。"
+      },
+      {
+        "id": "inpatient-catalog-cdiff-colitis-postop-h-4",
+        "label": "其他藥物",
+        "cost": 5,
+        "result": "使用制酸藥，無新瀉藥。"
+      },
+      {
+        "id": "inpatient-catalog-cdiff-colitis-postop-h-5",
+        "label": "體液狀態",
+        "cost": 5,
+        "result": "口渴、尿量減少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-cdiff-colitis-postop-e-1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "下腹壓痛，腸音亢進，無腹膜徵象。"
+      },
+      {
+        "id": "inpatient-catalog-cdiff-colitis-postop-e-2",
+        "label": "體液狀態",
+        "cost": 10,
+        "result": "黏膜乾燥，皮膚彈性差。"
+      },
+      {
+        "id": "inpatient-catalog-cdiff-colitis-postop-e-3",
+        "label": "肛門周圍",
+        "cost": 10,
+        "result": "皮膚刺激發紅，無膿瘍。"
+      },
+      {
+        "id": "inpatient-catalog-cdiff-colitis-postop-e-4",
+        "label": "全身評估",
+        "cost": 10,
+        "result": "意識清楚，血壓偏低但灌流尚可。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-cdiff-colitis-postop-diff-1",
+      "name": "其他感染性腹瀉",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-cdiff-colitis-postop-diff-2",
+      "name": "缺血性腸炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-cdiff-colitis-postop-diff-3",
+      "name": "腸阻塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-cdiff-colitis-postop-diff-4",
+      "name": "藥物腹瀉",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "cdiff-colitis-postop",
+    "name": "困難梭菌腸炎",
+    "englishName": "Clostridioides difficile colitis",
+    "keyClues": [
+      "抗生素後頻繁水瀉",
+      "白血球明顯上升",
+      "低白蛋白與體液流失",
+      "制酸藥使用為風險因子"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-cdiff-colitis-postop-inv-1",
+      "name": "糞便毒素/核酸檢測",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 240,
+      "result": "毒素檢測陽性。",
+      "interpretation": "支持產毒菌株造成的腸炎，需配合臨床判斷。"
+    },
+    {
+      "id": "inpatient-catalog-cdiff-colitis-postop-inv-2",
+      "name": "全血球計數",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球明顯上升。",
+      "interpretation": "發炎嚴重度指標。"
+    },
+    {
+      "id": "inpatient-catalog-cdiff-colitis-postop-inv-3",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升、白蛋白偏低。",
+      "interpretation": "評估脫水與嚴重度。"
+    },
+    {
+      "id": "inpatient-catalog-cdiff-colitis-postop-inv-4",
+      "name": "乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "乳酸輕微上升。",
+      "interpretation": "評估灌流與重症風險。"
+    },
+    {
+      "id": "inpatient-catalog-cdiff-colitis-postop-inv-5",
+      "name": "腹部CT",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "結腸壁增厚，無穿孔。",
+      "interpretation": "重症或腹脹明顯時評估併發症。"
+    },
+    {
+      "id": "inpatient-catalog-cdiff-colitis-postop-inv-6",
+      "name": "糞便常規培養",
+      "category": "microbiology",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "未培養出常見腸道病原。",
+      "interpretation": "協助排除其他感染性腹瀉。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即接觸隔離與手部衛生，專用廁所與環境清消",
+      "評估停用或縮窄誘發抗生素，補充體液與電解質",
+      "依嚴重度評估口服 vancomycin 或 fidaxomicin 等專一治療"
+    ],
+    "disposition": "病房隔離住院，休克或腹膜徵象時轉加護病房並外科評估",
+    "avoid": [
+      "使用抗蠕動止瀉藥掩蓋症狀",
+      "不必要的廣效抗生素與制酸藥"
+    ],
+    "consultation": [
+      "感染科",
+      "感染管制團隊"
+    ],
+    "followUp": [
+      "糞便次數、尿量與腎功能",
+      "白血球與乳酸趨勢"
+    ],
+    "redFlags": [
+      "腹脹快速惡化、腹膜徵象",
+      "低血壓、尿量驟減",
+      "血便或意識改變"
+    ]
+  },
+  "explanation": "抗生素與制酸藥暴露後頻繁水瀉、腹痛、白血球上升與低白蛋白，加上糞便毒素陽性，符合困難梭菌腸炎。需與其他感染性腹瀉、缺血性腸炎、阻塞與藥物腹瀉區分；感染管制、停誘發抗生素與專一治療並行，並警覺毒性巨腸症等重症進展。",
+  "sources": [
+    {
+      "title": "困難梭菌感染之感染管制措施",
+      "publisher": "衛生福利部疾病管制署/感染控制雜誌",
+      "url": "https://www.cdc.gov.tw/Uploads/archives/96037088-e66c-4ea0-81cb-10764ccb8600.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

@@ -1,0 +1,267 @@
+{
+  "id": "inpatient-catalog-hypophosphatemia-respiratory-weakness",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "脫離呼吸器失敗與肌無力",
+  "chiefComplaint": "「營養重啟後呼吸器脫不掉，全身沒力。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "營養與再餵食",
+    "住院併發症",
+    "營養",
+    "電解質",
+    "呼吸衰竭"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "重症住院呼吸器使用",
+      "營養不良"
+    ],
+    "medications": [
+      "管灌營養",
+      "胰島素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "重症病患營養重啟後多次脫離呼吸器失敗、全身肌無力，檢驗顯示磷極低，合併其他電解質異常。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.4
+      ],
+      "hr": [
+        96,
+        120
+      ],
+      "sbp": [
+        112,
+        138
+      ],
+      "dbp": [
+        64,
+        84
+      ],
+      "spo2": [
+        92,
+        97
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "營養重啟時序",
+        "cost": 5,
+        "result": "餵食與胰島素後數日肌無力加重。"
+      },
+      {
+        "id": "h2",
+        "label": "呼吸器脫離",
+        "cost": 5,
+        "result": "自發呼吸試驗反覆失敗，淺快呼吸。"
+      },
+      {
+        "id": "h3",
+        "label": "肌肉症狀",
+        "cost": 5,
+        "result": "四肢與呼吸肌無力，無眼瞼下垂波動。"
+      },
+      {
+        "id": "h4",
+        "label": "溶血/肌肉痛",
+        "cost": 5,
+        "result": "輕微肌肉痛，尿色偏深。"
+      },
+      {
+        "id": "h5",
+        "label": "鎮靜藥物",
+        "cost": 5,
+        "result": "鎮靜已停，意識清楚。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "呼吸型態",
+        "cost": 10,
+        "result": "淺快，咳嗽力弱。"
+      },
+      {
+        "id": "e2",
+        "label": "肌力",
+        "cost": 10,
+        "result": "四肢肌力對稱減弱。"
+      },
+      {
+        "id": "e3",
+        "label": "反射感覺",
+        "cost": 10,
+        "result": "反射減弱，感覺大致正常。"
+      },
+      {
+        "id": "e4",
+        "label": "眼球眼瞼",
+        "cost": 10,
+        "result": "無眼瞼下垂或複視。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-hypophosphatemia-respiratory-weakness-diff-1",
+      "name": "重症肌無力",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-hypophosphatemia-respiratory-weakness-diff-2",
+      "name": "電解質其他異常",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-hypophosphatemia-respiratory-weakness-diff-3",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-hypophosphatemia-respiratory-weakness-diff-4",
+      "name": "鎮靜殘留",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "hypophosphatemia-respiratory-weakness",
+    "name": "嚴重低磷血症呼吸肌無力",
+    "englishName": "Severe hypophosphatemia with respiratory weakness",
+    "keyClues": [
+      "營養重啟/胰島素後發病",
+      "磷極低",
+      "呼吸肌無力脫離失敗",
+      "可合併溶血或橫紋肌溶解"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "磷、鉀、鎂、鈣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "磷極低，鉀鎂亦低。",
+      "interpretation": "核心異常與補充依據。"
+    },
+    {
+      "id": "inv-2",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "二氧化碳上升，通氣不足。",
+      "interpretation": "評估呼吸支持需求。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC 與 CK",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "貧血輕微，CK 上升。",
+      "interpretation": "評估溶血與橫紋肌溶解。"
+    },
+    {
+      "id": "inv-4",
+      "name": "心電圖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "電解質相關變化。",
+      "interpretation": "監測心律。"
+    },
+    {
+      "id": "inv-5",
+      "name": "呼吸肌功能評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "最大吸氣壓下降。",
+      "interpretation": "追蹤脫離進展。"
+    },
+    {
+      "id": "inv-6",
+      "name": "營養與藥物核對",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "熱量增加快，胰島素使用。",
+      "interpretation": "調整再餵食速度。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "補磷並監測鈣，同時矯正鉀鎂",
+      "呼吸支持，勿強行脫離呼吸器",
+      "調整營養熱量與胰島素，營養團隊介入"
+    ],
+    "disposition": "加護病房監測",
+    "avoid": [
+      "勿只補鉀忽略磷",
+      "勿在肌無力未改善時反覆強行拔管"
+    ],
+    "consultation": [
+      "重症醫學科",
+      "營養團隊",
+      "腎臟科（電解質難矯正時）"
+    ],
+    "followUp": [
+      "電解質與呼吸肌力追蹤",
+      "脫離呼吸器計畫"
+    ],
+    "redFlags": [
+      "二氧化碳持續上升",
+      "心律不整或意識下降"
+    ]
+  },
+  "explanation": "營養重啟後磷極低、呼吸肌無力與脫離失敗，符合嚴重低磷血症影響。重症肌無力有眼瞼與波動性；其他電解質常合併需一併矯正；敗血症有感染徵象；鎮靜殘留意識應受影響。補磷監測鈣與呼吸支持是核心。",
+  "sources": [
+    {
+      "title": "Intravenous fluid therapy in adults in hospital: NICE Clinical Guidelines No. 174",
+      "publisher": "National Institute for Health and Care Excellence",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554180/",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

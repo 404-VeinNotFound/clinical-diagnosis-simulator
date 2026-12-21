@@ -1,0 +1,267 @@
+{
+  "id": "family-medicine-catalog-pain-frozen-shoulder-diabetes",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "肩膀痛到穿衣都困難",
+  "chiefComplaint": "肩膀越來越僵，穿衣服、梳頭、扣內衣都做不到",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "慢性疼痛",
+    "肌肉骨骼"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      70
+    ],
+    "sex": "any",
+    "background": [
+      "糖尿病"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "中年成人合併糖尿病，肩痛數月，逐漸連別人幫忙抬手也抬不高。夜間痛影響睡眠，無外傷，頸部活動大致正常。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        68,
+        84
+      ],
+      "sbp": [
+        124,
+        146
+      ],
+      "dbp": [
+        74,
+        90
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "肩痛與活動受限",
+        "cost": 5,
+        "result": "肩部鈍痛逐漸加重，主動與被動活動都受限，外旋最明顯，穿衣梳頭困難。"
+      },
+      {
+        "id": "history-2",
+        "label": "糖尿病史",
+        "cost": 5,
+        "result": "糖尿病多年，血糖控制不佳，偶手腳麻。"
+      },
+      {
+        "id": "history-3",
+        "label": "外傷與頸部症狀",
+        "cost": 5,
+        "result": "無跌倒或拉傷，無頸痛放射至手臂或手麻無力。"
+      },
+      {
+        "id": "history-4",
+        "label": "夜痛與全身",
+        "cost": 5,
+        "result": "夜間壓到患側會痛醒，無發燒、體重下降或多關節腫痛。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去治療",
+        "cost": 5,
+        "result": "熱敷與止痛藥效果有限，怕痛而不敢動肩。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "肩活動度",
+        "cost": 10,
+        "result": "主動與被動前屈、外展、外旋皆明顯受限，終端感覺僵硬。"
+      },
+      {
+        "id": "exam-2",
+        "label": "旋轉肌袖肌力",
+        "cost": 10,
+        "result": "疼痛限制下肌力評估困難，但無明顯單一肌群完全無力。"
+      },
+      {
+        "id": "exam-3",
+        "label": "頸部神經學",
+        "cost": 10,
+        "result": "頸活動正常，上肢感覺肌力反射正常。"
+      },
+      {
+        "id": "exam-4",
+        "label": "肩部外觀",
+        "cost": 10,
+        "result": "無紅腫、變形或肌肉明顯萎縮。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-pain-frozen-shoulder-diabetes-diff-1",
+      "name": "旋轉肌袖撕裂",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-pain-frozen-shoulder-diabetes-diff-2",
+      "name": "肩峰下夾擠",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-pain-frozen-shoulder-diabetes-diff-3",
+      "name": "頸神經根病變",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-pain-frozen-shoulder-diabetes-diff-4",
+      "name": "類風濕關節炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "pain-frozen-shoulder-diabetes",
+    "name": "五十肩合併糖尿病",
+    "englishName": "Adhesive capsulitis with diabetes",
+    "keyClues": [
+      "主被動活動皆限",
+      "糖尿病史",
+      "病程與檢查結果互相支持"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-pain-frozen-shoulder-diabetes-inv-1",
+      "name": "肩活動度量測",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "主被動活動皆受限，外旋受限突出。",
+      "interpretation": "支持關節囊攣縮而非單純肌腱疼痛。"
+    },
+    {
+      "id": "family-medicine-catalog-pain-frozen-shoulder-diabetes-inv-2",
+      "name": "血糖與 HbA1c",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "HbA1c 高於目標。",
+      "interpretation": "糖尿病與此病相關，血糖控制納入整體照護。"
+    },
+    {
+      "id": "family-medicine-catalog-pain-frozen-shoulder-diabetes-inv-3",
+      "name": "肩部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無骨折脫位，輕度退化變化。",
+      "interpretation": "排除骨性病變。"
+    },
+    {
+      "id": "family-medicine-catalog-pain-frozen-shoulder-diabetes-inv-4",
+      "name": "肩部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 35,
+      "timeMinutes": 30,
+      "result": "旋轉肌袖未見全層撕裂，關節囊增厚。",
+      "interpretation": "降低大型撕裂可能性。"
+    },
+    {
+      "id": "family-medicine-catalog-pain-frozen-shoulder-diabetes-inv-5",
+      "name": "CBC 與 CRP",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "發炎指標大致正常。",
+      "interpretation": "較不支持感染或全身發炎。"
+    },
+    {
+      "id": "family-medicine-catalog-pain-frozen-shoulder-diabetes-inv-6",
+      "name": "頸椎影像",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 30,
+      "timeMinutes": 30,
+      "result": "未安排，神經學正常。",
+      "interpretation": "頸神經根病變較不像。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "物理治療漸進伸展與活動度訓練，衛教病程可能數月",
+      "止痛策略評估，必要時討論關節內注射的效益風險",
+      "加強血糖控制與肩部居家運動"
+    ],
+    "disposition": "門診追蹤並轉介復健科；僵硬嚴重或治療無效評估骨科",
+    "avoid": [
+      "避免完全不動肩膀",
+      "避免暴力拉扯造成傷害"
+    ],
+    "consultation": [
+      "復健科",
+      "必要時骨科"
+    ],
+    "followUp": [
+      "4–6 週量測活動度與疼痛",
+      "追蹤 HbA1c 與居家運動執行"
+    ],
+    "redFlags": [
+      "外傷後變形或無法抬手",
+      "肩紅腫熱痛合併發燒",
+      "手臂無力或麻木進展"
+    ]
+  },
+  "explanation": "主被動活動皆受限、外旋突出且合併糖尿病，是五十肩典型表現。旋轉肌袖撕裂多主動無力但被動較保留，夾擠症候群活動度多保留，頸神經根病變有放射痛與神經徵象。伸展復健與血糖控制並行。",
+  "sources": [
+    {
+      "title": "復健醫學部 - 下背痛",
+      "publisher": "臺北榮民總醫院",
+      "url": "https://wd.vghtpe.gov.tw/pmr/Fpage.action?muid=1195&fid=705",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為虛構合成，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

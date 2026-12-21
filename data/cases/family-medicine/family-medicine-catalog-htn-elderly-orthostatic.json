@@ -1,0 +1,291 @@
+{
+  "id": "family-medicine-catalog-htn-elderly-orthostatic",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "坐著血壓高、站起來頭暈跌倒",
+  "chiefComplaint": "「我坐著量血壓很高，可是站起來就頭暈，上週還跌倒。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "高血壓",
+    "老年",
+    "姿勢性低血壓",
+    "跌倒",
+    "多重用藥"
+  ],
+  "patient": {
+    "ageRange": [
+      75,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "高齡",
+      "曾跌倒"
+    ],
+    "medications": [
+      "多種降壓藥",
+      "偶服助眠藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡病患由家人陪同就診，坐姿血壓偏高，但起身時頭暈、曾跌倒，正在服用多種降壓與助眠相關藥物，家人擔心藥太多。",
+    "vitals": {
+      "temp": [
+        36.2,
+        36.7
+      ],
+      "hr": [
+        64,
+        80
+      ],
+      "sbp": [
+        146,
+        162
+      ],
+      "dbp": [
+        76,
+        88
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "跌倒經過",
+        "cost": 5,
+        "result": "清晨起床站起時頭暈、眼前發黑而跌倒，無意識喪失或抽搐。"
+      },
+      {
+        "id": "history-2",
+        "label": "用藥時間",
+        "cost": 5,
+        "result": "降壓藥多在早上一次服用，夜間偶服助眠藥，近期曾調整藥物。"
+      },
+      {
+        "id": "history-3",
+        "label": "水分與食慾",
+        "cost": 5,
+        "result": "天熱時喝水少，食慾普通，無腹瀉嘔吐或出血。"
+      },
+      {
+        "id": "history-4",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛心悸，無手抖僵硬，排尿困難輕微，夜尿多次。"
+      },
+      {
+        "id": "history-5",
+        "label": "功能狀態",
+        "cost": 5,
+        "result": "走路變慢、需扶家具，害怕再次跌倒而減少活動。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "臥/坐/站血壓",
+        "cost": 10,
+        "result": "坐姿偏高，站立1至3分鐘收縮壓明顯下降並出現頭暈。"
+      },
+      {
+        "id": "exam-2",
+        "label": "步態與肌力",
+        "cost": 10,
+        "result": "步態緩慢、轉身不穩，下肢肌力輕度下降。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心律規則、無明顯雜音，肺部清晰。"
+      },
+      {
+        "id": "exam-4",
+        "label": "皮膚與黏膜",
+        "cost": 10,
+        "result": "黏膜稍乾，無明顯蒼白或水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-htn-elderly-orthostatic-diff-1",
+      "name": "脫水",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-htn-elderly-orthostatic-diff-2",
+      "name": "自律神經失調",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-htn-elderly-orthostatic-diff-3",
+      "name": "貧血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-htn-elderly-orthostatic-diff-4",
+      "name": "藥物副作用",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "htn-elderly-orthostatic",
+    "name": "老年高血壓合併姿勢性低血壓",
+    "englishName": "Hypertension with orthostatic hypotension in older adult",
+    "keyClues": [
+      "站立後收縮壓下降達20 mmHg以上並頭暈",
+      "坐姿血壓偏高但姿勢變化症狀明顯",
+      "多重用藥與高齡跌倒風險",
+      "需排除脫水、貧血與自律神經問題"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "臥/站姿勢血壓量測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 15,
+      "result": "站立後收縮壓下降超過20 mmHg且症狀重現。",
+      "interpretation": "符合姿勢性血壓下降，需調整治療與防跌。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "藥物檢視（處方與非處方）",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 30,
+      "result": "多種可能降壓或鎮靜藥物疊加，服藥時間集中。",
+      "interpretation": "藥物是可逆因素，應逐一評估必要性與時機。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "腎功能輕度下降，鈉鉀大致正常。",
+      "interpretation": "評估脫水與用藥安全性。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "全血球計數（CBC）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 60,
+      "result": "血紅素未達明顯貧血。",
+      "interpretation": "不支持貧血為頭暈主因。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "12導程心電圖（ECG）",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 15,
+      "result": "竇性心律，無明顯傳導阻滯。",
+      "interpretation": "排除明顯心律或傳導問題。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "居家坐/站血壓紀錄",
+      "category": "monitoring",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 10080,
+      "result": "清晨站立值偏低，坐姿仍偏高。",
+      "interpretation": "協助調整藥物時機與劑量，兼顧控制與安全。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "檢視並調整降壓藥種類、劑量與服藥時機，避免一次疊加造成站立低血壓",
+      "衛教緩慢起身、補充水分（依心腎狀況）、居家防跌與輔具評估"
+    ],
+    "avoid": [
+      "避免自行停所有降壓藥",
+      "避免快速起身、熱水澡過久與鎮靜藥疊加"
+    ],
+    "consultation": [
+      "老年醫學科",
+      "復健科/物理治療"
+    ],
+    "disposition": "家庭醫學科門診追蹤，必要時轉介老年醫學或復健評估",
+    "followUp": [
+      "居家坐站血壓與跌倒紀錄",
+      "腎功能電解質與藥物副作用追蹤"
+    ],
+    "redFlags": [
+      "再次跌倒、昏厥、胸痛或神經症狀應立即就醫"
+    ]
+  },
+  "explanation": "高齡、多重用藥、坐高站低與跌倒，重點是平衡血壓控制與姿勢性低血壓風險；脫水、貧血、自律神經失調與藥物副作用都需排除。治療目標應個別化，防跌與功能維持和數值同等重要。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Hypertension in adults: diagnosis and management (NICE NG136)",
+      "publisher": "National Institute for Health and Care Excellence",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK547161/?report=reader",
+      "sourceRegion": "global",
+      "country": "International",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、必要檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄（catalog）主題合成原創病例，病患敘述、檢查結果與數值皆為教學用虛構，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置建議。"
+  }
+}

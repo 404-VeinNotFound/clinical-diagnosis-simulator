@@ -1,0 +1,273 @@
+{
+  "id": "inpatient-catalog-acute-interstitial-nephritis-drug",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "新抗生素後腎功能惡化合併皮疹發燒",
+  "chiefComplaint": "住院打抗生素幾天後，身上起紅疹、發燒，醫師說腎功能變差了。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "急性腎損傷",
+    "藥物反應",
+    "皮疹",
+    "腎臟"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "住院感染治療中"
+    ],
+    "medications": [
+      "新開始的抗生素",
+      "退燒藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病人因感染住院接受新的抗生素治療，數日後出現全身紅疹與低燒，追蹤肌酸酐逐漸上升、尿量略減，團隊需釐清腎功能惡化的原因。",
+    "vitals": {
+      "temp": [
+        38.0,
+        38.8
+      ],
+      "hr": [
+        92,
+        112
+      ],
+      "sbp": [
+        118,
+        142
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-acute-interstitial-nephritis-drug-h-1",
+        "label": "用藥時序",
+        "cost": 5,
+        "result": "新抗生素約一週前開始，皮疹與腎功能惡化在其後出現，先前腎功能正常。"
+      },
+      {
+        "id": "inpatient-catalog-acute-interstitial-nephritis-drug-h-2",
+        "label": "尿液變化",
+        "cost": 5,
+        "result": "尿量略減、尿色偏濁，無明顯血尿或排尿疼痛。"
+      },
+      {
+        "id": "inpatient-catalog-acute-interstitial-nephritis-drug-h-3",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "低燒、全身搔癢紅疹，無呼吸困難或嘴唇腫脹。"
+      },
+      {
+        "id": "inpatient-catalog-acute-interstitial-nephritis-drug-h-4",
+        "label": "血壓與體液",
+        "cost": 5,
+        "result": "血壓穩定，無明顯嘔吐、腹瀉或大量出血。"
+      },
+      {
+        "id": "inpatient-catalog-acute-interstitial-nephritis-drug-h-5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "無已知腎臟病，近期未做顯影劑檢查。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-acute-interstitial-nephritis-drug-e-1",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "軀幹與四肢瀰漫紅色斑丘疹，無水泡或黏膜糜爛。"
+      },
+      {
+        "id": "inpatient-catalog-acute-interstitial-nephritis-drug-e-2",
+        "label": "體液狀態",
+        "cost": 10,
+        "result": "黏膜濕潤、無明顯水腫，頸靜脈未怒張。"
+      },
+      {
+        "id": "inpatient-catalog-acute-interstitial-nephritis-drug-e-3",
+        "label": "腹部與腰部",
+        "cost": 10,
+        "result": "腹部柔軟，雙側腎區無明顯敲痛。"
+      },
+      {
+        "id": "inpatient-catalog-acute-interstitial-nephritis-drug-e-4",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "呼吸音清晰，無囉音或哮鳴。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-acute-interstitial-nephritis-drug-diff-1",
+      "name": "ATN",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-acute-interstitial-nephritis-drug-diff-2",
+      "name": "腎前性AKI",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-acute-interstitial-nephritis-drug-diff-3",
+      "name": "腎盂腎炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-acute-interstitial-nephritis-drug-diff-4",
+      "name": "腎絲球疾病",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "acute-interstitial-nephritis-drug",
+    "name": "藥物急性間質性腎炎",
+    "englishName": "Acute interstitial nephritis",
+    "keyClues": [
+      "新藥暴露後數日肌酸酐上升",
+      "發燒合併皮疹",
+      "嗜酸性球增多與無菌膿尿",
+      "血壓與灌流相對穩定"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-acute-interstitial-nephritis-drug-inv-1",
+      "name": "尿液分析與沉渣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球增多、少量蛋白尿，細菌培養陰性，見嗜酸性球。",
+      "interpretation": "無菌膿尿提示腎臟發炎而非單純細菌感染。"
+    },
+    {
+      "id": "inpatient-catalog-acute-interstitial-nephritis-drug-inv-2",
+      "name": "全血球計數含分類",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球上升，嗜酸性球比例明顯增加。",
+      "interpretation": "支持過敏性發炎反應。"
+    },
+    {
+      "id": "inpatient-catalog-acute-interstitial-nephritis-drug-inv-3",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐較住院時上升約兩倍，鉀離子略高。",
+      "interpretation": "符合急性腎損傷，需追蹤趨勢與電解質。"
+    },
+    {
+      "id": "inpatient-catalog-acute-interstitial-nephritis-drug-inv-4",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 60,
+      "result": "雙腎大小正常、回音略增，無水腎或阻塞。",
+      "interpretation": "排除阻塞性原因。"
+    },
+    {
+      "id": "inpatient-catalog-acute-interstitial-nephritis-drug-inv-5",
+      "name": "尿液與血培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "培養無細菌生長。",
+      "interpretation": "降低腎盂腎炎與敗血症可能性。"
+    },
+    {
+      "id": "inpatient-catalog-acute-interstitial-nephritis-drug-inv-6",
+      "name": "用藥時序檢視",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 20,
+      "result": "新抗生素起始與症狀、肌酸酐上升時序吻合。",
+      "interpretation": "藥物誘發反應的關鍵線索。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用可疑藥物並記錄過敏/不良反應，改用替代治療與原感染團隊討論",
+      "監測尿量、肌酸酐與電解質，避免其他腎毒性藥物與顯影劑",
+      "評估類固醇使用時機與腎臟切片必要性"
+    ],
+    "disposition": "病房續住院監測，腎功能惡化或電解質異常時升級照護",
+    "avoid": [
+      "繼續使用可疑藥物觀察",
+      "未評估即給予大量輸液或利尿劑"
+    ],
+    "consultation": [
+      "腎臟科",
+      "藥師/藥物不良反應評估"
+    ],
+    "followUp": [
+      "每日肌酸酐、電解質與尿量",
+      "出院後腎功能追蹤與用藥警示教育"
+    ],
+    "redFlags": [
+      "尿量明顯減少或無尿",
+      "高血鉀、呼吸困難",
+      "皮疹惡化合併黏膜侵犯"
+    ]
+  },
+  "explanation": "新藥暴露後出現發燒、皮疹、嗜酸性球增多、無菌膿尿與肌酸酐上升，時序與臨床表現指向藥物引起的腎間質發炎。需與腎小管壞死、腎前性損傷、腎盂腎炎及腎絲球疾病區分；停用可疑藥物是最重要的第一步，並由腎臟科評估是否需要類固醇或切片。",
+  "sources": [
+    {
+      "title": "KDIGO Guidelines on AKI",
+      "publisher": "KDIGO",
+      "url": "https://kdigo.org/wp-content/uploads/2017/04/KDIGO-AKI-Guideline_Cass-2014.pdf",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

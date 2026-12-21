@@ -1,0 +1,267 @@
+{
+  "id": "inpatient-catalog-sodium-correction-ods",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "鈉矯正後構音障礙無力",
+  "chiefComplaint": "「低鈉治療兩天後講話含糊、四肢無力。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "營養與再餵食",
+    "住院併發症",
+    "電解質",
+    "神經",
+    "營養"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "慢性低鈉",
+      "營養不良",
+      "酒精使用史"
+    ],
+    "medications": [
+      "高張鹽水/輸液治療"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "慢性低鈉病患快速矯正兩天後出現構音障礙、吞嚥困難與四肢無力，營養不良且有酒精使用史。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        84,
+        104
+      ],
+      "sbp": [
+        118,
+        142
+      ],
+      "dbp": [
+        68,
+        88
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "鈉上升速度",
+        "cost": 5,
+        "result": "24小時內鈉上升超過10，兩日累計大幅上升。"
+      },
+      {
+        "id": "h2",
+        "label": "神經症狀時序",
+        "cost": 5,
+        "result": "矯正後兩天遲發構音與無力。"
+      },
+      {
+        "id": "h3",
+        "label": "營養酒精風險",
+        "cost": 5,
+        "result": "長期進食差、飲酒。"
+      },
+      {
+        "id": "h4",
+        "label": "局部症狀",
+        "cost": 5,
+        "result": "四肢對稱無力，非單側。"
+      },
+      {
+        "id": "h5",
+        "label": "血糖藥物",
+        "cost": 5,
+        "result": "無低血糖或新鎮靜藥。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "言語吞嚥",
+        "cost": 10,
+        "result": "構音障礙，吞嚥嗆咳。"
+      },
+      {
+        "id": "e2",
+        "label": "肢體肌力",
+        "cost": 10,
+        "result": "四肢對稱無力，反射亢進。"
+      },
+      {
+        "id": "e3",
+        "label": "意識",
+        "cost": 10,
+        "result": "清醒但反應慢，情緒不穩。"
+      },
+      {
+        "id": "e4",
+        "label": "眼球運動",
+        "cost": 10,
+        "result": "眼球運動受限。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-sodium-correction-ods-diff-1",
+      "name": "中風",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-sodium-correction-ods-diff-2",
+      "name": "敗血腦病",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-sodium-correction-ods-diff-3",
+      "name": "藥物鎮靜",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-sodium-correction-ods-diff-4",
+      "name": "低血糖",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "sodium-correction-ods",
+    "name": "低鈉矯正過快滲透性脫髓鞘",
+    "englishName": "Osmotic demyelination from rapid sodium correction",
+    "keyClues": [
+      "鈉上升速度過快",
+      "遲發神經症狀",
+      "營養不良酒精風險",
+      "對稱性無力構音障礙"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "鈉趨勢紀錄核對",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "矯正速度超過建議上限。",
+      "interpretation": "建立因果時序。"
+    },
+    {
+      "id": "inv-2",
+      "name": "腦部 MRI",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "橋腦中央脫髓鞘訊號。",
+      "interpretation": "支持滲透性脫髓鞘，早期可陰性。"
+    },
+    {
+      "id": "inv-3",
+      "name": "電解質、血糖與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鈉已正常，血糖正常。",
+      "interpretation": "排除其他代謝原因。"
+    },
+    {
+      "id": "inv-4",
+      "name": "神經學與吞嚥評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "假性球麻痺與四肢無力。",
+      "interpretation": "防嗆與復健規劃。"
+    },
+    {
+      "id": "inv-5",
+      "name": "營養評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "嚴重營養不良。",
+      "interpretation": "高風險因子確認。"
+    },
+    {
+      "id": "inv-6",
+      "name": "腦部影像血管評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "無急性梗塞。",
+      "interpretation": "排除中風。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "神經科諮詢，支持治療與防嗆、呼吸監測",
+      "檢討鈉矯正速率與監測流程，避免再次快速變動",
+      "復健、營養與吞嚥治療介入"
+    ],
+    "disposition": "住院高依賴監測，吞嚥呼吸惡化轉加護病房",
+    "avoid": [
+      "勿再次快速調整鈉濃度",
+      "勿經口進食未評估吞嚥"
+    ],
+    "consultation": [
+      "神經科",
+      "復健科",
+      "營養團隊"
+    ],
+    "followUp": [
+      "神經功能與吞嚥追蹤",
+      "低鈉矯正流程檢討"
+    ],
+    "redFlags": [
+      "呼吸困難、嗆咳肺炎",
+      "意識下降"
+    ]
+  },
+  "explanation": "慢性低鈉快速上升後遲發構音障礙、四肢無力，合併營養不良酒精風險，符合滲透性脫髓鞘。中風多單側急性；敗血腦病有感染；鎮靜藥與低血糖可排除。重點在預防：矯正速率上限與頻繁監測，發生後以支持復健為主。",
+  "sources": [
+    {
+      "title": "Intravenous fluid therapy in adults in hospital: NICE Clinical Guidelines No. 174",
+      "publisher": "National Institute for Health and Care Excellence",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554180/",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

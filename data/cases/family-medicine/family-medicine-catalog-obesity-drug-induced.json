@@ -1,0 +1,288 @@
+{
+  "id": "family-medicine-catalog-obesity-drug-induced",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "服抗精神病藥後增重12公斤",
+  "chiefComplaint": "「開始吃精神科藥之後，我一年胖了12公斤，血糖也變高。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肥胖",
+    "藥物致胖",
+    "代謝監測",
+    "精神科協調"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      55
+    ],
+    "sex": "any",
+    "background": [
+      "精神疾病穩定治療中"
+    ],
+    "medications": [
+      "抗精神病藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人病患因精神疾病穩定服藥，近一年體重明顯增加、血糖血脂惡化，擔心停藥會復發又怕代謝問題，來門診協調。",
+    "vitals": {
+      "temp": [
+        36.4,
+        36.9
+      ],
+      "hr": [
+        72,
+        90
+      ],
+      "sbp": [
+        128,
+        144
+      ],
+      "dbp": [
+        82,
+        94
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "體重時序",
+        "cost": 5,
+        "result": "服藥前體重穩定，服藥後食慾增加，一年增重12公斤。"
+      },
+      {
+        "id": "history-2",
+        "label": "精神狀態",
+        "cost": 5,
+        "result": "症狀穩定、規律回診，無自傷意念。"
+      },
+      {
+        "id": "history-3",
+        "label": "飲食活動",
+        "cost": 5,
+        "result": "嗜睡、活動減少，含糖飲料與宵夜增加。"
+      },
+      {
+        "id": "history-4",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無怕冷、紫紋、月經明顯異常或乳漏。"
+      },
+      {
+        "id": "history-5",
+        "label": "其他藥物",
+        "cost": 5,
+        "result": "未用類固醇或荷爾蒙藥物。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "BMI與腰圍",
+        "cost": 10,
+        "result": "BMI與腰圍明顯增加。"
+      },
+      {
+        "id": "exam-2",
+        "label": "血壓量測",
+        "cost": 10,
+        "result": "血壓偏高。"
+      },
+      {
+        "id": "exam-3",
+        "label": "皮膚與外觀",
+        "cost": 10,
+        "result": "無滿月臉或寬大紫紋。"
+      },
+      {
+        "id": "exam-4",
+        "label": "甲狀腺檢查",
+        "cost": 10,
+        "result": "無腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-obesity-drug-induced-diff-1",
+      "name": "甲低",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-obesity-drug-induced-diff-2",
+      "name": "庫欣",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-obesity-drug-induced-diff-3",
+      "name": "憂鬱暴食",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-obesity-drug-induced-diff-4",
+      "name": "多囊卵巢",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "obesity-drug-induced",
+    "name": "藥物致體重增加",
+    "englishName": "Drug-induced weight gain",
+    "keyClues": [
+      "體重增加與抗精神病藥啟動時間相關",
+      "血糖血脂同步惡化",
+      "精神症狀目前穩定，不宜自行停藥",
+      "需與精神科協調換藥與代謝監測"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "藥物史與時間軸核對",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 15,
+      "result": "增重在藥物啟動/調整後開始，食慾增加。",
+      "interpretation": "支持藥物貢獻，需精神科共同評估。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "血糖/HbA1c",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 120,
+      "result": "HbA1c落在糖尿病前期至偏高範圍。",
+      "interpretation": "代謝監測核心指標。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "血脂檢查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "三酸甘油酯升高、HDL偏低。",
+      "interpretation": "心代謝風險評估。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "血壓與腰圍",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "血壓與腰圍偏高。",
+      "interpretation": "代謝症候群追蹤。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "甲狀腺功能（TSH）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 120,
+      "result": "TSH正常。",
+      "interpretation": "排除甲低為主因。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "肝功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "ALT輕度升高。",
+      "interpretation": "脂肪肝風險評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "與精神科協調評估換藥或調整治療，絕不自行停藥",
+      "代謝監測、飲食運動與含糖飲料戒除，必要時評估減重藥物"
+    ],
+    "avoid": [
+      "避免自行停抗精神病藥導致復發",
+      "避免含糖飲料與久坐"
+    ],
+    "consultation": [
+      "精神科",
+      "營養師"
+    ],
+    "disposition": "家庭醫學科與精神科共同追蹤",
+    "followUp": [
+      "體重、腰圍、血糖血脂定期追蹤",
+      "精神症狀與藥物副作用追蹤"
+    ],
+    "redFlags": [
+      "精神症狀惡化、自傷意念或血糖明顯升高應立即就醫"
+    ]
+  },
+  "explanation": "增重與抗精神病藥時間相關、食慾增加且代謝指標惡化，符合藥物致體重增加；甲低、庫欣、憂鬱暴食與多囊卵巢未見主導證據。處理原則是精神穩定與代謝健康並重，由兩科協調而非自行停藥。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Hypertension, Cardiovascular, Diabetes and Obesity Prevention and Management Guidelines",
+      "publisher": "World Health Organization",
+      "url": "https://extranet.who.int/ncdccs/Data/COK_D1_NCD%20guidelines%20Green%20book%202013%20final%20no%20cover.pdf",
+      "sourceRegion": "global",
+      "country": "International",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、必要檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄（catalog）主題合成原創病例，病患敘述、檢查結果與數值皆為教學用虛構，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置建議。"
+  }
+}

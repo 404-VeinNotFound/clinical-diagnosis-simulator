@@ -1,0 +1,265 @@
+{
+  "id": "inpatient-catalog-atn-aki-sepsis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "敗血性休克後肌酸酐持續上升",
+  "chiefComplaint": "護理師：「血壓穩定些了，但尿還是很少，肌酸酐一直升。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腎臟",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "敗血症",
+      "糖尿病"
+    ],
+    "medications": [
+      "抗生素治療中"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病患敗血性休克治療後血壓改善，但少尿持續、肌酸酐上升，出現水腫與酸中毒。",
+    "vitals": {
+      "temp": [
+        37.4,
+        38.3
+      ],
+      "hr": [
+        96,
+        116
+      ],
+      "sbp": [
+        104,
+        128
+      ],
+      "dbp": [
+        58,
+        76
+      ],
+      "spo2": [
+        93,
+        96
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "休克經過",
+        "cost": 5,
+        "result": "數日前敗血性休克，曾需升壓藥。"
+      },
+      {
+        "id": "h2",
+        "label": "尿量變化",
+        "cost": 5,
+        "result": "少尿持續，補液後改善有限。"
+      },
+      {
+        "id": "h3",
+        "label": "水腫與喘",
+        "cost": 5,
+        "result": "下肢水腫，平躺輕喘。"
+      },
+      {
+        "id": "h4",
+        "label": "用藥暴露",
+        "cost": 5,
+        "result": "使用多種抗生素與顯影劑。"
+      },
+      {
+        "id": "h5",
+        "label": "尿路症狀",
+        "cost": 5,
+        "result": "導尿管通暢，無下腹脹。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "水分狀態",
+        "cost": 10,
+        "result": "頸靜脈怒張，下肢水腫。"
+      },
+      {
+        "id": "e2",
+        "label": "肺部檢查",
+        "cost": 10,
+        "result": "肺底囉音，血氧稍低。"
+      },
+      {
+        "id": "e3",
+        "label": "導尿管檢查",
+        "cost": 10,
+        "result": "管路通暢，尿量少、尿色混濁。"
+      },
+      {
+        "id": "e4",
+        "label": "灌流狀態",
+        "cost": 10,
+        "result": "末梢溫暖，血壓已改善。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-atn-aki-sepsis-diff-1",
+      "name": "腎前性AKI",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-atn-aki-sepsis-diff-2",
+      "name": "間質性腎炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-atn-aki-sepsis-diff-3",
+      "name": "阻塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-atn-aki-sepsis-diff-4",
+      "name": "腎絲球疾病",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "atn-aki-sepsis",
+    "name": "敗血症相關急性腎小管壞死",
+    "englishName": "Acute tubular necrosis",
+    "keyClues": [
+      "敗血性休克後肌酸酐持續上升",
+      "少尿對補液反應差",
+      "泥棕色顆粒圓柱",
+      "FENa高"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "尿沉渣顯微鏡檢查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 60,
+      "result": "泥棕色顆粒圓柱與腎小管上皮細胞。",
+      "interpretation": "支持腎小管損傷。"
+    },
+    {
+      "id": "inv-2",
+      "name": "尿鈉/FENa與尿滲透壓",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 60,
+      "result": "FENa高，尿濃縮能力差。",
+      "interpretation": "腎小管保留鈉水功能受損。"
+    },
+    {
+      "id": "inv-3",
+      "name": "腎功能、電解質與酸鹼",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "肌酸酐持續上升，高鉀與代謝性酸中毒。",
+      "interpretation": "評估透析適應症與併發症。"
+    },
+    {
+      "id": "inv-4",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "腎臟大小正常，無腎盂擴張。",
+      "interpretation": "阻塞較不像。"
+    },
+    {
+      "id": "inv-5",
+      "name": "CBC、乳酸與感染指標",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "白血球下降中，乳酸正常化。",
+      "interpretation": "感染改善但腎損傷持續。"
+    },
+    {
+      "id": "inv-6",
+      "name": "藥物濃度與腎毒性檢視",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 90,
+      "result": "部分藥物需依腎功能調整。",
+      "interpretation": "避免二次腎損傷。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "支持治療、嚴格水分平衡，避免過量輸液與腎毒藥",
+      "依腎功能調整藥物劑量，監測鉀與酸鹼",
+      "腎臟科評估透析適應症：難治高鉀、酸中毒、水分過量或尿毒症狀"
+    ],
+    "disposition": "高依賴或加護監測，視電解質與氧合",
+    "avoid": [
+      "勿持續大量輸液期待尿量而造成肺水腫",
+      "勿未調整腎清除藥物劑量"
+    ],
+    "consultation": [
+      "腎臟科",
+      "重症醫學科",
+      "藥師"
+    ],
+    "followUp": [
+      "肌酸酐、尿量、鉀與酸鹼趨勢",
+      "透析需求與腎恢復追蹤"
+    ],
+    "redFlags": [
+      "喘加劇、血氧下降",
+      "高鉀心電圖變化、意識改變"
+    ]
+  },
+  "explanation": "敗血性休克後少尿持續、補液反應差、泥棕色顆粒圓柱與FENa高，符合急性腎小管壞死。腎前性AKI尿鈉低且補液改善；間質性腎炎常與藥物過敏表現相關；阻塞影像可排除；腎絲球疾病尿沉渣有紅血球圓柱/蛋白尿。支持治療與透析適應症評估是重點。",
+  "sources": [
+    {
+      "title": "KDIGO Guidelines on AKI",
+      "publisher": "KDIGO",
+      "url": "https://kdigo.org/wp-content/uploads/2017/04/KDIGO-AKI-Guideline_Cass-2014.pdf",
+      "sourceRegion": "global",
+      "country": "International",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

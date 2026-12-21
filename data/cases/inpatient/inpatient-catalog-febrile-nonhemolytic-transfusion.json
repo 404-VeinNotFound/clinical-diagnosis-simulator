@@ -1,0 +1,263 @@
+{
+  "id": "inpatient-catalog-febrile-nonhemolytic-transfusion",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "輸血中發冷發燒但血壓穩定",
+  "chiefComplaint": "「輸血輸到一半開始發冷，抖得很厲害。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "輸血",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "貧血住院治療"
+    ],
+    "medications": [
+      "紅血球輸注中"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病患輸注紅血球期間出現寒顫與體溫上升，但血壓呼吸穩定、無腰痛與深色尿，護理師暫停輸血並通知醫師與血庫。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39
+      ],
+      "hr": [
+        96,
+        112
+      ],
+      "sbp": [
+        118,
+        136
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發作時程",
+        "cost": 5,
+        "result": "輸血中逐漸發冷，體溫上升超過一度。"
+      },
+      {
+        "id": "h2",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無腰痛、胸痛、呼吸困難或皮疹。"
+      },
+      {
+        "id": "h3",
+        "label": "尿液變化",
+        "cost": 5,
+        "result": "尿色正常，無深茶色尿。"
+      },
+      {
+        "id": "h4",
+        "label": "既往反應",
+        "cost": 5,
+        "result": "過去輸血曾有輕微發燒。"
+      },
+      {
+        "id": "h5",
+        "label": "感染徵象",
+        "cost": 5,
+        "result": "輸血前無發燒咳嗽或排尿疼痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "生命徵象",
+        "cost": 10,
+        "result": "發燒心跳快，血壓與血氧穩定。"
+      },
+      {
+        "id": "e2",
+        "label": "肺部檢查",
+        "cost": 10,
+        "result": "肺音清澈，無喘鳴囉音。"
+      },
+      {
+        "id": "e3",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "無蕁麻疹、潮紅或血管水腫。"
+      },
+      {
+        "id": "e4",
+        "label": "腹部腰部",
+        "cost": 10,
+        "result": "無腰部壓痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-febrile-nonhemolytic-transfusion-diff-1",
+      "name": "急性溶血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-febrile-nonhemolytic-transfusion-diff-2",
+      "name": "細菌污染",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-febrile-nonhemolytic-transfusion-diff-3",
+      "name": "敗血症",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-febrile-nonhemolytic-transfusion-diff-4",
+      "name": "TRALI",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "febrile-nonhemolytic-transfusion",
+    "name": "發熱性非溶血性輸血反應",
+    "englishName": "Febrile nonhemolytic transfusion reaction",
+    "keyClues": [
+      "體溫上升",
+      "排除溶血感染",
+      "白血球抗體/細胞激素",
+      "輸血中體溫上升",
+      "無低血壓與溶血徵象"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血庫輸血反應調查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血型與交叉配血複查無誤，血袋外觀正常。",
+      "interpretation": "先排除血型不合等危險原因。"
+    },
+    {
+      "id": "inv-2",
+      "name": "DAT 與溶血檢驗",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "DAT 陰性，LDH、膽紅素無溶血變化。",
+      "interpretation": "不支持急性溶血。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC 與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "血紅素與肌酸酐穩定。",
+      "interpretation": "無溶血或腎損傷證據。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血液與血袋培養（視需要）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "初步培養無細菌生長。",
+      "interpretation": "排除細菌污染。"
+    },
+    {
+      "id": "inv-5",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無血紅素尿徵象。",
+      "interpretation": "與溶血反應區分。"
+    },
+    {
+      "id": "inv-6",
+      "name": "胸部影像（若呼吸症狀）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "肺野清澈。",
+      "interpretation": "無 TRALI 樣浸潤。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "暫停輸血並評估 ABC，立即通知血庫完成調查",
+      "給予退燒藥並監測體溫血壓",
+      "是否續輸或更換血品依血庫規範與症狀決定"
+    ],
+    "disposition": "住院病房觀察至症狀緩解",
+    "avoid": [
+      "勿在未排除溶血與污染前自行續輸",
+      "勿忽略體溫上升只當一般發燒"
+    ],
+    "consultation": [
+      "血庫/輸血醫學"
+    ],
+    "followUp": [
+      "體溫與生命徵象追蹤",
+      "未來使用減白血球血品評估"
+    ],
+    "redFlags": [
+      "低血壓、腰痛、深色尿",
+      "呼吸困難或血氧下降"
+    ]
+  },
+  "explanation": "輸血中發燒寒顫但血壓穩定、無溶血與肺部徵象，血庫調查排除不合與污染後，符合發熱性非溶血性反應。急性溶血與細菌污染可致休克溶血，TRALI 以低血氧浸潤為主，皆須先排除。暫停評估、退燒與血庫確認是原則。",
+  "sources": [
+    {
+      "title": "檢驗暨輸血手冊",
+      "publisher": "大林慈濟醫院",
+      "url": "https://dalin.tzuchi-healthcare.org.tw/images/42aaa/00C301_%E6%AA%A2%E9%A9%97%E6%9A%A8%E8%BC%B8%E8%A1%80%E6%89%8B%E5%86%8A-%E7%AC%AC11%E7%89%88_0f0a3.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

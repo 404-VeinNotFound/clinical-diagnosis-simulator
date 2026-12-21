@@ -1,0 +1,264 @@
+{
+  "id": "emergency-catalog-em-inf-12",
+  "version": 1,
+  "setting": "emergency",
+  "title": "發燒右上腹痛合併眼痛視力模糊",
+  "chiefComplaint": "「醫生，我發燒、右上肚子痛好幾天，今天眼睛痛、看東西模糊。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "diabetes",
+    "eye-pain",
+    "infection",
+    "liver-abscess",
+    "metastatic-infection"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      75
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "糖尿病患者發燒、右上腹痛與倦怠數日，今日出現眼痛與視力模糊，家人擔心感染擴散。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.6
+      ],
+      "hr": [
+        104,
+        126
+      ],
+      "sbp": [
+        100,
+        124
+      ],
+      "dbp": [
+        60,
+        78
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發燒腹痛",
+        "cost": 5,
+        "result": "五天高燒寒顫，右上腹悶痛，食慾差。"
+      },
+      {
+        "id": "history-2",
+        "label": "眼睛症狀",
+        "cost": 5,
+        "result": "今晨右眼疼痛、紅、視力模糊，畏光。"
+      },
+      {
+        "id": "history-3",
+        "label": "糖尿病史",
+        "cost": 5,
+        "result": "糖尿病控制不佳，近期血糖常超過 250 mg/dL。"
+      },
+      {
+        "id": "history-4",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "倦怠、尿量稍減，無咳嗽或頭痛頸僵。"
+      },
+      {
+        "id": "history-5",
+        "label": "飲食旅遊",
+        "cost": 5,
+        "result": "無生食或旅遊史，無膽結石病史。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "右上腹壓痛、肝區敲痛，墨菲氏徵象不明顯。"
+      },
+      {
+        "id": "exam-2",
+        "label": "眼睛檢查",
+        "cost": 10,
+        "result": "右眼結膜充血、角膜混濁，前房混濁，視力明顯下降。"
+      },
+      {
+        "id": "exam-3",
+        "label": "全身外觀",
+        "cost": 10,
+        "result": "皮膚溫熱、倦怠，鞏膜輕微黃染。"
+      },
+      {
+        "id": "exam-4",
+        "label": "神經檢查",
+        "cost": 10,
+        "result": "意識清楚，無局部缺損，頸部柔軟。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-inf-12-diff-1",
+      "name": "急性膽囊炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-12-diff-2",
+      "name": "膽管炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-12-diff-3",
+      "name": "肝癌壞死",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-12-diff-4",
+      "name": "阿米巴肝膿瘍",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "em-inf-12",
+    "name": "克雷伯氏菌肝膿瘍併眼內炎風險",
+    "englishName": "Klebsiella pneumoniae liver abscess",
+    "keyClues": [
+      "糖尿病",
+      "發燒右上腹痛",
+      "眼痛視力下降提示轉移感染"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "肝右葉約 6 公分多房性液體病灶，膽囊正常。",
+      "interpretation": "定位肝內病灶並排除膽囊炎。"
+    },
+    {
+      "id": "inv-2",
+      "name": "腹部顯影 CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 90,
+      "result": "肝膿瘍樣病灶環狀增強，膽管無擴張。",
+      "interpretation": "評估引流與其他腹部來源。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "血液培養長出革蘭氏陰性桿菌，鑑定為克雷伯氏肺炎桿菌。",
+      "interpretation": "菌血症與轉移感染風險評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "肝功能與血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "鹼性磷酸酶上升，血糖 296 mg/dL，糖化血色素偏高。",
+      "interpretation": "糖尿病控制差是重要危險因子。"
+    },
+    {
+      "id": "inv-5",
+      "name": "眼科緊急評估",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "眼內發炎、玻璃體混濁，符合感染性眼內炎表現。",
+      "interpretation": "需緊急眼科處置以保存視力。"
+    },
+    {
+      "id": "inv-6",
+      "name": "胸部與腦部影像評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "胸部無明顯病灶，腦部影像無膿瘍。",
+      "interpretation": "尋找其他轉移感染部位。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "抽培養後盡早廣效抗生素，敗血症復甦並控制血糖。",
+      "感染科與介入放射科評估膿瘍引流，眼科緊急處置眼內感染。",
+      "系統性尋找轉移感染（眼、肺、腦），監測器官功能。"
+    ],
+    "avoid": [
+      "避免忽略眼痛視力變化而延遲眼科會診。",
+      "不要只治療腹部病灶而未評估轉移感染。"
+    ],
+    "consultation": [
+      "感染科",
+      "眼科",
+      "介入放射科",
+      "腸胃肝膽科"
+    ],
+    "disposition": "住院治療，必要時加護監測。",
+    "followUp": [
+      "追蹤影像與視力恢復，糖尿病長期控制。",
+      "評估大腸鏡尋找腸道來源。"
+    ],
+    "redFlags": [
+      "視力急遽惡化、頭痛意識改變",
+      "高燒不退或血壓下降"
+    ]
+  },
+  "explanation": "糖尿病患者肝膿瘍合併眼痛視力下降，提示克雷伯氏菌侵襲性症候群與轉移性眼內炎；台灣此病原並不少見。除了抗生素與引流評估，緊急眼科處置與尋找其他轉移部位同等重要，需與膽囊炎、膽管炎和肝癌壞死區分。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "克雷伯氏肺炎桿菌肝膿瘍的全方位處理",
+      "publisher": "臺北榮民總醫院感染科",
+      "url": "https://wd.vghtpe.gov.tw/inf/Fpage.action?muid=19478&fid=17523",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例情節為合成原創，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄的主題、關鍵線索與來源方向合成原創病例，病患情節為虛構且已去識別化，未複製來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

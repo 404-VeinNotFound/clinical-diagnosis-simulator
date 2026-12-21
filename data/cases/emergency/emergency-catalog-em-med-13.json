@@ -1,0 +1,296 @@
+{
+  "id": "emergency-catalog-em-med-13",
+  "version": 1,
+  "setting": "emergency",
+  "title": "噁心、看東西有黃暈、心跳變慢",
+  "chiefComplaint": "「我最近吃不下、想吐，看燈光有黃色光暈，心跳好像很慢。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心搏過緩",
+    "視覺黃暈",
+    "藥物安全",
+    "心衰竭"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "心臟衰竭",
+      "心房顫動",
+      "近期腹瀉與腎功能變差"
+    ],
+    "medications": [
+      "digoxin",
+      "利尿劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一名老年心衰竭病患近幾天噁心、食慾差、視覺黃暈並覺得心跳過慢；近期腹瀉且腎功能變差，家屬陪同就醫。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.0
+      ],
+      "hr": [
+        38,
+        56
+      ],
+      "sbp": [
+        96,
+        128
+      ],
+      "dbp": [
+        56,
+        80
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "症狀經過",
+        "cost": 5,
+        "result": "三天來噁心、食慾差，看東西帶黃綠色光暈，頭暈無力。"
+      },
+      {
+        "id": "history-2",
+        "label": "近期變化",
+        "cost": 5,
+        "result": "腹瀉數日、喝水少，門診抽血顯示腎功能變差，藥物未調整。"
+      },
+      {
+        "id": "history-3",
+        "label": "心臟症狀",
+        "cost": 5,
+        "result": "心跳感覺很慢、偶有漏跳感；無胸痛，呼吸稍喘。"
+      },
+      {
+        "id": "history-4",
+        "label": "用藥核對",
+        "cost": 5,
+        "result": "digoxin與利尿劑照常服用；近期無新增抗生素或心律藥。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "無甲狀腺疾病史；過去心跳曾偏快而使用此藥控制。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "心臟檢查",
+        "cost": 10,
+        "result": "心跳緩慢不規則，可聞漏跳，無明顯雜音。"
+      },
+      {
+        "id": "exam-2",
+        "label": "意識與視覺",
+        "cost": 10,
+        "result": "意識清楚但疲倦，自述視覺黃暈。"
+      },
+      {
+        "id": "exam-3",
+        "label": "皮膚與灌流",
+        "cost": 10,
+        "result": "皮膚微涼，黏膜乾燥。"
+      },
+      {
+        "id": "exam-4",
+        "label": "肺部與四肢",
+        "cost": 10,
+        "result": "肺底輕微囉音，雙下肢輕度水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-med-13-diff-1",
+      "name": "病竇症候群",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "心搏過緩原因之一"
+      ],
+      "opposingFeatures": [
+        "合併噁心、視覺黃暈與藥物暴露，較支持藥物毒性"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-13-diff-2",
+      "name": "beta阻斷劑過量",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "心搏過緩與傳導阻滯可重疊"
+      ],
+      "opposingFeatures": [
+        "藥袋未見beta阻斷劑，仍須核對"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-13-diff-3",
+      "name": "高血鉀",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "傳導異常原因之一"
+      ],
+      "opposingFeatures": [
+        "須檢驗排除，且可與藥物毒性疊加"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-13-diff-4",
+      "name": "甲狀腺功能低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "心搏過緩原因之一"
+      ],
+      "opposingFeatures": [
+        "無怕冷、體重增加等典型表現"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-med-13",
+    "name": "毛地黃毒性",
+    "englishName": "Digoxin toxicity",
+    "keyClues": [
+      "狹窄治療窗",
+      "心搏過緩與傳導阻滯",
+      "電解質異常促發"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "心電圖與連續監測",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "心搏過緩合併傳導阻滯與心室早期收縮，ST段呈下垂型變化。",
+      "interpretation": "傳導與異位搏動並存是此藥毒性的重要心電圖線索。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "digoxin血中濃度",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "濃度高於治療範圍。",
+      "interpretation": "支持蓄積；仍須與症狀、電解質與腎功能併讀。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "鉀、鎂、鈣與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 45,
+      "result": "鉀鎂偏低，肌酸酐上升。",
+      "interpretation": "電解質異常與腎功能下降共同促發毒性。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "用藥交互作用核對",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "確認digoxin持續服用，利尿劑未調整，無新交互作用藥。",
+      "interpretation": "暴露持續而清除下降，是本案機轉。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "CBC與甲狀腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 90,
+      "result": "血紅素大致正常，甲狀腺功能未見明顯低下。",
+      "interpretation": "降低甲狀腺功能低下為心搏過緩主因的可能。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 60,
+      "result": "心室收縮功能下降，與已知心衰竭相符。",
+      "interpretation": "評估心衰竭狀態與後續治療規劃。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用digoxin並連續心律監測，備妥節律支持設備。",
+      "矯正鉀鎂等電解質並支持腎功能，密切追蹤濃度與心律。",
+      "會診心臟科與臨床毒物科，評估解毒治療與節律支持需求。"
+    ],
+    "avoid": [
+      "不要繼續服用digoxin",
+      "不要忽略低血鉀低血鎂的矯正",
+      "不要在未監測下給予抑制傳導的藥物"
+    ],
+    "consultation": [
+      "心臟科",
+      "臨床毒物科",
+      "藥師"
+    ],
+    "disposition": "住院心律監測，待心律與電解質穩定後出院調整藥物",
+    "followUp": [
+      "心臟科追蹤心衰竭與心律用藥",
+      "衛教腹瀉脫水時須及早回診評估藥物"
+    ],
+    "redFlags": [
+      "暈厥或意識改變",
+      "心跳更慢或出現持續心律不整",
+      "呼吸困難加重"
+    ]
+  },
+  "explanation": "老年心衰竭病患在腹瀉、腎功能變差與電解質異常背景下持續服用治療窗狹窄的digoxin，出現噁心、視覺黃暈、心搏過緩與傳導阻滯，符合毛地黃毒性。病竇症候群與beta阻斷劑過量缺乏全身症狀與暴露支持；高血鉀須檢驗排除；甲狀腺低下無典型表現。處置為停藥、監測、矯正電解質並評估解毒與節律支持。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Digoxin中毒之案例討論",
+      "publisher": "藥學雜誌（台灣藥學會）",
+      "url": "https://jtp.taiwan-pharma.org.tw/109/012.html",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

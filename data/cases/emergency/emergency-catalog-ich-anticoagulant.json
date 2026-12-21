@@ -1,0 +1,295 @@
+{
+  "id": "emergency-catalog-ich-anticoagulant",
+  "version": 1,
+  "setting": "emergency",
+  "title": "跌倒後頭痛、意識惡化，服用抗凝藥",
+  "chiefComplaint": "家屬表示：「跌倒撞到頭後一直頭痛，現在越來越叫不醒。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "頭痛",
+    "意識改變",
+    "跌倒",
+    "抗凝藥"
+  ],
+  "patient": {
+    "ageRange": [
+      70,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "心房顫動",
+      "高血壓"
+    ],
+    "medications": [
+      "口服抗凝血劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡病患跌倒撞擊頭部後頭痛加劇、反覆嘔吐，意識逐漸惡化；家屬表示長期服用抗凝血劑預防心房顫動中風。",
+    "vitals": {
+      "temp": [
+        36.2,
+        36.8
+      ],
+      "hr": [
+        62,
+        82
+      ],
+      "sbp": [
+        158,
+        188
+      ],
+      "dbp": [
+        84,
+        104
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "約三小時前在家跌倒撞擊頭部，起初清醒，之後頭痛加劇、嘔吐。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀特徵",
+        "cost": 5,
+        "result": "頭痛逐漸加重，近一小時嗜睡、反應變慢。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無單側無力明顯，但說話含糊；無抽搐。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "心房顫動長期服用抗凝血劑，今晨有服藥；無藥物過敏。"
+      },
+      {
+        "id": "history-5",
+        "label": "危險因子與接觸史",
+        "cost": 5,
+        "result": "無飲酒過量或新藥物；跌倒前無胸痛或暈厥。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "頭部與神經",
+        "cost": 10,
+        "result": "頭皮血腫，意識遲鈍，右側瞳孔略大於左側，左側肢體反應較弱。"
+      },
+      {
+        "id": "exam-2",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心跳不規則，雙肺大致清晰，血壓偏高。"
+      },
+      {
+        "id": "exam-3",
+        "label": "皮膚與四肢",
+        "cost": 10,
+        "result": "末梢溫暖，多處瘀青，無明顯骨折變形。"
+      },
+      {
+        "id": "exam-4",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部柔軟無壓痛，無明顯外傷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-ich-anticoagulant-diff-1",
+      "name": "硬腦膜下血腫",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-ich-anticoagulant-diff-2",
+      "name": "缺血中風",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-ich-anticoagulant-diff-3",
+      "name": "代謝腦病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-ich-anticoagulant-diff-4",
+      "name": "癲癇",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "ich-anticoagulant",
+    "name": "抗凝血劑相關腦出血",
+    "englishName": "Anticoagulant-associated ICH",
+    "keyClues": [
+      "CT出血擴大風險",
+      "INR高或DOAC史",
+      "抗凝藥服用史",
+      "意識逐漸惡化",
+      "出血擴大風險高"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "頭部電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "腦實質出血合併周邊水腫，中線輕度偏移。",
+      "interpretation": "證實出血與壓迫程度，決定逆轉與手術評估。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "凝血功能與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "凝血指標異常或抗凝藥效仍存在，腎功能略差。",
+      "interpretation": "評估逆轉劑選擇與藥物清除。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "藥物史確認",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "確認抗凝血劑種類與最後服藥時間。",
+      "interpretation": "逆轉策略取決於藥物種類與時間。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "血液常規與交叉配血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血紅素正常，血小板正常，已備血。",
+      "interpretation": "手術與出血處置基準。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "指尖血糖與生化",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血糖正常，電解質大致正常。",
+      "interpretation": "排除代謝因素造成意識改變。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "連續神經與血壓監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "意識持續遲鈍，血壓偏高。",
+      "interpretation": "出血擴大與顱內壓上升監測。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即監測呼吸道與意識，停用抗凝血劑，緊急會診神經外科與重症團隊。",
+      "依藥物種類與專科指示評估逆轉劑，受控降壓並處理顱內壓徵象。",
+      "入住加護病房，連續神經監測與追蹤影像，評估手術適應症。"
+    ],
+    "avoid": [
+      "避免繼續抗凝或給予抗血小板藥物",
+      "不要因初期清醒而低估延遲出血擴大風險"
+    ],
+    "consultation": [
+      "神經外科",
+      "重症醫學科",
+      "心臟內科"
+    ],
+    "disposition": "加護病房監測，視狀況手術評估",
+    "followUp": [
+      "抗凝治療重啟時機由專科評估",
+      "跌倒預防與居家安全評估"
+    ],
+    "redFlags": [
+      "意識再惡化、瞳孔不等大",
+      "嘔吐加劇、呼吸不規則",
+      "抽搐或無力加重"
+    ]
+  },
+  "explanation": "服用抗凝血劑的高齡病患頭部外傷後意識逐漸惡化，電腦斷層證實腦出血，抗凝藥效使出血擴大風險高。硬腦膜下血腫、缺血中風與代謝腦病為鑑別，影像與藥物史使方向明確。處置核心是停抗凝、逆轉評估、受控降壓與神經外科加護監測。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2023台灣腦中風學會自發性腦出血處置指引",
+      "publisher": "台灣腦中風學會",
+      "url": "https://www.stroke.org.tw/files/magazine/magN/05_04_003.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

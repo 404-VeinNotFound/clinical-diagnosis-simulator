@@ -1,0 +1,287 @@
+{
+  "id": "emergency-catalog-acute-respiratory-failure-nmd",
+  "version": 1,
+  "setting": "emergency",
+  "title": "漸進無力合併咳嗽無力與喘",
+  "chiefComplaint": "「我這幾天手腳越來越沒力，咳嗽咳不出痰，躺平就喘，講話也變小聲。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "無力",
+    "呼吸困難",
+    "神經急症",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      70
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人數日漸進四肢無力、吞嚥困難與呼吸困難送醫，咳嗽無力，血氧尚可但二氧化碳上升。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        96,
+        120
+      ],
+      "sbp": [
+        116,
+        142
+      ],
+      "dbp": [
+        70,
+        90
+      ],
+      "spo2": [
+        92,
+        97
+      ],
+      "rr": [
+        22,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "無力病程",
+        "cost": 5,
+        "result": "一週內四肢漸進無力，由下肢往上，爬樓梯困難。"
+      },
+      {
+        "id": "h2",
+        "label": "球部症狀",
+        "cost": 5,
+        "result": "吞嚥困難、講話含糊、咳嗽無力。"
+      },
+      {
+        "id": "h3",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "躺平喘、夜間驚醒，痰咳不出。"
+      },
+      {
+        "id": "h4",
+        "label": "前驅事件",
+        "cost": 5,
+        "result": "兩週前腹瀉，之後無力開始。"
+      },
+      {
+        "id": "h5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "手腳麻木輕微，無發燒胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "呼吸與咳嗽",
+        "cost": 10,
+        "result": "呼吸淺快，咳嗽弱，單次呼吸計數減少。"
+      },
+      {
+        "id": "e2",
+        "label": "肌力與反射",
+        "cost": 10,
+        "result": "四肢對稱無力，腱反射減弱至消失。"
+      },
+      {
+        "id": "e3",
+        "label": "球部功能",
+        "cost": 10,
+        "result": "吞嚥慢、聲音弱，顏面無力輕微。"
+      },
+      {
+        "id": "e4",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "呼吸音弱，肺底輕微囉音。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-acute-respiratory-failure-nmd-diff-1",
+      "name": "COPD",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與COPD重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-acute-respiratory-failure-nmd-diff-2",
+      "name": "氣喘",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與氣喘重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-acute-respiratory-failure-nmd-diff-3",
+      "name": "心衰竭",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與心衰竭重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-acute-respiratory-failure-nmd-diff-4",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與肺炎重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "acute-respiratory-failure-nmd",
+    "name": "神經肌肉呼吸衰竭",
+    "englishName": "Neuromuscular respiratory failure",
+    "keyClues": [
+      "FVC下降",
+      "球部症狀",
+      "血氣高碳酸"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "動脈／靜脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "二氧化碳滯留，呼吸性酸中毒，血氧輕微低。",
+      "interpretation": "通氣衰竭證據，血氧正常不能排除。"
+    },
+    {
+      "id": "inv-2",
+      "name": "肺活量 FVC 與負壓吸氣力",
+      "category": "respiratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "FVC 明顯下降並持續變差。",
+      "interpretation": "呼吸肌無力量化與插管時機評估。"
+    },
+    {
+      "id": "inv-3",
+      "name": "神經學詳細檢查",
+      "category": "examination",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "對稱上升無力、反射消失、感覺輕微異常。",
+      "interpretation": "指向周邊神經病變型態。"
+    },
+    {
+      "id": "inv-4",
+      "name": "電解質與生化",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "鉀磷鎂大致正常。",
+      "interpretation": "排除電解質無力。"
+    },
+    {
+      "id": "inv-5",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "肺容積小，輕微肺底塌陷，無大片肺炎。",
+      "interpretation": "評估吸入與肺塌陷。"
+    },
+    {
+      "id": "inv-6",
+      "name": "腰椎穿刺（安排）",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 60,
+      "result": "安排檢查，初步蛋白上升、細胞數正常。",
+      "interpretation": "支持發炎性神經病變，需專科判讀。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "持續監測呼吸肌功能與血氣，不要等血氧下降才處理通氣。",
+      "評估非侵襲通氣或插管時機，保護氣道防嗆咳。",
+      "加護病房與神經科會診，尋找並治療病因。"
+    ],
+    "avoid": [
+      "不要只看血氧忽略二氧化碳滯留",
+      "吞嚥困難時避免口服進食"
+    ],
+    "consultation": [
+      "神經內科",
+      "重症醫學",
+      "呼吸治療"
+    ],
+    "disposition": "加護病房住院，呼吸監測與病因治療",
+    "followUp": [
+      "復健與吞嚥評估",
+      "肺活量追蹤"
+    ],
+    "redFlags": [
+      "咳嗽更弱或痰咳不出",
+      "嗜睡或頭痛（高碳酸）",
+      "血氧下降"
+    ]
+  },
+  "explanation": "漸進對稱無力、反射消失、球部症狀與咳嗽無力，加上 FVC 下降與高碳酸血症，顯示神經肌肉呼吸衰竭。血氧可假性安心，通氣監測與早期氣道決策是關鍵。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2019 台灣急診醫學會可信賴專業活動(EPAs)第一版",
+      "publisher": "台灣急診醫學會",
+      "url": "https://tsem.blob.core.windows.net/newscontainer/%E5%8F%B0%E7%81%A3%E6%80%A5%E8%A8%BA%E9%86%AB%E5%AD%B8%E6%9C%83EPAs(%E5%85%AC%E5%91%8A).pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}
