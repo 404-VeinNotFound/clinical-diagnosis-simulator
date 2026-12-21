@@ -2,6 +2,8 @@
 
 供所有線上醫護人員日常刷題、回味臨床推理，並練習「下一步要查什麼、往哪個方向想」的互動病例訓練工具。
 
+**線上試玩：[https://404-veinnotfound.github.io/clinical-diagnosis-simulator/](https://404-veinnotfound.github.io/clinical-diagnosis-simulator/)**
+
 ## Goal
 
 讓醫護人員利用零碎時間反覆練習：
