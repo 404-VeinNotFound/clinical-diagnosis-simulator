@@ -22,10 +22,10 @@
 
 - 已採用 Vite + TypeScript + JSON，輸出純靜態網站。
 - 原型 18 案已由單檔 HTML 遷移為一案一 JSON。
-- 目前病例分布：急診 15 案、家醫／門診 3 案、住院併發症 0 案。
-- 遷移病例狀態皆為 `needs-review`，尚未補上正式來源。
+- 目前病例分布：急診 200 案、家醫／門診 200 案、住院併發症 200 案，總計 600 案可玩。
+- 全部病例狀態皆為 `needs-review`，正式發布前仍需人工醫學 review 與來源補強。
 - GitHub repo 已完成首次上傳至公開 repo `404-VeinNotFound/clinical-diagnosis-simulator` 的 `main`。
-- 尚未公開部署。
+- GitHub Pages 已啟用：<https://404-veinnotfound.github.io/clinical-diagnosis-simulator/>。目前先以 `gh-pages` branch 發布已 build 的靜態版本，不能直接以 Jekyll 發布 `main` 根目錄原始碼；後續可再改為 GitHub Actions 自動 build。
 
 ## Milestone 1：框架基礎
 
@@ -78,7 +78,7 @@
 
 ## Milestone 5：部署評估
 
-在 600 案基礎與玩法穩定後，再由 Chiazhen 決定是否部署，以及選擇 GitHub Pages、Cloudflare Pages、Netlify、Vercel 或其他方式。未經明確同意，不公開部署。
+GitHub Pages 已啟用。目前部署使用 `gh-pages` branch 的已 build 靜態版本，後續可再改為 GitHub Actions + Vite `dist/`，每次上線後實際開啟公開網址驗證三情境各 200 案與基本遊戲流程；未經明確同意，不改用其他公開部署方式。
 
 ## 開發規則
 

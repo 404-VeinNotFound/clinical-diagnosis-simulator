@@ -90,7 +90,7 @@ npm run preview
 - 全部病例狀態皆為 `needs-review`，正式發布前仍需人工醫學 review 與來源補強。
 - 查證目錄保存在 `data/case-catalog/`，可玩病例保存在 `data/cases/`。
 - 隨機出題採 shuffle-bag：同一情境的病例抽完一輪前不重複。
-- 尚未公開部署。
+- GitHub Pages 已啟用，公開網址為 <https://404-veinnotfound.github.io/clinical-diagnosis-simulator/>。目前先以 `gh-pages` branch 發布已 build 的靜態版本；不要直接以 Jekyll 發布 `main` 根目錄的原始 `index.html`。後續可再改為 GitHub Actions 自動 build Vite `dist/`。
 
 ## 重要聲明
 
