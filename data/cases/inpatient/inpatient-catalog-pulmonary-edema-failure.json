@@ -1,0 +1,273 @@
+{
+  "id": "inpatient-catalog-pulmonary-edema-failure",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "夜間端坐呼吸粉紅泡沫痰低血氧",
+  "chiefComplaint": "半夜喘到坐起來，咳粉紅色泡沫痰。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肺水腫",
+    "呼吸衰竭",
+    "心衰竭"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "心衰竭",
+      "高血壓",
+      "冠心病"
+    ],
+    "medications": [
+      "心衰竭藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "老年病人夜間突然端坐呼吸、粉紅泡沫痰、低血氧，血壓高、雙側濕囉音，團隊需立即評估急性肺水腫。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        112,
+        136
+      ],
+      "sbp": [
+        168,
+        198
+      ],
+      "dbp": [
+        92,
+        112
+      ],
+      "spo2": [
+        84,
+        92
+      ],
+      "rr": [
+        28,
+        38
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-pulmonary-edema-failure-h-1",
+        "label": "呼吸",
+        "cost": 5,
+        "result": "夜間端坐呼吸，平躺更喘。"
+      },
+      {
+        "id": "inpatient-catalog-pulmonary-edema-failure-h-2",
+        "label": "痰液",
+        "cost": 5,
+        "result": "粉紅泡沫痰。"
+      },
+      {
+        "id": "inpatient-catalog-pulmonary-edema-failure-h-3",
+        "label": "胸痛",
+        "cost": 5,
+        "result": "胸悶，無明顯壓迫痛。"
+      },
+      {
+        "id": "inpatient-catalog-pulmonary-edema-failure-h-4",
+        "label": "水腫體重",
+        "cost": 5,
+        "result": "下肢水腫，體重增加。"
+      },
+      {
+        "id": "inpatient-catalog-pulmonary-edema-failure-h-5",
+        "label": "誘因",
+        "cost": 5,
+        "result": "近期鹽分高、血壓控制差。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-pulmonary-edema-failure-e-1",
+        "label": "肺部",
+        "cost": 10,
+        "result": "雙側瀰漫濕囉音。"
+      },
+      {
+        "id": "inpatient-catalog-pulmonary-edema-failure-e-2",
+        "label": "頸靜脈心臟",
+        "cost": 10,
+        "result": "頸靜脈怒張，心跳快。"
+      },
+      {
+        "id": "inpatient-catalog-pulmonary-edema-failure-e-3",
+        "label": "水腫",
+        "cost": 10,
+        "result": "雙下肢水腫。"
+      },
+      {
+        "id": "inpatient-catalog-pulmonary-edema-failure-e-4",
+        "label": "灌流",
+        "cost": 10,
+        "result": "皮膚濕冷，焦慮喘促。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-pulmonary-edema-failure-diff-1",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-pulmonary-edema-failure-diff-2",
+      "name": "ARDS",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-pulmonary-edema-failure-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-pulmonary-edema-failure-diff-4",
+      "name": "氣喘",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "pulmonary-edema-failure",
+    "name": "急性肺水腫呼吸衰竭",
+    "englishName": "Acute pulmonary edema respiratory failure",
+    "keyClues": [
+      "端坐呼吸與粉紅泡沫痰",
+      "雙側濕囉音與頸靜脈怒張",
+      "血壓高、低血氧",
+      "心衰竭病史"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-pulmonary-edema-failure-inv-1",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心臟擴大、雙側肺水腫與肋膜積液。",
+      "interpretation": "支持心因性肺水腫。"
+    },
+    {
+      "id": "inpatient-catalog-pulmonary-edema-failure-inv-2",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心搏過速，缺血變化待判讀。",
+      "interpretation": "評估誘因。"
+    },
+    {
+      "id": "inpatient-catalog-pulmonary-edema-failure-inv-3",
+      "name": "BNP與肌鈣蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "BNP明顯升高，肌鈣蛋白輕微上升。",
+      "interpretation": "心衰竭與心肌損傷評估。"
+    },
+    {
+      "id": "inpatient-catalog-pulmonary-edema-failure-inv-4",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "低血氧。",
+      "interpretation": "呼吸衰竭程度。"
+    },
+    {
+      "id": "inpatient-catalog-pulmonary-edema-failure-inv-5",
+      "name": "腎功能電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升。",
+      "interpretation": "利尿治療監測。"
+    },
+    {
+      "id": "inpatient-catalog-pulmonary-edema-failure-inv-6",
+      "name": "心臟超音波",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 60,
+      "result": "左心功能下降，充盈壓高。",
+      "interpretation": "確認心臟功能。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "坐起、氧氣或非侵襲通氣支持",
+      "利尿與血管擴張治療評估，監測血壓尿量",
+      "尋找並治療誘因如高血壓、缺血、心律不整"
+    ],
+    "disposition": "加護或高依賴病房監測",
+    "avoid": [
+      "大量輸液",
+      "平躺檢查延遲處置"
+    ],
+    "consultation": [
+      "心臟科",
+      "重症醫學"
+    ],
+    "followUp": [
+      "血氧、尿量與體重",
+      "電解質與腎功能"
+    ],
+    "redFlags": [
+      "血氧持續下降",
+      "胸痛惡化",
+      "意識改變"
+    ]
+  },
+  "explanation": "端坐呼吸、粉紅泡沫痰、雙側囉音、頸靜脈怒張與高血壓，指向急性心因性肺水腫呼吸衰竭。需與肺炎、ARDS、肺栓塞與氣喘區分。坐起、氧氣/非侵襲通氣、利尿血管擴張與治療誘因是重點。",
+  "sources": [
+    {
+      "title": "認識肺炎",
+      "publisher": "臺北榮民總醫院鳳林分院",
+      "url": "https://org.vghtpe.gov.tw:443/flvh/freePage/-1/15",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

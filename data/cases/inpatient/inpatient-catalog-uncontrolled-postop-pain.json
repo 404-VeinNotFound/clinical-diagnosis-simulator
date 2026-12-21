@@ -1,0 +1,272 @@
+{
+  "id": "inpatient-catalog-uncontrolled-postop-pain",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後傷口劇痛不敢呼吸下床",
+  "chiefComplaint": "傷口痛到9分，不敢深呼吸，也不敢下床走。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "術後",
+    "疼痛",
+    "活動"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "術後恢復中"
+    ],
+    "medications": [
+      "口服止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病人術後傷口疼痛劇烈，呼吸淺快、心跳血壓上升，拒絕下床活動，團隊需評估疼痛原因並排除傷口併發症。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.4
+      ],
+      "hr": [
+        104,
+        126
+      ],
+      "sbp": [
+        142,
+        168
+      ],
+      "dbp": [
+        82,
+        100
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-uncontrolled-postop-pain-h-1",
+        "label": "疼痛評估",
+        "cost": 5,
+        "result": "傷口痛9分，活動與咳嗽時更痛。"
+      },
+      {
+        "id": "inpatient-catalog-uncontrolled-postop-pain-h-2",
+        "label": "止痛效果",
+        "cost": 5,
+        "result": "口服藥效果短暫，夜間痛醒。"
+      },
+      {
+        "id": "inpatient-catalog-uncontrolled-postop-pain-h-3",
+        "label": "呼吸與活動",
+        "cost": 5,
+        "result": "不敢深呼吸，下床意願低。"
+      },
+      {
+        "id": "inpatient-catalog-uncontrolled-postop-pain-h-4",
+        "label": "傷口症狀",
+        "cost": 5,
+        "result": "無大量滲液或發燒。"
+      },
+      {
+        "id": "inpatient-catalog-uncontrolled-postop-pain-h-5",
+        "label": "情緒睡眠",
+        "cost": 5,
+        "result": "焦慮、睡眠差，擔心傷口裂開。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-uncontrolled-postop-pain-e-1",
+        "label": "傷口檢查",
+        "cost": 10,
+        "result": "傷口乾燥、輕微腫脹，無裂開或膿液。"
+      },
+      {
+        "id": "inpatient-catalog-uncontrolled-postop-pain-e-2",
+        "label": "腹部/患部",
+        "cost": 10,
+        "result": "壓痛侷限傷口周圍，無瀰漫腹膜徵象。"
+      },
+      {
+        "id": "inpatient-catalog-uncontrolled-postop-pain-e-3",
+        "label": "呼吸檢查",
+        "cost": 10,
+        "result": "淺呼吸，肺底呼吸音減弱。"
+      },
+      {
+        "id": "inpatient-catalog-uncontrolled-postop-pain-e-4",
+        "label": "肢體評估",
+        "cost": 10,
+        "result": "無異常腫脹、蒼白或感覺異常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-uncontrolled-postop-pain-diff-1",
+      "name": "傷口感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-uncontrolled-postop-pain-diff-2",
+      "name": "血腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-uncontrolled-postop-pain-diff-3",
+      "name": "腔室症候群",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-uncontrolled-postop-pain-diff-4",
+      "name": "吻合口漏",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "uncontrolled-postop-pain",
+    "name": "術後疼痛控制不良",
+    "englishName": "Uncontrolled postoperative pain",
+    "keyClues": [
+      "疼痛分數高且影響呼吸活動",
+      "心跳血壓上升、淺呼吸",
+      "傷口無感染或裂開徵象",
+      "焦慮與睡眠差加重疼痛"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-uncontrolled-postop-pain-inv-1",
+      "name": "疼痛評估量表",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "靜止與活動疼痛分數皆高。",
+      "interpretation": "量化並追蹤治療效果。"
+    },
+    {
+      "id": "inpatient-catalog-uncontrolled-postop-pain-inv-2",
+      "name": "傷口檢查",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "無感染、血腫或裂開。",
+      "interpretation": "排除外科併發症。"
+    },
+    {
+      "id": "inpatient-catalog-uncontrolled-postop-pain-inv-3",
+      "name": "生命徵象監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "心跳血壓上升，血氧略低。",
+      "interpretation": "疼痛生理反應與肺部風險。"
+    },
+    {
+      "id": "inpatient-catalog-uncontrolled-postop-pain-inv-4",
+      "name": "全血球與CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "發炎指標輕微上升。",
+      "interpretation": "評估感染。"
+    },
+    {
+      "id": "inpatient-catalog-uncontrolled-postop-pain-inv-5",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肺底輕微塌陷，無肺炎浸潤。",
+      "interpretation": "淺呼吸造成的肺擴張不全。"
+    },
+    {
+      "id": "inpatient-catalog-uncontrolled-postop-pain-inv-6",
+      "name": "用藥檢視",
+      "category": "clinical",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 15,
+      "result": "止痛藥劑量與間隔不足，未用多模式策略。",
+      "interpretation": "找出可優化處。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "採多模式止痛並定時評估效果，評估區域阻斷等進階方式",
+      "排除傷口感染、血腫等併發症後鼓勵深呼吸與早期活動",
+      "衛教疼痛控制目標與活動計畫，處理焦慮與睡眠"
+    ],
+    "disposition": "病房續照護，疼痛改善後逐步活動",
+    "avoid": [
+      "僅在劇痛時才給藥",
+      "忽略疼痛背後的併發症"
+    ],
+    "consultation": [
+      "麻醉科/疼痛團隊",
+      "外科原手術團隊",
+      "物理治療"
+    ],
+    "followUp": [
+      "疼痛分數與活動量",
+      "呼吸與肺部狀況"
+    ],
+    "redFlags": [
+      "傷口紅腫滲膿、發燒",
+      "劇痛突然改變性質",
+      "肢體腫脹蒼白感覺異常"
+    ]
+  },
+  "explanation": "術後疼痛控制不良會造成淺呼吸、肺塌陷、活動延遲與心血管負擔。本案傷口無感染徵象，疼痛與焦慮、止痛策略不足相關。需先排除傷口感染、血腫、腔室症候群與吻合口漏，再以多模式止痛與早期活動改善恢復。",
+  "sources": [
+    {
+      "title": "脊椎手術怡樂適療程(術後加速康復ERAS)之照護",
+      "publisher": "臺北榮民總醫院",
+      "url": "https://ihealth.vghtpe.gov.tw/media/4125",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

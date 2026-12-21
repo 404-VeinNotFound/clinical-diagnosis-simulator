@@ -1,0 +1,291 @@
+{
+  "id": "inpatient-catalog-retroperitoneal-hematoma-anticoag",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "抗凝治療中腰腹痛、血紅素掉",
+  "chiefComplaint": "住院病人使用抗凝藥第 5 天，左腰腹越來越痛，血紅素一天掉了 2 g/dL。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "出血",
+    "抗凝治療",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "深部靜脈血栓抗凝治療中",
+      "高齡"
+    ],
+    "medications": [
+      "治療劑量抗凝藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡病人因血栓接受抗凝治療，今早左側腰腹疼痛加劇、左大腿前側麻痛，血壓偏低，腹部摸到壓痛。",
+    "vitals": {
+      "temp": [
+        36.7,
+        37.3
+      ],
+      "hr": [
+        104,
+        120
+      ],
+      "sbp": [
+        88,
+        108
+      ],
+      "dbp": [
+        52,
+        68
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        17,
+        23
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "疼痛經過",
+        "cost": 5,
+        "result": "左腰與左下腹鈍痛兩天，逐漸加劇，活動更痛。"
+      },
+      {
+        "id": "h2",
+        "label": "神經症狀",
+        "cost": 5,
+        "result": "左大腿前側麻木，抬腿無力。"
+      },
+      {
+        "id": "h3",
+        "label": "出血徵象",
+        "cost": 5,
+        "result": "左腰側與腹股溝出現瘀斑，無血尿或血便。"
+      },
+      {
+        "id": "h4",
+        "label": "抗凝用藥",
+        "cost": 5,
+        "result": "抗凝藥劑量近期調高，腎功能較差。"
+      },
+      {
+        "id": "h5",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "頭暈、臉色蒼白，無發燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "左下腹壓痛，可摸及深部腫塊感，無反跳痛。"
+      },
+      {
+        "id": "e2",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "左腰側與腹股溝瘀斑擴大。"
+      },
+      {
+        "id": "e3",
+        "label": "神經檢查",
+        "cost": 10,
+        "result": "左髖屈曲肌力減弱，大腿前側感覺減退。"
+      },
+      {
+        "id": "e4",
+        "label": "灌流評估",
+        "cost": 10,
+        "result": "皮膚稍涼，心跳快。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-retroperitoneal-hematoma-anticoag-diff-1",
+      "name": "腹腔出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-retroperitoneal-hematoma-anticoag-diff-2",
+      "name": "腎絞痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-retroperitoneal-hematoma-anticoag-diff-3",
+      "name": "腸阻塞",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-retroperitoneal-hematoma-anticoag-diff-4",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "retroperitoneal-hematoma-anticoag",
+    "name": "抗凝相關後腹腔血腫",
+    "englishName": "Retroperitoneal hematoma",
+    "keyClues": [
+      "腹股溝/腰部瘀斑",
+      "股神經痛",
+      "病程時序與術後天數吻合"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "腹部骨盆電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "左側腰大肌與後腹腔大範圍液體積聚，密度符合積血。",
+      "interpretation": "影像定位深部出血並評估壓迫程度。"
+    },
+    {
+      "id": "inv2",
+      "name": "血液常規連續追蹤",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "Hb 一天內下降 2.1 g/dL。",
+      "interpretation": "證實持續失血。"
+    },
+    {
+      "id": "inv3",
+      "name": "凝血與抗凝強度評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "凝血時間明顯延長，超過治療目標。",
+      "interpretation": "抗凝過強是出血主因，指導逆轉決策。"
+    },
+    {
+      "id": "inv4",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐上升。",
+      "interpretation": "影響藥物清除與造影風險評估。"
+    },
+    {
+      "id": "inv5",
+      "name": "血型交叉配血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "已備血。",
+      "interpretation": "預備輸血。"
+    },
+    {
+      "id": "inv6",
+      "name": "乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "乳酸 2.6 mmol/L。",
+      "interpretation": "評估灌流不足。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用抗凝藥，評估逆轉治療並輸血復甦。",
+      "會診介入放射與外科，評估栓塞或手術止血時機。",
+      "連續監測血紅素、血壓與股神經功能，臥床休息。"
+    ],
+    "avoid": [
+      "繼續抗凝藥等待自行止血",
+      "未評估逆轉就安排侵入處置"
+    ],
+    "consultation": [
+      "介入放射科",
+      "外科",
+      "血液科"
+    ],
+    "disposition": "住院監測，血流動力不穩時轉加護病房。",
+    "followUp": [
+      "Hb 與疼痛趨勢",
+      "血栓與出血風險再平衡、抗凝重啟時機"
+    ],
+    "redFlags": [
+      "血壓驟降或意識改變",
+      "大腿無力惡化",
+      "腹痛加劇或瘀斑快速擴大"
+    ]
+  },
+  "explanation": "抗凝治療中腰腹痛、血紅素驟降、腰側瘀斑與股神經壓迫症狀，合併影像後腹腔積血，符合抗凝相關後腹腔血腫。腎絞痛不會造成血紅素下降，腸阻塞則以腹脹嘔吐為主。處置為停抗凝、逆轉評估、輸血與介入諮詢。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "外科病人手術前後心血管風險評估及內科處理",
+      "publisher": "內科學誌",
+      "url": "http://211-20-8-125.hinet-ip.hinet.net/journal/jour23-6/05.PDF",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

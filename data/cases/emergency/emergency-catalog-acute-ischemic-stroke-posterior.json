@@ -1,0 +1,294 @@
+{
+  "id": "emergency-catalog-acute-ischemic-stroke-posterior",
+  "version": 1,
+  "setting": "emergency",
+  "title": "眩暈、複視、步態不穩與構音障礙",
+  "chiefComplaint": "「頭暈看東西變兩個，走路不穩，說話也含糊。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "眩暈",
+    "複視",
+    "步態不穩",
+    "中風"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "糖尿病",
+      "高血脂"
+    ],
+    "medications": [
+      "降血壓與降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年長病患突發眩暈、複視與步態不穩，說話含糊，血壓偏高，四肢肌力大致正常但協調差。",
+    "vitals": {
+      "temp": [
+        36.2,
+        36.8
+      ],
+      "hr": [
+        76,
+        96
+      ],
+      "sbp": [
+        152,
+        178
+      ],
+      "dbp": [
+        84,
+        102
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "約兩小時前突發眩暈與複視，之後走路不穩、說話含糊。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀特徵",
+        "cost": 5,
+        "result": "眩暈持續存在，改變姿勢未明顯緩解，伴隨噁心。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無耳鳴、聽力改變；有吞嚥不順與右手笨拙感。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、糖尿病、高血脂多年；無藥物過敏。"
+      },
+      {
+        "id": "history-5",
+        "label": "危險因子與接觸史",
+        "cost": 5,
+        "result": "無飲酒、頭部外傷或新藥物使用；血糖平時控制不佳。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "眼部與腦神經",
+        "cost": 10,
+        "result": "眼震方向改變，複視，右臉感覺減退，構音障礙。"
+      },
+      {
+        "id": "exam-2",
+        "label": "小腦與步態",
+        "cost": 10,
+        "result": "指鼻試驗不準，步態寬基不穩，需攙扶。"
+      },
+      {
+        "id": "exam-3",
+        "label": "肢體檢查",
+        "cost": 10,
+        "result": "左側肢體痛溫覺減退，肌力大致對稱。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心跳規則，雙肺清晰，血壓偏高。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-acute-ischemic-stroke-posterior-diff-1",
+      "name": "周邊眩暈",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-acute-ischemic-stroke-posterior-diff-2",
+      "name": "低血糖",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-acute-ischemic-stroke-posterior-diff-3",
+      "name": "酒精中毒",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-acute-ischemic-stroke-posterior-diff-4",
+      "name": "腦出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "acute-ischemic-stroke-posterior",
+    "name": "後循環缺血性中風",
+    "englishName": "Posterior circulation stroke",
+    "keyClues": [
+      "眼震",
+      "交叉徵象",
+      "小腦徵象",
+      "眼震與複視"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "指尖血糖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "血糖正常偏高。",
+      "interpretation": "排除低血糖造成神經症狀。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "頭部電腦斷層與血管攝影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "無腦出血，椎基底動脈系統可見狹窄或阻塞徵象。",
+      "interpretation": "排除出血並評估後循環血管病變與治療選項。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "腦部磁振造影",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "小腦與腦幹區域急性擴散受限病灶。",
+      "interpretation": "證實後循環急性缺血範圍。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "心電圖與心律監測",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性節律，監測未見心房顫動。",
+      "interpretation": "栓塞來源初步評估。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "血液常規、凝血與生化",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "大致正常，血糖與血脂偏高。",
+      "interpretation": "溶栓或抗血小板治療前基準。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "吞嚥評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "吞嚥協調差，有嗆咳風險。",
+      "interpretation": "決定進食方式，避免吸入性肺炎。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "啟動中風流程，記錄發作時間，緊急神經科評估溶栓或血管內治療適應症。",
+      "監測血壓與神經狀態，禁食至吞嚥評估完成，預防嗆咳。",
+      "依專科指示抗血小板與危險因子控制，安排復健評估。"
+    ],
+    "avoid": [
+      "不要把眩暈單純歸因於周邊前庭問題而延誤中風評估",
+      "吞嚥未評估前避免進食飲水"
+    ],
+    "consultation": [
+      "神經科",
+      "復健科"
+    ],
+    "disposition": "中風單位或加護監測",
+    "followUp": [
+      "二級預防與危險因子控制",
+      "吞嚥、步態與語言復健"
+    ],
+    "redFlags": [
+      "意識惡化、呼吸不規則",
+      "無力加重或吞嚥嗆咳",
+      "頭痛嘔吐加劇"
+    ]
+  },
+  "explanation": "眩暈合併複視、構音障礙、步態不穩、眼震與交叉感覺徵象，指向後循環（腦幹小腦）缺血，而非單純周邊眩暈。低血糖與酒精中毒需排除，腦出血靠影像區分。處置是中風流程、治療時間窗評估與防嗆，並控制危險因子。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2020 台灣腦中風學會與台灣急診醫學會急性缺血中風病人的院前緊急處置與急診診斷治療指引",
+      "publisher": "台灣腦中風學會與台灣急診醫學會",
+      "url": "https://tsem.blob.core.windows.net/ejournalcontrainer/2020%E5%8F%B0%E7%81%A3%E8%85%A6%E4%B8%AD%E9%A2%A8%E5%AD%B8%E6%9C%83%E8%88%87%E5%8F%B0%E7%81%A3%E6%80%A5%E8%A8%BA%E9%86%AB%E5%AD%B8%E6%9C%83%E6%80%A5%E6%80%A7%E7%BC%BA%E8%A1%80%E4%B8%AD%E9%A2%A8%E7%97%85%E4%BA%BA%E7%9A%84%E9%99%A2%E5%89%8D%E7%B7%8A%E6%80%A5%E8%99%95%E7%BD%AE%E8%88%87%E6%80%A5%E8%A8%BA%E8%A8%BA%E6%96%B7%E6%B2%BB%E7%99%82%E6%8C%87%E5%BC%95_%E5%85%A8.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

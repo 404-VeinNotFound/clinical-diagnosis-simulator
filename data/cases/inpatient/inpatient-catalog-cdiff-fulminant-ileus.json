@@ -1,0 +1,288 @@
+{
+  "id": "inpatient-catalog-cdiff-fulminant-ileus",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "抗生素後腹脹無排便低血壓",
+  "chiefComplaint": "肚子脹得很大、好幾天沒排便，血壓一直掉。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "抗生素相關",
+    "腸阻塞",
+    "休克",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "肺炎抗生素治療"
+    ],
+    "medications": [
+      "廣效抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡近期廣效抗生素治療，腹脹、無排便、腹痛、低血壓與乳酸高，先前曾腹瀉後突然停止。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.2
+      ],
+      "hr": [
+        116,
+        140
+      ],
+      "sbp": [
+        78,
+        100
+      ],
+      "dbp": [
+        44,
+        62
+      ],
+      "spo2": [
+        92,
+        96
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "抗生素背景",
+        "cost": 5,
+        "result": "近2週廣效抗生素，療程長。"
+      },
+      {
+        "id": "h2",
+        "label": "排便變化",
+        "cost": 5,
+        "result": "先水瀉數日，今日腹脹無排便無排氣。"
+      },
+      {
+        "id": "h3",
+        "label": "腹部症狀",
+        "cost": 5,
+        "result": "瀰漫腹痛腹脹，噁心。"
+      },
+      {
+        "id": "h4",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "發燒、頭暈、尿量減少。"
+      },
+      {
+        "id": "h5",
+        "label": "其他",
+        "cost": 5,
+        "result": "無近期腹部手術，無血便。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腹部",
+        "cost": 10,
+        "result": "明顯膨脹、壓痛，腸音消失，無反彈痛。"
+      },
+      {
+        "id": "e2",
+        "label": "灌流",
+        "cost": 10,
+        "result": "血壓低、四肢涼、意識倦怠。"
+      },
+      {
+        "id": "e3",
+        "label": "肛門指診",
+        "cost": 10,
+        "result": "直腸空虛，無血便或腫塊。"
+      },
+      {
+        "id": "e4",
+        "label": "肺部",
+        "cost": 10,
+        "result": "呼吸快，肺底音減弱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-cdiff-fulminant-ileus-diff-1",
+      "name": "腸穿孔",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-cdiff-fulminant-ileus-diff-2",
+      "name": "缺血腸",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-cdiff-fulminant-ileus-diff-3",
+      "name": "腹腔敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-cdiff-fulminant-ileus-diff-4",
+      "name": "中毒性巨結腸其他因",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "cdiff-fulminant-ileus",
+    "name": "猛爆性困難梭狀桿菌腸阻塞",
+    "englishName": "Fulminant C. difficile with ileus",
+    "keyClues": [
+      "ileus 掩蓋腹瀉",
+      "巨結腸風險",
+      "休克"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "腹部電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "結腸壁增厚擴張，腸阻塞樣變化，無游離氣體。",
+      "interpretation": "評估巨結腸、穿孔與缺血。"
+    },
+    {
+      "id": "inv2",
+      "name": "乳酸與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "乳酸升高，代謝性酸中毒。",
+      "interpretation": "休克與組織灌流不足。"
+    },
+    {
+      "id": "inv3",
+      "name": "全血球與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球大幅上升，肌酸酐上升。",
+      "interpretation": "嚴重發炎與器官損傷。"
+    },
+    {
+      "id": "inv4",
+      "name": "糞便檢測",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "直腸拭子檢測陽性，毒素相關結果支持。",
+      "interpretation": "無腹瀉時仍可檢測並結合影像。"
+    },
+    {
+      "id": "inv5",
+      "name": "電解質白蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白蛋白低，電解質波動。",
+      "interpretation": "腸道蛋白流失與重症狀態。"
+    },
+    {
+      "id": "inv6",
+      "name": "血培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "培養送檢，初步陰性。",
+      "interpretation": "排除其他腹腔敗血來源。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "轉加護、休克復甦與感染隔離，停用或縮減誘發抗生素",
+      "依指引給予高劑量腸道治療合併靜脈藥物（專科主導）",
+      "外科緊急諮詢評估巨結腸、穿孔與手術時機"
+    ],
+    "disposition": "轉加護病房，外科與感染科共同照護",
+    "avoid": [
+      "避免止瀉藥加重腸阻塞",
+      "避免因無腹瀉而排除此病因"
+    ],
+    "consultation": [
+      "感染科",
+      "大腸直腸外科",
+      "重症醫學"
+    ],
+    "followUp": [
+      "乳酸、腹部徵象與器官功能趨勢",
+      "抗生素管理與感染控制"
+    ],
+    "redFlags": [
+      "腹痛加劇或腹膜徵象",
+      "血壓持續下降",
+      "意識惡化"
+    ]
+  },
+  "explanation": "近期抗生素後腹瀉轉為腸阻塞、腹脹無排便、低血壓與高乳酸，腸阻塞掩蓋腹瀉是猛爆型表現；影像結腸擴張增厚與檢測陽性支持。需加護、外科與感染科共同處理，警戒巨結腸與穿孔。",
+  "sources": [
+    {
+      "title": "抗生素抗藥性相關指引",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Category/MPage/tRoRqqryZLMXy9EKnoCjsA",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

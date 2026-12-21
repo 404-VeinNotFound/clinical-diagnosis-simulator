@@ -1,0 +1,288 @@
+{
+  "id": "inpatient-catalog-ace-angioedema",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "長期血壓藥後舌唇腫脹無蕁麻疹",
+  "chiefComplaint": "舌頭和嘴唇腫起來，講話含糊，但不癢。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "藥物不良反應",
+    "氣道水腫",
+    "高血壓藥",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓"
+    ],
+    "medications": [
+      "長期降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高血壓長期服用一種血壓藥多年，住院第3天突發舌頭與嘴唇腫脹，無蕁麻疹或搔癢，吞嚥困難。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        92,
+        112
+      ],
+      "sbp": [
+        128,
+        152
+      ],
+      "dbp": [
+        76,
+        94
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "腫脹經過",
+        "cost": 5,
+        "result": "數小時內舌唇逐漸腫大，說話含糊、流口水。"
+      },
+      {
+        "id": "h2",
+        "label": "過敏徵象",
+        "cost": 5,
+        "result": "無搔癢、無蕁麻疹、無喘鳴，血壓不低。"
+      },
+      {
+        "id": "h3",
+        "label": "用藥史",
+        "cost": 5,
+        "result": "同類血壓藥服用多年，劑量未變，無新藥新食物。"
+      },
+      {
+        "id": "h4",
+        "label": "過去發作",
+        "cost": 5,
+        "result": "半年前曾輕微唇腫自行緩解，未就醫。"
+      },
+      {
+        "id": "h5",
+        "label": "家族史",
+        "cost": 5,
+        "result": "無家族反覆水腫或腹痛發作。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "口腔氣道",
+        "cost": 10,
+        "result": "舌頭與嘴唇明顯腫脹，口底抬高，聲音改變。"
+      },
+      {
+        "id": "e2",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "無蕁麻疹或潮紅。"
+      },
+      {
+        "id": "e3",
+        "label": "呼吸",
+        "cost": 10,
+        "result": "呼吸稍費力，無喘鳴，血氧略降。"
+      },
+      {
+        "id": "e4",
+        "label": "頸部",
+        "cost": 10,
+        "result": "無腫塊或感染徵象，淋巴結不腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-ace-angioedema-diff-1",
+      "name": "過敏性水腫",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-ace-angioedema-diff-2",
+      "name": "遺傳性血管水腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-ace-angioedema-diff-3",
+      "name": "感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-ace-angioedema-diff-4",
+      "name": "腫瘤阻塞",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "ace-angioedema",
+    "name": "ACE 抑制劑血管性水腫",
+    "englishName": "ACE inhibitor-induced angioedema",
+    "keyClues": [
+      "無癢無蕁麻疹",
+      "舌咽水腫",
+      "可遲發多年"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "氣道專科評估",
+      "category": "consultation",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "舌咽水腫，喉部水腫需密切監測。",
+      "interpretation": "氣道阻塞風險決定照護層級。"
+    },
+    {
+      "id": "inv2",
+      "name": "完整藥物史",
+      "category": "history",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "長期使用該類血壓藥，可遲發多年。",
+      "interpretation": "長期使用不能排除藥物原因。"
+    },
+    {
+      "id": "inv3",
+      "name": "補體C4與C1抑制劑",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "C4正常，C1抑制劑功能正常。",
+      "interpretation": "較不支持遺傳性血管水腫。"
+    },
+    {
+      "id": "inv4",
+      "name": "過敏相關檢查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "類胰蛋白酶正常，無蕁麻疹。",
+      "interpretation": "較不支持組織胺媒介的過敏反應。"
+    },
+    {
+      "id": "inv5",
+      "name": "頸部影像評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "軟組織腫脹，無膿瘍或腫瘤壓迫。",
+      "interpretation": "排除感染與阻塞性病因。"
+    },
+    {
+      "id": "inv6",
+      "name": "血氧與血氣監測",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血氧略降，二氧化碳正常。",
+      "interpretation": "追蹤通氣惡化。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用可疑血壓藥並記錄警示，終身避免同類藥",
+      "氣道優先：連續監測，耳鼻喉與麻醉團隊待命評估插管",
+      "觀察水腫消退，評估替代降壓藥，通報不良反應"
+    ],
+    "disposition": "轉加護或高依賴病房監測氣道，水腫明顯消退後回病房",
+    "avoid": [
+      "避免因長期使用而排除藥物原因",
+      "避免只靠抗組織胺觀察而忽略氣道"
+    ],
+    "consultation": [
+      "耳鼻喉科",
+      "麻醉科",
+      "過敏免疫科"
+    ],
+    "followUp": [
+      "替代降壓治療與血壓追蹤",
+      "過敏警示衛教"
+    ],
+    "redFlags": [
+      "呼吸困難或流口水加重",
+      "聲音改變或喘鳴",
+      "血氧下降"
+    ]
+  },
+  "explanation": "舌咽水腫、無蕁麻疹無搔癢、血壓正常，且長期使用該類血壓藥仍可遲發，是緩激肽媒介水腫的典型圖像；組織胺型過敏多伴蕁麻疹，遺傳性者常有家族史與低C4。氣道監測與停藥避免再用是核心。",
+  "sources": [
+    {
+      "title": "藥品嚴重不良反應通報辦法",
+      "publisher": "衛生福利部食品藥物管理署",
+      "url": "https://www.fda.gov.tw:443/TC/lawContent.aspx?cid=55&id=3568",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

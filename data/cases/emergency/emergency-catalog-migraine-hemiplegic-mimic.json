@@ -1,0 +1,285 @@
+{
+  "id": "emergency-catalog-migraine-hemiplegic-mimic",
+  "version": 1,
+  "setting": "emergency",
+  "title": "頭痛合併單側無力與視覺先兆",
+  "chiefComplaint": "「我先看到閃光，右手慢慢麻起來沒力，然後頭就開始劇痛，很怕是中風。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "頭痛",
+    "單側無力",
+    "中風鑑別",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      15,
+      40
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年輕成人出現漸進視覺閃光、右側麻木無力後頭痛嘔吐，母親有類似偏頭痛病史，症狀逐漸恢復中。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        72,
+        94
+      ],
+      "sbp": [
+        112,
+        134
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        12,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "先兆進展",
+        "cost": 5,
+        "result": "視覺閃光二十分鐘後，右手麻木逐漸擴散至手臂與臉，之後無力。"
+      },
+      {
+        "id": "h2",
+        "label": "頭痛特徵",
+        "cost": 5,
+        "result": "單側搏動性頭痛、畏光、噁心，活動加劇。"
+      },
+      {
+        "id": "h3",
+        "label": "過去發作",
+        "cost": 5,
+        "result": "青春期起多次偏頭痛，曾有一次短暫麻木，恢復完全。"
+      },
+      {
+        "id": "h4",
+        "label": "家族史",
+        "cost": 5,
+        "result": "母親與阿姨有偏頭痛合併無力發作。"
+      },
+      {
+        "id": "h5",
+        "label": "危險因子",
+        "cost": 5,
+        "result": "無高血壓糖尿病，不抽菸，未用荷爾蒙藥物。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識與言語",
+        "cost": 10,
+        "result": "清醒，言語清楚，定向感正常。"
+      },
+      {
+        "id": "e2",
+        "label": "肌力與感覺",
+        "cost": 10,
+        "result": "右側肌力約 4 分逐漸改善，感覺麻木減退中。"
+      },
+      {
+        "id": "e3",
+        "label": "視野與眼球",
+        "cost": 10,
+        "result": "視野缺損改善中，眼球運動正常。"
+      },
+      {
+        "id": "e4",
+        "label": "頸部與全身",
+        "cost": 10,
+        "result": "頸部柔軟，無發燒，皮膚無紫斑。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-migraine-hemiplegic-mimic-diff-1",
+      "name": "缺血中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與缺血中風重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-migraine-hemiplegic-mimic-diff-2",
+      "name": "TIA",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與TIA重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-migraine-hemiplegic-mimic-diff-3",
+      "name": "癲癇後",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與癲癇後重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-migraine-hemiplegic-mimic-diff-4",
+      "name": "低血糖",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與低血糖重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "migraine-hemiplegic-mimic",
+    "name": "偏癱型偏頭痛似中風",
+    "englishName": "Hemiplegic migraine mimic",
+    "keyClues": [
+      "先兆漸進",
+      "頭痛",
+      "恢復完全"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "床邊血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血糖正常。",
+      "interpretation": "排除低血糖似中風。"
+    },
+    {
+      "id": "inv-2",
+      "name": "腦部 MRI 與血管影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 60,
+      "result": "無急性梗塞或出血，血管無阻塞。",
+      "interpretation": "排除中風是診斷偏癱型偏頭痛的前提。"
+    },
+    {
+      "id": "inv-3",
+      "name": "頭部 CT",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 20,
+      "result": "無出血。",
+      "interpretation": "急診初步排除出血。"
+    },
+    {
+      "id": "inv-4",
+      "name": "電解質與生化",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "電解質正常。",
+      "interpretation": "排除代謝原因。"
+    },
+    {
+      "id": "inv-5",
+      "name": "ECG",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心律正常。",
+      "interpretation": "評估心源性栓塞低風險。"
+    },
+    {
+      "id": "inv-6",
+      "name": "神經學詳細檢查",
+      "category": "examination",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "無力與麻木逐漸完全恢復，無持續缺損。",
+      "interpretation": "漸進先兆與完全恢復支持偏頭痛先兆而非突發中風。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先以中風流程排除急性梗塞，影像與神經專科共同判斷。",
+      "給止痛、止吐並在安靜暗處休息，監測神經症狀恢復。",
+      "衛教先兆紀錄與避孕荷爾蒙等風險評估，安排神經科追蹤。"
+    ],
+    "avoid": [
+      "不要未排除中風就診斷偏頭痛",
+      "避免在偏癱型偏頭痛未評估前使用血管收縮類偏頭痛藥"
+    ],
+    "consultation": [
+      "神經內科"
+    ],
+    "disposition": "急診留觀至症狀完全恢復，神經科門診追蹤；未恢復則住院",
+    "followUp": [
+      "偏頭痛預防治療評估",
+      "頭痛日誌與誘因管理"
+    ],
+    "redFlags": [
+      "無力超過 24 小時或惡化",
+      "言語不清或視力喪失",
+      "頭痛型態改變或發燒頸僵硬"
+    ]
+  },
+  "explanation": "先兆漸進擴散、家族史、頭痛畏光與完全恢復，符合偏癱型偏頭痛；但首次或不典型發作必須先排除中風。MRI 無梗塞與症狀恢復支持診斷，後續需專科預防與用藥安全評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2022 台灣偏頭痛預防性治療準則",
+      "publisher": "台灣頭痛學會",
+      "url": "https://taiwanheadache.org.tw/wp-content/uploads/2022/10/2022-%E5%81%8F%E9%A0%AD%E7%97%9B%E9%A0%90%E9%98%B2%E6%80%A7%E6%B2%BB%E7%99%82%E6%BA%96%E5%89%87-revised.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "id": "inpatient-catalog-hd-access-infection",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "瘻管紅腫痛與發燒",
+  "chiefComplaint": "「手上瘻管那邊紅腫好痛，還發燒發冷。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "透析",
+    "住院併發症",
+    "感染",
+    "血管通路"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "末期腎臟病血液透析",
+      "糖尿病",
+      "人工血管通路"
+    ],
+    "medications": [
+      "胰島素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "血液透析病患住院期間發燒畏寒，人工血管通路穿刺處紅腫疼痛並有分泌物，近日透析時血流也不順。",
+    "vitals": {
+      "temp": [
+        38.3,
+        39.4
+      ],
+      "hr": [
+        104,
+        126
+      ],
+      "sbp": [
+        96,
+        118
+      ],
+      "dbp": [
+        54,
+        72
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "通路症狀",
+        "cost": 5,
+        "result": "穿刺處紅腫痛兩天，有膿性分泌物。"
+      },
+      {
+        "id": "h2",
+        "label": "發燒時序",
+        "cost": 5,
+        "result": "透析後開始畏寒發燒。"
+      },
+      {
+        "id": "h3",
+        "label": "其他感染源",
+        "cost": 5,
+        "result": "無咳嗽、排尿症狀或腹痛。"
+      },
+      {
+        "id": "h4",
+        "label": "通路型式",
+        "cost": 5,
+        "result": "使用人工血管，非自體瘻管。"
+      },
+      {
+        "id": "h5",
+        "label": "近期穿刺",
+        "cost": 5,
+        "result": "近期多次穿刺困難、血腫。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "通路局部",
+        "cost": 10,
+        "result": "人工血管走行紅腫壓痛，穿刺點有膿。"
+      },
+      {
+        "id": "e2",
+        "label": "震顫與雜音",
+        "cost": 10,
+        "result": "震顫減弱。"
+      },
+      {
+        "id": "e3",
+        "label": "全身灌流",
+        "cost": 10,
+        "result": "皮膚溫暖，脈搏快。"
+      },
+      {
+        "id": "e4",
+        "label": "心肺與其他部位",
+        "cost": 10,
+        "result": "無新雜音，肺部清澈，無其他紅腫灶。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-hd-access-infection-diff-1",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-hd-access-infection-diff-2",
+      "name": "心內膜炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-hd-access-infection-diff-3",
+      "name": "肺炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-hd-access-infection-diff-4",
+      "name": "導管感染",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "hd-access-infection",
+    "name": "血液透析血管通路感染菌血症",
+    "englishName": "Hemodialysis access infection",
+    "keyClues": [
+      "人工血管通路紅腫痛與膿",
+      "發燒畏寒且無其他感染源",
+      "穿刺處為最可能入口"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "成對血培養（周邊與通路）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "兩套皆長出金黃色葡萄球菌。",
+      "interpretation": "支持通路相關菌血症，培養應在抗生素前抽取。"
+    },
+    {
+      "id": "inv-2",
+      "name": "通路超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "人工血管周圍液體與發炎變化。",
+      "interpretation": "評估膿瘍與通路保留可能性。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC、CRP 與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球與 CRP 明顯上升，乳酸輕升。",
+      "interpretation": "評估感染嚴重度。"
+    },
+    {
+      "id": "inv-4",
+      "name": "心臟超音波（視需要）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "未見明顯贅生物。",
+      "interpretation": "菌血症持續時排除心內膜炎。"
+    },
+    {
+      "id": "inv-5",
+      "name": "胸部影像與尿液檢查",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "無肺炎或泌尿感染證據。",
+      "interpretation": "排除其他感染源。"
+    },
+    {
+      "id": "inv-6",
+      "name": "分泌物培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "與血培養菌種一致。",
+      "interpretation": "支持通路為感染源。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "抽血培養後儘速給予經驗性抗生素，依培養調整",
+      "避免使用感染通路穿刺，安排替代透析通路評估",
+      "血管外科與腎臟科評估通路移除或保留"
+    ],
+    "disposition": "住院治療，血流動力不穩轉加護病房",
+    "avoid": [
+      "勿在感染通路上繼續穿刺透析",
+      "勿未抽培養即給抗生素（除非延誤治療）"
+    ],
+    "consultation": [
+      "腎臟科",
+      "血管外科",
+      "感染科"
+    ],
+    "followUp": [
+      "重複血培養確認清除",
+      "通路手術與替代通路規劃"
+    ],
+    "redFlags": [
+      "持續發燒或血培養陽性",
+      "低血壓、意識改變"
+    ]
+  },
+  "explanation": "人工血管紅腫痛、膿性分泌物合併發燒與菌血症，且無其他感染源，指向透析通路感染。單純蜂窩性組織炎不應有持續菌血症；心內膜炎需心臟超音波評估；肺炎與導管感染以影像、培養來源鑑別。抗生素、避免穿刺與外科評估缺一不可。",
+  "sources": [
+    {
+      "title": "醫療照護相關感染監測定義",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/cc55716e-e815-4677-8a32-40c902c6d793.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

@@ -1,0 +1,272 @@
+{
+  "id": "inpatient-catalog-early-adhesive-obstruction",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後先排氣後又嘔吐腹脹絞痛",
+  "chiefComplaint": "手術後本來有排氣，現在又開始吐、肚子一陣一陣絞痛。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "術後",
+    "腸阻塞",
+    "嘔吐",
+    "腸胃"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "腹部手術後"
+    ],
+    "medications": [
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病人腹部手術後一度排氣並開始進食，隨後再次腹脹、嘔吐與陣發絞痛，腸音亢進，團隊需評估早期術後腸阻塞與絞窄風險。",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.8
+      ],
+      "hr": [
+        102,
+        124
+      ],
+      "sbp": [
+        112,
+        138
+      ],
+      "dbp": [
+        64,
+        82
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-early-adhesive-obstruction-h-1",
+        "label": "病程轉折",
+        "cost": 5,
+        "result": "術後曾排氣，之後再次無法排氣並嘔吐。"
+      },
+      {
+        "id": "inpatient-catalog-early-adhesive-obstruction-h-2",
+        "label": "腹痛性質",
+        "cost": 5,
+        "result": "陣發性絞痛，痛時腹脹更明顯。"
+      },
+      {
+        "id": "inpatient-catalog-early-adhesive-obstruction-h-3",
+        "label": "嘔吐物",
+        "cost": 5,
+        "result": "多次嘔吐，初為食物後為膽汁樣。"
+      },
+      {
+        "id": "inpatient-catalog-early-adhesive-obstruction-h-4",
+        "label": "發燒與傷口",
+        "cost": 5,
+        "result": "低燒，傷口無大量滲液。"
+      },
+      {
+        "id": "inpatient-catalog-early-adhesive-obstruction-h-5",
+        "label": "排便",
+        "cost": 5,
+        "result": "再次停止排便，無血便。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-early-adhesive-obstruction-e-1",
+        "label": "腹部視診",
+        "cost": 10,
+        "result": "腹脹明顯，可見腸型蠕動。"
+      },
+      {
+        "id": "inpatient-catalog-early-adhesive-obstruction-e-2",
+        "label": "腸音聽診",
+        "cost": 10,
+        "result": "腸音亢進、高頻。"
+      },
+      {
+        "id": "inpatient-catalog-early-adhesive-obstruction-e-3",
+        "label": "腹部觸診",
+        "cost": 10,
+        "result": "壓痛但無明顯反彈痛，疝氣部位無嵌頓。"
+      },
+      {
+        "id": "inpatient-catalog-early-adhesive-obstruction-e-4",
+        "label": "體液狀態",
+        "cost": 10,
+        "result": "黏膜乾燥、尿量減少。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-early-adhesive-obstruction-diff-1",
+      "name": "腸麻痺",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-early-adhesive-obstruction-diff-2",
+      "name": "吻合口狹窄",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-early-adhesive-obstruction-diff-3",
+      "name": "疝氣嵌頓",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-early-adhesive-obstruction-diff-4",
+      "name": "吻合口漏",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "early-adhesive-obstruction",
+    "name": "早期沾黏性腸阻塞",
+    "englishName": "Early postoperative adhesive obstruction",
+    "keyClues": [
+      "術後先恢復排氣後再次阻塞症狀",
+      "陣發絞痛與腸音亢進",
+      "CT顯示過渡點",
+      "嘔吐與體液不足"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-early-adhesive-obstruction-inv-1",
+      "name": "腹部骨盆CT含顯影劑",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "小腸擴張並有明確過渡點，遠端腸道塌陷，無明顯腸壁缺血。",
+      "interpretation": "支持機械性阻塞並評估絞窄。"
+    },
+    {
+      "id": "inpatient-catalog-early-adhesive-obstruction-inv-2",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "低鉀、低氯，肌酸酐上升。",
+      "interpretation": "嘔吐與第三空間流失所致。"
+    },
+    {
+      "id": "inpatient-catalog-early-adhesive-obstruction-inv-3",
+      "name": "乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "乳酸輕微上升。",
+      "interpretation": "需警覺腸灌流不足，持續追蹤。"
+    },
+    {
+      "id": "inpatient-catalog-early-adhesive-obstruction-inv-4",
+      "name": "全血球計數",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球上升。",
+      "interpretation": "評估發炎或缺血。"
+    },
+    {
+      "id": "inpatient-catalog-early-adhesive-obstruction-inv-5",
+      "name": "腹部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "小腸脹氣與氣液面。",
+      "interpretation": "初步支持阻塞。"
+    },
+    {
+      "id": "inpatient-catalog-early-adhesive-obstruction-inv-6",
+      "name": "凝血與血型",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "結果可接受。",
+      "interpretation": "若需手術的術前準備。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "禁食、鼻胃管減壓與靜脈輸液，矯正電解質",
+      "外科密切評估絞窄與手術時機，連續腹部檢查",
+      "監測尿量、乳酸與生命徵象"
+    ],
+    "disposition": "病房/外科住院密切觀察，疑絞窄時緊急手術評估",
+    "avoid": [
+      "給予促蠕動藥或強行進食",
+      "延遲外科評估"
+    ],
+    "consultation": [
+      "外科",
+      "麻醉科（術前評估）"
+    ],
+    "followUp": [
+      "腹痛、腹脹與鼻胃管量",
+      "電解質與乳酸趨勢"
+    ],
+    "redFlags": [
+      "持續劇痛、腹膜徵象",
+      "高燒、低血壓、乳酸上升",
+      "血便或嘔吐物帶血"
+    ]
+  },
+  "explanation": "術後先排氣後再次出現絞痛、嘔吐、腸音亢進，CT見過渡點，指向早期沾黏造成的機械性阻塞，與瀰漫腸音減弱的腸麻痺不同。處置重點是減壓、輸液與電解質矯正，同時由外科持續評估絞窄、疝氣嵌頓與吻合口併發症。",
+  "sources": [
+    {
+      "title": "達文西大腸直腸手術：骨盆腔深處微創治療與神經功能保護",
+      "publisher": "臺北市立萬芳醫院",
+      "url": "https://www.wanfang.gov.tw/departments/education/post/1de875fd30bd0d9c",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

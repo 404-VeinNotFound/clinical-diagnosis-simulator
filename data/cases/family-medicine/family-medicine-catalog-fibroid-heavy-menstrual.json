@@ -1,0 +1,283 @@
+{
+  "id": "family-medicine-catalog-fibroid-heavy-menstrual",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "經血量大血塊多、疲倦與骨盆壓迫感",
+  "chiefComplaint": "「月經來量大到一小時換一次棉片，還有大血塊，整個人很累。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "婦科",
+    "經血過多",
+    "貧血",
+    "骨盆壓迫"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      55
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位中年女性因半年經血量逐漸增加、經期延長就診，常有血塊與頭暈疲倦，下腹有壓迫感並頻尿。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        92,
+        112
+      ],
+      "sbp": [
+        102,
+        124
+      ],
+      "dbp": [
+        62,
+        80
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        18,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "經血型態",
+        "cost": 5,
+        "result": "週期大致規則，但經期延長至八天，量大、血塊多，夜間需起床更換。"
+      },
+      {
+        "id": "history-2",
+        "label": "貧血症狀",
+        "cost": 5,
+        "result": "疲倦、爬樓梯喘、頭暈，無胸痛或暈厥。"
+      },
+      {
+        "id": "history-3",
+        "label": "壓迫症狀",
+        "cost": 5,
+        "result": "下腹脹、頻尿、便秘感，無排尿灼熱。"
+      },
+      {
+        "id": "history-4",
+        "label": "出血警訊",
+        "cost": 5,
+        "result": "無經間或性交後出血，無體重下降。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "無凝血疾病、甲狀腺症狀或抗凝血藥使用，子宮頸抹片定期。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般檢查",
+        "cost": 10,
+        "result": "臉色略蒼白，心跳偏快，無水腫。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腹部與骨盆",
+        "cost": 10,
+        "result": "下腹可摸到不規則增大子宮，質地偏硬，無急性壓痛。"
+      },
+      {
+        "id": "exam-3",
+        "label": "陰道窺鏡檢查",
+        "cost": 10,
+        "result": "子宮頸外觀正常，無活動性大量出血或病灶。"
+      },
+      {
+        "id": "exam-4",
+        "label": "骨盆雙合診",
+        "cost": 10,
+        "result": "子宮增大且表面不規則，附件無明顯壓痛腫塊。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-fibroid-heavy-menstrual-diff-1",
+      "name": "子宮內膜息肉",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "經血過多重疊"
+      ],
+      "opposingFeatures": [
+        "子宮不規則增大與壓迫症狀突出"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-fibroid-heavy-menstrual-diff-2",
+      "name": "凝血異常",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "大量出血重疊"
+      ],
+      "opposingFeatures": [
+        "自幼無黏膜出血史，週期規則"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-fibroid-heavy-menstrual-diff-3",
+      "name": "子宮內膜增生/癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "異常出血不可漏"
+      ],
+      "opposingFeatures": [
+        "年齡與出血型態需依風險評估內膜"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-fibroid-heavy-menstrual-diff-4",
+      "name": "甲狀腺疾病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "經血異常重疊"
+      ],
+      "opposingFeatures": [
+        "無怕冷體重增加等症狀，仍可檢測排除"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "fibroid-heavy-menstrual",
+    "name": "子宮肌瘤經血過多",
+    "englishName": "Uterine fibroids with heavy menstrual bleeding",
+    "keyClues": [
+      "經期延長量多",
+      "貧血",
+      "子宮增大不規則",
+      "頻尿壓迫"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "血液常規 CBC",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血紅素下降呈小球性貧血，血小板正常。",
+      "interpretation": "支持慢性失血造成貧血。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "鐵蛋白與鐵質評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "鐵蛋白明顯低下。",
+      "interpretation": "符合缺鐵，需補鐵與追蹤。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "尿液懷孕檢測",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "陰性。",
+      "interpretation": "排除懷孕相關出血。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "骨盆超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 30,
+      "result": "子宮多發性肌層腫瘤，子宮體積增大，內膜未明顯增厚。",
+      "interpretation": "支持肌瘤為出血與壓迫來源。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "甲狀腺功能與凝血評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "甲狀腺功能正常，凝血時間正常。",
+      "interpretation": "排除全身性出血原因。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "子宮內膜評估（依風險）",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 35,
+      "timeMinutes": 30,
+      "result": "依年齡、內膜厚度與出血型態由婦產科決定是否取樣。",
+      "interpretation": "排除內膜增生或癌。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估出血量與貧血嚴重度，給予補鐵與止血／荷爾蒙選項原則討論",
+      "衛教大量出血、頭暈胸痛時急診",
+      "轉介婦產科討論藥物、保留子宮處置或手術選項"
+    ],
+    "avoid": [
+      "避免自行長期服用止血或荷爾蒙藥未評估",
+      "避免忽略貧血追蹤"
+    ],
+    "consultation": [
+      "婦產科"
+    ],
+    "disposition": "門診治療與婦產科轉介；大量出血或貧血症狀嚴重轉急診",
+    "followUp": [
+      "兩至四週追蹤血紅素與經血量",
+      "超音波與內膜評估結果整合"
+    ],
+    "redFlags": [
+      "一小時濕透多片棉片、大量血塊",
+      "頭暈暈厥、胸痛呼吸困難",
+      "發燒下腹劇痛"
+    ]
+  },
+  "explanation": "經量大、經期延長、血塊、缺鐵性貧血合併子宮不規則增大與壓迫症狀，超音波見多發肌層腫瘤，符合子宮肌瘤經血過多。內膜病變仍須依風險排除，凝血與甲狀腺問題以病史檢驗區分。",
+  "sources": [
+    {
+      "title": "婦產部衛教資訊：多囊性卵巢、子宮異常出血等",
+      "publisher": "臺大醫院婦產部",
+      "url": "https://www.ntuh.gov.tw/obgy/Faq.action",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

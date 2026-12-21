@@ -1,0 +1,287 @@
+{
+  "id": "family-medicine-catalog-obesity-metabolic-syndrome",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "BMI 32、腰圍102、血壓血糖都偏高",
+  "chiefComplaint": "「我肚子越來越大，健檢血壓血糖血脂都紅字，怎麼辦？」",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肥胖",
+    "代謝症候群",
+    "減重",
+    "生活型態"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      60
+    ],
+    "sex": "any",
+    "background": [
+      "肥胖",
+      "代謝指標異常"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "中年病患健檢多項代謝指標異常，BMI與腰圍明顯偏高，無明顯症狀，來門診希望有系統地改善。",
+    "vitals": {
+      "temp": [
+        36.4,
+        36.9
+      ],
+      "hr": [
+        72,
+        90
+      ],
+      "sbp": [
+        134,
+        150
+      ],
+      "dbp": [
+        84,
+        96
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        15,
+        19
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "體重變化",
+        "cost": 5,
+        "result": "近五年體重逐漸增加，腰圍明顯變大。"
+      },
+      {
+        "id": "history-2",
+        "label": "飲食運動",
+        "cost": 5,
+        "result": "外食、含糖飲料、宵夜多，久坐少運動。"
+      },
+      {
+        "id": "history-3",
+        "label": "睡眠症狀",
+        "cost": 5,
+        "result": "打鼾、白天嗜睡。"
+      },
+      {
+        "id": "history-4",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無滿月臉、紫紋、怕冷或明顯多毛。"
+      },
+      {
+        "id": "history-5",
+        "label": "用藥史",
+        "cost": 5,
+        "result": "未用類固醇或致胖藥物。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "BMI與腰圍",
+        "cost": 10,
+        "result": "BMI 32，腰圍102公分。"
+      },
+      {
+        "id": "exam-2",
+        "label": "血壓量測",
+        "cost": 10,
+        "result": "血壓偏高。"
+      },
+      {
+        "id": "exam-3",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "頸部黑色棘皮症。"
+      },
+      {
+        "id": "exam-4",
+        "label": "腹部與心肺",
+        "cost": 10,
+        "result": "腹部脂肪厚，心肺無急性異常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-obesity-metabolic-syndrome-diff-1",
+      "name": "庫欣症候群",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-obesity-metabolic-syndrome-diff-2",
+      "name": "甲低",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-obesity-metabolic-syndrome-diff-3",
+      "name": "多囊卵巢",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-obesity-metabolic-syndrome-diff-4",
+      "name": "藥物致胖",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "obesity-metabolic-syndrome",
+    "name": "肥胖合併代謝症候群",
+    "englishName": "Obesity with metabolic syndrome",
+    "keyClues": [
+      "BMI 32、腰圍102公分",
+      "五項代謝指標達三項以上",
+      "血壓、血糖、血脂同時偏高",
+      "脂肪肝可能"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "BMI、腰圍與血壓",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "三者皆達異常標準。",
+      "interpretation": "代謝症候群評估基礎。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "空腹血糖/HbA1c",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 120,
+      "result": "血糖落在糖尿病前期或偏高範圍。",
+      "interpretation": "評估糖尿病風險。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "血脂檢查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "三酸甘油酯高、HDL偏低。",
+      "interpretation": "符合代謝症候群血脂型態。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "肝功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "ALT輕度升高。",
+      "interpretation": "脂肪肝線索。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "腎功能與UACR",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "腎功能正常，UACR未明顯升高。",
+      "interpretation": "建立心腎風險基準。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "睡眠呼吸中止評估",
+      "category": "sleep",
+      "priority": "optional",
+      "cost": 20,
+      "timeMinutes": 10080,
+      "result": "問卷提示中高風險。",
+      "interpretation": "打鼾嗜睡需進一步評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "飲食、運動、行為治療與含糖飲料戒除，設定逐步減重目標",
+      "評估代謝症候群防治計畫收案與血壓血糖血脂治療需求"
+    ],
+    "avoid": [
+      "避免極端節食與不明減重藥",
+      "避免久坐與宵夜含糖飲料"
+    ],
+    "consultation": [
+      "營養師",
+      "睡眠醫學科（高風險時）"
+    ],
+    "disposition": "家庭醫學科門診長期追蹤，轉介營養與運動衛教",
+    "followUp": [
+      "體重、腰圍、血壓定期追蹤",
+      "血糖血脂肝功能追蹤"
+    ],
+    "redFlags": [
+      "胸痛、呼吸困難或血糖明顯升高症狀應就醫"
+    ]
+  },
+  "explanation": "中央型肥胖合併血壓、血糖、血脂異常達代謝症候群標準，脂肪肝與睡眠呼吸中止風險也高；庫欣、甲低等次發性原因未見。介入重點是長期行為改變與心代謝風險全面控制。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "全民健康保險代謝症候群防治計畫",
+      "publisher": "衛生福利部中央健康保險署",
+      "url": "https://www.nhi.gov.tw/ch/dl-81880-e9f2feea6d9544f689a159de75d21337-1.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、必要檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄（catalog）主題合成原創病例，病患敘述、檢查結果與數值皆為教學用虛構，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置建議。"
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "id": "family-medicine-catalog-norovirus-gastroenteritis",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "聚餐後嘔吐水瀉多人發病",
+  "chiefComplaint": "聚餐隔天一直吐又拉水便，肚子絞痛，同桌好幾個人都一樣",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腸胃",
+    "感染"
+  ],
+  "patient": {
+    "ageRange": [
+      5,
+      80
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人聚餐後約一天嘔吐、水瀉、腹絞痛，低燒，同桌多人類似症狀。他口渴尿少，擔心脫水與食物中毒。",
+    "vitals": {
+      "temp": [
+        37.2,
+        38.0
+      ],
+      "hr": [
+        92,
+        112
+      ],
+      "sbp": [
+        104,
+        126
+      ],
+      "dbp": [
+        62,
+        80
+      ],
+      "spo2": [
+        96,
+        100
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病與群聚",
+        "cost": 5,
+        "result": "聚餐後 10–50 小時發病，嘔吐突出、水瀉多次，同桌多人發病。"
+      },
+      {
+        "id": "history-2",
+        "label": "腹痛與糞便",
+        "cost": 5,
+        "result": "腹絞痛、無血便黏液便，嘔吐後稍緩。"
+      },
+      {
+        "id": "history-3",
+        "label": "脫水症狀",
+        "cost": 5,
+        "result": "口渴、尿量減少、頭暈，無意識改變。"
+      },
+      {
+        "id": "history-4",
+        "label": "食物與接觸",
+        "cost": 5,
+        "result": "食用生食與多人共餐，家人照顧者也開始不適。"
+      },
+      {
+        "id": "history-5",
+        "label": "共病與用藥",
+        "cost": 5,
+        "result": "無免疫抑制，未服抗生素。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般與脫水",
+        "cost": 10,
+        "result": "黏膜稍乾，皮膚彈性略差，無明顯低血壓。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腸鳴音增加，瀰漫輕壓痛，無反跳痛或僵硬。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心跳偏快，肺部清。"
+      },
+      {
+        "id": "exam-4",
+        "label": "皮膚與意識",
+        "cost": 10,
+        "result": "無皮疹，意識清楚。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-norovirus-gastroenteritis-diff-1",
+      "name": "食物中毒",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-norovirus-gastroenteritis-diff-2",
+      "name": "輪狀病毒腸胃炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-norovirus-gastroenteritis-diff-3",
+      "name": "細菌性腸胃炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-norovirus-gastroenteritis-diff-4",
+      "name": "腸躁症",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "norovirus-gastroenteritis",
+    "name": "諾羅病毒腸胃炎",
+    "englishName": "Norovirus gastroenteritis",
+    "keyClues": [
+      "潛伏10-50小時",
+      "嘔吐突出",
+      "群聚",
+      "低燒"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-norovirus-gastroenteritis-inv-1",
+      "name": "脫水與生命徵象評估",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "輕中度脫水徵象，血壓尚可。",
+      "interpretation": "決定口服補水或靜脈補液。"
+    },
+    {
+      "id": "family-medicine-catalog-norovirus-gastroenteritis-inv-2",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "輕度電解質異常與腎功能變化。",
+      "interpretation": "嘔吐腹瀉嚴重時監測。"
+    },
+    {
+      "id": "family-medicine-catalog-norovirus-gastroenteritis-inv-3",
+      "name": "糞便檢體（群聚通報）",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 1440,
+      "result": "依公共衛生單位安排採檢，病毒檢測待回。",
+      "interpretation": "群聚事件需通報與來源調查。"
+    },
+    {
+      "id": "family-medicine-catalog-norovirus-gastroenteritis-inv-4",
+      "name": "CBC 與 CRP",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "發炎指標輕度上升。",
+      "interpretation": "較不支持侵襲性細菌感染。"
+    },
+    {
+      "id": "family-medicine-catalog-norovirus-gastroenteritis-inv-5",
+      "name": "糞便細菌培養",
+      "category": "microbiology",
+      "priority": "optional",
+      "cost": 30,
+      "timeMinutes": 1440,
+      "result": "無血便高燒，暫緩。",
+      "interpretation": "若血便或重症再送檢。"
+    },
+    {
+      "id": "family-medicine-catalog-norovirus-gastroenteritis-inv-6",
+      "name": "腹部影像",
+      "category": "imaging",
+      "priority": "not-recommended",
+      "cost": 50,
+      "timeMinutes": 30,
+      "result": "未安排，無腹膜徵象。",
+      "interpretation": "避免不必要檢查。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "口服補水與電解質，少量多次進食",
+      "止吐支持治療評估，避免不當止瀉藥",
+      "手部衛生、環境消毒與症狀期間避免備餐衛教，群聚通報"
+    ],
+    "disposition": "門診補液觀察後居家照護；脫水嚴重急診",
+    "avoid": [
+      "避免抗生素常規使用",
+      "避免症狀未緩解即準備食物給他人"
+    ],
+    "consultation": [
+      "公共衛生單位（群聚）"
+    ],
+    "followUp": [
+      "24–48 小時追蹤尿量與症狀",
+      "家人發病時衛生衛教"
+    ],
+    "redFlags": [
+      "無法進水、尿量極少、意識改變",
+      "血便、高燒或劇烈腹痛"
+    ]
+  },
+  "explanation": "聚餐後短潛伏期、嘔吐突出、水瀉與群聚發病，符合諾羅病毒腸胃炎。食物中毒毒素型也群聚但嘔吐時間與傳播型態需調查，輪狀病毒多幼兒，細菌性腸胃炎常高燒血便，腸躁症無群聚急性嘔吐。補水與衛生隔離是核心。",
+  "sources": [
+    {
+      "title": "國內腹瀉疫情近期呈緩升趨勢 籲請民眾落實手部清潔及飲食衛生 共同防範諾羅病毒",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Bulletin/Detail/GO_yogqgb36L3ygPCvR7Rw?typeid=9",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為虛構合成，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

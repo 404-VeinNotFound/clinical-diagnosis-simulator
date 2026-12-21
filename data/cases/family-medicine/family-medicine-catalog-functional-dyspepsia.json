@@ -1,0 +1,262 @@
+{
+  "id": "family-medicine-catalog-functional-dyspepsia",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "上腹脹早飽餐後不適數月",
+  "chiefComplaint": "吃一點就飽、上腹脹脹的好幾個月，檢查又好像沒什麼",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腸胃"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      65
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人上腹脹、早飽、餐後不適數月，壓力大與吃太快加重，無體重下降或出血。他擔心胃癌，想知道是否需胃鏡。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        68,
+        84
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "餐後症狀",
+        "cost": 5,
+        "result": "餐後上腹脹、早飽、噁心輕微，持續數月，進食量減少但體重穩定。"
+      },
+      {
+        "id": "history-2",
+        "label": "疼痛與逆流",
+        "cost": 5,
+        "result": "上腹隱痛偶有，火燒心不明顯，無夜痛醒。"
+      },
+      {
+        "id": "history-3",
+        "label": "警訊篩檢",
+        "cost": 5,
+        "result": "無嘔血黑便、吞嚥困難、持續嘔吐或體重下降，家族無胃癌早發。"
+      },
+      {
+        "id": "history-4",
+        "label": "誘因",
+        "cost": 5,
+        "result": "壓力、睡眠差、吃太快與油膩食物加重。"
+      },
+      {
+        "id": "history-5",
+        "label": "用藥與飲食",
+        "cost": 5,
+        "result": "偶服止痛藥，咖啡與酒精量中等。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "上腹輕壓不適，無腫塊、反跳痛或黃疸。"
+      },
+      {
+        "id": "exam-2",
+        "label": "一般與營養",
+        "cost": 10,
+        "result": "體重穩定，無貧血外觀。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "正常。"
+      },
+      {
+        "id": "exam-4",
+        "label": "淋巴結與皮膚",
+        "cost": 10,
+        "result": "無淋巴結腫大或皮疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-functional-dyspepsia-diff-1",
+      "name": "胃食道逆流",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-functional-dyspepsia-diff-2",
+      "name": "消化性潰瘍",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-functional-dyspepsia-diff-3",
+      "name": "膽結石",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-functional-dyspepsia-diff-4",
+      "name": "胃癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "functional-dyspepsia",
+    "name": "功能性消化不良",
+    "englishName": "Functional dyspepsia",
+    "keyClues": [
+      "無體重下降/出血",
+      "與壓力餐食相關",
+      "檢查多正常"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-functional-dyspepsia-inv-1",
+      "name": "警訊與年齡風險評估",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "無警訊，年齡未達高風險門檻。",
+      "interpretation": "決定胃鏡時機。"
+    },
+    {
+      "id": "family-medicine-catalog-functional-dyspepsia-inv-2",
+      "name": "幽門螺旋桿菌檢測",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "糞便抗原陰性。",
+      "interpretation": "排除可治療的感染因素。"
+    },
+    {
+      "id": "family-medicine-catalog-functional-dyspepsia-inv-3",
+      "name": "CBC",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血紅素正常。",
+      "interpretation": "無貧血警訊。"
+    },
+    {
+      "id": "family-medicine-catalog-functional-dyspepsia-inv-4",
+      "name": "肝膽胰生化",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "肝功能與澱粉酶大致正常。",
+      "interpretation": "降低膽胰疾病可能。"
+    },
+    {
+      "id": "family-medicine-catalog-functional-dyspepsia-inv-5",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 30,
+      "result": "無膽結石或膽管擴張。",
+      "interpretation": "膽絞痛較不像。"
+    },
+    {
+      "id": "family-medicine-catalog-functional-dyspepsia-inv-6",
+      "name": "胃鏡",
+      "category": "specialist-exam",
+      "priority": "optional",
+      "cost": 80,
+      "timeMinutes": 30,
+      "result": "目前暫緩，警訊或治療無效再安排。",
+      "interpretation": "排除潰瘍與胃癌。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "飲食衛教：少量多餐、放慢進食、避免個人誘因",
+      "PPI／H2 阻斷或促蠕動藥依症狀型態評估",
+      "壓力睡眠管理與警訊追蹤計畫"
+    ],
+    "disposition": "門診追蹤，症狀持續或警訊轉胃腸科",
+    "avoid": [
+      "避免反覆無適應症影像檢查",
+      "避免長期止痛藥傷胃"
+    ],
+    "consultation": [
+      "必要時胃腸科"
+    ],
+    "followUp": [
+      "4–8 週評估症狀",
+      "體重下降或出血立即回診"
+    ],
+    "redFlags": [
+      "嘔血黑便、吞嚥困難",
+      "體重下降、持續嘔吐或貧血"
+    ]
+  },
+  "explanation": "餐後窘迫、早飽上腹脹數月、無警訊且檢查大致正常，符合功能性消化不良。逆流以火燒心為主，潰瘍痛與進食關係及出血，膽結石為右上腹絞痛，胃癌需警訊評估。先排除幽門桿菌與貧血並追蹤。",
+  "sources": [
+    {
+      "title": "Gastro-oesophageal reflux disease and dyspepsia in adults: investigation and management - Recommendations",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "url": "https://www.nice.org.uk/guidance/cg184/chapter/Recommendations",
+      "sourceRegion": "global",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為虛構合成，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

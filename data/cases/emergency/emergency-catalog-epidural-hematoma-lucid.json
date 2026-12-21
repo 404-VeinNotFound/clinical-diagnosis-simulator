@@ -1,0 +1,261 @@
+{
+  "id": "emergency-catalog-epidural-hematoma-lucid",
+  "version": 1,
+  "setting": "emergency",
+  "title": "撞頭清醒後又嗜睡",
+  "chiefComplaint": "家屬：「他車禍撞到頭本來還清醒聊天，幾小時後頭痛吐了，現在叫不太醒。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "頭部外傷",
+    "意識改變",
+    "trauma-special"
+  ],
+  "patient": {
+    "ageRange": [
+      15,
+      40
+    ],
+    "sex": "male",
+    "background": [
+      "無重大過去病史"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年輕男性機車事故撞擊頭部側邊，短暫昏迷後清醒可交談，數小時後頭痛嘔吐並逐漸嗜睡，送急診。",
+    "vitals": {
+      "temp": [
+        36.3,
+        37.1
+      ],
+      "hr": [
+        58,
+        82
+      ],
+      "sbp": [
+        128,
+        155
+      ],
+      "dbp": [
+        70,
+        90
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "受傷機轉",
+        "cost": 5,
+        "result": "機車與汽車擦撞，頭盔飛脫，右顳部撞擊地面，當場昏迷約一分鐘。"
+      },
+      {
+        "id": "h2",
+        "label": "清醒間隔經過",
+        "cost": 5,
+        "result": "到院前曾清醒交談約兩小時，之後頭痛加劇、嘔吐兩次並嗜睡。"
+      },
+      {
+        "id": "h3",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無凝血疾病，未服用抗凝血或抗血小板藥。"
+      },
+      {
+        "id": "h4",
+        "label": "其他外傷症狀",
+        "cost": 5,
+        "result": "無胸腹痛，無肢體變形，頸部輕微痠痛。"
+      },
+      {
+        "id": "h5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無抽搐，無耳鼻流液，視力自述模糊。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識與GCS",
+        "cost": 10,
+        "result": "嗜睡，GCS下降，對疼痛有反應但言語含糊。"
+      },
+      {
+        "id": "e2",
+        "label": "瞳孔檢查",
+        "cost": 10,
+        "result": "右側瞳孔放大、光反射遲鈍，左側正常。"
+      },
+      {
+        "id": "e3",
+        "label": "頭頸部檢查",
+        "cost": 10,
+        "result": "右顳部頭皮血腫，頸部已固定，無明顯耳漏。"
+      },
+      {
+        "id": "e4",
+        "label": "四肢神經檢查",
+        "cost": 10,
+        "result": "左側肢體活動較差，右側可遵從指令，足底反射不對稱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-epidural-hematoma-lucid-diff-1",
+      "name": "急性硬腦膜下血腫",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-epidural-hematoma-lucid-diff-2",
+      "name": "腦挫傷",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-epidural-hematoma-lucid-diff-3",
+      "name": "蜘蛛膜下出血",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-epidural-hematoma-lucid-diff-4",
+      "name": "瀰漫性軸索損傷",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "epidural-hematoma-lucid",
+    "name": "硬腦膜上血腫",
+    "englishName": "Epidural hematoma",
+    "keyClues": [
+      "顳部撞擊",
+      "清醒間隔",
+      "同側瞳孔放大"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "頭部CT（無造影）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 20,
+      "result": "右顳部雙凸透鏡狀高密度血腫，合併顳骨骨折與中線偏移。",
+      "interpretation": "雙凸形血腫與骨折符合動脈出血壓迫，需緊急手術評估。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血糖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血糖正常。",
+      "interpretation": "排除低血糖造成意識變化。"
+    },
+    {
+      "id": "inv-3",
+      "name": "凝血功能與血型",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "凝血正常，血型已備。",
+      "interpretation": "手術與輸血準備。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CBC與生化",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 35,
+      "result": "血紅素正常，電解質正常。",
+      "interpretation": "基線評估與麻醉準備。"
+    },
+    {
+      "id": "inv-5",
+      "name": "頸椎CT",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 30,
+      "result": "無明顯骨折或脫位。",
+      "interpretation": "高能量機轉需排除合併頸椎損傷。"
+    },
+    {
+      "id": "inv-6",
+      "name": "瞳孔與GCS趨勢監測",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "瞳孔不等與意識下降趨勢持續。",
+      "interpretation": "趨勢比單次數值更能提示顱內壓上升與疝脫風險。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "保護氣道、維持氧合與血壓，避免低氧低血壓造成二次腦傷",
+      "頭部抬高、頸部中線，緊急神經外科會診與手術評估",
+      "持續監測GCS與瞳孔，禁食並準備手術室"
+    ],
+    "disposition": "緊急住院，手術後加護病房監測",
+    "avoid": [
+      "避免給予鎮靜掩蓋意識變化（除非氣道需要）",
+      "勿延誤CT與神外會診等待症狀改善"
+    ],
+    "consultation": [
+      "神經外科",
+      "麻醉科",
+      "重症醫學科"
+    ],
+    "followUp": [
+      "術後神經功能與復健評估",
+      "頭盔與交通安全衛教"
+    ],
+    "redFlags": [
+      "瞳孔更放大、意識驟降",
+      "嘔吐加劇、抽搐或呼吸不規則"
+    ]
+  },
+  "explanation": "顳部撞擊、短暫昏迷後清醒間隔、再惡化與同側瞳孔放大是典型病程，CT雙凸透鏡血腫確認方向。硬腦膜下血腫多為新月形且常無清醒間隔；腦挫傷為腦實質出血；蜘蛛膜下出血以劇烈頭痛為主；瀰漫性軸索損傷意識障礙通常自始嚴重。關鍵是防二次腦傷與緊急神外手術評估。",
+  "sources": [
+    {
+      "title": "頭部外傷之護理指導",
+      "publisher": "衛生福利部澎湖醫院",
+      "url": "https://www.pngh.mohw.gov.tw/?aid=524&pid=82&page_name=detail&iid=416",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

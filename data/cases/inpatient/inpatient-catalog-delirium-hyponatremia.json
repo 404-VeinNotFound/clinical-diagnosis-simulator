@@ -1,0 +1,294 @@
+{
+  "id": "inpatient-catalog-delirium-hyponatremia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "利尿藥後混亂步態不穩噁心",
+  "chiefComplaint": "家屬：「吃血壓藥後越來越糊塗，走路搖晃、想吐。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院",
+    "混亂",
+    "步態不穩",
+    "噁心",
+    "譫妄",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      70,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓"
+    ],
+    "medications": [
+      "thiazide 類利尿藥（近期開始）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡住院病人使用 thiazide 類利尿藥後出現混亂、步態不穩與噁心，容積狀態大致正常，檢驗顯示血鈉明顯偏低。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        84,
+        104
+      ],
+      "sbp": [
+        126,
+        150
+      ],
+      "dbp": [
+        70,
+        88
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "用藥時序",
+        "cost": 5,
+        "result": "新利尿藥使用一兩週後症狀出現。"
+      },
+      {
+        "id": "h2",
+        "label": "神經症狀",
+        "cost": 5,
+        "result": "混亂、反應慢、步態不穩，險跌倒。"
+      },
+      {
+        "id": "h3",
+        "label": "腸胃症狀",
+        "cost": 5,
+        "result": "噁心食慾差，無腹瀉大量。"
+      },
+      {
+        "id": "h4",
+        "label": "攝取",
+        "cost": 5,
+        "result": "喝水量偏多，鹽分攝取少。"
+      },
+      {
+        "id": "h5",
+        "label": "其他",
+        "cost": 5,
+        "result": "無發燒、無單側無力、無頭部外傷。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識步態",
+        "cost": 10,
+        "result": "注意力差，步態寬基不穩。"
+      },
+      {
+        "id": "e2",
+        "label": "容積狀態",
+        "cost": 10,
+        "result": "黏膜濕潤，無水腫，頸靜脈正常。"
+      },
+      {
+        "id": "e3",
+        "label": "神經學",
+        "cost": 10,
+        "result": "無局灶無力，反射大致正常。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "無脫水徵象。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-delirium-hyponatremia-diff-1",
+      "name": "感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與感染重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無發燒感染證據"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-delirium-hyponatremia-diff-2",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與中風重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無局灶徵象，代謝異常明確"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-delirium-hyponatremia-diff-3",
+      "name": "藥物作用",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與藥物作用重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "藥物即誘因，需停藥評估"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-delirium-hyponatremia-diff-4",
+      "name": "甲狀腺低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與甲狀腺低下重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "TSH 正常"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "delirium-hyponatremia",
+    "name": "低血鈉譫妄",
+    "englishName": "Delirium from hyponatremia",
+    "keyClues": [
+      "血鈉118",
+      "等容積",
+      "尿鈉高"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血鈉趨勢與血漿滲透壓",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血鈉 118 mmol/L，血漿滲透壓低。",
+      "interpretation": "低張性低血鈉，症狀與程度相符。"
+    },
+    {
+      "id": "inv-2",
+      "name": "尿鈉與尿滲透壓",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "尿鈉高，尿滲透壓未適當稀釋。",
+      "interpretation": "支持藥物/SIADH 類機轉評估。"
+    },
+    {
+      "id": "inv-3",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "腎功能大致正常，鉀正常。",
+      "interpretation": "排除腎衰竭主因。"
+    },
+    {
+      "id": "inv-4",
+      "name": "TSH 與皮質醇評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "大致正常。",
+      "interpretation": "排除甲狀腺/腎上腺原因。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血糖與血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "血糖正常。",
+      "interpretation": "排除假性低血鈉因素。"
+    },
+    {
+      "id": "inv-6",
+      "name": "頭部影像（視需要）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "無急性梗塞出血。",
+      "interpretation": "局灶徵象不明時排除中風。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "停用誘因藥物，依症狀嚴重度限水或高張食鹽水（專科監測）。",
+      "頻繁監測血鈉矯正速度，避免過快矯正。",
+      "防跌、定向照護，檢視其他低血鈉藥物。"
+    ],
+    "avoid": [
+      "避免矯正過快造成神經損傷",
+      "不要大量給低張輸液",
+      "避免未監測自行補鹽"
+    ],
+    "consultation": [
+      "腎臟科",
+      "老年醫學"
+    ],
+    "disposition": "留院監測血鈉與意識，必要時高依賴病房",
+    "followUp": [
+      "血鈉與用藥追蹤",
+      "步態與防跌評估"
+    ],
+    "redFlags": [
+      "抽搐或意識惡化",
+      "血鈉矯正過快",
+      "跌倒受傷",
+      "嘔吐加重"
+    ]
+  },
+  "explanation": "thiazide 使用後混亂、步態不穩、噁心，血鈉 118 且等容積、尿鈉高，指向藥物相關低血鈉造成腦功能障礙。需排除感染、中風、其他藥物與甲狀腺低下。處置重點是停誘因、依症狀治療並嚴格控制矯正速度。",
+  "sources": [
+    {
+      "title": "體液與電解質衛教平台",
+      "publisher": "財團法人陳萬裕教授學術基金會",
+      "url": "https://www.chenwy-kidney.org.tw/h/data?key=n6q0y&set=8&page=2",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

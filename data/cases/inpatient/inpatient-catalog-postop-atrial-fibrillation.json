@@ -1,0 +1,264 @@
+{
+  "id": "inpatient-catalog-postop-atrial-fibrillation",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後第二天心悸與心跳不規則",
+  "chiefComplaint": "「心臟跳得很快又亂，心悸、頭有點暈。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心臟",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "重大手術後"
+    ],
+    "medications": [
+      "止痛藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "重大手術後第2天，病患心悸、輕喘，監測顯示心跳約150且不規則，血壓尚可。",
+    "vitals": {
+      "temp": [
+        37.0,
+        37.8
+      ],
+      "hr": [
+        138,
+        158
+      ],
+      "sbp": [
+        104,
+        128
+      ],
+      "dbp": [
+        60,
+        80
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發作經過",
+        "cost": 5,
+        "result": "POD2突然心悸，持續數十分鐘。"
+      },
+      {
+        "id": "h2",
+        "label": "胸痛與喘",
+        "cost": 5,
+        "result": "輕喘，無明顯胸痛。"
+      },
+      {
+        "id": "h3",
+        "label": "誘因",
+        "cost": 5,
+        "result": "昨夜睡眠差、疼痛、輕度發燒。"
+      },
+      {
+        "id": "h4",
+        "label": "過去心律史",
+        "cost": 5,
+        "result": "無已知心房顫動，有高血壓。"
+      },
+      {
+        "id": "h5",
+        "label": "出血與抗凝",
+        "cost": 5,
+        "result": "傷口少量滲血，未使用抗凝。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "脈搏檢查",
+        "cost": 10,
+        "result": "脈搏快且不規則，強弱不一。"
+      },
+      {
+        "id": "e2",
+        "label": "心臟聽診",
+        "cost": 10,
+        "result": "心律不整，無明顯雜音。"
+      },
+      {
+        "id": "e3",
+        "label": "肺部檢查",
+        "cost": 10,
+        "result": "肺底輕囉音，血氧稍低。"
+      },
+      {
+        "id": "e4",
+        "label": "水分狀態",
+        "cost": 10,
+        "result": "輕度水腫，頸靜脈稍怒張。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-postop-atrial-fibrillation-diff-1",
+      "name": "心房撲動",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-postop-atrial-fibrillation-diff-2",
+      "name": "SVT",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-postop-atrial-fibrillation-diff-3",
+      "name": "敗血症心跳快",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-postop-atrial-fibrillation-diff-4",
+      "name": "甲狀腺毒症",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "postop-atrial-fibrillation",
+    "name": "術後心房顫動",
+    "englishName": "Postoperative atrial fibrillation",
+    "keyClues": [
+      "POD2心悸心跳約150不規則",
+      "ECG無規律P波",
+      "感染/缺氧/電解質誘因",
+      "血壓尚穩定"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "12導程ECG",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "心跳快、節律不規則，無規律P波，QRS窄。",
+      "interpretation": "符合心房顫動快速心室反應。"
+    },
+    {
+      "id": "inv-2",
+      "name": "電解質與鎂、磷",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "鉀與鎂偏低。",
+      "interpretation": "常見可校正誘因。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC、CRP與乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "白血球輕升，乳酸正常。",
+      "interpretation": "評估感染誘因與灌流。"
+    },
+    {
+      "id": "inv-4",
+      "name": "Troponin與BNP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 45,
+      "result": "troponin輕升，BNP上升。",
+      "interpretation": "快速心率與心臟壓力可造成，需追蹤趨勢。"
+    },
+    {
+      "id": "inv-5",
+      "name": "甲狀腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 18,
+      "timeMinutes": 90,
+      "result": "甲狀腺功能大致正常。",
+      "interpretation": "甲狀腺毒症較不像。"
+    },
+    {
+      "id": "inv-6",
+      "name": "胸部X光與血氧",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "肺底輕度充血，血氧稍低。",
+      "interpretation": "缺氧/水分狀態可能參與誘發。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "監測血壓心律，給氧並校正鉀鎂與缺氧/疼痛等誘因",
+      "依血壓與心功能評估速率控制，通知原手術與心臟科",
+      "評估抗凝中風預防與術後出血風險平衡"
+    ],
+    "disposition": "病房心律監測；不穩定時升級照護",
+    "avoid": [
+      "勿未評估出血就直接抗凝",
+      "勿忽略感染、缺氧與電解質誘因"
+    ],
+    "consultation": [
+      "心臟科",
+      "原手術團隊"
+    ],
+    "followUp": [
+      "心律、血壓與電解質趨勢",
+      "抗凝決策與出血監測"
+    ],
+    "redFlags": [
+      "血壓下降、胸痛或暈厥",
+      "喘加劇、血氧下降"
+    ]
+  },
+  "explanation": "POD2心悸、脈搏不規則與ECG無規律P波，符合術後心房顫動。心房撲動有規律鋸齒波；SVT多規則；敗血症心跳快但節律規則；甲狀腺毒症需甲狀腺功能支持。先治誘因、速率控制，並平衡抗凝與術後出血。",
+  "sources": [
+    {
+      "title": "外科病人手術前後心血管風險評估及內科處理",
+      "publisher": "內科學誌",
+      "url": "http://211-20-8-125.hinet-ip.hinet.net/journal/jour23-6/05.PDF",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

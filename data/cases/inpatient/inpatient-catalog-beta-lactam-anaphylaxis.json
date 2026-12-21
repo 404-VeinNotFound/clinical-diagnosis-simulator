@@ -1,0 +1,289 @@
+{
+  "id": "inpatient-catalog-beta-lactam-anaphylaxis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "靜脈抗生素後數分鐘喘鳴低血壓",
+  "chiefComplaint": "打針沒多久全身癢、喘不過氣，快暈倒了。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "藥物不良反應",
+    "休克",
+    "氣道",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "肺炎住院"
+    ],
+    "medications": [
+      "靜脈抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院靜脈抗生素輸注數分鐘後，突發蕁麻疹、嘴唇腫、喘鳴與低血壓，護理師立即呼救。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        118,
+        142
+      ],
+      "sbp": [
+        68,
+        92
+      ],
+      "dbp": [
+        38,
+        56
+      ],
+      "spo2": [
+        88,
+        94
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發作時序",
+        "cost": 5,
+        "result": "輸注開始數分鐘內症狀爆發，過去曾用同類藥輕微皮疹。"
+      },
+      {
+        "id": "h2",
+        "label": "皮膚症狀",
+        "cost": 5,
+        "result": "全身蕁麻疹、臉唇腫脹、搔癢。"
+      },
+      {
+        "id": "h3",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "喘鳴、胸悶、聲音沙啞。"
+      },
+      {
+        "id": "h4",
+        "label": "循環症狀",
+        "cost": 5,
+        "result": "頭暈、冒冷汗，幾乎昏厥。"
+      },
+      {
+        "id": "h5",
+        "label": "其他",
+        "cost": 5,
+        "result": "無新食物，輸注前無發燒加重或胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "氣道呼吸",
+        "cost": 10,
+        "result": "嘴唇舌頭腫，喘鳴與輔助肌使用。"
+      },
+      {
+        "id": "e2",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "廣泛蕁麻疹與潮紅。"
+      },
+      {
+        "id": "e3",
+        "label": "循環",
+        "cost": 10,
+        "result": "血壓低、脈搏快而弱，四肢涼。"
+      },
+      {
+        "id": "e4",
+        "label": "意識",
+        "cost": 10,
+        "result": "焦慮不安，意識清楚但頭暈。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-beta-lactam-anaphylaxis-diff-1",
+      "name": "輸注反應",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-beta-lactam-anaphylaxis-diff-2",
+      "name": "敗血性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-beta-lactam-anaphylaxis-diff-3",
+      "name": "哮喘發作",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-beta-lactam-anaphylaxis-diff-4",
+      "name": "血管迷走反應",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "beta-lactam-anaphylaxis",
+    "name": "Beta-lactam 過敏性休克",
+    "englishName": "Beta-lactam anaphylaxis",
+    "keyClues": [
+      "時間緊密",
+      "支氣管痙攣",
+      "血管性水腫",
+      "低血壓"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "ABC與生命徵象監測",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "血壓低、血氧下降、喘鳴明顯。",
+      "interpretation": "同時有氣道、呼吸與循環受累。"
+    },
+    {
+      "id": "inv2",
+      "name": "藥物時序紀錄",
+      "category": "history",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "症狀與輸注開始僅相隔數分鐘。",
+      "interpretation": "時間緊密連結支持藥物誘發。"
+    },
+    {
+      "id": "inv3",
+      "name": "血清類胰蛋白酶",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "急性期上升，基線追蹤安排中。",
+      "interpretation": "支持肥大細胞活化，正常也不能排除。"
+    },
+    {
+      "id": "inv4",
+      "name": "心電圖與血氧監測",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "竇性心搏過速，無缺血變化。",
+      "interpretation": "監測休克與心臟受累。"
+    },
+    {
+      "id": "inv5",
+      "name": "血氣與乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "乳酸上升，輕度酸血症。",
+      "interpretation": "灌流不足程度評估。"
+    },
+    {
+      "id": "inv6",
+      "name": "過敏史與藥物清單核對",
+      "category": "history",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "過去同類抗生素曾皮疹，未記錄警示。",
+      "interpretation": "找出預防再暴露的漏洞。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停藥並呼救，肌肉注射腎上腺素為第一線（依急救原則）",
+      "給氧、平躺抬腿、靜脈輸液，連續監測氣道與血壓",
+      "症狀緩解後觀察雙相反應，完整記錄過敏並通報不良反應"
+    ],
+    "disposition": "轉加護或高依賴病房觀察至少數小時至隔日，穩定後回病房",
+    "avoid": [
+      "避免只給抗組織胺或類固醇而延誤腎上腺素",
+      "避免再次使用同類藥未評估交叉反應"
+    ],
+    "consultation": [
+      "過敏免疫科",
+      "重症醫學",
+      "藥師"
+    ],
+    "followUp": [
+      "過敏警示與替代抗生素計畫",
+      "出院衛教與緊急處置說明"
+    ],
+    "redFlags": [
+      "症狀復發喘鳴低血壓",
+      "意識改變",
+      "血氧持續下降"
+    ]
+  },
+  "explanation": "輸注數分鐘內蕁麻疹、血管性水腫、支氣管痙攣與低血壓同時出現，是典型嚴重全身過敏反應；敗血性休克通常病程較漸進且無蕁麻疹喘鳴，血管迷走反應多心跳慢且無氣道症狀。腎上腺素肌肉注射不可延誤。",
+  "sources": [
+    {
+      "title": "藥品嚴重不良反應通報辦法",
+      "publisher": "衛生福利部食品藥物管理署",
+      "url": "https://www.fda.gov.tw:443/TC/lawContent.aspx?cid=55&id=3568",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

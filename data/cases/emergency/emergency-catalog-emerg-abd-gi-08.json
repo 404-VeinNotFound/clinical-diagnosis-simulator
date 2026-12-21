@@ -1,0 +1,293 @@
+{
+  "id": "emergency-catalog-emerg-abd-gi-08",
+  "version": 1,
+  "setting": "emergency",
+  "title": "黑便頭暈站不穩上腹悶痛",
+  "chiefComplaint": "「我解黑便兩天，站起來就頭暈，上腹悶悶痛。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腹部",
+    "消化道出血",
+    "潰瘍"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "膝關節炎",
+      "高血壓"
+    ],
+    "medications": [
+      "NSAID 止痛藥",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "長期服用止痛藥者解黑便、頭暈站不穩，上腹悶痛，心跳快血壓偏低，家屬送急診。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.0
+      ],
+      "hr": [
+        105,
+        130
+      ],
+      "sbp": [
+        90,
+        115
+      ],
+      "dbp": [
+        55,
+        75
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "出血表現",
+        "cost": 5,
+        "result": "兩日黑便如瀝青，無嘔血，頭暈姿勢性加重。"
+      },
+      {
+        "id": "history-2",
+        "label": "藥物史",
+        "cost": 5,
+        "result": "長期 NSAID，未併用胃藥；無抗凝血藥。"
+      },
+      {
+        "id": "history-3",
+        "label": "腹痛特徵",
+        "cost": 5,
+        "result": "上腹悶痛數週，夜間明顯，進食稍緩解。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "曾有潰瘍病史，無肝硬化黃疸。"
+      },
+      {
+        "id": "history-5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "疲倦蒼白，無胸痛呼吸困難。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "灌流與一般",
+        "cost": 10,
+        "result": "蒼白、皮膚濕冷，姿勢改變頭暈。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "上腹輕壓痛，無反彈，無腹水徵象。"
+      },
+      {
+        "id": "exam-3",
+        "label": "肛門指診",
+        "cost": 10,
+        "result": "黑便，糞便潛血強陽性。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心跳快，無雜音，肺清澈。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-emerg-abd-gi-08-diff-1",
+      "name": "食道靜脈曲張出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "嘔血黑便需排除"
+      ],
+      "opposingFeatures": [
+        "無肝硬化門脈高壓徵象"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-08-diff-2",
+      "name": "Mallory-Weiss撕裂",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "嘔血可重疊"
+      ],
+      "opposingFeatures": [
+        "黑便為主、無劇烈嘔吐在前"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-08-diff-3",
+      "name": "胃癌出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "出血腹痛需考慮"
+      ],
+      "opposingFeatures": [
+        "年齡與體重變化需胃鏡排除"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-08-diff-4",
+      "name": "下消化道出血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "黑便多指上消化道"
+      ],
+      "opposingFeatures": [
+        "指診黑便與 BUN 上升支持上段"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "emerg-abd-gi-08",
+    "name": "消化性潰瘍出血",
+    "englishName": "Bleeding peptic ulcer",
+    "keyClues": [
+      "黑便與姿勢性頭暈",
+      "NSAID或抗血小板藥史",
+      "BUN上升相對明顯",
+      "貧血與休克指數上升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "CBC、凝血與血型交叉配血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血紅素下降，凝血正常，血型已備。",
+      "interpretation": "出血嚴重度與輸血準備。"
+    },
+    {
+      "id": "inv-2",
+      "name": "BUN、腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "BUN 上升相對明顯，肌酸酐輕升。",
+      "interpretation": "上消化道出血吸收血液蛋白線索。"
+    },
+    {
+      "id": "inv-3",
+      "name": "心電圖 ECG",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "竇性心搏過速，無缺血。",
+      "interpretation": "貧血休克心臟評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "上消化道內視鏡（復甦後）",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 90,
+      "result": "胃潰瘍合併可見血管，經內視鏡止血。",
+      "interpretation": "定位出血並治療。"
+    },
+    {
+      "id": "inv-5",
+      "name": "肝功能與血小板評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肝功能大致正常，血小板正常。",
+      "interpretation": "區分肝硬化相關出血。"
+    },
+    {
+      "id": "inv-6",
+      "name": "乳酸與血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸輕升。",
+      "interpretation": "灌流評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "大口徑靜脈輸液、禁食、輸血評估與連續監測",
+      "靜脈 PPI 依醫囑，停用致出血藥物評估",
+      "緊急胃鏡止血，失敗時栓塞或手術會診"
+    ],
+    "avoid": [
+      "避免繼續 NSAID 與酒精",
+      "不可未復甦即做胃鏡鎮靜"
+    ],
+    "consultation": [
+      "腸胃科",
+      "一般外科",
+      "放射科（栓塞）"
+    ],
+    "disposition": "住院（腸胃科病房，必要時加護）",
+    "followUp": [
+      "幽門螺旋桿菌檢測治療",
+      "胃藥與止痛藥替代計畫"
+    ],
+    "redFlags": [
+      "嘔血、黑便增加",
+      "頭暈昏厥胸痛",
+      "腹痛劇烈僵硬"
+    ]
+  },
+  "explanation": "黑便、姿勢性頭暈、NSAID 史與 BUN 上升指向消化性潰瘍出血，貧血與休克指數上升顯示血量流失。靜脈曲張與 Mallory-Weiss 以肝病與嘔吐順序區分。處置是復甦、PPI、停致出血藥與胃鏡止血。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Peptic Ulcer Disease 消化性潰瘍疾病",
+      "publisher": "中國醫藥大學附設醫院",
+      "url": "https://www.cmuh.org.tw/HealthEdus/Detail_EN?no=6972",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與情境均為虛構合成，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與用藥處置原則。"
+  }
+}

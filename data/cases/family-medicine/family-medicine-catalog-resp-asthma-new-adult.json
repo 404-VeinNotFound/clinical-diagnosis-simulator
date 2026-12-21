@@ -1,0 +1,288 @@
+{
+  "id": "family-medicine-catalog-resp-asthma-new-adult",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "夜咳哮鳴症狀多變",
+  "chiefComplaint": "「我晚上常咳嗽、呼吸有咻咻聲，白天有時又完全正常。」",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "氣喘",
+    "咳嗽",
+    "哮鳴",
+    "氣喘/COPD"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      50
+    ],
+    "sex": "any",
+    "background": [
+      "過敏性鼻炎"
+    ],
+    "medications": [
+      "抗組織胺"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位成人近半年夜咳、哮鳴，感冒、冷空氣、灰塵會誘發。有過敏性鼻炎，症狀多變。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        72,
+        88
+      ],
+      "sbp": [
+        116,
+        130
+      ],
+      "dbp": [
+        70,
+        84
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "症狀多變性",
+        "cost": 5,
+        "result": "夜間清晨加重，運動冷空氣誘發，無症狀期存在。"
+      },
+      {
+        "id": "history-2",
+        "label": "過敏史",
+        "cost": 5,
+        "result": "過敏性鼻炎、濕疹，家人有氣喘。"
+      },
+      {
+        "id": "history-3",
+        "label": "吸菸暴露",
+        "cost": 5,
+        "result": "不吸菸，職場粉塵輕微。"
+      },
+      {
+        "id": "history-4",
+        "label": "逆流鼻竇",
+        "cost": 5,
+        "result": "偶鼻塞流涕，無明顯胃酸逆流。"
+      },
+      {
+        "id": "history-5",
+        "label": "急救藥反應",
+        "cost": 5,
+        "result": "曾用支氣管擴張劑後緩解。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "呼氣延長，散在哮鳴音。"
+      },
+      {
+        "id": "exam-2",
+        "label": "鼻咽檢查",
+        "cost": 10,
+        "result": "鼻黏膜蒼白腫脹。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心臟聽診",
+        "cost": 10,
+        "result": "心跳規則，無水腫。"
+      },
+      {
+        "id": "exam-4",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "手肘濕疹樣變化。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-resp-asthma-new-adult-diff-1",
+      "name": "COPD",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「夜咳哮鳴、過敏史、症狀多變」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-resp-asthma-new-adult-diff-2",
+      "name": "胃食道逆流",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「夜咳哮鳴、過敏史、症狀多變」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-resp-asthma-new-adult-diff-3",
+      "name": "鼻竇炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「夜咳哮鳴、過敏史、症狀多變」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-resp-asthma-new-adult-diff-4",
+      "name": "心衰",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「夜咳哮鳴、過敏史、症狀多變」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "resp-asthma-new-adult",
+    "name": "成人新診斷氣喘",
+    "englishName": "New adult asthma",
+    "keyClues": [
+      "誘發因子",
+      "支氣管擴張可逆性",
+      "夜咳哮鳴、過敏史、症狀多變"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "肺功能與支氣管擴張試驗",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "FEV1 下降，支氣管擴張後改善達可逆標準。",
+      "interpretation": "支持可逆性氣流阻塞。"
+    },
+    {
+      "id": "inv-2",
+      "name": "尖峰呼氣流速日誌",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "晨晚 PEF 變異大。",
+      "interpretation": "症狀多變客觀證據。"
+    },
+    {
+      "id": "inv-3",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "大致正常。",
+      "interpretation": "排除其他肺病。"
+    },
+    {
+      "id": "inv-4",
+      "name": "過敏原評估",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "塵蟎 IgE 陽性。",
+      "interpretation": "誘因管理參考。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血氧",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "休息血氧正常。",
+      "interpretation": "嚴重度基線。"
+    },
+    {
+      "id": "inv-6",
+      "name": "CBC 嗜酸性球",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "嗜酸性球輕升。",
+      "interpretation": "過敏發炎傾向。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "啟動含 ICS 治療策略，教導吸入技巧與順從性。",
+      "提供氣喘行動計畫與誘因避免。",
+      "治療鼻炎並安排肺功能追蹤。"
+    ],
+    "avoid": [
+      "避免只靠急救吸入劑",
+      "避免吸菸與已知過敏原"
+    ],
+    "consultation": [
+      "胸腔科（控制不佳時）"
+    ],
+    "disposition": "門診治療追蹤。",
+    "followUp": [
+      "4–12週評估控制",
+      "吸入技巧複查"
+    ],
+    "redFlags": [
+      "說話短句、血氧下降",
+      "急救藥無效",
+      "夜醒頻繁"
+    ]
+  },
+  "explanation": "夜咳哮鳴、症狀多變、過敏史與可逆性阻塞，符合成人氣喘。COPD 多長期吸菸持續症狀，逆流與鼻竇炎可加重咳嗽，心衰則有水腫端坐呼吸。下一步 ICS 含藥物、技巧與行動計畫。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "台灣成人氣喘診療指引",
+      "publisher": "台灣胸腔暨重症加護醫學會",
+      "url": "https://asthma-copd.tw/med-asthma/content/2-%E5%8F%B0%E7%81%A3%E6%88%90%E4%BA%BA%E6%B0%A3%E5%96%98%E8%A8%BA%E7%99%82%E6%8C%87%E5%BC%95.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

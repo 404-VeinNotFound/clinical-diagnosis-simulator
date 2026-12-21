@@ -1,0 +1,269 @@
+{
+  "id": "inpatient-catalog-tpn-line-sepsis-hyperglycemia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "靜脈營養第七天發燒",
+  "chiefComplaint": "「打營養針第七天發燒，血糖也一直很高。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "營養與再餵食",
+    "住院併發症",
+    "營養",
+    "感染",
+    "導管"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "腸道功能不全全靜脈營養",
+      "中心靜脈導管",
+      "糖尿病"
+    ],
+    "medications": [
+      "全靜脈營養",
+      "胰島素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "全靜脈營養第七天病患發燒畏寒、血糖高，中心導管輸注時症狀加重，肝指數輕升。",
+    "vitals": {
+      "temp": [
+        38.3,
+        39.5
+      ],
+      "hr": [
+        106,
+        130
+      ],
+      "sbp": [
+        98,
+        122
+      ],
+      "dbp": [
+        56,
+        74
+      ],
+      "spo2": [
+        94,
+        99
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "TPN 時序",
+        "cost": 5,
+        "result": "TPN 第七天發燒。"
+      },
+      {
+        "id": "h2",
+        "label": "導管症狀",
+        "cost": 5,
+        "result": "輸注時畏寒，出口輕紅。"
+      },
+      {
+        "id": "h3",
+        "label": "血糖變化",
+        "cost": 5,
+        "result": "血糖持續高，胰島素需求增加。"
+      },
+      {
+        "id": "h4",
+        "label": "其他感染源",
+        "cost": 5,
+        "result": "無咳嗽排尿痛腹痛。"
+      },
+      {
+        "id": "h5",
+        "label": "腹痛與胰臟",
+        "cost": 5,
+        "result": "無上腹劇痛嘔吐。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "導管出口",
+        "cost": 10,
+        "result": "出口輕紅，無膿。"
+      },
+      {
+        "id": "e2",
+        "label": "全身灌流",
+        "cost": 10,
+        "result": "發燒心跳快。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部",
+        "cost": 10,
+        "result": "柔軟無壓痛。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "無新皮疹或傷口感染。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-tpn-line-sepsis-hyperglycemia-diff-1",
+      "name": "其他感染源",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-tpn-line-sepsis-hyperglycemia-diff-2",
+      "name": "胰臟炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-tpn-line-sepsis-hyperglycemia-diff-3",
+      "name": "藥物熱",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-tpn-line-sepsis-hyperglycemia-diff-4",
+      "name": "糖尿病酮酸",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "tpn-line-sepsis-hyperglycemia",
+    "name": "全靜脈營養導管敗血與高血糖",
+    "englishName": "TPN catheter sepsis and hyperglycemia",
+    "keyClues": [
+      "TPN 為菌血症風險",
+      "中心導管輸注時畏寒",
+      "高血糖與胰島素需求上升",
+      "無其他感染源"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "成對血培養（導管與周邊）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "導管血培養較早陽性，菌種一致。",
+      "interpretation": "支持導管相關菌血症。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血糖、電解質與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血糖高，無酮酸中毒。",
+      "interpretation": "鑑別糖尿病酮酸並調整胰島素。"
+    },
+    {
+      "id": "inv-3",
+      "name": "肝功能與三酸甘油酯",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肝指數與三酸甘油酯上升。",
+      "interpretation": "TPN 相關代謝影響。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CBC、CRP、乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "發炎指標與乳酸上升。",
+      "interpretation": "評估敗血症嚴重度。"
+    },
+    {
+      "id": "inv-5",
+      "name": "感染源影像/尿液",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "無肺炎或泌尿感染。",
+      "interpretation": "排除其他來源。"
+    },
+    {
+      "id": "inv-6",
+      "name": "導管尖端培養（拔除時）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "與血培養菌種一致。",
+      "interpretation": "拔管後確認。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "抽培養後給予經驗性抗生素，評估拔除中心導管",
+      "胰島素控制血糖，營養團隊調整 TPN 配方",
+      "監測血壓乳酸與重複血培養"
+    ],
+    "disposition": "住院治療，敗血症惡化轉加護病房",
+    "avoid": [
+      "勿在疑似感染導管繼續 TPN 而不評估拔管",
+      "勿只控制血糖忽略感染源"
+    ],
+    "consultation": [
+      "感染科",
+      "營養團隊",
+      "重症醫學科（惡化時）"
+    ],
+    "followUp": [
+      "血培養清除與血糖追蹤",
+      "替代營養途徑規劃"
+    ],
+    "redFlags": [
+      "低血壓、意識改變",
+      "持續菌血症"
+    ]
+  },
+  "explanation": "TPN 第七天發燒、導管輸注畏寒、成對培養支持導管來源，合併高血糖，符合 TPN 導管敗血。其他感染源評估陰性；胰臟炎有上腹痛酵素上升；藥物熱無菌血症；酮酸以血氣酮體排除。抗生素、拔管評估與配方調整並行。",
+  "sources": [
+    {
+      "title": "2017 台灣成人重症營養臨床照護共識",
+      "publisher": "中華民國重症醫學會與台灣靜脈暨腸道營養醫學會",
+      "url": "https://www.tsccm.org.tw/upload/publication/N2025116122445_20170901.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

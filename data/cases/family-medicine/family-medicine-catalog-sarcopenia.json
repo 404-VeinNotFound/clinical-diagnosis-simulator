@@ -1,0 +1,288 @@
+{
+  "id": "family-medicine-catalog-sarcopenia",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "走路變慢握力弱易跌",
+  "chiefComplaint": "「我走路越來越慢，瓶蓋打不開，體重也掉了，差點跌倒好幾次。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肌少症",
+    "老年功能",
+    "跌倒",
+    "老年"
+  ],
+  "patient": {
+    "ageRange": [
+      70,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年長病患半年走路變慢、握力弱、體重減輕，易疲倦與近跌倒。食慾普通，無發燒或明顯憂鬱。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        62,
+        88
+      ],
+      "sbp": [
+        112,
+        138
+      ],
+      "dbp": [
+        66,
+        86
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "功能變化",
+        "cost": 5,
+        "result": "過馬路跟不上，爬一層樓需休息，椅子起立要用手撐。"
+      },
+      {
+        "id": "history-2",
+        "label": "體重營養",
+        "cost": 5,
+        "result": "半年減重三公斤，蛋白質攝取少，牙口不佳。"
+      },
+      {
+        "id": "history-3",
+        "label": "跌倒史",
+        "cost": 5,
+        "result": "近半年兩次差點跌倒，無骨折或暈厥。"
+      },
+      {
+        "id": "history-4",
+        "label": "共病症狀",
+        "cost": 5,
+        "result": "無發燒盜汗、心悸腹瀉或持續疼痛。"
+      },
+      {
+        "id": "history-5",
+        "label": "活動量",
+        "cost": 5,
+        "result": "多坐少動，幾乎無阻力運動。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "握力與步速",
+        "cost": 10,
+        "result": "握力低於同齡門檻，四公尺步速明顯變慢。"
+      },
+      {
+        "id": "exam-2",
+        "label": "椅子起立",
+        "cost": 10,
+        "result": "五次起立時間延長，需手輔助。"
+      },
+      {
+        "id": "exam-3",
+        "label": "肌肉外觀",
+        "cost": 10,
+        "result": "四肢肌肉量減少，無局部萎縮。"
+      },
+      {
+        "id": "exam-4",
+        "label": "平衡檢查",
+        "cost": 10,
+        "result": "閉眼站立不穩，神經學無局灶缺損。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-sarcopenia-diff-1",
+      "name": "衰弱",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「走路變慢握力弱易跌」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-sarcopenia-diff-2",
+      "name": "甲狀腺亢進",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「走路變慢握力弱易跌」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-sarcopenia-diff-3",
+      "name": "癌症惡病質",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「走路變慢握力弱易跌」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-sarcopenia-diff-4",
+      "name": "憂鬱",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「走路變慢握力弱易跌」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "sarcopenia",
+    "name": "肌少症",
+    "englishName": "Sarcopenia",
+    "keyClues": [
+      "步速與握力下降",
+      "椅子起立困難",
+      "體重減輕與近跌倒"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "握力、步速與起立測試",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "三項功能表現均低於建議門檻。",
+      "interpretation": "量化肌力與身體功能。"
+    },
+    {
+      "id": "inv-2",
+      "name": "DXA 或 BIA 肌肉量",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "四肢骨骼肌量指數偏低。",
+      "interpretation": "支持肌肉量不足。"
+    },
+    {
+      "id": "inv-3",
+      "name": "營養評估與飲食紀錄",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "熱量與蛋白質攝取不足，牙口影響進食。",
+      "interpretation": "找出可介入因素。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CBC、生化與 CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輕度貧血，腎功能尚可，發炎指標輕升。",
+      "interpretation": "評估慢性病與營養狀態。"
+    },
+    {
+      "id": "inv-5",
+      "name": "TSH 與維生素 D",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "甲狀腺正常，維生素 D 不足。",
+      "interpretation": "區分甲亢並評估骨肌健康。"
+    },
+    {
+      "id": "inv-6",
+      "name": "憂鬱與認知篩檢",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "情緒大致穩定，認知篩檢正常。",
+      "interpretation": "較不支持憂鬱為主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "安排漸進阻力與平衡訓練，必要時轉介物理治療。",
+      "營養師評估蛋白質與熱量，處理牙口與吞嚥問題。",
+      "檢視共病、用藥與居家跌倒風險。"
+    ],
+    "avoid": [
+      "避免只臥床休息",
+      "避免未評估就大量補充劑"
+    ],
+    "consultation": [
+      "復健科",
+      "營養師",
+      "老年醫學"
+    ],
+    "disposition": "門診追蹤功能與營養；快速減重或跌倒受傷需進一步評估。",
+    "followUp": [
+      "四至八週複測握力步速",
+      "追蹤體重與跌倒"
+    ],
+    "redFlags": [
+      "快速體重減輕",
+      "跌倒骨折",
+      "吞嚥困難或嗆咳"
+    ]
+  },
+  "explanation": "肌力、步速與肌肉量同時下降，符合肌肉量與功能衰退。衰弱範圍更廣，甲亢與癌症惡病質需排除，憂鬱可降低活動但客觀肌量亦低。核心是運動、營養與共病處理。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "避免老年跌倒與骨折：長者關節健康守則",
+      "publisher": "上醫預防醫學發展協會（台灣）",
+      "url": "https://gcm.org.tw/blog/prevent-elderly-falls-and-fractures/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

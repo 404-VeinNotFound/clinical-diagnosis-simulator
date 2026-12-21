@@ -1,0 +1,297 @@
+{
+  "id": "inpatient-catalog-cardiogenic-mi",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "胸痛後血壓下降皮膚濕冷",
+  "chiefComplaint": "「胸口悶痛還沒退，現在頭暈、冒冷汗、喘不過氣。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院惡化",
+    "休克",
+    "胸痛",
+    "低血壓",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "糖尿病",
+      "高血脂"
+    ],
+    "medications": [
+      "抗血小板藥（住院中）",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "因胸痛住院觀察的病人突然血壓下降、皮膚濕冷，肺部出現囉音，尿量減少，監測顯示心跳快且血氧下降。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.0
+      ],
+      "hr": [
+        108,
+        130
+      ],
+      "sbp": [
+        72,
+        92
+      ],
+      "dbp": [
+        44,
+        60
+      ],
+      "spo2": [
+        88,
+        94
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "胸痛病程",
+        "cost": 5,
+        "result": "數小時前壓迫性胸痛放射左臂，休息未緩解。"
+      },
+      {
+        "id": "h2",
+        "label": "呼吸與姿勢",
+        "cost": 5,
+        "result": "躺下更喘，需坐起，咳嗽帶粉紅泡沫痰。"
+      },
+      {
+        "id": "h3",
+        "label": "灌流症狀",
+        "cost": 5,
+        "result": "頭暈、冒冷汗、尿量明顯減少。"
+      },
+      {
+        "id": "h4",
+        "label": "危險因子",
+        "cost": 5,
+        "result": "長期抽菸、高血壓糖尿病，家族心臟病史。"
+      },
+      {
+        "id": "h5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "無撕裂背痛、無發燒寒顫、無單側腿腫。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "皮膚灌流",
+        "cost": 10,
+        "result": "蒼白濕冷、微血管回填延遲。"
+      },
+      {
+        "id": "e2",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "雙肺囉音，心音弱，可聞奔馬律。"
+      },
+      {
+        "id": "e3",
+        "label": "頸靜脈與水腫",
+        "cost": 10,
+        "result": "頸靜脈怒張，下肢輕微水腫。"
+      },
+      {
+        "id": "e4",
+        "label": "脈搏血壓",
+        "cost": 10,
+        "result": "脈搏細弱，雙臂血壓相近。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-cardiogenic-mi-diff-1",
+      "name": "敗血性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與敗血性休克重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "濕冷、頸靜脈怒張與肺水腫較不像單純感染性"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-cardiogenic-mi-diff-2",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與肺栓塞重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無突發單側腿腫，影像以肺水腫為主"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-cardiogenic-mi-diff-3",
+      "name": "主動脈剝離",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與主動脈剝離重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "疼痛非撕裂放射背部，雙臂血壓相近"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-cardiogenic-mi-diff-4",
+      "name": "心包填塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與心包填塞重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "超音波未見大量心包積液壓迫"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "cardiogenic-mi",
+    "name": "心肌梗塞心因性休克",
+    "englishName": "Cardiogenic shock after MI",
+    "keyClues": [
+      "頸靜脈怒張",
+      "ECG缺血",
+      "乳酸高、少尿"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "12 導程心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "缺血性 ST 變化與心搏過速。",
+      "interpretation": "支持急性心肌缺血方向。"
+    },
+    {
+      "id": "inv-2",
+      "name": "高敏感肌鈣蛋白趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "明顯升高且上升中。",
+      "interpretation": "心肌損傷證據，需結合 ECG 與影像。"
+    },
+    {
+      "id": "inv-3",
+      "name": "床邊心臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "左心收縮功能下降，局部壁運動異常。",
+      "interpretation": "支持心臟幫浦衰竭，協助排除填塞。"
+    },
+    {
+      "id": "inv-4",
+      "name": "乳酸與動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸升高，代謝性酸中毒。",
+      "interpretation": "組織灌流不足的嚴重度指標。"
+    },
+    {
+      "id": "inv-5",
+      "name": "CBC、腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "腎功能惡化，鉀偏高。",
+      "interpretation": "少尿與低灌流影響，治療需監測。"
+    },
+    {
+      "id": "inv-6",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "肺血管充血與肺水腫，無氣胸。",
+      "interpretation": "支持左心衰竭肺水腫。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即監測、給氧並建立靜脈通路，召集心臟科與重症團隊。",
+      "依專科評估升壓/強心治療與緊急心導管再灌注。",
+      "謹慎輸液，避免加重肺水腫；處理心律不整與酸中毒。"
+    ],
+    "avoid": [
+      "避免大量快速輸液",
+      "不要延誤再灌注評估",
+      "避免自行給負性肌力藥物"
+    ],
+    "consultation": [
+      "心臟內科",
+      "重症醫學",
+      "心臟外科（視需要）"
+    ],
+    "disposition": "轉加護病房/心導管室評估，住院重症照護",
+    "followUp": [
+      "心功能與腎功能追蹤",
+      "二級預防藥物與復健計畫"
+    ],
+    "redFlags": [
+      "血壓持續下降",
+      "胸痛加劇或心律不整",
+      "血氧下降",
+      "意識改變或無尿"
+    ]
+  },
+  "explanation": "胸痛、ECG 缺血、肌鈣蛋白上升合併低血壓、濕冷、肺囉音、頸靜脈怒張與乳酸高，符合心臟幫浦衰竭造成的休克。需排除敗血、肺栓塞、主動脈剝離與填塞；超音波與 ECG 是關鍵。處置核心是灌流支持與及早再灌注評估，避免過量輸液。",
+  "sources": [
+    {
+      "title": "休克",
+      "publisher": "臺北榮民總醫院",
+      "url": "https://ihealth.vghtpe.gov.tw/media/324",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

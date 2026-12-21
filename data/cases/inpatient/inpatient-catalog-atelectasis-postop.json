@@ -1,0 +1,263 @@
+{
+  "id": "inpatient-catalog-atelectasis-postop",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後第一天呼吸淺快與血氧下降",
+  "chiefComplaint": "「傷口痛得不敢深呼吸，覺得有點喘。」",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肺部",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "腹部手術後"
+    ],
+    "medications": [
+      "鴉片類止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "腹部手術後第1天，病患呼吸淺快、血氧下降，咳嗽無力，護理師發現肺底呼吸音減弱。",
+    "vitals": {
+      "temp": [
+        37.2,
+        38.0
+      ],
+      "hr": [
+        92,
+        110
+      ],
+      "sbp": [
+        112,
+        138
+      ],
+      "dbp": [
+        64,
+        84
+      ],
+      "spo2": [
+        90,
+        94
+      ],
+      "rr": [
+        22,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "手術與麻醉",
+        "cost": 5,
+        "result": "昨日全身麻醉腹部手術，術後臥床。"
+      },
+      {
+        "id": "h2",
+        "label": "疼痛與咳嗽",
+        "cost": 5,
+        "result": "傷口痛，不敢深呼吸或咳嗽。"
+      },
+      {
+        "id": "h3",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "輕度喘，無胸痛、無膿痰。"
+      },
+      {
+        "id": "h4",
+        "label": "發燒與痰液",
+        "cost": 5,
+        "result": "低燒，痰少而黏。"
+      },
+      {
+        "id": "h5",
+        "label": "活動與抽菸史",
+        "cost": 5,
+        "result": "尚未下床，過去有抽菸史。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "雙肺底呼吸音減弱，無明顯囉音或哮鳴。"
+      },
+      {
+        "id": "e2",
+        "label": "呼吸型態",
+        "cost": 10,
+        "result": "呼吸淺快，胸廓擴張受限。"
+      },
+      {
+        "id": "e3",
+        "label": "傷口與腹部",
+        "cost": 10,
+        "result": "傷口乾燥，腹脹輕微。"
+      },
+      {
+        "id": "e4",
+        "label": "下肢與灌流",
+        "cost": 10,
+        "result": "雙腿無明顯腫脹，末梢溫暖。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-atelectasis-postop-diff-1",
+      "name": "肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-atelectasis-postop-diff-2",
+      "name": "肺水腫",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-atelectasis-postop-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-atelectasis-postop-diff-4",
+      "name": "氣胸",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "atelectasis-postop",
+    "name": "術後肺擴張不全",
+    "englishName": "Postoperative atelectasis",
+    "keyClues": [
+      "POD1低血氧與呼吸淺快",
+      "傷口痛不敢咳",
+      "肺底呼吸音減弱",
+      "臥床與全身麻醉後"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "脈搏血氧與呼吸監測",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "室內空氣血氧偏低，坐起深呼吸後稍改善。",
+      "interpretation": "支持通氣不足/肺塌陷，趨勢比單點重要。"
+    },
+    {
+      "id": "inv-2",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "雙肺底線狀陰影與容積減少，無大片浸潤或氣胸。",
+      "interpretation": "符合肺擴張不全，排除明顯氣胸。"
+    },
+    {
+      "id": "inv-3",
+      "name": "動脈血氣分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "輕度低血氧，二氧化碳正常至輕升。",
+      "interpretation": "評估通氣與氧合嚴重度。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CBC與CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 12,
+      "timeMinutes": 35,
+      "result": "白血球輕升，CRP術後上升。",
+      "interpretation": "術後發炎可解釋，感染證據不足。"
+    },
+    {
+      "id": "inv-5",
+      "name": "ECG",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心跳稍快，無缺血變化。",
+      "interpretation": "心臟原因較不像主因。"
+    },
+    {
+      "id": "inv-6",
+      "name": "痰液外觀與培養（若有痰）",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 12,
+      "timeMinutes": 1440,
+      "result": "痰量少、非膿性，培養待結果。",
+      "interpretation": "肺炎證據弱，避免不必要抗生素。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "坐起、鼓勵深呼吸咳嗽與誘發性肺量計，協助早期活動",
+      "優化止痛以能深呼吸，必要時給氧並監測血氧",
+      "痰液清除與口腔照護，評估物理治療"
+    ],
+    "disposition": "病房照護，血氧持續下降則升級監測",
+    "avoid": [
+      "勿長期平躺不活動",
+      "勿過度鎮靜抑制呼吸與咳嗽"
+    ],
+    "consultation": [
+      "呼吸治療師",
+      "物理治療師"
+    ],
+    "followUp": [
+      "血氧、呼吸速率與活動量",
+      "痰液性質與體溫趨勢"
+    ],
+    "redFlags": [
+      "血氧持續下降、胸痛",
+      "高燒、膿痰或意識改變"
+    ]
+  },
+  "explanation": "POD1低血氧、呼吸淺快、傷口痛不敢咳與肺底呼吸音減弱，最符合肺擴張不全。肺炎通常較晚且有膿痰浸潤；肺水腫有囉音與水分過量；肺栓塞常突發喘胸痛；氣胸單側呼吸音消失。坐起、深呼吸、止痛優化與早期活動是核心。",
+  "sources": [
+    {
+      "title": "全身麻醉手術後呼吸訓練之護理指導",
+      "publisher": "三軍總醫院",
+      "url": "https://wwwv.tsgh.ndmutsgh.edu.tw/files/web/196/file_up/50000/17553/NSG-24%E5%85%A8%E8%BA%BB%E9%BA%BB%E9%86%89%E6%89%8B%E8%A1%93%E5%BE%8C%E5%91%BC%E5%90%B8%E8%A8%93%E7%B7%B4%E4%B9%8B%E8%AD%B7%E7%90%86%E6%8C%87%E5%B0%8E.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

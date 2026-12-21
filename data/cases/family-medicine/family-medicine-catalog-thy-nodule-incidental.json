@@ -1,0 +1,288 @@
+{
+  "id": "family-medicine-catalog-thy-nodule-incidental",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "健檢發現甲狀腺結節",
+  "chiefComplaint": "「健檢超音波說我甲狀腺有一顆 1.8 公分的結節，會不會是癌症？」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "甲狀腺",
+    "結節",
+    "健檢異常"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      70
+    ],
+    "sex": "any",
+    "background": [
+      "無已知慢性病"
+    ],
+    "medications": [
+      "無固定用藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位中年病患帶健檢報告就診，無頸部不適、聲音正常。他最擔心是否需要立刻開刀。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        66,
+        80
+      ],
+      "sbp": [
+        116,
+        130
+      ],
+      "dbp": [
+        70,
+        84
+      ],
+      "spo2": [
+        98,
+        100
+      ],
+      "rr": [
+        12,
+        16
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發現經過",
+        "cost": 5,
+        "result": "健檢超音波偶然發現，無自覺腫塊。"
+      },
+      {
+        "id": "history-2",
+        "label": "壓迫症狀",
+        "cost": 5,
+        "result": "無吞嚥困難、呼吸不順或聲音沙啞。"
+      },
+      {
+        "id": "history-3",
+        "label": "甲狀腺症狀",
+        "cost": 5,
+        "result": "無怕熱心悸或怕冷疲倦。"
+      },
+      {
+        "id": "history-4",
+        "label": "危險因子",
+        "cost": 5,
+        "result": "無童年頸部放射暴露，家族無甲狀腺癌。"
+      },
+      {
+        "id": "history-5",
+        "label": "淋巴結",
+        "cost": 5,
+        "result": "未摸到頸部淋巴結腫大。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "頸部觸診",
+        "cost": 10,
+        "result": "右葉可觸及約1.8公分結節，質地中等、隨吞嚥移動，無壓痛。"
+      },
+      {
+        "id": "exam-2",
+        "label": "淋巴結檢查",
+        "cost": 10,
+        "result": "頸部淋巴結未觸及腫大。"
+      },
+      {
+        "id": "exam-3",
+        "label": "聲音與氣道",
+        "cost": 10,
+        "result": "聲音正常，無喘鳴。"
+      },
+      {
+        "id": "exam-4",
+        "label": "眼與手部",
+        "cost": 10,
+        "result": "無眼突或手抖。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-thy-nodule-incidental-diff-1",
+      "name": "甲狀腺癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「健檢超音波1.8cm結節無症狀」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-thy-nodule-incidental-diff-2",
+      "name": "良性結節",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「健檢超音波1.8cm結節無症狀」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-thy-nodule-incidental-diff-3",
+      "name": "甲狀腺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「健檢超音波1.8cm結節無症狀」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-thy-nodule-incidental-diff-4",
+      "name": "副甲狀腺腫瘤",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「健檢超音波1.8cm結節無症狀」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "thy-nodule-incidental",
+    "name": "偶然發現甲狀腺結節",
+    "englishName": "Incidental thyroid nodule",
+    "keyClues": [
+      "超音波特徵",
+      "淋巴結",
+      "聲音改變"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "TSH",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "TSH 在正常範圍。",
+      "interpretation": "功能正常，結節多為非功能性。"
+    },
+    {
+      "id": "inv-2",
+      "name": "甲狀腺超音波分級",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "1.8公分實性結節，邊緣尚規則、無微鈣化，屬低至中度可疑分級；無異常淋巴結。",
+      "interpretation": "依大小與分級決定穿刺或追蹤。"
+    },
+    {
+      "id": "inv-3",
+      "name": "細針穿刺細胞學",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "依閾值安排穿刺，結果為良性濾泡細胞。",
+      "interpretation": "降低惡性疑慮，仍需影像追蹤。"
+    },
+    {
+      "id": "inv-4",
+      "name": "free T4",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "正常。",
+      "interpretation": "確認無功能亢進。"
+    },
+    {
+      "id": "inv-5",
+      "name": "頸部淋巴結超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "無可疑淋巴結。",
+      "interpretation": "不支持轉移徵象。"
+    },
+    {
+      "id": "inv-6",
+      "name": "CBC 與生化",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "大致正常。",
+      "interpretation": "整體健康基線。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依超音波風險分級與大小決定細針穿刺或定期追蹤，避免過度檢查。",
+      "衛教警訊：快速長大、聲音沙啞、淋巴結腫大時提前回診。",
+      "不需因良性結節限制飲食或自行服藥。"
+    ],
+    "avoid": [
+      "避免自行服用甲狀腺素想讓結節消失",
+      "避免頻繁不必要的穿刺"
+    ],
+    "consultation": [
+      "內分泌科",
+      "耳鼻喉科/外科（穿刺可疑時）"
+    ],
+    "disposition": "門診追蹤，必要時轉內分泌科或外科評估。",
+    "followUp": [
+      "6–12個月超音波追蹤",
+      "定期 TSH"
+    ],
+    "redFlags": [
+      "結節快速增大",
+      "聲音沙啞持續",
+      "頸部淋巴結腫大"
+    ]
+  },
+  "explanation": "偶然發現結節多為良性，關鍵是 TSH 與超音波風險分級，再依閾值穿刺。甲狀腺癌需靠細胞學排除，甲狀腺炎多有功能異常或壓痛，副甲狀腺腫瘤則與鈣異常相關。下一步風險分層後追蹤或穿刺，並衛教警訊。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "甲狀腺癌診療指引",
+      "publisher": "臺北醫學大學附設醫院",
+      "url": "https://www.tmuh.org.tw/UploadFile/files/11%e7%94%b2%e7%8b%80%e8%85%ba%e7%99%8c-%e4%b8%ad(2).pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

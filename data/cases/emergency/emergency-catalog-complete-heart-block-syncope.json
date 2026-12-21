@@ -1,0 +1,292 @@
+{
+  "id": "emergency-catalog-complete-heart-block-syncope",
+  "version": 1,
+  "setting": "emergency",
+  "title": "反覆暈厥、心跳極慢",
+  "chiefComplaint": "「這幾天一直頭暈，今天直接暈倒兩次。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "暈厥",
+    "心跳慢",
+    "傳導阻斷"
+  ],
+  "patient": {
+    "ageRange": [
+      70,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓"
+    ],
+    "medications": [
+      "乙型阻斷劑",
+      "鈣離子通道阻斷劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年長病患因反覆暈厥送醫，心跳每分鐘三十餘下，血壓偏低，顯得疲倦，家屬表示近來活動耐受明顯下降。",
+    "vitals": {
+      "temp": [
+        36.2,
+        36.8
+      ],
+      "hr": [
+        32,
+        42
+      ],
+      "sbp": [
+        86,
+        106
+      ],
+      "dbp": [
+        50,
+        66
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "近一週反覆頭暈，今天暈厥兩次，每次數十秒後自行清醒。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀特徵",
+        "cost": 5,
+        "result": "暈厥前有頭重腳輕與眼前發黑，無胸痛或心悸。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "伴隨疲倦、走路喘；無抽搐、咬舌或大小便失禁。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓多年，近期降壓藥劑量增加；無藥物過敏。"
+      },
+      {
+        "id": "history-5",
+        "label": "危險因子與接觸史",
+        "cost": 5,
+        "result": "無發燒、出血、腹瀉或近期手術；食慾正常。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "脈搏與心臟",
+        "cost": 10,
+        "result": "脈搏極慢而規則，頸靜脈可見間歇大波，心音強弱不一。"
+      },
+      {
+        "id": "exam-2",
+        "label": "肺部檢查",
+        "cost": 10,
+        "result": "雙肺呼吸音大致清晰，無明顯濕囉音。"
+      },
+      {
+        "id": "exam-3",
+        "label": "神經學檢查",
+        "cost": 10,
+        "result": "意識清楚但疲倦，無單側無力或口齒不清。"
+      },
+      {
+        "id": "exam-4",
+        "label": "皮膚與四肢",
+        "cost": 10,
+        "result": "皮膚略蒼白，末梢偏涼，無水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-complete-heart-block-syncope-diff-1",
+      "name": "病竇症候群",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-complete-heart-block-syncope-diff-2",
+      "name": "藥物中毒",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-complete-heart-block-syncope-diff-3",
+      "name": "高血鉀",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-complete-heart-block-syncope-diff-4",
+      "name": "迷走暈厥",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "complete-heart-block-syncope",
+    "name": "完全房室傳導阻斷暈厥",
+    "englishName": "Complete heart block syncope",
+    "keyClues": [
+      "ECG AV分離",
+      "低血壓",
+      "疲倦",
+      "心跳約 35 下",
+      "房室分離"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "12導程心電圖與連續監測",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "心房與心室活動完全分離，心室速率約每分鐘三十五下，QRS 寬。",
+      "interpretation": "房室傳導完全中斷的圖形，解釋暈厥與低血壓。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "鉀離子正常，腎功能輕度異常。",
+      "interpretation": "排除高血鉀造成傳導異常。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "藥物史與血藥濃度評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "近期增加房室結阻斷藥物，無毛地黃使用。",
+      "interpretation": "藥物可能加重傳導阻斷，需停藥評估。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "心肌肌鈣蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "輕度上升。",
+      "interpretation": "可能為需求性損傷或下壁缺血，需監測趨勢。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "血液常規與甲狀腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血紅素正常，甲狀腺功能正常。",
+      "interpretation": "排除貧血與甲狀腺低下誘因。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "左心室收縮功能大致正常，無大量積液。",
+      "interpretation": "起搏器植入前結構評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即監測、貼上經皮起搏貼片並建立靜脈通路。",
+      "停用可能阻斷房室傳導的藥物，依反應評估阿托品或經皮起搏橋接。",
+      "緊急會診心臟內科評估暫時性與永久性起搏器。"
+    ],
+    "avoid": [
+      "避免繼續給予乙型阻斷劑或鈣離子通道阻斷劑",
+      "不要只觀察而未備妥起搏設備"
+    ],
+    "consultation": [
+      "心臟內科"
+    ],
+    "disposition": "加護或高依賴病房，起搏器評估",
+    "followUp": [
+      "起搏器植入後傷口與裝置追蹤",
+      "調整降壓藥物並監測心率血壓"
+    ],
+    "redFlags": [
+      "再次暈厥、意識改變",
+      "心跳更慢或血壓下降",
+      "胸痛或呼吸困難"
+    ]
+  },
+  "explanation": "反覆暈厥、心跳三十餘下與心電圖房室分離，指向完全房室傳導阻斷造成心輸出不足。病竇症候群、藥物與高血鉀為重要鑑別與誘因，迷走暈厥通常有誘因且心跳不至持續極慢。處置是停阻斷藥、備妥經皮起搏橋接並評估永久起搏器。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "(兒童心臟科)暈厥",
+      "publisher": "馬偕兒童醫院",
+      "url": "https://www.mmh.org.tw/child/know_health_view.php?docid=64",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

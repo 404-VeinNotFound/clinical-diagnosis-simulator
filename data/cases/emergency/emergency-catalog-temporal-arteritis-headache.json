@@ -1,0 +1,290 @@
+{
+  "id": "emergency-catalog-temporal-arteritis-headache",
+  "version": 1,
+  "setting": "emergency",
+  "title": "新發顳部頭痛合併咀嚼痛與視力模糊",
+  "chiefComplaint": "「我這兩週太陽穴一直痛，咬東西下巴就痠，今天看東西還霧霧的。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "頭痛",
+    "視力模糊",
+    "血管炎",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "female",
+    "background": [
+      "高血壓"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡女性新發顳部頭痛、咀嚼時下巴疼痛與短暫視力模糊，肩頸痠痛僵硬數週。",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.8
+      ],
+      "hr": [
+        78,
+        98
+      ],
+      "sbp": [
+        132,
+        158
+      ],
+      "dbp": [
+        74,
+        92
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "頭痛病程",
+        "cost": 5,
+        "result": "兩週新發顳部頭痛，梳頭觸碰頭皮也痛，止痛藥效果差。"
+      },
+      {
+        "id": "h2",
+        "label": "咀嚼與視力",
+        "cost": 5,
+        "result": "咬硬食物下巴痠痛需休息，今晨右眼短暫霧視數分鐘。"
+      },
+      {
+        "id": "h3",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "肩頸與上臂痠痛晨僵，體重下降、疲倦，輕微發燒。"
+      },
+      {
+        "id": "h4",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "無偏頭痛史，高血壓控制尚可。"
+      },
+      {
+        "id": "h5",
+        "label": "眼部症狀",
+        "cost": 5,
+        "result": "無眼紅眼痛，無複視，視力模糊自行恢復。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "顳動脈觸診",
+        "cost": 10,
+        "result": "右側顳動脈壓痛、增粗，搏動減弱。"
+      },
+      {
+        "id": "e2",
+        "label": "視力與眼底",
+        "cost": 10,
+        "result": "視力輕微下降，眼底視盤略蒼白水腫。"
+      },
+      {
+        "id": "e3",
+        "label": "神經學檢查",
+        "cost": 10,
+        "result": "無肢體無力，言語清楚。"
+      },
+      {
+        "id": "e4",
+        "label": "肩頸肌肉",
+        "cost": 10,
+        "result": "肩帶壓痛，活動受限，無關節腫脹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-temporal-arteritis-headache-diff-1",
+      "name": "偏頭痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與偏頭痛重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-temporal-arteritis-headache-diff-2",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與中風重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-temporal-arteritis-headache-diff-3",
+      "name": "青光眼",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與青光眼重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-temporal-arteritis-headache-diff-4",
+      "name": "TMJ痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與TMJ痛重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "temporal-arteritis-headache",
+    "name": "巨細胞動脈炎頭痛",
+    "englishName": "Giant cell arteritis",
+    "keyClues": [
+      "顳動脈壓痛",
+      "ESR/CRP高",
+      "肩痛"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "ESR 與 CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "ESR 與 CRP 明顯升高。",
+      "interpretation": "支持全身血管發炎，但非特異性。"
+    },
+    {
+      "id": "inv-2",
+      "name": "CBC 與生化",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "輕微貧血，血小板上升，腎功能正常。",
+      "interpretation": "慢性發炎表現，類固醇前基準。"
+    },
+    {
+      "id": "inv-3",
+      "name": "眼科檢查",
+      "category": "examination",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 40,
+      "result": "視盤水腫蒼白，視野缺損，評估缺血性視神經病變。",
+      "interpretation": "視力受威脅需緊急處理。"
+    },
+    {
+      "id": "inv-4",
+      "name": "顳動脈超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 40,
+      "result": "顳動脈壁增厚呈 halo 徵象。",
+      "interpretation": "支持血管壁發炎。"
+    },
+    {
+      "id": "inv-5",
+      "name": "顳動脈切片（安排）",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "已安排切片，結果待回報，不延誤治療。",
+      "interpretation": "切片確認診斷，但陰性不能完全排除。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血糖與血壓評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "血糖略高，血壓偏高。",
+      "interpretation": "類固醇治療前風險評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "視力受威脅時立即給高劑量類固醇評估，不要等待切片結果。",
+      "緊急眼科與風濕免疫科會診，保護另一眼視力。",
+      "監測血糖血壓，安排骨質與胃部保護評估。"
+    ],
+    "avoid": [
+      "不要等待切片才給類固醇而延誤視力",
+      "避免只當偏頭痛或 TMJ 痛處理"
+    ],
+    "consultation": [
+      "眼科",
+      "風濕免疫科"
+    ],
+    "disposition": "住院，緊急眼科與風濕免疫科共同照護",
+    "followUp": [
+      "類固醇減量與發炎指標追蹤",
+      "視力與骨質健康追蹤"
+    ],
+    "redFlags": [
+      "視力再次模糊或喪失",
+      "複視或眼痛",
+      "頭痛加劇"
+    ]
+  },
+  "explanation": "高齡新發顳部頭痛、頭皮壓痛、咀嚼痛、視力症狀與肩帶痠痛，加上 ESR/CRP 高與顳動脈異常，高度懷疑巨細胞動脈炎。視力喪失可不可逆，類固醇不可等待切片，眼科與風濕科緊急介入。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2019 台灣急診醫學會可信賴專業活動(EPAs)第一版",
+      "publisher": "台灣急診醫學會",
+      "url": "https://tsem.blob.core.windows.net/newscontainer/%E5%8F%B0%E7%81%A3%E6%80%A5%E8%A8%BA%E9%86%AB%E5%AD%B8%E6%9C%83EPAs(%E5%85%AC%E5%91%8A).pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

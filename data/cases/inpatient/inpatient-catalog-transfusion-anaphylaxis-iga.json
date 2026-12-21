@@ -1,0 +1,264 @@
+{
+  "id": "inpatient-catalog-transfusion-anaphylaxis-iga",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "少量血漿後喘鳴與血壓驟降",
+  "chiefComplaint": "護理師：「才輸一點點，他就喘起來、血壓掉下去了！」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "輸血",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      70
+    ],
+    "sex": "any",
+    "background": [
+      "凝血異常住院治療"
+    ],
+    "medications": [
+      "血漿輸注中"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病患接受血漿輸注僅少量後，數分鐘內出現喘鳴、血管水腫與低血壓，團隊立即停止輸注並啟動急救。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        118,
+        140
+      ],
+      "sbp": [
+        70,
+        92
+      ],
+      "dbp": [
+        40,
+        58
+      ],
+      "spo2": [
+        88,
+        94
+      ],
+      "rr": [
+        26,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發作速度",
+        "cost": 5,
+        "result": "輸注少量、數分鐘內快速發作。"
+      },
+      {
+        "id": "h2",
+        "label": "呼吸與皮膚",
+        "cost": 5,
+        "result": "喘鳴、嘴唇腫脹、全身潮紅搔癢。"
+      },
+      {
+        "id": "h3",
+        "label": "既往輸血",
+        "cost": 5,
+        "result": "過去少輸血，免疫球蛋白狀況未知。"
+      },
+      {
+        "id": "h4",
+        "label": "藥物暴露",
+        "cost": 5,
+        "result": "輸血前無新藥注射。"
+      },
+      {
+        "id": "h5",
+        "label": "感染徵象",
+        "cost": 5,
+        "result": "無發燒寒顫或腰痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "氣道檢查",
+        "cost": 10,
+        "result": "嘴唇舌頭腫脹，聲音沙啞。"
+      },
+      {
+        "id": "e2",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "雙肺喘鳴，呼吸費力。"
+      },
+      {
+        "id": "e3",
+        "label": "循環狀態",
+        "cost": 10,
+        "result": "血壓低、心跳快、皮膚潮紅。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "蕁麻疹與血管水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-transfusion-anaphylaxis-iga-diff-1",
+      "name": "藥物過敏",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-transfusion-anaphylaxis-iga-diff-2",
+      "name": "急性溶血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-transfusion-anaphylaxis-iga-diff-3",
+      "name": "TRALI",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-transfusion-anaphylaxis-iga-diff-4",
+      "name": "敗血休克",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "transfusion-anaphylaxis-iga",
+    "name": "輸血過敏性休克（IgA 缺乏）",
+    "englishName": "Transfusion anaphylaxis",
+    "keyClues": [
+      "IgA 缺乏抗 IgA 抗體可能",
+      "快速發作",
+      "少量血漿快速發作",
+      "喘鳴合併低血壓與血管水腫"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "ABC 與連續監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血壓與低血氧，經急救處置逐步改善。",
+      "interpretation": "指導腎上腺素與氧療反應評估。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血清 tryptase",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "急性期上升。",
+      "interpretation": "支持肥大細胞活化的過敏反應。"
+    },
+    {
+      "id": "inv-3",
+      "name": "IgA 濃度與抗 IgA 抗體",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "IgA 明顯低下，抗體檢測送驗中。",
+      "interpretation": "解釋少量血漿即嚴重反應的可能機轉。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血庫調查與血型複查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血型核對無誤，無溶血證據。",
+      "interpretation": "排除急性溶血。"
+    },
+    {
+      "id": "inv-5",
+      "name": "DAT 與溶血檢驗",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "DAT 陰性，無溶血變化。",
+      "interpretation": "與溶血反應區分。"
+    },
+    {
+      "id": "inv-6",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "無雙側肺浸潤。",
+      "interpretation": "較不支持 TRALI。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停輸，肌肉注射腎上腺素並給氧、輸液維持循環",
+      "通知血庫，監測氣道腫脹與雙相反應",
+      "未來血品計畫：洗滌血品或 IgA 缺乏捐者血品評估"
+    ],
+    "disposition": "加護或高依賴單位觀察至少一日",
+    "avoid": [
+      "勿延誤腎上腺素而只給抗組織胺",
+      "勿重新輸注同一血袋"
+    ],
+    "consultation": [
+      "血庫/輸血醫學",
+      "過敏免疫科",
+      "加護醫學"
+    ],
+    "followUp": [
+      "IgA 與抗體結果追蹤",
+      "過敏警示與輸血計畫文件化"
+    ],
+    "redFlags": [
+      "氣道腫脹惡化、喘鳴再發",
+      "血壓再度下降"
+    ]
+  },
+  "explanation": "少量血漿後數分鐘喘鳴、血管水腫與休克，符合輸血過敏性休克，IgA 缺乏合併抗 IgA 抗體是重要可能。藥物過敏缺新藥；溶血有腰痛血紅素尿；TRALI 以肺浸潤低血氧為主。腎上腺素與未來血品計畫是關鍵。",
+  "sources": [
+    {
+      "title": "檢驗暨輸血手冊",
+      "publisher": "大林慈濟醫院",
+      "url": "https://dalin.tzuchi-healthcare.org.tw/images/42aaa/00C301_%E6%AA%A2%E9%A9%97%E6%9A%A8%E8%BC%B8%E8%A1%80%E6%89%8B%E5%86%8A-%E7%AC%AC11%E7%89%88_0f0a3.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

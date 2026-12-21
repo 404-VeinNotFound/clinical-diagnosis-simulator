@@ -1,0 +1,290 @@
+{
+  "id": "family-medicine-catalog-thy-levothyroxine-absorption",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "規律吃甲狀腺素 TSH 還是高",
+  "chiefComplaint": "「我每天都有吃甲狀腺素，為什麼 TSH 還是高？」",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "甲狀腺",
+    "服藥衛教",
+    "吸收不良"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      75
+    ],
+    "sex": "female",
+    "background": [
+      "甲狀腺低下追蹤中"
+    ],
+    "medications": [
+      "levothyroxine",
+      "鈣片",
+      "鐵劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位女性規律服藥多年，近期健檢 TSH 仍高。她習慣早餐配咖啡，藥和鈣片、鐵劑一起吞。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        62,
+        76
+      ],
+      "sbp": [
+        116,
+        132
+      ],
+      "dbp": [
+        70,
+        84
+      ],
+      "spo2": [
+        98,
+        100
+      ],
+      "rr": [
+        12,
+        16
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "服藥方式",
+        "cost": 5,
+        "result": "起床後與早餐、咖啡、鈣片鐵劑同時服用。"
+      },
+      {
+        "id": "history-2",
+        "label": "順從性",
+        "cost": 5,
+        "result": "自述幾乎不漏藥，劑量多年未變。"
+      },
+      {
+        "id": "history-3",
+        "label": "症狀",
+        "cost": 5,
+        "result": "輕微疲倦怕冷，無明顯體重變化。"
+      },
+      {
+        "id": "history-4",
+        "label": "腸胃症狀",
+        "cost": 5,
+        "result": "偶脹氣腹瀉，無血便體重驟減。"
+      },
+      {
+        "id": "history-5",
+        "label": "其他因素",
+        "cost": 5,
+        "result": "未懷孕，未新服制酸劑或大豆保健品過量。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "頸部觸診",
+        "cost": 10,
+        "result": "甲狀腺大小正常偏小，無結節。"
+      },
+      {
+        "id": "exam-2",
+        "label": "皮膚反射",
+        "cost": 10,
+        "result": "皮膚略乾燥，反射正常。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心跳規則，肺部清晰。"
+      },
+      {
+        "id": "exam-4",
+        "label": "體重",
+        "cost": 10,
+        "result": "體重穩定。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-thy-levothyroxine-absorption-diff-1",
+      "name": "劑量不足",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「規律吃藥但TSH仍高、與鈣鐵同服」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-thy-levothyroxine-absorption-diff-2",
+      "name": "橋本進展",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「規律吃藥但TSH仍高、與鈣鐵同服」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-thy-levothyroxine-absorption-diff-3",
+      "name": "懷孕",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「規律吃藥但TSH仍高、與鈣鐵同服」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-thy-levothyroxine-absorption-diff-4",
+      "name": "檢驗干擾biotin",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「規律吃藥但TSH仍高、與鈣鐵同服」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "thy-levothyroxine-absorption",
+    "name": "甲狀腺素吸收不良",
+    "englishName": "Levothyroxine malabsorption / administration error",
+    "keyClues": [
+      "服藥時間",
+      "鈣鐵咖啡",
+      "腸胃疾病"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "TSH 與 free T4",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "TSH 升高，free T4 低正常。",
+      "interpretation": "補充不足或吸收不良。"
+    },
+    {
+      "id": "inv-2",
+      "name": "服藥史核對",
+      "category": "history",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "確認與鈣、鐵、咖啡同服，間隔不足。",
+      "interpretation": "干擾吸收為最可能原因。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC 與鐵質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "鐵蛋白偏低，輕度貧血。",
+      "interpretation": "鐵劑需求與間隔需規劃。"
+    },
+    {
+      "id": "inv-4",
+      "name": "乳糜瀉相關評估",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "組織轉麩胺醯胺酶抗體陰性。",
+      "interpretation": "暫不支持乳糜瀉吸收不良。"
+    },
+    {
+      "id": "inv-5",
+      "name": "懷孕檢驗",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "陰性。",
+      "interpretation": "排除需求增加。"
+    },
+    {
+      "id": "inv-6",
+      "name": "生化腎功能",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "正常。",
+      "interpretation": "整體評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "改為清晨空腹單獨服用，與食物咖啡間隔，與鈣鐵間隔至少4小時。",
+      "先修正服藥方式再評估是否調整劑量，避免過度加量。",
+      "衛教固定時間、漏藥處理與追蹤。"
+    ],
+    "avoid": [
+      "避免與鈣鐵咖啡同服",
+      "避免自行加倍劑量"
+    ],
+    "consultation": [
+      "內分泌科（調整後仍異常時）",
+      "營養師"
+    ],
+    "disposition": "門診衛教與追蹤。",
+    "followUp": [
+      "6–8週複檢 TSH/free T4",
+      "追蹤鐵質與貧血"
+    ],
+    "redFlags": [
+      "心悸手抖體重減（過量）",
+      "懷孕",
+      "持續腹瀉體重減"
+    ]
+  },
+  "explanation": "規律服藥但 TSH 仍高，先查服藥時間與干擾物。本案鈣鐵咖啡同服明顯影響吸收。劑量不足、橋本進展、懷孕需求增加與 biotin 檢驗干擾亦需排除。下一步修正間隔後複檢，再決定劑量。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "甲狀腺機能異常與藥物治療",
+      "publisher": "國立臺灣大學醫學院附設醫院",
+      "url": "http://epaper.ntuh.gov.tw/health/201202/pdf/%E7%94%B2%E7%8B%80%E8%85%BA%E6%A9%9F%E8%83%BD%E7%95%B0%E5%B8%B8%E8%88%87%E8%97%A5%E7%89%A9%E6%B2%BB%E7%99%82.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

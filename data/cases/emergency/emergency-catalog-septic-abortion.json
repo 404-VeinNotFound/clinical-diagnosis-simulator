@@ -1,0 +1,284 @@
+{
+  "id": "emergency-catalog-septic-abortion",
+  "version": 1,
+  "setting": "emergency",
+  "title": "流產後發燒腹痛惡臭分泌物",
+  "chiefComplaint": "流產後發燒肚子痛，下面有很臭的分泌物，人很虛弱。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "流產",
+    "敗血症",
+    "腹痛"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      40
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年輕女性流產後數日發燒、下腹痛，陰道惡臭分泌物，血壓偏低、心跳快，家人送急診。",
+    "vitals": {
+      "temp": [
+        36.0,
+        38.8
+      ],
+      "hr": [
+        118,
+        142
+      ],
+      "sbp": [
+        76,
+        96
+      ],
+      "dbp": [
+        42,
+        60
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "emergency-catalog-septic-abortion-h-1",
+        "label": "流產經過",
+        "cost": 5,
+        "result": "數日前流產，出血持續，組織排出不完整感。"
+      },
+      {
+        "id": "emergency-catalog-septic-abortion-h-2",
+        "label": "發燒與腹痛",
+        "cost": 5,
+        "result": "高燒畏寒，下腹持續疼痛。"
+      },
+      {
+        "id": "emergency-catalog-septic-abortion-h-3",
+        "label": "分泌物",
+        "cost": 5,
+        "result": "陰道分泌物量多且惡臭。"
+      },
+      {
+        "id": "emergency-catalog-septic-abortion-h-4",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "頭暈虛弱，尿量減少。"
+      },
+      {
+        "id": "emergency-catalog-septic-abortion-h-5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "無慢性病，藥物過敏無，避孕與性行為史待詢問。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "emergency-catalog-septic-abortion-e-1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "下腹壓痛，輕微反彈痛。"
+      },
+      {
+        "id": "emergency-catalog-septic-abortion-e-2",
+        "label": "骨盆檢查（專科）",
+        "cost": 10,
+        "result": "子宮頸口有組織，子宮壓痛，惡臭分泌物。"
+      },
+      {
+        "id": "emergency-catalog-septic-abortion-e-3",
+        "label": "生命徵象",
+        "cost": 10,
+        "result": "發燒、心跳快、血壓偏低。"
+      },
+      {
+        "id": "emergency-catalog-septic-abortion-e-4",
+        "label": "全身狀態",
+        "cost": 10,
+        "result": "意識清楚但虛弱，皮膚濕冷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-septic-abortion-diff-1",
+      "name": "骨盆腔炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與主訴或初步表現部分重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+      ]
+    },
+    {
+      "id": "emergency-catalog-septic-abortion-diff-2",
+      "name": "子宮外孕",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與主訴或初步表現部分重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+      ]
+    },
+    {
+      "id": "emergency-catalog-septic-abortion-diff-3",
+      "name": "泌尿道敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與主訴或初步表現部分重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+      ]
+    },
+    {
+      "id": "emergency-catalog-septic-abortion-diff-4",
+      "name": "闌尾炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與主訴或初步表現部分重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "septic-abortion",
+    "name": "感染性流產",
+    "englishName": "Septic abortion",
+    "keyClues": [
+      "子宮壓痛",
+      "敗血症",
+      "妊娠組織滯留"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "emergency-catalog-septic-abortion-inv-1",
+      "name": "驗孕（尿或血hCG）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "hCG陽性但下降中。",
+      "interpretation": "確認妊娠相關狀態與追蹤。"
+    },
+    {
+      "id": "emergency-catalog-septic-abortion-inv-2",
+      "name": "骨盆超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 40,
+      "result": "子宮腔內見殘留組織與積液。",
+      "interpretation": "評估妊娠組織滯留與清除需求。"
+    },
+    {
+      "id": "emergency-catalog-septic-abortion-inv-3",
+      "name": "血培養與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "乳酸上升，血培養已抽取。",
+      "interpretation": "敗血症嚴重度評估。"
+    },
+    {
+      "id": "emergency-catalog-septic-abortion-inv-4",
+      "name": "凝血與血液常規",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "白血球上升，凝血待追蹤。",
+      "interpretation": "感染與出血風險評估。"
+    },
+    {
+      "id": "emergency-catalog-septic-abortion-inv-5",
+      "name": "血型與交叉配血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "已備血。",
+      "interpretation": "清除手術與出血準備。"
+    },
+    {
+      "id": "emergency-catalog-septic-abortion-inv-6",
+      "name": "尿液檢查與培養",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "尿液無明顯感染證據。",
+      "interpretation": "排除泌尿道敗血症。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即廣效靜脈抗生素、輸液復甦並監測乳酸與尿量。",
+      "婦產緊急評估清除殘留組織的時機與方式。",
+      "敗血性休克徵象時加護病房監測與升壓評估。"
+    ],
+    "avoid": [
+      "不要只退燒觀察而延誤抗生素與源頭控制",
+      "避免未備血即進行侵入處置"
+    ],
+    "consultation": [
+      "婦產科",
+      "加護病房",
+      "感染科"
+    ],
+    "disposition": "住院接受抗生素與婦產處置，必要時加護病房。",
+    "followUp": [
+      "hCG追蹤至陰性",
+      "避孕與未來懷孕衛教"
+    ],
+    "redFlags": [
+      "血壓持續下降",
+      "腹痛加劇或出血增加",
+      "意識改變"
+    ]
+  },
+  "explanation": "流產後發燒、子宮壓痛、惡臭分泌物與低血壓，指向子宮腔感染合併敗血症與組織滯留。骨盆腔炎多與性行為相關且無近期流產組織，子宮外孕以腹痛出血休克為主少惡臭發燒，泌尿道敗血症有排尿症狀，闌尾炎疼痛定位右下腹。抗生素、復甦與清除源頭是核心。",
+  "sources": [
+    {
+      "title": "台灣急診醫學通訊：敗血症與敗血性休克",
+      "publisher": "台灣急診醫學會",
+      "url": "https://www.sem.org.tw/EJournal/Detail/7",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則，病例內容為合成原創敘述。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

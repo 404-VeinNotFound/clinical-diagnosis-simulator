@@ -1,0 +1,295 @@
+{
+  "id": "inpatient-catalog-tension-pneumothorax",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "置管後突發喘一側無呼吸音",
+  "chiefComplaint": "「管子放完沒多久，我突然喘到不行，胸口很悶。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院惡化",
+    "置管後",
+    "突發喘",
+    "低血壓",
+    "休克",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      70
+    ],
+    "sex": "any",
+    "background": [
+      "需靜脈營養/藥物治療"
+    ],
+    "medications": [
+      "住院藥物治療中"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "中心靜脈置管後不久，病人突發呼吸急促、血氧與血壓驟降，患側呼吸音消失，頸靜脈怒張，氣管略偏移。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        122,
+        145
+      ],
+      "sbp": [
+        68,
+        90
+      ],
+      "dbp": [
+        40,
+        58
+      ],
+      "spo2": [
+        80,
+        89
+      ],
+      "rr": [
+        30,
+        42
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "時序",
+        "cost": 5,
+        "result": "置管後十多分鐘開始喘，快速惡化。"
+      },
+      {
+        "id": "h2",
+        "label": "胸部症狀",
+        "cost": 5,
+        "result": "患側胸痛、呼吸困難，說話困難。"
+      },
+      {
+        "id": "h3",
+        "label": "處置經過",
+        "cost": 5,
+        "result": "置管過程曾多次穿刺，之後呼吸音改變。"
+      },
+      {
+        "id": "h4",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "無皮疹、嘴唇腫脹或新藥過敏表現。"
+      },
+      {
+        "id": "h5",
+        "label": "管路",
+        "cost": 5,
+        "result": "輸液管路外觀固定，無明顯脫落。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "患側呼吸音幾乎消失，叩診過度共鳴。"
+      },
+      {
+        "id": "e2",
+        "label": "氣管頸靜脈",
+        "cost": 10,
+        "result": "氣管向對側偏移，頸靜脈怒張。"
+      },
+      {
+        "id": "e3",
+        "label": "灌流意識",
+        "cost": 10,
+        "result": "冒汗焦躁，脈搏細弱。"
+      },
+      {
+        "id": "e4",
+        "label": "置管部位",
+        "cost": 10,
+        "result": "鎖骨下穿刺點輕微腫脹，無大量出血。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-tension-pneumothorax-diff-1",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與肺栓塞重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "單側無呼吸音與置管時序更指向胸腔問題"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-tension-pneumothorax-diff-2",
+      "name": "心包填塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與心包填塞重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "頸靜脈怒張可重疊，但叩診與偏移不同"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-tension-pneumothorax-diff-3",
+      "name": "支氣管痙攣",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與支氣管痙攣重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無喘鳴與過敏表現，單側徵象明確"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-tension-pneumothorax-diff-4",
+      "name": "管路移位",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與管路移位重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "管路外觀正常，徵象在胸腔而非輸液"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "tension-pneumothorax",
+    "name": "張力性氣胸休克",
+    "englishName": "Tension pneumothorax shock",
+    "keyClues": [
+      "氣管偏移",
+      "頸靜脈怒張",
+      "血氧驟降"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "床邊肺部超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "患側肺滑動消失，條碼徵象。",
+      "interpretation": "支持氣胸，但不應延誤減壓。"
+    },
+    {
+      "id": "inv-2",
+      "name": "連續血氧血壓監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "SpO2 與血壓持續下降。",
+      "interpretation": "阻塞性休克進行中。"
+    },
+    {
+      "id": "inv-3",
+      "name": "胸部 X 光（減壓後）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "患側肺塌陷，縱膈偏移，減壓後改善。",
+      "interpretation": "確認管路位置與肺復張。"
+    },
+    {
+      "id": "inv-4",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "低氧與呼吸性酸中毒。",
+      "interpretation": "通氣衰竭嚴重度。"
+    },
+    {
+      "id": "inv-5",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "竇性心搏過速，電壓偏低。",
+      "interpretation": "排除原發心律問題。"
+    },
+    {
+      "id": "inv-6",
+      "name": "CBC 與乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "乳酸升高，血紅素穩定。",
+      "interpretation": "灌流不足而非出血為主。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "臨床高度懷疑時立即床邊減壓，不要等待 X 光。",
+      "減壓後放置胸管引流，給氧並連續監測。",
+      "召集急救、胸腔外科/重症團隊，評估管路位置。"
+    ],
+    "avoid": [
+      "不要等待影像延誤減壓",
+      "避免正壓通氣未減壓加重",
+      "不要拔除置管前未評估"
+    ],
+    "consultation": [
+      "胸腔外科",
+      "重症醫學",
+      "麻醉科"
+    ],
+    "disposition": "轉加護病房監測胸管與呼吸血流動力",
+    "followUp": [
+      "胸管引流與肺復張追蹤",
+      "置管併發症檢討與衛教"
+    ],
+    "redFlags": [
+      "血壓血氧再下降",
+      "皮下氣腫擴大",
+      "胸管無擺動或大量漏氣",
+      "意識惡化"
+    ]
+  },
+  "explanation": "置管後突發喘、低血壓、單側無呼吸音、過度共鳴、頸靜脈怒張與氣管偏移，是胸腔內壓力上升壓迫回心血流的典型組合。與肺栓塞、填塞、支氣管痙攣鑑別靠單側徵象與時序。治療是立即減壓與胸管，影像不能延誤。",
+  "sources": [
+    {
+      "title": "其他重症：休克",
+      "publisher": "高雄榮民總醫院重症醫學部",
+      "url": "https://org.vghks.gov.tw/ccm/cp.aspx?n=FE4D0CDCB63D68C6",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

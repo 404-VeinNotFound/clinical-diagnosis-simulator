@@ -1,0 +1,273 @@
+{
+  "id": "inpatient-catalog-sepsis-pneumonia-hypotension",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院第3天發燒喘血壓下降尿量少",
+  "chiefComplaint": "住院第三天突然發燒、很喘，血壓掉下來，尿也變少。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "敗血症",
+    "肺炎",
+    "低血壓"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "高齡",
+      "慢性肺病"
+    ],
+    "medications": [
+      "吸入劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "老年住院病人第3天出現發燒、呼吸急促、血壓下降與尿量減少，咳嗽黃痰，團隊需立即評估感染併全身反應。",
+    "vitals": {
+      "temp": [
+        38.6,
+        39.8
+      ],
+      "hr": [
+        118,
+        142
+      ],
+      "sbp": [
+        84,
+        106
+      ],
+      "dbp": [
+        48,
+        66
+      ],
+      "spo2": [
+        88,
+        94
+      ],
+      "rr": [
+        26,
+        36
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-sepsis-pneumonia-hypotension-h-1",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "咳嗽黃痰、呼吸急促，血氧下降。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-pneumonia-hypotension-h-2",
+        "label": "發燒",
+        "cost": 5,
+        "result": "寒顫後高燒。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-pneumonia-hypotension-h-3",
+        "label": "尿量意識",
+        "cost": 5,
+        "result": "尿量減少，精神變差。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-pneumonia-hypotension-h-4",
+        "label": "胸痛",
+        "cost": 5,
+        "result": "咳嗽時胸痛，無壓迫性胸痛。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-pneumonia-hypotension-h-5",
+        "label": "暴露",
+        "cost": 5,
+        "result": "住院中，無新藥過敏。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-sepsis-pneumonia-hypotension-e-1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "單側濕囉音與支氣管呼吸音。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-pneumonia-hypotension-e-2",
+        "label": "灌流",
+        "cost": 10,
+        "result": "皮膚濕冷、脈搏快弱。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-pneumonia-hypotension-e-3",
+        "label": "意識",
+        "cost": 10,
+        "result": "嗜睡但可喚醒。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-pneumonia-hypotension-e-4",
+        "label": "心臟頸靜脈",
+        "cost": 10,
+        "result": "頸靜脈未怒張，無明顯水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-sepsis-pneumonia-hypotension-diff-1",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-sepsis-pneumonia-hypotension-diff-2",
+      "name": "心衰竭肺水腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-sepsis-pneumonia-hypotension-diff-3",
+      "name": "吸入性肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-sepsis-pneumonia-hypotension-diff-4",
+      "name": "藥物熱",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "sepsis-pneumonia-hypotension",
+    "name": "肺炎合併敗血症",
+    "englishName": "Sepsis secondary to pneumonia",
+    "keyClues": [
+      "發燒、黃痰與單側囉音",
+      "低血壓與尿量減少",
+      "乳酸升高",
+      "意識變差"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-sepsis-pneumonia-hypotension-inv-1",
+      "name": "血培養與痰培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "培養已送，初步痰革蘭氏染色見大量白血球與細菌。",
+      "interpretation": "抗生素前留培養以利後續調整。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-pneumonia-hypotension-inv-2",
+      "name": "乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "乳酸明顯升高。",
+      "interpretation": "組織灌流不足指標。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-pneumonia-hypotension-inv-3",
+      "name": "全血球與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球上升，肌酸酐上升。",
+      "interpretation": "感染與器官功能評估。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-pneumonia-hypotension-inv-4",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "單側肺葉浸潤。",
+      "interpretation": "支持肺部感染源。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-pneumonia-hypotension-inv-5",
+      "name": "血氧與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "低血氧。",
+      "interpretation": "評估呼吸衰竭程度。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-pneumonia-hypotension-inv-6",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心搏過速。",
+      "interpretation": "排除心律不整與缺血。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "培養後儘早給予廣效抗生素，不延遲治療",
+      "輸液復甦、氧氣支持並監測灌流與尿量",
+      "評估加護病房與升壓藥需求"
+    ],
+    "disposition": "加護或高依賴病房住院監測",
+    "avoid": [
+      "等待培養結果才給抗生素",
+      "忽略尿量與乳酸趨勢"
+    ],
+    "consultation": [
+      "感染科",
+      "重症醫學",
+      "胸腔科"
+    ],
+    "followUp": [
+      "乳酸清除、尿量與血壓",
+      "培養結果與抗生素調整"
+    ],
+    "redFlags": [
+      "血壓持續下降",
+      "血氧惡化",
+      "意識昏迷"
+    ]
+  },
+  "explanation": "發燒、黃痰、單側囉音與肺浸潤指向肺炎，合併低血壓、乳酸升高、尿量減少與意識變差，符合敗血症。需與肺栓塞、心衰竭肺水腫、吸入性肺炎與藥物熱區分。處置強調培養後儘早抗生素、輸液、氧氣與灌流監測。",
+  "sources": [
+    {
+      "title": "台灣醫院感染管制與抗藥性監測管理系統監視報告",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/files/82319432-e318-43e0-873b-ba588b8f7b6c.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

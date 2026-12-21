@@ -1,0 +1,290 @@
+{
+  "id": "emergency-catalog-ards-sepsis-nonpneumonia",
+  "version": 1,
+  "setting": "emergency",
+  "title": "腹膜炎敗血症後頑固低血氧",
+  "chiefComplaint": "家屬：「他肚子開刀後感染，現在呼吸越來越喘，氧氣開很大血氧還是上不來。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "呼吸困難",
+    "敗血症",
+    "低血氧",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "腹膜炎術後"
+    ],
+    "medications": [
+      "抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "腹膜炎術後敗血症病人呼吸急促、血氧頑固偏低，胸部影像雙側浸潤，輸液後仍低血壓。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.4
+      ],
+      "hr": [
+        118,
+        144
+      ],
+      "sbp": [
+        86,
+        108
+      ],
+      "dbp": [
+        50,
+        68
+      ],
+      "spo2": [
+        82,
+        90
+      ],
+      "rr": [
+        28,
+        40
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "感染病程",
+        "cost": 5,
+        "result": "腸穿孔腹膜炎術後三天，持續發燒、腹痛與低血壓。"
+      },
+      {
+        "id": "h2",
+        "label": "呼吸變化",
+        "cost": 5,
+        "result": "今晨起呼吸急促，氧氣需求快速增加。"
+      },
+      {
+        "id": "h3",
+        "label": "輸液反應",
+        "cost": 5,
+        "result": "大量輸液後血氧更差，尿量減少。"
+      },
+      {
+        "id": "h4",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "糖尿病、高血壓，無心衰竭史。"
+      },
+      {
+        "id": "h5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "意識混亂，傷口引流混濁。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "呼吸與血氧",
+        "cost": 10,
+        "result": "呼吸急促使用輔助肌，高流量氧下血氧仍低。"
+      },
+      {
+        "id": "e2",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "雙側瀰漫濕囉音，無單側呼吸音消失。"
+      },
+      {
+        "id": "e3",
+        "label": "灌流與意識",
+        "cost": 10,
+        "result": "皮膚濕冷，混亂，尿量少。"
+      },
+      {
+        "id": "e4",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部壓痛，引流液混濁，腸音弱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-ards-sepsis-nonpneumonia-diff-1",
+      "name": "心衰竭",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與心衰竭重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-ards-sepsis-nonpneumonia-diff-2",
+      "name": "肺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與肺炎重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-ards-sepsis-nonpneumonia-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與肺栓塞重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-ards-sepsis-nonpneumonia-diff-4",
+      "name": "輸血反應",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與輸血反應重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "ards-sepsis-nonpneumonia",
+    "name": "敗血症ARDS",
+    "englishName": "ARDS in sepsis",
+    "keyClues": [
+      "PaO2/FiO2低",
+      "非心因性水腫",
+      "病程與檢查結果符合此診斷"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "動脈血氣與 PaO2/FiO2",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "PaO2/FiO2 明顯降低，符合中重度低血氧。",
+      "interpretation": "量化氧合障礙嚴重度。"
+    },
+    {
+      "id": "inv-2",
+      "name": "胸部 X 光／CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "雙側瀰漫浸潤，非單側肺炎型態。",
+      "interpretation": "雙側浸潤合併低血氧為診斷要素。"
+    },
+    {
+      "id": "inv-3",
+      "name": "心臟超音波與 BNP",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "左心功能大致正常，BNP 輕升，充盈壓不高。",
+      "interpretation": "不支持心因性肺水腫為主因。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血液與引流液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "已送培養，初步革蘭氏陰性菌。",
+      "interpretation": "源頭控制與抗生素調整依據。"
+    },
+    {
+      "id": "inv-5",
+      "name": "乳酸與生化",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸升高，腎功能惡化。",
+      "interpretation": "敗血症器官功能障礙。"
+    },
+    {
+      "id": "inv-6",
+      "name": "CBC 與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "白血球高，血小板下降。",
+      "interpretation": "感染與凝血異常監測。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "源頭控制與廣效抗生素，敗血症復甦並評估升壓藥。",
+      "肺保護通氣策略：低潮氣量、適當 PEEP，評估俯臥通氣與神經肌肉阻斷。",
+      "保守輸液、監測器官功能，儘早重症會診。"
+    ],
+    "avoid": [
+      "避免高潮氣量通氣加重肺損傷",
+      "避免過量輸液惡化氧合"
+    ],
+    "consultation": [
+      "重症醫學",
+      "外科（源頭控制）",
+      "感染科"
+    ],
+    "disposition": "加護病房住院，呼吸器與敗血症治療",
+    "followUp": [
+      "呼吸復健與脫離呼吸器計畫",
+      "器官功能追蹤"
+    ],
+    "redFlags": [
+      "血氧持續下降",
+      "血壓下降或尿量減少",
+      "意識惡化"
+    ]
+  },
+  "explanation": "非肺部敗血症後雙側浸潤、頑固低血氧、PaO2/FiO2 低且非心因性水腫，符合 ARDS。處置核心是源頭控制、抗生素與肺保護通氣，俯臥評估與保守輸液。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Sepsis: recognition, diagnosis and early management (NICE NG51 summary)",
+      "publisher": "NICE",
+      "url": "https://labmed.org.uk/static/bedd34a8-a0b3-4b9d-a23e35fbba58e0a0/ng51-sepsis-recognition-diagnosis-and-early-management.pdf",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

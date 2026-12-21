@@ -1,0 +1,296 @@
+{
+  "id": "inpatient-catalog-septic-shock-refractory",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "輸液升壓後血壓仍低乳酸不降",
+  "chiefComplaint": "家屬：「藥都上了，血壓還是低，人越來越不清醒。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院惡化",
+    "休克",
+    "乳酸高",
+    "少尿",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "糖尿病",
+      "近期腹部感染"
+    ],
+    "medications": [
+      "廣效抗生素",
+      "升壓藥輸注中"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "感染住院病人已輸液與升壓藥，平均動脈壓仍低，乳酸持續高、少尿，皮膚花斑，感染源尚未完全控制。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.6
+      ],
+      "hr": [
+        118,
+        142
+      ],
+      "sbp": [
+        70,
+        90
+      ],
+      "dbp": [
+        40,
+        56
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        26,
+        36
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "感染病程",
+        "cost": 5,
+        "result": "發燒腹痛數日，抗生素治療中仍惡化。"
+      },
+      {
+        "id": "h2",
+        "label": "灌流症狀",
+        "cost": 5,
+        "result": "尿量極少、意識混亂、四肢花斑。"
+      },
+      {
+        "id": "h3",
+        "label": "治療反應",
+        "cost": 5,
+        "result": "輸液與升壓後血壓短暫上升又下降。"
+      },
+      {
+        "id": "h4",
+        "label": "感染源",
+        "cost": 5,
+        "result": "腹部引流液混濁，影像懷疑膿瘍未引流。"
+      },
+      {
+        "id": "h5",
+        "label": "其他",
+        "cost": 5,
+        "result": "無胸痛、無大量出血、無單側腿腫。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "花斑、微血管回填延長，四肢涼。"
+      },
+      {
+        "id": "e2",
+        "label": "意識",
+        "cost": 10,
+        "result": "嗜睡混亂，反應遲緩。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部",
+        "cost": 10,
+        "result": "壓痛與引流液異常，腸音弱。"
+      },
+      {
+        "id": "e4",
+        "label": "心肺",
+        "cost": 10,
+        "result": "心跳快，肺部散在囉音，頸靜脈不怒張。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-septic-shock-refractory-diff-1",
+      "name": "心因性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與心因性休克重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "超音波非低心輸出型態，感染源明確"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-septic-shock-refractory-diff-2",
+      "name": "腎上腺危象",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與腎上腺危象重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "電解質與停藥史不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-septic-shock-refractory-diff-3",
+      "name": "出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與出血重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "血紅素穩定、引流以膿液為主"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-septic-shock-refractory-diff-4",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與肺栓塞重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無突發喘與右心擴大證據"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "septic-shock-refractory",
+    "name": "難治性敗血性休克",
+    "englishName": "Refractory septic shock",
+    "keyClues": [
+      "花斑皮膚",
+      "意識差",
+      "感染源未控制"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "乳酸趨勢與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸持續高未清除，代謝性酸中毒。",
+      "interpretation": "灌流未恢復的指標。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血液/引流液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "已送檢，初步革蘭氏陰性菌。",
+      "interpretation": "調整抗生素與源頭控制依據。"
+    },
+    {
+      "id": "inv-3",
+      "name": "腹部 CT 找感染源",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "膿瘍/積液未完全引流。",
+      "interpretation": "源頭未控制是難治關鍵。"
+    },
+    {
+      "id": "inv-4",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "高動力狀態，左心功能尚可。",
+      "interpretation": "較不支持原發心因性休克。"
+    },
+    {
+      "id": "inv-5",
+      "name": "CBC、腎肝功能、凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "白血球高、腎功能惡化、血小板下降。",
+      "interpretation": "多器官影響評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "中心靜脈血氧/灌流監測",
+      "category": "monitoring",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "灌流指標仍差。",
+      "interpretation": "指導升壓與輸液調整。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "ICU 監測，依指引調整升壓藥（加第二線）並評估類固醇。",
+      "儘速感染源控制：引流/手術評估與抗生素再評估。",
+      "監測乳酸、尿量、器官功能，謹慎輸液避免過載。"
+    ],
+    "avoid": [
+      "不要只加藥不處理感染源",
+      "避免過量輸液造成肺水腫",
+      "不要延誤培養與影像"
+    ],
+    "consultation": [
+      "重症醫學",
+      "感染科",
+      "外科/介入放射"
+    ],
+    "disposition": "轉加護病房，源頭控制與器官支持",
+    "followUp": [
+      "培養藥敏調整抗生素",
+      "器官功能與復健追蹤"
+    ],
+    "redFlags": [
+      "MAP 持續低",
+      "乳酸上升",
+      "無尿或意識惡化",
+      "呼吸衰竭"
+    ]
+  },
+  "explanation": "感染源未控制、輸液升壓後 MAP 仍低、乳酸不降、少尿與花斑皮膚，符合難治性感染性休克與組織灌流失敗。需排除心因性、腎上腺危象、出血與肺栓塞。下一步是加升壓、類固醇評估、抗生素優化與最關鍵的源頭控制。",
+  "sources": [
+    {
+      "title": "Surviving Sepsis Campaign Guidelines 2021",
+      "publisher": "Society of Critical Care Medicine",
+      "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021",
+      "sourceRegion": "global",
+      "country": "Global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "id": "emergency-catalog-emerg-abd-gi-22",
+  "version": 1,
+  "setting": "emergency",
+  "title": "抗生素治療後頻繁水瀉發燒",
+  "chiefComplaint": "「醫生，我住院打抗生素後開始一直拉肚子，一天十幾次，還發燒肚子痛。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "abdomen-gi",
+    "antibiotics",
+    "colitis",
+    "diarrhea",
+    "isolation"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡住院患者使用廣效抗生素數日後出現每日多次水瀉、腹痛與發燒，白血球與肌酸酐上升，家屬注意到糞便氣味異常。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.2
+      ],
+      "hr": [
+        102,
+        120
+      ],
+      "sbp": [
+        100,
+        124
+      ],
+      "dbp": [
+        60,
+        76
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "腹瀉頻率",
+        "cost": 5,
+        "result": "兩天來每日十餘次未成形水便，夜間也需起床，無明顯血便。"
+      },
+      {
+        "id": "history-2",
+        "label": "抗生素暴露",
+        "cost": 5,
+        "result": "因肺炎住院使用廣效抗生素已一週，腹瀉在其後開始。"
+      },
+      {
+        "id": "history-3",
+        "label": "腹痛與發燒",
+        "cost": 5,
+        "result": "下腹絞痛、腹脹，體溫 38.5 度，食慾差。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "高齡、糖尿病，過去一年曾多次使用抗生素並住院。"
+      },
+      {
+        "id": "history-5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "口乾、尿量減少，無嘔吐，家人未有類似腹瀉。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部膨脹、下腹壓痛，腸音活躍，無反彈痛。"
+      },
+      {
+        "id": "exam-2",
+        "label": "脫水評估",
+        "cost": 10,
+        "result": "黏膜乾燥、皮膚彈性差，姿勢性心跳上升。"
+      },
+      {
+        "id": "exam-3",
+        "label": "全身檢查",
+        "cost": 10,
+        "result": "疲倦、皮膚溫熱，無皮疹或關節腫痛。"
+      },
+      {
+        "id": "exam-4",
+        "label": "肛周檢查",
+        "cost": 10,
+        "result": "肛周皮膚因頻繁腹瀉發紅，無膿瘍或瘻管。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-emerg-abd-gi-22-diff-1",
+      "name": "其他感染性腸炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-22-diff-2",
+      "name": "潰瘍性結腸炎復發",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-22-diff-3",
+      "name": "缺血性大腸炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-22-diff-4",
+      "name": "藥物性腹瀉",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "emerg-abd-gi-22",
+    "name": "困難梭菌感染性大腸炎",
+    "englishName": "Clostridioides difficile infection",
+    "keyClues": [
+      "近期抗生素暴露",
+      "24小時至少3次未成形便",
+      "白血球大於15000或肌酸酐上升提示重症",
+      "糞便毒素或核酸檢測陽性"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "糞便兩步驟檢測",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 240,
+      "result": "未成形糞便毒素檢測與核酸檢測均陽性。",
+      "interpretation": "在有症狀且近期抗生素暴露者，支持毒素介導的大腸炎。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血液常規與 CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "白血球 18,600/µL，CRP 明顯上升，血紅素正常。",
+      "interpretation": "白血球顯著上升提示重症風險。"
+    },
+    {
+      "id": "inv-3",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐較基礎值上升 1.6 倍，鉀離子偏低。",
+      "interpretation": "急性腎損傷與電解質流失，需補液監測。"
+    },
+    {
+      "id": "inv-4",
+      "name": "腹部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 12,
+      "timeMinutes": 30,
+      "result": "結腸擴張，腸壁增厚，無明顯游離空氣。",
+      "interpretation": "評估毒性巨結腸或穿孔徵象。"
+    },
+    {
+      "id": "inv-5",
+      "name": "糞便培養與寄生蟲",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 720,
+      "result": "未長出沙門氏菌、志賀氏菌等常見病原。",
+      "interpretation": "降低其他感染性腸炎可能性。"
+    },
+    {
+      "id": "inv-6",
+      "name": "乳酸與血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 12,
+      "timeMinutes": 30,
+      "result": "乳酸 2.6 mmol/L，輕微代謝性酸中毒。",
+      "interpretation": "評估灌流與重症程度，復甦後重測。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即輸液、校正電解質，停用或縮減誘發的抗生素並實施接觸隔離。",
+      "依指引給予口服針對性治療（如 fidaxomicin 或 vancomycin，依可近性與嚴重度），避免抗蠕動藥。",
+      "腹脹加劇、低血壓或器官功能惡化時，請感染科與外科評估暴發性病程。"
+    ],
+    "avoid": [
+      "避免繼續不必要的廣效抗生素與抗蠕動止瀉藥。",
+      "不要對成形糞便或無症狀者做檢測造成誤判。"
+    ],
+    "consultation": [
+      "感染科",
+      "腸胃科",
+      "一般外科"
+    ],
+    "disposition": "住院隔離治療，監測腎功能與腹部變化。",
+    "followUp": [
+      "衛教肥皂洗手與環境消毒，復發症狀時及早回診。",
+      "出院後檢視抗生素使用，避免不必要療程。"
+    ],
+    "redFlags": [
+      "腹脹劇痛、血便或停止排便排氣",
+      "低血壓、尿量驟減或意識改變"
+    ]
+  },
+  "explanation": "近期廣效抗生素暴露後出現頻繁未成形便、腹痛發燒，白血球與肌酸酐上升，符合毒素介導大腸炎且具重症特徵；糞便兩步驟檢測陽性可與其他感染性腸炎、潰瘍性結腸炎復發及缺血性大腸炎區分。停用誘發藥、隔離、補液與口服針對性治療是核心。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The management of Clostridioides difficile infection: from empirism to evidence",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10852128/",
+      "sourceRegion": "global",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例情節為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄的主題、關鍵線索與來源方向合成原創病例，病患情節為虛構且已去識別化，未複製來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "id": "inpatient-catalog-fluoroquinolone-tendon-qt",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "抗生素治療後腳跟痛與暈厥",
+  "chiefComplaint": "「腳跟突然很痛，剛才站起來還眼前發黑。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "抗生素相關",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "慢性腎病",
+      "糖尿病"
+    ],
+    "medications": [
+      "levofloxacin",
+      "類固醇",
+      "延長 QT 的抗心律不整藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院使用 levofloxacin 數日的年長病患，出現阿基里斯腱疼痛腫脹，今晨心悸後短暫暈厥，護理站呼叫評估。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        52,
+        72
+      ],
+      "sbp": [
+        104,
+        128
+      ],
+      "dbp": [
+        60,
+        78
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "疼痛經過",
+        "cost": 5,
+        "result": "阿基里斯腱疼痛兩天，無外傷、無劇烈運動。"
+      },
+      {
+        "id": "h2",
+        "label": "暈厥情境",
+        "cost": 5,
+        "result": "心悸後短暫失去意識，無胸痛與抽搐。"
+      },
+      {
+        "id": "h3",
+        "label": "用藥史",
+        "cost": 5,
+        "result": "近期開始 levofloxacin，並同時使用類固醇。"
+      },
+      {
+        "id": "h4",
+        "label": "腎功能",
+        "cost": 5,
+        "result": "已知腎功能不佳，藥物劑量調整狀況待確認。"
+      },
+      {
+        "id": "h5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "無呼吸困難、單側腿腫或神經學缺損。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "阿基里斯腱檢查",
+        "cost": 10,
+        "result": "腱部壓痛腫脹，踮腳無力，Thompson test 異常。"
+      },
+      {
+        "id": "e2",
+        "label": "心臟聽診",
+        "cost": 10,
+        "result": "心律不整齊，可聞早搏。"
+      },
+      {
+        "id": "e3",
+        "label": "神經學檢查",
+        "cost": 10,
+        "result": "意識清楚，無局灶缺損。"
+      },
+      {
+        "id": "e4",
+        "label": "下肢檢查",
+        "cost": 10,
+        "result": "無明顯單側腫脹或發紅發熱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-fluoroquinolone-tendon-qt-diff-1",
+      "name": "心肌梗塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-fluoroquinolone-tendon-qt-diff-2",
+      "name": "電解質異常",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-fluoroquinolone-tendon-qt-diff-3",
+      "name": "肌腱外傷",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-fluoroquinolone-tendon-qt-diff-4",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "fluoroquinolone-tendon-qt",
+    "name": "Fluoroquinolone 肌腱斷裂與 QT 延長",
+    "englishName": "Fluoroquinolone tendinopathy and QT prolongation",
+    "keyClues": [
+      "類固醇併用",
+      "腎功能差",
+      "QT 藥併用",
+      "用藥後肌腱痛合併暈厥",
+      "QTc 延長"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "12 導程心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "QTc 明顯延長，可見多形性心室早搏。",
+      "interpretation": "支持藥物相關 QT 延長與暈厥風險。"
+    },
+    {
+      "id": "inv-2",
+      "name": "電解質與鎂、鈣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血鉀與血鎂偏低。",
+      "interpretation": "低鉀低鎂會放大 QT 延長，需矯正。"
+    },
+    {
+      "id": "inv-3",
+      "name": "肌腱超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "阿基里斯腱增厚、部分纖維不連續與周圍積液。",
+      "interpretation": "確認肌腱病變/部分斷裂程度。"
+    },
+    {
+      "id": "inv-4",
+      "name": "肌酸酐與藥物清單核對",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腎功能下降，清單中有多種延長 QT 藥物。",
+      "interpretation": "腎功能差與交互作用提高不良反應風險。"
+    },
+    {
+      "id": "inv-5",
+      "name": "高敏感度 troponin",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "未明顯上升。",
+      "interpretation": "較不支持急性心肌梗塞為暈厥主因。"
+    },
+    {
+      "id": "inv-6",
+      "name": "連續心電監測",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "間歇性早搏，無持續性心律不整。",
+      "interpretation": "監測 torsades 風險並評估處置反應。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "停用 fluoroquinolone 並與感染科討論替代抗生素",
+      "連續心電監測、矯正鉀鎂並停用其他延長 QT 藥物",
+      "患肢制動、避免負重，請骨科評估肌腱"
+    ],
+    "disposition": "住院心電監測病房，必要時加護觀察",
+    "avoid": [
+      "勿讓病患下床活動或拉伸患腱",
+      "勿繼續併用延長 QT 藥物"
+    ],
+    "consultation": [
+      "感染科",
+      "骨科",
+      "心臟科"
+    ],
+    "followUp": [
+      "QTc 與電解質追蹤",
+      "肌腱復健與藥物警示紀錄"
+    ],
+    "redFlags": [
+      "反覆暈厥或多形性心室頻脈",
+      "腱部完全斷裂徵象或疼痛加劇"
+    ]
+  },
+  "explanation": "Fluoroquinolone 使用後同時出現阿基里斯腱病變與 QT 延長暈厥，合併類固醇、腎功能差與 QT 藥併用，指向同一藥物不良反應。心肌梗塞缺胸痛與 troponin 上升；單純電解質異常無法解釋肌腱；外傷史缺如；肺栓塞缺呼吸困難。停藥、監測矯正與制動為重點。",
+  "sources": [
+    {
+      "title": "抗生素抗藥性相關指引",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Category/MPage/tRoRqqryZLMXy9EKnoCjsA",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

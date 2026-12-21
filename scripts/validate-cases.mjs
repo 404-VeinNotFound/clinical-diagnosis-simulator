@@ -47,7 +47,7 @@ for (const setting of settings) {
   }
 }
 
-console.log(`Cases: emergency ${counts.emergency}/20, family-medicine ${counts['family-medicine']}/20, inpatient ${counts.inpatient}/20`);
+console.log(`Cases: emergency ${counts.emergency}/200, family-medicine ${counts['family-medicine']}/200, inpatient ${counts.inpatient}/200`);
 console.log(`Primary sources: Taiwan ${sourceCounts.taiwan}, global ${sourceCounts.global} (target ratio 80:20 among sourced published cases)`);
 
 if (errors) {

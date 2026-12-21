@@ -1,0 +1,263 @@
+{
+  "id": "inpatient-catalog-allergic-transfusion-urticaria",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "血漿輸注後全身搔癢蕁麻疹",
+  "chiefComplaint": "「全身好癢，皮膚一塊一塊紅腫起來。」",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "輸血",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "凝血異常住院治療"
+    ],
+    "medications": [
+      "血漿輸注中"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病患輸注血漿不久後出現全身蕁麻疹與搔癢，但呼吸平順、血壓穩定、無嘴唇舌頭腫脹，護理師暫停輸注。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.3
+      ],
+      "hr": [
+        84,
+        100
+      ],
+      "sbp": [
+        116,
+        134
+      ],
+      "dbp": [
+        66,
+        82
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發作時間",
+        "cost": 5,
+        "result": "血漿輸注後不久皮膚症狀出現。"
+      },
+      {
+        "id": "h2",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "無喘鳴、胸悶或聲音沙啞。"
+      },
+      {
+        "id": "h3",
+        "label": "過敏史",
+        "cost": 5,
+        "result": "過去有輕微藥物疹，無過敏休克史。"
+      },
+      {
+        "id": "h4",
+        "label": "新藥與食物",
+        "cost": 5,
+        "result": "今日無新藥或特殊食物。"
+      },
+      {
+        "id": "h5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "無腹痛、腹瀉、頭暈。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "軀幹四肢蕁麻疹與搔抓痕。"
+      },
+      {
+        "id": "e2",
+        "label": "氣道檢查",
+        "cost": 10,
+        "result": "嘴唇舌頭無腫脹，聲音正常。"
+      },
+      {
+        "id": "e3",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "無喘鳴，呼吸音清澈。"
+      },
+      {
+        "id": "e4",
+        "label": "灌流狀態",
+        "cost": 10,
+        "result": "血壓穩定，皮膚溫暖。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-allergic-transfusion-urticaria-diff-1",
+      "name": "過敏性休克",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-allergic-transfusion-urticaria-diff-2",
+      "name": "藥物疹",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-allergic-transfusion-urticaria-diff-3",
+      "name": "食物過敏",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-allergic-transfusion-urticaria-diff-4",
+      "name": "肥大細胞疾病",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "allergic-transfusion-urticaria",
+    "name": "輸血過敏蕁麻疹",
+    "englishName": "Allergic transfusion reaction",
+    "keyClues": [
+      "皮膚為主",
+      "無低血壓喘鳴",
+      "皮膚症狀為主",
+      "無低血壓與喘鳴",
+      "血漿輸注後發作"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "氣道與生命徵象監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血壓血氧穩定，無氣道腫脹進展。",
+      "interpretation": "區分輕症過敏與過敏性休克。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血庫通知與反應紀錄",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血庫登錄反應並建議後續血品選擇。",
+      "interpretation": "確保未來輸血安全。"
+    },
+    {
+      "id": "inv-3",
+      "name": "皮膚病灶評估與拍照紀錄",
+      "category": "examination",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "蕁麻疹範圍逐漸消退。",
+      "interpretation": "追蹤治療反應。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CBC 與基本生化",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無明顯異常。",
+      "interpretation": "排除其他全身反應。"
+    },
+    {
+      "id": "inv-5",
+      "name": "tryptase（若症狀進展）",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "未上升。",
+      "interpretation": "症狀嚴重時協助判斷肥大細胞活化。"
+    },
+    {
+      "id": "inv-6",
+      "name": "藥物與食物暴露核對",
+      "category": "history",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "除血漿外無新暴露。",
+      "interpretation": "支持血品相關過敏。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "暫停輸注並評估氣道血壓，通知血庫",
+      "給予抗組織胺並觀察皮膚與呼吸變化",
+      "症狀完全緩解後是否續輸依血庫規範決定"
+    ],
+    "disposition": "住院病房觀察，症狀緩解後續原照護",
+    "avoid": [
+      "勿在症狀未評估前繼續快速輸注",
+      "勿忽略氣道與血壓變化"
+    ],
+    "consultation": [
+      "血庫/輸血醫學"
+    ],
+    "followUp": [
+      "皮膚症狀追蹤",
+      "未來輸血前預防用藥評估"
+    ],
+    "redFlags": [
+      "喘鳴、聲音沙啞、嘴唇腫脹",
+      "血壓下降或頭暈"
+    ]
+  },
+  "explanation": "血漿輸注後以蕁麻疹搔癢為主、呼吸血壓穩定，符合輕症輸血過敏反應。過敏性休克會有氣道或循環受累；藥物疹與食物過敏缺新暴露時間軸。暫停、抗組織胺與血庫規範決定續輸與否。",
+  "sources": [
+    {
+      "title": "Adverse events related to blood transfusion",
+      "publisher": "Indian Journal of Anaesthesia / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4260299/",
+      "sourceRegion": "global",
+      "country": "Global",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

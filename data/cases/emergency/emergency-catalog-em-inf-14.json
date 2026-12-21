@@ -1,0 +1,264 @@
+{
+  "id": "emergency-catalog-em-inf-14",
+  "version": 1,
+  "setting": "emergency",
+  "title": "足潰瘍流膿發燒與探針觸骨",
+  "chiefComplaint": "「醫生，我腳底潰瘍流膿發臭，現在發燒，整隻腳腫起來。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "diabetic-foot",
+    "infection",
+    "osteomyelitis",
+    "ulcer",
+    "wound"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      85
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "糖尿病患者足底潰瘍紅腫流膿、惡臭，合併發燒，足背脈搏弱，家人表示傷口數週未癒。",
+    "vitals": {
+      "temp": [
+        38.0,
+        39.2
+      ],
+      "hr": [
+        100,
+        122
+      ],
+      "sbp": [
+        108,
+        134
+      ],
+      "dbp": [
+        64,
+        82
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "潰瘍病程",
+        "cost": 5,
+        "result": "足底潰瘍三週，近日紅腫擴大、流膿惡臭。"
+      },
+      {
+        "id": "history-2",
+        "label": "糖尿病與神經病變",
+        "cost": 5,
+        "result": "糖尿病多年，雙腳麻木、感覺遲鈍，曾有足潰瘍。"
+      },
+      {
+        "id": "history-3",
+        "label": "發燒與疼痛",
+        "cost": 5,
+        "result": "兩天發燒，足部疼痛反而輕微，行走困難。"
+      },
+      {
+        "id": "history-4",
+        "label": "血管症狀",
+        "cost": 5,
+        "result": "走路小腿痠痛、休息緩解，腳常冰冷。"
+      },
+      {
+        "id": "history-5",
+        "label": "用藥與照護",
+        "cost": 5,
+        "result": "自行塗藥膏，未規律換藥，血糖控制不佳。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "足部傷口",
+        "cost": 10,
+        "result": "足底深部潰瘍、膿性分泌物與壞死組織，探針可觸及骨頭。"
+      },
+      {
+        "id": "exam-2",
+        "label": "周邊組織",
+        "cost": 10,
+        "result": "足背紅腫熱，紅斑向小腿擴散，無捻髮音。"
+      },
+      {
+        "id": "exam-3",
+        "label": "血管檢查",
+        "cost": 10,
+        "result": "足背與脛後脈搏弱，毛細血管回填慢，足部冰涼。"
+      },
+      {
+        "id": "exam-4",
+        "label": "神經檢查",
+        "cost": 10,
+        "result": "雙足保護性感覺喪失，震動覺下降。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-inf-14-diff-1",
+      "name": "蜂窩性組織炎單純",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-14-diff-2",
+      "name": "痛風",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-em-inf-14-diff-3",
+      "name": "靜脈潰瘍",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-em-inf-14-diff-4",
+      "name": "Charcot足",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "em-inf-14",
+    "name": "糖尿病足感染併骨髓炎",
+    "englishName": "Diabetic foot infection with osteomyelitis",
+    "keyClues": [
+      "糖尿病神經病變潰瘍",
+      "深部膿瘍/骨髓炎",
+      "周邊動脈疾病"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "傷口深部與血液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 1440,
+      "result": "深部組織培養多種細菌，血液培養待回報。",
+      "interpretation": "深部檢體較表面拭子可靠，抗生素前取得。"
+    },
+    {
+      "id": "inv-2",
+      "name": "足部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 12,
+      "timeMinutes": 30,
+      "result": "蹠骨骨皮質破壞與骨膜反應，軟組織腫脹。",
+      "interpretation": "支持骨髓炎並評估異物或氣體。"
+    },
+    {
+      "id": "inv-3",
+      "name": "足部 MRI",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 35,
+      "timeMinutes": 180,
+      "result": "骨髓水腫與膿瘍範圍明確，肌腱受累。",
+      "interpretation": "手術規劃與骨髓炎範圍評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血液常規與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球與 CRP 上升，肌酸酐輕升，血糖偏高。",
+      "interpretation": "感染嚴重度與抗生素安全評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血管評估",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 90,
+      "result": "踝肱指數偏低，超音波見脛動脈狹窄。",
+      "interpretation": "周邊動脈疾病影響癒合，需血管評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血糖與糖化血色素",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 12,
+      "timeMinutes": 60,
+      "result": "血糖 284 mg/dL，糖化血色素明顯偏高。",
+      "interpretation": "長期控制差，需住院調整。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "抽培養後給予涵蓋深部感染的抗生素，控制血糖並抬高患肢、減壓。",
+      "外科評估清創與壞死組織切除，血管科評估血流重建。",
+      "傷口照護衛教，避免患肢負重。"
+    ],
+    "avoid": [
+      "避免只用口服抗生素觀察深部感染與骨髓炎。",
+      "不要以表面拭子培養作為唯一依據。"
+    ],
+    "consultation": [
+      "整形外科／骨科",
+      "感染科",
+      "血管外科",
+      "內分泌科"
+    ],
+    "disposition": "住院治療，外科與血管評估後決定清創範圍。",
+    "followUp": [
+      "足部減壓鞋具、每日檢查雙腳與糖尿病足衛教。",
+      "追蹤傷口與血管狀態，紅腫發燒再發立即就醫。"
+    ],
+    "redFlags": [
+      "紅腫快速擴散、皮膚變黑或劇痛",
+      "高燒不退、血壓下降"
+    ]
+  },
+  "explanation": "糖尿病神經病變足潰瘍合併流膿發燒、探針觸骨與影像骨破壞，符合糖尿病足感染併骨髓炎，並常合併周邊動脈疾病；需與單純蜂窩性組織炎、痛風與 Charcot 足區分。抗生素、清創、減壓、血糖與血流評估缺一不可。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "糖尿病足潰瘍併壞死截肢手術醫病共享決策",
+      "publisher": "高雄醫學大學附設中和紀念醫院",
+      "url": "https://www.kmuh.org.tw/Web/KMUHDept/Portals/sdm/0200-0270-1%20,.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例情節為合成原創，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄的主題、關鍵線索與來源方向合成原創病例，病患情節為虛構且已去識別化，未複製來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

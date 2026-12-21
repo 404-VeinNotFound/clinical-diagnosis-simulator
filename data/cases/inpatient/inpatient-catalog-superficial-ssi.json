@@ -1,0 +1,291 @@
+{
+  "id": "inpatient-catalog-superficial-ssi",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後第 6 天傷口紅腫滲膿",
+  "chiefComplaint": "出院前回診：術後第 6 天傷口紅腫熱痛，敷料有黃色滲液，體溫 37.9°C。",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "傷口感染",
+    "手術部位感染",
+    "傷口",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "腹部手術後第 6 天",
+      "第二型糖尿病",
+      "肥胖"
+    ],
+    "medications": [
+      "口服降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "腹部手術後第 6 天，病人傷口周圍紅腫範圍擴大、壓痛明顯，敷料出現膿性滲液，血糖控制不佳。",
+    "vitals": {
+      "temp": [
+        37.6,
+        38.2
+      ],
+      "hr": [
+        90,
+        106
+      ],
+      "sbp": [
+        114,
+        134
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "傷口變化",
+        "cost": 5,
+        "result": "術後第 4 天起傷口紅腫逐漸擴大，疼痛加劇。"
+      },
+      {
+        "id": "h2",
+        "label": "滲液情形",
+        "cost": 5,
+        "result": "敷料黃色膿性滲液，量增加，輕微異味。"
+      },
+      {
+        "id": "h3",
+        "label": "發燒症狀",
+        "cost": 5,
+        "result": "低燒，無寒顫，食慾尚可。"
+      },
+      {
+        "id": "h4",
+        "label": "血糖控制",
+        "cost": 5,
+        "result": "住院期間血糖常在 200 mg/dL 以上。"
+      },
+      {
+        "id": "h5",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "無腹痛加劇、咳嗽或尿痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "傷口視診",
+        "cost": 10,
+        "result": "切口周圍紅腫熱，局部膿性滲液。"
+      },
+      {
+        "id": "e2",
+        "label": "觸診",
+        "cost": 10,
+        "result": "傷口表淺壓痛，無深部波動或筋膜缺損感。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，壓痛限於切口周圍。"
+      },
+      {
+        "id": "e4",
+        "label": "全身評估",
+        "cost": 10,
+        "result": "精神良好，四肢溫暖。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-superficial-ssi-diff-1",
+      "name": "血腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-superficial-ssi-diff-2",
+      "name": "漿液腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-superficial-ssi-diff-3",
+      "name": "蜂窩組織炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-superficial-ssi-diff-4",
+      "name": "接觸性皮膚炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "superficial-ssi",
+    "name": "表淺手術部位感染",
+    "englishName": "Superficial surgical site infection",
+    "keyClues": [
+      "糖尿病",
+      "肥胖",
+      "傷口壓痛"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "傷口分泌物培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "培養長出金黃色葡萄球菌。",
+      "interpretation": "指導抗生素選擇並確認感染。"
+    },
+    {
+      "id": "inv2",
+      "name": "血液常規與 CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "WBC 12,600/µL，CRP 上升。",
+      "interpretation": "支持感染性發炎。"
+    },
+    {
+      "id": "inv3",
+      "name": "血糖與糖化血色素",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血糖偏高，糖化血色素顯示長期控制不佳。",
+      "interpretation": "高血糖不利傷口癒合，須加強控制。"
+    },
+    {
+      "id": "inv4",
+      "name": "傷口超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "皮下淺層積液，無深部膿瘍。",
+      "interpretation": "確認感染深度限於表淺層。"
+    },
+    {
+      "id": "inv5",
+      "name": "血液培養",
+      "category": "microbiology",
+      "priority": "optional",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "無菌生長。",
+      "interpretation": "無全身性感染證據。"
+    },
+    {
+      "id": "inv6",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐正常。",
+      "interpretation": "抗生素用藥前評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "局部拆線引流、清創表淺膿液並加強傷口照護。",
+      "依培養與嚴重度給予抗生素，加強血糖控制。",
+      "衛教傷口照護與回診警訊，安排密切追蹤。"
+    ],
+    "avoid": [
+      "僅口服抗生素而不引流膿液",
+      "自行擠壓傷口"
+    ],
+    "consultation": [
+      "外科"
+    ],
+    "disposition": "住院或門診密切追蹤傷口，視引流與發燒情形決定。",
+    "followUp": [
+      "傷口紅腫範圍與滲液量",
+      "血糖控制"
+    ],
+    "redFlags": [
+      "紅腫快速擴散或高燒寒顫",
+      "傷口裂開或大量滲液",
+      "疼痛不成比例加劇"
+    ]
+  },
+  "explanation": "術後第 6 天傷口紅腫熱痛、膿性滲液與培養陽性，感染限於皮膚與皮下組織，符合表淺手術部位感染。血腫以瘀青腫塊為主，漿液腫滲液清亮無紅熱。處置為引流、傷口照護、抗生素與血糖控制。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Global guidelines for the prevention of surgical site infection",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/publications/i/item/9789241550475",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "country": "Global",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

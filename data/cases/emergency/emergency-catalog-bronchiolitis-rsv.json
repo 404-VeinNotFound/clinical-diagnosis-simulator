@@ -1,0 +1,282 @@
+{
+  "id": "emergency-catalog-bronchiolitis-rsv",
+  "version": 1,
+  "setting": "emergency",
+  "title": "嬰兒流鼻水後喘鳴胸凹餵食差",
+  "chiefComplaint": "寶寶流鼻水兩天後呼吸變快、胸口凹陷，奶也喝不好。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "嬰兒",
+    "喘鳴",
+    "呼吸困難"
+  ],
+  "patient": {
+    "ageRange": [
+      0,
+      2
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "四個月嬰兒流鼻水咳嗽兩天後呼吸急促、胸凹與喘鳴，餵食量減少，冬季呼吸道病毒流行期送急診。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.4
+      ],
+      "hr": [
+        130,
+        160
+      ],
+      "sbp": [
+        70,
+        92
+      ],
+      "dbp": [
+        42,
+        58
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        36,
+        52
+      ]
+    },
+    "history": [
+      {
+        "id": "emergency-catalog-bronchiolitis-rsv-h-1",
+        "label": "病程經過",
+        "cost": 5,
+        "result": "先流鼻水咳嗽，兩天後呼吸變快變費力。"
+      },
+      {
+        "id": "emergency-catalog-bronchiolitis-rsv-h-2",
+        "label": "餵食與尿量",
+        "cost": 5,
+        "result": "喝奶量減少，濕尿布變少。"
+      },
+      {
+        "id": "emergency-catalog-bronchiolitis-rsv-h-3",
+        "label": "發燒與接觸",
+        "cost": 5,
+        "result": "低燒，家中幼兒感冒，季節為冬季。"
+      },
+      {
+        "id": "emergency-catalog-bronchiolitis-rsv-h-4",
+        "label": "呼吸暫停",
+        "cost": 5,
+        "result": "睡眠中曾短暫呼吸變淺，家長擔心。"
+      },
+      {
+        "id": "emergency-catalog-bronchiolitis-rsv-h-5",
+        "label": "出生病史",
+        "cost": 5,
+        "result": "足月出生，無先天心臟病。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "emergency-catalog-bronchiolitis-rsv-e-1",
+        "label": "呼吸功",
+        "cost": 10,
+        "result": "呼吸急促、鼻翼搧動、胸凹明顯。"
+      },
+      {
+        "id": "emergency-catalog-bronchiolitis-rsv-e-2",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "瀰漫喘鳴與細囉音，呼氣延長。"
+      },
+      {
+        "id": "emergency-catalog-bronchiolitis-rsv-e-3",
+        "label": "血氧與循環",
+        "cost": 10,
+        "result": "血氧偏低，心跳快，微血管回填正常。"
+      },
+      {
+        "id": "emergency-catalog-bronchiolitis-rsv-e-4",
+        "label": "餵食與脫水",
+        "cost": 10,
+        "result": "口腔黏膜略乾，囟門平坦。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-bronchiolitis-rsv-diff-1",
+      "name": "氣喘",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與主訴或初步表現部分重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+      ]
+    },
+    {
+      "id": "emergency-catalog-bronchiolitis-rsv-diff-2",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與主訴或初步表現部分重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+      ]
+    },
+    {
+      "id": "emergency-catalog-bronchiolitis-rsv-diff-3",
+      "name": "心衰竭",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與主訴或初步表現部分重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+      ]
+    },
+    {
+      "id": "emergency-catalog-bronchiolitis-rsv-diff-4",
+      "name": "異物",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與主訴或初步表現部分重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "bronchiolitis-rsv",
+    "name": "細支氣管炎",
+    "englishName": "Bronchiolitis",
+    "keyClues": [
+      "RSV季節",
+      "喘鳴囉音",
+      "呼吸暫停風險小嬰兒"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "emergency-catalog-bronchiolitis-rsv-inv-1",
+      "name": "血氧監測",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "血氧偏低，哭鬧餵食時更降。",
+      "interpretation": "決定氧氣與住院需求。"
+    },
+    {
+      "id": "emergency-catalog-bronchiolitis-rsv-inv-2",
+      "name": "呼吸速率與呼吸功評估",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "呼吸急促合併胸凹。",
+      "interpretation": "追蹤惡化與呼吸衰竭風險。"
+    },
+    {
+      "id": "emergency-catalog-bronchiolitis-rsv-inv-3",
+      "name": "餵食與尿量評估",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "餵食量減半，尿量減少。",
+      "interpretation": "脫水與營養支持依據。"
+    },
+    {
+      "id": "emergency-catalog-bronchiolitis-rsv-inv-4",
+      "name": "病毒檢測（依需要）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "呼吸道病毒檢測陽性，符合季節流行。",
+      "interpretation": "感染管制與病因參考，非治療必需。"
+    },
+    {
+      "id": "emergency-catalog-bronchiolitis-rsv-inv-5",
+      "name": "胸部X光（視情況）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 20,
+      "timeMinutes": 40,
+      "result": "無局部囉音或高燒，未常規安排。",
+      "interpretation": "懷疑肺炎或心衰竭時再做。"
+    },
+    {
+      "id": "emergency-catalog-bronchiolitis-rsv-inv-6",
+      "name": "血液氣體（重症時）",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "目前以血氧監測為主。",
+      "interpretation": "呼吸衰竭徵象時評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "給予氧氣維持血氧，抽吸鼻分泌物改善餵食。",
+      "補液與少量多餐餵食支持，監測呼吸暫停。",
+      "衛教家長呼吸費力、餵食更差時立即回診。"
+    ],
+    "avoid": [
+      "不要常規使用支氣管擴張劑或抗生素",
+      "避免過度抽吸刺激嬰兒"
+    ],
+    "consultation": [
+      "小兒科"
+    ],
+    "disposition": "住院觀察氧合與餵食，兒科照護至呼吸穩定。",
+    "followUp": [
+      "出院後追蹤呼吸與餵食恢復",
+      "疫苗與感染預防衛教"
+    ],
+    "redFlags": [
+      "血氧持續下降或呼吸暫停",
+      "餵食完全停止或尿量消失",
+      "意識嗜睡或嘴唇發紫"
+    ]
+  },
+  "explanation": "嬰兒感冒前驅後喘鳴、囉音、胸凹與餵食差，冬季流行季節典型為小呼吸道病毒感染。氣喘多較大兒童且反覆發作，肺炎常高燒局部囉音，心衰竭有肝腫大與生長不良，異物為突發單側喘鳴。支持性氧氣、鼻分泌物清理與餵食補液是核心。",
+  "sources": [
+    {
+      "title": "兒童常見呼吸道疾病及處理",
+      "publisher": "衛生福利部國民健康署孕產兒關懷網站",
+      "url": "https://mammy.hpa.gov.tw/Articles/1016/1981",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則，病例內容為合成原創敘述。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

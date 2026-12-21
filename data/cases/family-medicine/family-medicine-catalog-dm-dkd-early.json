@@ -1,0 +1,291 @@
+{
+  "id": "family-medicine-catalog-dm-dkd-early",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "尿蛋白升高但腎功能還正常",
+  "chiefComplaint": "「醫生說我尿蛋白高，可是腎功能正常，這樣嚴重嗎？」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "糖尿病",
+    "糖尿病腎臟病",
+    "UACR",
+    "慢性腎臟病"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      70
+    ],
+    "sex": "any",
+    "background": [
+      "第二型糖尿病",
+      "高血壓"
+    ],
+    "medications": [
+      "降血糖藥",
+      "降壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "糖尿病病患例行追蹤發現UACR升高、eGFR仍正常，血壓偏高，擔心是否已腎衰竭。",
+    "vitals": {
+      "temp": [
+        36.4,
+        36.9
+      ],
+      "hr": [
+        70,
+        86
+      ],
+      "sbp": [
+        134,
+        150
+      ],
+      "dbp": [
+        82,
+        94
+      ],
+      "spo2": [
+        98,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "糖尿病病程",
+        "cost": 5,
+        "result": "糖尿病多年，血糖控制時好時壞。"
+      },
+      {
+        "id": "history-2",
+        "label": "尿液症狀",
+        "cost": 5,
+        "result": "無血尿、排尿疼痛或發燒，泡泡不明顯。"
+      },
+      {
+        "id": "history-3",
+        "label": "血壓與血脂",
+        "cost": 5,
+        "result": "血壓常偏高，血脂追蹤中。"
+      },
+      {
+        "id": "history-4",
+        "label": "用藥史",
+        "cost": 5,
+        "result": "偶服NSAID，無草藥或不明保健品。"
+      },
+      {
+        "id": "history-5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無水腫、呼吸困難或骨痛、體重驟降。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "血壓量測",
+        "cost": 10,
+        "result": "診間血壓偏高。"
+      },
+      {
+        "id": "exam-2",
+        "label": "水腫檢查",
+        "cost": 10,
+        "result": "下肢無明顯水腫。"
+      },
+      {
+        "id": "exam-3",
+        "label": "眼底初步",
+        "cost": 10,
+        "result": "轉介眼科確認視網膜變化。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心肺腹部",
+        "cost": 10,
+        "result": "心肺無異常，腹部柔軟。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-dm-dkd-early-diff-1",
+      "name": "非糖尿病腎病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-dm-dkd-early-diff-2",
+      "name": "泌尿道感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-dm-dkd-early-diff-3",
+      "name": "心衰",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-dm-dkd-early-diff-4",
+      "name": "多發性骨髓瘤",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "dm-dkd-early",
+    "name": "糖尿病腎臟病早期",
+    "englishName": "Early diabetic kidney disease",
+    "keyClues": [
+      "UACR升高但eGFR仍正常",
+      "糖尿病多年合併高血壓",
+      "眼底有早期視網膜病變",
+      "尿沉渣無活動性血尿"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "尿液白蛋白/肌酸酐比（UACR）複檢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 10080,
+      "result": "多次UACR升高，排除運動、感染等暫時因素。",
+      "interpretation": "持續白蛋白尿是早期腎臟損傷指標。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "腎功能與eGFR、電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "eGFR在正常範圍，血鉀正常。",
+      "interpretation": "目前過濾功能保留，仍需保護治療。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "尿液沉渣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 60,
+      "result": "無明顯血尿或圓柱。",
+      "interpretation": "不支持活動性腎絲球疾病。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "眼底檢查",
+      "category": "ophthalmology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 10080,
+      "result": "早期糖尿病視網膜病變。",
+      "interpretation": "支持糖尿病微血管併發症脈絡。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "HbA1c與血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 120,
+      "result": "HbA1c與LDL偏高。",
+      "interpretation": "心腎風險需同步控制。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 30,
+      "timeMinutes": 1440,
+      "result": "腎臟大小正常、無阻塞。",
+      "interpretation": "排除結構性原因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估ACE抑制劑或ARB與SGLT2抑制劑等腎心保護治療，監測血鉀肌酸酐",
+      "強化血壓、血糖、血脂控制與減鹽、戒菸衛教"
+    ],
+    "avoid": [
+      "避免NSAID與不明草藥",
+      "避免因eGFR正常就忽略白蛋白尿"
+    ],
+    "consultation": [
+      "腎臟科",
+      "眼科",
+      "營養師"
+    ],
+    "disposition": "家庭醫學科長期追蹤，達轉診門檻時轉介腎臟科",
+    "followUp": [
+      "UACR與eGFR定期追蹤",
+      "血壓、HbA1c、血脂與眼底追蹤"
+    ],
+    "redFlags": [
+      "血尿、水腫快速增加、尿量減少應就醫"
+    ]
+  },
+  "explanation": "糖尿病多年、UACR持續升高而eGFR正常、合併高血壓與視網膜病變，符合早期糖尿病腎臟病；非糖尿病腎病通常有活動性尿沉渣或病程不一致，感染與心衰也未見。早期介入可延緩進展並降低心血管風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "初期慢性腎臟病 (Early CKD) P4P",
+      "publisher": "台灣腎臟醫學會",
+      "url": "https://tsn.org.tw/archive/20260831/346588db-3c96-4b22-beb0-dbba628db95c/346588db-3c96-4b22-beb0-dbba628db95c.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、必要檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄（catalog）主題合成原創病例，病患敘述、檢查結果與數值皆為教學用虛構，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置建議。"
+  }
+}

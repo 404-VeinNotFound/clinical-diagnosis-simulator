@@ -1,0 +1,265 @@
+{
+  "id": "inpatient-catalog-pd-catheter-malposition-leak",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "引流不順與出口滲液",
+  "chiefComplaint": "「透析液引流不出來，出口還一直滲水。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "透析",
+    "住院併發症",
+    "導管",
+    "腹脹"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "末期腎臟病腹膜透析",
+      "便秘"
+    ],
+    "medications": [
+      "軟便藥（未規律使用）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "腹膜透析病患引流不順、腹脹，出口周圍滲液，會陰部水腫，近日便秘且咳嗽用力。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        84,
+        104
+      ],
+      "sbp": [
+        124,
+        148
+      ],
+      "dbp": [
+        72,
+        90
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "引流狀況",
+        "cost": 5,
+        "result": "流入尚可，引流緩慢且引流痛。"
+      },
+      {
+        "id": "h2",
+        "label": "滲液與水腫",
+        "cost": 5,
+        "result": "出口滲液，會陰與腹壁水腫。"
+      },
+      {
+        "id": "h3",
+        "label": "便秘與腹壓",
+        "cost": 5,
+        "result": "數日未解便，咳嗽用力頻繁。"
+      },
+      {
+        "id": "h4",
+        "label": "腹痛發燒",
+        "cost": 5,
+        "result": "無發燒，透析液清澈。"
+      },
+      {
+        "id": "h5",
+        "label": "疝氣症狀",
+        "cost": 5,
+        "result": "腹股溝偶有腫塊，躺下消失。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腹部與出口",
+        "cost": 10,
+        "result": "腹脹，出口周圍潮濕滲液。"
+      },
+      {
+        "id": "e2",
+        "label": "水腫分布",
+        "cost": 10,
+        "result": "腹壁與會陰水腫，下肢較輕。"
+      },
+      {
+        "id": "e3",
+        "label": "疝氣檢查",
+        "cost": 10,
+        "result": "腹股溝可復位腫塊。"
+      },
+      {
+        "id": "e4",
+        "label": "透析液",
+        "cost": 10,
+        "result": "清澈，引流量少於流入量。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-pd-catheter-malposition-leak-diff-1",
+      "name": "腹膜炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-pd-catheter-malposition-leak-diff-2",
+      "name": "腸阻塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-pd-catheter-malposition-leak-diff-3",
+      "name": "心衰竭水腫",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-pd-catheter-malposition-leak-diff-4",
+      "name": "導管阻塞纖維蛋白",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "pd-catheter-malposition-leak",
+    "name": "腹膜透析導管移位與滲漏",
+    "englishName": "PD catheter malposition and leak",
+    "keyClues": [
+      "引流不順與引流痛",
+      "出口滲液與會陰水腫",
+      "便秘與腹壓增加",
+      "合併疝氣"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "腹部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "導管尖端偏離骨盆腔，腸道糞便多。",
+      "interpretation": "確認移位與便秘影響。"
+    },
+    {
+      "id": "inv-2",
+      "name": "透析液細胞計數培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "細胞數正常。",
+      "interpretation": "排除腹膜炎。"
+    },
+    {
+      "id": "inv-3",
+      "name": "疝氣評估（理學/超音波）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "腹股溝疝氣含液體。",
+      "interpretation": "評估手術修補需求。"
+    },
+    {
+      "id": "inv-4",
+      "name": "電解質與體液狀態",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "鉀偏高，體液輕度過多。",
+      "interpretation": "評估透析不足程度。"
+    },
+    {
+      "id": "inv-5",
+      "name": "出口滲液葡萄糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "滲液葡萄糖高。",
+      "interpretation": "支持為透析液滲漏。"
+    },
+    {
+      "id": "inv-6",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "腹壁水腫與液體積聚。",
+      "interpretation": "定位滲漏範圍。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "暫時休息腹膜或低量臥位透析，腎臟科調整處方",
+      "積極通便、避免腹壓增加，評估導管修整或重置",
+      "疝氣外科評估，監測鉀與體液"
+    ],
+    "disposition": "住院或門診密切追蹤，視透析充足性",
+    "avoid": [
+      "勿強行灌注大容量透析液",
+      "勿忽略便秘與疝氣處理"
+    ],
+    "consultation": [
+      "腎臟科",
+      "外科（疝氣/導管）"
+    ],
+    "followUp": [
+      "引流量與滲液追蹤",
+      "導管位置與疝氣修補計畫"
+    ],
+    "redFlags": [
+      "腹痛發燒、透析液混濁",
+      "疝氣無法復位劇痛"
+    ]
+  },
+  "explanation": "引流不順、出口滲液、會陰水腫合併便秘與疝氣，符合導管移位與滲漏。腹膜炎有混濁液發燒；腸阻塞有嘔吐腸音變化；心衰竭水腫以雙下肢與肺充血為主；纖維蛋白阻塞無滲液水腫。休息腹膜、通便與修整評估是主軸。",
+  "sources": [
+    {
+      "title": "末期腎臟疾病之治療模式選擇醫病共享決策輔助評估表",
+      "publisher": "高雄市立聯合醫院",
+      "url": "https://www.kmuh.gov.tw/Webadmin/CKE_Files/201807301609241638.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

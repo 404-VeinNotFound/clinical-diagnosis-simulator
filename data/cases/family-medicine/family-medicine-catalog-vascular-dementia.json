@@ -1,0 +1,293 @@
+{
+  "id": "family-medicine-catalog-vascular-dementia",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "中風後階梯式認知下降步態慢",
+  "chiefComplaint": "「中風後他記性和反應一陣一陣變差，走路慢，還會尿失禁。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "血管性認知",
+    "中風",
+    "執行功能",
+    "老年"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "糖尿病",
+      "曾中風"
+    ],
+    "medications": [
+      "抗血小板藥",
+      "降壓降糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年長病患多次小中風後階梯式認知下降，執行功能差、步態慢與尿失禁，三高控制不佳。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        62,
+        88
+      ],
+      "sbp": [
+        112,
+        138
+      ],
+      "dbp": [
+        66,
+        86
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "病程型態",
+        "cost": 5,
+        "result": "每次中風後認知明顯退一步，平台期後再下降。"
+      },
+      {
+        "id": "history-2",
+        "label": "認知特徵",
+        "cost": 5,
+        "result": "反應慢、計畫困難，記憶提示後稍改善。"
+      },
+      {
+        "id": "history-3",
+        "label": "步態排尿",
+        "cost": 5,
+        "result": "小碎步、易跌，尿急失禁。"
+      },
+      {
+        "id": "history-4",
+        "label": "血管風險",
+        "cost": 5,
+        "result": "高血壓糖尿病多年，控制不穩定。"
+      },
+      {
+        "id": "history-5",
+        "label": "情緒行為",
+        "cost": 5,
+        "result": "情感平淡，易怒，無幻覺。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "認知檢查",
+        "cost": 10,
+        "result": "執行功能與處理速度明顯下降。"
+      },
+      {
+        "id": "exam-2",
+        "label": "神經檢查",
+        "cost": 10,
+        "result": "輕度單側無力，反射亢進，步態慢。"
+      },
+      {
+        "id": "exam-3",
+        "label": "血壓測量",
+        "cost": 10,
+        "result": "血壓偏高。"
+      },
+      {
+        "id": "exam-4",
+        "label": "功能評估",
+        "cost": 10,
+        "result": "工具性日常需協助。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-vascular-dementia-diff-1",
+      "name": "阿茲海默症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「中風後階梯式認知下降步態慢」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-vascular-dementia-diff-2",
+      "name": "常壓水腦症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「中風後階梯式認知下降步態慢」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-vascular-dementia-diff-3",
+      "name": "憂鬱",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「中風後階梯式認知下降步態慢」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-vascular-dementia-diff-4",
+      "name": "路易體失智",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「中風後階梯式認知下降步態慢」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "vascular-dementia",
+    "name": "血管性認知障礙",
+    "englishName": "Vascular cognitive impairment",
+    "keyClues": [
+      "中風後階梯式下降",
+      "執行功能差與局灶徵象",
+      "三高與步態尿失禁"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "認知測驗",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "執行與速度項目最差。",
+      "interpretation": "辨識認知型態。"
+    },
+    {
+      "id": "inv-2",
+      "name": "神經學檢查",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "局灶徵象與步態異常。",
+      "interpretation": "支持腦血管病變。"
+    },
+    {
+      "id": "inv-3",
+      "name": "腦部 MRI 紀錄檢視",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "多發腔隙梗塞與白質變化。",
+      "interpretation": "血管性病灶證據。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血壓血糖血脂",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "控制未達標。",
+      "interpretation": "二級預防重點。"
+    },
+    {
+      "id": "inv-5",
+      "name": "心電圖與頸動脈評估",
+      "category": "cardiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "竇性心律，頸動脈輕度狹窄。",
+      "interpretation": "中風原因追蹤。"
+    },
+    {
+      "id": "inv-6",
+      "name": "憂鬱篩檢",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "輕度情緒症狀。",
+      "interpretation": "評估共病。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "加強中風二級預防：血壓血糖血脂、抗血小板依醫囑與戒菸。",
+      "復健步態平衡、認知訓練與照顧支持。",
+      "評估尿失禁、跌倒與居家安全。"
+    ],
+    "avoid": [
+      "避免自行停抗血小板藥",
+      "避免血壓過度波動未追蹤"
+    ],
+    "consultation": [
+      "神經科",
+      "復健科",
+      "失智共照中心"
+    ],
+    "disposition": "門診追蹤；新發神經症狀立即急診。",
+    "followUp": [
+      "追蹤三高與認知功能",
+      "復健與跌倒評估"
+    ],
+    "redFlags": [
+      "單側無力言語不清",
+      "急性混亂",
+      "跌倒受傷"
+    ]
+  },
+  "explanation": "階梯式病程、執行功能缺損、局灶徵象與影像血管病灶，符合血管性認知障礙。阿茲海默多漸進記憶主導，常壓水腦有步態尿失禁認知三聯需影像區分，憂鬱與路易體型態不同。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "失智症衛教及資源手冊",
+      "publisher": "衛生福利部國民健康署",
+      "url": "https://www.Hpa.Gov.Tw/File/Attach/6984/File_6328.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

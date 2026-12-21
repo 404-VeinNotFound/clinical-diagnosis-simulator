@@ -1,0 +1,288 @@
+{
+  "id": "family-medicine-catalog-suicide-risk",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "憂鬱合併自殺意念已想方法",
+  "chiefComplaint": "「我覺得活著沒意義，已經想過方法，最近又失業，真的撐不下去。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "自殺風險",
+    "安全計畫",
+    "危機介入",
+    "精神心理"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      70
+    ],
+    "sex": "any",
+    "background": [
+      "近期失業"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人憂鬱、無望，坦承有自殺意念並想過方法，近期失業與飲酒增加。需立即完整安全評估，不可獨處。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        84,
+        104
+      ],
+      "sbp": [
+        112,
+        138
+      ],
+      "dbp": [
+        66,
+        86
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "意念計畫",
+        "cost": 5,
+        "result": "意念頻繁，已想過方法與時間，意圖波動。"
+      },
+      {
+        "id": "history-2",
+        "label": "手段可近性",
+        "cost": 5,
+        "result": "家中可取得危險物品或藥物，尚未移除。"
+      },
+      {
+        "id": "history-3",
+        "label": "壓力與無望",
+        "cost": 5,
+        "result": "失業、財務壓力、覺得拖累家人。"
+      },
+      {
+        "id": "history-4",
+        "label": "物質與睡眠",
+        "cost": 5,
+        "result": "飲酒增加、失眠，衝動控制變差。"
+      },
+      {
+        "id": "history-5",
+        "label": "保護因子",
+        "cost": 5,
+        "result": "仍在乎家人，願意接受協助，曾求助朋友。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "精神狀態",
+        "cost": 10,
+        "result": "情緒低落哭泣，言語緩慢，無幻覺。"
+      },
+      {
+        "id": "exam-2",
+        "label": "安全觀察",
+        "cost": 10,
+        "result": "目前願意留在診間，家人可聯絡。"
+      },
+      {
+        "id": "exam-3",
+        "label": "身體檢查",
+        "cost": 10,
+        "result": "生命徵象穩定，無急性中毒徵象。"
+      },
+      {
+        "id": "exam-4",
+        "label": "認知判斷",
+        "cost": 10,
+        "result": "注意力差，無明顯譫妄。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-suicide-risk-diff-1",
+      "name": "非自殺自傷",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「憂鬱合併自殺意念已想方法」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-suicide-risk-diff-2",
+      "name": "恐慌",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「憂鬱合併自殺意念已想方法」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-suicide-risk-diff-3",
+      "name": "適應障礙",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「憂鬱合併自殺意念已想方法」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-suicide-risk-diff-4",
+      "name": "精神病症狀",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「憂鬱合併自殺意念已想方法」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "suicide-risk",
+    "name": "自殺風險評估與安全計畫",
+    "englishName": "Suicide risk assessment",
+    "keyClues": [
+      "意念合併計畫與手段可近",
+      "無望與近期失業",
+      "飲酒與失眠加重衝動"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "直接自殺風險評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "意念、計畫、手段與意圖均需逐項確認。",
+      "interpretation": "決定立即處置層級。"
+    },
+    {
+      "id": "inv-2",
+      "name": "BSRS-5 與憂鬱評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "心理困擾與憂鬱分數高。",
+      "interpretation": "量化但不取代臨床判斷。"
+    },
+    {
+      "id": "inv-3",
+      "name": "物質使用評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "飲酒量增加，無急性戒斷。",
+      "interpretation": "物質會提高衝動風險。"
+    },
+    {
+      "id": "inv-4",
+      "name": "保護因子與支持網絡",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "家人朋友可參與安全計畫。",
+      "interpretation": "建立可執行支持。"
+    },
+    {
+      "id": "inv-5",
+      "name": "精神病與躁期篩檢",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "無幻覺妄想或躁期。",
+      "interpretation": "區分其他高風險狀態。"
+    },
+    {
+      "id": "inv-6",
+      "name": "身體與用藥檢視",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "家中藥物需由家人保管。",
+      "interpretation": "降低手段可近性。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "不要讓病患獨處，立即聯絡家人陪同並移除或保管危險手段。",
+      "安排急診或精神科緊急評估，必要時撥打 1925 安心專線協助。",
+      "共同建立安全計畫：警訊、因應步驟、聯絡人與危機資源。"
+    ],
+    "avoid": [
+      "避免只口頭保證不會自傷",
+      "避免讓病患獨自回家"
+    ],
+    "consultation": [
+      "精神科",
+      "急診",
+      "1925 安心專線"
+    ],
+    "disposition": "立即急診或精神科緊急評估；不可門診常規等待。",
+    "followUp": [
+      "確認已完成緊急評估",
+      "出院後短期密切追蹤"
+    ],
+    "redFlags": [
+      "意圖增強或取得手段",
+      "飲酒失控",
+      "失聯或拒絕協助"
+    ]
+  },
+  "explanation": "意念加上計畫、手段可近、無望與物質使用屬高風險組合。非自殺自傷、恐慌、適應障礙與精神病症狀需區分，但安全處置優先於診斷分類。移除手段、陪同與緊急轉介不可延誤。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "精神疾病與自殺防治（自殺防治手冊系列5）",
+      "publisher": "衛生福利部",
+      "url": "https://www.mohw.gov.tw/dl-61919-115f78f4-404d-4dd2-93aa-3a64bbb809a5.html",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

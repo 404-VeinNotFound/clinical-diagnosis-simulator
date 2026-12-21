@@ -1,0 +1,289 @@
+{
+  "id": "family-medicine-catalog-obesity-glp1-counseling",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "要求瘦瘦針、BMI 29合併高血壓",
+  "chiefComplaint": "「朋友打瘦瘦針瘦很多，我BMI 29又有高血壓，可以打嗎？」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肥胖",
+    "GLP-1",
+    "減重藥",
+    "諮詢"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      60
+    ],
+    "sex": "any",
+    "background": [
+      "肥胖",
+      "高血壓"
+    ],
+    "medications": [
+      "降壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "中年病患主動詢問GLP-1減重藥，過去多次減重失敗，合併高血壓，擔心副作用與是否適合自己。",
+    "vitals": {
+      "temp": [
+        36.4,
+        36.9
+      ],
+      "hr": [
+        72,
+        90
+      ],
+      "sbp": [
+        134,
+        150
+      ],
+      "dbp": [
+        84,
+        96
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "減重經歷",
+        "cost": 5,
+        "result": "多次飲食運動減重後復胖，體重影響血壓與活動。"
+      },
+      {
+        "id": "history-2",
+        "label": "腸胃病史",
+        "cost": 5,
+        "result": "偶有胃食道逆流，無胃輕癱、胰臟炎或膽囊疾病住院。"
+      },
+      {
+        "id": "history-3",
+        "label": "家族腫瘤史",
+        "cost": 5,
+        "result": "無甲狀腺髓質癌或多發性內分泌腫瘤家族史。"
+      },
+      {
+        "id": "history-4",
+        "label": "生育與用藥",
+        "cost": 5,
+        "result": "近期無懷孕計畫，未用胰島素或磺醯尿素類藥物。"
+      },
+      {
+        "id": "history-5",
+        "label": "飲食行為",
+        "cost": 5,
+        "result": "暴食不明顯，無催吐或極端節食。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "BMI與腰圍",
+        "cost": 10,
+        "result": "BMI 29，腰圍偏大。"
+      },
+      {
+        "id": "exam-2",
+        "label": "血壓量測",
+        "cost": 10,
+        "result": "血壓偏高。"
+      },
+      {
+        "id": "exam-3",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部柔軟無壓痛。"
+      },
+      {
+        "id": "exam-4",
+        "label": "頸部檢查",
+        "cost": 10,
+        "result": "甲狀腺無結節明顯腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-obesity-glp1-counseling-diff-1",
+      "name": "甲狀腺髓質癌風險",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-obesity-glp1-counseling-diff-2",
+      "name": "胃輕癱",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-obesity-glp1-counseling-diff-3",
+      "name": "飲食障礙",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-obesity-glp1-counseling-diff-4",
+      "name": "懷孕計畫",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "obesity-glp1-counseling",
+    "name": "GLP-1減重藥諮詢",
+    "englishName": "GLP-1 therapy counseling for obesity",
+    "keyClues": [
+      "BMI 29合併高血壓等共病",
+      "既往生活型態減重失敗",
+      "需篩檢胰臟炎、胃輕癱、甲狀腺腫瘤家族史",
+      "懷孕計畫與飲食障礙需評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "BMI與共病評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 15,
+      "result": "BMI 29合併高血壓，符合藥物評估脈絡需專科確認。",
+      "interpretation": "適應症依共病與當地規範判定。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "藥物與病史核對",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 15,
+      "result": "無胰臟炎、胃輕癱或相關腫瘤家族史。",
+      "interpretation": "篩檢禁忌與風險。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "血糖/HbA1c與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 120,
+      "result": "血糖偏高，腎功能正常。",
+      "interpretation": "治療前基準與代謝評估。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "懷孕評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "妊娠檢驗陰性，近期無懷孕計畫。",
+      "interpretation": "懷孕期間不應使用，需衛教停藥時機。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "血脂與肝功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血脂偏高，肝功能輕度異常。",
+      "interpretation": "心代謝風險追蹤。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "營養與肌力評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "蛋白攝取不足、肌力普通。",
+      "interpretation": "減重需防肌肉流失。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "衛教適應症、禁忌、腸胃副作用、胰臟炎症狀與長期使用/停藥復胖可能",
+      "同步飲食蛋白、阻力運動與行為治療，安排副作用與體重追蹤"
+    ],
+    "avoid": [
+      "避免自行網購或借用他人藥物",
+      "避免懷孕計畫期間使用或極端節食"
+    ],
+    "consultation": [
+      "內分泌科",
+      "營養師"
+    ],
+    "disposition": "家庭醫學科/減重門診評估後決定，必要時轉介內分泌科",
+    "followUp": [
+      "體重、血壓、血糖與腸胃副作用追蹤",
+      "肌肉量與營養狀態追蹤"
+    ],
+    "redFlags": [
+      "劇烈腹痛嘔吐、無法進食或懷孕應立即回診"
+    ]
+  },
+  "explanation": "BMI 29合併高血壓、既往減重失敗，是GLP-1藥物諮詢的合理情境，但需先篩檢甲狀腺髓質癌風險、胃輕癱、胰臟炎史、飲食障礙與懷孕計畫。藥物不是取代生活型態，蛋白與阻力運動可減少肌肉流失。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Hypertension, Cardiovascular, Diabetes and Obesity Prevention and Management Guidelines",
+      "publisher": "World Health Organization",
+      "url": "https://extranet.who.int/ncdccs/Data/COK_D1_NCD%20guidelines%20Green%20book%202013%20final%20no%20cover.pdf",
+      "sourceRegion": "global",
+      "country": "International",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、必要檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄（catalog）主題合成原創病例，病患敘述、檢查結果與數值皆為教學用虛構，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置建議。"
+  }
+}

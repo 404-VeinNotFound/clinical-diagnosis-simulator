@@ -1,0 +1,263 @@
+{
+  "id": "emergency-catalog-em-inf-09",
+  "version": 1,
+  "setting": "emergency",
+  "title": "高燒畏寒咳嗽胸痛與血壓下降",
+  "chiefComplaint": "「醫生，我突然高燒打冷顫、咳嗽胸痛，喘而且頭暈。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "asplenia",
+    "fever",
+    "infection",
+    "pneumonia",
+    "sepsis"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      95
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡患者突發高燒畏寒、咳嗽胸痛與呼吸喘，血壓下降，曾接受脾臟切除，家人表示精神變差。",
+    "vitals": {
+      "temp": [
+        38.8,
+        40.0
+      ],
+      "hr": [
+        114,
+        136
+      ],
+      "sbp": [
+        84,
+        104
+      ],
+      "dbp": [
+        50,
+        66
+      ],
+      "spo2": [
+        89,
+        95
+      ],
+      "rr": [
+        26,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "昨日突發高燒寒顫，咳嗽黃痰，呼吸時右胸刺痛。"
+      },
+      {
+        "id": "history-2",
+        "label": "脾臟與免疫",
+        "cost": 5,
+        "result": "多年前因外傷切除脾臟，未規律接種疫苗。"
+      },
+      {
+        "id": "history-3",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "倦怠、食慾差、尿量減少，無頭痛頸僵。"
+      },
+      {
+        "id": "history-4",
+        "label": "慢性病史",
+        "cost": 5,
+        "result": "糖尿病與高血壓，近期無住院或抗生素。"
+      },
+      {
+        "id": "history-5",
+        "label": "接觸史",
+        "cost": 5,
+        "result": "無旅遊，家人無類似症狀。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "呼吸檢查",
+        "cost": 10,
+        "result": "呼吸急促，右下肺囉音與叩診濁音。"
+      },
+      {
+        "id": "exam-2",
+        "label": "循環檢查",
+        "cost": 10,
+        "result": "血壓低、心跳快，四肢溫熱、脈搏弱。"
+      },
+      {
+        "id": "exam-3",
+        "label": "意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒，無頸部僵硬。"
+      },
+      {
+        "id": "exam-4",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "無紫斑或皮疹，手術疤痕位於左上腹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-inf-09-diff-1",
+      "name": "流感肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-09-diff-2",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-09-diff-3",
+      "name": "心內膜炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-09-diff-4",
+      "name": "腦膜炎",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "em-inf-09",
+    "name": "侵襲性肺炎鏈球菌感染症",
+    "englishName": "Invasive pneumococcal disease",
+    "keyClues": [
+      "高燒與肺炎徵象",
+      "老年/無脾/免疫低下",
+      "菌血症休克"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血液與痰培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 1440,
+      "result": "血液培養革蘭氏陽性雙球菌，痰培養待鑑定。",
+      "interpretation": "侵襲性感染證據，抗生素前抽取。"
+    },
+    {
+      "id": "inv-2",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右下肺葉緻密浸潤合併少量肋膜積液。",
+      "interpretation": "大葉性肺炎定位。"
+    },
+    {
+      "id": "inv-3",
+      "name": "乳酸與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸 3.8 mmol/L，低血氧。",
+      "interpretation": "敗血性休克評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血液常規與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球 18,900/µL，肌酸酐上升，CRP 高。",
+      "interpretation": "嚴重感染與器官受損。"
+    },
+    {
+      "id": "inv-5",
+      "name": "尿液抗原檢測",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 120,
+      "result": "肺炎鏈球菌尿液抗原陽性。",
+      "interpretation": "輔助病原判斷，仍以培養為準。"
+    },
+    {
+      "id": "inv-6",
+      "name": "腰椎穿刺評估",
+      "category": "procedure",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 120,
+      "result": "無腦膜徵象，暫不執行，持續觀察意識。",
+      "interpretation": "有腦膜炎疑慮時再做，不延遲抗生素。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依敗血症復甦：氧氣、輸液、監測乳酸與尿量，必要時血管收縮劑。",
+      "抽培養後盡早給予第三代頭孢子素等經驗性抗生素，依培養調整。",
+      "依法通報，評估腦膜炎與其他轉移感染徵象。"
+    ],
+    "avoid": [
+      "避免等待培養鑑定才開始抗生素。",
+      "不要忽略無脾患者的疫苗與預防衛教。"
+    ],
+    "consultation": [
+      "感染科",
+      "胸腔科",
+      "加護病房"
+    ],
+    "disposition": "住院治療，休克者加護病房。",
+    "followUp": [
+      "康復後補接種肺炎鏈球菌等疫苗，糖尿病追蹤。",
+      "衛教發燒時及早就醫並告知無脾病史。"
+    ],
+    "redFlags": [
+      "意識惡化、頸僵或紫斑出現",
+      "呼吸衰竭或血壓持續下降"
+    ]
+  },
+  "explanation": "高齡或無脾者出現高燒畏寒、大葉性肺炎與休克，需懷疑侵襲性肺炎鏈球菌感染症；培養與尿液抗原支持病原，仍須排除流感肺炎、心內膜炎與腦膜炎。早期抗生素、復甦與通報決定預後。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "侵襲性肺炎鏈球菌感染症疾病介紹",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Category/Page/MEYvHLbHiWOcLfQKKF6dpw",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例情節為合成原創，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄的主題、關鍵線索與來源方向合成原創病例，病患情節為虛構且已去識別化，未複製來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

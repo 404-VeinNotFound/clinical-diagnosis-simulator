@@ -1,0 +1,264 @@
+{
+  "id": "family-medicine-catalog-covid19-mild",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "喉嚨痛咳嗽嗅味覺改變",
+  "chiefComplaint": "喉嚨痛、咳嗽三天，吃東西味道變淡，聞不太到味道",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "呼吸道",
+    "感染"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      85
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人三天喉嚨痛、咳嗽、鼻塞與倦怠，嗅味覺改變，家人近期確診新冠。他血氧自測正常，擔心是否需抗病毒藥。",
+    "vitals": {
+      "temp": [
+        36.8,
+        38.2
+      ],
+      "hr": [
+        78,
+        96
+      ],
+      "sbp": [
+        114,
+        134
+      ],
+      "dbp": [
+        70,
+        86
+      ],
+      "spo2": [
+        96,
+        100
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "症狀病程",
+        "cost": 5,
+        "result": "喉嚨痛咳嗽三天，低燒倦怠，嗅味覺減退，鼻塞流涕。"
+      },
+      {
+        "id": "history-2",
+        "label": "接觸與疫苗",
+        "cost": 5,
+        "result": "同住家人確診，疫苗接種已完成基礎與追加。"
+      },
+      {
+        "id": "history-3",
+        "label": "高風險評估",
+        "cost": 5,
+        "result": "年齡與共病需評估，無免疫抑制，腎功能大致正常。"
+      },
+      {
+        "id": "history-4",
+        "label": "呼吸紅旗",
+        "cost": 5,
+        "result": "無喘、胸痛或血氧下降，說話成句。"
+      },
+      {
+        "id": "history-5",
+        "label": "用藥與交互作用",
+        "cost": 5,
+        "result": "服用降血壓藥，需核對抗病毒藥交互作用。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "咽鼻檢查",
+        "cost": 10,
+        "result": "咽部紅腫，鼻黏膜水腫，無扁桃腺膿苔。"
+      },
+      {
+        "id": "exam-2",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "呼吸音清，無囉音哮鳴。"
+      },
+      {
+        "id": "exam-3",
+        "label": "一般與血氧",
+        "cost": 10,
+        "result": "精神尚可，血氧正常。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心臟與下肢",
+        "cost": 10,
+        "result": "心律規則，無水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-covid19-mild-diff-1",
+      "name": "流感",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-covid19-mild-diff-2",
+      "name": "普通感冒",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-covid19-mild-diff-3",
+      "name": "急性咽炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-covid19-mild-diff-4",
+      "name": "過敏性鼻炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "covid19-mild",
+    "name": "新冠病毒感染（輕症）",
+    "englishName": "COVID-19, mild",
+    "keyClues": [
+      "接觸史",
+      "發燒倦怠",
+      "鼻塞流涕",
+      "血氧正常"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-covid19-mild-inv-1",
+      "name": "新冠抗原／PCR",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "新冠病毒檢測陽性。",
+      "interpretation": "確認感染並進入高風險分流。"
+    },
+    {
+      "id": "family-medicine-catalog-covid19-mild-inv-2",
+      "name": "血氧與生命徵象",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血氧正常，無呼吸急促。",
+      "interpretation": "目前屬輕症。"
+    },
+    {
+      "id": "family-medicine-catalog-covid19-mild-inv-3",
+      "name": "流感檢測",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 15,
+      "result": "陰性。",
+      "interpretation": "降低流感共同感染。"
+    },
+    {
+      "id": "family-medicine-catalog-covid19-mild-inv-4",
+      "name": "腎功能與用藥核對",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "腎功能可接受，需核對藥物交互作用。",
+      "interpretation": "若考慮抗病毒藥必須評估。"
+    },
+    {
+      "id": "family-medicine-catalog-covid19-mild-inv-5",
+      "name": "CBC 與 CRP",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "輕度發炎變化，無明顯細菌感染徵象。",
+      "interpretation": "不單靠抽血決定抗生素。"
+    },
+    {
+      "id": "family-medicine-catalog-covid19-mild-inv-6",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 30,
+      "timeMinutes": 30,
+      "result": "未安排，無喘或局部徵象。",
+      "interpretation": "呼吸惡化再安排。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "症狀治療、補水休息與居家隔離衛教",
+      "依年齡共病評估抗病毒藥適應症與藥物交互作用",
+      "給予血氧與呼吸警訊衛教"
+    ],
+    "disposition": "門診評估後居家照護，高風險或惡化急診",
+    "avoid": [
+      "避免不必要抗生素",
+      "避免自行服用來路不明藥物"
+    ],
+    "consultation": [
+      "必要時感染科"
+    ],
+    "followUp": [
+      "症狀惡化或血氧下降立即就醫",
+      "高風險者短期電話追蹤"
+    ],
+    "redFlags": [
+      "喘、胸痛、血氧下降",
+      "意識改變、持續高燒或脫水"
+    ]
+  },
+  "explanation": "接觸史、喉嚨痛咳嗽、嗅味覺改變與檢測陽性符合輕症新冠。流感全身肌痛較突出，感冒嗅味覺改變較少，急性咽炎以咽痛為主。重點是高風險分流、抗病毒評估與居家警訊。",
+  "sources": [
+    {
+      "title": "新型冠狀病毒（SARS-CoV-2）感染臨床處置指引",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/f89aade8-629c-4a98-a47b-a005d0383799.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為虛構合成，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

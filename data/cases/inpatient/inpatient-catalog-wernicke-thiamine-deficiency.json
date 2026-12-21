@@ -1,0 +1,268 @@
+{
+  "id": "inpatient-catalog-wernicke-thiamine-deficiency",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "眼球震顫步態不穩",
+  "chiefComplaint": "「給葡萄糖後眼睛亂動、走路不穩、人也混亂。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "營養與再餵食",
+    "住院併發症",
+    "營養",
+    "神經",
+    "意識改變"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "營養不良",
+      "長期嘔吐",
+      "酒精使用史"
+    ],
+    "medications": [
+      "葡萄糖輸液"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "營養不良住院病患接受葡萄糖輸液後出現眼球震顫、步態不穩與意識混亂，長期嘔吐進食差。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        88,
+        108
+      ],
+      "sbp": [
+        110,
+        134
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "營養風險",
+        "cost": 5,
+        "result": "長期嘔吐進食差，體重下降。"
+      },
+      {
+        "id": "h2",
+        "label": "葡萄糖時序",
+        "cost": 5,
+        "result": "未補維生素即給葡萄糖後惡化。"
+      },
+      {
+        "id": "h3",
+        "label": "眼球與步態",
+        "cost": 5,
+        "result": "複視、走路搖晃。"
+      },
+      {
+        "id": "h4",
+        "label": "意識變化",
+        "cost": 5,
+        "result": "混亂、記憶差。"
+      },
+      {
+        "id": "h5",
+        "label": "局部無力",
+        "cost": 5,
+        "result": "無單側無力或言語不清。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "眼球運動",
+        "cost": 10,
+        "result": "眼球震顫與外展受限。"
+      },
+      {
+        "id": "e2",
+        "label": "步態",
+        "cost": 10,
+        "result": "寬基步態不穩，需扶持。"
+      },
+      {
+        "id": "e3",
+        "label": "意識認知",
+        "cost": 10,
+        "result": "定向感差，近期記憶差。"
+      },
+      {
+        "id": "e4",
+        "label": "周邊神經",
+        "cost": 10,
+        "result": "下肢感覺減退反射弱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-wernicke-thiamine-deficiency-diff-1",
+      "name": "中風",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-wernicke-thiamine-deficiency-diff-2",
+      "name": "敗血腦病",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-wernicke-thiamine-deficiency-diff-3",
+      "name": "低血糖",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-wernicke-thiamine-deficiency-diff-4",
+      "name": "藥物鎮靜",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "wernicke-thiamine-deficiency",
+    "name": "Wernicke 腦病變",
+    "englishName": "Wernicke encephalopathy",
+    "keyClues": [
+      "營養不良與酒精/嘔吐風險",
+      "眼球震顫步態不穩混亂",
+      "葡萄糖後惡化",
+      "三徵象可不全"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血糖與電解質（含鎂）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血糖正常，鎂偏低。",
+      "interpretation": "排除低血糖並補鎂助 thiamine 作用。"
+    },
+    {
+      "id": "inv-2",
+      "name": "神經學評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "眼肌麻痺、共濟失調、混亂。",
+      "interpretation": "臨床診斷核心。"
+    },
+    {
+      "id": "inv-3",
+      "name": "腦部 MRI（視需要）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "乳頭體與導水管周圍訊號變化。",
+      "interpretation": "勿延誤治療等待影像。"
+    },
+    {
+      "id": "inv-4",
+      "name": "肝腎功能與 CBC",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "營養不良相關異常。",
+      "interpretation": "整體評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "酒精戒斷評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "輕微手抖，無嚴重自律神經亢進。",
+      "interpretation": "鑑別戒斷腦病。"
+    },
+    {
+      "id": "inv-6",
+      "name": "維生素與營養評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "多種營養素不足風險。",
+      "interpretation": "後續補充計畫。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即靜脈 thiamine，於葡萄糖前或同時給予",
+      "補鎂與其他營養素，營養團隊介入",
+      "防跌與意識監測，評估酒精戒斷"
+    ],
+    "disposition": "住院監測與復健評估",
+    "avoid": [
+      "勿等待 MRI 或檢驗才給 thiamine",
+      "勿未補 thiamine 大量給葡萄糖"
+    ],
+    "consultation": [
+      "神經科",
+      "營養團隊",
+      "復健科"
+    ],
+    "followUp": [
+      "眼球步態認知追蹤",
+      "長期營養與戒酒支持"
+    ],
+    "redFlags": [
+      "意識持續下降",
+      "步態惡化跌倒"
+    ]
+  },
+  "explanation": "營養不良、葡萄糖後眼球震顫、步態不穩與混亂，符合 Wernicke 腦病變，三徵象可不全。中風有局部缺損；敗血腦病有感染；低血糖可檢測；鎮靜藥需用藥史。立即 thiamine 不可等待影像。",
+  "sources": [
+    {
+      "title": "2017 台灣成人重症營養臨床照護共識",
+      "publisher": "中華民國重症醫學會與台灣靜脈暨腸道營養醫學會",
+      "url": "https://www.tsccm.org.tw/upload/publication/N2025116122445_20170901.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

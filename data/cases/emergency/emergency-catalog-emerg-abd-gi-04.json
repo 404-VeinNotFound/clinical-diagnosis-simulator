@@ -1,0 +1,294 @@
+{
+  "id": "emergency-catalog-emerg-abd-gi-04",
+  "version": 1,
+  "setting": "emergency",
+  "title": "右上腹痛寒顫高燒合併黃疸低血壓",
+  "chiefComplaint": "「他右上腹痛、抖到不行、眼睛變黃，整個人反應很慢。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腹部",
+    "膽道",
+    "敗血症",
+    "黃疸"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "膽結石",
+      "糖尿病"
+    ],
+    "medications": [
+      "降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡者右上腹痛、寒顫高燒、眼白變黃與茶色尿，血壓偏低且反應遲鈍，家屬送急診。",
+    "vitals": {
+      "temp": [
+        38.8,
+        40.0
+      ],
+      "hr": [
+        110,
+        135
+      ],
+      "sbp": [
+        85,
+        110
+      ],
+      "dbp": [
+        50,
+        70
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "症狀時間軸",
+        "cost": 5,
+        "result": "兩日右上腹痛，今日寒顫高燒與黃疸加重。"
+      },
+      {
+        "id": "history-2",
+        "label": "黃疸與尿便",
+        "cost": 5,
+        "result": "眼白黃、茶色尿，糞便顏色變淡。"
+      },
+      {
+        "id": "history-3",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "已知膽結石，曾有膽絞痛，無膽囊切除。"
+      },
+      {
+        "id": "history-4",
+        "label": "意識與灌流",
+        "cost": 5,
+        "result": "反應遲鈍、尿量減少、頭暈。"
+      },
+      {
+        "id": "history-5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "噁心嘔吐，無腹瀉，無胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "右上腹壓痛，Murphy 徵象陽性邊緣，無瀰漫反彈。"
+      },
+      {
+        "id": "exam-2",
+        "label": "黃疸與皮膚",
+        "cost": 10,
+        "result": "鞏膜黃疸，皮膚溫但灌流差。"
+      },
+      {
+        "id": "exam-3",
+        "label": "意識與神經",
+        "cost": 10,
+        "result": "嗜睡反應慢，無局灶無力。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "呼吸快，肺部大致清澈。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-emerg-abd-gi-04-diff-1",
+      "name": "急性膽囊炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "右上腹痛發燒可重疊"
+      ],
+      "opposingFeatures": [
+        "黃疸寒顫與低血壓更指向膽管感染"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-04-diff-2",
+      "name": "肝膿瘍",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒黃疸腹痛可重疊"
+      ],
+      "opposingFeatures": [
+        "影像膽管擴張結石區分"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-04-diff-3",
+      "name": "急性病毒性肝炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "黃疸發燒可重疊"
+      ],
+      "opposingFeatures": [
+        "腹痛寒顫與膽道影像不典型病毒肝炎"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-04-diff-4",
+      "name": "胰臟頭腫瘤阻塞",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "黃疸可由腫瘤阻塞"
+      ],
+      "opposingFeatures": [
+        "急性寒顫高燒休克更指向感染"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "emerg-abd-gi-04",
+    "name": "急性膽管炎",
+    "englishName": "Acute cholangitis",
+    "keyClues": [
+      "Charcot三聯徵：腹痛、發燒寒顫、黃疸",
+      "膽汁滯留型肝功能異常",
+      "影像膽管擴張或總膽管結石",
+      "低血壓與意識改變提示重症"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "CBC、CRP、肝功能膽紅素與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "白血球 CRP 上升，膽汁滯留型肝功能異常，膽紅素高。",
+      "interpretation": "支持膽道阻塞合併感染。"
+    },
+    {
+      "id": "inv-2",
+      "name": "乳酸與血液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 45,
+      "result": "乳酸上升，血培養送檢。",
+      "interpretation": "敗血症嚴重度評估，培養不可延誤抗生素。"
+    },
+    {
+      "id": "inv-3",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "總膽管擴張，疑似結石，膽囊結石。",
+      "interpretation": "膽道阻塞來源評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "腹部 CT 或 MRCP（依穩定度）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 90,
+      "result": "CT 見膽管擴張與結石，無肝膿瘍。",
+      "interpretation": "引流規劃與併發症排除。"
+    },
+    {
+      "id": "inv-5",
+      "name": "電解質腎功能與血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "腎功能上升，血糖偏高。",
+      "interpretation": "器官功能與復甦監測。"
+    },
+    {
+      "id": "inv-6",
+      "name": "心電圖 ECG",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "竇性心搏過速。",
+      "interpretation": "休克與術前基線。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "敗血症復甦、早期廣效抗生素、禁食與監測器官功能",
+      "緊急腸胃科會診評估 ERCP 膽道引流",
+      "無法 ERCP 時評估 PTCD 與加護照護"
+    ],
+    "avoid": [
+      "不可只給抗生素而延誤膽道引流評估",
+      "避免未復甦即鎮靜做侵入處置"
+    ],
+    "consultation": [
+      "腸胃科",
+      "重症醫學",
+      "放射科",
+      "一般外科"
+    ],
+    "disposition": "住院（加護或高監測病房）",
+    "followUp": [
+      "引流後肝功能與感染追蹤",
+      "膽囊切除時機評估"
+    ],
+    "redFlags": [
+      "血壓持續下降意識惡化",
+      "腹痛加劇或腹膜炎",
+      "尿量減少呼吸困難"
+    ]
+  },
+  "explanation": "腹痛、寒顫高燒、黃疸的 Charcot 三聯徵合併低血壓意識改變，指向重症急性膽管炎。膽汁滯留型肝功能與膽管擴張結石支持阻塞感染。處置核心是復甦、抗生素與緊急膽道引流，單靠藥物不足。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "膽囊炎是什麼？急性、慢性膽囊炎症狀與治療",
+      "publisher": "青心診所",
+      "url": "https://clarityheartclinic.com.tw/liver/gallbladder/cholecystitis",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與情境均為虛構合成，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與用藥處置原則。"
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "id": "inpatient-catalog-hd-air-embolism",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "透析中突發喘與意識改變",
+  "chiefComplaint": "「透析中突然很喘、胸口痛，人也叫不太醒。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "透析",
+    "住院併發症",
+    "急症",
+    "呼吸困難"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "末期腎臟病血液透析"
+    ],
+    "medications": [
+      "降壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "血液透析進行中病患突發咳嗽、呼吸困難、胸痛與意識改變，血壓下降，護理師發現靜脈管路接頭鬆脫並見空氣。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.1
+      ],
+      "hr": [
+        112,
+        138
+      ],
+      "sbp": [
+        72,
+        94
+      ],
+      "dbp": [
+        40,
+        58
+      ],
+      "spo2": [
+        82,
+        92
+      ],
+      "rr": [
+        28,
+        38
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發作時序",
+        "cost": 5,
+        "result": "透析中突然發作，非逐漸加重。"
+      },
+      {
+        "id": "h2",
+        "label": "管路狀況",
+        "cost": 5,
+        "result": "靜脈接頭鬆脫，管路見空氣柱。"
+      },
+      {
+        "id": "h3",
+        "label": "神經症狀",
+        "cost": 5,
+        "result": "意識混亂，右側肢體較無力。"
+      },
+      {
+        "id": "h4",
+        "label": "胸痛性質",
+        "cost": 5,
+        "result": "胸悶痛，咳嗽明顯。"
+      },
+      {
+        "id": "h5",
+        "label": "過敏徵象",
+        "cost": 5,
+        "result": "無皮疹、嘴唇腫或喘鳴。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "呼吸與血氧",
+        "cost": 10,
+        "result": "呼吸急促，血氧低，肺部無明顯囉音。"
+      },
+      {
+        "id": "e2",
+        "label": "循環",
+        "cost": 10,
+        "result": "低血壓，心跳快。"
+      },
+      {
+        "id": "e3",
+        "label": "神經",
+        "cost": 10,
+        "result": "意識遲鈍，局部無力。"
+      },
+      {
+        "id": "e4",
+        "label": "管路檢查",
+        "cost": 10,
+        "result": "接頭鬆脫，空氣偵測曾警報。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-hd-air-embolism-diff-1",
+      "name": "心肌梗塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-hd-air-embolism-diff-2",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-hd-air-embolism-diff-3",
+      "name": "透析器反應",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-hd-air-embolism-diff-4",
+      "name": "中風",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "hd-air-embolism",
+    "name": "血液透析空氣栓塞",
+    "englishName": "Hemodialysis air embolism",
+    "keyClues": [
+      "透析中突發呼吸困難與低血壓",
+      "管路接頭鬆脫見空氣",
+      "咳嗽與神經症狀併存"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "ABC 與連續血氧血壓",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血氧合併低血壓。",
+      "interpretation": "立即急救監測。"
+    },
+    {
+      "id": "inv-2",
+      "name": "心電圖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "竇性心跳過速，右心負荷徵象。",
+      "interpretation": "協助鑑別心肌梗塞。"
+    },
+    {
+      "id": "inv-3",
+      "name": "管路系統檢查",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "確認空氣來源與進入量。",
+      "interpretation": "停止繼續進入並通報事件。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血氣分析",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血氧與代謝性酸中毒。",
+      "interpretation": "評估氧合與灌流。"
+    },
+    {
+      "id": "inv-5",
+      "name": "胸部影像/心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "心腔內見空氣回音。",
+      "interpretation": "支持空氣進入循環。"
+    },
+    {
+      "id": "inv-6",
+      "name": "腦部影像（穩定後）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "評估腦部空氣栓塞影響。",
+      "interpretation": "神經症狀持續時需要。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即夾住靜脈管路、停止血泵，切勿回輸管路血液",
+      "左側臥頭低腳高，給予高濃度氧氣並急救監測",
+      "通知腎臟科與急救團隊，通報透析安全事件並保留管路檢查"
+    ],
+    "disposition": "加護病房監測",
+    "avoid": [
+      "勿鬆開夾管或回輸含空氣血液",
+      "勿讓病患坐起或站立"
+    ],
+    "consultation": [
+      "腎臟科",
+      "重症醫學科",
+      "神經科（神經症狀時）"
+    ],
+    "followUp": [
+      "神經與心肺功能追蹤",
+      "透析管路安全檢討"
+    ],
+    "redFlags": [
+      "意識持續下降、抽搐",
+      "血壓與血氧無法維持"
+    ]
+  },
+  "explanation": "透析中突發喘、胸痛、低血壓與神經症狀，管路見空氣且接頭鬆脫，指向空氣進入循環。心肌梗塞與肺栓塞可類似，但管路證據與發作情境是關鍵；透析器反應多有過敏徵象；中風不解釋低血氧低血壓。夾管停泵、左側臥頭低與高濃度氧是立即處置。",
+  "sources": [
+    {
+      "title": "透析不適時之症狀與處理",
+      "publisher": "臺北榮民總醫院臺東分院",
+      "url": "https://org.vghtpe.gov.tw/vhtt/freePage/-1/59",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

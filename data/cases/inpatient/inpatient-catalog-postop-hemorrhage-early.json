@@ -1,0 +1,292 @@
+{
+  "id": "inpatient-catalog-postop-hemorrhage-early",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後 6 小時引流袋裝滿鮮血",
+  "chiefComplaint": "護理師急call：術後 6 小時引流液一小時增加了 400 mL 鮮紅色，血壓 88/54 mmHg。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "術後出血",
+    "休克",
+    "出血",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "腹腔手術後 6 小時"
+    ],
+    "medications": [
+      "術後止痛藥",
+      "預防血栓藥物尚未啟用"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "腹腔手術後原本穩定，傍晚起心跳加快、臉色蒼白、腹部漸脹，引流管流出大量鮮紅液體。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.1
+      ],
+      "hr": [
+        120,
+        136
+      ],
+      "sbp": [
+        78,
+        98
+      ],
+      "dbp": [
+        46,
+        62
+      ],
+      "spo2": [
+        93,
+        96
+      ],
+      "rr": [
+        19,
+        25
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "引流變化",
+        "cost": 5,
+        "result": "過去一小時引流量暴增且為鮮紅色，含血塊。"
+      },
+      {
+        "id": "h2",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "頭暈、口渴、冒冷汗，躺著也覺得喘。"
+      },
+      {
+        "id": "h3",
+        "label": "腹部症狀",
+        "cost": 5,
+        "result": "腹部逐漸脹大，傷口疼痛加劇。"
+      },
+      {
+        "id": "h4",
+        "label": "尿量",
+        "cost": 5,
+        "result": "過去兩小時尿量明顯減少，顏色深。"
+      },
+      {
+        "id": "h5",
+        "label": "用藥與病史",
+        "cost": 5,
+        "result": "無抗凝藥使用，術前凝血功能正常。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "灌流評估",
+        "cost": 10,
+        "result": "臉色蒼白、皮膚濕冷，微血管回填延長。"
+      },
+      {
+        "id": "e2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹脹明顯、瀰漫壓痛，引流液鮮紅。"
+      },
+      {
+        "id": "e3",
+        "label": "傷口檢查",
+        "cost": 10,
+        "result": "敷料滲血，傷口周圍瘀青擴大。"
+      },
+      {
+        "id": "e4",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心跳快，肺音清楚，無頸靜脈怒張。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-postop-hemorrhage-early-diff-1",
+      "name": "敗血性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-postop-hemorrhage-early-diff-2",
+      "name": "心肌梗塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-postop-hemorrhage-early-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-postop-hemorrhage-early-diff-4",
+      "name": "麻醉藥效",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "postop-hemorrhage-early",
+    "name": "術後早期腹腔出血",
+    "englishName": "Early postoperative hemorrhage",
+    "keyClues": [
+      "引流量暴增",
+      "Hb下降",
+      "腹脹"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "連續血液常規",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "Hb 由 12.4 降至 9.1 g/dL，仍在下降。",
+      "interpretation": "連續血紅素趨勢證實急性失血。"
+    },
+    {
+      "id": "inv2",
+      "name": "凝血功能與纖維蛋白原",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "PT/aPTT 輕度延長，纖維蛋白原下降中。",
+      "interpretation": "評估凝血異常並指導血品補充。"
+    },
+    {
+      "id": "inv3",
+      "name": "血型與交叉配血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "已備妥濃縮紅血球並通知血庫。",
+      "interpretation": "大量出血需預先備血，避免延誤輸血。"
+    },
+    {
+      "id": "inv4",
+      "name": "床邊腹部超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "腹腔大量游離液體，疑似積血。",
+      "interpretation": "不穩定病人以床邊檢查快速確認腹腔積液。"
+    },
+    {
+      "id": "inv5",
+      "name": "血乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "乳酸 3.8 mmol/L。",
+      "interpretation": "反映組織灌流不足與休克程度。"
+    },
+    {
+      "id": "inv6",
+      "name": "腹部電腦斷層血管攝影",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "血流動力穩定後可定位活動性出血點。",
+      "interpretation": "僅在復甦後足夠穩定時進行，不可延誤手術。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "建立大口徑靜脈通路、快速輸液並輸血，啟動大量輸血流程評估。",
+      "立即通知外科醫師，準備再手術探查或血管栓塞止血。",
+      "連續監測生命徵象、尿量與血紅素，保暖並矯正凝血異常。"
+    ],
+    "avoid": [
+      "血流動力不穩定時送去做長時間影像檢查",
+      "僅觀察引流量而不通知外科"
+    ],
+    "consultation": [
+      "外科",
+      "麻醉科",
+      "介入放射科"
+    ],
+    "disposition": "止血處置後轉加護病房監測。",
+    "followUp": [
+      "連續 Hb 與引流量追蹤",
+      "評估血栓預防重新啟用時機"
+    ],
+    "redFlags": [
+      "血壓持續下降",
+      "引流持續鮮紅大量",
+      "意識改變或無尿"
+    ]
+  },
+  "explanation": "術後數小時內引流鮮紅暴增、血紅素驟降、腹脹與低血壓心跳快，指向腹腔內活動性出血。敗血性休克通常在術後數日且伴發燒，肺栓塞則以低血氧與胸痛為主。處置是同步復甦輸血與外科止血評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Advantage of laparoscopic surgery in patients with generalized obesity operated for colorectal malignancy",
+      "publisher": "Frontiers in Surgery (Chang Gung Memorial Hospital, Taiwan)",
+      "url": "https://www.frontiersin.org/journals/surgery/articles/10.3389/fsurg.2022.1062746/pdf?isPublishedV2=false",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

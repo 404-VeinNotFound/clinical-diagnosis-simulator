@@ -1,0 +1,263 @@
+{
+  "id": "inpatient-catalog-bile-leak-post-hepatectomy",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "肝手術後右上腹痛與引流變色",
+  "chiefComplaint": "「右邊肚子痛，引流液變成深黃色，還有點發燒。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "吻合口/腸胃",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "肝臟腫瘤術後"
+    ],
+    "medications": [
+      "止痛藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "肝臟切除手術後第4天，病患右上腹痛、發燒，引流液呈深黃綠色且量未如預期減少。",
+    "vitals": {
+      "temp": [
+        37.7,
+        38.5
+      ],
+      "hr": [
+        96,
+        114
+      ],
+      "sbp": [
+        108,
+        130
+      ],
+      "dbp": [
+        62,
+        80
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        18,
+        23
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "手術經過",
+        "cost": 5,
+        "result": "數日前肝切除，術後引流管留置。"
+      },
+      {
+        "id": "h2",
+        "label": "疼痛與發燒",
+        "cost": 5,
+        "result": "右上腹悶痛，低燒畏寒。"
+      },
+      {
+        "id": "h3",
+        "label": "引流變化",
+        "cost": 5,
+        "result": "引流液深黃綠色，量持續偏多。"
+      },
+      {
+        "id": "h4",
+        "label": "黃疸與尿色",
+        "cost": 5,
+        "result": "眼睛輕微泛黃，尿色較深。"
+      },
+      {
+        "id": "h5",
+        "label": "進食與排便",
+        "cost": 5,
+        "result": "食慾差，無黑便或吐血。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "右上腹壓痛，無廣泛肌衛。"
+      },
+      {
+        "id": "e2",
+        "label": "引流液外觀",
+        "cost": 10,
+        "result": "深黃綠色液體，管路通暢。"
+      },
+      {
+        "id": "e3",
+        "label": "黃疸檢查",
+        "cost": 10,
+        "result": "鞏膜輕度黃染。"
+      },
+      {
+        "id": "e4",
+        "label": "傷口與肺部",
+        "cost": 10,
+        "result": "傷口乾燥，肺底呼吸音稍弱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-bile-leak-post-hepatectomy-diff-1",
+      "name": "腹腔膿瘍",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-bile-leak-post-hepatectomy-diff-2",
+      "name": "出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-bile-leak-post-hepatectomy-diff-3",
+      "name": "肝衰竭",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-bile-leak-post-hepatectomy-diff-4",
+      "name": "膽管炎",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "bile-leak-post-hepatectomy",
+    "name": "肝切除後膽汁滲漏",
+    "englishName": "Bile leak after hepatectomy",
+    "keyClues": [
+      "肝切除後引流液膽汁樣",
+      "引流膽紅素高於血清",
+      "右上腹痛與發燒",
+      "引流量未減少"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "引流液膽紅素與血清比較",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "引流液膽紅素明顯高於血清。",
+      "interpretation": "支持膽汁進入引流/腹腔。"
+    },
+    {
+      "id": "inv-2",
+      "name": "腹部CT或超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 50,
+      "timeMinutes": 60,
+      "result": "肝切面附近液體聚集，引流管接近聚集處。",
+      "interpretation": "評估膽汁瘤/未引流聚集與是否需追加引流。"
+    },
+    {
+      "id": "inv-3",
+      "name": "肝功能與膽紅素趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "膽紅素與鹼性磷酸酶上升，轉胺酶輕升。",
+      "interpretation": "需區分滲漏、阻塞與肝功能受損。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CBC與CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 12,
+      "timeMinutes": 35,
+      "result": "白血球與CRP上升。",
+      "interpretation": "感染/發炎反應存在。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血紅素與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "血紅素穩定，凝血輕度延長。",
+      "interpretation": "出血較不像主因，但肝術後需監測。"
+    },
+    {
+      "id": "inv-6",
+      "name": "引流液培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "革蘭氏染色見少量革蘭氏陰性菌。",
+      "interpretation": "若感染，需抗生素與來源控制。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "維持引流通暢、記錄量與性質，輸液與電解質監測",
+      "培養後依感染徵象給予抗生素",
+      "通知肝膽外科，評估ERCP支架、經皮引流或追加引流"
+    ],
+    "disposition": "病房監測，視感染與肝功能調整照護層級",
+    "avoid": [
+      "勿拔除引流管後僅觀察",
+      "勿忽略黃疸加深或意識改變"
+    ],
+    "consultation": [
+      "肝膽外科",
+      "消化內視鏡/介入性放射科"
+    ],
+    "followUp": [
+      "引流量、膽紅素與肝功能趨勢",
+      "營養與脂溶性維生素評估"
+    ],
+    "redFlags": [
+      "高燒、右上腹劇痛或血壓下降",
+      "黃疸快速加深、嗜睡"
+    ]
+  },
+  "explanation": "肝切除後膽汁樣引流且引流膽紅素高於血清，是膽汁滲漏核心線索；液體聚集可能形成膽汁瘤並感染。膿瘍可繼發；出血以血性引流與血紅素下降為主；肝衰竭會有凝血異常、黃疸與意識變化；膽管炎常高燒黃疸右上腹痛。有效引流與降低膽道壓力是處置方向。",
+  "sources": [
+    {
+      "title": "Impact of open hepatectomy on postoperative bile leakage in patients with biliary tract cancer",
+      "publisher": "World Journal of Gastrointestinal Surgery",
+      "url": "https://www.wjgnet.com/1948-9366/full/v16/i1/67.htm",
+      "sourceRegion": "global",
+      "country": "International",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

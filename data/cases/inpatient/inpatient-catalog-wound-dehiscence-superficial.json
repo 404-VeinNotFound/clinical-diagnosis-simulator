@@ -1,0 +1,292 @@
+{
+  "id": "inpatient-catalog-wound-dehiscence-superficial",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "咳嗽後傷口滲液、皮緣分開",
+  "chiefComplaint": "術後第 8 天病人一陣咳嗽後，傷口滲出大量清亮液體，皮緣分開了。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "傷口",
+    "術後併發症",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "腹部手術後第 8 天",
+      "肥胖",
+      "糖尿病",
+      "營養不良"
+    ],
+    "medications": [
+      "降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "腹部手術後第 8 天，病人咳嗽後敷料濕透，傷口皮膚邊緣分開約 3 公分，家屬擔心腸子跑出來。",
+    "vitals": {
+      "temp": [
+        37.1,
+        37.7
+      ],
+      "hr": [
+        88,
+        104
+      ],
+      "sbp": [
+        116,
+        136
+      ],
+      "dbp": [
+        66,
+        82
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        15,
+        21
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發生經過",
+        "cost": 5,
+        "result": "用力咳嗽後突然滲液，傷口有鬆開感。"
+      },
+      {
+        "id": "h2",
+        "label": "滲液性質",
+        "cost": 5,
+        "result": "清亮淡黃液體，量多，無膿液或糞臭味。"
+      },
+      {
+        "id": "h3",
+        "label": "疼痛情形",
+        "cost": 5,
+        "result": "傷口輕微疼痛，無劇痛或腹脹加劇。"
+      },
+      {
+        "id": "h4",
+        "label": "發燒症狀",
+        "cost": 5,
+        "result": "無發燒寒顫。"
+      },
+      {
+        "id": "h5",
+        "label": "營養狀態",
+        "cost": 5,
+        "result": "術後食慾差，體重下降，白蛋白偏低。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "傷口視診",
+        "cost": 10,
+        "result": "皮膚與皮下組織分開，筋膜層完整無缺損。"
+      },
+      {
+        "id": "e2",
+        "label": "觸診",
+        "cost": 10,
+        "result": "傷口周圍輕壓痛，無波動膿瘍或腸管突出。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，腸音正常。"
+      },
+      {
+        "id": "e4",
+        "label": "全身評估",
+        "cost": 10,
+        "result": "精神良好，生命徵象穩定。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-wound-dehiscence-superficial-diff-1",
+      "name": "深部裂開",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-wound-dehiscence-superficial-diff-2",
+      "name": "SSI",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-wound-dehiscence-superficial-diff-3",
+      "name": "漿液腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-wound-dehiscence-superficial-diff-4",
+      "name": "疝氣",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "wound-dehiscence-superficial",
+    "name": "傷口裂開(表淺)",
+    "englishName": "Superficial wound dehiscence",
+    "keyClues": [
+      "肥胖",
+      "糖尿病",
+      "營養不良"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "傷口探查評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "無菌探查確認筋膜完整，僅表淺層分開。",
+      "interpretation": "區分表淺裂開與筋膜裂開決定處置急迫性。"
+    },
+    {
+      "id": "inv2",
+      "name": "滲液培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "培養無菌生長。",
+      "interpretation": "排除合併感染。"
+    },
+    {
+      "id": "inv3",
+      "name": "血液常規與 CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "WBC 正常，CRP 輕度上升。",
+      "interpretation": "不支持深部感染。"
+    },
+    {
+      "id": "inv4",
+      "name": "營養與血糖評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白蛋白偏低，血糖偏高。",
+      "interpretation": "營養與血糖影響癒合，須矯正。"
+    },
+    {
+      "id": "inv5",
+      "name": "傷口超音波",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "皮下積液，無深部膿瘍。",
+      "interpretation": "評估積液範圍。"
+    },
+    {
+      "id": "inv6",
+      "name": "腹部電腦斷層",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "筋膜完整，無腹腔積液。",
+      "interpretation": "臨床不確定時輔助確認深度。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "無菌傷口照護與敷料覆蓋，評估負壓傷口治療。",
+      "控制咳嗽、腹壓與血糖，補充營養支持癒合。",
+      "密切觀察是否進展為深部裂開，衛教警訊。"
+    ],
+    "avoid": [
+      "自行將傷口推擠縫合",
+      "未確認筋膜完整就出院"
+    ],
+    "consultation": [
+      "外科",
+      "營養師"
+    ],
+    "disposition": "住院或門診密切追蹤傷口癒合，視滲液量決定。",
+    "followUp": [
+      "傷口大小與滲液量",
+      "血糖與營養狀態"
+    ],
+    "redFlags": [
+      "滲液變膿性或發燒",
+      "傷口分開擴大、腸管突出",
+      "腹痛加劇"
+    ]
+  },
+  "explanation": "咳嗽後傷口清亮滲液、皮緣分開但筋膜完整、無發燒膿液，符合表淺傷口裂開。深部裂開會見筋膜缺損甚至內臟外露，感染則有紅熱膿液。處置為傷口照護、負壓治療評估與矯正癒合因子。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "傷口照護",
+      "publisher": "臺北榮民總醫院臺東分院",
+      "url": "https://org.vghtpe.gov.tw/vhtt/freePage/-1/29",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

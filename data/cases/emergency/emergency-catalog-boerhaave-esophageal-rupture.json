@@ -1,0 +1,263 @@
+{
+  "id": "emergency-catalog-boerhaave-esophageal-rupture",
+  "version": 1,
+  "setting": "emergency",
+  "title": "劇烈嘔吐後胸痛喘",
+  "chiefComplaint": "「我喝酒吐了好幾次之後，胸口突然痛起來，呼吸也越來越喘。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "胸痛",
+    "嘔吐後疼痛",
+    "呼吸困難",
+    "cardio-neuro"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      70
+    ],
+    "sex": "male",
+    "background": [
+      "長期飲酒",
+      "胃食道逆流"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "中年男性聚餐飲酒後反覆劇烈嘔吐，隨後突發胸痛與呼吸困難，頸部摸起來有沙沙感，緊急送醫。",
+    "vitals": {
+      "temp": [
+        37.5,
+        38.8
+      ],
+      "hr": [
+        112,
+        138
+      ],
+      "sbp": [
+        95,
+        125
+      ],
+      "dbp": [
+        58,
+        78
+      ],
+      "spo2": [
+        88,
+        94
+      ],
+      "rr": [
+        26,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "嘔吐與胸痛時序",
+        "cost": 5,
+        "result": "先劇烈嘔吐數次，之後才出現胸骨後劇痛，疼痛放射至背部。"
+      },
+      {
+        "id": "h2",
+        "label": "呼吸與吞嚥症狀",
+        "cost": 5,
+        "result": "呼吸急促、吞嚥疼痛，不敢喝水，無咳血。"
+      },
+      {
+        "id": "h3",
+        "label": "飲酒與過去病史",
+        "cost": 5,
+        "result": "長期飲酒，有胃食道逆流，無心臟病史。"
+      },
+      {
+        "id": "h4",
+        "label": "外傷與處置史",
+        "cost": 5,
+        "result": "近期無胸部外傷、內視鏡或插管。"
+      },
+      {
+        "id": "h5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "發燒畏寒、冒冷汗，頸部腫脹感逐漸增加。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "頸胸部觸診",
+        "cost": 10,
+        "result": "頸部與上胸壁皮下氣腫，觸診有捻髮音。"
+      },
+      {
+        "id": "e2",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心跳快，左下肺呼吸音減弱，叩診稍濁。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "上腹輕壓痛，無板狀腹，腸音減弱。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚與灌流",
+        "cost": 10,
+        "result": "皮膚濕冷蒼白，毛細血管回充延長。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-boerhaave-esophageal-rupture-diff-1",
+      "name": "STEMI",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-boerhaave-esophageal-rupture-diff-2",
+      "name": "主動脈剝離",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-boerhaave-esophageal-rupture-diff-3",
+      "name": "氣胸",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-boerhaave-esophageal-rupture-diff-4",
+      "name": "胰臟炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "boerhaave-esophageal-rupture",
+    "name": "食道破裂胸痛",
+    "englishName": "Boerhaave syndrome",
+    "keyClues": [
+      "縱膈氣腫",
+      "肋膜積液",
+      "敗血症徵象"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 20,
+      "result": "縱膈氣腫，左側肋膜積液，縱膈稍寬。",
+      "interpretation": "嘔吐後胸痛合併縱膈氣體高度警示食道破裂，需進一步造影確認。"
+    },
+    {
+      "id": "inv-2",
+      "name": "胸部CT（口服/靜脈造影評估）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 45,
+      "timeMinutes": 50,
+      "result": "食道下段壁不連續，縱膈氣體與液體，左側肋膜積液。",
+      "interpretation": "確認破裂位置與污染範圍，規劃手術或內視鏡處置。"
+    },
+    {
+      "id": "inv-3",
+      "name": "ECG與肌鈣蛋白",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "竇性心搏過速，無ST段上升；肌鈣蛋白輕微上升。",
+      "interpretation": "排除STEMI，輕微上升可見於敗血與需求增加。"
+    },
+    {
+      "id": "inv-4",
+      "name": "乳酸、培養與CBC",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 40,
+      "result": "乳酸升高、白血球上升，培養已抽取。",
+      "interpretation": "提示縱膈污染造成敗血反應，影響抗生素與加護需求。"
+    },
+    {
+      "id": "inv-5",
+      "name": "生化與凝血功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 35,
+      "result": "肌酸酐輕度上升，凝血大致正常。",
+      "interpretation": "手術前基線與器官功能評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "肋膜液分析（引流時）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "混濁液體，澱粉酶偏高，pH偏低。",
+      "interpretation": "支持消化液漏入肋膜腔，協助確認來源。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即禁食、維持ABC與氧氣，建立大口徑靜脈通路並監測灌流",
+      "儘早廣效抗生素與輸液支持，緊急胸腔外科與腸胃科會診",
+      "避免催吐與不必要鼻胃管刺激，準備加護病房與手術/內視鏡評估"
+    ],
+    "disposition": "緊急住院至加護病房，手術或內視鏡修補評估",
+    "avoid": [
+      "勿讓病患進食或喝水測試吞嚥",
+      "勿僅以心肌梗塞或胃炎處理而延誤影像"
+    ],
+    "consultation": [
+      "胸腔外科",
+      "腸胃科",
+      "重症醫學科"
+    ],
+    "followUp": [
+      "營養支持與漏口癒合追蹤",
+      "戒酒與逆流治療評估"
+    ],
+    "redFlags": [
+      "喘惡化、血壓下降、發燒加劇",
+      "胸痛擴大或意識改變"
+    ]
+  },
+  "explanation": "劇烈嘔吐後胸痛、呼吸困難與皮下氣腫是食道破裂的警示組合，縱膈氣腫與肋膜積液進一步支持。STEMI與主動脈剝離同為致命胸痛需同步排除；氣胸通常呼吸音減弱伴鼓音；胰臟炎疼痛偏上腹放射背部。禁食、抗生素與緊急專科處置不可延誤。",
+  "sources": [
+    {
+      "title": "2019 台灣急診醫學會可信賴專業活動(EPAs)第一版",
+      "publisher": "台灣急診醫學會",
+      "url": "https://tsem.blob.core.windows.net/newscontainer/%E5%8F%B0%E7%81%A3%E6%80%A5%E8%A8%BA%E9%86%AB%E5%AD%B8%E6%9C%83EPAs(%E5%85%AC%E5%91%8A).pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

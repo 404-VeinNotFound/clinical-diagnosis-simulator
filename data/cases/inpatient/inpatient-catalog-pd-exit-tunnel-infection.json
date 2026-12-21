@@ -1,0 +1,264 @@
+{
+  "id": "inpatient-catalog-pd-exit-tunnel-infection",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "導管出口紅腫分泌物",
+  "chiefComplaint": "「肚子上導管出口一直有分泌物，還會痛。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "透析",
+    "住院併發症",
+    "感染",
+    "導管"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "末期腎臟病腹膜透析"
+    ],
+    "medications": [
+      "降壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "腹膜透析病患出口處紅腫並有膿性分泌物，沿隧道壓痛，但透析液仍清澈、無腹痛發燒。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.4
+      ],
+      "hr": [
+        80,
+        98
+      ],
+      "sbp": [
+        118,
+        140
+      ],
+      "dbp": [
+        70,
+        86
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "出口症狀",
+        "cost": 5,
+        "result": "紅腫分泌物三天，逐漸增加。"
+      },
+      {
+        "id": "h2",
+        "label": "隧道疼痛",
+        "cost": 5,
+        "result": "沿皮下隧道按壓疼痛。"
+      },
+      {
+        "id": "h3",
+        "label": "透析液與腹痛",
+        "cost": 5,
+        "result": "透析液清澈，無腹痛發燒。"
+      },
+      {
+        "id": "h4",
+        "label": "皮膚接觸",
+        "cost": 5,
+        "result": "未更換新敷料或消毒液。"
+      },
+      {
+        "id": "h5",
+        "label": "鼻腔帶菌/皮膚感染",
+        "cost": 5,
+        "result": "曾有皮膚膿疱病史。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "出口檢查",
+        "cost": 10,
+        "result": "出口紅腫，有膿性分泌物與痂皮。"
+      },
+      {
+        "id": "e2",
+        "label": "隧道觸診",
+        "cost": 10,
+        "result": "隧道走行壓痛，輕微腫脹。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部與透析液",
+        "cost": 10,
+        "result": "腹部柔軟，透析液清澈。"
+      },
+      {
+        "id": "e4",
+        "label": "全身",
+        "cost": 10,
+        "result": "無發燒，生命徵象穩定。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-pd-exit-tunnel-infection-diff-1",
+      "name": "接觸性皮膚炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-pd-exit-tunnel-infection-diff-2",
+      "name": "腹膜炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-pd-exit-tunnel-infection-diff-3",
+      "name": "疝氣",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-pd-exit-tunnel-infection-diff-4",
+      "name": "導管移位",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "pd-exit-tunnel-infection",
+    "name": "腹膜透析出口與隧道感染",
+    "englishName": "PD exit-site and tunnel infection",
+    "keyClues": [
+      "出口膿性分泌物",
+      "隧道壓痛",
+      "透析液尚清、無腹痛",
+      "金黃色葡萄球菌風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "出口分泌物培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "培養長出金黃色葡萄球菌。",
+      "interpretation": "指導抗生素選擇。"
+    },
+    {
+      "id": "inv-2",
+      "name": "隧道超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "隧道周圍液體積聚。",
+      "interpretation": "支持隧道受侵犯，影響拔管評估。"
+    },
+    {
+      "id": "inv-3",
+      "name": "透析液細胞計數與培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "細胞數正常，培養陰性。",
+      "interpretation": "排除已進展為腹膜炎。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CBC 與 CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "發炎指標輕升。",
+      "interpretation": "評估全身反應。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "血糖偏高。",
+      "interpretation": "糖尿病控制影響傷口癒合。"
+    },
+    {
+      "id": "inv-6",
+      "name": "出口照護評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "固定不佳，導管牽扯出口。",
+      "interpretation": "改善固定與照護技術。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "出口培養後開始抗生素，依菌種與嚴重度調整",
+      "加強出口照護、固定導管避免牽扯",
+      "腎臟科評估拔管風險，尤其隧道受侵犯或治療無效時"
+    ],
+    "disposition": "門診或住院觀察，視全身症狀與治療反應",
+    "avoid": [
+      "勿擠壓出口或自行拔除痂皮",
+      "勿忽略隧道壓痛只當皮膚炎"
+    ],
+    "consultation": [
+      "腎臟科",
+      "外科（拔管評估時）"
+    ],
+    "followUp": [
+      "出口外觀與培養追蹤",
+      "透析液清澈度監測"
+    ],
+    "redFlags": [
+      "透析液變混濁、腹痛發燒",
+      "分泌物增加或隧道腫脹擴大"
+    ]
+  },
+  "explanation": "出口膿、隧道壓痛與超音波液體，透析液仍清，符合出口與隧道感染而非腹膜炎。接觸性皮膚炎多癢而無膿；疝氣與導管移位以腫塊或引流問題為主。隧道感染若治療失敗常需拔管，須密切追蹤是否進展為腹膜炎。",
+  "sources": [
+    {
+      "title": "認識腹膜透析相關炎症的判別與基本處置",
+      "publisher": "義大醫院",
+      "url": "https://edhg.edah.org.tw/ori_web/ED/files/%E8%A1%9B%E6%95%99%E5%96%AE%E5%BC%B5/%E8%AD%B7%E7%90%86/HA-1-0206(2)%E8%AA%8D%E8%AD%98%E8%85%B9%E8%86%9C%E9%80%8F%E6%9E%90%E7%9B%B8%E9%97%9C%E7%82%8E%E7%97%87%E7%9A%84%E5%88%A4%E5%88%A5%E8%88%87%E5%9F%BA%E6%9C%AC%E8%99%95%E7%BD%AE.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

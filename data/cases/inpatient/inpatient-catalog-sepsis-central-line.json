@@ -1,0 +1,274 @@
+{
+  "id": "inpatient-catalog-sepsis-central-line",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "化療中輸液時寒顫發燒低血壓",
+  "chiefComplaint": "化療住院打點滴時一直發抖、發燒，血壓下降。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "敗血症",
+    "中心導管",
+    "化療"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "化療中",
+      "免疫抑制",
+      "中心靜脈導管"
+    ],
+    "medications": [
+      "化療藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "化療住院病人經中心靜脈導管輸液時出現寒顫、發燒與低血壓，導管入口紅腫，無明顯其他感染源，團隊需評估導管相關血流感染。",
+    "vitals": {
+      "temp": [
+        38.8,
+        40.0
+      ],
+      "hr": [
+        120,
+        144
+      ],
+      "sbp": [
+        86,
+        108
+      ],
+      "dbp": [
+        50,
+        68
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-sepsis-central-line-h-1",
+        "label": "症狀時序",
+        "cost": 5,
+        "result": "輸液沖洗導管時寒顫加劇。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-central-line-h-2",
+        "label": "導管部位",
+        "cost": 5,
+        "result": "入口紅腫疼痛。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-central-line-h-3",
+        "label": "其他感染源",
+        "cost": 5,
+        "result": "無咳嗽、腹瀉、排尿症狀。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-central-line-h-4",
+        "label": "輸血藥物",
+        "cost": 5,
+        "result": "近期無輸血，無新藥疹。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-central-line-h-5",
+        "label": "免疫狀態",
+        "cost": 5,
+        "result": "化療後白血球偏低。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-sepsis-central-line-e-1",
+        "label": "導管入口",
+        "cost": 10,
+        "result": "紅腫、壓痛，少量滲液。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-central-line-e-2",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "無廣泛皮疹或蕁麻疹。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-central-line-e-3",
+        "label": "肺部腹部",
+        "cost": 10,
+        "result": "呼吸音清晰，腹部柔軟。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-central-line-e-4",
+        "label": "灌流",
+        "cost": 10,
+        "result": "皮膚濕冷，脈搏快。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-sepsis-central-line-diff-1",
+      "name": "輸血反應",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-sepsis-central-line-diff-2",
+      "name": "藥物過敏",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-sepsis-central-line-diff-3",
+      "name": "腫瘤熱",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-sepsis-central-line-diff-4",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "sepsis-central-line",
+    "name": "中心靜脈導管相關血流感染",
+    "englishName": "Central line-associated bloodstream infection",
+    "keyClues": [
+      "輸液時寒顫加劇",
+      "導管入口紅腫",
+      "發燒低血壓無其他感染源",
+      "免疫抑制"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-sepsis-central-line-inv-1",
+      "name": "周邊與導管血培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "雙側培養送驗，導管血較早陽性。",
+      "interpretation": "比較陽性時間支持導管來源。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-central-line-inv-2",
+      "name": "乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "乳酸升高。",
+      "interpretation": "灌流評估。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-central-line-inv-3",
+      "name": "全血球計數",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球偏低，符合化療後。",
+      "interpretation": "免疫狀態評估。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-central-line-inv-4",
+      "name": "腎肝功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐輕微上升。",
+      "interpretation": "器官功能。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-central-line-inv-5",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無明顯浸潤。",
+      "interpretation": "排除肺部感染源。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-central-line-inv-6",
+      "name": "導管尖端培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "移除導管時送驗。",
+      "interpretation": "確認導管感染。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估立即拔除導管，勿經疑似感染導管給藥",
+      "經驗性抗生素含抗MRSA考量，輸液與升壓評估",
+      "監測灌流並尋找其他感染源"
+    ],
+    "disposition": "加護或高依賴病房監測",
+    "avoid": [
+      "保留疑似感染導管繼續輸液",
+      "等待培養才治療休克"
+    ],
+    "consultation": [
+      "感染科",
+      "腫瘤科",
+      "重症醫學"
+    ],
+    "followUp": [
+      "培養結果與抗生素調整",
+      "血壓、乳酸與尿量"
+    ],
+    "redFlags": [
+      "休克惡化",
+      "持續菌血症",
+      "導管部位膿瘍擴大"
+    ]
+  },
+  "explanation": "中心導管輸液時寒顫加劇、入口紅腫、發燒低血壓且無其他感染源，指向導管相關血流感染。需與輸血反應、藥物過敏、腫瘤熱與肺栓塞區分。處置包括培養、評估拔管、經驗性抗生素與灌流支持。",
+  "sources": [
+    {
+      "title": "台灣醫院感染管制與抗藥性監測管理系統監視報告",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/files/82319432-e318-43e0-873b-ba588b8f7b6c.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

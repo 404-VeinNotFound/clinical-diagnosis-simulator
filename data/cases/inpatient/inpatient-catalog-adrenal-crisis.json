@@ -1,0 +1,295 @@
+{
+  "id": "inpatient-catalog-adrenal-crisis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "停類固醇後嘔吐腹痛血壓低",
+  "chiefComplaint": "「藥停了幾天，現在一直吐、肚子痛，站不起來。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院惡化",
+    "低血壓",
+    "停藥",
+    "嘔吐腹痛",
+    "休克",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "長期類固醇治療",
+      "自體免疫疾病"
+    ],
+    "medications": [
+      "類固醇（近期自行停用）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "長期使用類固醇的住院病人因感染與停藥後出現嘔吐、腹痛、發燒與低血壓，皮膚色素沉著，血糖偏低。",
+    "vitals": {
+      "temp": [
+        38.0,
+        39.2
+      ],
+      "hr": [
+        112,
+        134
+      ],
+      "sbp": [
+        74,
+        94
+      ],
+      "dbp": [
+        44,
+        62
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "停藥時序",
+        "cost": 5,
+        "result": "類固醇停用數日，恰逢感冒發燒。"
+      },
+      {
+        "id": "h2",
+        "label": "腸胃症狀",
+        "cost": 5,
+        "result": "噁心嘔吐、瀰漫腹痛，食慾差。"
+      },
+      {
+        "id": "h3",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "極度疲倦、頭暈、肌肉痠痛。"
+      },
+      {
+        "id": "h4",
+        "label": "皮膚變化",
+        "cost": 5,
+        "result": "家人注意到膚色與牙齦色素較深。"
+      },
+      {
+        "id": "h5",
+        "label": "其他",
+        "cost": 5,
+        "result": "無血便、無胸痛，無新抗生素過敏。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "灌流",
+        "cost": 10,
+        "result": "皮膚涼、脈搏細弱，姿勢性頭暈。"
+      },
+      {
+        "id": "e2",
+        "label": "皮膚黏膜",
+        "cost": 10,
+        "result": "掌紋與牙齦色素沉著。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部",
+        "cost": 10,
+        "result": "瀰漫輕壓痛，無腹膜徵象。"
+      },
+      {
+        "id": "e4",
+        "label": "意識",
+        "cost": 10,
+        "result": "嗜睡但可喚醒，反應慢。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-adrenal-crisis-diff-1",
+      "name": "敗血性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與敗血性休克重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "感染可為誘因，但電解質與停藥史指向內分泌問題"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-adrenal-crisis-diff-2",
+      "name": "急性腹症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與急性腹症重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "腹痛瀰漫無腹膜徵象"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-adrenal-crisis-diff-3",
+      "name": "甲狀腺危象",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與甲狀腺危象重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無甲狀腺風暴典型高代謝表現"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-adrenal-crisis-diff-4",
+      "name": "低血容",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與低血容重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "輸液反應有限且有低鈉高鉀低血糖"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "adrenal-crisis",
+    "name": "腎上腺危象休克",
+    "englishName": "Adrenal crisis",
+    "keyClues": [
+      "色素沉著",
+      "低血糖",
+      "發燒誘因"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "電解質與血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鈉低、鉀高，血糖偏低。",
+      "interpretation": "礦物皮質與糖皮質不足的典型組合。"
+    },
+    {
+      "id": "inv-2",
+      "name": "皮質醇與 ACTH（勿延誤治療）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "抽血送檢，結果待回。",
+      "interpretation": "確認診斷但治療不可等待。"
+    },
+    {
+      "id": "inv-3",
+      "name": "乳酸與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸升高，代謝性酸中毒。",
+      "interpretation": "休克灌流指標。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CBC 與感染篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "白血球升高，培養已送。",
+      "interpretation": "找誘發感染。"
+    },
+    {
+      "id": "inv-5",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "高鉀相關 T 波變化。",
+      "interpretation": "需監測心律與鉀。"
+    },
+    {
+      "id": "inv-6",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "肌酸酐升高，尿量少。",
+      "interpretation": "容積與灌流不足影響。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即輸液並給壓力劑量類固醇（依指引，不寫精確劑量），不要等皮質醇結果。",
+      "補充葡萄糖、矯正電解質並連續監測。",
+      "找並治療誘因（感染等），內分泌科會診。"
+    ],
+    "avoid": [
+      "不要等待檢驗延誤類固醇",
+      "避免再次突然停藥",
+      "不要只用升壓藥忽略荷爾蒙補充"
+    ],
+    "consultation": [
+      "內分泌科",
+      "重症醫學"
+    ],
+    "disposition": "轉加護/高依賴病房監測血壓電解質",
+    "followUp": [
+      "類固醇調整與壓力劑量衛教",
+      "攜帶醫療警示資訊"
+    ],
+    "redFlags": [
+      "血壓持續低",
+      "意識惡化",
+      "血糖再下降",
+      "高鉀心律變化"
+    ]
+  },
+  "explanation": "長期類固醇停藥加上感染壓力，出現嘔吐腹痛、低血壓、色素沉著、低鈉高鉀與低血糖，符合腎上腺功能不足急性惡化。需與敗血、急性腹症、甲狀腺危象與低血容鑑別；抽血後立即輸液、類固醇與葡萄糖是關鍵。",
+  "sources": [
+    {
+      "title": "休克",
+      "publisher": "臺北榮民總醫院",
+      "url": "https://ihealth.vghtpe.gov.tw/media/324",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

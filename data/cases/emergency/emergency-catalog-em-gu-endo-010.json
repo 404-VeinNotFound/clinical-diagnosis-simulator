@@ -1,0 +1,291 @@
+{
+  "id": "emergency-catalog-em-gu-endo-010",
+  "version": 1,
+  "setting": "emergency",
+  "title": "錯過透析後全身無力",
+  "chiefComplaint": "「他兩次沒去洗腎，今天很無力、心跳很慢。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "高血鉀",
+    "透析",
+    "心電圖",
+    "腎臟"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "慢性腎臟病",
+      "血液透析"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "慢性腎臟病透析病人因故錯過兩次治療，今天全身無力、呼吸稍喘被送來。心電圖監測顯示心搏過緩，波形看起來異常，團隊立即警覺電解質問題。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        42,
+        58
+      ],
+      "sbp": [
+        128,
+        152
+      ],
+      "dbp": [
+        70,
+        90
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "透析情形",
+        "cost": 5,
+        "result": "錯過兩次透析，體重增加、尿量極少。"
+      },
+      {
+        "id": "h2",
+        "label": "無力經過",
+        "cost": 5,
+        "result": "今天全身無力，爬樓梯喘。"
+      },
+      {
+        "id": "h3",
+        "label": "飲食與用藥",
+        "cost": 5,
+        "result": "近期吃香蕉與低鈉鹽，服用含鉀補充品。"
+      },
+      {
+        "id": "h4",
+        "label": "胸痛與心悸",
+        "cost": 5,
+        "result": "無胸痛，感覺心跳慢而重。"
+      },
+      {
+        "id": "h5",
+        "label": "出血與溶血線索",
+        "cost": 5,
+        "result": "無黑便，抽血過程順利。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "心臟檢查",
+        "cost": 10,
+        "result": "心搏過緩，節律規則。"
+      },
+      {
+        "id": "e2",
+        "label": "呼吸與水腫",
+        "cost": 10,
+        "result": "雙下肢水腫，肺底輕微囉音。"
+      },
+      {
+        "id": "e3",
+        "label": "肌力檢查",
+        "cost": 10,
+        "result": "四肢肌力下降，反射正常。"
+      },
+      {
+        "id": "e4",
+        "label": "透析通路",
+        "cost": 10,
+        "result": "瘻管震顫存在。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-gu-endo-010-diff-1",
+      "name": "假性高血鉀",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與假性高血鉀重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-010-diff-2",
+      "name": "心肌梗塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與心肌梗塞重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-010-diff-3",
+      "name": "藥物性心搏過緩",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與藥物性心搏過緩重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-010-diff-4",
+      "name": "甲狀腺低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與甲狀腺低下重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-gu-endo-010",
+    "name": "慢性腎臟病急性高血鉀",
+    "englishName": "Acute hyperkalemia in CKD",
+    "keyClues": [
+      "血鉀>6.5 mmol/L",
+      "心電圖變化",
+      "腎衰竭/錯過透析"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血鉀（重複確認）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血鉀顯著升高，重複檢驗一致。",
+      "interpretation": "排除單次檢體誤差，屬危急值。"
+    },
+    {
+      "id": "inv-2",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "高尖 T 波、QRS 變寬、心搏過緩。",
+      "interpretation": "高血鉀心臟毒性徵象。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血液氣體",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "代謝性酸中毒。",
+      "interpretation": "酸中毒會加重高血鉀。"
+    },
+    {
+      "id": "inv-4",
+      "name": "腎功能、鈣磷",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "尿素氮肌酸酐高，血鈣偏低。",
+      "interpretation": "腎衰竭背景與低鈣加重風險。"
+    },
+    {
+      "id": "inv-5",
+      "name": "CBC",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "貧血，無明顯溶血證據。",
+      "interpretation": "較不支持假性高血鉀。"
+    },
+    {
+      "id": "inv-6",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "肺血管充血，輕度肺水腫。",
+      "interpretation": "容量過多需透析處理。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "心電圖異常時立即給鈣劑穩定心肌並持續監測。",
+      "依原則以胰島素加葡萄糖與 β2 促效劑將鉀移入細胞。",
+      "安排排鉀治療並緊急透析評估，處理酸中毒與容量。"
+    ],
+    "avoid": [
+      "不要只等待透析而不先穩定心肌",
+      "不要給含鉀輸液或藥物"
+    ],
+    "consultation": [
+      "腎臟科",
+      "重症醫學科"
+    ],
+    "disposition": "急診監測處置後緊急透析，住院觀察",
+    "followUp": [
+      "透析規律性與飲食衛教",
+      "用藥與低鈉鹽鉀含量教育"
+    ],
+    "redFlags": [
+      "心律不整或心跳持續變慢",
+      "呼吸衰竭、肺水腫惡化",
+      "血鉀反彈上升"
+    ]
+  },
+  "explanation": "透析病人錯過治療後無力、心搏過緩，心電圖高尖 T 波與 QRS 變寬且血鉀顯著升高，符合慢性腎臟病急性高血鉀。假性高血鉀以重複檢驗與心電圖排除，心肌梗塞與藥物性心搏過緩較不能解釋全貌。處置順序是穩定心肌、移鉀入細胞、排鉀與緊急透析。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "高血鉀症",
+      "publisher": "臺北醫學大學附設醫院",
+      "url": "https://www.tmuh.org.tw/UploadFile/files/072%E9%AB%98%E8%A1%80%E9%89%80%E7%97%87.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

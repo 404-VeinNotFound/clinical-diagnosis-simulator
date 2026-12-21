@@ -1,0 +1,268 @@
+{
+  "id": "inpatient-catalog-steroid-pjp-pneumonia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "乾咳活動喘與低血氧",
+  "chiefComplaint": "「乾咳好幾週，活動就喘，血氧一直掉。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "化療/免疫抑制",
+    "住院併發症",
+    "免疫抑制",
+    "呼吸困難",
+    "感染"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "自體免疫疾病長期類固醇",
+      "淋巴球低下"
+    ],
+    "medications": [
+      "類固醇（減量中）",
+      "免疫抑制藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "長期類固醇治療病患減量後乾咳、活動呼吸困難、低血氧，影像呈瀰漫磨玻璃影，LDH 上升。",
+    "vitals": {
+      "temp": [
+        37.4,
+        38.6
+      ],
+      "hr": [
+        104,
+        128
+      ],
+      "sbp": [
+        112,
+        138
+      ],
+      "dbp": [
+        66,
+        86
+      ],
+      "spo2": [
+        84,
+        92
+      ],
+      "rr": [
+        26,
+        36
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "免疫抑制背景",
+        "cost": 5,
+        "result": "長期高劑量類固醇，近日減量後發病。"
+      },
+      {
+        "id": "h2",
+        "label": "咳嗽痰液",
+        "cost": 5,
+        "result": "乾咳為主，無膿痰。"
+      },
+      {
+        "id": "h3",
+        "label": "活動耐受",
+        "cost": 5,
+        "result": "走幾步即喘，休息稍緩。"
+      },
+      {
+        "id": "h4",
+        "label": "預防用藥",
+        "cost": 5,
+        "result": "未使用肺囊蟲預防藥。"
+      },
+      {
+        "id": "h5",
+        "label": "心臟症狀",
+        "cost": 5,
+        "result": "無端坐呼吸或水腫加重。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "呼吸急促，囉音不明顯。"
+      },
+      {
+        "id": "e2",
+        "label": "血氧變化",
+        "cost": 10,
+        "result": "活動後血氧大幅下降。"
+      },
+      {
+        "id": "e3",
+        "label": "口腔",
+        "cost": 10,
+        "result": "鵝口瘡。"
+      },
+      {
+        "id": "e4",
+        "label": "頸靜脈水腫",
+        "cost": 10,
+        "result": "無充血徵象。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-steroid-pjp-pneumonia-diff-1",
+      "name": "病毒肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-steroid-pjp-pneumonia-diff-2",
+      "name": "心衰竭",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-steroid-pjp-pneumonia-diff-3",
+      "name": "ICI 肺炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-steroid-pjp-pneumonia-diff-4",
+      "name": "細菌肺炎",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "steroid-pjp-pneumonia",
+    "name": "免疫抑制肺囊蟲肺炎",
+    "englishName": "Pneumocystis pneumonia in immunosuppression",
+    "keyClues": [
+      "長期類固醇免疫抑制",
+      "乾咳活動喘低血氧",
+      "磨玻璃影與 LDH 高",
+      "淋巴球低"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "胸部 CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "雙側瀰漫磨玻璃影，囊性變化。",
+      "interpretation": "典型分布並排除其他病灶。"
+    },
+    {
+      "id": "inv-2",
+      "name": "beta-D-glucan",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "明顯上升。",
+      "interpretation": "支持真菌類感染，需結合臨床。"
+    },
+    {
+      "id": "inv-3",
+      "name": "痰/支氣管灌洗 PCR",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肺囊蟲 PCR 陽性。",
+      "interpretation": "確認病原。"
+    },
+    {
+      "id": "inv-4",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血氧，肺泡動脈梯度大。",
+      "interpretation": "決定輔助類固醇需求。"
+    },
+    {
+      "id": "inv-5",
+      "name": "HIV 與免疫評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "HIV 陰性，淋巴球低。",
+      "interpretation": "釐清免疫抑制原因。"
+    },
+    {
+      "id": "inv-6",
+      "name": "BNP 與心臟超音波",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "BNP 不高。",
+      "interpretation": "較不支持心衰竭。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "儘速給予 TMP-SMX，依低血氧程度評估輔助類固醇",
+      "氧療與呼吸監測，感染科諮詢",
+      "監測腎功能、鉀與血球等藥物副作用"
+    ],
+    "disposition": "住院高依賴監測，呼吸衰竭轉加護病房",
+    "avoid": [
+      "勿等待所有檢查才開始治療（病情進展時）",
+      "勿忽略預防用藥檢討"
+    ],
+    "consultation": [
+      "感染科",
+      "胸腔科",
+      "風濕免疫科"
+    ],
+    "followUp": [
+      "血氧影像與藥物副作用追蹤",
+      "後續預防用藥計畫"
+    ],
+    "redFlags": [
+      "血氧持續下降",
+      "發燒膿痰或氣胸胸痛"
+    ]
+  },
+  "explanation": "長期類固醇、乾咳、活動低血氧、磨玻璃影與 LDH 高，指向肺囊蟲肺炎。病毒肺炎需病毒檢測；心衰竭有充血；免疫治療肺炎需藥物史；細菌肺炎多膿痰局部浸潤。TMP-SMX 與依氧合給類固醇是核心。",
+  "sources": [
+    {
+      "title": "抗癌免疫療法與免疫相關不良反應",
+      "publisher": "台灣免疫暨腫瘤學會",
+      "url": "https://www.tsitc.org.tw/uploads/guide_taiwan_file/1682072507_057c3cd5f6c92973a6cb.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

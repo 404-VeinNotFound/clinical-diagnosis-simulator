@@ -1,0 +1,294 @@
+{
+  "id": "emergency-catalog-af-rvr-hypotension",
+  "version": 1,
+  "setting": "emergency",
+  "title": "心悸、喘與頭暈，脈搏不規則",
+  "chiefComplaint": "「心跳亂跳得很快，喘又頭暈，快站不住。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心悸",
+    "低血壓",
+    "心律不整",
+    "肺水腫"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "心臟衰竭病史"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年長病患突發心悸與呼吸困難，脈搏快而不規則，血壓偏低，肺部可聞濕囉音，顯得焦躁不安。",
+    "vitals": {
+      "temp": [
+        36.2,
+        36.8
+      ],
+      "hr": [
+        142,
+        168
+      ],
+      "sbp": [
+        82,
+        102
+      ],
+      "dbp": [
+        52,
+        68
+      ],
+      "spo2": [
+        89,
+        94
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "約兩小時前突發心悸，之後越來越喘、頭暈。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀特徵",
+        "cost": 5,
+        "result": "心跳感覺快速且不規則，胸口悶但無撕裂痛。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "伴隨端坐呼吸與冒汗；無發燒、咳嗽痰或下肢單側腫痛。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "有高血壓與心臟衰竭，曾被告知心律不整；無藥物過敏。"
+      },
+      {
+        "id": "history-5",
+        "label": "危險因子與接觸史",
+        "cost": 5,
+        "result": "近期無手術、感染或甲狀腺藥物調整；咖啡與酒精量無明顯增加。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "脈搏與心臟",
+        "cost": 10,
+        "result": "脈搏快、完全不規則，心音強弱不一，無明顯雜音。"
+      },
+      {
+        "id": "exam-2",
+        "label": "肺部檢查",
+        "cost": 10,
+        "result": "雙肺底濕囉音，呼吸急促，無法平躺。"
+      },
+      {
+        "id": "exam-3",
+        "label": "頸部與四肢",
+        "cost": 10,
+        "result": "頸靜脈怒張，雙下肢輕度水腫，末梢偏涼。"
+      },
+      {
+        "id": "exam-4",
+        "label": "神經學檢查",
+        "cost": 10,
+        "result": "意識清楚但焦躁，無單側無力或口齒不清。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-af-rvr-hypotension-diff-1",
+      "name": "SVT",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-af-rvr-hypotension-diff-2",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-af-rvr-hypotension-diff-3",
+      "name": "甲亢",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-af-rvr-hypotension-diff-4",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "af-rvr-hypotension",
+    "name": "心房顫動快速心室反應合併低血壓",
+    "englishName": "AF with RVR and hypotension",
+    "keyClues": [
+      "不規則窄QRS快",
+      "無P波",
+      "肺水腫",
+      "不規則窄 QRS 快速心律",
+      "無明確 P 波"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "12導程心電圖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "不規則窄 QRS 心搏過速，無明確 P 波，基線顫動。",
+      "interpretation": "心房顫動合併快速心室反應的圖形。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "電解質與甲狀腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "鉀、鎂大致正常，甲狀腺功能正常。",
+      "interpretation": "排除常見誘發因素。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "心肌肌鈣蛋白與 BNP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "BNP 明顯上升，肌鈣蛋白輕度上升。",
+      "interpretation": "心臟壓力負荷與需求性損傷，需與急性冠心症區分。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "左心房擴大，左心室收縮功能減弱，無大量心包積液。",
+      "interpretation": "評估心衰竭程度與結構問題。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "肺水腫圖形，心影擴大。",
+      "interpretation": "支持急性心衰竭表現。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "血液常規與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血紅素正常，腎功能略差。",
+      "interpretation": "供速率控制與抗凝評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "血流動力學不穩定時，立即監測並準備同步電擊復律，依流程鎮靜與抗凝評估。",
+      "給氧、建立靜脈通路，會診心臟內科共同決定速率控制策略。",
+      "評估中風預防與抗凝需求，追蹤肺水腫與血壓變化。"
+    ],
+    "avoid": [
+      "不穩定時不要只靠藥物緩慢控制速率而延誤電擊",
+      "避免在心衰竭惡化時使用可能抑制收縮的藥物未經專科評估"
+    ],
+    "consultation": [
+      "心臟內科",
+      "重症醫學科"
+    ],
+    "disposition": "加護或高依賴病房監測",
+    "followUp": [
+      "心律與速率長期管理、抗凝評估",
+      "心衰竭與血壓追蹤"
+    ],
+    "redFlags": [
+      "血壓再下降、意識改變",
+      "喘加劇或血氧下降",
+      "單側無力、口齒不清等中風徵象"
+    ]
+  },
+  "explanation": "不規則窄 QRS 快速心律、無 P 波合併低血壓與肺水腫，顯示心房顫動快速反應已造成血流動力學不穩定。SVT 多為規則節律，敗血症與甲亢需排除誘因，肺栓塞則少見此心電圖。不穩定時同步電擊優先於藥物速率控制，並需評估抗凝與心衰竭。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Atrial Fibrillation, Screening and Diagnosis: Global Guideline Comparison",
+      "publisher": "Medscape / ESC",
+      "url": "https://reference.medscape.com/cc2/p10/guideline-essentials-atrial-fibrillation-screening-diagnosis-2023a1000qkg",
+      "sourceRegion": "global",
+      "country": "Global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "id": "family-medicine-catalog-pneumococcal-elderly",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "六十八歲糖尿病，兩種疫苗能同天打嗎",
+  "chiefComplaint": "想打流感肺炎疫苗，怕同天身體受不了",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "老年",
+    "疫苗",
+    "糖尿病"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "糖尿病",
+      "高血壓"
+    ],
+    "medications": [
+      "降血糖藥",
+      "降壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "六十八歲糖尿病患者流感季問左右手同時接種流感與肺炎鏈球菌疫苗，記不清肺炎疫苗史，擔心發燒影響血糖。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        122,
+        148
+      ],
+      "dbp": [
+        70,
+        88
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        19
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "共病",
+        "cost": 5,
+        "result": "糖尿病血壓高，無脾切除免疫抑制。"
+      },
+      {
+        "id": "history-2",
+        "label": "接種史",
+        "cost": 5,
+        "result": "流感去年打，肺炎紀錄不清。"
+      },
+      {
+        "id": "history-3",
+        "label": "過敏",
+        "cost": 5,
+        "result": "無嚴重過敏。"
+      },
+      {
+        "id": "history-4",
+        "label": "健康",
+        "cost": 5,
+        "result": "今日無發燒咳嗽血糖尚可。"
+      },
+      {
+        "id": "history-5",
+        "label": "用藥",
+        "cost": 5,
+        "result": "降血糖降壓藥無免疫抑制。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般",
+        "cost": 10,
+        "result": "精神佳無窘迫。"
+      },
+      {
+        "id": "exam-2",
+        "label": "注射部位",
+        "cost": 10,
+        "result": "雙上臂完整。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心肺",
+        "cost": 10,
+        "result": "呼吸清心律規則。"
+      },
+      {
+        "id": "exam-4",
+        "label": "足部",
+        "cost": 10,
+        "result": "無潰瘍輕水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-pneumococcal-elderly-diff-1",
+      "name": "嚴重過敏",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-pneumococcal-elderly-diff-2",
+      "name": "免疫抑制時機",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-pneumococcal-elderly-diff-3",
+      "name": "急性疾病",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-pneumococcal-elderly-diff-4",
+      "name": "接種紀錄/時程誤判需核對",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "pneumococcal-elderly",
+    "name": "老年肺炎鏈球菌與流感同時接種",
+    "englishName": "Pneumococcal and influenza vaccination in older adults",
+    "keyClues": [
+      "六十五以上糖尿病",
+      "流感季及時接種",
+      "肺炎史需核紀錄",
+      "無急性病嚴重過敏"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-pneumococcal-elderly-inv-1",
+      "name": "接種紀錄查詢",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "無近期肺炎紀錄流感去年。",
+      "interpretation": "避免重複決定品項。"
+    },
+    {
+      "id": "family-medicine-catalog-pneumococcal-elderly-inv-2",
+      "name": "共病免疫",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "糖尿病高風險無抑制。",
+      "interpretation": "效益較高。"
+    },
+    {
+      "id": "family-medicine-catalog-pneumococcal-elderly-inv-3",
+      "name": "過敏評估",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "無嚴重過敏。",
+      "interpretation": "篩禁忌。"
+    },
+    {
+      "id": "family-medicine-catalog-pneumococcal-elderly-inv-4",
+      "name": "急性疾病",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "無發燒感染。",
+      "interpretation": "中重度才延後。"
+    },
+    {
+      "id": "family-medicine-catalog-pneumococcal-elderly-inv-5",
+      "name": "血糖血壓",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "大致穩定。",
+      "interpretation": "發燒留意血糖。"
+    },
+    {
+      "id": "family-medicine-catalog-pneumococcal-elderly-inv-6",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "not-recommended",
+      "cost": 30,
+      "timeMinutes": 30,
+      "result": "未安排無症狀。",
+      "interpretation": "不改變決策。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依疾管署最新時程核品項，不同部位同時接種完整紀錄",
+      "衛教痠痛發燒血糖監測與就醫時機",
+      "盤點成人疫苗流感季提醒"
+    ],
+    "disposition": "門診接種觀察居家照護",
+    "avoid": [
+      "紀錄不清重複接種",
+      "同部位混合注射"
+    ],
+    "consultation": [
+      "糖尿病團隊血糖不穩"
+    ],
+    "followUp": [
+      "不適血糖異常回診",
+      "每年流感季提醒"
+    ],
+    "redFlags": [
+      "嚴重過敏",
+      "高燒呼吸困難胸痛",
+      "血糖異常意識改變"
+    ]
+  },
+  "explanation": "高齡糖尿病呼吸道重症高風險，兩疫苗可依建議不同部位同時接種。嚴重過敏免疫時機急性病先評估，紀錄查詢避免誤判。重點核紀錄正確部位衛教。",
+  "sources": [
+    {
+      "title": "公費流感疫苗、肺炎鏈球菌疫苗今起開打",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/En/Category/ListContent/AHwuigegBBBmuDcbWkzoGQ?uaid=dpjaJil0uW-_CucDgpHgJQ",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，敘述與數值虛構，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

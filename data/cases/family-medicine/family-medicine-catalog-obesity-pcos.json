@@ -1,0 +1,287 @@
+{
+  "id": "family-medicine-catalog-obesity-pcos",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "月經不規則、痤瘡多毛、體重增加",
+  "chiefComplaint": "「我月經常常遲到，臉上痘痘多、毛也變多，體重一直上升。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肥胖",
+    "多囊卵巢",
+    "月經不規則",
+    "代謝風險"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      38
+    ],
+    "sex": "female",
+    "background": [
+      "體重增加"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年輕女性因月經不規則、痤瘡與多毛就診，體重逐漸增加，擔心內分泌問題與未來生育。",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.8
+      ],
+      "hr": [
+        70,
+        88
+      ],
+      "sbp": [
+        118,
+        134
+      ],
+      "dbp": [
+        74,
+        88
+      ],
+      "spo2": [
+        98,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "月經型態",
+        "cost": 5,
+        "result": "週期常超過35天甚至數月不來，無異常出血。"
+      },
+      {
+        "id": "history-2",
+        "label": "雄激素表現",
+        "cost": 5,
+        "result": "痤瘡、多毛逐漸明顯，聲音未變粗，陰蒂未增大。"
+      },
+      {
+        "id": "history-3",
+        "label": "體重與生活",
+        "cost": 5,
+        "result": "近兩年體重增加，飲食運動不規律。"
+      },
+      {
+        "id": "history-4",
+        "label": "生育計畫",
+        "cost": 5,
+        "result": "目前未積極備孕，但擔心未來生育。"
+      },
+      {
+        "id": "history-5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無乳漏、頭痛視力變化、怕冷或紫紋。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "BMI與腰圍",
+        "cost": 10,
+        "result": "體重過重、腰圍偏大。"
+      },
+      {
+        "id": "exam-2",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "痤瘡與多毛分布，頸部黑色棘皮症。"
+      },
+      {
+        "id": "exam-3",
+        "label": "甲狀腺檢查",
+        "cost": 10,
+        "result": "無腫大。"
+      },
+      {
+        "id": "exam-4",
+        "label": "血壓量測",
+        "cost": 10,
+        "result": "血壓正常偏高。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-obesity-pcos-diff-1",
+      "name": "甲低",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-obesity-pcos-diff-2",
+      "name": "高泌乳素血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-obesity-pcos-diff-3",
+      "name": "庫欣",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-obesity-pcos-diff-4",
+      "name": "先天腎上腺增生",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "obesity-pcos",
+    "name": "多囊卵巢症候群合併肥胖",
+    "englishName": "PCOS with obesity",
+    "keyClues": [
+      "月經不規則提示排卵異常",
+      "痤瘡多毛等高雄激素表現",
+      "體重增加與胰島素阻抗風險",
+      "需排除懷孕、甲低與高泌乳素"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "妊娠檢驗",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "妊娠檢驗陰性。",
+      "interpretation": "月經不規則先排除懷孕。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "TSH與泌乳素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "TSH與泌乳素正常。",
+      "interpretation": "排除甲低與高泌乳素血症。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "雄激素評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 4320,
+      "result": "雄激素輕度偏高。",
+      "interpretation": "支持高雄激素狀態，需專科判讀。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "血糖/HbA1c與血脂",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 120,
+      "result": "血糖落在前期範圍，血脂偏高。",
+      "interpretation": "代謝風險需長期追蹤。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "骨盆超音波評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 10080,
+      "result": "卵巢多囊樣形態，需結合臨床判讀。",
+      "interpretation": "影像是輔助，不能單獨診斷。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "血壓與腰圍",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "腰圍偏大、血壓偏高。",
+      "interpretation": "心代謝風險基準。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "生活型態減重、運動與飲食介入，改善胰島素阻抗",
+      "依月經、痤瘡多毛與生育目標，評估荷爾蒙或排卵相關治療轉介"
+    ],
+    "avoid": [
+      "避免不明減重藥與自行服用荷爾蒙",
+      "避免長期無月經不處理子宮內膜風險"
+    ],
+    "consultation": [
+      "婦產科",
+      "內分泌科",
+      "營養師"
+    ],
+    "disposition": "家庭醫學科追蹤並轉介婦產科/內分泌科共同照護",
+    "followUp": [
+      "月經、體重、血糖血脂追蹤",
+      "子宮內膜保護與生育計畫追蹤"
+    ],
+    "redFlags": [
+      "長期無月經、異常出血或懷孕應回診"
+    ]
+  },
+  "explanation": "排卵異常、高雄激素表現與卵巢多囊樣形態，排除懷孕、甲低與高泌乳素後，符合多囊卵巢症候群脈絡，並合併肥胖與胰島素阻抗。照護需同時處理月經、皮膚、生育與長期代謝風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "成人肥胖防治實證指引",
+      "publisher": "衛生福利部國民健康署／台灣肥胖醫學會",
+      "url": "https://www.mleps.hlc.edu.tw/modules/tad_uploader/index.php?op=dlfile&cfsn=1075&cat_sn=150&fn=%E6%88%90%E4%BA%BA%E8%82%A5%E8%83%96%E9%98%B2%E6%B2%BB%E5%AF%A6%E8%AD%89%E6%8C%87%E5%BC%95.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、必要檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄（catalog）主題合成原創病例，病患敘述、檢查結果與數值皆為教學用虛構，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置建議。"
+  }
+}

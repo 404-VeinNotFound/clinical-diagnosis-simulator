@@ -1,0 +1,293 @@
+{
+  "id": "inpatient-catalog-hypokalemia-diuretic-vomiting",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "嘔吐無力腸蠕動差心電圖U波",
+  "chiefComplaint": "病人嘔吐多日、全身無力肚子脹，心電圖有 U 波，血鉀很低。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "低血鉀",
+    "利尿劑",
+    "嘔吐",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "心衰竭"
+    ],
+    "medications": [
+      "利尿劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "服用利尿劑的住院長者嘔吐多日，無力、腹脹、腸蠕動差，心電圖 U 波，血鉀 2.6 mmol/L。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.4
+      ],
+      "hr": [
+        92,
+        112
+      ],
+      "sbp": [
+        104,
+        128
+      ],
+      "dbp": [
+        60,
+        78
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        15,
+        21
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "嘔吐情形",
+        "cost": 5,
+        "result": "三天嘔吐多次，進食量少。"
+      },
+      {
+        "id": "h2",
+        "label": "利尿劑使用",
+        "cost": 5,
+        "result": "利尿劑劑量近期增加，尿量多。"
+      },
+      {
+        "id": "h3",
+        "label": "無力症狀",
+        "cost": 5,
+        "result": "四肢無力、抽筋，起身困難。"
+      },
+      {
+        "id": "h4",
+        "label": "腸胃症狀",
+        "cost": 5,
+        "result": "腹脹、便秘，腸蠕動感覺變差。"
+      },
+      {
+        "id": "h5",
+        "label": "心臟症狀",
+        "cost": 5,
+        "result": "偶心悸，無胸痛暈厥。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "神經肌肉",
+        "cost": 10,
+        "result": "四肢肌力下降，反射減弱。"
+      },
+      {
+        "id": "e2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹脹，腸音減弱，無壓痛。"
+      },
+      {
+        "id": "e3",
+        "label": "心臟檢查",
+        "cost": 10,
+        "result": "心跳稍快，節律尚規則。"
+      },
+      {
+        "id": "e4",
+        "label": "水分評估",
+        "cost": 10,
+        "result": "黏膜稍乾，皮膚彈性差。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-hypokalemia-diuretic-vomiting-diff-1",
+      "name": "甲狀腺毒性週期麻痺",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hypokalemia-diuretic-vomiting-diff-2",
+      "name": "腎小管酸中毒",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hypokalemia-diuretic-vomiting-diff-3",
+      "name": "腹瀉",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hypokalemia-diuretic-vomiting-diff-4",
+      "name": "胰島素移鉀",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hypokalemia-diuretic-vomiting",
+    "name": "利尿劑嘔吐低血鉀",
+    "englishName": "Hypokalemia from diuretics and vomiting",
+    "keyClues": [
+      "代謝性鹼中毒",
+      "低血鎂",
+      "心律不整風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "心電圖",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "U 波明顯，ST 段壓低。",
+      "interpretation": "低血鉀心臟表現，需監測。"
+    },
+    {
+      "id": "inv2",
+      "name": "電解質與鎂磷鈣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血鉀 2.6，血鎂偏低。",
+      "interpretation": "低鎂會使補鉀困難並增加心律風險。"
+    },
+    {
+      "id": "inv3",
+      "name": "動脈／靜脈血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "代謝性鹼中毒。",
+      "interpretation": "嘔吐與利尿劑流失的典型酸鹼型態。"
+    },
+    {
+      "id": "inv4",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐輕升。",
+      "interpretation": "補鉀速度與劑量需依腎功能調整。"
+    },
+    {
+      "id": "inv5",
+      "name": "尿鉀（視需要）",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "尿鉀偏高。",
+      "interpretation": "支持腎臟流失參與。"
+    },
+    {
+      "id": "inv6",
+      "name": "藥物檢視",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "利尿劑與嘔吐為主要誘因。",
+      "interpretation": "調整誘因避免復發。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "心電監測下補充鉀與鎂，依腎功能與複驗調整速度。",
+      "暫停或調整利尿劑，治療嘔吐並補充水分。",
+      "監測肌力、腸蠕動與心律變化。"
+    ],
+    "avoid": [
+      "只補鉀忽略低血鎂",
+      "未監測就快速大量補鉀",
+      "繼續原劑量利尿劑不檢視"
+    ],
+    "consultation": [
+      "腎臟科",
+      "藥師"
+    ],
+    "disposition": "住院監測補鉀至血鉀穩定，調整利尿劑後門診追蹤電解質。",
+    "followUp": [
+      "血鉀血鎂趨勢",
+      "心電圖與肌力",
+      "利尿劑劑量"
+    ],
+    "redFlags": [
+      "心悸、暈厥",
+      "無力加重或呼吸困難",
+      "腹脹嘔吐加劇"
+    ]
+  },
+  "explanation": "利尿劑加嘔吐、代謝性鹼中毒、低血鎂與血鉀 2.6，符合流失性低血鉀。甲狀腺毒性週期麻痺、腎小管酸中毒等較不符合酸鹼與用藥背景。處置為監測下補鉀補鎂、停誘因並控制補充速度。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "體液與電解質衛教平台",
+      "publisher": "財團法人陳萬裕教授學術基金會",
+      "url": "https://www.chenwy-kidney.org.tw/h/data?key=n6q0y&set=8&page=2",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "id": "inpatient-catalog-obstructive-aki-retention",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後無法解尿與下腹脹",
+  "chiefComplaint": "「想尿尿不出來，下腹越來越脹痛。」",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腎臟/泌尿",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      95
+    ],
+    "sex": "male",
+    "background": [
+      "前列腺肥大",
+      "手術後"
+    ],
+    "medications": [
+      "鴉片類止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年長男性手術後第1天無法解尿、下腹脹痛，肌酸酐上升，使用鴉片類止痛藥且有前列腺肥大。",
+    "vitals": {
+      "temp": [
+        36.7,
+        37.5
+      ],
+      "hr": [
+        88,
+        106
+      ],
+      "sbp": [
+        126,
+        152
+      ],
+      "dbp": [
+        70,
+        90
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        17,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "排尿經過",
+        "cost": 5,
+        "result": "術後嘗試解尿多次，僅滴出少量。"
+      },
+      {
+        "id": "h2",
+        "label": "下腹症狀",
+        "cost": 5,
+        "result": "下腹脹痛，越來越不舒服。"
+      },
+      {
+        "id": "h3",
+        "label": "前列腺病史",
+        "cost": 5,
+        "result": "平時尿流細、夜尿多。"
+      },
+      {
+        "id": "h4",
+        "label": "用藥",
+        "cost": 5,
+        "result": "鴉片類止痛與抗膽鹼藥物使用。"
+      },
+      {
+        "id": "h5",
+        "label": "發燒與尿色",
+        "cost": 5,
+        "result": "無發燒，少量尿液清澈。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "下腹可觸及脹滿膀胱，敲診濁音。"
+      },
+      {
+        "id": "e2",
+        "label": "神經與灌流",
+        "cost": 10,
+        "result": "意識清楚，血壓偏高。"
+      },
+      {
+        "id": "e3",
+        "label": "外生殖與尿道口",
+        "cost": 10,
+        "result": "無明顯腫脹或分泌物。"
+      },
+      {
+        "id": "e4",
+        "label": "水腫檢查",
+        "cost": 10,
+        "result": "輕度下肢水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-obstructive-aki-retention-diff-1",
+      "name": "腎前性AKI",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-obstructive-aki-retention-diff-2",
+      "name": "導尿管阻塞",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-obstructive-aki-retention-diff-3",
+      "name": "尿路感染",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-obstructive-aki-retention-diff-4",
+      "name": "腹腔出血",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "obstructive-aki-retention",
+    "name": "阻塞性AKI—尿滯留",
+    "englishName": "Obstructive AKI from urinary retention",
+    "keyClues": [
+      "術後無法解尿下腹脹",
+      "膀胱脹滿",
+      "前列腺肥大與鴉片藥",
+      "肌酸酐上升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "膀胱掃描",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 5,
+      "result": "膀胱尿量明顯過多。",
+      "interpretation": "直接支持尿滯留。"
+    },
+    {
+      "id": "inv-2",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "肌酸酐與鉀離子上升。",
+      "interpretation": "阻塞影響腎功能與電解質。"
+    },
+    {
+      "id": "inv-3",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "雙側腎盂輕度擴張，膀胱脹滿。",
+      "interpretation": "支持下尿路阻塞。"
+    },
+    {
+      "id": "inv-4",
+      "name": "尿液分析與培養（導尿後）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "尿液大致清澈，培養待結果。",
+      "interpretation": "評估感染併發症。"
+    },
+    {
+      "id": "inv-5",
+      "name": "CBC與CRP",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 12,
+      "timeMinutes": 35,
+      "result": "白血球正常，血紅素穩定。",
+      "interpretation": "感染/出血較不像主因。"
+    },
+    {
+      "id": "inv-6",
+      "name": "導尿後尿量監測",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 60,
+      "result": "導尿後排出大量尿液，腹脹緩解。",
+      "interpretation": "減壓反應支持阻塞原因，並監測阻塞後利尿。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即導尿減壓（無禁忌時），記錄排出量",
+      "監測阻塞後利尿、血壓與電解質，適當補液",
+      "檢視鴉片/抗膽鹼藥物，評估前列腺治療與拔管試驗時機"
+    ],
+    "disposition": "病房治療，腎功能與電解質追蹤",
+    "avoid": [
+      "勿僅給利尿劑而未解除阻塞",
+      "勿強行導尿造成尿道損傷，困難時請泌尿科"
+    ],
+    "consultation": [
+      "泌尿科（導尿困難或反覆滯留）"
+    ],
+    "followUp": [
+      "肌酸酐、鉀與尿量趨勢",
+      "拔管試驗與前列腺藥物"
+    ],
+    "redFlags": [
+      "導尿後血壓下降、尿量過多",
+      "發燒、血尿或再次無法解尿"
+    ]
+  },
+  "explanation": "術後無法解尿、下腹膀胱脹、膀胱掃描尿量多與肌酸酐上升，符合尿滯留造成阻塞性AKI。腎前性AKI膀胱不脹；導尿管阻塞需有導尿管且沖洗/更換可改善；尿路感染多發燒尿急痛；腹腔出血有血紅素下降。導尿減壓與阻塞後利尿監測是核心。",
+  "sources": [
+    {
+      "title": "預防導尿管相關泌尿道感染組合式照護",
+      "publisher": "內科學誌/高雄醫學大學附設醫院",
+      "url": "http://icim2006-taipei.org.tw/journal/jour28-1/03.PDF",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

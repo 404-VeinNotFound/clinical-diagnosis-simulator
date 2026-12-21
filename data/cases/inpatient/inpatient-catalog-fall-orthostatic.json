@@ -1,0 +1,296 @@
+{
+  "id": "inpatient-catalog-fall-orthostatic",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "夜間如廁起身頭暈跌倒髖痛",
+  "chiefComplaint": "「半夜起來上廁所，一站起來頭暈，就跌在地上髖部很痛。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院",
+    "跌倒",
+    "起身頭暈",
+    "髖痛",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      70,
+      92
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "骨質疏鬆"
+    ],
+    "medications": [
+      "利尿劑",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡住院病人夜間如廁起身時頭暈跌倒，髖部疼痛，使用利尿劑且近期進食喝水差，臥立血壓差明顯。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        88,
+        108
+      ],
+      "sbp": [
+        102,
+        126
+      ],
+      "dbp": [
+        60,
+        78
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "跌倒經過",
+        "cost": 5,
+        "result": "由床邊站起數秒頭暈眼前發黑，跌倒。"
+      },
+      {
+        "id": "h2",
+        "label": "前驅症狀",
+        "cost": 5,
+        "result": "起身頭暈多次，躺下改善，無心悸胸痛。"
+      },
+      {
+        "id": "h3",
+        "label": "攝取藥物",
+        "cost": 5,
+        "result": "喝水少，利尿劑與降壓藥照常服用。"
+      },
+      {
+        "id": "h4",
+        "label": "傷勢",
+        "cost": 5,
+        "result": "髖部疼痛，頭部未撞擊，無意識喪失。"
+      },
+      {
+        "id": "h5",
+        "label": "血糖症狀",
+        "cost": 5,
+        "result": "無冒冷汗顫抖，晚餐有進食。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "臥立血壓",
+        "cost": 10,
+        "result": "站立後收縮壓明顯下降、心跳上升。"
+      },
+      {
+        "id": "e2",
+        "label": "髖部",
+        "cost": 10,
+        "result": "髖部壓痛，活動受限，患肢無明顯縮短。"
+      },
+      {
+        "id": "e3",
+        "label": "脫水",
+        "cost": 10,
+        "result": "口乾、皮膚彈性差。"
+      },
+      {
+        "id": "e4",
+        "label": "神經心臟",
+        "cost": 10,
+        "result": "意識清醒，無局灶無力，心律規則。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-fall-orthostatic-diff-1",
+      "name": "心律不整",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與心律不整重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "有前驅頭暈與姿勢血壓差，ECG 正常"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fall-orthostatic-diff-2",
+      "name": "低血糖",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與低血糖重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "血糖正常、無冷汗顫抖"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fall-orthostatic-diff-3",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與中風重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無局灶徵象與語言障礙"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fall-orthostatic-diff-4",
+      "name": "貧血出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與貧血出血重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "血紅素穩定、無出血徵象"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "fall-orthostatic",
+    "name": "姿勢性低血壓跌倒",
+    "englishName": "Fall from orthostatic hypotension",
+    "keyClues": [
+      "臥立血壓差",
+      "利尿劑使用",
+      "脫水"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "臥立血壓量測",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "姿勢改變血壓下降符合標準。",
+      "interpretation": "支持姿勢性血壓調節問題。"
+    },
+    {
+      "id": "inv-2",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "竇性心律，無傳導阻滯。",
+      "interpretation": "較不支持心律不整主因。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC、電解質、血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素穩定，鈉鉀異常輕微，血糖正常。",
+      "interpretation": "排除貧血出血與低血糖。"
+    },
+    {
+      "id": "inv-4",
+      "name": "髖部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無明顯骨折，骨質疏鬆。",
+      "interpretation": "傷勢評估與負重計畫依據。"
+    },
+    {
+      "id": "inv-5",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "肌酸酐輕升。",
+      "interpretation": "容積不足影響。"
+    },
+    {
+      "id": "inv-6",
+      "name": "藥物檢視",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "利尿劑與降壓藥疊加。",
+      "interpretation": "調整用藥減少復發。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "傷勢評估與止痛，監測血壓與意識。",
+      "補水、藥物檢視，漸進起身訓練。",
+      "防跌計畫：夜間協助、呼叫鈴、床欄與如廁陪同。"
+    ],
+    "avoid": [
+      "避免未協助夜間下床",
+      "不要忽略骨折評估",
+      "避免繼續過強降壓利尿未檢視"
+    ],
+    "consultation": [
+      "老年醫學",
+      "骨科（視影像）",
+      "復健科"
+    ],
+    "disposition": "留院觀察與防跌照護，復健評估",
+    "followUp": [
+      "血壓與藥物追蹤",
+      "居家防跌與肌力訓練"
+    ],
+    "redFlags": [
+      "髖痛加重無法負重",
+      "頭暈再跌倒",
+      "胸痛心悸",
+      "意識改變"
+    ]
+  },
+  "explanation": "夜間起身頭暈、臥立血壓差、利尿劑使用與脫水，指向姿勢性低血壓跌倒。需排除心律不整、低血糖、中風與貧血出血，ECG 與檢驗可協助。處置是傷勢評估、補水藥物檢視、漸進起身與防跌計畫。",
+  "sources": [
+    {
+      "title": "預防跌倒",
+      "publisher": "臺北榮民總醫院臺東分院",
+      "url": "https://org.vghtpe.gov.tw:443/vhtt/freePage/-1/46",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

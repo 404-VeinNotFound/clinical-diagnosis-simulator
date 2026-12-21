@@ -1,0 +1,288 @@
+{
+  "id": "emergency-catalog-emerg-abd-gi-05",
+  "version": 1,
+  "setting": "emergency",
+  "title": "漸進黃疸皮膚癢灰白便茶色尿",
+  "chiefComplaint": "「這幾天眼睛越來越黃、皮膚很癢，尿像茶一樣，大便卻變灰白。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腹部",
+    "膽道",
+    "黃疸"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "膽結石"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病患數日漸進黃疸、皮膚癢、灰白便與茶色尿，右上腹悶痛但無高燒，來急診評估阻塞原因。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.3
+      ],
+      "hr": [
+        75,
+        100
+      ],
+      "sbp": [
+        115,
+        150
+      ],
+      "dbp": [
+        65,
+        90
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "黃疸時間軸",
+        "cost": 5,
+        "result": "一週漸進黃疸，皮膚癢明顯，無高燒寒顫。"
+      },
+      {
+        "id": "history-2",
+        "label": "尿便變化",
+        "cost": 5,
+        "result": "茶色尿、灰白便，食慾下降。"
+      },
+      {
+        "id": "history-3",
+        "label": "疼痛特徵",
+        "cost": 5,
+        "result": "右上腹悶痛輕微，無劇烈絞痛。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "已知膽結石，無體重驟減，無飲酒過量。"
+      },
+      {
+        "id": "history-5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "無腹瀉，無新藥，無輸血史。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "黃疸與皮膚",
+        "cost": 10,
+        "result": "鞏膜皮膚黃疸，抓痕明顯。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "右上腹輕壓痛，無可觸及無痛膽囊腫大。"
+      },
+      {
+        "id": "exam-3",
+        "label": "一般與營養",
+        "cost": 10,
+        "result": "無明顯消瘦，灌流良好。"
+      },
+      {
+        "id": "exam-4",
+        "label": "淋巴與其他",
+        "cost": 10,
+        "result": "無鎖骨上淋巴結腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-emerg-abd-gi-05-diff-1",
+      "name": "胰臟頭癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "無痛黃疸需警覺腫瘤"
+      ],
+      "opposingFeatures": [
+        "膽結石史與影像結石需區分，仍需排除腫瘤"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-05-diff-2",
+      "name": "急性肝炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "黃疸可重疊"
+      ],
+      "opposingFeatures": [
+        "灰白便茶色尿與 ALP 高指向阻塞"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-05-diff-3",
+      "name": "原發性硬化性膽管炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "慢性黃疸癢可重疊"
+      ],
+      "opposingFeatures": [
+        "急性結石影像與病程區分"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-05-diff-4",
+      "name": "Mirizzi症候群",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "阻塞黃疸可重疊"
+      ],
+      "opposingFeatures": [
+        "影像位置區分"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "emerg-abd-gi-05",
+    "name": "總膽管結石併阻塞性黃疸",
+    "englishName": "Choledocholithiasis with obstructive jaundice",
+    "keyClues": [
+      "無痛或輕痛的阻塞性黃疸",
+      "ALP與GGT顯著上升",
+      "總膽管擴張",
+      "灰白便與茶色尿"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "肝功能、膽紅素與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "ALP 與 GGT 顯著上升，直接膽紅素高，凝血輕度延長。",
+      "interpretation": "膽汁滯留阻塞圖像。"
+    },
+    {
+      "id": "inv-2",
+      "name": "CBC、CRP 與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "無明顯感染，腎功能尚可。",
+      "interpretation": "膽管炎監測與處置前評估。"
+    },
+    {
+      "id": "inv-3",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "總膽管擴張，膽囊結石，胰頭未見明顯腫塊。",
+      "interpretation": "阻塞定位初步評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "MRCP 或內視鏡超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 90,
+      "result": "總膽管下段結石，膽管擴張，無腫瘤徵象。",
+      "interpretation": "確認結石並規劃取石。"
+    },
+    {
+      "id": "inv-5",
+      "name": "腫瘤標記（依情境）",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 90,
+      "result": "依影像與年齡評估後安排。",
+      "interpretation": "黃疸時判讀需謹慎。"
+    },
+    {
+      "id": "inv-6",
+      "name": "心電圖 ECG",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "正常。",
+      "interpretation": "侵入處置前基線。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "輸液、止癢、監測膽管炎徵象，矯正凝血異常依醫囑",
+      "腸胃科評估 ERCP 取石或膽道引流",
+      "後續評估膽囊切除以防復發"
+    ],
+    "avoid": [
+      "避免抓傷皮膚感染",
+      "發燒寒顫時不可延誤就醫"
+    ],
+    "consultation": [
+      "腸胃科",
+      "一般外科"
+    ],
+    "disposition": "住院評估 ERCP（腸胃科病房）",
+    "followUp": [
+      "肝功能與膽紅素追蹤",
+      "膽囊切除計畫"
+    ],
+    "redFlags": [
+      "發燒寒顫腹痛加劇",
+      "黃疸快速加重意識改變",
+      "黑便或嘔血"
+    ]
+  },
+  "explanation": "漸進黃疸、皮膚癢、灰白便茶色尿與 ALP/GGT 上升是阻塞性黃疸，影像見總膽管擴張結石支持總膽管結石。胰頭癌是重要鑑別，需影像排除。處置是監測膽管炎、ERCP 取石引流與後續膽囊切除評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "膽結石併總膽管結石阻塞性黃疸，我該如何選擇治療方式",
+      "publisher": "臺北醫學大學附設醫院",
+      "url": "https://www.tmuh.org.tw/UploadFile/files/%E9%86%AB%E5%8B%99%E9%83%A8/%E9%86%AB%E7%97%85%E5%85%B1%E4%BA%AB%E6%B1%BA%E7%AD%96/43%E9%86%AB%E7%97%85%E5%85%B1%E4%BA%AB%E6%B1%BA%E7%AD%96SDM-%E8%86%BD%E7%B5%90%E7%9F%B3%E4%BD%B5%E7%B8%BD%E8%86%BD%E7%AE%A1%E7%B5%90%E7%9F%B3%E9%98%BB%E5%A1%9E%E6%80%A7%E9%BB%83%E7%96%B8%EF%BC%8C%E6%88%91%E8%A9%B2%E5%A6%82%E4%BD%95%E9%81%B8%E6%93%87%E6%B2%BB%E7%99%82%E6%96%B9%E5%BC%8F(1).pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與情境均為虛構合成，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與用藥處置原則。"
+  }
+}

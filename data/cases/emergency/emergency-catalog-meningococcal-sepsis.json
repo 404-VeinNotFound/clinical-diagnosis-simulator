@@ -1,0 +1,286 @@
+{
+  "id": "emergency-catalog-meningococcal-sepsis",
+  "version": 1,
+  "setting": "emergency",
+  "title": "發燒紫斑快速擴散合併低血壓",
+  "chiefComplaint": "家屬：「他早上還只是發燒，下午身上就冒出很多紫色斑點，整個人昏昏沉沉、手腳冰冷。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "敗血症",
+    "紫斑",
+    "休克",
+    "感染",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      15,
+      30
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住宿舍的年輕人高燒後數小時出現不褪色紫斑並快速擴散，血壓偏低、意識混亂，被緊急送醫。",
+    "vitals": {
+      "temp": [
+        38.8,
+        40.0
+      ],
+      "hr": [
+        122,
+        148
+      ],
+      "sbp": [
+        78,
+        96
+      ],
+      "dbp": [
+        44,
+        60
+      ],
+      "spo2": [
+        92,
+        97
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "病程進展",
+        "cost": 5,
+        "result": "昨晚喉嚨痛發燒，今晨頭痛，數小時內紫斑擴散並變得嗜睡。"
+      },
+      {
+        "id": "h2",
+        "label": "皮疹特徵",
+        "cost": 5,
+        "result": "先是小紅點，很快變成按壓不褪色的紫斑，分布於四肢與軀幹。"
+      },
+      {
+        "id": "h3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "畏光、頸部痠、嘔吐，手腳冰冷，無咳嗽腹瀉。"
+      },
+      {
+        "id": "h4",
+        "label": "接觸史",
+        "cost": 5,
+        "result": "住學生宿舍，同樓層有人近期發燒住院，密切接觸者多。"
+      },
+      {
+        "id": "h5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "平時健康，無藥物過敏，無新藥或食物暴露。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識與灌流",
+        "cost": 10,
+        "result": "混亂嗜睡，皮膚濕冷，微血管回充時間延長。"
+      },
+      {
+        "id": "e2",
+        "label": "皮膚紫斑",
+        "cost": 10,
+        "result": "多處不褪色瘀斑與紫斑，部分融合，無水腫或喘鳴。"
+      },
+      {
+        "id": "e3",
+        "label": "腦膜徵象",
+        "cost": 10,
+        "result": "頸部輕微僵硬，畏光，無局灶神經缺損。"
+      },
+      {
+        "id": "e4",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心跳快、呼吸急促，肺部無哮鳴，血壓低。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-meningococcal-sepsis-diff-1",
+      "name": "過敏性休克",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與過敏性休克重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-meningococcal-sepsis-diff-2",
+      "name": "敗血症其他源",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與敗血症其他源重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-meningococcal-sepsis-diff-3",
+      "name": "血小板低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與血小板低下重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-meningococcal-sepsis-diff-4",
+      "name": "血管炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與血管炎重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "meningococcal-sepsis",
+    "name": "腦膜炎雙球菌敗血症",
+    "englishName": "Meningococcal sepsis",
+    "keyClues": [
+      "不褪色紫斑",
+      "休克",
+      "頭痛"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "抗生素前已抽血培養，初步結果待回報。",
+      "interpretation": "確認病原需培養，但治療不可等待。"
+    },
+    {
+      "id": "inv-2",
+      "name": "乳酸與靜脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "乳酸明顯升高，代謝性酸中毒。",
+      "interpretation": "顯示組織灌流不足與休克嚴重度。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC 與凝血功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "血小板下降，凝血時間延長，纖維蛋白原偏低。",
+      "interpretation": "支持消耗性凝血異常，解釋紫斑擴散。"
+    },
+    {
+      "id": "inv-4",
+      "name": "生化與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "肌酸酐上升，電解質異常，血糖偏低。",
+      "interpretation": "敗血症已影響腎臟與代謝。"
+    },
+    {
+      "id": "inv-5",
+      "name": "床邊血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血糖偏低。",
+      "interpretation": "需校正並持續監測，避免加重意識障礙。"
+    },
+    {
+      "id": "inv-6",
+      "name": "皮膚病灶拭子／PCR（評估）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 90,
+      "result": "已採檢送分子檢測。",
+      "interpretation": "抗生素後培養陰性時，分子檢測可協助確認病原。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即給經驗性抗生素並啟動敗血症處置：輸液復甦、監測灌流，必要時升壓藥。",
+      "持續監測血壓、乳酸、尿量與紫斑擴散，儘早重症會診。",
+      "隔離並通報評估，安排密切接觸者預防性抗生素評估。"
+    ],
+    "avoid": [
+      "不要等待培養或腰穿才給抗生素",
+      "血流動力學不穩時避免腰穿"
+    ],
+    "consultation": [
+      "感染科",
+      "重症醫學"
+    ],
+    "disposition": "加護病房住院，休克與凝血異常監測",
+    "followUp": [
+      "接觸者追蹤與預防",
+      "肢端灌流與皮膚壞死追蹤"
+    ],
+    "redFlags": [
+      "紫斑快速擴大或肢端變黑",
+      "血壓持續下降或尿量減少",
+      "意識惡化"
+    ]
+  },
+  "explanation": "年輕宿舍族群、突發高燒、不褪色紫斑快速擴散合併休克與凝血異常，是腦膜炎雙球菌敗血症的危險組合；無水腫喘鳴使過敏性休克較不像，紫斑與休克也非單純血小板低下可解釋。必須立即抗生素與敗血症復甦，並處理接觸者預防。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management",
+      "publisher": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng240/chapter/Rationale-and-impact",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

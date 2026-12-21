@@ -1,0 +1,291 @@
+{
+  "id": "family-medicine-catalog-delirium-elderly",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "住院後急性混亂日夜顛倒",
+  "chiefComplaint": "「他住院兩天突然糊塗，日夜顛倒，注意力完全集中不了，有時清醒有時躁動。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "譫妄",
+    "急性混亂",
+    "老年急症",
+    "老年"
+  ],
+  "patient": {
+    "ageRange": [
+      75,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "輕度認知下降"
+    ],
+    "medications": [
+      "多種藥物",
+      "近期新增鎮靜藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡病患因感染住院後急性混亂、注意力差、意識波動與日夜顛倒。家屬說平常雖健忘但能溝通。",
+    "vitals": {
+      "temp": [
+        37.8,
+        38.6
+      ],
+      "hr": [
+        96,
+        118
+      ],
+      "sbp": [
+        112,
+        138
+      ],
+      "dbp": [
+        66,
+        86
+      ],
+      "spo2": [
+        92,
+        96
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發作時間",
+        "cost": 5,
+        "result": "兩天內急性變化，時好時壞。"
+      },
+      {
+        "id": "history-2",
+        "label": "注意力意識",
+        "cost": 5,
+        "result": "無法專注對話，嗜睡與躁動交替。"
+      },
+      {
+        "id": "history-3",
+        "label": "誘因感染",
+        "cost": 5,
+        "result": "發燒咳嗽、尿量減少，近期食慾差。"
+      },
+      {
+        "id": "history-4",
+        "label": "藥物變化",
+        "cost": 5,
+        "result": "新增安眠與抗膽鹼藥物。"
+      },
+      {
+        "id": "history-5",
+        "label": "排泄疼痛",
+        "cost": 5,
+        "result": "便秘兩天，排尿困難，疼痛未表達。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "意識注意力",
+        "cost": 10,
+        "result": "定向差，注意力測驗明顯異常。"
+      },
+      {
+        "id": "exam-2",
+        "label": "生命徵象",
+        "cost": 10,
+        "result": "體溫升高，心率快，血氧略低。"
+      },
+      {
+        "id": "exam-3",
+        "label": "身體檢查",
+        "cost": 10,
+        "result": "肺部囉音，下腹脹，脫水徵象。"
+      },
+      {
+        "id": "exam-4",
+        "label": "神經檢查",
+        "cost": 10,
+        "result": "無局灶無力，顫抖輕微。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-delirium-elderly-diff-1",
+      "name": "失智症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「住院後急性混亂日夜顛倒」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-delirium-elderly-diff-2",
+      "name": "憂鬱",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「住院後急性混亂日夜顛倒」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-delirium-elderly-diff-3",
+      "name": "精神病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「住院後急性混亂日夜顛倒」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-delirium-elderly-diff-4",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「住院後急性混亂日夜顛倒」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "delirium-elderly",
+    "name": "老年譫妄（感染/藥物誘發）",
+    "englishName": "Delirium in older adults",
+    "keyClues": [
+      "急性發作與波動",
+      "注意力障礙",
+      "感染藥物等誘因"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "CAM 譫妄評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "急性波動、注意力差合併意識改變。",
+      "interpretation": "支持譫妄而非單純失智。"
+    },
+    {
+      "id": "inv-2",
+      "name": "感染評估與培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球 CRP 升高，尿液異常，胸部影像浸潤。",
+      "interpretation": "尋找誘因。"
+    },
+    {
+      "id": "inv-3",
+      "name": "電解質血糖腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鈉偏低、脫水、腎功能上升。",
+      "interpretation": "可逆代謝因素。"
+    },
+    {
+      "id": "inv-4",
+      "name": "用藥檢視",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "新增鎮靜與抗膽鹼藥物。",
+      "interpretation": "藥物誘因處理。"
+    },
+    {
+      "id": "inv-5",
+      "name": "膀胱與腸道評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "尿滯留與便秘存在。",
+      "interpretation": "常見誘因。"
+    },
+    {
+      "id": "inv-6",
+      "name": "神經影像評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "無局灶徵象，暫不需緊急影像。",
+      "interpretation": "有局灶或外傷時再做。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即尋找並治療誘因：感染、脫水、電解質、尿滯留便秘與藥物。",
+      "非藥物定向、家人陪伴、眼鏡助聽器、規律日夜節律，避免約束。",
+      "密切監測生命徵象與意識，必要時急診或住院治療。"
+    ],
+    "avoid": [
+      "避免身體約束",
+      "避免常規鎮靜藥掩蓋誘因"
+    ],
+    "consultation": [
+      "老年醫學",
+      "急診或住院團隊"
+    ],
+    "disposition": "急診或住院評估治療；不可只門診觀察。",
+    "followUp": [
+      "每日追蹤意識與誘因改善",
+      "出院後認知追蹤"
+    ],
+    "redFlags": [
+      "意識惡化或呼吸困難",
+      "發燒持續",
+      "局灶無力言語不清"
+    ]
+  },
+  "explanation": "急性波動、注意力障礙與多重誘因是譫妄核心，與失智的慢性漸進不同。憂鬱反應慢但意識清，精神病注意力較保留，中風多局灶。治療誘因與支持性照護優先。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "失智症者的精神行為症狀與問題，只需吃藥就好了?",
+      "publisher": "衛生福利部國民健康署",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=13504",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

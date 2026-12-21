@@ -1,0 +1,291 @@
+{
+  "id": "inpatient-catalog-stoma-necrosis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "造口顏色變紫黑、輸出變少",
+  "chiefComplaint": "造口手術後第 2 天，造口由粉紅變紫黑，造口袋幾乎沒有輸出，病人腹痛。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "造口",
+    "術後急症",
+    "傷口",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "大腸造口術後第 2 天"
+    ],
+    "medications": [
+      "術後抗生素",
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "大腸造口術後第 2 天，護理師發現造口顏色暗紫、表面乾燥，病人腹脹疼痛，造口輸出明顯減少。",
+    "vitals": {
+      "temp": [
+        37.6,
+        38.2
+      ],
+      "hr": [
+        104,
+        120
+      ],
+      "sbp": [
+        98,
+        118
+      ],
+      "dbp": [
+        58,
+        74
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        17,
+        23
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "造口顏色",
+        "cost": 5,
+        "result": "術後當天粉紅濕潤，今早變紫黑。"
+      },
+      {
+        "id": "h2",
+        "label": "輸出情形",
+        "cost": 5,
+        "result": "造口輸出由液體糞便變為幾乎無輸出。"
+      },
+      {
+        "id": "h3",
+        "label": "腹部症狀",
+        "cost": 5,
+        "result": "腹脹疼痛加劇，噁心。"
+      },
+      {
+        "id": "h4",
+        "label": "發燒症狀",
+        "cost": 5,
+        "result": "低燒，傷口疼痛。"
+      },
+      {
+        "id": "h5",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "口渴、尿量減少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "造口視診",
+        "cost": 10,
+        "result": "造口紫黑色、乾燥，黏膜失去光澤。"
+      },
+      {
+        "id": "e2",
+        "label": "造口觸診",
+        "cost": 10,
+        "result": "造口冰冷，針刺無出血反應（外科評估）。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹脹壓痛，腸音弱。"
+      },
+      {
+        "id": "e4",
+        "label": "造口周圍皮膚",
+        "cost": 10,
+        "result": "周圍皮膚紅腫，造口袋貼合不良。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-stoma-necrosis-diff-1",
+      "name": "造口水腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-stoma-necrosis-diff-2",
+      "name": "造口脫垂",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-stoma-necrosis-diff-3",
+      "name": "吻合口漏",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-stoma-necrosis-diff-4",
+      "name": "腸阻塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "stoma-necrosis",
+    "name": "造口壞死",
+    "englishName": "Stoma necrosis",
+    "keyClues": [
+      "造口缺血",
+      "輸出減少",
+      "腹痛"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "造口床邊檢查",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "造口全層顏色暗紫，缺血範圍深及筋膜下。",
+      "interpretation": "判斷壞死深度決定是否緊急修訂。"
+    },
+    {
+      "id": "inv2",
+      "name": "血乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "乳酸 3.1 mmol/L。",
+      "interpretation": "腸道缺血與灌流不足指標。"
+    },
+    {
+      "id": "inv3",
+      "name": "腹部電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "造口腸段壁增厚、顯影減弱，腹腔少量積液。",
+      "interpretation": "評估缺血範圍與腹腔併發症。"
+    },
+    {
+      "id": "inv4",
+      "name": "血液常規與 CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "WBC 與 CRP 上升。",
+      "interpretation": "感染與組織壞死反應。"
+    },
+    {
+      "id": "inv5",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐上升。",
+      "interpretation": "脫水與器官功能評估。"
+    },
+    {
+      "id": "inv6",
+      "name": "血液培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "培養送檢中。",
+      "interpretation": "評估血流感染。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即通知外科緊急評估造口缺血深度。",
+      "禁食、輸液、抗生素，準備修訂造口手術。",
+      "密切監測腹痛、發燒與血流動力，警戒腸穿孔。"
+    ],
+    "avoid": [
+      "僅觀察造口顏色變化",
+      "自行修剪造口組織"
+    ],
+    "consultation": [
+      "大腸直腸外科",
+      "造口治療師"
+    ],
+    "disposition": "手術修訂後住院監測造口功能。",
+    "followUp": [
+      "造口顏色與輸出量",
+      "營養與造口照護衛教"
+    ],
+    "redFlags": [
+      "腹痛加劇或腹膜炎徵象",
+      "高燒低血壓",
+      "造口完全變黑惡臭"
+    ]
+  },
+  "explanation": "造口術後顏色由粉紅變紫黑、乾燥冰冷、輸出減少合併腹痛乳酸上升，指向造口缺血壞死。造口水腫顏色仍粉紅腫脹，脫垂則腸段突出但血流正常。處置需外科緊急評估與可能修訂。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "達文西大腸直腸手術：骨盆腔深處微創治療與神經功能保護",
+      "publisher": "臺北市立萬芳醫院",
+      "url": "https://www.wanfang.gov.tw/departments/education/post/1de875fd30bd0d9c",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

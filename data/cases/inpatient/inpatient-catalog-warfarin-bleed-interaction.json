@@ -1,0 +1,289 @@
+{
+  "id": "inpatient-catalog-warfarin-bleed-interaction",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "新抗生素後血尿牙齦出血",
+  "chiefComplaint": "開始新抗生素幾天後，尿變紅、牙齦一直流血。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "藥物不良反應",
+    "出血",
+    "抗凝",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "心房顫動"
+    ],
+    "medications": [
+      "抗凝藥",
+      "新用抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡患者長期抗凝治療穩定，住院新用抗生素與食慾差數日後，INR飆高、血尿與牙齦出血。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        92,
+        112
+      ],
+      "sbp": [
+        116,
+        140
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "抗凝背景",
+        "cost": 5,
+        "result": "抗凝藥劑量長期穩定，INR過去在目標範圍。"
+      },
+      {
+        "id": "h2",
+        "label": "新藥時序",
+        "cost": 5,
+        "result": "5天前開始新抗生素，食慾差、綠色蔬菜攝取少。"
+      },
+      {
+        "id": "h3",
+        "label": "出血症狀",
+        "cost": 5,
+        "result": "血尿、牙齦出血、皮膚瘀青增加。"
+      },
+      {
+        "id": "h4",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "無發燒加重、無腰痛排尿痛，無黑便。"
+      },
+      {
+        "id": "h5",
+        "label": "合併藥物",
+        "cost": 5,
+        "result": "無止痛藥或酒精，肝功能過去正常。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "皮膚口腔",
+        "cost": 10,
+        "result": "多處瘀青，牙齦滲血。"
+      },
+      {
+        "id": "e2",
+        "label": "腹部",
+        "cost": 10,
+        "result": "柔軟無壓痛，膀胱不脹。"
+      },
+      {
+        "id": "e3",
+        "label": "神經",
+        "cost": 10,
+        "result": "意識清楚，無頭痛嘔吐。"
+      },
+      {
+        "id": "e4",
+        "label": "循環",
+        "cost": 10,
+        "result": "血壓穩定，心律不規則。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-warfarin-bleed-interaction-diff-1",
+      "name": "DIC",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-warfarin-bleed-interaction-diff-2",
+      "name": "肝衰竭",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-warfarin-bleed-interaction-diff-3",
+      "name": "血小板低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-warfarin-bleed-interaction-diff-4",
+      "name": "泌尿道病灶",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "warfarin-bleed-interaction",
+    "name": "Warfarin 與抗生素交互作用出血",
+    "englishName": "Warfarin-antibiotic interaction bleeding",
+    "keyClues": [
+      "INR 延遲上升",
+      "維生素K攝取少",
+      "交互作用藥"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "凝血功能INR",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "INR 6.8，遠高於目標。",
+      "interpretation": "抗凝效果過強解釋出血傾向。"
+    },
+    {
+      "id": "inv2",
+      "name": "全血球計數",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血紅素輕降，血小板正常。",
+      "interpretation": "出血量與血小板狀態評估。"
+    },
+    {
+      "id": "inv3",
+      "name": "肝功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肝酵素與膽紅素正常，白蛋白略低。",
+      "interpretation": "較不支持肝衰竭主因。"
+    },
+    {
+      "id": "inv4",
+      "name": "藥物清單核對",
+      "category": "history",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "新抗生素與抗凝藥有已知交互作用，維生素K攝取減少。",
+      "interpretation": "延遲INR上升時序吻合。"
+    },
+    {
+      "id": "inv5",
+      "name": "尿液檢查",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血尿，無明顯膿尿或結石證據。",
+      "interpretation": "泌尿病灶仍需追蹤但先處理凝血。"
+    },
+    {
+      "id": "inv6",
+      "name": "纖維蛋白原與D-dimer",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "纖維蛋白原正常。",
+      "interpretation": "較不支持消耗性凝血病變。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "暫停或調整抗凝藥，依出血嚴重度評估維生素K與逆轉治療原則",
+      "監測血紅素、INR與出血部位，評估輸血需求",
+      "藥師檢討交互作用，規劃抗生素與抗凝替代方案"
+    ],
+    "disposition": "病房密切監測出血與INR，穩定後調整長期抗凝計畫",
+    "avoid": [
+      "避免繼續交互作用藥未監測INR",
+      "避免肌肉注射或侵入處置未評估凝血"
+    ],
+    "consultation": [
+      "藥師",
+      "血液科",
+      "泌尿科（血尿持續時）"
+    ],
+    "followUp": [
+      "INR與血紅素趨勢",
+      "抗凝重啟時機與衛教"
+    ],
+    "redFlags": [
+      "大量血尿或血塊阻塞",
+      "頭痛意識改變",
+      "血壓下降"
+    ]
+  },
+  "explanation": "穩定抗凝在新抗生素與維生素K攝取減少後INR延遲飆高並出血，血小板與肝功能正常，指向藥物交互作用而非消耗性凝血病變或肝衰竭。處置依出血嚴重度停藥、逆轉評估與監測，並預防再發生。",
+  "sources": [
+    {
+      "title": "扶桑肝素鈉注射劑藥品仿單",
+      "publisher": "衛生福利部食品藥物管理署藥品仿單查詢",
+      "url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_deef4d3e-2e8d-4852-8f0d-3e7f1ecfafb8?c=2",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

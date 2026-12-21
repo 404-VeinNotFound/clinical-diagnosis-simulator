@@ -1,0 +1,292 @@
+{
+  "id": "emergency-catalog-beta-blocker-overdose",
+  "version": 1,
+  "setting": "emergency",
+  "title": "藥物過量後低血壓心跳慢與意識差",
+  "chiefComplaint": "家屬：「他吃了整包降血壓藥，現在叫不太醒，血壓很低、心跳很慢。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "中毒",
+    "休克",
+    "心跳過緩",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      60
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "憂鬱症"
+    ],
+    "medications": [
+      "乙型阻斷劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人疑似服用過量乙型阻斷劑送醫，低血壓、心跳緩慢、意識嗜睡，皮膚濕冷。",
+    "vitals": {
+      "temp": [
+        35.9,
+        36.7
+      ],
+      "hr": [
+        36,
+        54
+      ],
+      "sbp": [
+        72,
+        94
+      ],
+      "dbp": [
+        40,
+        58
+      ],
+      "spo2": [
+        92,
+        97
+      ],
+      "rr": [
+        10,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "服藥經過",
+        "cost": 5,
+        "result": "家人發現藥包空了，疑似一次服用多顆乙型阻斷劑。"
+      },
+      {
+        "id": "h2",
+        "label": "症狀進展",
+        "cost": 5,
+        "result": "頭暈嗜睡逐漸意識差，噁心嘔吐一次。"
+      },
+      {
+        "id": "h3",
+        "label": "共同服用",
+        "cost": 5,
+        "result": "可能同時喝酒，未知其他藥物。"
+      },
+      {
+        "id": "h4",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "高血壓、憂鬱症，曾表達自傷想法。"
+      },
+      {
+        "id": "h5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無抽搐發燒，無胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識與灌流",
+        "cost": 10,
+        "result": "嗜睡反應慢，皮膚濕冷，微血管回充慢。"
+      },
+      {
+        "id": "e2",
+        "label": "心臟聽診",
+        "cost": 10,
+        "result": "心跳緩慢，無雜音，血壓低。"
+      },
+      {
+        "id": "e3",
+        "label": "呼吸檢查",
+        "cost": 10,
+        "result": "呼吸稍慢，肺部清澈。"
+      },
+      {
+        "id": "e4",
+        "label": "瞳孔與神經",
+        "cost": 10,
+        "result": "瞳孔正常大小，無局灶無力。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-beta-blocker-overdose-diff-1",
+      "name": "心因性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與心因性休克重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-beta-blocker-overdose-diff-2",
+      "name": "敗血症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與敗血症重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-beta-blocker-overdose-diff-3",
+      "name": "高血鉀",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與高血鉀重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-beta-blocker-overdose-diff-4",
+      "name": "鴉片中毒",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與鴉片中毒重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "beta-blocker-overdose",
+    "name": "乙型阻斷劑過量休克",
+    "englishName": "Beta-blocker overdose",
+    "keyClues": [
+      "低血糖可能",
+      "QRS寬依藥物",
+      "休克"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "床邊血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血糖偏低。",
+      "interpretation": "乙型阻斷劑過量可致低血糖，需校正監測。"
+    },
+    {
+      "id": "inv-2",
+      "name": "ECG 連續監測",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心跳過緩，PR 延長，QRS 輕微增寬。",
+      "interpretation": "傳導抑制徵象，依藥物種類而異。"
+    },
+    {
+      "id": "inv-3",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "鉀正常，腎功能輕微異常。",
+      "interpretation": "排除高血鉀造成心跳慢。"
+    },
+    {
+      "id": "inv-4",
+      "name": "靜脈血氣與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "乳酸升高，代謝性酸中毒。",
+      "interpretation": "休克灌流不足。"
+    },
+    {
+      "id": "inv-5",
+      "name": "藥物史與藥包核對",
+      "category": "history",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 15,
+      "result": "確認乙型阻斷劑種類與數量，評估長效製劑。",
+      "interpretation": "影響觀察時間與治療選擇。"
+    },
+    {
+      "id": "inv-6",
+      "name": "其他毒物篩檢評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "乙醇與常見共服藥物送檢。",
+      "interpretation": "排除混合中毒。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即監測氣道呼吸循環，給輸液與升壓藥支持，校正低血糖。",
+      "毒物科指導下評估 glucagon、高劑量胰島素葡萄糖、鈣劑或脂肪乳等治療。",
+      "加護監測長效藥物延遲惡化，評估心臟節律支持與精神科自傷風險。"
+    ],
+    "avoid": [
+      "不要只靠 atropine 期待完全逆轉",
+      "不要低估長效製劑延遲惡化提早出院"
+    ],
+    "consultation": [
+      "毒物科",
+      "重症醫學",
+      "精神科"
+    ],
+    "disposition": "加護病房住院，持續心律血壓監測",
+    "followUp": [
+      "藥物安全與自傷風險評估",
+      "血壓藥調整"
+    ],
+    "redFlags": [
+      "血壓心跳持續下降",
+      "意識惡化或抽搐",
+      "血糖再次下降"
+    ]
+  },
+  "explanation": "藥物過量史、低血壓心跳慢、意識差與低血糖，符合乙型阻斷劑中毒休克；鉀正常區別高血鉀。處置需毒物科指導的升壓與代謝支持、加護監測與自傷評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2019 台灣急診醫學會可信賴專業活動(EPAs)第一版",
+      "publisher": "台灣急診醫學會",
+      "url": "https://tsem.blob.core.windows.net/newscontainer/%E5%8F%B0%E7%81%A3%E6%80%A5%E8%A8%BA%E9%86%AB%E5%AD%B8%E6%9C%83EPAs(%E5%85%AC%E5%91%8A).pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

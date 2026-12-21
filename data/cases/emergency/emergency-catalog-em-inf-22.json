@@ -1,0 +1,287 @@
+{
+  "id": "emergency-catalog-em-inf-22",
+  "version": 1,
+  "setting": "emergency",
+  "title": "發燒喘促又變得混亂",
+  "chiefComplaint": "「他今天突然很喘、叫不太醒，講話也亂七八糟。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "感染",
+    "敗血症",
+    "NEWS2",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "疑似呼吸道感染"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家屬帶來一位疑似感染的病人：這兩天咳嗽、發燒，今天呼吸明顯變快、嘴唇發紫，心跳很快，而且開始答非所問。護理師量測後發現多項生命徵象同時異常，警示分數偏高。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.6
+      ],
+      "hr": [
+        112,
+        132
+      ],
+      "sbp": [
+        92,
+        112
+      ],
+      "dbp": [
+        54,
+        70
+      ],
+      "spo2": [
+        88,
+        93
+      ],
+      "rr": [
+        26,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "兩天前開始咳嗽、畏寒發燒，今天喘促明顯加重。"
+      },
+      {
+        "id": "h2",
+        "label": "意識變化",
+        "cost": 5,
+        "result": "原本清楚，今早開始混亂、嗜睡，家人叫喚反應遲鈍。"
+      },
+      {
+        "id": "h3",
+        "label": "呼吸與胸部症狀",
+        "cost": 5,
+        "result": "呼吸急促、痰量增加，無明顯胸痛。"
+      },
+      {
+        "id": "h4",
+        "label": "其他感染線索",
+        "cost": 5,
+        "result": "無排尿灼痛與腹痛，皮膚無新疹子。"
+      },
+      {
+        "id": "h5",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "有高血壓，近期未使用鎮靜藥或新藥物。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識與呼吸",
+        "cost": 10,
+        "result": "嗜睡但可喚醒，說話斷續，呼吸費力。"
+      },
+      {
+        "id": "e2",
+        "label": "胸部聽診",
+        "cost": 10,
+        "result": "雙側呼吸音粗，右下肺有濕囉音。"
+      },
+      {
+        "id": "e3",
+        "label": "循環與皮膚",
+        "cost": 10,
+        "result": "四肢偏涼、微血管回填延遲，皮膚無紫斑。"
+      },
+      {
+        "id": "e4",
+        "label": "腹部與泌尿",
+        "cost": 10,
+        "result": "腹部柔軟，無恥骨上壓痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-inf-22-diff-1",
+      "name": "焦慮過度換氣",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與焦慮過度換氣重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-inf-22-diff-2",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與肺栓塞重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-inf-22-diff-3",
+      "name": "心衰竭",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與心衰竭重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-inf-22-diff-4",
+      "name": "藥物作用",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與藥物作用重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-inf-22",
+    "name": "高NEWS2疑似敗血症",
+    "englishName": "Suspected sepsis with high NEWS2",
+    "keyClues": [
+      "NEWS2上升",
+      "新意識混亂",
+      "呼吸與循環異常"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "完整生命徵象與 NEWS2 評分",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "呼吸、血氧、心跳、血壓、體溫與意識多項異常，總分落在高風險區間。",
+      "interpretation": "高分提示病情惡化風險高，需立即資深醫師評估與密切重評。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "乳酸明顯升高。",
+      "interpretation": "支持組織灌流不足，需復甦並追蹤清除情形。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血液培養（抗生素前）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "已抽取兩套送檢，結果待回。",
+      "interpretation": "先抽培養再給抗生素，不可因此延誤治療。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CBC、CRP 與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球與 CRP 上升，肌酸酐較基準上升。",
+      "interpretation": "支持急性感染合併器官功能受影響。"
+    },
+    {
+      "id": "inv-5",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "右下肺葉浸潤影。",
+      "interpretation": "指向肺部為可能感染來源。"
+    },
+    {
+      "id": "inv-6",
+      "name": "尿液分析與尿量監測",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "尿液無明顯膿尿，留置導尿後尿量偏少。",
+      "interpretation": "泌尿來源較不像，少尿提示灌流不足。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即啟動高風險感染處置流程：監測、給氧、建立靜脈通路並請資深醫師評估。",
+      "抽培養與乳酸後，依風險分層時限儘速給予經驗性抗生素與輸液復甦。",
+      "頻繁重評生命徵象、意識與尿量，反應不佳時升級照護層級。"
+    ],
+    "avoid": [
+      "不要因等待影像或培養結果而延誤抗生素",
+      "不要只用退燒藥觀察而未重評灌流"
+    ],
+    "consultation": [
+      "重症醫學科（評估加護需求）",
+      "感染科（依來源與抗藥風險）"
+    ],
+    "disposition": "急診復甦區留觀處置後住院，必要時加護病房",
+    "followUp": [
+      "追蹤乳酸清除、培養結果與抗生素降階",
+      "尋找並控制感染來源"
+    ],
+    "redFlags": [
+      "血壓持續下降或意識惡化",
+      "血氧下降、呼吸衰竭",
+      "尿量持續減少"
+    ]
+  },
+  "explanation": "疑似感染加上呼吸急促、低血氧、心跳快、新意識混亂與乳酸升高，整體警示分數高，符合高 NEWS2 疑似敗血症，需在時限內給抗生素、輸液並重評。肺栓塞與心衰竭也會喘，但發燒、肺部浸潤與感染線索使感染合併器官功能異常更合理；焦慮過度換氣不會造成低血氧與混亂。下一步是來源控制、培養追蹤與升級監測。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2022 exceptional surveillance of sepsis NG51",
+      "publisher": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng253/resources/2022-exceptional-surveillance-of-sepsis-recognition-diagnosis-and-early-management-nice-guideline-ng51-pdf-20139833671621",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

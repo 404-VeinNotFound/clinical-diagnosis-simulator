@@ -1,0 +1,266 @@
+{
+  "id": "inpatient-catalog-pd-peritonitis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "透析液混濁與腹痛",
+  "chiefComplaint": "「引流出來的透析液變混濁，肚子也痛。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "透析",
+    "住院併發症",
+    "感染",
+    "腹痛"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "末期腎臟病腹膜透析",
+      "糖尿病"
+    ],
+    "medications": [
+      "胰島素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "腹膜透析病患住院中發現引流液混濁、腹痛與發燒，引流速度變差，出口處輕微紅。",
+    "vitals": {
+      "temp": [
+        37.9,
+        38.9
+      ],
+      "hr": [
+        98,
+        120
+      ],
+      "sbp": [
+        112,
+        138
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "透析液外觀",
+        "cost": 5,
+        "result": "今晨引流液明顯混濁，有絮狀物。"
+      },
+      {
+        "id": "h2",
+        "label": "腹痛性質",
+        "cost": 5,
+        "result": "全腹悶痛，活動與引流時加重。"
+      },
+      {
+        "id": "h3",
+        "label": "換液操作",
+        "cost": 5,
+        "result": "近日換液時曾有管路污染疑慮。"
+      },
+      {
+        "id": "h4",
+        "label": "腸胃症狀",
+        "cost": 5,
+        "result": "輕度腹瀉，無血便或劇烈局部痛。"
+      },
+      {
+        "id": "h5",
+        "label": "出口狀況",
+        "cost": 5,
+        "result": "出口輕微紅，無膿。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "全腹壓痛，輕微反彈痛，腸音減弱。"
+      },
+      {
+        "id": "e2",
+        "label": "透析液",
+        "cost": 10,
+        "result": "混濁，引流量減少。"
+      },
+      {
+        "id": "e3",
+        "label": "出口與隧道",
+        "cost": 10,
+        "result": "出口輕紅，隧道無明顯壓痛。"
+      },
+      {
+        "id": "e4",
+        "label": "全身狀態",
+        "cost": 10,
+        "result": "發燒心跳快，血壓尚穩。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-pd-peritonitis-diff-1",
+      "name": "腸穿孔",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-pd-peritonitis-diff-2",
+      "name": "闌尾炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-pd-peritonitis-diff-3",
+      "name": "導管阻塞",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-pd-peritonitis-diff-4",
+      "name": "化學性腹膜炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "pd-peritonitis",
+    "name": "腹膜透析腹膜炎",
+    "englishName": "Peritoneal dialysis-associated peritonitis",
+    "keyClues": [
+      "透析液混濁",
+      "腹痛與發燒",
+      "引流變差",
+      "換液污染疑慮"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "透析液細胞計數與培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球明顯上升以嗜中性球為主，培養待結果。",
+      "interpretation": "是診斷核心，抗生素前先留檢體。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血培養與 CBC/CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球與 CRP 上升。",
+      "interpretation": "評估全身感染嚴重度。"
+    },
+    {
+      "id": "inv-3",
+      "name": "透析液革蘭氏染色",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "見革蘭氏陽性球菌。",
+      "interpretation": "初步指導經驗性治療。"
+    },
+    {
+      "id": "inv-4",
+      "name": "出口與隧道評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "出口輕紅無膿，隧道無壓痛。",
+      "interpretation": "評估是否合併出口感染。"
+    },
+    {
+      "id": "inv-5",
+      "name": "腹部影像（視需要）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "無游離空氣或明顯腸阻塞。",
+      "interpretation": "腹痛局部化時排除穿孔。"
+    },
+    {
+      "id": "inv-6",
+      "name": "電解質與血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "血糖偏高，鉀正常。",
+      "interpretation": "透析與感染期間監測。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "留取透析液檢體後，依指引儘速開始腹腔內抗生素",
+      "腎臟科諮詢，監測引流液清澈度、腹痛與發燒",
+      "加強換液無菌技術檢討與出口照護"
+    ],
+    "disposition": "住院治療與監測",
+    "avoid": [
+      "勿未留檢體即丟棄混濁透析液",
+      "勿延誤抗生素等待培養結果"
+    ],
+    "consultation": [
+      "腎臟科",
+      "外科（疑穿孔或惡化時）",
+      "感染科（視培養）"
+    ],
+    "followUp": [
+      "透析液細胞數與培養追蹤",
+      "換液技術再教育"
+    ],
+    "redFlags": [
+      "腹痛加劇、血壓下降",
+      "引流液持續混濁或培養特殊菌種"
+    ]
+  },
+  "explanation": "混濁透析液、腹痛、發燒是腹膜透析相關腹膜炎的經典三聯徵，透析液白血球上升可確認。腸穿孔與闌尾炎疼痛較局部且可能有影像證據；導管阻塞以引流問題為主無發炎；化學性腹膜炎培養陰性且細胞型態不同。先留檢體、儘速腹腔內抗生素。",
+  "sources": [
+    {
+      "title": "認識腹膜透析相關炎症的判別與基本處置",
+      "publisher": "義大醫院",
+      "url": "https://edhg.edah.org.tw/ori_web/ED/files/%E8%A1%9B%E6%95%99%E5%96%AE%E5%BC%B5/%E8%AD%B7%E7%90%86/HA-1-0206(2)%E8%AA%8D%E8%AD%98%E8%85%B9%E8%86%9C%E9%80%8F%E6%9E%90%E7%9B%B8%E9%97%9C%E7%82%8E%E7%97%87%E7%9A%84%E5%88%A4%E5%88%A5%E8%88%87%E5%9F%BA%E6%9C%AC%E8%99%95%E7%BD%AE.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

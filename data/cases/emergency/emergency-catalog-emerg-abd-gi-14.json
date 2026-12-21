@@ -1,0 +1,291 @@
+{
+  "id": "emergency-catalog-emerg-abd-gi-14",
+  "version": 1,
+  "setting": "emergency",
+  "title": "巨大腹脹腹痛無法排氣",
+  "chiefComplaint": "「他肚子突然脹得很大，痛到不行，也放不出屁。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腹部",
+    "腸阻塞",
+    "扭轉"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "male",
+    "background": [
+      "慢性便秘",
+      "神經疾病"
+    ],
+    "medications": [
+      "軟便藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "長照機構高齡男性慢性便秘，突發巨大腹脹、腹痛與無法排氣，叩診鼓音，送急診。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.5
+      ],
+      "hr": [
+        100,
+        130
+      ],
+      "sbp": [
+        100,
+        140
+      ],
+      "dbp": [
+        60,
+        90
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "腹脹時間軸",
+        "cost": 5,
+        "result": "一日內腹脹快速加重，無法排氣排便。"
+      },
+      {
+        "id": "history-2",
+        "label": "便秘背景",
+        "cost": 5,
+        "result": "慢性便秘、活動量低，長期軟便藥。"
+      },
+      {
+        "id": "history-3",
+        "label": "疼痛特徵",
+        "cost": 5,
+        "result": "左下腹悶痛，腹脹不成比例。"
+      },
+      {
+        "id": "history-4",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "噁心少量嘔吐，無血便體重驟減。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "神經疾病臥床，無腹部手術。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "巨大腹脹，叩診鼓音，左下腹壓痛，無瀰漫反彈。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腸鳴音",
+        "cost": 10,
+        "result": "腸鳴減弱。"
+      },
+      {
+        "id": "exam-3",
+        "label": "肛門指診",
+        "cost": 10,
+        "result": "直腸空虛，無血便。"
+      },
+      {
+        "id": "exam-4",
+        "label": "一般灌流",
+        "cost": 10,
+        "result": "黏膜乾，心跳快，灌流邊緣。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-emerg-abd-gi-14-diff-1",
+      "name": "大腸癌阻塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "大腸阻塞可重疊"
+      ],
+      "opposingFeatures": [
+        "突發巨大腹脹與影像咖啡豆徵象區分"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-14-diff-2",
+      "name": "Ogilvie症候群",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "大腸擴張可重疊"
+      ],
+      "opposingFeatures": [
+        "CT 漩渦徵象與乙狀結腸擴張區分"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-14-diff-3",
+      "name": "糞便嵌塞",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "便秘腹脹可重疊"
+      ],
+      "opposingFeatures": [
+        "巨大腹脹無法排氣程度不同"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-14-diff-4",
+      "name": "盲腸扭轉",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "扭轉阻塞可重疊"
+      ],
+      "opposingFeatures": [
+        "影像位置區分盲腸或乙狀"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "emerg-abd-gi-14",
+    "name": "乙狀結腸扭轉",
+    "englishName": "Sigmoid volvulus",
+    "keyClues": [
+      "高齡、慢性便秘或神經疾病",
+      "不成比例的巨大腹脹",
+      "X光咖啡豆徵象",
+      "CT漩渦徵象與乙狀結腸擴張"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "電解質、乳酸與 CBC",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "電解質異常，乳酸輕升，白血球輕升。",
+      "interpretation": "缺血與脫水評估。"
+    },
+    {
+      "id": "inv-2",
+      "name": "腹部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "巨大擴張腸袢，咖啡豆樣徵象。",
+      "interpretation": "扭轉初步影像線索。"
+    },
+    {
+      "id": "inv-3",
+      "name": "腹部 CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 60,
+      "result": "乙狀結腸擴張與漩渦徵象，無穿孔明顯。",
+      "interpretation": "確認扭轉並評估缺血。"
+    },
+    {
+      "id": "inv-4",
+      "name": "腎功能與凝血血型",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "腎功能上升，血型已備。",
+      "interpretation": "處置手術準備。"
+    },
+    {
+      "id": "inv-5",
+      "name": "心電圖 ECG",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "竇性心搏過速。",
+      "interpretation": "電解質與麻醉基線。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血氣分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輕度代謝性酸中毒。",
+      "interpretation": "灌流評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "輸液、禁食、電解質矯正，連續腹部檢查",
+      "無腹膜炎時緊急內視鏡復位與肛管減壓評估",
+      "腹膜炎或壞死時手術，復位後評估預防性切除"
+    ],
+    "avoid": [
+      "避免口服瀉劑或灌腸強行處理未評估扭轉",
+      "不可延誤腹膜炎手術評估"
+    ],
+    "consultation": [
+      "腸胃科",
+      "一般外科"
+    ],
+    "disposition": "住院（一般外科/腸胃科監測）",
+    "followUp": [
+      "復發預防與乙狀結腸切除評估",
+      "便秘與活動計畫"
+    ],
+    "redFlags": [
+      "腹痛加劇腹膜炎",
+      "發燒血壓下降血便",
+      "腹脹再加重"
+    ]
+  },
+  "explanation": "高齡慢性便秘、突發不成比例巨大腹脹無法排氣，X 光咖啡豆徵象與 CT 漩渦徵象指向乙狀結腸扭轉。大腸癌阻塞、Ogilvie 與糞便嵌塞需影像區分。無腹膜炎時內視鏡復位減壓，壞死腹膜炎時手術，復位後仍需預防復發評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "內視鏡治療乙狀結腸扭轉造成大腸阻塞",
+      "publisher": "TNN數位台灣地方新聞／衛生福利部臺南醫院",
+      "url": "https://news.tnn.tw/news/2016/12/news-110584",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與情境均為虛構合成，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與用藥處置原則。"
+  }
+}

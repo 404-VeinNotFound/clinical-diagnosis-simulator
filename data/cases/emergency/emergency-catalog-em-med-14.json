@@ -1,0 +1,295 @@
+{
+  "id": "emergency-catalog-em-med-14",
+  "version": 1,
+  "setting": "emergency",
+  "title": "尿量變少、水腫又倦怠",
+  "chiefComplaint": "「這幾天尿很少，腳腫起來，人很累，腰痛吃的藥還在吃。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "急性腎損傷",
+    "尿量減少",
+    "藥物組合",
+    "NSAID"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "膝關節退化疼痛"
+    ],
+    "medications": [
+      "利尿劑",
+      "ARB類降血壓藥",
+      "自行購買的NSAID"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一名高血壓長者長期服用利尿劑與ARB，期間因關節痛自行買消炎止痛藥，數日後尿量減少、下肢水腫與倦怠，就醫評估。",
+    "vitals": {
+      "temp": [
+        36.3,
+        37.1
+      ],
+      "hr": [
+        72,
+        96
+      ],
+      "sbp": [
+        132,
+        168
+      ],
+      "dbp": [
+        76,
+        98
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "服用消炎止痛藥約五天後尿量逐漸減少，腳踝水腫、倦怠加重。"
+      },
+      {
+        "id": "history-2",
+        "label": "用藥組合",
+        "cost": 5,
+        "result": "利尿劑與ARB照常服用，再加上自行購買的消炎止痛藥。"
+      },
+      {
+        "id": "history-3",
+        "label": "體液狀態",
+        "cost": 5,
+        "result": "近幾天喝水較少，天氣熱流汗多，體重略增加。"
+      },
+      {
+        "id": "history-4",
+        "label": "排尿症狀",
+        "cost": 5,
+        "result": "尿量少但無排尿疼痛、血尿或完全無尿；無發燒。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去腎臟史",
+        "cost": 5,
+        "result": "過去腎功能輕度不佳，無已知腎絲球疾病或尿路阻塞。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "體液與水腫",
+        "cost": 10,
+        "result": "雙下肢凹陷性水腫，頸靜脈未明顯怒張。"
+      },
+      {
+        "id": "exam-2",
+        "label": "血壓與灌流",
+        "cost": 10,
+        "result": "血壓偏高，黏膜略乾燥。"
+      },
+      {
+        "id": "exam-3",
+        "label": "腹部與膀胱",
+        "cost": 10,
+        "result": "腹部柔軟，膀胱未脹大，無腎區敲痛。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "肺部無明顯囉音，心律規則。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-med-14-diff-1",
+      "name": "腎前性脫水",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "脫水可造成腎前性損傷"
+      ],
+      "opposingFeatures": [
+        "三種藥物組合使腎灌流調節同時受阻，效應疊加"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-14-diff-2",
+      "name": "尿路阻塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "尿量減少需排除阻塞"
+      ],
+      "opposingFeatures": [
+        "無膀胱脹大，仍以超音波排除"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-14-diff-3",
+      "name": "腎絲球腎炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腎功能惡化原因之一"
+      ],
+      "opposingFeatures": [
+        "尿液無明顯血尿蛋白尿線索"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-14-diff-4",
+      "name": "心衰竭惡化",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "水腫與倦怠可重疊"
+      ],
+      "opposingFeatures": [
+        "無呼吸困難與肺囉音，時間軸與新藥吻合"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-med-14",
+    "name": "三重打擊組合致急性腎損傷",
+    "englishName": "Triple-whammy acute kidney injury",
+    "keyClues": [
+      "NSAID＋利尿劑＋ACEI/ARB",
+      "脫水背景",
+      "肌酸酐快速上升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 45,
+      "result": "肌酸酐較過去明顯上升，鉀離子偏高。",
+      "interpretation": "證實急性腎損傷並評估高血鉀風險。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "尿液檢查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "尿液濃縮，蛋白與血尿不明顯。",
+      "interpretation": "較支持血流動力學因素，不支持活動性腎絲球發炎。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "膀胱與腎臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "膀胱無尿滯留，腎臟無水腎。",
+      "interpretation": "排除尿路阻塞。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "血壓、體液狀態與用藥史核對",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "確認NSAID＋利尿劑＋ARB三者併用且水分攝取不足。",
+      "interpretation": "三重組合是本案核心機轉。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "CBC與白蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "輕度貧血，白蛋白大致正常。",
+      "interpretation": "評估慢性病背景與水腫原因。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "心電圖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "無高血鉀典型變化。",
+      "interpretation": "監測鉀離子對心臟的影響。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用NSAID，並評估暫停利尿劑與ARB等相關藥物。",
+      "輸液支持並監測尿量、血壓與電解質，追蹤肌酸酐趨勢。",
+      "會診腎臟科與藥師，制定病假用藥計畫與替代止痛方案。"
+    ],
+    "avoid": [
+      "不要繼續使用NSAID",
+      "不要自行加倍利尿劑處理水腫",
+      "不要忽略高血鉀監測"
+    ],
+    "consultation": [
+      "腎臟科",
+      "藥師"
+    ],
+    "disposition": "住院監測腎功能與尿量，待改善後出院追蹤",
+    "followUp": [
+      "出院後一至兩週追蹤腎功能與血壓藥調整",
+      "衛教止痛藥選擇須先諮詢藥師"
+    ],
+    "redFlags": [
+      "尿量持續減少或呼吸困難",
+      "胸悶心悸（高血鉀警訊）",
+      "意識變差"
+    ]
+  },
+  "explanation": "NSAID、利尿劑與ARB三者併用（triple whammy）在脫水背景下同時削弱腎臟血流調節，造成肌酸酐快速上升與尿量減少。單純腎前性脫水無法完全解釋藥物組合效應；超音波排除阻塞；尿液檢查不支持腎絲球腎炎；心衰竭惡化缺乏肺部徵象。處置為停用NSAID、評估暫停相關藥物、輸液監測並制定病假用藥計畫。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "止痛藥會傷腎嗎？NSAID 的風險、誰該小心，以及安全的替代做法",
+      "publisher": "護腎教室（腎臟科醫師）",
+      "url": "https://kidneygod.net/articles/painkiller-nsaid-kidney.html",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

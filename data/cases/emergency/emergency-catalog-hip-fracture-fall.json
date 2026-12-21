@@ -1,0 +1,292 @@
+{
+  "id": "emergency-catalog-hip-fracture-fall",
+  "version": 1,
+  "setting": "emergency",
+  "title": "老人跌倒後髖痛無法站立",
+  "chiefComplaint": "「我在浴室滑倒，右邊髖部痛到站不起來，腳好像變短了。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "老年",
+    "外傷",
+    "骨折"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "骨質疏鬆",
+      "高血壓"
+    ],
+    "medications": [
+      "降血壓藥",
+      "鈣片"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡長者在家中低能量跌倒後右髖劇痛，無法承重站立，家屬發現患肢看起來較短且向外轉，送急診評估。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.0
+      ],
+      "hr": [
+        88,
+        112
+      ],
+      "sbp": [
+        125,
+        165
+      ],
+      "dbp": [
+        70,
+        95
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "跌倒機轉",
+        "cost": 5,
+        "result": "在浴室滑倒直接撞擊右髖，無昏厥前兆，之後無法站立。"
+      },
+      {
+        "id": "history-2",
+        "label": "疼痛特徵",
+        "cost": 5,
+        "result": "右髖與腹股溝劇痛，移動或嘗試抬腿時加重。"
+      },
+      {
+        "id": "history-3",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "骨質疏鬆多年，曾有腕部骨折；無已知癌症。"
+      },
+      {
+        "id": "history-4",
+        "label": "用藥與抗凝血",
+        "cost": 5,
+        "result": "服用降血壓藥，未使用抗凝血劑；止痛藥過敏史不詳。"
+      },
+      {
+        "id": "history-5",
+        "label": "功能與共病",
+        "cost": 5,
+        "result": "平日可自行行走，認知清楚，無胸痛呼吸困難。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "患肢外觀",
+        "cost": 10,
+        "result": "右下肢縮短並外旋，髖部壓痛，無法主動抬腿。"
+      },
+      {
+        "id": "exam-2",
+        "label": "神經血管",
+        "cost": 10,
+        "result": "足背脈搏可觸及，感覺與腳趾活動正常。"
+      },
+      {
+        "id": "exam-3",
+        "label": "骨盆與腰椎",
+        "cost": 10,
+        "result": "骨盆擠壓痛不明顯，腰椎無明顯壓痛。"
+      },
+      {
+        "id": "exam-4",
+        "label": "一般與心肺",
+        "cost": 10,
+        "result": "意識清楚，心肺聽診大致正常，皮膚無開放傷口。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-hip-fracture-fall-diff-1",
+      "name": "骨盆骨折",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "跌倒後髖痛可重疊"
+      ],
+      "opposingFeatures": [
+        "患肢縮短外旋更指向股骨近端"
+      ]
+    },
+    {
+      "id": "emergency-catalog-hip-fracture-fall-diff-2",
+      "name": "髖脫臼",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "髖痛與肢體變形可重疊"
+      ],
+      "opposingFeatures": [
+        "低能量跌倒與縮短外旋較不典型"
+      ]
+    },
+    {
+      "id": "emergency-catalog-hip-fracture-fall-diff-3",
+      "name": "大腿挫傷",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "跌倒可致挫傷"
+      ],
+      "opposingFeatures": [
+        "無法承重與肢體縮短不符單純挫傷"
+      ]
+    },
+    {
+      "id": "emergency-catalog-hip-fracture-fall-diff-4",
+      "name": "腰椎骨折",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "跌倒後背痛需考慮"
+      ],
+      "opposingFeatures": [
+        "疼痛集中髖部且肢體變形"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hip-fracture-fall",
+    "name": "髖部骨折",
+    "englishName": "Hip fracture",
+    "keyClues": [
+      "低能量跌倒",
+      "縮短外旋",
+      "骨鬆"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "髖部與骨盆 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "右股骨頸骨折合併移位，骨盆無明顯骨折。",
+      "interpretation": "確認骨折型態與手術規劃。"
+    },
+    {
+      "id": "inv-2",
+      "name": "CBC、血型與交叉配血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血紅素略低，血型已備。",
+      "interpretation": "評估出血與手術備血。"
+    },
+    {
+      "id": "inv-3",
+      "name": "心電圖 ECG",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "竇性心律，無急性缺血變化。",
+      "interpretation": "術前心臟風險評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "電解質、腎功能與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "腎功能輕度異常，凝血正常。",
+      "interpretation": "麻醉與用藥安全評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無肺水腫或大片浸潤。",
+      "interpretation": "術前基線與感染排除。"
+    },
+    {
+      "id": "inv-6",
+      "name": "髖部 CT（必要時）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 30,
+      "timeMinutes": 60,
+      "result": "X 光已明確，暫不需 CT。",
+      "interpretation": "X 光陰性但高度懷疑時再用。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "充分止痛並評估神經阻斷，患肢制動、避免承重",
+      "禁食、輸液、矯正貧血與電解質，預防譫妄與壓瘡",
+      "骨科會診評估早期手術，同步內科術前優化"
+    ],
+    "avoid": [
+      "避免強行復位或讓病患試走",
+      "避免過度鎮靜增加譫妄與跌倒風險"
+    ],
+    "consultation": [
+      "骨科",
+      "麻醉科",
+      "老年醫學/內科"
+    ],
+    "disposition": "住院（骨科病房，安排手術）",
+    "followUp": [
+      "術後復健與骨鬆治療評估",
+      "居家跌倒預防與輔具評估"
+    ],
+    "redFlags": [
+      "患肢蒼白冰冷或劇痛加重",
+      "胸痛呼吸困難",
+      "意識混亂或發燒"
+    ]
+  },
+  "explanation": "高齡、低能量跌倒、髖痛無法承重與患肢縮短外旋是典型股骨近端骨折表現，骨鬆是重要背景。X 光確認骨折型態後，重點是止痛、術前優化與早期手術，同時預防譫妄、血栓與壓瘡。骨盆骨折與髖脫臼需以影像區分。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "老人隱形殺手～髖部骨折",
+      "publisher": "臺大醫院骨科部",
+      "url": "https://www.ntuh.gov.tw/orth/Faq.action?q_type=A01&fid=2577&agroup=a",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與情境均為虛構合成，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與用藥處置原則。"
+  }
+}

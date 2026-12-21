@@ -1,0 +1,287 @@
+{
+  "id": "emergency-catalog-svt-adenosine",
+  "version": 1,
+  "setting": "emergency",
+  "title": "突發心悸、胸悶與頭暈",
+  "chiefComplaint": "「心跳突然跳超快，胸口悶、頭暈。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心悸",
+    "心律不整",
+    "頭暈"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      50
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年輕女性在辦公室突發心悸，脈搏快而規則，血壓穩定，略顯焦慮，呼吸稍快。",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.9
+      ],
+      "hr": [
+        172,
+        192
+      ],
+      "sbp": [
+        104,
+        126
+      ],
+      "dbp": [
+        66,
+        82
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "約三十分鐘前毫無預警突發心悸，持續至今。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀特徵",
+        "cost": 5,
+        "result": "心跳感覺快速且規則，胸口悶、頸部有跳動感。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "伴隨頭暈與輕微喘；無胸痛放射、冒冷汗或暈厥。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "過去曾有類似短暫發作自行停止；無甲狀腺疾病、無藥物過敏。"
+      },
+      {
+        "id": "history-5",
+        "label": "危險因子與接觸史",
+        "cost": 5,
+        "result": "近期咖啡量增加、睡眠不足；無發燒、手術或非法藥物使用。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "脈搏與心臟",
+        "cost": 10,
+        "result": "脈搏快而規則，心音規則快速，無明顯雜音。"
+      },
+      {
+        "id": "exam-2",
+        "label": "肺部檢查",
+        "cost": 10,
+        "result": "雙肺呼吸音清晰，無喘鳴或濕囉音。"
+      },
+      {
+        "id": "exam-3",
+        "label": "頸部與四肢",
+        "cost": 10,
+        "result": "頸部可見快速跳動，末梢溫暖，無水腫。"
+      },
+      {
+        "id": "exam-4",
+        "label": "神經學檢查",
+        "cost": 10,
+        "result": "意識清楚，略焦慮，四肢肌力正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-svt-adenosine-diff-1",
+      "name": "AF",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-svt-adenosine-diff-2",
+      "name": "心房撲動",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-svt-adenosine-diff-3",
+      "name": "竇速",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-svt-adenosine-diff-4",
+      "name": "VT",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "svt-adenosine",
+    "name": "陣發性上心室頻脈",
+    "englishName": "Paroxysmal SVT",
+    "keyClues": [
+      "規則窄QRS 180",
+      "突發突止",
+      "突發突止病史",
+      "規則窄 QRS 約 180 下",
+      "血壓穩定"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "12導程心電圖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "規則窄 QRS 心搏過速約每分鐘一百八十下，P 波不易辨識。",
+      "interpretation": "上心室來源的規則快速心律圖形。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "連續心電與血壓監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "血壓穩定，節律持續規則快速。",
+      "interpretation": "確認穩定度以決定處置順序。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "電解質與甲狀腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "鉀、鎂與甲狀腺功能正常。",
+      "interpretation": "排除常見誘發因素。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "心肌肌鈣蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "正常或輕微上升。",
+      "interpretation": "快速心律可造成需求性輕升，需結合症狀判讀。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "血液常規",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血紅素正常。",
+      "interpretation": "不支持貧血誘發心搏過速。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "心臟超音波（穩定後）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "心臟結構與收縮功能正常。",
+      "interpretation": "排除結構性心臟病，作為長期評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "持續監測，先嘗試迷走神經手法並記錄心電圖變化。",
+      "無效時依流程評估腺苷等藥物治療，備妥復甦設備並觀察反應。",
+      "終止後監測復發，會診心臟內科討論長期預防與電燒評估。"
+    ],
+    "avoid": [
+      "血壓穩定時避免貿然電擊未先嘗試迷走手法與藥物",
+      "避免使用可能掩蓋節律判讀且未監測的處置"
+    ],
+    "consultation": [
+      "心臟內科"
+    ],
+    "disposition": "急診觀察，穩定後門診心臟科追蹤",
+    "followUp": [
+      "記錄發作頻率與誘因",
+      "心臟科評估長期藥物或導管電燒"
+    ],
+    "redFlags": [
+      "暈厥、胸痛加劇或血壓下降",
+      "心悸持續不止或呼吸困難",
+      "意識改變"
+    ]
+  },
+  "explanation": "突發突止、規則窄 QRS 約一百八十下，是陣發性上心室頻脈的典型表現。心房顫動為不規則節律，心房撲動常見鋸齒波，竇性心搏過速多有誘因且逐漸加速；寬 QRS 的心室頻脈需警覺但本案為窄 QRS。穩定時迷走手法與腺苷為序貫處置，並需長期預防評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2019 台灣急診醫學會可信賴專業活動(EPAs)第一版",
+      "publisher": "台灣急診醫學會",
+      "url": "https://tsem.blob.core.windows.net/newscontainer/%E5%8F%B0%E7%81%A3%E6%80%A5%E8%A8%BA%E9%86%AB%E5%AD%B8%E6%9C%83EPAs(%E5%85%AC%E5%91%8A).pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

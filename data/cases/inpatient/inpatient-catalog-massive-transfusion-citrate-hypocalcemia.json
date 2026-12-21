@@ -1,0 +1,265 @@
+{
+  "id": "inpatient-catalog-massive-transfusion-citrate-hypocalcemia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "大量輸血後低血壓與 QT 延長",
+  "chiefComplaint": "麻醉團隊：「血輸了很多，血壓還是低，心電圖 QT 變長了。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "輸血",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "大量出血手術/外傷"
+    ],
+    "medications": [
+      "大量紅血球與血漿輸注"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "大量出血病患接受大量血品輸注後，仍低血壓、體溫偏低、凝血異常，心電圖 QT 延長，團隊檢視電解質與酸鹼。",
+    "vitals": {
+      "temp": [
+        34.8,
+        35.8
+      ],
+      "hr": [
+        108,
+        128
+      ],
+      "sbp": [
+        78,
+        100
+      ],
+      "dbp": [
+        44,
+        62
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "輸血量與速度",
+        "cost": 5,
+        "result": "短時間大量輸注多種血品。"
+      },
+      {
+        "id": "h2",
+        "label": "出血控制",
+        "cost": 5,
+        "result": "出血源處置進行中，仍有滲血。"
+      },
+      {
+        "id": "h3",
+        "label": "體溫管理",
+        "cost": 5,
+        "result": "加溫措施不足，核心體溫低。"
+      },
+      {
+        "id": "h4",
+        "label": "尿量",
+        "cost": 5,
+        "result": "尿量減少。"
+      },
+      {
+        "id": "h5",
+        "label": "藥物",
+        "cost": 5,
+        "result": "鈣補充紀錄不完整。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "循環狀態",
+        "cost": 10,
+        "result": "血壓低、心跳快、末梢冰冷。"
+      },
+      {
+        "id": "e2",
+        "label": "出血徵象",
+        "cost": 10,
+        "result": "傷口與管路處滲血，凝血塊形成差。"
+      },
+      {
+        "id": "e3",
+        "label": "心電監測",
+        "cost": 10,
+        "result": "QT 延長。"
+      },
+      {
+        "id": "e4",
+        "label": "體溫",
+        "cost": 10,
+        "result": "核心體溫明顯偏低。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-massive-transfusion-citrate-hypocalcemia-diff-1",
+      "name": "出血性休克",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-massive-transfusion-citrate-hypocalcemia-diff-2",
+      "name": "DIC",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-massive-transfusion-citrate-hypocalcemia-diff-3",
+      "name": "心肌梗塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-massive-transfusion-citrate-hypocalcemia-diff-4",
+      "name": "敗血症",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "massive-transfusion-citrate-hypocalcemia",
+    "name": "大量輸血檸檬酸低血鈣與低體溫",
+    "englishName": "Massive transfusion citrate toxicity",
+    "keyClues": [
+      "離子鈣低",
+      "高鉀",
+      "酸血症",
+      "稀釋性凝血病",
+      "離子鈣低下合併 QT 延長"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "離子鈣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "離子鈣明顯低下。",
+      "interpretation": "檸檬酸螯合鈣的直接證據。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血氣與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "代謝性酸中毒，乳酸上升。",
+      "interpretation": "酸血症加重凝血與心肌功能異常。"
+    },
+    {
+      "id": "inv-3",
+      "name": "電解質含鉀、鎂",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血鉀偏高。",
+      "interpretation": "大量輸血與組織損傷的高鉀風險。"
+    },
+    {
+      "id": "inv-4",
+      "name": "凝血功能與 TEG/ROTEM",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "凝血時間延長，血塊強度不足。",
+      "interpretation": "指導平衡輸血與凝血因子補充。"
+    },
+    {
+      "id": "inv-5",
+      "name": "核心體溫與血紅素、血小板",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低體溫，血小板與纖維蛋白原偏低。",
+      "interpretation": "低體溫與稀釋加重凝血病。"
+    },
+    {
+      "id": "inv-6",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "QT 延長，無典型缺血變化。",
+      "interpretation": "與低血鈣相符。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依檢驗補充鈣並密切監測離子鈣",
+      "積極加溫病患與輸注液體、維持平衡輸血策略",
+      "監測鉀、酸鹼與凝血，持續控制出血源"
+    ],
+    "disposition": "手術室/加護單位持續復甦監測",
+    "avoid": [
+      "勿只輸紅血球忽略血漿血小板與鈣",
+      "勿忽略低體溫對凝血的影響"
+    ],
+    "consultation": [
+      "麻醉科",
+      "血庫/輸血醫學",
+      "外科/外傷團隊"
+    ],
+    "followUp": [
+      "離子鈣、鉀、酸鹼與凝血連續追蹤",
+      "體溫與出血量監測"
+    ],
+    "redFlags": [
+      "心律不整或心跳停止風險",
+      "凝血惡化、持續出血"
+    ]
+  },
+  "explanation": "大量輸血後低離子鈣、QT 延長、低體溫、酸血症、高鉀與稀釋性凝血病，符合檸檬酸毒性與大量輸血併發症。出血性休克可併存但電解質型態指向檸檬酸；DIC 與心肌梗塞證據較不足。補鈣、加溫與平衡輸血為核心。",
+  "sources": [
+    {
+      "title": "Reducing Non-Infectious Risks of Blood Transfusion",
+      "publisher": "Anesthesiology / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC3162102/",
+      "sourceRegion": "global",
+      "country": "Global",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

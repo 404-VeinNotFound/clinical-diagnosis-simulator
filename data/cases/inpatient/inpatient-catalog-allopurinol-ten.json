@@ -1,0 +1,290 @@
+{
+  "id": "inpatient-catalog-allopurinol-ten",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "痛風新藥後大面積皮膚剝落",
+  "chiefComplaint": "皮膚大片脫落，嘴巴眼睛都爛了，非常痛。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "藥物不良反應",
+    "皮膚剝落",
+    "重症",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "痛風",
+      "慢性腎臟病"
+    ],
+    "medications": [
+      "新用降尿酸藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "痛風住院新用降尿酸藥約3週後，發燒、黏膜糜爛，軀幹四肢大面積表皮剝落，腎功能不佳。",
+    "vitals": {
+      "temp": [
+        38.5,
+        39.5
+      ],
+      "hr": [
+        116,
+        138
+      ],
+      "sbp": [
+        98,
+        122
+      ],
+      "dbp": [
+        58,
+        76
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "新藥時序",
+        "cost": 5,
+        "result": "3週前開始降尿酸新藥，腎功能差但劑量未明顯調整。"
+      },
+      {
+        "id": "h2",
+        "label": "皮膚症狀",
+        "cost": 5,
+        "result": "紅斑迅速擴大、水泡破裂，大片表皮脫落，劇痛。"
+      },
+      {
+        "id": "h3",
+        "label": "黏膜症狀",
+        "cost": 5,
+        "result": "口腔、眼睛與生殖器糜爛，吞嚥困難。"
+      },
+      {
+        "id": "h4",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "發燒、畏寒、尿量減少、口渴。"
+      },
+      {
+        "id": "h5",
+        "label": "其他暴露",
+        "cost": 5,
+        "result": "無其他新藥，無近期感染或移植史。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "表皮剝落面積逾35%，輕推即分離，滲液明顯。"
+      },
+      {
+        "id": "e2",
+        "label": "黏膜眼睛",
+        "cost": 10,
+        "result": "口腔糜爛結痂，結膜充血分泌物多。"
+      },
+      {
+        "id": "e3",
+        "label": "容量狀態",
+        "cost": 10,
+        "result": "黏膜乾燥、心跳快，皮膚溫熱。"
+      },
+      {
+        "id": "e4",
+        "label": "全身",
+        "cost": 10,
+        "result": "淋巴結輕腫，肺部呼吸音粗。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-allopurinol-ten-diff-1",
+      "name": "SJS",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-allopurinol-ten-diff-2",
+      "name": "葡萄球菌燙傷皮膚症候群",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-allopurinol-ten-diff-3",
+      "name": "移植物抗宿主疾病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-allopurinol-ten-diff-4",
+      "name": "天疱瘡",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "allopurinol-ten",
+    "name": "Allopurinol 引發毒性表皮溶解症",
+    "englishName": "Allopurinol-induced toxic epidermal necrolysis",
+    "keyClues": [
+      "表皮剝落>30%",
+      "腎功能差",
+      "HLA-B*58:01 風險族群"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "體表面積評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "表皮剝落逾35%，合併多處黏膜侵犯。",
+      "interpretation": "剝落範圍決定嚴重度與照護層級。"
+    },
+    {
+      "id": "inv2",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐上升，鈉鉀波動，白蛋白低。",
+      "interpretation": "大量皮膚流失與腎損傷需密切矯正。"
+    },
+    {
+      "id": "inv3",
+      "name": "全血球與發炎指標",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球上升，血小板偏低。",
+      "interpretation": "感染與全身發炎風險高。"
+    },
+    {
+      "id": "inv4",
+      "name": "傷口與血培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "傷口培養送檢，血培養初步陰性。",
+      "interpretation": "監測皮膚屏障喪失後的感染。"
+    },
+    {
+      "id": "inv5",
+      "name": "眼科檢查",
+      "category": "consultation",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "結膜糜爛與假膜，角膜上皮缺損。",
+      "interpretation": "需積極眼部治療防失明。"
+    },
+    {
+      "id": "inv6",
+      "name": "皮膚切片",
+      "category": "pathology",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "全層表皮壞死，發炎細胞少。",
+      "interpretation": "支持表皮壞死型反應，排除天疱瘡。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用可疑藥並記錄警示，避免再暴露",
+      "轉加護／燒燙傷中心，液體電解質、傷口與疼痛照護",
+      "感染預防與監測、眼科與營養支持，通報不良反應"
+    ],
+    "disposition": "轉加護病房或燒燙傷中心專科照護",
+    "avoid": [
+      "避免繼續可疑藥",
+      "避免預防性亂用抗生素或撕除壞死表皮"
+    ],
+    "consultation": [
+      "皮膚科",
+      "燒燙傷團隊",
+      "眼科",
+      "腎臟科"
+    ],
+    "followUp": [
+      "每日剝落面積、電解質與感染評估",
+      "康復期眼部與皮膚疤痕追蹤"
+    ],
+    "redFlags": [
+      "敗血症徵象",
+      "尿量持續減少",
+      "視力惡化"
+    ]
+  },
+  "explanation": "新藥數週後大面積表皮剝落逾30%、多處黏膜糜爛與腎功能差，是最嚴重的表皮壞死型藥物反應；葡萄球菌燙傷皮膚症候群通常黏膜較少受侵犯且剝落較淺。核心是停藥、燒傷中心照護、液體電解質與感染眼部管理。",
+  "sources": [
+    {
+      "title": "抗癲癇藥引致嚴重皮膚過敏反應",
+      "publisher": "藥學雜誌",
+      "url": "https://jtp.taiwan-pharma.org.tw/122/012.html",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

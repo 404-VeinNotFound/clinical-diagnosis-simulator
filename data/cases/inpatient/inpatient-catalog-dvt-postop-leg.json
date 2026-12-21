@@ -1,0 +1,294 @@
+{
+  "id": "inpatient-catalog-dvt-postop-leg",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "膝關節手術後單側小腿腫痛",
+  "chiefComplaint": "病人膝關節手術後第 5 天，左小腿腫痛，兩腿粗細明顯不同。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "血栓",
+    "術後",
+    "下肢腫痛",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "膝關節置換術後",
+      "肥胖"
+    ],
+    "medications": [
+      "術後止痛藥",
+      "預防性抗凝（劑量待確認）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "膝關節置換術後住院病人，活動量低，左小腿腫脹疼痛，周徑比右側多 4 公分，無發燒。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.3
+      ],
+      "hr": [
+        88,
+        104
+      ],
+      "sbp": [
+        118,
+        140
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        15,
+        21
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "腫痛經過",
+        "cost": 5,
+        "result": "術後第 4 天起左小腿脹痛，站立更明顯。"
+      },
+      {
+        "id": "h2",
+        "label": "活動狀況",
+        "cost": 5,
+        "result": "術後臥床多，下床復健次數少。"
+      },
+      {
+        "id": "h3",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "無喘、胸痛或咳血。"
+      },
+      {
+        "id": "h4",
+        "label": "傷口狀況",
+        "cost": 5,
+        "result": "膝部傷口乾淨，無滲液或發紅擴大。"
+      },
+      {
+        "id": "h5",
+        "label": "風險因子",
+        "cost": 5,
+        "result": "體重過重，過去無血栓史，未抽菸。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "小腿檢查",
+        "cost": 10,
+        "result": "左小腿腫脹、壓痛，周徑較右側多 4 公分。"
+      },
+      {
+        "id": "e2",
+        "label": "皮膚溫度",
+        "cost": 10,
+        "result": "左小腿稍溫，無明顯紅斑或傷口。"
+      },
+      {
+        "id": "e3",
+        "label": "足部灌流",
+        "cost": 10,
+        "result": "足背脈搏可觸及，足趾活動正常。"
+      },
+      {
+        "id": "e4",
+        "label": "肺部檢查",
+        "cost": 10,
+        "result": "呼吸平順，肺音清晰。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-dvt-postop-leg-diff-1",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-dvt-postop-leg-diff-2",
+      "name": "肌肉拉傷",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-dvt-postop-leg-diff-3",
+      "name": "貝克氏囊腫破裂",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-dvt-postop-leg-diff-4",
+      "name": "淋巴水腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "dvt-postop-leg",
+    "name": "術後下肢深部靜脈血栓",
+    "englishName": "Postoperative DVT",
+    "keyClues": [
+      "臥床制動",
+      "癌症/肥胖",
+      "Homans徵象不可靠"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "下肢靜脈超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "左側膕靜脈與小腿深靜脈不可壓縮，內有血栓。",
+      "interpretation": "證實深部靜脈血栓並定位範圍。"
+    },
+    {
+      "id": "inv2",
+      "name": "D-dimer",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "明顯上升。",
+      "interpretation": "術後本就會上升，只能輔助判讀，不能單獨確診。"
+    },
+    {
+      "id": "inv3",
+      "name": "血液常規",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血紅素穩定，血小板正常。",
+      "interpretation": "抗凝前評估出血與血小板。"
+    },
+    {
+      "id": "inv4",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐正常。",
+      "interpretation": "影響抗凝藥物選擇。"
+    },
+    {
+      "id": "inv5",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "PT/aPTT 正常。",
+      "interpretation": "建立抗凝治療基線。"
+    },
+    {
+      "id": "inv6",
+      "name": "血氧與心電圖",
+      "category": "procedure",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "血氧正常，心電圖竇性心律。",
+      "interpretation": "目前無肺栓塞徵象。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估出血風險後開始治療性抗凝，並監測傷口與血紅素。",
+      "鼓勵早期活動與下肢抬高，避免長時間制動。",
+      "衛教肺栓塞警訊，安排抗凝療程與追蹤。"
+    ],
+    "avoid": [
+      "用 Homans 徵象排除血栓",
+      "只靠 D-dimer 就確診或排除",
+      "按摩腫痛小腿"
+    ],
+    "consultation": [
+      "骨科",
+      "血液科（視需要）"
+    ],
+    "disposition": "住院開始抗凝並觀察傷口出血，穩定後出院口服抗凝追蹤。",
+    "followUp": [
+      "腿腫疼痛變化",
+      "傷口滲血與血紅素",
+      "抗凝用藥教育"
+    ],
+    "redFlags": [
+      "突然喘、胸痛或咳血",
+      "小腿劇痛、足部蒼白冰冷",
+      "傷口大量滲血"
+    ]
+  },
+  "explanation": "術後制動、單側小腿腫痛與周徑差，超音波證實深靜脈血栓。蜂窩性組織炎通常紅熱較明顯並常有發燒，肌肉拉傷與貝克氏囊腫破裂也需鑑別，但影像已定位血栓。處置為抗凝、早期活動與出血監測。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "簡介深層靜脈栓塞 DVT 藥物治療",
+      "publisher": "中國醫藥大學附設醫院",
+      "url": "https://cmuh.cmu.edu.tw/FileUploads/FileUpload/27_1.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

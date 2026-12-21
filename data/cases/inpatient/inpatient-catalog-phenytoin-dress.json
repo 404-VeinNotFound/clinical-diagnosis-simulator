@@ -1,0 +1,290 @@
+{
+  "id": "inpatient-catalog-phenytoin-dress",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "新藥五週後發燒臉腫與廣泛皮疹",
+  "chiefComplaint": "臉腫起來、全身疹子，又發燒好幾天。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "藥物不良反應",
+    "皮膚",
+    "肝炎",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "癲癇住院治療"
+    ],
+    "medications": [
+      "抗癲癇藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院使用抗癲癇藥第5週，出現發燒、臉部水腫、廣泛紅疹與淋巴結腫大，肝功能逐漸上升。",
+    "vitals": {
+      "temp": [
+        38.3,
+        39.3
+      ],
+      "hr": [
+        102,
+        122
+      ],
+      "sbp": [
+        110,
+        134
+      ],
+      "dbp": [
+        68,
+        86
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "新藥時序",
+        "cost": 5,
+        "result": "5週前開始新抗癲癇藥，之前未使用過。"
+      },
+      {
+        "id": "h2",
+        "label": "皮膚症狀",
+        "cost": 5,
+        "result": "臉腫、軀幹四肢廣泛紅疹，輕微脫屑，癢痛並存。"
+      },
+      {
+        "id": "h3",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "持續發燒、倦怠、喉嚨痛，淋巴結腫。"
+      },
+      {
+        "id": "h4",
+        "label": "黏膜眼睛",
+        "cost": 5,
+        "result": "口腔無大潰瘍，眼睛無明顯充血或水泡。"
+      },
+      {
+        "id": "h5",
+        "label": "其他暴露",
+        "cost": 5,
+        "result": "無新感染接觸，其他藥物長期未變。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "臉部水腫，軀幹四肢融合性紅斑與脫屑，無大面積表皮剝落。"
+      },
+      {
+        "id": "e2",
+        "label": "淋巴結",
+        "cost": 10,
+        "result": "頸部與腋下淋巴結腫大壓痛。"
+      },
+      {
+        "id": "e3",
+        "label": "黏膜",
+        "cost": 10,
+        "result": "口腔黏膜大致完整，無水泡糜爛。"
+      },
+      {
+        "id": "e4",
+        "label": "腹部",
+        "cost": 10,
+        "result": "肝臟輕腫大壓痛，脾臟可觸及。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-phenytoin-dress-diff-1",
+      "name": "病毒感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-phenytoin-dress-diff-2",
+      "name": "淋巴瘤",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-phenytoin-dress-diff-3",
+      "name": "SJS",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-phenytoin-dress-diff-4",
+      "name": "急性嗜伊紅血症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "phenytoin-dress",
+    "name": "Phenytoin 引發 DRESS",
+    "englishName": "Phenytoin-induced DRESS syndrome",
+    "keyClues": [
+      "嗜伊紅血症",
+      "非典型淋巴球",
+      "肝炎",
+      "潛伏期較長"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "全血球分類",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球上升，嗜伊紅球明顯增加，見非典型淋巴球。",
+      "interpretation": "嗜伊紅血症與非典型淋巴球是重要線索。"
+    },
+    {
+      "id": "inv2",
+      "name": "肝功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "轉胺酶數倍上升，膽紅素輕升。",
+      "interpretation": "顯示肝臟器官侵犯。"
+    },
+    {
+      "id": "inv3",
+      "name": "腎功能與尿液",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐輕升，尿蛋白輕微。",
+      "interpretation": "評估腎臟侵犯程度。"
+    },
+    {
+      "id": "inv4",
+      "name": "病毒再活化評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "人類疱疹病毒相關檢測送驗，急性病毒血清學未指向單純感染。",
+      "interpretation": "再活化可伴隨此類反應，需追蹤。"
+    },
+    {
+      "id": "inv5",
+      "name": "皮膚切片",
+      "category": "pathology",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "介面皮炎伴嗜伊紅球浸潤，無全層表皮壞死。",
+      "interpretation": "與表皮壞死型反應區分。"
+    },
+    {
+      "id": "inv6",
+      "name": "藥物時序與器官篩檢",
+      "category": "history",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "症狀於新藥5週後出現，肺部影像無浸潤。",
+      "interpretation": "較長潛伏期與多器官表現吻合。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用可疑藥並記錄警示，避免交叉反應的芳香族抗癲癇藥",
+      "依器官嚴重度評估全身類固醇與漸減計畫，由專科主導",
+      "監測肝腎肺心器官功能、感染與病毒再活化，通報不良反應"
+    ],
+    "disposition": "轉皮膚科／過敏免疫專科病房，器官侵犯加重時轉加護",
+    "avoid": [
+      "避免再用可疑藥或結構相近藥物",
+      "避免未評估感染即快速停類固醇"
+    ],
+    "consultation": [
+      "皮膚科",
+      "過敏免疫科",
+      "神經科",
+      "藥師"
+    ],
+    "followUp": [
+      "停藥後數週仍追蹤肝腎功能與血球",
+      "出院後藥物過敏衛教"
+    ],
+    "redFlags": [
+      "肝功能快速惡化",
+      "呼吸困難或胸痛",
+      "皮疹轉為水泡剝落"
+    ]
+  },
+  "explanation": "新藥後潛伏期較長（約2-6週），發燒、臉腫、廣泛疹、淋巴結腫大合併嗜伊紅血症、非典型淋巴球與肝炎，構成全身性藥物反應圖像；黏膜水泡與表皮壞死不明顯，與嚴重表皮反應區分。停藥後仍可惡化，需長期器官監測。",
+  "sources": [
+    {
+      "title": "抗癲癇藥引致嚴重皮膚過敏反應",
+      "publisher": "藥學雜誌",
+      "url": "https://jtp.taiwan-pharma.org.tw/122/012.html",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

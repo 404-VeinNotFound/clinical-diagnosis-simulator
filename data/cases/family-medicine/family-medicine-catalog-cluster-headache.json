@@ -1,0 +1,287 @@
+{
+  "id": "family-medicine-catalog-cluster-headache",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "夜間固定時間單側眼眶劇痛",
+  "chiefComplaint": "「半夜固定時間一邊眼睛周圍痛到坐不住，還流淚流鼻水，約四十五分鐘。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "頭痛",
+    "眼眶痛",
+    "自主神經症狀"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      50
+    ],
+    "sex": "male",
+    "background": [
+      "吸菸"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位中年男性近三週幾乎每晚固定時間發作單側眼眶劇痛，痛到坐立難安、來回踱步，同側流淚、鼻塞流鼻水、眼瞼下垂，約45分鐘後緩解。過去曾有類似叢集期。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        78,
+        96
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "疼痛型態",
+        "cost": 5,
+        "result": "單側眼眶劇痛、固定夜間發作，45分鐘左右。"
+      },
+      {
+        "id": "history-2",
+        "label": "自主神經症狀",
+        "cost": 5,
+        "result": "同側流淚、結膜充血、鼻塞流鼻水。"
+      },
+      {
+        "id": "history-3",
+        "label": "行為表現",
+        "cost": 5,
+        "result": "痛時坐立難安、踱步，無法躺下休息。"
+      },
+      {
+        "id": "history-4",
+        "label": "叢集期",
+        "cost": 5,
+        "result": "過去曾連續數週發作後緩解數月；飲酒可誘發。"
+      },
+      {
+        "id": "history-5",
+        "label": "紅旗篩檢",
+        "cost": 5,
+        "result": "無視力喪失、發燒或持續神經缺損。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "眼部",
+        "cost": 10,
+        "result": "同側結膜充血、流淚，瞳孔略小、眼瞼輕下垂；視力正常。"
+      },
+      {
+        "id": "exam-2",
+        "label": "神經學檢查",
+        "cost": 10,
+        "result": "無局灶缺損。"
+      },
+      {
+        "id": "exam-3",
+        "label": "鼻竇與牙齒",
+        "cost": 10,
+        "result": "無鼻竇壓痛或牙痛。"
+      },
+      {
+        "id": "exam-4",
+        "label": "血壓",
+        "cost": 10,
+        "result": "正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-cluster-headache-diff-1",
+      "name": "偏頭痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "單側頭痛"
+      ],
+      "opposingFeatures": [
+        "劇痛合併自主神經症狀且坐立難安、固定時間"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-cluster-headache-diff-2",
+      "name": "三叉神經痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "短暫劇痛"
+      ],
+      "opposingFeatures": [
+        "持續45分鐘且有流淚鼻塞，非數秒電擊痛"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-cluster-headache-diff-3",
+      "name": "急性青光眼",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "眼眶痛"
+      ],
+      "opposingFeatures": [
+        "視力正常、無眼紅眼壓痛與噁心嘔吐"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-cluster-headache-diff-4",
+      "name": "鼻竇炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "臉部壓迫痛"
+      ],
+      "opposingFeatures": [
+        "無發燒膿涕，疼痛極劇且夜間固定"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "cluster-headache",
+    "name": "叢集性頭痛",
+    "englishName": "Cluster headache",
+    "keyClues": [
+      "嚴厲單側",
+      "自主神經症狀",
+      "叢集期",
+      "單側眼眶劇痛45分鐘",
+      "流淚鼻塞等自主神經症狀"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-cluster-headache-inv-1",
+      "name": "神經與眼科檢查",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "自主神經徵象，視力正常。",
+      "interpretation": "排除青光眼與神經病灶。"
+    },
+    {
+      "id": "family-medicine-catalog-cluster-headache-inv-2",
+      "name": "頭痛日記（時間頻率誘因）",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "夜間固定、每日發作。",
+      "interpretation": "叢集型態是診斷關鍵。"
+    },
+    {
+      "id": "family-medicine-catalog-cluster-headache-inv-3",
+      "name": "腦部影像（首次發作排除）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 60,
+      "result": "安排排除次發原因。",
+      "interpretation": "首次或不典型時需影像排除結構病灶。"
+    },
+    {
+      "id": "family-medicine-catalog-cluster-headache-inv-4",
+      "name": "眼壓測量",
+      "category": "clinical",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "正常。",
+      "interpretation": "排除急性青光眼。"
+    },
+    {
+      "id": "family-medicine-catalog-cluster-headache-inv-5",
+      "name": "血壓測量",
+      "category": "clinical",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "正常。",
+      "interpretation": "治療前基線。"
+    },
+    {
+      "id": "family-medicine-catalog-cluster-headache-inv-6",
+      "name": "血液檢查",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "未常規安排。",
+      "interpretation": "無全身症狀時不需。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "急性發作評估高流量氧氣與 triptan 類治療（依禁忌與指引），儘速轉神經科",
+      "預防治療由專科規劃；戒菸、叢集期避免飲酒",
+      "衛教發作型態與急診時機，勿只用一般止痛藥硬撐"
+    ],
+    "disposition": "門診急轉神經科；視力異常或不典型劇痛立即急診",
+    "avoid": [
+      "避免叢集期飲酒誘發",
+      "避免自行長期使用類固醇"
+    ],
+    "consultation": [
+      "神經科",
+      "眼科（眼部症狀疑慮）"
+    ],
+    "followUp": [
+      "一週內專科追蹤發作頻率",
+      "叢集期結束後預防藥調整"
+    ],
+    "redFlags": [
+      "視力喪失、眼紅劇痛",
+      "持續神經缺損",
+      "頭痛型態改變"
+    ]
+  },
+  "explanation": "夜間固定時間單側眼眶劇痛45分鐘，合併同側流淚鼻塞等自主神經症狀與坐立難安、叢集期型態，最符合叢集性頭痛。與偏頭痛差異在於疼痛極劇、自主神經症狀與躁動行為。需專科急性與預防治療。",
+  "sources": [
+    {
+      "title": "2022 Taiwan Guidelines for Acute Treatment of Migraine",
+      "publisher": "Taiwan Headache Society",
+      "url": "https://taiwanheadache.org.tw/wp-content/uploads/2022/10/2022-%E5%81%8F%E9%A0%AD%E7%97%9B%E6%80%A5%E6%80%A7%E6%B2%BB%E7%99%82%E6%BA%96%E5%89%87.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源事實合成原創病例，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、藥物原則與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

@@ -1,6 +1,7 @@
 import '@fortawesome/fontawesome-free/css/all.min.css';
 import './styles.css';
 import { caseCounts, cases, casesBySetting} from './cases';
+import { ShuffleBag } from './random';
 import { scoreDiagnosis} from './scoring';
 import type { ActionItem, ClinicalCase, Investigation, Setting} from './types';
 
@@ -60,6 +61,7 @@ used: new Set<string>(),
 clues: [] as Clue[],
 selectedDiagnosis: '',
 recent: [] as string[],
+bags: new Map<string, ShuffleBag<ClinicalCase>>(),
 submitted: false,
 started: false,
 normalOptionsViewed: false,
@@ -395,13 +397,17 @@ function setExpertMode(expert: boolean, announce = true): void {
 }
 
 function generateNewPatient(): void {
-const pool = casesBySetting(state.setting).filter((item) =>!state.recent.includes(item.id));
-const available = pool.length? pool: casesBySetting(state.setting);
+const available = casesBySetting(state.setting);
 if (!available.length) {
 showToast('此情境目前尚無病例。', 'warn');
 return;
 }
-const clinicalCase = available[Math.floor(Math.random() * available.length)];
+let bag = state.bags.get(state.setting);
+if (!bag) {
+bag = new ShuffleBag<ClinicalCase>();
+state.bags.set(state.setting, bag);
+}
+const clinicalCase = bag.draw(available)!;
 state.currentCase = clinicalCase;
 state.recent = [...state.recent, clinicalCase.id].slice(-5);
 const sex = clinicalCase.patient.sex === 'any'
@@ -635,15 +641,15 @@ function updateSettingOptions(): void {
   const counts = caseCounts();
   const options = `
     <option value="all">全部場景（${cases.length}）</option>
-    <option value="emergency">急診（${counts.emergency}/20）</option>
-    <option value="family-medicine">家醫／門診（${counts['family-medicine']}/20）</option>
-    <option value="inpatient" ${counts.inpatient ? '' : 'disabled'}>住院併發症（${counts.inpatient}/20）</option>`;
+    <option value="emergency">急診（${counts.emergency}/200）</option>
+    <option value="family-medicine">家醫／門診（${counts['family-medicine']}/200）</option>
+    <option value="inpatient" ${counts.inpatient ? '' : 'disabled'}>住院併發症（${counts.inpatient}/200）</option>`;
   el<HTMLSelectElement>('setting-select').innerHTML = options;
   el<HTMLSelectElement>('next-setting-select').innerHTML = options;
   el('home-count-all').textContent = `目前 ${cases.length} 案`;
-  el('home-count-emergency').textContent = `目前 ${counts.emergency}／20 案`;
-  el('home-count-family-medicine').textContent = `目前 ${counts['family-medicine']}／20 案`;
-  el('home-count-inpatient').textContent = counts.inpatient ? `目前 ${counts.inpatient}／20 案` : '病例建置中';
+  el('home-count-emergency').textContent = `目前 ${counts.emergency}／200 案`;
+  el('home-count-family-medicine').textContent = `目前 ${counts['family-medicine']}／200 案`;
+  el('home-count-inpatient').textContent = counts.inpatient ? `目前 ${counts.inpatient}／200 案` : '病例建置中';
   document.querySelectorAll<HTMLButtonElement>('[data-home-setting]').forEach((button) => {
     const setting = button.dataset.homeSetting as SettingFilter;
     button.disabled = setting !== 'all' && counts[setting] === 0;

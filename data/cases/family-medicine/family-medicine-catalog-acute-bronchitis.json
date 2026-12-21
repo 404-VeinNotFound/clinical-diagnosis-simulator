@@ -1,0 +1,261 @@
+{
+  "id": "family-medicine-catalog-acute-bronchitis",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "感冒後咳嗽有痰十天",
+  "chiefComplaint": "感冒好了，但咳嗽拖了十天還有痰，會不會變肺炎",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "呼吸道",
+    "感染"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      70
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人感冒後咳嗽十天，痰由清變黃白，無高燒或喘，夜間咳影響睡眠。他擔心需要抗生素或照 X 光。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.4
+      ],
+      "hr": [
+        72,
+        90
+      ],
+      "sbp": [
+        114,
+        134
+      ],
+      "dbp": [
+        70,
+        86
+      ],
+      "spo2": [
+        96,
+        100
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "咳嗽病程",
+        "cost": 5,
+        "result": "上呼吸道症狀後咳嗽持續十天，痰量中等，無咳血。"
+      },
+      {
+        "id": "history-2",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "低燒已退，精神食慾恢復，無寒顫。"
+      },
+      {
+        "id": "history-3",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "無哮鳴、喘或胸痛，活動耐受正常。"
+      },
+      {
+        "id": "history-4",
+        "label": "暴露與病史",
+        "cost": 5,
+        "result": "未吸菸，無氣喘，家人無百日咳或結核。"
+      },
+      {
+        "id": "history-5",
+        "label": "用藥反應",
+        "cost": 5,
+        "result": "止咳藥部分緩解，未用抗生素。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "散在粗呼吸音與痰音，咳嗽後減少，無局部囉音。"
+      },
+      {
+        "id": "exam-2",
+        "label": "咽鼻檢查",
+        "cost": 10,
+        "result": "咽部輕紅，鼻分泌物減少。"
+      },
+      {
+        "id": "exam-3",
+        "label": "一般與血氧",
+        "cost": 10,
+        "result": "血氧正常，無呼吸急促。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心臟與下肢",
+        "cost": 10,
+        "result": "無水腫或頸靜脈怒張。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-acute-bronchitis-diff-1",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-acute-bronchitis-diff-2",
+      "name": "氣喘",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-acute-bronchitis-diff-3",
+      "name": "胃食道逆流咳嗽",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-acute-bronchitis-diff-4",
+      "name": "百日咳",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "acute-bronchitis",
+    "name": "急性支氣管炎",
+    "englishName": "Acute bronchitis",
+    "keyClues": [
+      "咳嗽持續",
+      "痰色變化不代表細菌",
+      "肺部無局部囉音",
+      "無高燒"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-acute-bronchitis-inv-1",
+      "name": "血氧與肺部再評估",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血氧正常，無局部肺徵象。",
+      "interpretation": "肺炎可能性低。"
+    },
+    {
+      "id": "family-medicine-catalog-acute-bronchitis-inv-2",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 30,
+      "result": "未見局部浸潤。",
+      "interpretation": "支持無肺炎，咳嗽屬氣道發炎遷延。"
+    },
+    {
+      "id": "family-medicine-catalog-acute-bronchitis-inv-3",
+      "name": "流感／新冠檢測",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 15,
+      "result": "陰性。",
+      "interpretation": "降低活動性病毒感染需隔離處置。"
+    },
+    {
+      "id": "family-medicine-catalog-acute-bronchitis-inv-4",
+      "name": "CBC 與 CRP",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "發炎指標大致正常。",
+      "interpretation": "痰色變化不代表細菌感染。"
+    },
+    {
+      "id": "family-medicine-catalog-acute-bronchitis-inv-5",
+      "name": "肺功能檢查",
+      "category": "pulmonary-function",
+      "priority": "optional",
+      "cost": 40,
+      "timeMinutes": 45,
+      "result": "暫緩，急性咳嗽期結果受影響。",
+      "interpretation": "若哮鳴反覆再評估氣喘。"
+    },
+    {
+      "id": "family-medicine-catalog-acute-bronchitis-inv-6",
+      "name": "痰液培養",
+      "category": "microbiology",
+      "priority": "not-recommended",
+      "cost": 25,
+      "timeMinutes": 1440,
+      "result": "未安排。",
+      "interpretation": "一般急性支氣管炎不常規培養。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "支持治療、補水、蜂蜜或止咳衛教並說明咳嗽可持續數週",
+      "避免不必要抗生素，說明痰色不代表細菌感染",
+      "給予肺炎警訊與回診時機"
+    ],
+    "disposition": "門診衛教居家照護",
+    "avoid": [
+      "避免常規抗生素與痰培養",
+      "避免強力鎮咳導致痰液滯留於高風險者"
+    ],
+    "consultation": [],
+    "followUp": [
+      "咳嗽超過三週、發燒或喘回診"
+    ],
+    "redFlags": [
+      "高燒寒顫、胸痛、喘或咳血",
+      "血氧下降或精神變差"
+    ]
+  },
+  "explanation": "感冒後遷延咳嗽、無高燒喘與局部囉音、影像無浸潤，符合急性支氣管炎。肺炎有發燒局部徵象，氣喘有哮鳴，逆流咳嗽多夜間平躺，百日咳有陣發性咳嗽與接觸史。抗生素通常無益。",
+  "sources": [
+    {
+      "title": "上呼吸道感染護理",
+      "publisher": "臺北榮民總醫院臺東分院",
+      "url": "https://org.vghtpe.gov.tw:443/vhtt/freePage/-1/47",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為虛構合成，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

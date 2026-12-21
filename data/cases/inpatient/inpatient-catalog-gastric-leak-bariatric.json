@@ -1,0 +1,265 @@
+{
+  "id": "inpatient-catalog-gastric-leak-bariatric",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "減重手術後心跳快與左肩痛",
+  "chiefComplaint": "「手術後第三天肚子越來越痛，左肩也痠痛，心跳好快、還發燒。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "吻合口",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      70
+    ],
+    "sex": "any",
+    "background": [
+      "肥胖",
+      "第二型糖尿病"
+    ],
+    "medications": [
+      "降血糖藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "接受腹腔鏡胃袖狀切除後第3天，原本可下床活動，今晨護理師發現心跳持續偏快、體溫上升，病患抱怨上腹痛並放射至左肩，喝水後更不舒服。",
+    "vitals": {
+      "temp": [
+        37.8,
+        38.6
+      ],
+      "hr": [
+        118,
+        132
+      ],
+      "sbp": [
+        105,
+        125
+      ],
+      "dbp": [
+        62,
+        78
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "手術與恢復經過",
+        "cost": 5,
+        "result": "術後第1-2天進展順利，第3天起腹痛與心跳加快明顯。"
+      },
+      {
+        "id": "h2",
+        "label": "疼痛特徵",
+        "cost": 5,
+        "result": "上腹悶痛合併左肩痠痛，深呼吸時加重。"
+      },
+      {
+        "id": "h3",
+        "label": "進食與嘔吐",
+        "cost": 5,
+        "result": "少量喝水即噁心，未大量嘔吐，排氣減少。"
+      },
+      {
+        "id": "h4",
+        "label": "發燒與呼吸症狀",
+        "cost": 5,
+        "result": "畏寒、輕微喘，無明顯咳嗽或膿痰。"
+      },
+      {
+        "id": "h5",
+        "label": "引流與尿量",
+        "cost": 5,
+        "result": "腹腔引流液量增加且較混濁，尿量減少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "上腹壓痛、輕度肌衛，腸音減弱。"
+      },
+      {
+        "id": "e2",
+        "label": "引流液外觀",
+        "cost": 10,
+        "result": "引流液混濁、量較昨日增加，無鮮紅血液。"
+      },
+      {
+        "id": "e3",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心跳快而規則，肺底呼吸音稍減弱，無明顯囉音。"
+      },
+      {
+        "id": "e4",
+        "label": "傷口與下肢",
+        "cost": 10,
+        "result": "腹腔鏡傷口乾燥，雙小腿無明顯腫脹壓痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-gastric-leak-bariatric-diff-1",
+      "name": "肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-gastric-leak-bariatric-diff-2",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-gastric-leak-bariatric-diff-3",
+      "name": "出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-gastric-leak-bariatric-diff-4",
+      "name": "胰臟炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "gastric-leak-bariatric",
+    "name": "胃切除/減重手術胃漏",
+    "englishName": "Gastric leak",
+    "keyClues": [
+      "術後第3天心跳持續>120",
+      "上腹痛合併左肩痛",
+      "發燒與引流液變混濁",
+      "喝水後不適加重"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "腹部CT合併口服/靜脈顯影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 60,
+      "timeMinutes": 60,
+      "result": "胃切緣附近有局部液體聚集與少量氣泡，口服顯影劑在胃外局部滲出。",
+      "interpretation": "支持胃切緣滲漏並形成局部污染，需外科立即評估來源控制。"
+    },
+    {
+      "id": "inv-2",
+      "name": "CBC與CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "白血球與CRP明顯上升。",
+      "interpretation": "符合腹腔感染/發炎反應，但不具專一性。"
+    },
+    {
+      "id": "inv-3",
+      "name": "乳酸與腎功能、電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 40,
+      "result": "乳酸輕度上升，肌酸酐較術前上升。",
+      "interpretation": "提示灌流不足與早期器官壓力，需積極復甦監測。"
+    },
+    {
+      "id": "inv-4",
+      "name": "引流液培養與外觀記錄",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "引流液混濁，革蘭氏染色見多種細菌，培養進行中。",
+      "interpretation": "支持腹腔污染，培養結果可調整抗生素。"
+    },
+    {
+      "id": "inv-5",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "左肺底輕度肺擴張不全，無大片浸潤。",
+      "interpretation": "肺炎較不像主因，肺底變化可由腹痛與橫膈刺激解釋。"
+    },
+    {
+      "id": "inv-6",
+      "name": "ECG與troponin",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 45,
+      "result": "竇性心跳過速，troponin未明顯上升。",
+      "interpretation": "心肌梗塞不像主因，心跳快更符合感染/疼痛/低灌流。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即禁食、靜脈輸液與監測生命徵象/尿量",
+      "抽血培養後依院內原則給予廣效抗生素",
+      "緊急通知原手術外科，評估引流、內視鏡或再手術來源控制"
+    ],
+    "disposition": "病房轉加護或高依賴單位監測，待外科處置",
+    "avoid": [
+      "勿繼續進食或僅以止痛退燒掩蓋惡化",
+      "勿因傷口外觀正常而排除腹腔內問題"
+    ],
+    "consultation": [
+      "一般外科/減重外科",
+      "介入性放射科或消化內視鏡",
+      "重症醫學科"
+    ],
+    "followUp": [
+      "感染指標與引流液量趨勢",
+      "營養支持與血糖控制規劃"
+    ],
+    "redFlags": [
+      "血壓下降、尿量持續減少",
+      "腹痛擴大或呼吸困難加劇"
+    ]
+  },
+  "explanation": "減重/胃手術後第3天持續心跳過速常是早期警訊，合併發燒、上腹痛、左肩痛與引流異常，須優先排除胃切緣滲漏。肺炎會有咳嗽膿痰與浸潤；肺栓塞多為突發喘與低血氧；出血常見血壓下降與血紅素掉；胰臟炎疼痛與酵素型態不同。關鍵是禁食、抗生素與及早來源控制。",
+  "sources": [
+    {
+      "title": "Advantage of laparoscopic surgery in patients with generalized obesity operated for colorectal malignancy",
+      "publisher": "Frontiers in Surgery (Chang Gung Memorial Hospital, Taiwan)",
+      "url": "https://www.frontiersin.org/journals/surgery/articles/10.3389/fsurg.2022.1062746/pdf?isPublishedV2=false",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

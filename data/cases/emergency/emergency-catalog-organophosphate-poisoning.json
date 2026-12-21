@@ -1,0 +1,261 @@
+{
+  "id": "emergency-catalog-organophosphate-poisoning",
+  "version": 1,
+  "setting": "emergency",
+  "title": "農藥暴露分泌物多",
+  "chiefComplaint": "家屬：「他噴農藥後一直流口水流眼淚，呼吸有痰聲，肌肉還在抖。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "中毒",
+    "呼吸困難",
+    "分泌物增加",
+    "trauma-special"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      70
+    ],
+    "sex": "any",
+    "background": [
+      "農藥暴露"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人農藥暴露後流涎流淚、瞳孔縮小、支氣管分泌物多與肌束顫動，呼吸困難送醫。",
+    "vitals": {
+      "temp": [
+        36.0,
+        37.0
+      ],
+      "hr": [
+        52,
+        78
+      ],
+      "sbp": [
+        95,
+        130
+      ],
+      "dbp": [
+        55,
+        80
+      ],
+      "spo2": [
+        86,
+        93
+      ],
+      "rr": [
+        24,
+        36
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "暴露經過",
+        "cost": 5,
+        "result": "上午噴灑農藥未戴防護，衣物沾染，約一小時後症狀加劇。"
+      },
+      {
+        "id": "h2",
+        "label": "分泌物與呼吸",
+        "cost": 5,
+        "result": "流涎、流淚、鼻水多，咳嗽痰多、呼吸喘鳴。"
+      },
+      {
+        "id": "h3",
+        "label": "腸胃與泌尿症狀",
+        "cost": 5,
+        "result": "腹痛腹瀉、頻尿，噁心嘔吐。"
+      },
+      {
+        "id": "h4",
+        "label": "神經肌肉症狀",
+        "cost": 5,
+        "result": "肌肉跳動、無力，視力模糊。"
+      },
+      {
+        "id": "h5",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無氣喘，未服鴉片類藥物，農藥容器已帶來。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "瞳孔與眼睛",
+        "cost": 10,
+        "result": "雙側瞳孔明顯縮小，流淚。"
+      },
+      {
+        "id": "e2",
+        "label": "呼吸聽診",
+        "cost": 10,
+        "result": "雙肺瀰漫喘鳴與濕囉音，分泌物多。"
+      },
+      {
+        "id": "e3",
+        "label": "皮膚與氣味",
+        "cost": 10,
+        "result": "皮膚濕冷，衣物有農藥/蒜味。"
+      },
+      {
+        "id": "e4",
+        "label": "神經肌肉",
+        "cost": 10,
+        "result": "肌束顫動，四肢肌力減退，意識焦躁。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-organophosphate-poisoning-diff-1",
+      "name": "氨基甲酸鹽中毒",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-organophosphate-poisoning-diff-2",
+      "name": "鴉片中毒",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-organophosphate-poisoning-diff-3",
+      "name": "腦幹中風",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-organophosphate-poisoning-diff-4",
+      "name": "氣喘發作",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "organophosphate-poisoning",
+    "name": "有機磷中毒",
+    "englishName": "Organophosphate poisoning",
+    "keyClues": [
+      "DUMBELS膽鹼症狀",
+      "蒜味",
+      "膽鹼酯酶下降"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "膽鹼酯酶活性",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "紅血球膽鹼酯酶明顯下降。",
+      "interpretation": "支持膽鹼酯酶抑制劑暴露，但治療不應等待結果。"
+    },
+    {
+      "id": "inv-2",
+      "name": "動脈血氣與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "低氧與二氧化碳上升。",
+      "interpretation": "評估呼吸衰竭與通氣支持需求。"
+    },
+    {
+      "id": "inv-3",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鉀離子輕度異常，腎功能尚可。",
+      "interpretation": "監測分泌物與腹瀉造成的電解質變化。"
+    },
+    {
+      "id": "inv-4",
+      "name": "ECG",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "心跳偏慢，QT間期稍延長。",
+      "interpretation": "監測心律與藥物治療反應。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血糖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血糖正常。",
+      "interpretation": "排除低血糖意識變化。"
+    },
+    {
+      "id": "inv-6",
+      "name": "暴露物確認（容器/成分）",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 15,
+      "result": "容器標示為有機磷類農藥。",
+      "interpretation": "成分與暴露量影響解毒與觀察期。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先除汙、移除衣物並保護醫護人員，維持氣道抽吸分泌物與氧合",
+      "依醫囑 atropine 滴定至支氣管分泌減少，評估 oxime 類解毒劑與毒物中心諮詢",
+      "監測呼吸肌無力與心律，安排加護病房觀察延遲惡化"
+    ],
+    "disposition": "住院至加護病房監測呼吸與神經肌肉功能",
+    "avoid": [
+      "勿讓未防護人員直接接觸污染衣物",
+      "勿以瞳孔大小作為 atropine 滴定唯一目標"
+    ],
+    "consultation": [
+      "毒物科/毒物中心",
+      "重症醫學科"
+    ],
+    "followUp": [
+      "延遲性神經病變追蹤",
+      "農藥安全與防護衛教"
+    ],
+    "redFlags": [
+      "分泌物再增加、呼吸無力",
+      "意識下降或抽搐"
+    ]
+  },
+  "explanation": "流涎流淚、瞳孔縮小、支氣管分泌多、腹瀉頻尿與肌束顫動構成膽鹼症狀群，農藥暴露與膽鹼酯酶下降支持。氨基甲酸鹽症狀較短；鴉片中毒呼吸抑制但分泌物少；腦幹中風局灶徵象；氣喘無瞳孔與全身分泌症狀。除汙、氣道與解毒評估須同步。",
+  "sources": [
+    {
+      "title": "台灣常見急性毒藥物中毒的處理",
+      "publisher": "林口長庚紀念醫院臨床毒物科",
+      "url": "https://www1.cgmh.org.tw/intr/intr2/c31570/greencross/www.greencross.org.tw/toxin/tox_in_taiwan.html",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

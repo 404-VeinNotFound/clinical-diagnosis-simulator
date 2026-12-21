@@ -1,0 +1,288 @@
+{
+  "id": "family-medicine-catalog-hf-iron-deficiency",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "心衰疲倦活動耐力差",
+  "chiefComplaint": "「我心衰控制還好，但一直很累、走不遠，抽血說鐵很低。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心衰",
+    "缺鐵",
+    "疲倦"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "心衰"
+    ],
+    "medications": [
+      "心衰藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位心衰病患喘與水腫穩定，但疲倦、活動耐力差。血色素接近正常，ferritin 低。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        74,
+        90
+      ],
+      "sbp": [
+        118,
+        134
+      ],
+      "dbp": [
+        68,
+        82
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "疲倦程度",
+        "cost": 5,
+        "result": "走平路易累，爬樓需休息，無端坐呼吸。"
+      },
+      {
+        "id": "history-2",
+        "label": "出血症狀",
+        "cost": 5,
+        "result": "無黑便血便，女性已停經或男性無血尿。"
+      },
+      {
+        "id": "history-3",
+        "label": "飲食",
+        "cost": 5,
+        "result": "肉類攝取少，茶咖啡隨餐。"
+      },
+      {
+        "id": "history-4",
+        "label": "心衰症狀",
+        "cost": 5,
+        "result": "水腫穩定，體重無驟增。"
+      },
+      {
+        "id": "history-5",
+        "label": "用藥",
+        "cost": 5,
+        "result": "服抗血小板藥，未服鐵劑。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "皮膚黏膜",
+        "cost": 10,
+        "result": "臉色略蒼白，結膜偏淡。"
+      },
+      {
+        "id": "exam-2",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "肺部清晰，心跳規則。"
+      },
+      {
+        "id": "exam-3",
+        "label": "水腫頸靜脈",
+        "cost": 10,
+        "result": "輕微水腫，頸靜脈正常。"
+      },
+      {
+        "id": "exam-4",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "無壓痛腫塊。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-hf-iron-deficiency-diff-1",
+      "name": "腸胃出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「疲倦活動耐力差、ferritin低」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-hf-iron-deficiency-diff-2",
+      "name": "營養不良",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「疲倦活動耐力差、ferritin低」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-hf-iron-deficiency-diff-3",
+      "name": "CKD貧血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「疲倦活動耐力差、ferritin低」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-hf-iron-deficiency-diff-4",
+      "name": "甲低",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「疲倦活動耐力差、ferritin低」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hf-iron-deficiency",
+    "name": "心衰合併缺鐵",
+    "englishName": "HF with iron deficiency",
+    "keyClues": [
+      "Hb正常或輕貧血",
+      "TSAT低",
+      "疲倦活動耐力差、ferritin低"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血色素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "Hb 輕度下降或低正常。",
+      "interpretation": "缺鐵可不伴明顯貧血。"
+    },
+    {
+      "id": "inv-2",
+      "name": "Ferritin 與 TSAT",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "ferritin 低，TSAT <20%。",
+      "interpretation": "符合缺鐵定義（心衰族群）。"
+    },
+    {
+      "id": "inv-3",
+      "name": "腎功能電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "eGFR 輕度下降。",
+      "interpretation": "共病評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "糞便潛血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "陰性或待追蹤。",
+      "interpretation": "找缺鐵原因。"
+    },
+    {
+      "id": "inv-5",
+      "name": "B12 葉酸",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "正常。",
+      "interpretation": "排除營養缺乏。"
+    },
+    {
+      "id": "inv-6",
+      "name": "BNP",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "穩定偏高。",
+      "interpretation": "心衰狀態基線。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "轉介評估靜脈鐵治療（口服吸收與效果有限）。",
+      "尋找缺鐵原因：出血、飲食、吸收。",
+      "運動復健與心衰藥物優化。"
+    ],
+    "avoid": [
+      "避免自行大量補鐵",
+      "避免忽略出血警訊"
+    ],
+    "consultation": [
+      "心臟科",
+      "腸胃科（出血疑慮時）"
+    ],
+    "disposition": "門診追蹤，心臟科共照。",
+    "followUp": [
+      "追蹤 Hb ferritin TSAT",
+      "活動耐力評估"
+    ],
+    "redFlags": [
+      "黑便血便",
+      "胸痛喘加重",
+      "暈厥"
+    ]
+  },
+  "explanation": "心衰合併缺鐵即使 Hb 正常也會降低活動耐力與生活品質，ferritin/TSAT 為關鍵。腸胃出血、營養不良、CKD 貧血、甲低需鑑別。下一步評估靜脈鐵、找原因與復健。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The 2023 ESC heart failure guideline update and its implications for clinical practice",
+      "publisher": "European Society of Cardiology guideline update (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11562572/",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

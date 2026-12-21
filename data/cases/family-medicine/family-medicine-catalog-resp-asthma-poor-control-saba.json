@@ -1,0 +1,290 @@
+{
+  "id": "family-medicine-catalog-resp-asthma-poor-control-saba",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "每週多次用急救吸入劑",
+  "chiefComplaint": "「我每週要用好幾次急救吸入劑，晚上還會咳醒。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "氣喘",
+    "控制不佳",
+    "吸入劑",
+    "氣喘/COPD"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      60
+    ],
+    "sex": "any",
+    "background": [
+      "氣喘",
+      "過敏性鼻炎"
+    ],
+    "medications": [
+      "SABA",
+      "ICS 不規律"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位已知氣喘病患近月控制差，SABA 使用頻繁，ICS 常忘記吸，吸入技巧不正確。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        80,
+        96
+      ],
+      "sbp": [
+        118,
+        134
+      ],
+      "dbp": [
+        72,
+        86
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "控制評估",
+        "cost": 5,
+        "result": "日間症狀多、夜醒、活動受限，SABA 每週多次。"
+      },
+      {
+        "id": "history-2",
+        "label": "順從性",
+        "cost": 5,
+        "result": "ICS 覺得沒症狀就停，擔心類固醇。"
+      },
+      {
+        "id": "history-3",
+        "label": "吸入技巧",
+        "cost": 5,
+        "result": "吸氣太快、未屏息，間隔器未使用。"
+      },
+      {
+        "id": "history-4",
+        "label": "誘因",
+        "cost": 5,
+        "result": "塵蟎、感冒、冷空氣；家中有人吸菸。"
+      },
+      {
+        "id": "history-5",
+        "label": "急性就醫",
+        "cost": 5,
+        "result": "近一年一次急診，未住院插管。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "哮鳴音，呼氣延長。"
+      },
+      {
+        "id": "exam-2",
+        "label": "吸入技巧示範",
+        "cost": 10,
+        "result": "協調與吸氣流速不正確。"
+      },
+      {
+        "id": "exam-3",
+        "label": "鼻咽檢查",
+        "cost": 10,
+        "result": "鼻炎未控制。"
+      },
+      {
+        "id": "exam-4",
+        "label": "血氧呼吸",
+        "cost": 10,
+        "result": "血氧尚可，說話完整句。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-resp-asthma-poor-control-saba-diff-1",
+      "name": "COPD",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「每週用急救吸入多次、夜醒」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-resp-asthma-poor-control-saba-diff-2",
+      "name": "焦慮過度換氣",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「每週用急救吸入多次、夜醒」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-resp-asthma-poor-control-saba-diff-3",
+      "name": "聲帶功能障礙",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「每週用急救吸入多次、夜醒」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-resp-asthma-poor-control-saba-diff-4",
+      "name": "心衰",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「每週用急救吸入多次、夜醒」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "resp-asthma-poor-control-saba",
+    "name": "氣喘控制不佳過度使用SABA",
+    "englishName": "Poorly controlled asthma with SABA overuse",
+    "keyClues": [
+      "ICS順從性差",
+      "吸入技巧錯誤",
+      "過敏原"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "氣喘控制測驗 ACT",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "ACT 分數低，控制不佳。",
+      "interpretation": "量化控制程度。"
+    },
+    {
+      "id": "inv-2",
+      "name": "肺功能",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "FEV1 下降，可逆性存在。",
+      "interpretation": "評估嚴重度與治療反應。"
+    },
+    {
+      "id": "inv-3",
+      "name": "藥物用量核對",
+      "category": "history",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "SABA 使用量高，ICS 領藥間隔長。",
+      "interpretation": "過度依賴急救藥為風險訊號。"
+    },
+    {
+      "id": "inv-4",
+      "name": "吸入技巧評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "技巧錯誤可矯正。",
+      "interpretation": "衛教重點。"
+    },
+    {
+      "id": "inv-5",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "無浸潤。",
+      "interpretation": "排除肺炎。"
+    },
+    {
+      "id": "inv-6",
+      "name": "嗜酸性球/IgE",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "嗜酸性球升高。",
+      "interpretation": "表型與升級治療參考。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "升級至 ICS-formoterol 策略或調整控制藥物，強調每日抗發炎治療。",
+      "矯正吸入技巧、處理鼻炎與誘因、戒菸環境。",
+      "更新行動計畫，短期追蹤 SABA 用量。"
+    ],
+    "avoid": [
+      "避免只用 SABA 不用 ICS",
+      "避免自行停控制藥"
+    ],
+    "consultation": [
+      "胸腔科"
+    ],
+    "disposition": "門診密切追蹤；症狀惡化急診。",
+    "followUp": [
+      "2–4週回診控制評估",
+      "肺功能追蹤"
+    ],
+    "redFlags": [
+      "SABA 需求驟增",
+      "夜醒或說話困難",
+      "血氧下降"
+    ]
+  },
+  "explanation": "SABA 過度使用、夜醒與 ACT 低分顯示控制不佳，常因 ICS 順從性與技巧問題。COPD、焦慮過度換氣、聲帶功能障礙、心衰需鑑別。下一步升級抗發炎策略與衛教追蹤。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "台灣成人氣喘診療指引",
+      "publisher": "台灣胸腔暨重症加護醫學會",
+      "url": "https://asthma-copd.tw/med-asthma/content/2-%E5%8F%B0%E7%81%A3%E6%88%90%E4%BA%BA%E6%B0%A3%E5%96%98%E8%A8%BA%E7%99%82%E6%8C%87%E5%BC%95.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

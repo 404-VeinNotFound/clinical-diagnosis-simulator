@@ -1,0 +1,293 @@
+{
+  "id": "inpatient-catalog-pressure-sacral-stage2",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "臥床一週薦部破皮滲液",
+  "chiefComplaint": "家屬發現病人薦部皮膚破皮滲液，翻身時會痛。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "壓傷",
+    "薦部",
+    "臥床",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      70,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "肺炎住院",
+      "活動量低"
+    ],
+    "medications": [
+      "抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "因肺炎臥床一週的長者，薦部出現水泡破裂後的淺層傷口，尿布常潮濕，進食量明顯減少。",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.6
+      ],
+      "hr": [
+        82,
+        98
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        64,
+        80
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "臥床與翻身",
+        "cost": 5,
+        "result": "近一週多臥床，夜間翻身間隔常超過 4 小時。"
+      },
+      {
+        "id": "h2",
+        "label": "失禁情形",
+        "cost": 5,
+        "result": "尿失禁頻繁，皮膚常接觸尿液與汗水。"
+      },
+      {
+        "id": "h3",
+        "label": "營養狀況",
+        "cost": 5,
+        "result": "食慾差，體重近月下降，蛋白質攝取不足。"
+      },
+      {
+        "id": "h4",
+        "label": "傷口變化",
+        "cost": 5,
+        "result": "先發紅、起水泡，昨日破皮開始滲液。"
+      },
+      {
+        "id": "h5",
+        "label": "疼痛與發燒",
+        "cost": 5,
+        "result": "翻身時薦部疼痛，無高燒或寒顫。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "傷口外觀",
+        "cost": 10,
+        "result": "薦骨正上方淺層破皮，粉紅色傷口床、少量清澈滲液，無壞死組織。"
+      },
+      {
+        "id": "e2",
+        "label": "周邊皮膚",
+        "cost": 10,
+        "result": "周邊輕紅腫，無明顯熱感或膿液。"
+      },
+      {
+        "id": "e3",
+        "label": "分布評估",
+        "cost": 10,
+        "result": "損傷集中於骨突受壓處，臀溝潮濕紅斑較輕。"
+      },
+      {
+        "id": "e4",
+        "label": "全身評估",
+        "cost": 10,
+        "result": "意識清楚，肺部痰音減少，無敗血徵象。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-pressure-sacral-stage2-diff-1",
+      "name": "失禁性皮膚炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-pressure-sacral-stage2-diff-2",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-pressure-sacral-stage2-diff-3",
+      "name": "疱疹",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-pressure-sacral-stage2-diff-4",
+      "name": "血管性潰瘍",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "pressure-sacral-stage2",
+    "name": "薦部二級壓力性損傷",
+    "englishName": "Stage 2 sacral pressure injury",
+    "keyClues": [
+      "失禁潮濕",
+      "營養不良",
+      "翻身不足"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "傷口分級與拍照紀錄",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "淺層部分皮層缺損，約 4×3 cm，少量滲液。",
+      "interpretation": "符合淺層壓力性損傷的深度與受壓分布。"
+    },
+    {
+      "id": "inv2",
+      "name": "營養評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白蛋白偏低，近期體重下降約 5%。",
+      "interpretation": "營養不良延緩癒合，需介入。"
+    },
+    {
+      "id": "inv3",
+      "name": "感染徵象評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球與 CRP 較肺炎治療前下降。",
+      "interpretation": "目前較不支持傷口深部感染。"
+    },
+    {
+      "id": "inv4",
+      "name": "皮膚潮濕評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "尿布區潮濕但瀰漫紅疹不嚴重。",
+      "interpretation": "潮濕是促成因子，但主病灶在骨突處。"
+    },
+    {
+      "id": "inv5",
+      "name": "血糖",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "空腹血糖輕度上升。",
+      "interpretation": "高血糖不利傷口癒合，需控制。"
+    },
+    {
+      "id": "inv6",
+      "name": "傷口培養（視需要）",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "無膿液，未常規採檢。",
+      "interpretation": "無感染徵象時表面培養易誤導。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "建立定時翻身與減壓床墊，減少薦部持續受壓與剪力。",
+      "清潔後使用適當保護敷料管理滲液，維持周邊皮膚乾爽。",
+      "加強營養支持與失禁照護，每日記錄傷口大小與滲液。"
+    ],
+    "avoid": [
+      "用力按摩發紅受壓處",
+      "讓傷口長時間泡在潮濕尿布中",
+      "未減壓只換敷料"
+    ],
+    "consultation": [
+      "傷口照護團隊",
+      "營養師"
+    ],
+    "disposition": "繼續住院治療肺炎與傷口，家屬學習翻身、減壓與皮膚保護後再出院追蹤。",
+    "followUp": [
+      "傷口尺寸與滲液趨勢",
+      "翻身表執行情形",
+      "營養攝取與體重"
+    ],
+    "redFlags": [
+      "傷口變深、出現黑痂或膿液",
+      "周邊紅腫擴大、發燒",
+      "滲液惡臭"
+    ]
+  },
+  "explanation": "損傷位於薦骨受壓處、由水泡進展為淺層破皮，合併臥床、潮濕與營養不良，符合二級壓力性損傷。失禁性皮膚炎通常瀰漫於潮濕接觸區而非集中骨突處；目前無膿液與全身感染徵象，不像蜂窩性組織炎。核心處置是減壓、皮膚保護、敷料與營養。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "壓力性損傷預防護理指導",
+      "publisher": "臺大醫院",
+      "url": "https://epaper.ntuh.gov.tw/health/202301/health_2.html",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "id": "inpatient-catalog-platelet-refractoriness",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "多次血小板輸注後計數幾乎不升",
+  "chiefComplaint": "護理師：「血小板輸了好幾次，數字還是上不來，還在滲血。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "輸血",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "血液疾病化療後",
+      "脾腫大"
+    ],
+    "medications": [
+      "血小板多次輸注",
+      "抗生素治療中"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "血液疾病住院病患多次輸注血小板後，輸注後計數增量極低，牙齦與穿刺處持續滲血，團隊評估消耗與免疫原因。",
+    "vitals": {
+      "temp": [
+        37.8,
+        38.6
+      ],
+      "hr": [
+        100,
+        118
+      ],
+      "sbp": [
+        104,
+        126
+      ],
+      "dbp": [
+        62,
+        78
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "輸注反應",
+        "cost": 5,
+        "result": "多次輸注後一小時計數幾乎不升。"
+      },
+      {
+        "id": "h2",
+        "label": "出血型態",
+        "cost": 5,
+        "result": "牙齦滲血、瘀斑，無大量出血。"
+      },
+      {
+        "id": "h3",
+        "label": "致敏史",
+        "cost": 5,
+        "result": "過去多次輸血與懷孕史。"
+      },
+      {
+        "id": "h4",
+        "label": "消耗因素",
+        "cost": 5,
+        "result": "近期發燒感染，脾臟腫大。"
+      },
+      {
+        "id": "h5",
+        "label": "肝素暴露",
+        "cost": 5,
+        "result": "近期肝素使用狀況需核對。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "出血檢查",
+        "cost": 10,
+        "result": "口腔血泡、穿刺處滲血。"
+      },
+      {
+        "id": "e2",
+        "label": "脾臟檢查",
+        "cost": 10,
+        "result": "脾臟可觸及腫大。"
+      },
+      {
+        "id": "e3",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "散在瘀點瘀斑。"
+      },
+      {
+        "id": "e4",
+        "label": "神經學檢查",
+        "cost": 10,
+        "result": "意識清楚，無局灶徵象。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-platelet-refractoriness-diff-1",
+      "name": "HIT",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-platelet-refractoriness-diff-2",
+      "name": "TTP",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-platelet-refractoriness-diff-3",
+      "name": "DIC",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-platelet-refractoriness-diff-4",
+      "name": "骨髓衰竭",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "platelet-refractoriness",
+    "name": "血小板輸注無效",
+    "englishName": "Platelet transfusion refractoriness",
+    "keyClues": [
+      "HLA/HPA 抗體",
+      "脾腫大",
+      "敗血症/DIC 消耗",
+      "輸注後增量極低",
+      "脾腫大與感染消耗"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "輸注前後血小板計數與增量計算",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "校正增量持續極低。",
+      "interpretation": "客觀定義輸注無效。"
+    },
+    {
+      "id": "inv-2",
+      "name": "HLA/HPA 抗體檢測",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "HLA 抗體陽性。",
+      "interpretation": "支持免疫性清除。"
+    },
+    {
+      "id": "inv-3",
+      "name": "凝血功能與纖維蛋白原、D-dimer",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "凝血大致正常，D-dimer 輕升。",
+      "interpretation": "評估 DIC 消耗程度。"
+    },
+    {
+      "id": "inv-4",
+      "name": "感染評估與培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "發炎指標上升，培養追蹤中。",
+      "interpretation": "敗血症會加速血小板消耗。"
+    },
+    {
+      "id": "inv-5",
+      "name": "周邊血液抹片",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無明顯裂紅血球增多。",
+      "interpretation": "較不支持 TTP。"
+    },
+    {
+      "id": "inv-6",
+      "name": "肝素暴露與 HIT 評估",
+      "category": "history",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "血小板下降時序與肝素關係不典型。",
+      "interpretation": "與 HIT 鑑別。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "與血庫/血液科討論 HLA 配對或交叉相合血小板",
+      "治療感染、DIC 等消耗原因並避免不必要輸注",
+      "出血處置與避免侵入性處置、肌肉注射"
+    ],
+    "disposition": "住院血液科照護，嚴重出血轉加護監測",
+    "avoid": [
+      "勿反覆輸注未配對血小板期待自行改善",
+      "勿忽略感染與 DIC 消耗因素"
+    ],
+    "consultation": [
+      "血庫/輸血醫學",
+      "血液科",
+      "感染科"
+    ],
+    "followUp": [
+      "輸注增量與抗體追蹤",
+      "出血與感染監測"
+    ],
+    "redFlags": [
+      "顱內出血徵象、大量出血",
+      "意識改變或視力變化"
+    ]
+  },
+  "explanation": "多次輸注增量極低合併 HLA 抗體、脾腫大與感染消耗，符合血小板輸注無效。HIT 時序與血栓表現不同；TTP 有微血管溶血；DIC 凝血異常更明顯；骨髓衰竭無法解釋輸注後不升。配對血小板與治消耗原因是核心。",
+  "sources": [
+    {
+      "title": "血小板成分與輸注標準補充說明：肝素引起的血小板低下",
+      "publisher": "台灣血液基金會",
+      "url": "https://www.blood.org.tw/files/file_pool/1/0Q146430796780012652/%E9%99%84%E9%8C%84B_%E7%AC%AC3%E7%AB%A0-%E8%A3%9C%E5%85%85%E8%AA%AA%E6%98%8E-5-17.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

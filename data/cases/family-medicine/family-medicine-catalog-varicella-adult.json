@@ -1,0 +1,289 @@
+{
+  "id": "family-medicine-catalog-varicella-adult",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "成人發燒與全身多期別水泡疹",
+  "chiefComplaint": "「全身又癢又長水泡，有的是紅點、有的是水泡、有的結痂，還發燒。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "發燒",
+    "水泡疹",
+    "隔離",
+    "常見感染/皮膚"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      60
+    ],
+    "sex": "any",
+    "background": [
+      "接觸出疹孩童",
+      "疫苗史不明"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位成人兩天來發燒倦怠，臉部與軀幹先出現搔癢紅疹，逐漸變成水泡，部分已結痂，新舊病灶同時存在。近期接觸過出疹的孩童，過去疫苗接種史不清楚。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.4
+      ],
+      "hr": [
+        92,
+        112
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "皮疹演變",
+        "cost": 5,
+        "result": "紅斑、丘疹、水泡與結痂同時存在，軀幹臉部最密集，很癢。"
+      },
+      {
+        "id": "history-2",
+        "label": "接觸與疫苗",
+        "cost": 5,
+        "result": "一週多前接觸出疹孩童；不記得打過相關疫苗或得過類似疾病。"
+      },
+      {
+        "id": "history-3",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "輕微乾咳，無喘促或胸痛。"
+      },
+      {
+        "id": "history-4",
+        "label": "免疫與懷孕",
+        "cost": 5,
+        "result": "無免疫抑制藥物；需確認懷孕狀態與同住孕婦／新生兒。"
+      },
+      {
+        "id": "history-5",
+        "label": "用藥史",
+        "cost": 5,
+        "result": "近期無新藥，無黏膜糜爛或皮膚疼痛脫皮。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "向心性分布，丘疹、水泡、結痂多期別並存。"
+      },
+      {
+        "id": "exam-2",
+        "label": "口腔黏膜",
+        "cost": 10,
+        "result": "少數小潰瘍，無廣泛糜爛。"
+      },
+      {
+        "id": "exam-3",
+        "label": "肺部與血氧",
+        "cost": 10,
+        "result": "肺部聽診大致清晰，血氧正常。"
+      },
+      {
+        "id": "exam-4",
+        "label": "淋巴與全身",
+        "cost": 10,
+        "result": "頸部淋巴結輕腫，無皮膚繼發細菌感染徵象。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-varicella-adult-diff-1",
+      "name": "帶狀疱疹",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "水泡疹"
+      ],
+      "opposingFeatures": [
+        "病灶全身向心分布而非單一皮節"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-varicella-adult-diff-2",
+      "name": "手足口病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "手足水泡"
+      ],
+      "opposingFeatures": [
+        "口腔潰瘍不突出且軀幹臉部密集多期別"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-varicella-adult-diff-3",
+      "name": "膿痂疹",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "水泡可繼發感染"
+      ],
+      "opposingFeatures": [
+        "水泡清澈多期別而非蜜黃色痂為主"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-varicella-adult-diff-4",
+      "name": "藥物疹",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "新藥後皮疹需考慮"
+      ],
+      "opposingFeatures": [
+        "無新藥、無黏膜糜爛，病灶多期別典型"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "varicella-adult",
+    "name": "成人水痘",
+    "englishName": "Varicella in adults",
+    "keyClues": [
+      "向心分布",
+      "丘疹水泡痂同時存在",
+      "接觸史",
+      "成人肺炎風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-varicella-adult-inv-1",
+      "name": "皮膚病灶臨床判讀",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "多期別水泡疹向心分布。",
+      "interpretation": "典型表現即可臨床診斷。"
+    },
+    {
+      "id": "family-medicine-catalog-varicella-adult-inv-2",
+      "name": "血氧與肺部評估",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "血氧正常，肺部無囉音。",
+      "interpretation": "成人肺炎風險較高，喘促或低血氧需急診影像。"
+    },
+    {
+      "id": "family-medicine-catalog-varicella-adult-inv-3",
+      "name": "懷孕與免疫狀態確認",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "非懷孕、無免疫抑制。",
+      "interpretation": "影響抗病毒與暴露後處置及隔離建議。"
+    },
+    {
+      "id": "family-medicine-catalog-varicella-adult-inv-4",
+      "name": "水泡液病毒 PCR（不典型時）",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 30,
+      "timeMinutes": 1440,
+      "result": "未常規送驗。",
+      "interpretation": "診斷不確定、免疫抑制或重症時才需要。"
+    },
+    {
+      "id": "family-medicine-catalog-varicella-adult-inv-5",
+      "name": "全血球與肝功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 60,
+      "result": "白血球正常，肝酵素輕升。",
+      "interpretation": "評估全身波及，作為抗病毒治療基線。"
+    },
+    {
+      "id": "family-medicine-catalog-varicella-adult-inv-6",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無呼吸症狀故未照。",
+      "interpretation": "出現咳嗽喘促、低血氧時優先安排。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估早期抗病毒藥物（成人、發疹早期或高風險者依指引）",
+      "隔離衛教：結痂前避免接觸孕婦、新生兒與免疫抑制者；皮膚照護避免抓破",
+      "退燒止癢支持治療，監測呼吸症狀"
+    ],
+    "disposition": "門診治療居家隔離；喘促、低血氧、懷孕或免疫抑制者轉急診／專科",
+    "avoid": [
+      "避免使用阿斯匹靈（兒童青少年尤其）",
+      "避免抓破水泡造成繼發感染"
+    ],
+    "consultation": [
+      "皮膚科／感染科（不典型或重症）",
+      "婦產科（懷孕或接觸孕婦時）"
+    ],
+    "followUp": [
+      "3–5 天追蹤皮疹結痂與呼吸症狀",
+      "同住高風險接觸者衛教與疫苗評估"
+    ],
+    "redFlags": [
+      "喘促、胸痛、咳血",
+      "皮膚紅腫熱痛擴大",
+      "意識改變、劇烈頭痛",
+      "眼部受累"
+    ]
+  },
+  "explanation": "成人發燒合併向心分布、丘疹水泡結痂多期別並存的搔癢疹，最符合成人水痘。成人肺炎與孕婦、免疫抑制者風險較高，處置重點是早期抗病毒評估、隔離與呼吸警訊衛教。",
+  "sources": [
+    {
+      "title": "皮膚科衛教資訊",
+      "publisher": "新竹馬偕紀念醫院皮膚科",
+      "url": "https://www.hc.mmh.org.tw/know_health_list.php?depid=50",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源事實合成原創病例，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、藥物原則與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

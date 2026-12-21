@@ -1,0 +1,291 @@
+{
+  "id": "family-medicine-catalog-htn-resistant",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "吃三種降壓藥血壓還是降不下來",
+  "chiefComplaint": "「我已經吃三種血壓藥了，怎麼還是160/100？」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "高血壓",
+    "頑固性高血壓",
+    "次發性高血壓",
+    "睡眠呼吸中止"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓多年",
+      "打鼾"
+    ],
+    "medications": [
+      "三類降壓藥併用",
+      "偶服止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年長病患規律回診，合併使用三類降壓藥後血壓仍明顯偏高，擔心是不是藥沒效或身體有其他問題，家人也注意到他打鼾嚴重。",
+    "vitals": {
+      "temp": [
+        36.4,
+        36.9
+      ],
+      "hr": [
+        72,
+        88
+      ],
+      "sbp": [
+        152,
+        168
+      ],
+      "dbp": [
+        92,
+        104
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "服藥順從性",
+        "cost": 5,
+        "result": "自述大多按時服藥，但忙碌或外出時偶爾漏服，藥袋核對大致相符。"
+      },
+      {
+        "id": "history-2",
+        "label": "飲食與止痛藥",
+        "cost": 5,
+        "result": "外食鹹、湯汁喝光；膝痛時連續多日服用NSAID止痛藥。"
+      },
+      {
+        "id": "history-3",
+        "label": "睡眠症狀",
+        "cost": 5,
+        "result": "打鼾大聲、白天嗜睡，晨起口乾頭脹。"
+      },
+      {
+        "id": "history-4",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無陣發心悸盜汗、無明顯水腫，排尿正常，偶有肌肉抽筋。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "高血壓多年、血脂偏高，無已知腎臟病或甲狀腺疾病。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "血壓複量",
+        "cost": 10,
+        "result": "正確袖帶、休息後複量仍偏高，雙臂接近。"
+      },
+      {
+        "id": "exam-2",
+        "label": "體型與腰圍",
+        "cost": 10,
+        "result": "體重過重、頸圍粗。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心音規則、無明顯雜音，肺部無囉音。"
+      },
+      {
+        "id": "exam-4",
+        "label": "腹部與四肢",
+        "cost": 10,
+        "result": "腹部未聞明顯血管雜音，下肢輕微水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-htn-resistant-diff-1",
+      "name": "原發性醛固酮增多症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-htn-resistant-diff-2",
+      "name": "腎動脈狹窄",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-htn-resistant-diff-3",
+      "name": "睡眠呼吸中止",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-htn-resistant-diff-4",
+      "name": "藥物不順從",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "htn-resistant",
+    "name": "頑固性高血壓",
+    "englishName": "Resistant hypertension",
+    "keyClues": [
+      "三類降壓藥（含利尿劑）下血壓仍明顯偏高",
+      "高鹽飲食與NSAID使用可能干擾控制",
+      "打鼾與白天嗜睡提示睡眠呼吸中止",
+      "需先確認服藥順從性與居家量測正確性"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "居家722血壓紀錄",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10080,
+      "result": "居家平均仍明顯偏高，排除單純白袍效應。",
+      "interpretation": "確認是真性控制不佳，需找干擾因子與次發性原因。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "腎功能輕度下降，血鉀偏低-normal。",
+      "interpretation": "評估腎臟影響與用藥安全性，低鉀需留意醛固酮問題。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "醛固酮/腎素比值",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 4320,
+      "result": "比值偏高，需在干擾藥物調整後確認。",
+      "interpretation": "支持進一步評估原發性醛固酮增多症。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "尿液白蛋白/肌酸酐比（UACR）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "UACR升高。",
+      "interpretation": "顯示腎臟標的器官損傷，需強化控制。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "睡眠呼吸中止評估",
+      "category": "sleep",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 10080,
+      "result": "問卷與血氧篩檢提示高風險。",
+      "interpretation": "睡眠呼吸中止是頑固性血壓常見共因，需睡眠檢查確認。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "12導程心電圖（ECG）",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 15,
+      "result": "左心室肥厚電壓表現，無急性缺血。",
+      "interpretation": "長期血壓負荷證據，心血管風險高。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先核對服藥順從性、量測技巧，停減干擾因子如NSAID、高鹽與過量酒精",
+      "在監測腎功能與血鉀下，評估優化利尿治療或加用醛固酮拮抗劑類藥物，並轉介評估次發性原因"
+    ],
+    "avoid": [
+      "避免自行加倍藥物或突然停藥",
+      "避免NSAID與高鹽飲食"
+    ],
+    "consultation": [
+      "高血壓專科/心臟科",
+      "內分泌科",
+      "睡眠醫學科"
+    ],
+    "disposition": "家庭醫學科密切追蹤並轉介高血壓/內分泌或腎臟專科",
+    "followUp": [
+      "短期居家血壓與電解質、腎功能追蹤",
+      "睡眠檢查與醛固酮評估結果追蹤"
+    ],
+    "redFlags": [
+      "胸痛、呼吸困難、神經症狀或血壓驟升應立即就醫"
+    ]
+  },
+  "explanation": "三類藥物下居家血壓仍高，先排除量測錯誤、不順從、NSAID與高鹽等假性頑固因素，再評估睡眠呼吸中止、原發性醛固酮增多症與腎動脈狹窄等次發性原因。UACR與ECG顯示標的器官損傷，需積極但安全地調整治療並轉介。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Hypertension in adults: diagnosis and management (NICE NG136)",
+      "publisher": "National Institute for Health and Care Excellence",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK547161/?report=reader",
+      "sourceRegion": "global",
+      "country": "International",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、必要檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄（catalog）主題合成原創病例，病患敘述、檢查結果與數值皆為教學用虛構，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置建議。"
+  }
+}

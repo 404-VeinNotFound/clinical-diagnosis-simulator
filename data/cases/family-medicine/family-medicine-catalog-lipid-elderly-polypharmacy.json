@@ -1,0 +1,293 @@
+{
+  "id": "family-medicine-catalog-lipid-elderly-polypharmacy",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "82歲問還要不要吃降血脂藥",
+  "chiefComplaint": "「我82歲了，藥已經很多顆，降血脂藥還要繼續吃嗎？」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "血脂",
+    "老年",
+    "多重用藥",
+    "衰弱",
+    "共享決策"
+  ],
+  "patient": {
+    "ageRange": [
+      80,
+      92
+    ],
+    "sex": "any",
+    "background": [
+      "高齡衰弱",
+      "多重用藥",
+      "曾跌倒"
+    ],
+    "medications": [
+      "多種慢性病藥物",
+      "statin"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡病患帶著多種慢性病藥物就診，近期跌倒、體重下降、食慾差，家人擔心藥物負擔與副作用，想討論是否續用降血脂藥。",
+    "vitals": {
+      "temp": [
+        36.1,
+        36.6
+      ],
+      "hr": [
+        64,
+        80
+      ],
+      "sbp": [
+        132,
+        150
+      ],
+      "dbp": [
+        72,
+        86
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "用藥目的",
+        "cost": 5,
+        "result": "服用statin多年，無明確心肌梗塞或中風病史，屬初級預防脈絡。"
+      },
+      {
+        "id": "history-2",
+        "label": "衰弱表現",
+        "cost": 5,
+        "result": "走路變慢、體重下降、食慾差，曾跌倒一次。"
+      },
+      {
+        "id": "history-3",
+        "label": "肌肉症狀",
+        "cost": 5,
+        "result": "大腿痠痛、無力，影響日常活動。"
+      },
+      {
+        "id": "history-4",
+        "label": "共病與藥物",
+        "cost": 5,
+        "result": "多種慢性病藥物，偶服止痛與助眠藥。"
+      },
+      {
+        "id": "history-5",
+        "label": "價值觀",
+        "cost": 5,
+        "result": "最在意能自理、少跌倒，不想藥越吃越多。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "步態與肌力",
+        "cost": 10,
+        "result": "步態緩慢、握力下降，起身需扶手。"
+      },
+      {
+        "id": "exam-2",
+        "label": "體型與營養",
+        "cost": 10,
+        "result": "體重偏低、肌肉量減少。"
+      },
+      {
+        "id": "exam-3",
+        "label": "血壓量測",
+        "cost": 10,
+        "result": "坐姿偏高，站立稍降但無明顯症狀。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心肺無急性異常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-lipid-elderly-polypharmacy-diff-1",
+      "name": "肌少症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-lipid-elderly-polypharmacy-diff-2",
+      "name": "甲低",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-lipid-elderly-polypharmacy-diff-3",
+      "name": "營養不良",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-lipid-elderly-polypharmacy-diff-4",
+      "name": "藥物交互作用",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "lipid-elderly-polypharmacy",
+    "name": "高齡多重用藥血脂決策",
+    "englishName": "Lipid management in older adult with polypharmacy",
+    "keyClues": [
+      "高齡衰弱、多重用藥與跌倒",
+      "需區分初級與次級預防效益",
+      "肌肉痠痛與藥物交互作用風險",
+      "共享決策考量預期壽命與生活品質"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "血脂檢查",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "LDL中等偏高。",
+      "interpretation": "數值需放在整體風險與預防類型中判讀。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "肝腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "腎功能輕度下降，肝功能正常。",
+      "interpretation": "評估用藥安全性。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "藥物檢視",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "多種藥物有交互作用與鎮靜、跌倒風險。",
+      "interpretation": "減藥評估的基礎。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "衰弱與功能評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "衰弱前期至衰弱，日常功能下降。",
+      "interpretation": "影響預防治療的時間效益判斷。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "甲狀腺功能（TSH）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 120,
+      "result": "TSH正常。",
+      "interpretation": "排除甲低貢獻血脂與疲倦。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "營養與維生素評估",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "營養指標偏低。",
+      "interpretation": "肌少與營養不良需介入。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "以共享決策區分初級/次級預防，評估續用、減量或停用statin的利弊",
+      "全面藥物檢視與減藥評估，介入營養、肌力訓練與防跌"
+    ],
+    "avoid": [
+      "避免自行突然停所有慢性病藥物",
+      "避免鎮靜藥與多重交互作用疊加"
+    ],
+    "consultation": [
+      "老年醫學科",
+      "藥師",
+      "營養師/復健科"
+    ],
+    "disposition": "家庭醫學科/老年醫學門診追蹤，必要時藥師共同檢視",
+    "followUp": [
+      "功能、跌倒、體重與肌肉症狀追蹤",
+      "血脂與肝腎功能依決策追蹤"
+    ],
+    "redFlags": [
+      "胸痛、神經症狀、嚴重無力或跌倒受傷應就醫"
+    ]
+  },
+  "explanation": "高齡衰弱、多重用藥下，降血脂決策不能只看LDL；初級預防效益需較長時間才顯現，肌肉症狀、跌倒與藥物負擔則是立即成本。若為次級預防通常續用理由較強。本案需共享決策並同步處理衰弱與減藥。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Hypertension, Cardiovascular, Diabetes and Obesity Prevention and Management Guidelines",
+      "publisher": "World Health Organization",
+      "url": "https://extranet.who.int/ncdccs/Data/COK_D1_NCD%20guidelines%20Green%20book%202013%20final%20no%20cover.pdf",
+      "sourceRegion": "global",
+      "country": "International",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、必要檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄（catalog）主題合成原創病例，病患敘述、檢查結果與數值皆為教學用虛構，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置建議。"
+  }
+}

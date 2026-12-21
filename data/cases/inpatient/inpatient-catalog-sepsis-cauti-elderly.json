@@ -1,0 +1,273 @@
+{
+  "id": "inpatient-catalog-sepsis-cauti-elderly",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "留置導尿管長者嗜睡低血壓",
+  "chiefComplaint": "奶奶有導尿管，沒發燒但一直睡、血壓很低。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "敗血症",
+    "導尿管",
+    "泌尿道感染"
+  ],
+  "patient": {
+    "ageRange": [
+      70,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "高齡",
+      "留置導尿管",
+      "糖尿病"
+    ],
+    "medications": [
+      "降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "留置導尿管的高齡女性住院中逐漸嗜睡、血壓下降，尿液混濁，家屬以為只是疲倦，團隊需評估泌尿道感染引發全身反應。",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.8
+      ],
+      "hr": [
+        108,
+        132
+      ],
+      "sbp": [
+        86,
+        108
+      ],
+      "dbp": [
+        50,
+        68
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-sepsis-cauti-elderly-h-1",
+        "label": "意識",
+        "cost": 5,
+        "result": "嗜睡、反應變慢，無發燒。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-cauti-elderly-h-2",
+        "label": "尿液",
+        "cost": 5,
+        "result": "尿液混濁、味道重，尿量減少。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-cauti-elderly-h-3",
+        "label": "腹部",
+        "cost": 5,
+        "result": "恥骨上不適，無腰痛明顯。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-cauti-elderly-h-4",
+        "label": "導尿管",
+        "cost": 5,
+        "result": "留置多日，近期未更換。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-cauti-elderly-h-5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "無咳嗽、胸痛或單側無力。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-sepsis-cauti-elderly-e-1",
+        "label": "意識評估",
+        "cost": 10,
+        "result": "嗜睡，注意力差。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-cauti-elderly-e-2",
+        "label": "腹部",
+        "cost": 10,
+        "result": "恥骨上壓痛，腎區輕微敲痛。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-cauti-elderly-e-3",
+        "label": "灌流",
+        "cost": 10,
+        "result": "皮膚濕冷，脈搏快。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-cauti-elderly-e-4",
+        "label": "神經學",
+        "cost": 10,
+        "result": "無局灶無力。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-sepsis-cauti-elderly-diff-1",
+      "name": "譫妄其他原因",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cauti-elderly-diff-2",
+      "name": "脫水",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cauti-elderly-diff-3",
+      "name": "低血鈉",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cauti-elderly-diff-4",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "sepsis-cauti-elderly",
+    "name": "導尿管相關泌尿道感染敗血症",
+    "englishName": "Catheter-associated UTI sepsis",
+    "keyClues": [
+      "導尿管留置與尿液混濁",
+      "嗜睡與低血壓",
+      "白血球升高",
+      "高齡可無發燒表現"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-sepsis-cauti-elderly-inv-1",
+      "name": "尿液分析與培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "膿尿與細菌尿，培養送驗。",
+      "interpretation": "評估泌尿道感染源。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cauti-elderly-inv-2",
+      "name": "血培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "培養送驗。",
+      "interpretation": "評估菌血症。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cauti-elderly-inv-3",
+      "name": "乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "乳酸升高。",
+      "interpretation": "灌流不足指標。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cauti-elderly-inv-4",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升，鈉離子正常。",
+      "interpretation": "器官功能與鑑別低血鈉。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cauti-elderly-inv-5",
+      "name": "全血球計數",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球上升。",
+      "interpretation": "感染反應。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cauti-elderly-inv-6",
+      "name": "血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "血糖偏高但無酮酸。",
+      "interpretation": "排除代謝原因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估移除或更換導尿管，培養後儘早抗生素",
+      "輸液復甦與血壓、尿量監測",
+      "每日評估導尿管必要性，盡早移除"
+    ],
+    "disposition": "病房高依賴或加護病房監測",
+    "avoid": [
+      "僅因無發燒排除感染",
+      "長期留置不必要的導尿管"
+    ],
+    "consultation": [
+      "感染科",
+      "泌尿科"
+    ],
+    "followUp": [
+      "血壓、尿量與意識",
+      "培養結果與導尿管評估"
+    ],
+    "redFlags": [
+      "休克惡化",
+      "無尿",
+      "意識昏迷"
+    ]
+  },
+  "explanation": "高齡者感染可不發燒，以嗜睡與低血壓表現。留置導尿管、尿液混濁、膿尿、白血球與乳酸上升，指向導尿管相關泌尿道感染併敗血症。需與其他譫妄原因、脫水、低血鈉與中風區分；更換或移除導管、培養後抗生素與輸液是重點。",
+  "sources": [
+    {
+      "title": "台灣醫院感染管制與抗藥性監測管理系統監視報告",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/files/82319432-e318-43e0-873b-ba588b8f7b6c.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

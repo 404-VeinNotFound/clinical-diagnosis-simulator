@@ -1,0 +1,293 @@
+{
+  "id": "inpatient-catalog-coagulopathy-dic-postop",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "敗血症後全身滲血、紫斑擴散",
+  "chiefComplaint": "術後敗血症病人傷口、管路處不斷滲血，四肢出現紫斑，血小板一直掉。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "凝血異常",
+    "敗血症",
+    "出血",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "術後腹腔感染",
+      "加護病房"
+    ],
+    "medications": [
+      "廣效抗生素",
+      "升壓劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "腹腔感染術後住加護病房，病人多處穿刺點滲血、皮膚紫斑擴大，尿液帶血，血壓靠升壓劑維持。",
+    "vitals": {
+      "temp": [
+        38.5,
+        39.1
+      ],
+      "hr": [
+        116,
+        132
+      ],
+      "sbp": [
+        80,
+        100
+      ],
+      "dbp": [
+        44,
+        60
+      ],
+      "spo2": [
+        91,
+        94
+      ],
+      "rr": [
+        22,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "出血表現",
+        "cost": 5,
+        "result": "傷口、靜脈穿刺點與牙齦持續滲血，尿液粉紅。"
+      },
+      {
+        "id": "h2",
+        "label": "皮膚變化",
+        "cost": 5,
+        "result": "四肢紫斑與瘀點快速擴散，末梢發紫。"
+      },
+      {
+        "id": "h3",
+        "label": "感染經過",
+        "cost": 5,
+        "result": "術後腹腔感染，發燒與低血壓持續。"
+      },
+      {
+        "id": "h4",
+        "label": "用藥情形",
+        "cost": 5,
+        "result": "未使用治療劑量抗凝藥，近期無大量輸血。"
+      },
+      {
+        "id": "h5",
+        "label": "器官症狀",
+        "cost": 5,
+        "result": "尿量減少，意識混亂。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "廣泛瘀點紫斑，手指末梢發紺。"
+      },
+      {
+        "id": "e2",
+        "label": "傷口與管路",
+        "cost": 10,
+        "result": "多處滲血，敷料反覆滲濕。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹脹壓痛，引流液混濁。"
+      },
+      {
+        "id": "e4",
+        "label": "灌流評估",
+        "cost": 10,
+        "result": "四肢冰冷，微血管回填延長。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-coagulopathy-dic-postop-diff-1",
+      "name": "肝衰竭",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-coagulopathy-dic-postop-diff-2",
+      "name": "血小板低下",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-coagulopathy-dic-postop-diff-3",
+      "name": "抗凝過量",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-coagulopathy-dic-postop-diff-4",
+      "name": "血栓性微血管病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "coagulopathy-dic-postop",
+    "name": "術後瀰漫性血管內凝血",
+    "englishName": "Disseminated intravascular coagulation",
+    "keyClues": [
+      "血小板/纖維蛋白原下降",
+      "D-dimer上升",
+      "病程時序與術後天數吻合"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "血液常規連續追蹤",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血小板由 18 萬降至 6 萬/µL，Hb 下降。",
+      "interpretation": "血小板消耗是重要指標。"
+    },
+    {
+      "id": "inv2",
+      "name": "PT/aPTT",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "PT 與 aPTT 均明顯延長。",
+      "interpretation": "凝血因子消耗導致凝血時間延長。"
+    },
+    {
+      "id": "inv3",
+      "name": "纖維蛋白原",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "纖維蛋白原明顯降低。",
+      "interpretation": "支持消耗性凝血異常。"
+    },
+    {
+      "id": "inv4",
+      "name": "D-dimer",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "D-dimer 大幅上升。",
+      "interpretation": "反映纖維蛋白形成與分解同時亢進。"
+    },
+    {
+      "id": "inv5",
+      "name": "周邊血液抹片",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "可見破碎紅血球。",
+      "interpretation": "微血管血栓造成紅血球破碎，需與其他微血管病鑑別。"
+    },
+    {
+      "id": "inv6",
+      "name": "肝功能與培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肝功能輕度異常，血液培養革蘭氏陰性菌。",
+      "interpretation": "敗血症為觸發病因，肝衰竭非主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "積極治療觸發病因：抗生素與感染源控制。",
+      "依出血與檢驗結果補充血小板、血漿與纖維蛋白原等血品。",
+      "會診血液科與重症團隊，監測器官功能與末梢灌流。"
+    ],
+    "avoid": [
+      "未治病因僅反覆補血品",
+      "活動性出血時給抗凝藥"
+    ],
+    "consultation": [
+      "血液科",
+      "重症醫學科",
+      "感染科"
+    ],
+    "disposition": "加護病房持續照護與連續凝血監測。",
+    "followUp": [
+      "凝血指標與血小板趨勢",
+      "末梢缺血與器官功能"
+    ],
+    "redFlags": [
+      "大量出血或意識惡化",
+      "手指發黑壞死",
+      "無尿、呼吸衰竭"
+    ]
+  },
+  "explanation": "敗血症背景下多處滲血、紫斑，合併血小板與纖維蛋白原下降、凝血時間延長與 D-dimer 大幅上升，符合瀰漫性血管內凝血。單純血小板低下不會有此凝血因子消耗組合，抗凝過量則有明確用藥史。治療核心是治病因加血品支持。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "敗血症存活陣營治療指引藥學整理",
+      "publisher": "藥學雜誌/台灣藥學會",
+      "url": "https://jtp.taiwan-pharma.org.tw/122/015.html",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

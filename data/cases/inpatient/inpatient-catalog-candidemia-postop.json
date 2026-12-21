@@ -1,0 +1,295 @@
+{
+  "id": "inpatient-catalog-candidemia-postop",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "廣效抗生素壓不住的術後發燒",
+  "chiefComplaint": "術後兩週、中心導管留置中，換了廣效抗生素還是每天燒，病人說看東西有黑點。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "血流感染",
+    "術後感染",
+    "導管相關感染",
+    "術後發燒",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "腹腔手術後",
+      "全靜脈營養中",
+      "長期廣效抗生素"
+    ],
+    "medications": [
+      "廣效抗生素",
+      "全靜脈營養"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "腹腔手術後併發感染，病人已使用廣效抗生素 10 天並接受全靜脈營養，仍反覆發燒，中心導管出口處輕微發紅。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.0
+      ],
+      "hr": [
+        102,
+        118
+      ],
+      "sbp": [
+        98,
+        118
+      ],
+      "dbp": [
+        56,
+        72
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        17,
+        23
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發燒經過",
+        "cost": 5,
+        "result": "抗生素治療下仍每日高燒，退燒後數小時再升，無明確局部症狀。"
+      },
+      {
+        "id": "h2",
+        "label": "導管與營養",
+        "cost": 5,
+        "result": "中心導管已留置 12 天，全靜脈營養持續輸注中。"
+      },
+      {
+        "id": "h3",
+        "label": "眼部症狀",
+        "cost": 5,
+        "result": "近兩天視野出現漂浮黑點，無眼痛或視力驟降。"
+      },
+      {
+        "id": "h4",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "無咳嗽、尿痛或腹瀉，傷口滲液已減少。"
+      },
+      {
+        "id": "h5",
+        "label": "免疫狀態",
+        "cost": 5,
+        "result": "無化療或類固醇使用，但術後營養狀況差、血糖偏高。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "導管出口",
+        "cost": 10,
+        "result": "中心導管出口輕微發紅，無膿液。"
+      },
+      {
+        "id": "e2",
+        "label": "眼睛外觀",
+        "cost": 10,
+        "result": "外眼正常，瞳孔反應正常，需進一步眼底檢查。"
+      },
+      {
+        "id": "e3",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心音規律無明顯雜音，肺音清楚。"
+      },
+      {
+        "id": "e4",
+        "label": "腹部與傷口",
+        "cost": 10,
+        "result": "腹部柔軟，傷口無膿性滲液，引流液量少。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-candidemia-postop-diff-1",
+      "name": "細菌血流感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-candidemia-postop-diff-2",
+      "name": "藥物熱",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-candidemia-postop-diff-3",
+      "name": "腹腔膿瘍",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-candidemia-postop-diff-4",
+      "name": "心內膜炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "candidemia-postop",
+    "name": "術後念珠菌血症",
+    "englishName": "Postoperative candidemia",
+    "keyClues": [
+      "廣效抗生素無效",
+      "TPN",
+      "眼部症狀"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "血液培養（導管與周邊）",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "血液培養酵母菌生長，菌種鑑定中。",
+      "interpretation": "血流中出現酵母菌不可視為污染，須立即處理並找深部病灶。"
+    },
+    {
+      "id": "inv2",
+      "name": "眼底檢查",
+      "category": "specialist-exam",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 60,
+      "result": "視網膜出現白色絮狀病灶。",
+      "interpretation": "眼部侵犯會影響藥物選擇與療程，須眼科評估。"
+    },
+    {
+      "id": "inv3",
+      "name": "心臟超音波",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "瓣膜無明顯贅生物，心功能正常。",
+      "interpretation": "排除心內膜炎等深部播散病灶。"
+    },
+    {
+      "id": "inv4",
+      "name": "血液常規與 CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "WBC 輕度上升，CRP 持續偏高。",
+      "interpretation": "發炎指標不降支持持續血流感染。"
+    },
+    {
+      "id": "inv5",
+      "name": "肝腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肝功能輕度異常，腎功能穩定。",
+      "interpretation": "用藥前需評估器官功能並追蹤毒性。"
+    },
+    {
+      "id": "inv6",
+      "name": "腹部電腦斷層",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "無新腹腔膿瘍，舊積液縮小中。",
+      "interpretation": "排除腹腔深部病灶為持續發燒來源。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即會診感染科並開始抗黴菌治療，依菌種與眼部侵犯調整藥物。",
+      "儘速移除或更換中心導管，並送導管尖端培養。",
+      "安排眼底與心臟超音波尋找深部播散病灶，重複血液培養確認清除。"
+    ],
+    "avoid": [
+      "將酵母菌血培養視為污染而不處理",
+      "保留原中心導管繼續輸注全靜脈營養"
+    ],
+    "consultation": [
+      "感染科",
+      "眼科",
+      "原手術團隊"
+    ],
+    "disposition": "住院治療並密切監測，視血流動力與深部病灶決定是否轉加護病房。",
+    "followUp": [
+      "重複血液培養至陰性",
+      "追蹤視力變化與肝腎功能"
+    ],
+    "redFlags": [
+      "視力下降或眼痛",
+      "低血壓、意識改變",
+      "新心雜音或栓塞徵象"
+    ]
+  },
+  "explanation": "長期廣效抗生素、中心導管與全靜脈營養是念珠菌血流感染的典型風險組合；持續發燒、血液培養酵母菌與視網膜病灶進一步支持播散。細菌血流感染通常對廣效抗生素有反應，藥物熱則培養陰性。處置包括抗黴菌藥、拔除導管與深部病灶搜尋。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "抗生素管理與感染管制(IPCAS)指標執行手冊",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "http://www.cdc.gov.tw/Uploads/71047aef-99d7-416d-9297-999206618a4d.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

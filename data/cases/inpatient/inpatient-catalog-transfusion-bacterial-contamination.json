@@ -1,0 +1,264 @@
+{
+  "id": "inpatient-catalog-transfusion-bacterial-contamination",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "血小板輸注中高燒寒顫與休克",
+  "chiefComplaint": "護理師：「血小板才輸一半，他高燒發抖、血壓掉了！」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "輸血",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "血液疾病住院"
+    ],
+    "medications": [
+      "血小板輸注中"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病患輸注血小板期間突發高燒、劇烈寒顫與低血壓，症狀進展快速，團隊立即停輸並啟動休克處置與血庫通報。",
+    "vitals": {
+      "temp": [
+        39.2,
+        40.2
+      ],
+      "hr": [
+        122,
+        142
+      ],
+      "sbp": [
+        72,
+        94
+      ],
+      "dbp": [
+        40,
+        56
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發作時間",
+        "cost": 5,
+        "result": "輸注中快速高燒寒顫。"
+      },
+      {
+        "id": "h2",
+        "label": "血品種類",
+        "cost": 5,
+        "result": "血小板，室溫保存血品。"
+      },
+      {
+        "id": "h3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "噁心、腹瀉感，無蕁麻疹喘鳴。"
+      },
+      {
+        "id": "h4",
+        "label": "輸血前狀態",
+        "cost": 5,
+        "result": "輸血前無發燒，感染指標穩定。"
+      },
+      {
+        "id": "h5",
+        "label": "尿色腰痛",
+        "cost": 5,
+        "result": "無腰痛與深色尿。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "循環狀態",
+        "cost": 10,
+        "result": "血壓低、心跳快、皮膚濕冷。"
+      },
+      {
+        "id": "e2",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "無蕁麻疹與血管水腫。"
+      },
+      {
+        "id": "e3",
+        "label": "肺部檢查",
+        "cost": 10,
+        "result": "呼吸急促，肺音清澈。"
+      },
+      {
+        "id": "e4",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "輕微壓痛，無腹膜徵象。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-transfusion-bacterial-contamination-diff-1",
+      "name": "急性溶血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-transfusion-bacterial-contamination-diff-2",
+      "name": "敗血症來源他處",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-transfusion-bacterial-contamination-diff-3",
+      "name": "過敏休克",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-transfusion-bacterial-contamination-diff-4",
+      "name": "TRALI",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "transfusion-bacterial-contamination",
+    "name": "血品細菌污染敗血反應",
+    "englishName": "Bacterial contamination of blood product",
+    "keyClues": [
+      "血小板室溫保存風險",
+      "快速休克",
+      "血小板輸注中快速休克",
+      "病患與血袋培養一致"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "病患血液培養（周邊）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "培養長出細菌，菌種鑑定中。",
+      "interpretation": "支持血流感染。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血袋內容物培養與革蘭氏染色",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血袋檢體見細菌，培養與病患菌種一致。",
+      "interpretation": "證實血品污染來源。"
+    },
+    {
+      "id": "inv-3",
+      "name": "乳酸與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸上升，代謝性酸中毒。",
+      "interpretation": "評估休克嚴重度。"
+    },
+    {
+      "id": "inv-4",
+      "name": "DAT 與溶血檢驗",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "DAT 陰性，無溶血變化。",
+      "interpretation": "排除急性溶血。"
+    },
+    {
+      "id": "inv-5",
+      "name": "CBC、凝血與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "白血球上升，凝血時間延長。",
+      "interpretation": "監測 DIC 與器官功能。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血庫封存與同批血品追蹤",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血庫封存血袋並追蹤同捐者血品。",
+      "interpretation": "防止其他受血者受害。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停輸、封存血袋並通知血庫",
+      "依敗血性休克原則給廣效抗生素、輸液與升壓評估",
+      "轉加護監測並追蹤培養與器官功能"
+    ],
+    "disposition": "加護單位休克監測",
+    "avoid": [
+      "勿丟棄血袋或繼續輸注",
+      "勿等待培養結果才給抗生素"
+    ],
+    "consultation": [
+      "血庫/輸血醫學",
+      "感染科",
+      "加護醫學"
+    ],
+    "followUp": [
+      "培養菌種與藥敏追蹤",
+      "同批血品調查與病安通報"
+    ],
+    "redFlags": [
+      "休克惡化、意識改變",
+      "DIC 出血或無尿"
+    ]
+  },
+  "explanation": "血小板室溫保存、輸注中高燒寒顫快速休克，病患與血袋培養一致，符合血品細菌污染。急性溶血有溶血證據；過敏休克有氣道皮膚徵象；TRALI 以肺浸潤為主；他源敗血症時間軸不符。停輸、抗生素與休克復甦不可延誤。",
+  "sources": [
+    {
+      "title": "Adverse events related to blood transfusion",
+      "publisher": "Indian Journal of Anaesthesia / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4260299/",
+      "sourceRegion": "global",
+      "country": "Global",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

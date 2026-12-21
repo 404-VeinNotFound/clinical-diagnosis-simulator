@@ -1,0 +1,289 @@
+{
+  "id": "emergency-catalog-em-gu-endo-024",
+  "version": 1,
+  "setting": "emergency",
+  "title": "意識混亂後抽搐",
+  "chiefComplaint": "「她這幾天越來越混亂，剛剛突然抽搐。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "低血鈉",
+    "SIADH",
+    "抽搐",
+    "藥物安全"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "憂鬱症"
+    ],
+    "medications": [
+      "SSRI"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "服用抗憂鬱藥的老年病人數日意識混亂、步態不穩，剛才在家抽搐被送來急診。她看起來血容正常，沒有明顯脫水或水腫。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        78,
+        96
+      ],
+      "sbp": [
+        126,
+        148
+      ],
+      "dbp": [
+        70,
+        88
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "意識變化",
+        "cost": 5,
+        "result": "數日混亂、注意力差，剛才抽搐一次。"
+      },
+      {
+        "id": "h2",
+        "label": "用藥情形",
+        "cost": 5,
+        "result": "近期開始 SSRI，劑量未調整。"
+      },
+      {
+        "id": "h3",
+        "label": "喝水與尿量",
+        "cost": 5,
+        "result": "喝水正常，尿量未明顯減少。"
+      },
+      {
+        "id": "h4",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "噁心、步態不穩，無發燒。"
+      },
+      {
+        "id": "h5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "無甲狀腺或腎上腺疾病史。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識狀態",
+        "cost": 10,
+        "result": "抽搐後嗜睡混亂，可喚醒。"
+      },
+      {
+        "id": "e2",
+        "label": "血容評估",
+        "cost": 10,
+        "result": "黏膜濕潤，無水腫，無頸靜脈怒張。"
+      },
+      {
+        "id": "e3",
+        "label": "神經學檢查",
+        "cost": 10,
+        "result": "無局灶缺損，反射正常。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "皮膚彈性正常，無色素沉著。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-gu-endo-024-diff-1",
+      "name": "腎上腺功能不全",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與腎上腺功能不全重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-024-diff-2",
+      "name": "甲狀腺低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與甲狀腺低下重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-024-diff-3",
+      "name": "利尿劑效應",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與利尿劑效應重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-024-diff-4",
+      "name": "腦性鹽耗",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與腦性鹽耗重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-gu-endo-024",
+    "name": "SIADH所致症狀性低血鈉",
+    "englishName": "Symptomatic hyponatremia from SIADH",
+    "keyClues": [
+      "低滲透壓低血鈉",
+      "等血容",
+      "尿滲透壓>100且尿鈉>30"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血鈉與血清滲透壓",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血鈉明顯偏低，血清滲透壓低。",
+      "interpretation": "低滲透壓低血鈉。"
+    },
+    {
+      "id": "inv-2",
+      "name": "尿滲透壓與尿鈉",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "尿液不適當濃縮，尿鈉偏高。",
+      "interpretation": "腎臟未適當排出自由水。"
+    },
+    {
+      "id": "inv-3",
+      "name": "TSH 與皮質醇",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "大致正常。",
+      "interpretation": "排除甲狀腺低下與腎上腺不全。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血糖與血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血糖正常，血脂未顯著升高。",
+      "interpretation": "排除假性低血鈉。"
+    },
+    {
+      "id": "inv-5",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "腎功能正常，其他電解質大致正常。",
+      "interpretation": "等血容狀態評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "頭部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無出血或腫塊。",
+      "interpretation": "抽搐其他原因評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "抽搐或嚴重症狀時依原則小量高張鹽水推注並監測。",
+      "嚴格限制矯正速度，頻繁監測血鈉。",
+      "停用誘因藥物、限水，會診專科調整治療。"
+    ],
+    "avoid": [
+      "不要快速矯正血鈉造成滲透壓傷害",
+      "不要大量給低張輸液"
+    ],
+    "consultation": [
+      "腎臟科",
+      "神經科"
+    ],
+    "disposition": "急診處置後住院或加護監測血鈉變化",
+    "followUp": [
+      "抗憂鬱藥替代方案評估",
+      "血鈉定期追蹤衛教"
+    ],
+    "redFlags": [
+      "再次抽搐或意識惡化",
+      "血鈉矯正過快",
+      "呼吸抑制"
+    ]
+  },
+  "explanation": "服用 SSRI 的老年病人意識混亂抽搐，血容正常、低滲透壓低血鈉，尿液不適當濃縮且尿鈉高，TSH 與皮質醇正常，符合 SIADH 所致症狀性低血鈉。腎上腺不全與甲狀腺低下已排除，利尿劑效應無用藥史。處置是嚴重症狀高張鹽水、限制矯正速度、停誘因與限水。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Clinical Approach to Euvolemic Hyponatremia",
+      "publisher": "PMC / Cureus",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10063237/",
+      "sourceRegion": "global",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

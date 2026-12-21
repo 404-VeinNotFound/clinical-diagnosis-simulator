@@ -1,0 +1,262 @@
+{
+  "id": "emergency-catalog-hemorrhagic-snakebite",
+  "version": 1,
+  "setting": "emergency",
+  "title": "山區咬傷腫痛出血",
+  "chiefComplaint": "「我在山上被蛇咬到小腿，腫痛一直擴大，牙齦也開始出血。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "蛇咬傷",
+    "腫痛",
+    "出血",
+    "trauma-special"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      70
+    ],
+    "sex": "any",
+    "background": [
+      "山區活動"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人在山區被疑似龜殼花咬傷小腿，腫痛瘀青擴大並出現牙齦出血，送急診。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.6
+      ],
+      "hr": [
+        96,
+        122
+      ],
+      "sbp": [
+        110,
+        140
+      ],
+      "dbp": [
+        65,
+        88
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "咬傷經過",
+        "cost": 5,
+        "result": "約兩小時前山徑被蛇咬右小腿，蛇身有斑紋，傷口兩個牙痕。"
+      },
+      {
+        "id": "h2",
+        "label": "局部進展",
+        "cost": 5,
+        "result": "腫脹疼痛向大腿擴散，瘀青與水泡逐漸出現。"
+      },
+      {
+        "id": "h3",
+        "label": "出血症狀",
+        "cost": 5,
+        "result": "牙齦出血、尿色偏紅，傷口滲血不止。"
+      },
+      {
+        "id": "h4",
+        "label": "現場處置",
+        "cost": 5,
+        "result": "已移除鞋襪，未切開吸吮，曾短暫冰敷。"
+      },
+      {
+        "id": "h5",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無凝血疾病，未服抗凝血藥，破傷風疫苗史不明。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "患肢檢查",
+        "cost": 10,
+        "result": "右小腿腫脹瘀青，壓痛明顯，腫脹邊界已標記並持續擴大。"
+      },
+      {
+        "id": "e2",
+        "label": "牙痕與皮膚",
+        "cost": 10,
+        "result": "兩個牙痕周圍水泡與滲血，無壞死。"
+      },
+      {
+        "id": "e3",
+        "label": "神經血管",
+        "cost": 10,
+        "result": "足背脈搏可摸到，感覺大致正常，腳趾活動可。"
+      },
+      {
+        "id": "e4",
+        "label": "全身出血檢查",
+        "cost": 10,
+        "result": "牙齦滲血，皮膚多處小瘀點。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-hemorrhagic-snakebite-diff-1",
+      "name": "神經性蛇咬",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-hemorrhagic-snakebite-diff-2",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-hemorrhagic-snakebite-diff-3",
+      "name": "腔室症候群",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-hemorrhagic-snakebite-diff-4",
+      "name": "過敏反應",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "hemorrhagic-snakebite",
+    "name": "出血性毒蛇咬傷",
+    "englishName": "Hemorrhagic snakebite",
+    "keyClues": [
+      "局部腫脹進展",
+      "凝血異常",
+      "辨識蛇種外觀"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "凝血功能與纖維蛋白原",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 35,
+      "result": "凝血時間延長，纖維蛋白原下降，D-dimer上升。",
+      "interpretation": "支持出血性毒液造成凝血異常，指導血清與輸血評估。"
+    },
+    {
+      "id": "inv-2",
+      "name": "CBC與血小板",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血小板下降，血紅素稍降。",
+      "interpretation": "監測出血與消耗性凝血變化。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CK與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 35,
+      "result": "CK上升，肌酸酐輕度上升。",
+      "interpretation": "評估肌肉損傷與腎功能。"
+    },
+    {
+      "id": "inv-4",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "血尿。",
+      "interpretation": "全身出血表現之一。"
+    },
+    {
+      "id": "inv-5",
+      "name": "腫脹範圍連續標記",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "腫脹邊界持續向近端擴大。",
+      "interpretation": "進展速度影響血清劑量與腔室評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血型與交叉配血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 25,
+      "result": "已備血。",
+      "interpretation": "出血惡化時輸血準備。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "固定患肢、移除飾品與緊束衣物，標記腫脹範圍並監測進展",
+      "緊急評估抗蛇毒血清適應症，監測凝血與出血，準備過敏處置",
+      "止痛、傷口照護、破傷風評估，監測腔室症候群與腎功能"
+    ],
+    "disposition": "住院監測凝血與患肢腫脹，必要時加護病房",
+    "avoid": [
+      "勿切開、吸吮、冰敷或綁止血帶",
+      "勿等待蛇種完全確認才評估血清與凝血"
+    ],
+    "consultation": [
+      "毒物科",
+      "血液科",
+      "整形外科（傷口）"
+    ],
+    "followUp": [
+      "凝血恢復與傷口癒合追蹤",
+      "山區活動防護衛教"
+    ],
+    "redFlags": [
+      "腫脹快速擴大、疼痛劇烈",
+      "出血加劇、尿量減少"
+    ]
+  },
+  "explanation": "龜殼花類咬傷以局部腫痛瘀青擴大與凝血異常、牙齦出血為主，纖維蛋白原下降支持。神經性蛇咬局部輕微但眼瞼下垂呼吸無力；蜂窩組織炎發燒紅腫無凝血異常；腔室症候群疼痛緊繃需監測；過敏反應以蕁麻疹喘鳴低血壓為主。固定、血清評估與凝血監測是核心。",
+  "sources": [
+    {
+      "title": "蛇來蛇去免緊張，五要五不保安康",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Bulletin/Detail/hIn5AWsZkusmzlwgd85Z9g?typeid=9",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

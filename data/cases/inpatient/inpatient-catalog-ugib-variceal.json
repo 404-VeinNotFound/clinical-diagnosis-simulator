@@ -1,0 +1,295 @@
+{
+  "id": "inpatient-catalog-ugib-variceal",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "肝硬化病人吐鮮血",
+  "chiefComplaint": "肝硬化病人突然吐了大量鮮血，血壓下降，人也變得迷糊。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "吐血",
+    "肝硬化",
+    "上消化道出血",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "肝硬化",
+      "腹水",
+      "酒精使用史"
+    ],
+    "medications": [
+      "利尿劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "有酒精性肝硬化、腹水與黃疸的住院病人，突發大量吐鮮血，低血壓、心跳快、意識混亂。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        112,
+        132
+      ],
+      "sbp": [
+        84,
+        104
+      ],
+      "dbp": [
+        48,
+        66
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "吐血經過",
+        "cost": 5,
+        "result": "半小時內吐鮮血兩次，量多，含血塊。"
+      },
+      {
+        "id": "h2",
+        "label": "肝病背景",
+        "cost": 5,
+        "result": "肝硬化多年，曾被告知食道靜脈曲張。"
+      },
+      {
+        "id": "h3",
+        "label": "意識變化",
+        "cost": 5,
+        "result": "嗜睡、回答遲緩，家屬說比平常迷糊。"
+      },
+      {
+        "id": "h4",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "腹脹、黃疸，無明顯上腹痛。"
+      },
+      {
+        "id": "h5",
+        "label": "用藥酒精",
+        "cost": 5,
+        "result": "近期仍飲酒，未使用 NSAID。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "氣道與意識",
+        "cost": 10,
+        "result": "意識混亂，口腔有鮮血，咳嗽反射減弱。"
+      },
+      {
+        "id": "e2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹水膨隆，脾臟腫大，無反彈痛。"
+      },
+      {
+        "id": "e3",
+        "label": "皮膚徵象",
+        "cost": 10,
+        "result": "黃疸、蜘蛛痣、下肢水腫。"
+      },
+      {
+        "id": "e4",
+        "label": "灌流評估",
+        "cost": 10,
+        "result": "臉色蒼白，皮膚涼，脈搏快弱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-ugib-variceal-diff-1",
+      "name": "潰瘍出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-ugib-variceal-diff-2",
+      "name": "Mallory-Weiss",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-ugib-variceal-diff-3",
+      "name": "主動脈腸瘻",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-ugib-variceal-diff-4",
+      "name": "鼻出血吞入",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "ugib-variceal",
+    "name": "食道靜脈曲張出血",
+    "englishName": "Variceal upper GI bleeding",
+    "keyClues": [
+      "黃疸腹水",
+      "血小板低",
+      "酒精史"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "血液常規與血型",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "Hb 明顯下降，血小板低，已備血。",
+      "interpretation": "急性失血與脾亢背景。"
+    },
+    {
+      "id": "inv2",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "INR 上升。",
+      "interpretation": "肝功能異常，影響處置評估。"
+    },
+    {
+      "id": "inv3",
+      "name": "肝腎功能與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "膽紅素高、肌酸酐上升、乳酸上升。",
+      "interpretation": "評估肝腎灌流與嚴重度。"
+    },
+    {
+      "id": "inv4",
+      "name": "緊急胃鏡",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "食道靜脈曲張活動性噴血，已進行結紮止血。",
+      "interpretation": "定位並治療出血來源。"
+    },
+    {
+      "id": "inv5",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "肝硬化、脾腫大、腹水。",
+      "interpretation": "支持門脈高壓背景。"
+    },
+    {
+      "id": "inv6",
+      "name": "血氨與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血氨上升，鈉偏低。",
+      "interpretation": "與肝性腦病變風險相關。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "優先保護氣道、建立大口徑靜脈通路並監測血流動力。",
+      "依限制輸血策略評估輸血，給予血管收縮藥與預防性抗生素。",
+      "緊急胃鏡止血，後續評估門脈高壓與再出血預防。"
+    ],
+    "avoid": [
+      "大量輸液輸血造成門脈壓力上升",
+      "未保護氣道就安排胃鏡",
+      "忽略感染預防與肝性腦病變"
+    ],
+    "consultation": [
+      "腸胃科",
+      "重症醫學科",
+      "介入放射科"
+    ],
+    "disposition": "轉加護病房監測再出血與肝腎功能，穩定後規劃二級預防。",
+    "followUp": [
+      "再出血與血紅素",
+      "意識與腎功能",
+      "酒精戒斷與營養"
+    ],
+    "redFlags": [
+      "再次大量吐血",
+      "意識惡化、呼吸困難",
+      "尿量減少"
+    ]
+  },
+  "explanation": "肝硬化、門脈高壓徵象下大量吐鮮血，胃鏡證實食道靜脈曲張出血。潰瘍出血與 Mallory-Weiss 需鑑別，但背景與胃鏡結果明確。處置重點是氣道、限制輸血、血管收縮藥、抗生素與內視鏡止血。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "腸胃道出血",
+      "publisher": "臺北榮民總醫院臺東分院",
+      "url": "https://org.vghtpe.gov.tw:443/vhtt/freePage/-1/44",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

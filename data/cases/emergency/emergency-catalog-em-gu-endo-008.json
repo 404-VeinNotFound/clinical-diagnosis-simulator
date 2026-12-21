@@ -1,0 +1,291 @@
+{
+  "id": "emergency-catalog-em-gu-endo-008",
+  "version": 1,
+  "setting": "emergency",
+  "title": "感染後血壓一直拉不起來",
+  "chiefComplaint": "「他感冒發燒後一直吐、肚子痛，血壓很低，人很虛。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腎上腺",
+    "休克",
+    "類固醇",
+    "低血糖"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "長期類固醇使用",
+      "近期感染停藥"
+    ],
+    "medications": [
+      "類固醇（已停用）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "長期使用類固醇的病人感染後自行停藥，出現腹痛、嘔吐與明顯低血壓。輸液後血壓改善有限，家人提到他最近也常頭暈、食慾差。",
+    "vitals": {
+      "temp": [
+        37.8,
+        38.8
+      ],
+      "hr": [
+        112,
+        132
+      ],
+      "sbp": [
+        72,
+        92
+      ],
+      "dbp": [
+        40,
+        56
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "類固醇使用",
+        "cost": 5,
+        "result": "長期口服類固醇，感染不適時自行停藥數日。"
+      },
+      {
+        "id": "h2",
+        "label": "腸胃症狀",
+        "cost": 5,
+        "result": "腹痛、噁心嘔吐、食慾極差。"
+      },
+      {
+        "id": "h3",
+        "label": "感染經過",
+        "cost": 5,
+        "result": "數日前喉嚨痛發燒，咳嗽加重。"
+      },
+      {
+        "id": "h4",
+        "label": "頭暈與倦怠",
+        "cost": 5,
+        "result": "站立頭暈、全身無力。"
+      },
+      {
+        "id": "h5",
+        "label": "皮膚變化",
+        "cost": 5,
+        "result": "皮膚摺痕處顏色變深。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "循環狀態",
+        "cost": 10,
+        "result": "血壓低、四肢偏涼，輸液反應不佳。"
+      },
+      {
+        "id": "e2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "瀰漫輕壓痛，無腹膜徵象。"
+      },
+      {
+        "id": "e3",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "黏膜與摺痕色素沉著。"
+      },
+      {
+        "id": "e4",
+        "label": "意識狀態",
+        "cost": 10,
+        "result": "疲倦嗜睡但可喚醒。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-gu-endo-008-diff-1",
+      "name": "敗血性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與敗血性休克重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-008-diff-2",
+      "name": "急性腹症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與急性腹症重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-008-diff-3",
+      "name": "甲狀腺風暴",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與甲狀腺風暴重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-008-diff-4",
+      "name": "心因性休克",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與心因性休克重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-gu-endo-008",
+    "name": "腎上腺危象",
+    "englishName": "Adrenal crisis",
+    "keyClues": [
+      "休克對輸液反應差",
+      "低鈉高鉀或低血糖",
+      "類固醇停用/壓力事件"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "床邊血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血糖偏低。",
+      "interpretation": "需立即補充葡萄糖。"
+    },
+    {
+      "id": "inv-2",
+      "name": "電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血鈉低、血鉀偏高。",
+      "interpretation": "與腎上腺功能不足型態相符。"
+    },
+    {
+      "id": "inv-3",
+      "name": "皮質醇與 ACTH",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "已抽血送檢，未等待結果即治療。",
+      "interpretation": "抽血不可延誤救命治療。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血液氣體與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "乳酸上升，輕度代謝性酸中毒。",
+      "interpretation": "灌流不足需復甦。"
+    },
+    {
+      "id": "inv-5",
+      "name": "感染篩檢（培養、CBC、CRP、胸部 X 光）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "發炎指標上升，肺部浸潤影。",
+      "interpretation": "感染為誘因需同時治療。"
+    },
+    {
+      "id": "inv-6",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心搏過速，高鉀變化不明顯。",
+      "interpretation": "監測電解質影響。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "高度懷疑時立即給予 hydrocortisone，不等待檢驗結果。",
+      "大量生理食鹽水復甦並補充葡萄糖，必要時升壓劑。",
+      "同時治療感染誘因並密切監測電解質與血糖。"
+    ],
+    "avoid": [
+      "不要等待皮質醇結果才給類固醇",
+      "不要只輸液不補類固醇與葡萄糖"
+    ],
+    "consultation": [
+      "內分泌科",
+      "重症醫學科"
+    ],
+    "disposition": "急診復甦後住院，血壓不穩者加護病房",
+    "followUp": [
+      "壓力劑量與緊急注射衛教",
+      "類固醇警示卡與停藥風險教育"
+    ],
+    "redFlags": [
+      "難治性低血壓",
+      "意識惡化或低血糖復發",
+      "高血鉀心電圖變化"
+    ]
+  },
+  "explanation": "長期類固醇使用者感染時停藥，出現難治性低血壓、腹痛嘔吐、低血鈉、高血鉀與低血糖，符合腎上腺危象。敗血性休克可能共存且需同時治療，急性腹症無腹膜徵象較不像。關鍵是立即 hydrocortisone、輸液與補糖，抽血檢查不可延誤治療。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "台灣急診醫學通訊：腎上腺機能不全",
+      "publisher": "台灣急診醫學會",
+      "url": "https://www.sem.org.tw/EJournal/Detail/155",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

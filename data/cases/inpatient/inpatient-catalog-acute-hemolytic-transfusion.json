@@ -1,0 +1,265 @@
+{
+  "id": "inpatient-catalog-acute-hemolytic-transfusion",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "輸血十五分鐘後腰痛與深色尿",
+  "chiefComplaint": "「剛開始輸血沒多久，腰好痛，又覺得發冷。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "輸血",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "貧血住院治療"
+    ],
+    "medications": [
+      "紅血球輸注中"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病患輸注紅血球約十五分鐘後突發寒顫發燒、腰背痛、呼吸急促與血壓下降，尿液呈深茶色，護理師立即呼叫。",
+    "vitals": {
+      "temp": [
+        38.6,
+        39.6
+      ],
+      "hr": [
+        116,
+        136
+      ],
+      "sbp": [
+        78,
+        96
+      ],
+      "dbp": [
+        44,
+        60
+      ],
+      "spo2": [
+        92,
+        96
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發作時間",
+        "cost": 5,
+        "result": "輸血開始約十五分鐘內急性發作。"
+      },
+      {
+        "id": "h2",
+        "label": "疼痛與尿色",
+        "cost": 5,
+        "result": "腰背痛明顯，尿液深色如茶。"
+      },
+      {
+        "id": "h3",
+        "label": "呼吸與皮膚",
+        "cost": 5,
+        "result": "呼吸急促，無蕁麻疹或嘴唇腫脹。"
+      },
+      {
+        "id": "h4",
+        "label": "輸血核對",
+        "cost": 5,
+        "result": "血袋與病患核對紀錄需立即複查。"
+      },
+      {
+        "id": "h5",
+        "label": "既往輸血",
+        "cost": 5,
+        "result": "過去曾輸血，無已知嚴重反應。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "生命徵象與灌流",
+        "cost": 10,
+        "result": "血壓低、心跳快、皮膚濕冷。"
+      },
+      {
+        "id": "e2",
+        "label": "肺部檢查",
+        "cost": 10,
+        "result": "呼吸急促，肺音大致清澈、無喘鳴。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部與腰部",
+        "cost": 10,
+        "result": "腰部壓痛，腹部無腹膜徵象。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "無蕁麻疹與血管水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-acute-hemolytic-transfusion-diff-1",
+      "name": "敗血性輸血反應",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-acute-hemolytic-transfusion-diff-2",
+      "name": "過敏休克",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-acute-hemolytic-transfusion-diff-3",
+      "name": "TRALI",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-acute-hemolytic-transfusion-diff-4",
+      "name": "溶血其他因",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "acute-hemolytic-transfusion",
+    "name": "急性溶血性輸血反應",
+    "englishName": "Acute hemolytic transfusion reaction",
+    "keyClues": [
+      "ABO 不合風險",
+      "血紅素尿",
+      "DIC/AKI 風險",
+      "輸血後數分鐘急性發作",
+      "血紅素尿與低血壓"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "立即停輸並送血袋與管路回血庫",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血庫封存血袋並啟動輸血反應調查。",
+      "interpretation": "防止繼續輸注不合血液並保留證據。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血型重驗與交叉配血複查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "病患與血袋血型核對出現不一致線索。",
+      "interpretation": "支持 ABO 不合的急性溶血。"
+    },
+    {
+      "id": "inv-3",
+      "name": "直接抗球蛋白試驗 DAT",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "DAT 陽性。",
+      "interpretation": "支持免疫性溶血機轉。"
+    },
+    {
+      "id": "inv-4",
+      "name": "溶血檢驗組合",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "LDH 與間接膽紅素上升、haptoglobin 低、血漿游離血紅素上升。",
+      "interpretation": "證實急性血管內溶血。"
+    },
+    {
+      "id": "inv-5",
+      "name": "腎功能、電解質與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升、鉀偏高，凝血時間延長。",
+      "interpretation": "監測 AKI、DIC 與高鉀風險。"
+    },
+    {
+      "id": "inv-6",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "尿潛血強陽性但鏡檢紅血球少。",
+      "interpretation": "符合血紅素尿而非單純血尿。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停止輸血、保留靜脈管路改輸生理食鹽水並通知血庫",
+      "積極輸液維持腎灌流與尿量，監測血壓與電解質",
+      "轉加護監測並處理 DIC/AKI 等併發症"
+    ],
+    "disposition": "加護單位密切監測",
+    "avoid": [
+      "勿重新啟動同一血袋",
+      "勿丟棄血袋與輸血管路"
+    ],
+    "consultation": [
+      "血庫/輸血醫學",
+      "加護醫學",
+      "腎臟科"
+    ],
+    "followUp": [
+      "腎功能、凝血與血紅素追蹤",
+      "輸血事件調查與病安通報"
+    ],
+    "redFlags": [
+      "休克、無尿或出血徵象",
+      "高鉀心電圖變化"
+    ]
+  },
+  "explanation": "輸血十五分鐘內發燒、腰痛、低血壓與血紅素尿，加上 DAT 與溶血檢驗，典型急性溶血性輸血反應。敗血性反應也可休克發燒但溶血證據指向免疫不合；過敏休克多有皮膚氣道徵象；TRALI 以低血氧肺浸潤為主。停輸、通知血庫與維持腎灌流最關鍵。",
+  "sources": [
+    {
+      "title": "檢驗暨輸血手冊",
+      "publisher": "大林慈濟醫院",
+      "url": "https://dalin.tzuchi-healthcare.org.tw/images/42aaa/00C301_%E6%AA%A2%E9%A9%97%E6%9A%A8%E8%BC%B8%E8%A1%80%E6%89%8B%E5%86%8A-%E7%AC%AC11%E7%89%88_0f0a3.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

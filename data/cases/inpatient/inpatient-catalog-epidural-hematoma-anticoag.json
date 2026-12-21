@@ -1,0 +1,268 @@
+{
+  "id": "inpatient-catalog-epidural-hematoma-anticoag",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "拔管後背痛與雙腿無力",
+  "chiefComplaint": "「背好痛，兩隻腳越來越沒力，也尿不出來。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "管路/導管",
+    "住院併發症",
+    "神經急症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "腹部大手術術後",
+      "高血壓"
+    ],
+    "medications": [
+      "硬膜外止痛藥",
+      "術後預防性抗凝藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "術後以硬膜外導管止痛的住院病患，今晨拔管後數小時出現劇烈背痛，雙下肢無力逐漸加重並尿滯留，護理師緊急通知評估。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        88,
+        108
+      ],
+      "sbp": [
+        132,
+        158
+      ],
+      "dbp": [
+        74,
+        92
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "拔管與症狀時序",
+        "cost": 5,
+        "result": "拔管後約4小時背痛，隨後腳麻、無力進展。"
+      },
+      {
+        "id": "h2",
+        "label": "抗凝藥時序",
+        "cost": 5,
+        "result": "查核紀錄顯示拔管與抗凝給藥間隔明顯短於建議。"
+      },
+      {
+        "id": "h3",
+        "label": "神經症狀",
+        "cost": 5,
+        "result": "雙腿對稱無力，會陰部感覺減退，無法解尿。"
+      },
+      {
+        "id": "h4",
+        "label": "發燒與傷口",
+        "cost": 5,
+        "result": "無發燒，背部穿刺處無紅腫滲液。"
+      },
+      {
+        "id": "h5",
+        "label": "麻醉藥調整",
+        "cost": 5,
+        "result": "止痛輸注已停止多時，症狀仍持續惡化而非改善。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "下肢肌力與感覺",
+        "cost": 10,
+        "result": "雙下肢肌力約2-3/5，膝下感覺減退。"
+      },
+      {
+        "id": "e2",
+        "label": "肛門括約肌與膀胱",
+        "cost": 10,
+        "result": "肛門張力減弱，膀胱脹滿。"
+      },
+      {
+        "id": "e3",
+        "label": "背部檢查",
+        "cost": 10,
+        "result": "穿刺節段附近深部壓痛，無明顯紅腫。"
+      },
+      {
+        "id": "e4",
+        "label": "反射",
+        "cost": 10,
+        "result": "下肢反射減弱，足底反應不明確。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-epidural-hematoma-anticoag-diff-1",
+      "name": "椎間盤突出",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-epidural-hematoma-anticoag-diff-2",
+      "name": "脊髓缺血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-epidural-hematoma-anticoag-diff-3",
+      "name": "硬膜外膿瘍",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-epidural-hematoma-anticoag-diff-4",
+      "name": "麻醉殘留",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "epidural-hematoma-anticoag",
+    "name": "硬膜外導管血腫",
+    "englishName": "Epidural hematoma after catheter removal",
+    "keyClues": [
+      "硬膜外導管拔除後數小時背痛",
+      "雙下肢無力與尿滯留快速進展",
+      "拔管與抗凝給藥時序不當",
+      "無發燒較不支持感染"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "緊急脊椎 MRI",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "硬膜外腔新月形佔位壓迫硬膜囊與脊髓。",
+      "interpretation": "定位壓迫節段，決定減壓手術範圍。"
+    },
+    {
+      "id": "inv-2",
+      "name": "凝血功能與血小板",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "凝血時間延長，血小板正常。",
+      "interpretation": "評估抗凝殘留與手術出血風險。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC 與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素穩定，肌酸酐正常。",
+      "interpretation": "排除大量失血並做術前評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "詳細神經學評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "感覺平面與肌力缺損符合壓迫節段。",
+      "interpretation": "建立基線以追蹤進展與術後恢復。"
+    },
+    {
+      "id": "inv-5",
+      "name": "發炎指標與血培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "白血球與 CRP 僅輕升，無高燒。",
+      "interpretation": "較不支持膿瘍，但不能單獨排除。"
+    },
+    {
+      "id": "inv-6",
+      "name": "膀胱超音波與尿量",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "殘尿量大，需導尿。",
+      "interpretation": "處理尿滯留並監測腎功能。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用抗凝藥物並核對最後給藥時間，通知麻醉科與神經外科緊急評估",
+      "勿等待症狀自行緩解；安排緊急 MRI，同時導尿與嚴密神經監測",
+      "依專科評估準備緊急減壓手術與凝血矯正"
+    ],
+    "disposition": "加護或高依賴病房監測，緊急手術評估後住院照護",
+    "avoid": [
+      "勿延誤影像與減壓評估",
+      "勿再給抗凝或硬膜外藥物",
+      "勿將無力歸因於麻醉殘留而觀察過久"
+    ],
+    "consultation": [
+      "神經外科",
+      "麻醉科",
+      "復健科（術後）"
+    ],
+    "followUp": [
+      "術後神經功能與膀胱功能追蹤",
+      "檢討抗凝與拔管時序流程"
+    ],
+    "redFlags": [
+      "肌力或感覺平面持續上升",
+      "血壓不穩或意識改變"
+    ]
+  },
+  "explanation": "拔管後背痛合併進展性雙下肢無力、尿滯留，且抗凝時序不當，指向硬膜外腔出血壓迫。椎間盤突出多為單側根性症狀；膿瘍常伴發燒與發炎；麻醉殘留應逐漸消退而非惡化；脊髓缺血亦需影像鑑別。關鍵是停抗凝、緊急 MRI 與神經外科減壓評估，時間決定神經恢復。",
+  "sources": [
+    {
+      "title": "扶桑肝素鈉注射劑藥品仿單",
+      "publisher": "衛生福利部食品藥物管理署藥品仿單查詢",
+      "url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_deef4d3e-2e8d-4852-8f0d-3e7f1ecfafb8?c=2",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

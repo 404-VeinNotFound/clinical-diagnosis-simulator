@@ -1,0 +1,290 @@
+{
+  "id": "emergency-catalog-opioid-overdose-respiratory",
+  "version": 1,
+  "setting": "emergency",
+  "title": "意識昏迷合併呼吸變慢與瞳孔縮小",
+  "chiefComplaint": "家屬：「他被發現時叫不醒，呼吸很慢，嘴唇發紫，旁邊有藥包。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "中毒",
+    "呼吸抑制",
+    "意識改變",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      60
+    ],
+    "sex": "any",
+    "background": [
+      "慢性疼痛"
+    ],
+    "medications": [
+      "鴉片類止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人被發現意識昏迷、呼吸緩慢淺表、瞳孔縮小，家屬帶來不明藥包，疑似服用過量止痛藥。",
+    "vitals": {
+      "temp": [
+        35.8,
+        36.6
+      ],
+      "hr": [
+        52,
+        72
+      ],
+      "sbp": [
+        92,
+        116
+      ],
+      "dbp": [
+        54,
+        72
+      ],
+      "spo2": [
+        78,
+        88
+      ],
+      "rr": [
+        4,
+        8
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發現經過",
+        "cost": 5,
+        "result": "家人發現他昏迷在沙發，呼吸慢，藥包少了多顆。"
+      },
+      {
+        "id": "h2",
+        "label": "藥物史",
+        "cost": 5,
+        "result": "因慢性背痛服用鴉片類止痛藥，近期劑量增加。"
+      },
+      {
+        "id": "h3",
+        "label": "物質使用",
+        "cost": 5,
+        "result": "偶爾喝酒，無已知毒品注射史。"
+      },
+      {
+        "id": "h4",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無發燒抽搐，無頭部外傷。"
+      },
+      {
+        "id": "h5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "憂鬱症治療中，曾表達情緒低落。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "呼吸與氣道",
+        "cost": 10,
+        "result": "呼吸緩慢淺表，血氧低，分泌物多。"
+      },
+      {
+        "id": "e2",
+        "label": "瞳孔與意識",
+        "cost": 10,
+        "result": "雙側瞳孔針尖大小，意識昏迷，對疼痛反應弱。"
+      },
+      {
+        "id": "e3",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "皮膚濕冷，無明顯針痕，嘴唇發紺。"
+      },
+      {
+        "id": "e4",
+        "label": "神經檢查",
+        "cost": 10,
+        "result": "無局灶無力，腱反射減弱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-opioid-overdose-respiratory-diff-1",
+      "name": "低血糖",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與低血糖重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-opioid-overdose-respiratory-diff-2",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與中風重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-opioid-overdose-respiratory-diff-3",
+      "name": "酒精中毒",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與酒精中毒重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-opioid-overdose-respiratory-diff-4",
+      "name": "敗血症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與敗血症重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "opioid-overdose-respiratory",
+    "name": "鴉片類中毒呼吸抑制",
+    "englishName": "Opioid overdose",
+    "keyClues": [
+      "呼吸抑制",
+      "針痕/藥物史",
+      "naloxone反應"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "床邊血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血糖正常。",
+      "interpretation": "排除低血糖昏迷。"
+    },
+    {
+      "id": "inv-2",
+      "name": "靜脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "二氧化碳滯留，呼吸性酸中毒，血氧低。",
+      "interpretation": "確認通氣不足嚴重度。"
+    },
+    {
+      "id": "inv-3",
+      "name": "ECG",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心跳過緩，QT 正常。",
+      "interpretation": "監測心律與其他藥物影響。"
+    },
+    {
+      "id": "inv-4",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "電解質大致正常。",
+      "interpretation": "排除代謝原因。"
+    },
+    {
+      "id": "inv-5",
+      "name": "毒物與藥物史核對",
+      "category": "history",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 15,
+      "result": "藥包確認為鴉片類止痛藥，數量明顯減少。",
+      "interpretation": "藥物史比尿液篩檢更即時可靠。"
+    },
+    {
+      "id": "inv-6",
+      "name": "頭部 CT",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 20,
+      "result": "給拮抗劑後意識改善，未立即執行 CT。",
+      "interpretation": "意識未改善時排除顱內病灶。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即開放氣道、輔助通氣給氧，持續監測呼吸與血氧。",
+      "給 naloxone 滴定至呼吸改善，避免一次過量造成戒斷或躁動。",
+      "觀察長效藥物復發性呼吸抑制，評估住院與精神科自傷風險。"
+    ],
+    "avoid": [
+      "不要只給拮抗劑不做通氣支持",
+      "不要在呼吸未穩定前讓病人離院"
+    ],
+    "consultation": [
+      "毒物科",
+      "精神科"
+    ],
+    "disposition": "急診留觀至住院監測呼吸，精神科評估",
+    "followUp": [
+      "疼痛管理與藥物安全衛教",
+      "自傷風險與支持資源"
+    ],
+    "redFlags": [
+      "呼吸再次變慢或血氧下降",
+      "意識惡化",
+      "嘔吐嗆咳"
+    ]
+  },
+  "explanation": "昏迷、呼吸抑制與針尖瞳孔三聯徵加上鴉片類藥物史，指向鴉片類中毒；血糖正常排除低血糖。通氣支持與 naloxone 滴定為核心，並需觀察長效藥物復發與自傷風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2019 台灣急診醫學會可信賴專業活動(EPAs)第一版",
+      "publisher": "台灣急診醫學會",
+      "url": "https://tsem.blob.core.windows.net/newscontainer/%E5%8F%B0%E7%81%A3%E6%80%A5%E8%A8%BA%E9%86%AB%E5%AD%B8%E6%9C%83EPAs(%E5%85%AC%E5%91%8A).pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

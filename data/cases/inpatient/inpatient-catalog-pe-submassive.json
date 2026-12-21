@@ -1,0 +1,294 @@
+{
+  "id": "inpatient-catalog-pe-submassive",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院中突然喘且心跳快",
+  "chiefComplaint": "病人住院中突然喘起來，心跳 122 下，血氧 90%，血壓還算穩定。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肺栓塞",
+    "呼吸困難",
+    "右心負荷",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "術後住院",
+      "活動量低"
+    ],
+    "medications": [
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "術後住院病人突發呼吸困難與胸悶，血壓尚穩，但心跳快、血氧低，右小腿腫脹。",
+    "vitals": {
+      "temp": [
+        36.7,
+        37.5
+      ],
+      "hr": [
+        112,
+        130
+      ],
+      "sbp": [
+        104,
+        124
+      ],
+      "dbp": [
+        62,
+        80
+      ],
+      "spo2": [
+        88,
+        93
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "半小時前突然喘、胸悶，深呼吸更痛。"
+      },
+      {
+        "id": "h2",
+        "label": "腿部症狀",
+        "cost": 5,
+        "result": "右小腿腫痛兩天，未特別處理。"
+      },
+      {
+        "id": "h3",
+        "label": "手術背景",
+        "cost": 5,
+        "result": "一週前接受腹部手術，臥床時間長。"
+      },
+      {
+        "id": "h4",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "無發燒、咳痰增加或喘鳴。"
+      },
+      {
+        "id": "h5",
+        "label": "出血風險",
+        "cost": 5,
+        "result": "傷口無滲血，未使用治療性抗凝。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "呼吸檢查",
+        "cost": 10,
+        "result": "呼吸急促，肺音大致清晰，無明顯囉音。"
+      },
+      {
+        "id": "e2",
+        "label": "心臟檢查",
+        "cost": 10,
+        "result": "心跳快，頸靜脈稍怒張。"
+      },
+      {
+        "id": "e3",
+        "label": "下肢檢查",
+        "cost": 10,
+        "result": "右小腿腫脹壓痛，周徑較左側大。"
+      },
+      {
+        "id": "e4",
+        "label": "灌流評估",
+        "cost": 10,
+        "result": "意識清楚，四肢溫暖，血壓尚維持。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-pe-submassive-diff-1",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-pe-submassive-diff-2",
+      "name": "心肌梗塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-pe-submassive-diff-3",
+      "name": "氣喘",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-pe-submassive-diff-4",
+      "name": "氣胸",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "pe-submassive",
+    "name": "中高風險肺栓塞",
+    "englishName": "Intermediate-high risk PE",
+    "keyClues": [
+      "術後/癌症",
+      "腿腫",
+      "血氧低"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "CT 肺動脈攝影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "雙側肺動脈多處充盈缺損。",
+      "interpretation": "證實肺動脈血栓負荷。"
+    },
+    {
+      "id": "inv2",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "右心室擴大、收縮功能下降，左心功能正常。",
+      "interpretation": "顯示右心負荷，屬中高風險。"
+    },
+    {
+      "id": "inv3",
+      "name": "肌鈣蛋白與 BNP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "兩者皆上升。",
+      "interpretation": "心肌受損與右心壓力增加。"
+    },
+    {
+      "id": "inv4",
+      "name": "動脈血氣與乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "低血氧，乳酸輕升。",
+      "interpretation": "評估氣體交換與灌流。"
+    },
+    {
+      "id": "inv5",
+      "name": "心電圖",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "竇性心搏過速，右心負荷型態。",
+      "interpretation": "輔助風險評估，排除明顯心肌缺血。"
+    },
+    {
+      "id": "inv6",
+      "name": "血液常規與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血紅素穩定，腎功能正常。",
+      "interpretation": "抗凝與顯影檢查前評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "給氧、持續心電與血壓監測，評估出血風險後盡快抗凝。",
+      "通知肺栓塞／重症團隊，評估惡化時溶栓或介入治療。",
+      "避免不必要活動與用力，密切觀察血壓與血氧。"
+    ],
+    "avoid": [
+      "因血壓穩定就當作一般肺炎觀察",
+      "延遲抗凝等待所有檢查完成",
+      "未監測就送做長時間檢查"
+    ],
+    "consultation": [
+      "重症醫學科",
+      "心臟科",
+      "介入放射科"
+    ],
+    "disposition": "轉加護或高依賴病房密切監測，依病程評估再灌注治療。",
+    "followUp": [
+      "血壓、血氧與右心功能",
+      "出血徵象",
+      "抗凝療程規劃"
+    ],
+    "redFlags": [
+      "血壓下降、意識改變",
+      "血氧持續惡化",
+      "胸痛加劇或咳血"
+    ]
+  },
+  "explanation": "突發喘、血氧低、心跳快合併腿腫，CT 證實肺栓塞，心臟超音波與生物標記顯示右心負荷，屬中高風險。肺炎、心肌梗塞與氣胸較不符合整體表現。處置為抗凝、密切監測並由團隊評估溶栓或介入。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2019 ESC Guidelines for the Diagnosis and Management of Acute PE",
+      "publisher": "American College of Cardiology",
+      "url": "https://www.ACC.org/latest-in-cardiology/articles/2020/07/10/08/44/2019-esc-guidelines-for-the-diagnosis-and-management-of-acute-pe",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "country": "Global",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

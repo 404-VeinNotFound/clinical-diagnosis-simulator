@@ -1,0 +1,288 @@
+{
+  "id": "family-medicine-catalog-mci",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "記憶抱怨但日常大致獨立",
+  "chiefComplaint": "「我記性變差，常忘記放東西，但買菜煮飯都還自己來。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "輕度認知障礙",
+    "記憶",
+    "預防",
+    "老年"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "高血脂"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年長病患主觀記憶下降，客觀測驗輕度異常，但日常生活大致獨立，無明顯功能喪失。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        62,
+        88
+      ],
+      "sbp": [
+        112,
+        138
+      ],
+      "dbp": [
+        66,
+        86
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "記憶抱怨",
+        "cost": 5,
+        "result": "忘記物品位置與名字，需筆記提醒。"
+      },
+      {
+        "id": "history-2",
+        "label": "日常功能",
+        "cost": 5,
+        "result": "購物煮飯理財大致獨立，速度變慢。"
+      },
+      {
+        "id": "history-3",
+        "label": "病程",
+        "cost": 5,
+        "result": "一年多緩慢變化，無急性混亂。"
+      },
+      {
+        "id": "history-4",
+        "label": "情緒睡眠",
+        "cost": 5,
+        "result": "輕度焦慮，打鼾但嗜睡不明顯。"
+      },
+      {
+        "id": "history-5",
+        "label": "用藥血管風險",
+        "cost": 5,
+        "result": "三高控制普通，無鎮靜藥。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "認知檢查",
+        "cost": 10,
+        "result": "延遲回憶與執行功能輕度下降。"
+      },
+      {
+        "id": "exam-2",
+        "label": "神經檢查",
+        "cost": 10,
+        "result": "無局灶缺損。"
+      },
+      {
+        "id": "exam-3",
+        "label": "精神狀態",
+        "cost": 10,
+        "result": "情緒穩定，覺察自身變化。"
+      },
+      {
+        "id": "exam-4",
+        "label": "步態平衡",
+        "cost": 10,
+        "result": "大致正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-mci-diff-1",
+      "name": "正常老化",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「記憶抱怨但日常大致獨立」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-mci-diff-2",
+      "name": "憂鬱",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「記憶抱怨但日常大致獨立」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-mci-diff-3",
+      "name": "睡眠呼吸中止",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「記憶抱怨但日常大致獨立」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-mci-diff-4",
+      "name": "藥物影響",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「記憶抱怨但日常大致獨立」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "mci",
+    "name": "輕度認知障礙",
+    "englishName": "Mild cognitive impairment",
+    "keyClues": [
+      "主觀與客觀認知下降",
+      "日常功能大致保留",
+      "緩慢變化"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "MoCA",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "分數輕度低於切截點，記憶項目較差。",
+      "interpretation": "客觀量化。"
+    },
+    {
+      "id": "inv-2",
+      "name": "功能評估 ADL/IADL",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "基本與工具性日常大致獨立。",
+      "interpretation": "與失智區分關鍵。"
+    },
+    {
+      "id": "inv-3",
+      "name": "情緒睡眠篩檢",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "輕度焦慮，OSA 風險低中度。",
+      "interpretation": "找出可逆貢獻。"
+    },
+    {
+      "id": "inv-4",
+      "name": "用藥檢視",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "無明顯抗膽鹼或鎮靜負荷。",
+      "interpretation": "排除藥物影響。"
+    },
+    {
+      "id": "inv-5",
+      "name": "TSH、B12 與生化",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "結果正常。",
+      "interpretation": "可逆因素篩檢。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血管風險評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "血壓血脂需加強控制。",
+      "interpretation": "腦血管健康介入。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "控制血壓血糖血脂，規律運動與認知社交活動。",
+      "處理睡眠情緒與聽力視力，減少認知負荷藥物。",
+      "安排定期認知追蹤與家屬觀察功能變化。"
+    ],
+    "avoid": [
+      "避免過早貼失智標籤",
+      "避免未證實補充劑"
+    ],
+    "consultation": [
+      "記憶門診（進展時）",
+      "失智共照中心諮詢"
+    ],
+    "disposition": "門診定期追蹤；功能下降或快速惡化轉介。",
+    "followUp": [
+      "六至十二個月複測認知",
+      "追蹤日常功能"
+    ],
+    "redFlags": [
+      "無法自理或迷路",
+      "快速認知下降",
+      "情緒嚴重低落"
+    ]
+  },
+  "explanation": "客觀認知下降但功能保留，介於正常老化與失智之間。憂鬱、睡眠呼吸中止與藥物可造成類似表現。重點是血管風險、生活型態與追蹤轉化。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "早期失智症篩檢量表",
+      "publisher": "衛生福利部八里療養院",
+      "url": "https://www.bali.mohw.gov.tw/web/guide/guide.jsp?cp_no=CP1557901523353&lang=tw",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

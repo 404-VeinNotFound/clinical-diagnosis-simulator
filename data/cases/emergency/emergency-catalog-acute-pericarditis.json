@@ -1,0 +1,290 @@
+{
+  "id": "emergency-catalog-acute-pericarditis",
+  "version": 1,
+  "setting": "emergency",
+  "title": "胸痛吸氣加重、身體前傾較舒服",
+  "chiefComplaint": "「胸口痛，吸氣更痛，坐著往前傾會好一點。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "胸痛",
+    "發燒",
+    "心包",
+    "姿勢相關疼痛"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      45
+    ],
+    "sex": "any",
+    "background": [
+      "近期病毒性上呼吸道感染"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年輕病患因胸痛就醫，一週前曾感冒發燒；目前低燒、心跳略快，疼痛隨呼吸與姿勢改變，血壓穩定。",
+    "vitals": {
+      "temp": [
+        37.6,
+        38.4
+      ],
+      "hr": [
+        92,
+        110
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        18,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "胸痛約兩天，逐漸明顯；一週前有喉嚨痛、流鼻水與低燒。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀特徵",
+        "cost": 5,
+        "result": "疼痛位於胸骨後偏左，吸氣與平躺時加重，坐起前傾較緩解。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "伴隨低燒、疲倦與輕微咳嗽；無冒冷汗、放射痛或明顯喘。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "過去健康，無高血壓、糖尿病；無藥物過敏。"
+      },
+      {
+        "id": "history-5",
+        "label": "危險因子與接觸史",
+        "cost": 5,
+        "result": "近期無手術、長途旅行、外傷或下肢腫痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "心臟聽診",
+        "cost": 10,
+        "result": "胸骨左緣可聞粗糙摩擦音，坐起前傾時更明顯。"
+      },
+      {
+        "id": "exam-2",
+        "label": "肺部檢查",
+        "cost": 10,
+        "result": "雙肺呼吸音清晰，無喘鳴或濕囉音，胸廓起伏對稱。"
+      },
+      {
+        "id": "exam-3",
+        "label": "頸部與四肢",
+        "cost": 10,
+        "result": "頸靜脈無怒張，脈搏規則，雙下肢無水腫。"
+      },
+      {
+        "id": "exam-4",
+        "label": "腹部與皮膚",
+        "cost": 10,
+        "result": "腹部柔軟無壓痛，皮膚無疹子或蒼白濕冷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-acute-pericarditis-diff-1",
+      "name": "STEMI",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-acute-pericarditis-diff-2",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-acute-pericarditis-diff-3",
+      "name": "氣胸",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-acute-pericarditis-diff-4",
+      "name": "胃逆流",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "acute-pericarditis",
+    "name": "急性心包膜炎",
+    "englishName": "Acute pericarditis",
+    "keyClues": [
+      "摩擦音",
+      "ECG廣泛ST上升PR下降",
+      "發燒",
+      "前傾緩解、平躺加重",
+      "心包摩擦音"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "12導程心電圖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "廣泛導程 ST 上升合併 PR 節段下降，無對應導程壓低。",
+      "interpretation": "瀰漫性變化與局部冠狀動脈分布不同，支持心包發炎方向。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "心肌肌鈣蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "輕度上升或接近上限。",
+      "interpretation": "可能合併心肌受累，需監測並排除冠心症。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "C 反應蛋白與血液常規",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "CRP 明顯上升，白血球輕度上升。",
+      "interpretation": "支持發炎狀態，可作為治療反應追蹤。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "少量心包積液，心室收縮正常，無右心塌陷。",
+      "interpretation": "評估積液量與填塞徵象，目前無填塞。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "心影大小正常，肺野清晰，無氣胸。",
+      "interpretation": "不支持氣胸或肺炎。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "生化與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "腎功能與電解質正常。",
+      "interpretation": "供抗發炎藥物使用前評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "監測生命徵象並排除心包填塞與急性冠心症。",
+      "依專科建議評估抗發炎藥物與秋水仙素，並給予胃部保護與用藥衛教。",
+      "建議休息、避免劇烈運動，安排追蹤發炎指標與症狀。"
+    ],
+    "avoid": [
+      "避免在未排除填塞前貿然出院",
+      "避免劇烈運動直至症狀與發炎緩解"
+    ],
+    "consultation": [
+      "心臟內科"
+    ],
+    "disposition": "急診觀察後視肌鈣蛋白與積液狀況住院或門診追蹤",
+    "followUp": [
+      "一週內心臟科追蹤症狀、CRP 與心電圖",
+      "症狀復發或喘、暈厥時立即回診"
+    ],
+    "redFlags": [
+      "呼吸困難、血壓下降或暈厥",
+      "胸痛加劇或高燒不退",
+      "心悸或意識改變"
+    ]
+  },
+  "explanation": "姿勢與呼吸相關的胸痛、摩擦音、廣泛 ST 上升合併 PR 下降，以及近期病毒感染，構成急性心包膜炎的典型組合。STEMI 的 ST 上升多局限於冠狀動脈分布並有對應壓低；肺栓塞與氣胸缺乏摩擦音與此心電圖圖形。處置重點是排除填塞、抗發炎治療與追蹤復發。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "急性心包膜炎",
+      "publisher": "三軍總醫院心臟內科",
+      "url": "https://wwwv.tsgh.ndmutsgh.edu.tw/unit/10012/12858",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "id": "family-medicine-catalog-resp-copd-new-smoker",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "長期吸菸慢性咳痰活動喘",
+  "chiefComplaint": "「我抽菸三十年，每天咳痰，走路越來越喘。」",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "COPD",
+    "吸菸",
+    "慢性咳嗽",
+    "氣喘/COPD"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      80
+    ],
+    "sex": "male",
+    "background": [
+      "長期吸菸"
+    ],
+    "medications": [
+      "無固定用藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位中年男性長期吸菸，慢性咳痰多年，近一年活動喘加重。無哮鳴多變性，體重略減。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        76,
+        92
+      ],
+      "sbp": [
+        126,
+        144
+      ],
+      "dbp": [
+        74,
+        90
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "吸菸史",
+        "cost": 5,
+        "result": "每日一包三十年，尚未戒菸。"
+      },
+      {
+        "id": "history-2",
+        "label": "咳痰時間",
+        "cost": 5,
+        "result": "晨咳痰多年，痰白黏。"
+      },
+      {
+        "id": "history-3",
+        "label": "活動喘",
+        "cost": 5,
+        "result": "爬樓喘，平地快走需停，mMRC 中度。"
+      },
+      {
+        "id": "history-4",
+        "label": "惡化史",
+        "cost": 5,
+        "result": "去年一次感冒喘加重吃抗生素。"
+      },
+      {
+        "id": "history-5",
+        "label": "過敏多變",
+        "cost": 5,
+        "result": "無夜間多變哮鳴或過敏史。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "胸廓肺部",
+        "cost": 10,
+        "result": "桶狀胸，呼吸音減弱，呼氣延長。"
+      },
+      {
+        "id": "exam-2",
+        "label": "手指嘴唇",
+        "cost": 10,
+        "result": "輕度杵狀指不明顯，嘴唇無發紺。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心臟水腫",
+        "cost": 10,
+        "result": "心跳規則，無水腫。"
+      },
+      {
+        "id": "exam-4",
+        "label": "營養肌力",
+        "cost": 10,
+        "result": "體重偏低，肌力略弱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-resp-copd-new-smoker-diff-1",
+      "name": "氣喘",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「長期吸菸慢性咳痰活動喘」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-resp-copd-new-smoker-diff-2",
+      "name": "心衰",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「長期吸菸慢性咳痰活動喘」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-resp-copd-new-smoker-diff-3",
+      "name": "支氣管擴張症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「長期吸菸慢性咳痰活動喘」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-resp-copd-new-smoker-diff-4",
+      "name": "肺結核後遺症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「長期吸菸慢性咳痰活動喘」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "resp-copd-new-smoker",
+    "name": "新診斷COPD",
+    "englishName": "Newly diagnosed COPD",
+    "keyClues": [
+      "肺功能阻塞FEV1/FVC<0.7",
+      "暴露史",
+      "長期吸菸慢性咳痰活動喘"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "肺功能",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "FEV1/FVC <0.7，支氣管擴張後仍阻塞。",
+      "interpretation": "符合持續氣流阻塞。"
+    },
+    {
+      "id": "inv-2",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "肺過度充氣，橫膈扁平，無浸潤。",
+      "interpretation": "支持肺氣腫變化。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血氧",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "休息血氧94–96%。",
+      "interpretation": "嚴重度評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CAT/mMRC 評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "症狀負擔中高。",
+      "interpretation": "治療分組參考。"
+    },
+    {
+      "id": "inv-5",
+      "name": "CBC 嗜酸性球",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "嗜酸性球正常。",
+      "interpretation": "ICS 決策參考。"
+    },
+    {
+      "id": "inv-6",
+      "name": "心電圖",
+      "category": "cardiology",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "竇性心律，右心負荷輕微。",
+      "interpretation": "共病評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "戒菸諮詢與藥物評估，長效支氣管擴張治療。",
+      "疫苗接種（流感、肺炎鏈球菌等依建議）、肺復健運動。",
+      "衛教惡化警訊與吸入技巧。"
+    ],
+    "avoid": [
+      "避免繼續吸菸與二手菸",
+      "避免只用短效藥"
+    ],
+    "consultation": [
+      "胸腔科",
+      "戒菸門診"
+    ],
+    "disposition": "門診治療追蹤，胸腔科共照。",
+    "followUp": [
+      "肺功能與症狀追蹤",
+      "疫苗與復健安排"
+    ],
+    "redFlags": [
+      "痰變膿喘加重",
+      "血氧下降",
+      "咳血體重驟減"
+    ]
+  },
+  "explanation": "長期吸菸、慢性咳痰、活動喘與肺功能持續阻塞，符合 COPD。氣喘症狀多變可逆，心衰有水腫 BNP 高，支氣管擴張症痰多感染，肺結核後遺症有影像病史。下一步戒菸、長效擴張、疫苗復健。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "台灣肺阻塞全方位照護手冊",
+      "publisher": "衛生福利部國民健康署／台灣胸腔暨重症加護醫學會",
+      "url": "https://www.pch.org.tw/doc/healthdoc/%E5%8F%B0%E7%81%A3%E8%82%BA%E9%98%BB%E5%A1%9E%E5%85%A8%E6%96%B9%E9%9D%A2%E7%85%A7%E8%AD%B7%E6%89%8B%E5%86%8A.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

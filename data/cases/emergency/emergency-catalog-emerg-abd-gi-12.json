@@ -1,0 +1,286 @@
+{
+  "id": "emergency-catalog-emerg-abd-gi-12",
+  "version": 1,
+  "setting": "emergency",
+  "title": "腹脹膽汁樣嘔吐無法排氣排便",
+  "chiefComplaint": "「肚子脹痛一陣一陣，吐綠色水，兩天沒放屁大便。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腹部",
+    "腸阻塞"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "多次腹部手術史"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "曾多次腹部手術者陣發性臍周絞痛、腹脹、膽汁樣嘔吐，無法排氣排便，來急診。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.5
+      ],
+      "hr": [
+        95,
+        125
+      ],
+      "sbp": [
+        105,
+        140
+      ],
+      "dbp": [
+        60,
+        90
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "症狀四聯徵",
+        "cost": 5,
+        "result": "腹痛、腹脹、膽汁樣嘔吐、無法排氣排便兩日。"
+      },
+      {
+        "id": "history-2",
+        "label": "手術史",
+        "cost": 5,
+        "result": "曾多次開腹手術，過去有類似阻塞保守治療史。"
+      },
+      {
+        "id": "history-3",
+        "label": "疼痛特徵",
+        "cost": 5,
+        "result": "臍周陣發絞痛，嘔吐後稍緩解。"
+      },
+      {
+        "id": "history-4",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "口渴尿少，無發燒，無血便。"
+      },
+      {
+        "id": "history-5",
+        "label": "疝氣與其他",
+        "cost": 5,
+        "result": "無鼠蹊腫塊疼痛，無體重驟減。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "腹部視觸診",
+        "cost": 10,
+        "result": "腹脹明顯，輕壓痛，無瀰漫反彈或僵硬。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腸鳴音",
+        "cost": 10,
+        "result": "高頻腸鳴與金屬音，後期減弱。"
+      },
+      {
+        "id": "exam-3",
+        "label": "疝氣檢查",
+        "cost": 10,
+        "result": "腹股溝無不可復位腫塊。"
+      },
+      {
+        "id": "exam-4",
+        "label": "灌流與黏膜",
+        "cost": 10,
+        "result": "黏膜乾，皮膚彈性差，輕度脫水。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-emerg-abd-gi-12-diff-1",
+      "name": "腸胃炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "腹痛嘔吐可重疊"
+      ],
+      "opposingFeatures": [
+        "無法排氣腹脹與手術史指向阻塞"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-12-diff-2",
+      "name": "大腸阻塞",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "阻塞症狀可重疊"
+      ],
+      "opposingFeatures": [
+        "嘔吐早腹脹與 CT 位置區分"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-12-diff-3",
+      "name": "嵌頓性疝氣",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "阻塞需排除疝氣"
+      ],
+      "opposingFeatures": [
+        "無不可復位腫塊"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-12-diff-4",
+      "name": "腸繫膜缺血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腹痛需警覺缺血"
+      ],
+      "opposingFeatures": [
+        "乳酸與 CT 評估，持續痛腹膜炎警訊"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "emerg-abd-gi-12",
+    "name": "沾黏性小腸阻塞",
+    "englishName": "Adhesive small bowel obstruction",
+    "keyClues": [
+      "腹部手術史",
+      "腹痛、嘔吐、腹脹、便秘四聯徵",
+      "高頻腸鳴或金屬音",
+      "CT小腸擴張與轉換點"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "電解質、腎功能與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "低氯低鉀代謝性鹼中毒，腎功能上升，乳酸輕升。",
+      "interpretation": "嘔吐與脫水電解質異常。"
+    },
+    {
+      "id": "inv-2",
+      "name": "CBC 與 CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "白血球輕升，血紅素濃縮。",
+      "interpretation": "發炎與脫水評估。"
+    },
+    {
+      "id": "inv-3",
+      "name": "腹部 CT（顯影依腎功能）",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 60,
+      "result": "小腸擴張與轉換點，無明顯閉環缺血。",
+      "interpretation": "定位阻塞並評估缺血穿孔。"
+    },
+    {
+      "id": "inv-4",
+      "name": "腹部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "小腸擴張氣液面。",
+      "interpretation": "初步阻塞評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "心電圖 ECG",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "竇性心搏過速，QT 邊緣。",
+      "interpretation": "電解質異常監測。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血型與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "大致正常，血型已備。",
+      "interpretation": "手術準備。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "禁食、鼻胃管減壓、輸液與電解質矯正",
+      "外科評估與連續腹部檢查，監測乳酸與尿量",
+      "腹膜炎、缺血或保守失敗時手術"
+    ],
+    "avoid": [
+      "避免口服進食與刺激腸蠕動藥物",
+      "不可延誤腹膜炎徵象評估"
+    ],
+    "consultation": [
+      "一般外科"
+    ],
+    "disposition": "住院（一般外科病房）",
+    "followUp": [
+      "飲食恢復與沾黏預防衛教",
+      "再阻塞警訊衛教"
+    ],
+    "redFlags": [
+      "腹痛持續加劇腹膜炎",
+      "發燒血壓下降",
+      "嘔吐物血性或血便"
+    ]
+  },
+  "explanation": "腹部手術史加腹痛、嘔吐、腹脹、便秘四聯徵與 CT 小腸擴張轉換點，符合沾黏性小腸阻塞。腸胃炎、大腸阻塞、疝氣與腸繫膜缺血需鑑別，影像與乳酸協助。處置是減壓輸液電解質矯正與外科監測，缺血腹膜炎時手術。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "認識腸道阻塞",
+      "publisher": "國泰綜合醫院",
+      "url": "https://www.cgh.org.tw/ec99/rwd1320/allphoto/5000/474.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與情境均為虛構合成，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與用藥處置原則。"
+  }
+}

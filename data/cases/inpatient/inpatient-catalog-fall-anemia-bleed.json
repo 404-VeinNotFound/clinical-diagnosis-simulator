@@ -1,0 +1,293 @@
+{
+  "id": "inpatient-catalog-fall-anemia-bleed",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院長者下床頭暈跌倒",
+  "chiefComplaint": "護理師說病人下床如廁時眼前發黑、跌坐在地，臉色蒼白，心跳很快。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "跌倒",
+    "貧血",
+    "黑便",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      68,
+      92
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "退化性膝關節炎"
+    ],
+    "medications": [
+      "NSAID 止痛藥",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院第 4 天因膝痛接受治療的長者，夜間下床時頭暈跌倒；這兩天食慾差，今晨解了深黑色黏稠糞便。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        108,
+        124
+      ],
+      "sbp": [
+        96,
+        114
+      ],
+      "dbp": [
+        56,
+        70
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "跌倒經過",
+        "cost": 5,
+        "result": "起身後數秒頭暈、眼前發黑而跌坐，無抽搐或意識喪失過久。"
+      },
+      {
+        "id": "h2",
+        "label": "糞便變化",
+        "cost": 5,
+        "result": "今晨黑便一次，黏稠發亮，無鮮血；昨天也偏深色。"
+      },
+      {
+        "id": "h3",
+        "label": "疼痛用藥",
+        "cost": 5,
+        "result": "膝痛近一週規律服用 NSAID，偶爾空腹吃。"
+      },
+      {
+        "id": "h4",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "疲倦、活動易喘，無胸痛、發燒或肢體無力。"
+      },
+      {
+        "id": "h5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "曾有胃潰瘍，未規律追蹤；未用抗凝藥。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "生命徵象與灌流",
+        "cost": 10,
+        "result": "臉色蒼白、皮膚稍涼，脈搏快而弱。"
+      },
+      {
+        "id": "e2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "上腹輕壓痛，無反彈痛或腹脹。"
+      },
+      {
+        "id": "e3",
+        "label": "肛門指診",
+        "cost": 10,
+        "result": "手套上為黑色黏稠糞便，無鮮血。"
+      },
+      {
+        "id": "e4",
+        "label": "神經與外傷",
+        "cost": 10,
+        "result": "意識清楚，四肢肌力對稱，髖部無明顯變形，僅手肘擦傷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-fall-anemia-bleed-diff-1",
+      "name": "心律不整",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fall-anemia-bleed-diff-2",
+      "name": "低血糖",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fall-anemia-bleed-diff-3",
+      "name": "脫水",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fall-anemia-bleed-diff-4",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "fall-anemia-bleed",
+    "name": "貧血出血相關跌倒",
+    "englishName": "Fall from anemia and occult bleeding",
+    "keyClues": [
+      "血紅素下降",
+      "NSAID使用",
+      "姿勢性症狀"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "血液常規",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "Hb 7.9 g/dL，入院時 11.6；MCV 偏低。",
+      "interpretation": "短期明顯下降支持急性失血合併既有缺鐵。"
+    },
+    {
+      "id": "inv2",
+      "name": "糞便潛血與外觀",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "黑便潛血強陽性。",
+      "interpretation": "支持上消化道出血來源。"
+    },
+    {
+      "id": "inv3",
+      "name": "心電圖",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "竇性心搏過速，無 ST 段明顯偏移。",
+      "interpretation": "心跳快較像代償反應，未見急性缺血證據。"
+    },
+    {
+      "id": "inv4",
+      "name": "臥立血壓",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "臥位 112/66，站立 1 分鐘 88/54 且頭暈。",
+      "interpretation": "姿勢性低血壓解釋跌倒機轉。"
+    },
+    {
+      "id": "inv5",
+      "name": "腎功能與尿素氮",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "BUN 上升、肌酸酐輕升，BUN/Cr 比值偏高。",
+      "interpretation": "可見於上消化道出血與低血容。"
+    },
+    {
+      "id": "inv6",
+      "name": "血型與交叉配血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "已備濃縮紅血球，凝血功能正常。",
+      "interpretation": "預備輸血並排除凝血異常為主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即臥床監測、防跌並建立靜脈通路，評估輸液與輸血需求。",
+      "停用 NSAID，禁食並安排上消化道出血處置與胃鏡評估。",
+      "檢查跌倒外傷，持續追蹤血紅素與糞便顏色。"
+    ],
+    "avoid": [
+      "未評估出血就讓病人自行下床",
+      "僅歸因於年紀大或姿勢性低血壓而忽略黑便"
+    ],
+    "consultation": [
+      "腸胃科",
+      "復健科／物理治療"
+    ],
+    "disposition": "住院密切監測出血與跌倒風險，止血穩定後再逐步活動。",
+    "followUp": [
+      "血紅素與糞便趨勢",
+      "胃潰瘍後續治療與 NSAID 替代止痛",
+      "居家防跌評估"
+    ],
+    "redFlags": [
+      "再次黑便或吐血",
+      "血壓持續下降、胸痛",
+      "意識改變或再次跌倒"
+    ]
+  },
+  "explanation": "黑便、血紅素短期大幅下降、姿勢性低血壓與 NSAID 使用共同指向胃腸出血造成貧血與跌倒。心律不整與中風較缺乏支持證據，低血糖與單純脫水也無法解釋黑便與 Hb 降幅。下一步是復甦、輸血評估、停 NSAID 並定位止血。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "腸胃道出血",
+      "publisher": "臺北榮民總醫院臺東分院",
+      "url": "https://org.vghtpe.gov.tw:443/vhtt/freePage/-1/44",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "id": "emergency-catalog-central-vertigo-stroke",
+  "version": 1,
+  "setting": "emergency",
+  "title": "持續眩暈嘔吐合併無法站立",
+  "chiefComplaint": "「我從早上就天旋地轉一直吐，站都站不穩，頭一動更暈。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "眩暈",
+    "嘔吐",
+    "中風",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "糖尿病"
+    ],
+    "medications": [
+      "降血壓藥",
+      "降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡成人持續眩暈嘔吐數小時，步態嚴重不穩無法站立，眼震方向異常，有高血壓糖尿病。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        78,
+        100
+      ],
+      "sbp": [
+        146,
+        178
+      ],
+      "dbp": [
+        82,
+        102
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "眩暈病程",
+        "cost": 5,
+        "result": "突發持續眩暈數小時不緩解，嘔吐多次。"
+      },
+      {
+        "id": "h2",
+        "label": "步態與神經症狀",
+        "cost": 5,
+        "result": "無法站立走路，需人扶，輕微言語含糊。"
+      },
+      {
+        "id": "h3",
+        "label": "聽力症狀",
+        "cost": 5,
+        "result": "無耳鳴聽力下降，無耳痛。"
+      },
+      {
+        "id": "h4",
+        "label": "血管危險因子",
+        "cost": 5,
+        "result": "高血壓糖尿病抽菸，曾小中風。"
+      },
+      {
+        "id": "h5",
+        "label": "誘發因素",
+        "cost": 5,
+        "result": "與姿勢改變無明顯關係，休息不改善。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "眼震檢查",
+        "cost": 10,
+        "result": "垂直方向眼震，凝視方向改變時眼震方向改變。"
+      },
+      {
+        "id": "e2",
+        "label": "HINTS 檢查",
+        "cost": 10,
+        "result": "頭部衝動試驗正常，斜偏陽性，提示中樞型。"
+      },
+      {
+        "id": "e3",
+        "label": "步態與共濟",
+        "cost": 10,
+        "result": "軀幹共濟失調，無法站立，指鼻試驗不穩。"
+      },
+      {
+        "id": "e4",
+        "label": "神經檢查",
+        "cost": 10,
+        "result": "輕微構音障礙，無肢體明顯無力。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-central-vertigo-stroke-diff-1",
+      "name": "BPPV",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與BPPV重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-central-vertigo-stroke-diff-2",
+      "name": "前庭神經炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與前庭神經炎重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-central-vertigo-stroke-diff-3",
+      "name": "低血糖",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與低血糖重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-central-vertigo-stroke-diff-4",
+      "name": "酒精中毒",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與酒精中毒重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "central-vertigo-stroke",
+    "name": "中樞性眩暈小腦中風",
+    "englishName": "Central vertigo cerebellar stroke",
+    "keyClues": [
+      "HINTS中樞型",
+      "共濟失調",
+      "血管危險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "床邊血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血糖正常。",
+      "interpretation": "排除低血糖眩暈。"
+    },
+    {
+      "id": "inv-2",
+      "name": "腦部 MRI 擴散影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 60,
+      "result": "小腦半球急性梗塞病灶。",
+      "interpretation": "證實後循環中風。"
+    },
+    {
+      "id": "inv-3",
+      "name": "頭部 CT",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 20,
+      "result": "無出血，後顱窩病灶不明顯。",
+      "interpretation": "CT 對後循環梗塞敏感度低。"
+    },
+    {
+      "id": "inv-4",
+      "name": "頭頸部血管影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 40,
+      "result": "椎動脈狹窄。",
+      "interpretation": "評估中風機轉。"
+    },
+    {
+      "id": "inv-5",
+      "name": "ECG 與生化",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "竇性心律，血脂高，腎功能正常。",
+      "interpretation": "中風危險因子評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "神經學詳細檢查",
+      "category": "examination",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "中樞型眼震與嚴重步態失調。",
+      "interpretation": "臨床區分中樞與周邊眩暈關鍵。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "啟動中風流程，儘速影像與神經科評估溶栓／抗血小板時機。",
+      "防跌防嗆，止吐補液，監測意識與小腦腫脹。",
+      "吞嚥評估後再進食，安排住院監測。"
+    ],
+    "avoid": [
+      "不要只當耳石症做復位手法延誤影像",
+      "避免鎮靜藥掩蓋神經變化"
+    ],
+    "consultation": [
+      "神經內科",
+      "神經外科（腫脹評估）"
+    ],
+    "disposition": "住院（中風病房／加護評估小腦腫脹）",
+    "followUp": [
+      "中風二級預防",
+      "復健與平衡訓練"
+    ],
+    "redFlags": [
+      "意識變差或頭痛嘔吐加劇",
+      "言語吞嚥惡化",
+      "肢體無力"
+    ]
+  },
+  "explanation": "持續眩暈、無法站立、垂直眼震與 HINTS 中樞型，加上血管危險因子，指向小腦中風而非 BPPV。MRI 證實梗塞。中風流程、防跌嗆與小腦腫脹監測為重點。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "認識腦中風",
+      "publisher": "高雄榮民總醫院護理部",
+      "url": "https://wwwfs.vghks.gov.tw/001/VghksUploadFiles/324/relfile/0/8128/14000162-2ec2-4ae9-8f11-05e410530535.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

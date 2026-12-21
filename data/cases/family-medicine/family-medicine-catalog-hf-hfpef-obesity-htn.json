@@ -1,0 +1,291 @@
+{
+  "id": "family-medicine-catalog-hf-hfpef-obesity-htn",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "活動喘腳腫但射出分率正常",
+  "chiefComplaint": "「我活動就喘、腳腫，醫生說心臟射出分率55%，這樣也算心衰嗎？」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心衰",
+    "肥胖",
+    "高血壓"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      88
+    ],
+    "sex": "female",
+    "background": [
+      "高血壓",
+      "糖尿病",
+      "肥胖"
+    ],
+    "medications": [
+      "降血壓藥",
+      "降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位年長女性有肥胖、高血壓、糖尿病，活動喘與水腫。心超 EF 55%，她疑惑為何仍喘。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        78,
+        94
+      ],
+      "sbp": [
+        142,
+        160
+      ],
+      "dbp": [
+        78,
+        92
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "喘與活動",
+        "cost": 5,
+        "result": "爬樓喘，平地慢走尚可，夜間偶需墊枕。"
+      },
+      {
+        "id": "history-2",
+        "label": "水腫體重",
+        "cost": 5,
+        "result": "腳腫、體重緩增，鹽分高時加重。"
+      },
+      {
+        "id": "history-3",
+        "label": "共病",
+        "cost": 5,
+        "result": "高血壓糖尿病多年，血壓控制不佳。"
+      },
+      {
+        "id": "history-4",
+        "label": "胸痛哮鳴",
+        "cost": 5,
+        "result": "無胸痛，哮鳴不明顯。"
+      },
+      {
+        "id": "history-5",
+        "label": "睡眠",
+        "cost": 5,
+        "result": "打鼾、白天嗜睡。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "血壓與體型",
+        "cost": 10,
+        "result": "血壓偏高，BMI 偏高。"
+      },
+      {
+        "id": "exam-2",
+        "label": "頸靜脈水腫",
+        "cost": 10,
+        "result": "頸靜脈輕度怒張，下肢凹陷水腫。"
+      },
+      {
+        "id": "exam-3",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "基底輕微囉音。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心臟聽診",
+        "cost": 10,
+        "result": "心跳規則，可聞第四心音。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-hf-hfpef-obesity-htn-diff-1",
+      "name": "COPD/氣喘",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「活動喘、水腫、EF55%」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-hf-hfpef-obesity-htn-diff-2",
+      "name": "貧血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「活動喘、水腫、EF55%」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-hf-hfpef-obesity-htn-diff-3",
+      "name": "甲亢",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「活動喘、水腫、EF55%」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-hf-hfpef-obesity-htn-diff-4",
+      "name": "肺動脈高壓",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「活動喘、水腫、EF55%」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hf-hfpef-obesity-htn",
+    "name": "HFpEF合併肥胖高血壓",
+    "englishName": "HFpEF with obesity and hypertension",
+    "keyClues": [
+      "高血壓糖尿病",
+      "左心房大",
+      "BNP升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "EF 55%，左心房擴大，舒張功能異常、左心室肥厚。",
+      "interpretation": "射出保留但充盈壓力高。"
+    },
+    {
+      "id": "inv-2",
+      "name": "BNP/NT-proBNP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "BNP 中度升高（肥胖可能低估）。",
+      "interpretation": "支持心衰但需綜合判斷。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血壓血糖腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "HbA1c 偏高，eGFR 輕度下降。",
+      "interpretation": "共病加重舒張異常。"
+    },
+    {
+      "id": "inv-4",
+      "name": "12 導程心電圖",
+      "category": "cardiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "左心室肥厚，竇性心律。",
+      "interpretation": "高血壓心臟變化。"
+    },
+    {
+      "id": "inv-5",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "心臟輕大，肺血管輕充血。",
+      "interpretation": "支持充血。"
+    },
+    {
+      "id": "inv-6",
+      "name": "CBC 與 TSH",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血色素正常，TSH 正常。",
+      "interpretation": "排除貧血甲亢。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估 SGLT2 抑制劑等治療，控制血壓血糖體重。",
+      "利尿劑緩解水腫症狀，限鹽運動復健。",
+      "處理睡眠呼吸中止與共病。"
+    ],
+    "avoid": [
+      "避免 NSAID 高鹽",
+      "避免快速減重藥物自行使用"
+    ],
+    "consultation": [
+      "心臟科",
+      "營養師"
+    ],
+    "disposition": "門診追蹤，心臟科共照。",
+    "followUp": [
+      "血壓體重每日記錄",
+      "腎功能電解質追蹤"
+    ],
+    "redFlags": [
+      "喘加重端坐呼吸",
+      "胸痛",
+      "體重驟增"
+    ]
+  },
+  "explanation": "EF 55% 仍可因舒張功能異常、左心房擴大與充盈壓高造成心衰，肥胖高血壓糖尿病為典型背景。COPD/氣喘、貧血、甲亢、肺動脈高壓需排除。下一步 SGLT2i 評估、血壓體重與症狀管理。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The 2023 ESC heart failure guideline update and its implications for clinical practice",
+      "publisher": "European Society of Cardiology guideline update (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11562572/",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "id": "emergency-catalog-hypertensive-emergency-encephalopathy",
+  "version": 1,
+  "setting": "emergency",
+  "title": "頭痛、視力模糊與意識混亂，血壓極高",
+  "chiefComplaint": "「頭痛得很厲害，看東西模糊，人也昏昏的。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "頭痛",
+    "高血壓",
+    "意識改變",
+    "視力模糊"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓（未規律治療）"
+    ],
+    "medications": [
+      "降血壓藥（自行停藥數週）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "中年病患由家人送醫，主訴劇烈頭痛、視力模糊與混亂，血壓量測極高，顯得躁動不安。",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.9
+      ],
+      "hr": [
+        92,
+        112
+      ],
+      "sbp": [
+        208,
+        238
+      ],
+      "dbp": [
+        118,
+        142
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "頭痛約一天逐漸加重，今天視力模糊、反應變慢。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀特徵",
+        "cost": 5,
+        "result": "頭痛為全頭脹痛，伴隨噁心，無突發雷擊樣最痛。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "家人發現病患說話混亂、嗜睡；無單側無力或抽搐。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓多年，自行停藥數週；無藥物過敏。"
+      },
+      {
+        "id": "history-5",
+        "label": "危險因子與接觸史",
+        "cost": 5,
+        "result": "近期無外傷、發燒、頸部僵硬或非法藥物使用。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "神經學檢查",
+        "cost": 10,
+        "result": "意識混亂、嗜睡，四肢肌力對稱，無明顯口齒不清。"
+      },
+      {
+        "id": "exam-2",
+        "label": "眼底檢查",
+        "cost": 10,
+        "result": "視乳頭水腫，視網膜出血與滲出。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心跳略快，雙肺大致清晰，無明顯濕囉音。"
+      },
+      {
+        "id": "exam-4",
+        "label": "腹部與四肢",
+        "cost": 10,
+        "result": "腹部柔軟，雙下肢輕度水腫，脈搏強。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-hypertensive-emergency-encephalopathy-diff-1",
+      "name": "腦出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-hypertensive-emergency-encephalopathy-diff-2",
+      "name": "缺血中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-hypertensive-emergency-encephalopathy-diff-3",
+      "name": "PRES",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-hypertensive-emergency-encephalopathy-diff-4",
+      "name": "腦膜炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hypertensive-emergency-encephalopathy",
+    "name": "高血壓急症合併腦病變",
+    "englishName": "Hypertensive emergency encephalopathy",
+    "keyClues": [
+      "視乳頭水腫",
+      "腎損傷",
+      "意識改變",
+      "血壓約 220/130",
+      "腎損傷合併意識改變"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "連續血壓監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "血壓持續約 220/130 mmHg。",
+      "interpretation": "極高血壓合併器官損傷徵象，需受控降壓。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "腎功能、電解質與尿液檢查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "肌酸酐上升，尿蛋白與血尿。",
+      "interpretation": "腎臟為受損標的器官之一。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "頭部電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "無腦出血或大範圍梗塞，可見後部白質水腫。",
+      "interpretation": "排除出血，並支持高血壓腦病變或後部可逆性腦病方向。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "眼底檢查",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "視乳頭水腫與視網膜出血。",
+      "interpretation": "高血壓標的器官損傷的直接證據。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "心電圖與肌鈣蛋白",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "左心室肥厚，肌鈣蛋白輕度上升。",
+      "interpretation": "心臟受累評估。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "血液常規與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "輕度貧血，血小板略低。",
+      "interpretation": "評估微血管病變與出血風險。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "入住加護病房連續監測，依專科指示以靜脈藥物漸進受控降壓。",
+      "系統性評估腦、心、腎、眼等標的器官損傷。",
+      "恢復規律降壓治療並衛教不可自行停藥，追蹤腎功能與意識。"
+    ],
+    "avoid": [
+      "避免血壓驟降造成腦、心、腎灌流不足",
+      "避免舌下速效降壓等不可控方式"
+    ],
+    "consultation": [
+      "重症醫學科",
+      "腎臟科",
+      "神經科"
+    ],
+    "disposition": "加護病房監測與受控降壓",
+    "followUp": [
+      "出院後血壓與腎功能密切追蹤",
+      "眼科與心臟評估標的器官損傷"
+    ],
+    "redFlags": [
+      "意識惡化、抽搐或單側無力",
+      "胸痛、喘或尿量減少",
+      "視力再惡化"
+    ]
+  },
+  "explanation": "極高血壓合併頭痛、視力模糊、意識混亂、視乳頭水腫與腎損傷，顯示高血壓急症已造成標的器官損傷，腦部表現為高血壓腦病變。腦出血與缺血中風需影像排除，腦膜炎缺乏發燒頸僵。治療核心是加護監測下漸進降壓，避免驟降損害灌流。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "高血壓危象 Hypertensive Crisis",
+      "publisher": "長庚醫院",
+      "url": "https://cghdpt.cgmh.org.tw/encode/L1U3GAEgOxIvVT8eB1VYGwFVKwMAHlVYOjM8WzkgPFs5Dl1ZLlU0ES8zPBEuDTgcOg0_BC4kXR8uMwZbLCM4WjoNIBA5ICAdACA_BQ",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

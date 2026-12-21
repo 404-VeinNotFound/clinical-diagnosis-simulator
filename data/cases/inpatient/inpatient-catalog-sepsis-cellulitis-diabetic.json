@@ -1,0 +1,273 @@
+{
+  "id": "inpatient-catalog-sepsis-cellulitis-diabetic",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "糖尿病足傷口紅腫擴大發燒",
+  "chiefComplaint": "腳上傷口越來越紅腫、流膿，開始發燒心跳快。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "糖尿病足",
+    "敗血症",
+    "傷口"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "糖尿病",
+      "周邊血管疾病"
+    ],
+    "medications": [
+      "降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "糖尿病病人足部傷口紅腫擴大、滲液惡臭，合併發燒與心跳快，血糖控制不佳，團隊需評估軟組織感染與全身反應。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.6
+      ],
+      "hr": [
+        112,
+        136
+      ],
+      "sbp": [
+        100,
+        126
+      ],
+      "dbp": [
+        58,
+        76
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-sepsis-cellulitis-diabetic-h-1",
+        "label": "傷口病程",
+        "cost": 5,
+        "result": "足部潰瘍數日，紅腫快速擴大。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-cellulitis-diabetic-h-2",
+        "label": "滲液疼痛",
+        "cost": 5,
+        "result": "滲液惡臭，疼痛反而輕微。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-cellulitis-diabetic-h-3",
+        "label": "血糖",
+        "cost": 5,
+        "result": "近期血糖偏高。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-cellulitis-diabetic-h-4",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "發燒、寒顫、疲倦。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-cellulitis-diabetic-h-5",
+        "label": "足部循環",
+        "cost": 5,
+        "result": "腳冰冷，傷口癒合差。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-sepsis-cellulitis-diabetic-e-1",
+        "label": "足部傷口",
+        "cost": 10,
+        "result": "潰瘍周圍紅腫熱痛，滲液惡臭。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-cellulitis-diabetic-e-2",
+        "label": "下肢脈搏",
+        "cost": 10,
+        "result": "足背脈搏弱。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-cellulitis-diabetic-e-3",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "紅腫邊界擴大，無明顯壞死水泡。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-cellulitis-diabetic-e-4",
+        "label": "灌流",
+        "cost": 10,
+        "result": "脈搏快，皮膚溫熱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-sepsis-cellulitis-diabetic-diff-1",
+      "name": "深部靜脈血栓",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cellulitis-diabetic-diff-2",
+      "name": "痛風",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cellulitis-diabetic-diff-3",
+      "name": "壞死性筋膜炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cellulitis-diabetic-diff-4",
+      "name": "骨髓炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "sepsis-cellulitis-diabetic",
+    "name": "糖尿病足蜂窩性組織炎敗血症",
+    "englishName": "Sepsis from diabetic foot cellulitis",
+    "keyClues": [
+      "糖尿病足傷口紅腫擴大",
+      "滲液惡臭與發燒",
+      "血糖高、下肢脈搏弱",
+      "全身反應"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-sepsis-cellulitis-diabetic-inv-1",
+      "name": "傷口深部與血培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "培養送驗。",
+      "interpretation": "指導抗生素調整。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cellulitis-diabetic-inv-2",
+      "name": "足部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無明顯骨破壞或氣體。",
+      "interpretation": "初步評估骨髓炎與產氣感染。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cellulitis-diabetic-inv-3",
+      "name": "乳酸與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "乳酸上升，肌酸酐輕微上升。",
+      "interpretation": "嚴重度評估。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cellulitis-diabetic-inv-4",
+      "name": "全血球與CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球與CRP明顯上升。",
+      "interpretation": "發炎程度。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cellulitis-diabetic-inv-5",
+      "name": "血糖與糖化血色素",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 60,
+      "result": "血糖高，長期控制不佳。",
+      "interpretation": "感染誘因與治療。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cellulitis-diabetic-inv-6",
+      "name": "足部MRI",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 40,
+      "timeMinutes": 120,
+      "result": "軟組織發炎，骨髓訊號待判讀。",
+      "interpretation": "疑骨髓炎時進一步評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "儘早廣效抗生素，傷口清創與外科評估",
+      "血糖控制、輸液與灌流監測",
+      "足部減壓與血管評估"
+    ],
+    "disposition": "病房住院，休克或壞死徵象時加護與緊急外科",
+    "avoid": [
+      "僅口服抗生素觀察重症感染",
+      "忽略血管與骨髓炎評估"
+    ],
+    "consultation": [
+      "感染科",
+      "骨科/整形外科",
+      "內分泌科"
+    ],
+    "followUp": [
+      "傷口邊界、血糖與乳酸",
+      "培養結果"
+    ],
+    "redFlags": [
+      "紅腫快速擴散、壞死水泡",
+      "低血壓",
+      "劇痛與皮膚變色"
+    ]
+  },
+  "explanation": "糖尿病足傷口紅腫擴大、惡臭滲液、發燒與乳酸上升，符合蜂窩性組織炎併敗血症。需與深部靜脈血栓、痛風、壞死性筋膜炎與骨髓炎區分。處置需抗生素、清創評估、血糖與灌流監測，並評估血管與骨骼侵犯。",
+  "sources": [
+    {
+      "title": "Sepsis",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/NEWS-ROOM/FACT-SHEETS/DETAIL/SEPSIS",
+      "sourceRegion": "global",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

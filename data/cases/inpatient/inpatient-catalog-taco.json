@@ -1,0 +1,266 @@
+{
+  "id": "inpatient-catalog-taco",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "老年輸血後端坐呼吸與頸靜脈怒張",
+  "chiefComplaint": "「躺不下去，坐起來才喘得過氣。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "輸血",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "心衰竭",
+      "慢性腎病"
+    ],
+    "medications": [
+      "紅血球輸注後",
+      "利尿劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡合併心腎功能不佳的病患，輸血後數小時呼吸困難加重、血壓上升、頸靜脈怒張，團隊評估輸血相關呼吸惡化。",
+    "vitals": {
+      "temp": [
+        36.7,
+        37.4
+      ],
+      "hr": [
+        104,
+        122
+      ],
+      "sbp": [
+        152,
+        178
+      ],
+      "dbp": [
+        82,
+        100
+      ],
+      "spo2": [
+        88,
+        93
+      ],
+      "rr": [
+        26,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發作時間",
+        "cost": 5,
+        "result": "輸血後數小時喘逐漸加重。"
+      },
+      {
+        "id": "h2",
+        "label": "體液平衡",
+        "cost": 5,
+        "result": "當日出入量明顯正平衡，體重上升。"
+      },
+      {
+        "id": "h3",
+        "label": "輸血速度",
+        "cost": 5,
+        "result": "輸注速度較快，總量不少。"
+      },
+      {
+        "id": "h4",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "端坐呼吸、咳粉紅泡沫痰，無發燒。"
+      },
+      {
+        "id": "h5",
+        "label": "心腎病史",
+        "cost": 5,
+        "result": "已知心衰竭與腎功能不佳。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "雙肺廣泛囉音。"
+      },
+      {
+        "id": "e2",
+        "label": "頸靜脈與水腫",
+        "cost": 10,
+        "result": "頸靜脈怒張，下肢水腫增加。"
+      },
+      {
+        "id": "e3",
+        "label": "心臟檢查",
+        "cost": 10,
+        "result": "可聞第三心音，心跳快。"
+      },
+      {
+        "id": "e4",
+        "label": "呼吸狀態",
+        "cost": 10,
+        "result": "端坐呼吸，使用輔助肌。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-taco-diff-1",
+      "name": "TRALI",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-taco-diff-2",
+      "name": "心肌梗塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-taco-diff-3",
+      "name": "肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-taco-diff-4",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "taco",
+    "name": "輸血相關循環超載 TACO",
+    "englishName": "Transfusion-associated circulatory overload",
+    "keyClues": [
+      "正體液平衡",
+      "S3",
+      "BNP 上升",
+      "利尿改善",
+      "第三心音與頸靜脈怒張"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "肺充血、肋膜積液與心臟擴大。",
+      "interpretation": "支持循環超載肺水腫。"
+    },
+    {
+      "id": "inv-2",
+      "name": "BNP/NT-proBNP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "較輸血前明顯上升。",
+      "interpretation": "支持心臟充血。"
+    },
+    {
+      "id": "inv-3",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "左心功能不佳，充盈壓上升徵象。",
+      "interpretation": "確認心臟儲備差。"
+    },
+    {
+      "id": "inv-4",
+      "name": "出入量與體重核對",
+      "category": "history",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "正體液平衡明顯。",
+      "interpretation": "超載的直接證據。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血氣與腎功能電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "低血氧，肌酸酐輕升。",
+      "interpretation": "指導氧療與利尿監測。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血庫通知與反應評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "血庫登錄並建議未來慢速小量輸注。",
+      "interpretation": "預防再次發生。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "停止或減慢輸血，坐起給氧並監測",
+      "依血壓腎功能給予利尿劑並限制輸液",
+      "未來輸血採慢速、小量並考慮預防性利尿評估"
+    ],
+    "disposition": "高依賴監測，氧合惡化轉加護單位",
+    "avoid": [
+      "勿繼續快速輸血或大量輸液",
+      "勿平躺加重呼吸困難"
+    ],
+    "consultation": [
+      "血庫/輸血醫學",
+      "心臟科"
+    ],
+    "followUp": [
+      "出入量、體重、腎功能追蹤",
+      "輸血速度與量重新規劃"
+    ],
+    "redFlags": [
+      "氧氣需求上升、意識改變",
+      "血壓下降或尿量驟減"
+    ]
+  },
+  "explanation": "老年心腎衰竭病患輸血後高血壓、端坐呼吸、頸靜脈怒張、BNP 上升與正平衡，符合 TACO。TRALI 多低血壓無充血；心肌梗塞需 ECG/troponin 排除；肺炎與肺栓塞證據不足。停減輸血、氧療利尿與未來慢速輸注為重點。",
+  "sources": [
+    {
+      "title": "Reducing Non-Infectious Risks of Blood Transfusion",
+      "publisher": "Anesthesiology / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC3162102/",
+      "sourceRegion": "global",
+      "country": "Global",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

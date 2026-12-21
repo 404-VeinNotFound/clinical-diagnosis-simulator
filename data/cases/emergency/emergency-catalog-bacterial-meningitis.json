@@ -1,0 +1,287 @@
+{
+  "id": "emergency-catalog-bacterial-meningitis",
+  "version": 1,
+  "setting": "emergency",
+  "title": "發燒頭痛合併頸部僵硬",
+  "chiefComplaint": "「我發燒兩天，頭痛到受不了，脖子硬得低不下去，光一照眼睛就痛。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "發燒",
+    "頭痛",
+    "感染",
+    "神經急症",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      70
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人因高燒、劇烈頭痛與意識混亂被送至急診，畏光、嘔吐，家人說他今天開始答非所問。",
+    "vitals": {
+      "temp": [
+        38.6,
+        39.8
+      ],
+      "hr": [
+        108,
+        132
+      ],
+      "sbp": [
+        104,
+        128
+      ],
+      "dbp": [
+        62,
+        80
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發燒與頭痛病程",
+        "cost": 5,
+        "result": "兩天前先發燒畏寒，頭痛逐漸加重，今晨開始混亂。"
+      },
+      {
+        "id": "h2",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "畏光、嘔吐、頸部僵硬，無咳嗽或腹瀉。"
+      },
+      {
+        "id": "h3",
+        "label": "意識變化",
+        "cost": 5,
+        "result": "嗜睡、注意力不集中，家人說與平常判若兩人。"
+      },
+      {
+        "id": "h4",
+        "label": "接觸與旅遊史",
+        "cost": 5,
+        "result": "無近期旅遊，職場有人感冒；無耳鼻竇感染或頭部外傷。"
+      },
+      {
+        "id": "h5",
+        "label": "過去病史與疫苗",
+        "cost": 5,
+        "result": "無免疫抑制，未確定腦膜炎相關疫苗接種史，未用抗生素。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識與神經",
+        "cost": 10,
+        "result": "混亂嗜睡，GCS 約 13 分，無局灶性無力。"
+      },
+      {
+        "id": "e2",
+        "label": "腦膜徵象",
+        "cost": 10,
+        "result": "頸僵硬明顯，Kernig 與 Brudzinski 徵象陽性。"
+      },
+      {
+        "id": "e3",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "軀幹少數紅疹，按壓會褪色，無大片紫斑。"
+      },
+      {
+        "id": "e4",
+        "label": "耳鼻喉與心肺",
+        "cost": 10,
+        "result": "耳膜與鼻竇無明顯化膿，肺部呼吸音清澈。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-bacterial-meningitis-diff-1",
+      "name": "病毒腦膜炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與病毒腦膜炎重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-bacterial-meningitis-diff-2",
+      "name": "SAH",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與SAH重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-bacterial-meningitis-diff-3",
+      "name": "偏頭痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與偏頭痛重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-bacterial-meningitis-diff-4",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與敗血症重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "bacterial-meningitis",
+    "name": "細菌性腦膜炎",
+    "englishName": "Bacterial meningitis",
+    "keyClues": [
+      "畏光",
+      "Kernig徵象",
+      "白血球高"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血液培養（抗生素前）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "已抽兩套送檢，初步革蘭氏染色待回報。",
+      "interpretation": "培養可確認病原與藥敏，但不可延誤經驗性抗生素。"
+    },
+    {
+      "id": "inv-2",
+      "name": "CBC、CRP 與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "WBC 明顯升高以嗜中性球為主，CRP 高，乳酸略升。",
+      "interpretation": "支持急性細菌感染與全身發炎反應。"
+    },
+    {
+      "id": "inv-3",
+      "name": "床邊血糖與生化",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "血糖正常，腎功能輕微異常，電解質大致正常。",
+      "interpretation": "排除低血糖，並作為腦脊髓液糖比值的對照。"
+    },
+    {
+      "id": "inv-4",
+      "name": "頭部 CT（選擇性）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 20,
+      "result": "無明顯中線偏移或腦疝徵象。",
+      "interpretation": "意識混亂時先影像評估腰穿安全性。"
+    },
+    {
+      "id": "inv-5",
+      "name": "腰椎穿刺與腦脊髓液分析",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 60,
+      "result": "腦脊髓液混濁，嗜中性球 predominance、蛋白高、糖低，革蘭氏染色見雙球菌樣細菌。",
+      "interpretation": "高度支持細菌性而非病毒性腦膜炎。"
+    },
+    {
+      "id": "inv-6",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "血小板正常，凝血時間無明顯延長。",
+      "interpretation": "腰穿與出血風險評估可接受。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即建立監測與靜脈通路，抽血培養後儘速給經驗性抗生素，不要等待腰穿結果。",
+      "評估併用類固醇的適應症與時機，並處理發燒、脫水與意識變化。",
+      "飛沫隔離並評估通報與密切接觸者預防需求。"
+    ],
+    "avoid": [
+      "不要因等待影像或腰穿而延誤抗生素",
+      "避免在顱內壓升高徵象未評估前貿然腰穿"
+    ],
+    "consultation": [
+      "感染科",
+      "神經內科",
+      "重症醫學"
+    ],
+    "disposition": "住院（視意識與血流動力學評估加護病房），隔離觀察",
+    "followUp": [
+      "追蹤培養與藥敏調整抗生素",
+      "聽力與神經學後遺症評估"
+    ],
+    "redFlags": [
+      "意識惡化或抽搐",
+      "紫斑擴散或血壓下降",
+      "呼吸急促或血氧下降"
+    ]
+  },
+  "explanation": "發燒、頭痛、頸僵硬加上意識改變構成腦膜炎警訊；畏光與 Kernig 徵象加強懷疑。腦脊髓液嗜中性球 predominance、低糖與細菌染色支持細菌性病因，區別於病毒性。治療關鍵是培養後立即抗生素、不要被檢查延誤，並做隔離與接觸者評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management",
+      "publisher": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng240/chapter/Rationale-and-impact",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "id": "inpatient-catalog-opioid-hypoventilation",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後止痛後呼吸變慢瞳孔縮小嗜睡",
+  "chiefComplaint": "術後止痛藥加量後，呼吸變慢、一直睡。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "呼吸衰竭",
+    "藥物安全",
+    "術後"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "術後恢復中"
+    ],
+    "medications": [
+      "鴉片類止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "術後病人止痛藥增量後呼吸變慢、瞳孔縮小、嗜睡，血氧下降，護理師發現反應遲鈍，團隊需立即評估低通氣。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.0
+      ],
+      "hr": [
+        64,
+        86
+      ],
+      "sbp": [
+        102,
+        130
+      ],
+      "dbp": [
+        60,
+        78
+      ],
+      "spo2": [
+        86,
+        93
+      ],
+      "rr": [
+        7,
+        11
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-opioid-hypoventilation-h-1",
+        "label": "止痛時序",
+        "cost": 5,
+        "result": "鴉片類藥物近期增量後嗜睡。"
+      },
+      {
+        "id": "inpatient-catalog-opioid-hypoventilation-h-2",
+        "label": "呼吸",
+        "cost": 5,
+        "result": "呼吸慢而淺，偶停頓。"
+      },
+      {
+        "id": "inpatient-catalog-opioid-hypoventilation-h-3",
+        "label": "意識",
+        "cost": 5,
+        "result": "叫喚反應遲鈍。"
+      },
+      {
+        "id": "inpatient-catalog-opioid-hypoventilation-h-4",
+        "label": "其他藥物",
+        "cost": 5,
+        "result": "合併安眠藥。"
+      },
+      {
+        "id": "inpatient-catalog-opioid-hypoventilation-h-5",
+        "label": "神經症狀",
+        "cost": 5,
+        "result": "無單側無力或抽搐。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-opioid-hypoventilation-e-1",
+        "label": "瞳孔意識",
+        "cost": 10,
+        "result": "雙側瞳孔縮小，嗜睡。"
+      },
+      {
+        "id": "inpatient-catalog-opioid-hypoventilation-e-2",
+        "label": "呼吸",
+        "cost": 10,
+        "result": "呼吸速率8次/分，胸廓起伏小。"
+      },
+      {
+        "id": "inpatient-catalog-opioid-hypoventilation-e-3",
+        "label": "神經學",
+        "cost": 10,
+        "result": "肌力對稱，無局灶徵象。"
+      },
+      {
+        "id": "inpatient-catalog-opioid-hypoventilation-e-4",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "嘴唇略發紺。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-opioid-hypoventilation-diff-1",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-opioid-hypoventilation-diff-2",
+      "name": "低血糖",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-opioid-hypoventilation-diff-3",
+      "name": "敗血症腦病變",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-opioid-hypoventilation-diff-4",
+      "name": "鎮靜藥過量",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "opioid-hypoventilation",
+    "name": "鴉片類藥物低通氣",
+    "englishName": "Opioid-induced hypoventilation",
+    "keyClues": [
+      "鴉片類增量後低通氣",
+      "呼吸速率8與瞳孔縮小",
+      "二氧化碳升高",
+      "嗜睡"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-opioid-hypoventilation-inv-1",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "二氧化碳升高、呼吸性酸中毒。",
+      "interpretation": "證實低通氣。"
+    },
+    {
+      "id": "inpatient-catalog-opioid-hypoventilation-inv-2",
+      "name": "血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血糖正常。",
+      "interpretation": "排除低血糖。"
+    },
+    {
+      "id": "inpatient-catalog-opioid-hypoventilation-inv-3",
+      "name": "藥物紀錄檢視",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "近期鴉片類增量合併鎮靜藥。",
+      "interpretation": "找出誘因。"
+    },
+    {
+      "id": "inpatient-catalog-opioid-hypoventilation-inv-4",
+      "name": "血氧監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血氧低。",
+      "interpretation": "持續監測。"
+    },
+    {
+      "id": "inpatient-catalog-opioid-hypoventilation-inv-5",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐輕微上升。",
+      "interpretation": "藥物累積風險。"
+    },
+    {
+      "id": "inpatient-catalog-opioid-hypoventilation-inv-6",
+      "name": "頭部CT",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 40,
+      "timeMinutes": 60,
+      "result": "無急性病灶。",
+      "interpretation": "未改善時排除中風。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "停用鴉片類藥物，刺激喚醒並協助通氣給氧",
+      "評估 naloxone 使用與再鎮靜監測",
+      "調整止痛計畫，採多模式止痛"
+    ],
+    "disposition": "高依賴或加護病房監測至呼吸穩定",
+    "avoid": [
+      "繼續給予鎮靜止痛藥",
+      "無監測觀察"
+    ],
+    "consultation": [
+      "麻醉科/疼痛團隊",
+      "重症醫學"
+    ],
+    "followUp": [
+      "呼吸、血氧與意識",
+      "止痛方案"
+    ],
+    "redFlags": [
+      "呼吸停止",
+      "意識昏迷",
+      "再次嗜睡"
+    ]
+  },
+  "explanation": "鴉片類增量後呼吸速率8、瞳孔縮小、嗜睡與二氧化碳升高，指向藥物低通氣。需與中風、低血糖、敗血症腦病變與鎮靜藥過量區分。停藥、通氣支持、naloxone評估與再鎮靜監測是關鍵。",
+  "sources": [
+    {
+      "title": "其他重症：休克",
+      "publisher": "高雄榮民總醫院重症醫學部",
+      "url": "https://org.vghks.gov.tw/ccm/cp.aspx?n=FE4D0CDCB63D68C6",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

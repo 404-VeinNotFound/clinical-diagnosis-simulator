@@ -1,0 +1,266 @@
+{
+  "id": "family-medicine-catalog-influenza-seasonal",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "突然高燒全身痠痛乾咳",
+  "chiefComplaint": "昨天還好好的，今天突然發高燒、全身痠痛，咳到頭很痛",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "呼吸道",
+    "感染"
+  ],
+  "patient": {
+    "ageRange": [
+      5,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "氣喘"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "流感季成人突發高燒、寒顫、肌痛頭痛與乾咳一天，家人也有類似症狀。他精神倦怠，擔心變成肺炎。",
+    "vitals": {
+      "temp": [
+        38.5,
+        39.6
+      ],
+      "hr": [
+        96,
+        118
+      ],
+      "sbp": [
+        110,
+        130
+      ],
+      "dbp": [
+        66,
+        82
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病與全身症狀",
+        "cost": 5,
+        "result": "突發高燒、全身肌痛、頭痛疲倦，乾咳喉嚨痛，鼻涕不多。"
+      },
+      {
+        "id": "history-2",
+        "label": "接觸與疫苗",
+        "cost": 5,
+        "result": "家人確診流感，本人今年未接種疫苗。"
+      },
+      {
+        "id": "history-3",
+        "label": "高風險因子",
+        "cost": 5,
+        "result": "有氣喘病史，未懷孕，無免疫抑制。"
+      },
+      {
+        "id": "history-4",
+        "label": "呼吸紅旗",
+        "cost": 5,
+        "result": "無休息喘或胸痛，咳痰少，無血痰。"
+      },
+      {
+        "id": "history-5",
+        "label": "用藥",
+        "cost": 5,
+        "result": "退燒藥可短暫降溫，未用抗生素。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般狀態",
+        "cost": 10,
+        "result": "倦怠、臉潮紅，無意識改變或脫水嚴重徵象。"
+      },
+      {
+        "id": "exam-2",
+        "label": "咽部與鼻腔",
+        "cost": 10,
+        "result": "咽部紅腫，鼻分泌物少，無扁桃腺膿苔。"
+      },
+      {
+        "id": "exam-3",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "呼吸音粗，無局部囉音或哮鳴明顯。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心臟與皮膚",
+        "cost": 10,
+        "result": "心跳快，無皮疹或頸僵硬。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-influenza-seasonal-diff-1",
+      "name": "COVID-19",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-influenza-seasonal-diff-2",
+      "name": "普通感冒",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-influenza-seasonal-diff-3",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-influenza-seasonal-diff-4",
+      "name": "登革熱",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "influenza-seasonal",
+    "name": "季節性流感",
+    "englishName": "Seasonal influenza",
+    "keyClues": [
+      "發病急",
+      "肌痛頭痛",
+      "流感季接觸史",
+      "喉嚨痛"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-influenza-seasonal-inv-1",
+      "name": "流感快篩／PCR",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "A 型流感抗原陽性。",
+      "interpretation": "支持流感診斷並評估抗病毒時機。"
+    },
+    {
+      "id": "family-medicine-catalog-influenza-seasonal-inv-2",
+      "name": "血氧與生命徵象",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血氧尚可，心跳與呼吸偏快。",
+      "interpretation": "評估重症與肺炎風險。"
+    },
+    {
+      "id": "family-medicine-catalog-influenza-seasonal-inv-3",
+      "name": "新冠檢測",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 15,
+      "result": "陰性。",
+      "interpretation": "降低新冠共同感染可能。"
+    },
+    {
+      "id": "family-medicine-catalog-influenza-seasonal-inv-4",
+      "name": "CBC 與 CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球未明顯升高，淋巴球比例相對高。",
+      "interpretation": "較不支持典型細菌感染。"
+    },
+    {
+      "id": "family-medicine-catalog-influenza-seasonal-inv-5",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 30,
+      "result": "目前無局部浸潤；高風險或喘加重再追蹤。",
+      "interpretation": "排除肺炎併發症。"
+    },
+    {
+      "id": "family-medicine-catalog-influenza-seasonal-inv-6",
+      "name": "登革熱評估",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "無旅遊或蚊蟲暴露、無皮疹出血，暫不安排。",
+      "interpretation": "依流行病學決定。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估重症與高風險，及早討論抗病毒藥物使用時機",
+      "退燒、補水與休息衛教，避免阿斯匹靈用於兒童青少年",
+      "隔離與口罩、咳嗽禮節衛教，家人高風險者評估預防"
+    ],
+    "disposition": "門診治療居家照護；喘、血氧低或高風險惡化急診評估",
+    "avoid": [
+      "避免不必要抗生素",
+      "避免延誤高風險者抗病毒評估"
+    ],
+    "consultation": [
+      "必要時胸腔科／感染科"
+    ],
+    "followUp": [
+      "2–3 天追蹤體溫與呼吸症狀",
+      "退燒後再高燒或咳膿痰回診"
+    ],
+    "redFlags": [
+      "呼吸困難、胸痛、意識改變",
+      "持續嘔吐、脫水或高燒不退"
+    ]
+  },
+  "explanation": "流感季突發高燒、肌痛頭痛與乾咳、全身症狀突出且快篩陽性，符合季節性流感。普通感冒鼻症狀為主，新冠需檢測，肺炎有局部囉音與血氧下降，登革熱需暴露與皮疹出血線索。及早評估抗病毒與重症風險。",
+  "sources": [
+    {
+      "title": "新型 A 型流感臨床診療指引",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/b984f1f0-537e-4cfa-8946-180ab6963a22.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為虛構合成，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

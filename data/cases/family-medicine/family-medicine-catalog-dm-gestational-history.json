@@ -1,0 +1,288 @@
+{
+  "id": "family-medicine-catalog-dm-gestational-history",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "產後一年回來追蹤血糖",
+  "chiefComplaint": "「我懷孕時血糖高，生完一年了，體重還沒降，需要檢查嗎？」",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "糖尿病",
+    "妊娠糖尿病",
+    "糖尿病前期",
+    "產後追蹤",
+    "預防"
+  ],
+  "patient": {
+    "ageRange": [
+      28,
+      42
+    ],
+    "sex": "female",
+    "background": [
+      "妊娠糖尿病史",
+      "產後體重滯留"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "產後一年女性回門診追蹤，懷孕時曾有妊娠糖尿病，產後體重未回到孕前，擔心未來糖尿病風險。",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.8
+      ],
+      "hr": [
+        68,
+        84
+      ],
+      "sbp": [
+        118,
+        132
+      ],
+      "dbp": [
+        74,
+        86
+      ],
+      "spo2": [
+        98,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "妊娠經過",
+        "cost": 5,
+        "result": "懷孕中後期診斷妊娠糖尿病，飲食控制，產後未完整追蹤血糖。"
+      },
+      {
+        "id": "history-2",
+        "label": "體重變化",
+        "cost": 5,
+        "result": "產後一年體重仍高於孕前，睡眠不足、運動少。"
+      },
+      {
+        "id": "history-3",
+        "label": "家族史",
+        "cost": 5,
+        "result": "母親有第二型糖尿病。"
+      },
+      {
+        "id": "history-4",
+        "label": "月經與生育計畫",
+        "cost": 5,
+        "result": "月經大致規則，未來可能再懷孕。"
+      },
+      {
+        "id": "history-5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無口渴多尿、怕冷或明顯多毛痤瘡。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "體型與腰圍",
+        "cost": 10,
+        "result": "體重過重、腰圍偏大。"
+      },
+      {
+        "id": "exam-2",
+        "label": "血壓量測",
+        "cost": 10,
+        "result": "血壓正常偏高。"
+      },
+      {
+        "id": "exam-3",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "頸部輕微黑色棘皮症。"
+      },
+      {
+        "id": "exam-4",
+        "label": "甲狀腺與心肺",
+        "cost": 10,
+        "result": "甲狀腺無腫大，心肺無異常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-dm-gestational-history-diff-1",
+      "name": "第二型糖尿病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-dm-gestational-history-diff-2",
+      "name": "甲狀腺低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-dm-gestational-history-diff-3",
+      "name": "多囊卵巢",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-dm-gestational-history-diff-4",
+      "name": "糖尿病前期",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "dm-gestational-history",
+    "name": "妊娠糖尿病後追蹤",
+    "englishName": "Post-gestational diabetes follow-up",
+    "keyClues": [
+      "妊娠糖尿病史是未來第二型糖尿病重要風險",
+      "產後體重未降、腰圍偏大",
+      "家族糖尿病史",
+      "需以OGTT或HbA1c定期篩檢"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "口服葡萄糖耐受試驗（OGTT）或HbA1c",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 180,
+      "result": "血糖落在糖尿病前期範圍，未達糖尿病標準。",
+      "interpretation": "產後篩檢確認目前分類與追蹤頻率。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "空腹血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 60,
+      "result": "空腹血糖偏高但未達糖尿病標準。",
+      "interpretation": "與OGTT/HbA1c互相確認。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "血壓與血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血脂輕度異常，血壓偏高。",
+      "interpretation": "整體心代謝風險評估。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "腰圍與BMI評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "BMI與腰圍偏高。",
+      "interpretation": "減重介入的基準。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "甲狀腺功能（TSH）",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 120,
+      "result": "TSH正常。",
+      "interpretation": "不支持甲狀腺低下解釋體重滯留。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "肝功能",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "ALT輕度升高。",
+      "interpretation": "評估脂肪肝風險。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "衛教減重、規律運動與飲食調整，安排營養與產後運動計畫",
+      "定期血糖篩檢，下一胎孕前諮詢並提前監測血糖"
+    ],
+    "avoid": [
+      "避免含糖飲料與產後完全不運動",
+      "避免因產後血糖曾正常就不再篩檢"
+    ],
+    "consultation": [
+      "婦產科（孕前諮詢）",
+      "營養師"
+    ],
+    "disposition": "家庭醫學科門診定期追蹤，必要時轉介婦產科或內分泌科",
+    "followUp": [
+      "每年至少一次血糖篩檢",
+      "體重、腰圍、血壓與血脂追蹤"
+    ],
+    "redFlags": [
+      "出現口渴多尿、消瘦或再次懷孕應提早回診"
+    ]
+  },
+  "explanation": "妊娠糖尿病史、產後體重滯留與家族史使未來第二型糖尿病風險明顯上升；目前檢查落在前期範圍，重點是生活型態介入與定期篩檢，而非等症狀出現。甲狀腺低下與多囊卵巢未見明顯證據。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "定期健康檢查 數據紅字莫慌張 三高異常、代謝症候群 讓專業醫事人員幫助您",
+      "publisher": "衛生福利部國民健康署",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4705&pid=17435",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、必要檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄（catalog）主題合成原創病例，病患敘述、檢查結果與數值皆為教學用虛構，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置建議。"
+  }
+}

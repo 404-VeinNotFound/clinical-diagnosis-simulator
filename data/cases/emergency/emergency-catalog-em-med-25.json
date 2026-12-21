@@ -1,0 +1,293 @@
+{
+  "id": "emergency-catalog-em-med-25",
+  "version": 1,
+  "setting": "emergency",
+  "title": "新抗生素數日後發燒、全身小膿疱",
+  "chiefComplaint": "「吃抗生素幾天後發燒，臉和皺褶處紅腫，長了很多小膿疱。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "膿疱",
+    "發燒",
+    "藥物反應",
+    "皮膚"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "近期細菌感染，抗生素治療中"
+    ],
+    "medications": [
+      "近期新開始的抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一名開始抗生素數日的病患出現發燒，臉部與皮膚皺褶處紅腫，並迅速出現大量細小膿疱，轉急診評估。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.6
+      ],
+      "hr": [
+        98,
+        124
+      ],
+      "sbp": [
+        104,
+        138
+      ],
+      "dbp": [
+        62,
+        88
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病時間軸",
+        "cost": 5,
+        "result": "抗生素服用約三天後先發燒、臉部紅腫，接著膿疱快速擴散。"
+      },
+      {
+        "id": "history-2",
+        "label": "皮疹特徵",
+        "cost": 5,
+        "result": "膿疱細小密集，先從臉與皺褶處開始，皮膚灼熱但無大水泡。"
+      },
+      {
+        "id": "history-3",
+        "label": "黏膜症狀",
+        "cost": 5,
+        "result": "口腔與眼睛無潰瘍，吞嚥正常。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去皮膚病史",
+        "cost": 5,
+        "result": "無乾癬病史，無類似膿疱發作。"
+      },
+      {
+        "id": "history-5",
+        "label": "其他新藥",
+        "cost": 5,
+        "result": "無其他新藥或保健食品，抗生素為唯一新暴露。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "瀰漫紅斑上大量細小非毛囊性膿疱，皺褶處明顯，無表皮剝離。"
+      },
+      {
+        "id": "exam-2",
+        "label": "黏膜檢查",
+        "cost": 10,
+        "result": "口腔與結膜無潰瘍或糜爛。"
+      },
+      {
+        "id": "exam-3",
+        "label": "淋巴結",
+        "cost": 10,
+        "result": "頸部淋巴結輕微腫大。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心肺腹部",
+        "cost": 10,
+        "result": "心跳快，肺部清晰，腹部柔軟。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-med-25-diff-1",
+      "name": "膿疱型乾癬",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "膿疱型皮疹可重疊"
+      ],
+      "opposingFeatures": [
+        "無乾癬病史且新藥後短時間發作，較支持藥物反應"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-25-diff-2",
+      "name": "細菌性毛囊炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "膿疱需考慮感染"
+      ],
+      "opposingFeatures": [
+        "膿疱非毛囊性且瀰漫，培養協助排除"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-25-diff-3",
+      "name": "DRESS",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "嚴重藥物反應需鑑別"
+      ],
+      "opposingFeatures": [
+        "發作較快、膿疱為主，無明顯嗜酸球與器官圖像仍須監測"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-25-diff-4",
+      "name": "SJS/TEN",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "嚴重皮膚反應不可漏"
+      ],
+      "opposingFeatures": [
+        "無黏膜糜爛與表皮剝離，但須持續觀察"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-med-25",
+    "name": "急性全身性發疹性膿疱症",
+    "englishName": "Acute generalized exanthematous pustulosis",
+    "keyClues": [
+      "新藥後短時間發作",
+      "無菌性小膿疱",
+      "發燒與嗜中性白血球增加"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "皮膚檢查與藥物時間軸紀錄",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 15,
+      "result": "新藥後數日發作，膿疱型態與分布典型。",
+      "interpretation": "時間軸與型態是診斷核心。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "CBC與分類",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "白血球上升以嗜中性球為主，嗜酸球未明顯上升。",
+      "interpretation": "支持無菌性膿疱反應，較不支持DRESS圖像。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "肝腎功能與發炎指標",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "肝腎功能大致正常，CRP上升。",
+      "interpretation": "評估器官受累與嚴重度。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "膿疱培養與皮膚細菌培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "初步培養無細菌生長，待最終報告。",
+      "interpretation": "支持無菌性膿疱，排除細菌性毛囊炎。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "皮膚切片（皮膚科評估）",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 2880,
+      "result": "切片顯示表皮下膿疱與嗜中性球浸潤。",
+      "interpretation": "協助確認診斷並排除膿疱型乾癬。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "黏膜與眼睛評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "無黏膜糜爛或結膜侵犯。",
+      "interpretation": "降低SJS/TEN可能，但須持續監測。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用可疑抗生素並註記藥物過敏，避免再暴露。",
+      "皮膚照護、輸液與體溫監測，追蹤肝腎功能與血球。",
+      "轉皮膚科確認診斷，規劃替代抗生素與後續追蹤。"
+    ],
+    "avoid": [
+      "不要繼續使用可疑藥物",
+      "不要自行挑破膿疱或塗抹偏方",
+      "不要忽略黏膜侵犯等嚴重反應警訊"
+    ],
+    "consultation": [
+      "皮膚科",
+      "感染科",
+      "藥師"
+    ],
+    "disposition": "住院皮膚照護與器官監測，待皮疹改善後出院",
+    "followUp": [
+      "皮膚科追蹤皮疹消退",
+      "衛教攜帶藥物過敏註記並告知所有醫療人員"
+    ],
+    "redFlags": [
+      "黏膜潰瘍或表皮剝離",
+      "高燒不退、血壓下降",
+      "尿量減少或黃疸"
+    ]
+  },
+  "explanation": "新抗生素數日後發燒，臉與皺褶處紅腫並出現大量細小非毛囊性無菌膿疱，合併嗜中性球增加，符合急性全身性發疹性膿疱症。膿疱型乾癬多有乾癬病史；細菌性毛囊炎為毛囊性且培養陽性；DRESS發作較慢且常有嗜酸球上升與器官受累；SJS/TEN有黏膜糜爛與表皮剝離。處置為停用可疑藥、皮膚照護與皮膚科確認。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The Man of a Thousand Pustules: A Case About Acute Generalized Exanthematous Pustulosis",
+      "publisher": "Cureus / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9805790/",
+      "sourceRegion": "global",
+      "country": "Global",
+      "evidenceType": "case-report",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

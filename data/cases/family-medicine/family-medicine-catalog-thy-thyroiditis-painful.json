@@ -1,0 +1,288 @@
+{
+  "id": "family-medicine-catalog-thy-thyroiditis-painful",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "脖子前側痛又發燒心悸",
+  "chiefComplaint": "「我脖子前面痛到下巴，還發燒、心跳很快，吞口水都痛。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "甲狀腺",
+    "頸痛",
+    "發燒"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      55
+    ],
+    "sex": "female",
+    "background": [
+      "兩週前上呼吸道感染"
+    ],
+    "medications": [
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位女性兩週前感冒後開始頸前疼痛，放射至下顎與耳朵，伴低燒、心悸、手抖，止痛藥效果有限。",
+    "vitals": {
+      "temp": [
+        37.8,
+        38.6
+      ],
+      "hr": [
+        102,
+        118
+      ],
+      "sbp": [
+        124,
+        140
+      ],
+      "dbp": [
+        70,
+        86
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "疼痛特徵",
+        "cost": 5,
+        "result": "頸前鈍痛放射下顎，轉頭與吞嚥加重。"
+      },
+      {
+        "id": "history-2",
+        "label": "感染前驅",
+        "cost": 5,
+        "result": "兩週前喉嚨痛流鼻水，之後才頸痛發燒。"
+      },
+      {
+        "id": "history-3",
+        "label": "亢進症狀",
+        "cost": 5,
+        "result": "心悸手抖、怕熱、體重略減。"
+      },
+      {
+        "id": "history-4",
+        "label": "咽喉症狀",
+        "cost": 5,
+        "result": "無明顯化膿性咽痛或流涎。"
+      },
+      {
+        "id": "history-5",
+        "label": "用藥",
+        "cost": 5,
+        "result": "未服甲狀腺藥物或含碘製劑。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "頸部觸診",
+        "cost": 10,
+        "result": "甲狀腺腫大且明顯壓痛，質地偏硬，無波動感。"
+      },
+      {
+        "id": "exam-2",
+        "label": "咽喉檢查",
+        "cost": 10,
+        "result": "咽部輕微充血，無扁桃腺化膿。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心跳快規則，肺部清晰。"
+      },
+      {
+        "id": "exam-4",
+        "label": "皮膚與手部",
+        "cost": 10,
+        "result": "皮膚溫暖，輕微手抖，無眼突。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-thy-thyroiditis-painful-diff-1",
+      "name": "葛瑞夫茲病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「頸前痛放射下顎、發燒心悸」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-thy-thyroiditis-painful-diff-2",
+      "name": "化膿性甲狀腺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「頸前痛放射下顎、發燒心悸」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-thy-thyroiditis-painful-diff-3",
+      "name": "咽喉炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「頸前痛放射下顎、發燒心悸」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-thy-thyroiditis-painful-diff-4",
+      "name": "心肌炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「頸前痛放射下顎、發燒心悸」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "thy-thyroiditis-painful",
+    "name": "亞急性甲狀腺炎",
+    "englishName": "Subacute thyroiditis",
+    "keyClues": [
+      "病毒後",
+      "甲狀腺壓痛",
+      "ESR高",
+      "初期亢進"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "TSH 與 free T4",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "TSH 受抑制，free T4 升高。",
+      "interpretation": "初期荷爾蒙釋放造成亢進相。"
+    },
+    {
+      "id": "inv-2",
+      "name": "ESR 與 CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "ESR 明顯升高，CRP 上升。",
+      "interpretation": "支持發炎性甲狀腺病變。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球大致正常，無明顯左移。",
+      "interpretation": "不支持化膿性感染。"
+    },
+    {
+      "id": "inv-4",
+      "name": "甲狀腺超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "甲狀腺腫大、片狀低回音、血流未明顯增加。",
+      "interpretation": "與瀰漫高血流的自體免疫亢進不同。"
+    },
+    {
+      "id": "inv-5",
+      "name": "TRAb",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "TRAb 陰性。",
+      "interpretation": "不支持自體免疫刺激分泌。"
+    },
+    {
+      "id": "inv-6",
+      "name": "12 導程心電圖",
+      "category": "cardiology",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "竇性心搏過速。",
+      "interpretation": "評估心悸。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "以 NSAID 緩解疼痛發炎，效果不佳或症狀重者評估類固醇。",
+      "beta-blocker 緩解心悸手抖（評估禁忌）。",
+      "衛教病程可能經亢進、低下再恢復，需追蹤功能。"
+    ],
+    "avoid": [
+      "避免抗甲狀腺藥物作為主要治療（非合成過多）",
+      "避免自行長期類固醇"
+    ],
+    "consultation": [
+      "內分泌科"
+    ],
+    "disposition": "門診治療追蹤；高燒、頸部腫脹快速或呼吸困難急診。",
+    "followUp": [
+      "2–4週追蹤疼痛與甲狀腺功能",
+      "之後監測低下相"
+    ],
+    "redFlags": [
+      "高燒不退、頸部紅腫化膿",
+      "呼吸或吞嚥困難",
+      "胸痛心悸加劇"
+    ]
+  },
+  "explanation": "病毒感染後頸前壓痛、發燒、ESR 高與初期亢進相，符合亞急性發炎。葛瑞夫茲病通常無壓痛且 TRAb 陽性，化膿性者高燒白血球高，咽喉炎不會有甲狀腺壓痛，心肌炎則有胸痛與心電圖變化。下一步消炎止痛、控制症狀並追蹤功能變化。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "甲狀腺機能異常與藥物治療",
+      "publisher": "國立臺灣大學醫學院附設醫院",
+      "url": "http://epaper.ntuh.gov.tw/health/201202/pdf/%E7%94%B2%E7%8B%80%E8%85%BA%E6%A9%9F%E8%83%BD%E7%95%B0%E5%B8%B8%E8%88%87%E8%97%A5%E7%89%A9%E6%B2%BB%E7%99%82.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

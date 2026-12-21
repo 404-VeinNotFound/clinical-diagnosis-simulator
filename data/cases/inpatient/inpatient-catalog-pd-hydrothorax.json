@@ -1,0 +1,264 @@
+{
+  "id": "inpatient-catalog-pd-hydrothorax",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "腹膜透析後右側喘",
+  "chiefComplaint": "「做腹膜透析後右邊胸口悶、越來越喘。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "透析",
+    "住院併發症",
+    "呼吸困難",
+    "胸腔積液"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "末期腎臟病腹膜透析"
+    ],
+    "medications": [
+      "降壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "腹膜透析病患近日脫水效果變差，活動時呼吸困難，右側呼吸音減弱，體重上升但下肢水腫不明顯。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        92,
+        112
+      ],
+      "sbp": [
+        126,
+        150
+      ],
+      "dbp": [
+        72,
+        90
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "喘與透析關係",
+        "cost": 5,
+        "result": "增加透析液留置量後喘加重。"
+      },
+      {
+        "id": "h2",
+        "label": "脫水效果",
+        "cost": 5,
+        "result": "超濾量明顯減少，體重上升。"
+      },
+      {
+        "id": "h3",
+        "label": "胸痛發燒",
+        "cost": 5,
+        "result": "無胸痛、無發燒咳嗽。"
+      },
+      {
+        "id": "h4",
+        "label": "心臟病史",
+        "cost": 5,
+        "result": "無已知心衰竭，夜間可平躺。"
+      },
+      {
+        "id": "h5",
+        "label": "腹痛與透析液",
+        "cost": 5,
+        "result": "透析液清澈，無腹痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "右下肺呼吸音明顯減弱，叩診濁音。"
+      },
+      {
+        "id": "e2",
+        "label": "頸靜脈與水腫",
+        "cost": 10,
+        "result": "頸靜脈不怒張，下肢水腫輕微。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部",
+        "cost": 10,
+        "result": "腹脹輕微，出口正常。"
+      },
+      {
+        "id": "e4",
+        "label": "呼吸狀態",
+        "cost": 10,
+        "result": "說話斷續，血氧偏低。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-pd-hydrothorax-diff-1",
+      "name": "心衰竭",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-pd-hydrothorax-diff-2",
+      "name": "肺炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-pd-hydrothorax-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-pd-hydrothorax-diff-4",
+      "name": "低白蛋白積液",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "pd-hydrothorax",
+    "name": "腹膜透析水胸",
+    "englishName": "PD-associated hydrothorax",
+    "keyClues": [
+      "右側為主胸腔積液",
+      "腹膜透析後脫水變差",
+      "積液葡萄糖高於血清",
+      "無心衰竭充血徵象"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "胸部 X 光/超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "右側大量胸腔積液，左肺清澈。",
+      "interpretation": "確認積液側別與量。"
+    },
+    {
+      "id": "inv-2",
+      "name": "胸水分析與葡萄糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "胸水葡萄糖明顯高於血清，蛋白低。",
+      "interpretation": "高度支持透析液漏入胸腔。"
+    },
+    {
+      "id": "inv-3",
+      "name": "透析紀錄核對",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "超濾減少與喘的時間吻合。",
+      "interpretation": "連結透析與症狀。"
+    },
+    {
+      "id": "inv-4",
+      "name": "BNP 與心臟超音波",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "BNP 輕升，心功能尚可。",
+      "interpretation": "較不支持心衰竭為主因。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血氣與血氧",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "低血氧，無二氧化碳滯留。",
+      "interpretation": "評估引流急迫性。"
+    },
+    {
+      "id": "inv-6",
+      "name": "胸水培養與細胞學",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無感染或惡性證據。",
+      "interpretation": "排除肺炎旁積液等。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "暫停腹膜透析，腎臟科評估轉血液透析",
+      "呼吸困難明顯時超音波導引胸腔引流",
+      "監測血氧與體液，評估橫膈缺損修補選項"
+    ],
+    "disposition": "住院監測與透析模式調整",
+    "avoid": [
+      "勿繼續增加腹膜透析留置量",
+      "勿未分析胸水葡萄糖即歸因於心衰竭"
+    ],
+    "consultation": [
+      "腎臟科",
+      "胸腔科",
+      "胸腔外科（修補評估）"
+    ],
+    "followUp": [
+      "透析模式與積液量追蹤",
+      "是否嘗試恢復腹膜透析的評估"
+    ],
+    "redFlags": [
+      "血氧持續下降",
+      "雙側積液或發燒"
+    ]
+  },
+  "explanation": "腹膜透析後右側大量積液、超濾變差、胸水葡萄糖高於血清，指向透析液經橫膈缺損進入胸腔。心衰竭多雙側充血與頸靜脈怒張；肺炎有發燒浸潤；肺栓塞突發胸痛且積液量少；低白蛋白積液葡萄糖不高。暫停腹膜透析是關鍵。",
+  "sources": [
+    {
+      "title": "ISPD peritonitis guideline recommendations: 2022 update on prevention and treatment",
+      "publisher": "International Society for Peritoneal Dialysis",
+      "url": "https://extranetcemtl.cemtl.rtss.qc.ca/fileadmin/intranet/soins-services/sp/prag/documents/autres/Li_ISPD_peritonitis-guidelines_prevention_treatment_2022.pdf",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

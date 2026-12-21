@@ -1,0 +1,266 @@
+{
+  "id": "inpatient-catalog-ici-colitis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "免疫治療後腹瀉血便",
+  "chiefComplaint": "「免疫治療後一天拉十幾次，還有血。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "化療/免疫抑制",
+    "住院併發症",
+    "免疫治療",
+    "腹瀉",
+    "腸胃"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "惡性腫瘤免疫治療中"
+    ],
+    "medications": [
+      "免疫檢查點抑制劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "免疫檢查點抑制劑治療後病患腹瀉次數大增、腹痛與血便，合併皮疹，近日脫水頭暈。",
+    "vitals": {
+      "temp": [
+        37.2,
+        38.2
+      ],
+      "hr": [
+        102,
+        126
+      ],
+      "sbp": [
+        102,
+        126
+      ],
+      "dbp": [
+        60,
+        78
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "腹瀉分級",
+        "cost": 5,
+        "result": "每日十餘次，夜間也腹瀉。"
+      },
+      {
+        "id": "h2",
+        "label": "血便與腹痛",
+        "cost": 5,
+        "result": "血絲便，下腹絞痛。"
+      },
+      {
+        "id": "h3",
+        "label": "治療時序",
+        "cost": 5,
+        "result": "免疫治療後數週發病。"
+      },
+      {
+        "id": "h4",
+        "label": "其他免疫副作用",
+        "cost": 5,
+        "result": "皮疹與肝指數上升。"
+      },
+      {
+        "id": "h5",
+        "label": "感染接觸/抗生素",
+        "cost": 5,
+        "result": "無旅遊接觸，近期抗生素少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "下腹壓痛，腸音亢進，無腹膜徵象。"
+      },
+      {
+        "id": "e2",
+        "label": "體液狀態",
+        "cost": 10,
+        "result": "黏膜乾，心跳快。"
+      },
+      {
+        "id": "e3",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "紅疹分布軀幹四肢。"
+      },
+      {
+        "id": "e4",
+        "label": "肛門周圍",
+        "cost": 10,
+        "result": "皮膚破損，無膿腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-ici-colitis-diff-1",
+      "name": "困難梭菌",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-ici-colitis-diff-2",
+      "name": "感染性腸炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-ici-colitis-diff-3",
+      "name": "缺血腸",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-ici-colitis-diff-4",
+      "name": "腫瘤侵犯",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "ici-colitis",
+    "name": "免疫檢查點抑制劑結腸炎",
+    "englishName": "Immune checkpoint inhibitor colitis",
+    "keyClues": [
+      "免疫治療後腹瀉大增",
+      "腹痛血便",
+      "合併皮疹與肝炎",
+      "感染檢測陰性"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "糞便感染檢測（含困難梭菌）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "困難梭菌與常見病原陰性。",
+      "interpretation": "類固醇前排除感染。"
+    },
+    {
+      "id": "inv-2",
+      "name": "CBC、電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "貧血輕微，鉀低，肌酸酐上升。",
+      "interpretation": "評估出血與脫水。"
+    },
+    {
+      "id": "inv-3",
+      "name": "發炎指標與糞便鈣衛蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "明顯上升。",
+      "interpretation": "支持腸道發炎。"
+    },
+    {
+      "id": "inv-4",
+      "name": "腹部 CT（視需要）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "結腸壁增厚，無穿孔。",
+      "interpretation": "評估嚴重度與併發症。"
+    },
+    {
+      "id": "inv-5",
+      "name": "大腸鏡與切片（視需要）",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "瀰漫結腸炎與潰瘍。",
+      "interpretation": "難治或診斷不確定時。"
+    },
+    {
+      "id": "inv-6",
+      "name": "肝功能與甲狀腺",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "肝指數上升。",
+      "interpretation": "評估其他免疫副作用。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "暫停免疫治療，補液矯正電解質，依分級給予類固醇",
+      "腫瘤科與腸胃科評估，難治時考慮生物製劑",
+      "監測血便量、腹痛與穿孔徵象"
+    ],
+    "disposition": "住院治療與監測",
+    "avoid": [
+      "勿使用止瀉藥掩蓋嚴重腹瀉而不評估",
+      "勿繼續免疫治療"
+    ],
+    "consultation": [
+      "血液腫瘤科",
+      "腸胃科",
+      "外科（穿孔疑慮時）"
+    ],
+    "followUp": [
+      "腹瀉次數與血便追蹤",
+      "類固醇減量與感染監測"
+    ],
+    "redFlags": [
+      "腹痛加劇、大量血便",
+      "低血壓或腹膜徵象"
+    ]
+  },
+  "explanation": "免疫治療後腹瀉大增、血便腹痛，合併皮疹肝炎且感染陰性，符合免疫相關結腸炎。困難梭菌與感染性腸炎以糞便檢測鑑別；缺血腸疼痛與血管分布不同；腫瘤侵犯影像可見。停藥、類固醇與補液是核心。",
+  "sources": [
+    {
+      "title": "抗癌免疫療法與免疫相關不良反應",
+      "publisher": "台灣免疫暨腫瘤學會",
+      "url": "https://www.tsitc.org.tw/uploads/guide_taiwan_file/1682072507_057c3cd5f6c92973a6cb.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

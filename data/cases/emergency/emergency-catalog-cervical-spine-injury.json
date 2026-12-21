@@ -1,0 +1,260 @@
+{
+  "id": "emergency-catalog-cervical-spine-injury",
+  "version": 1,
+  "setting": "emergency",
+  "title": "跳水撞頭四肢無力",
+  "chiefComplaint": "「他跳水撞到頭後浮上來，手腳都不能動，呼吸很淺。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "外傷",
+    "四肢無力",
+    "呼吸困難",
+    "trauma-special"
+  ],
+  "patient": {
+    "ageRange": [
+      15,
+      40
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年輕男性跳水頭部撞擊池底後四肢無力、呼吸淺快，血壓偏低心跳偏慢，固定頸部送醫。",
+    "vitals": {
+      "temp": [
+        35.9,
+        36.7
+      ],
+      "hr": [
+        48,
+        64
+      ],
+      "sbp": [
+        78,
+        102
+      ],
+      "dbp": [
+        42,
+        60
+      ],
+      "spo2": [
+        90,
+        96
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "受傷機轉",
+        "cost": 5,
+        "result": "跳水時頭頂撞擊池底，頸部劇痛後四肢立即無力。"
+      },
+      {
+        "id": "h2",
+        "label": "神經症狀",
+        "cost": 5,
+        "result": "雙手雙腳無法活動，胸部以下感覺減退，無抽搐。"
+      },
+      {
+        "id": "h3",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "呼吸淺、咳嗽無力，說話短句。"
+      },
+      {
+        "id": "h4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無重大病史，未飲酒，藥物過敏不明。"
+      },
+      {
+        "id": "h5",
+        "label": "其他外傷",
+        "cost": 5,
+        "result": "頭皮擦傷，無胸腹痛，無肢體變形。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "神經學分級檢查",
+        "cost": 10,
+        "result": "四肢肌力明顯減退，感覺平面約在上胸，肛門張力減弱。"
+      },
+      {
+        "id": "e2",
+        "label": "呼吸檢查",
+        "cost": 10,
+        "result": "呼吸淺快、腹式呼吸明顯，咳嗽力量弱。"
+      },
+      {
+        "id": "e3",
+        "label": "循環與皮膚",
+        "cost": 10,
+        "result": "血壓低、心跳慢，皮膚溫暖乾燥。"
+      },
+      {
+        "id": "e4",
+        "label": "頸部與頭部",
+        "cost": 10,
+        "result": "頸圈固定中，頸部壓痛，頭皮擦傷無活動出血。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-cervical-spine-injury-diff-1",
+      "name": "腦外傷",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-cervical-spine-injury-diff-2",
+      "name": "臂神經叢損傷",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-cervical-spine-injury-diff-3",
+      "name": "中風",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-cervical-spine-injury-diff-4",
+      "name": "低血容休克",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "cervical-spine-injury",
+    "name": "頸椎損傷合併脊髓損傷",
+    "englishName": "Cervical spine injury with cord injury",
+    "keyClues": [
+      "神經性休克",
+      "感覺平面",
+      "肛門張力評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "頸椎CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 25,
+      "result": "頸椎骨折脫位，椎管受壓。",
+      "interpretation": "確認骨性損傷與穩定度，指導固定與手術規劃。"
+    },
+    {
+      "id": "inv-2",
+      "name": "頸椎MRI",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 50,
+      "timeMinutes": 60,
+      "result": "脊髓水腫與受壓，韌帶損傷。",
+      "interpretation": "評估脊髓損傷程度與手術時機。"
+    },
+    {
+      "id": "inv-3",
+      "name": "神經學分級（ASIA）趨勢",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "感覺與運動平面穩定記錄，肛門張力減弱。",
+      "interpretation": "基線分級影響預後與治療決策。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血氣與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "低氧與二氧化碳滯留傾向，乳酸輕度上升。",
+      "interpretation": "呼吸肌無力可能快速惡化，需通氣支持評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "CBC、生化與血型",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 35,
+      "result": "大致正常，已備血。",
+      "interpretation": "手術與輸血準備。"
+    },
+    {
+      "id": "inv-6",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 15,
+      "result": "無大量血氣胸，肺容積偏低。",
+      "interpretation": "排除合併胸傷並評估通氣。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "頸圈固定、軸線翻身，維持氣道並評估呼吸支持/插管需求",
+      "維持脊髓灌流壓，處理神經性休克，監測血壓心跳",
+      "緊急神經外科/骨科脊椎專科會診，禁食準備手術評估"
+    ],
+    "disposition": "緊急住院至加護病房，脊椎手術評估",
+    "avoid": [
+      "勿任意移除頸圈或扭轉頸部",
+      "勿將低血壓僅歸因出血而忽略神經性休克，也須排除出血"
+    ],
+    "consultation": [
+      "神經外科",
+      "骨科脊椎科",
+      "重症醫學科"
+    ],
+    "followUp": [
+      "呼吸、膀胱腸道與壓傷預防",
+      "復健與輔具規劃"
+    ],
+    "redFlags": [
+      "呼吸更淺、血氧下降",
+      "血壓心跳持續下降或感覺平面上升"
+    ]
+  },
+  "explanation": "跳水軸向撞擊後四肢無力、感覺平面、呼吸淺與低血壓心跳慢（神經性休克）指向頸髓損傷。腦外傷意識障礙較突出；臂神經叢僅單側上肢；中風分布不符感覺平面；低血容休克皮膚冰冷心跳快。固定、灌流壓、呼吸支持與脊椎專科評估是核心。",
+  "sources": [
+    {
+      "title": "兒童外傷及虐待",
+      "publisher": "馬偕紀念醫院",
+      "url": "https://www.mmh.org.tw/know_health_view.php?docid=143",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

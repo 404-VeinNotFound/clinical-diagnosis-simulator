@@ -1,0 +1,287 @@
+{
+  "id": "emergency-catalog-guillain-barre-autonomic",
+  "version": 1,
+  "setting": "emergency",
+  "title": "腹瀉後上升無力合併血壓心跳波動",
+  "chiefComplaint": "「我腹瀉好了一週後腳開始沒力，現在手也沒力，心跳血壓一下高一下低。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "無力",
+    "自律神經",
+    "神經急症",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      65
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人腹瀉後出現對稱上升無力、反射消失，監測顯示血壓心跳大幅波動，呼吸變淺。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        58,
+        138
+      ],
+      "sbp": [
+        96,
+        176
+      ],
+      "dbp": [
+        58,
+        104
+      ],
+      "spo2": [
+        93,
+        98
+      ],
+      "rr": [
+        18,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "前驅感染",
+        "cost": 5,
+        "result": "兩週前水樣腹瀉數日，自行改善。"
+      },
+      {
+        "id": "h2",
+        "label": "無力進展",
+        "cost": 5,
+        "result": "腳麻無力逐漸上升至手臂，爬樓梯與握物困難。"
+      },
+      {
+        "id": "h3",
+        "label": "自律神經症狀",
+        "cost": 5,
+        "result": "心悸、冒汗、便秘、排尿困難，血壓忽高忽低。"
+      },
+      {
+        "id": "h4",
+        "label": "呼吸與吞嚥",
+        "cost": 5,
+        "result": "輕微喘、咳嗽變弱，吞嚥稍慢。"
+      },
+      {
+        "id": "h5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "背痛與四肢痠痛，無發燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "肌力與反射",
+        "cost": 10,
+        "result": "四肢對稱無力下肢較重，腱反射消失。"
+      },
+      {
+        "id": "e2",
+        "label": "感覺檢查",
+        "cost": 10,
+        "result": "手腳襪套手套型麻木，位置覺輕微異常。"
+      },
+      {
+        "id": "e3",
+        "label": "自律神經",
+        "cost": 10,
+        "result": "監測心跳血壓波動大，皮膚冒汗。"
+      },
+      {
+        "id": "e4",
+        "label": "呼吸檢查",
+        "cost": 10,
+        "result": "呼吸淺，咳嗽弱，單次呼吸計數減少。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-guillain-barre-autonomic-diff-1",
+      "name": "中風",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與中風重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-guillain-barre-autonomic-diff-2",
+      "name": "脊髓壓迫",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與脊髓壓迫重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-guillain-barre-autonomic-diff-3",
+      "name": "低血鉀",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與低血鉀重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-guillain-barre-autonomic-diff-4",
+      "name": "重症肌無力",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與重症肌無力重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "guillain-barre-autonomic",
+    "name": "格林巴利症候群自律神經不穩",
+    "englishName": "Guillain-Barré syndrome",
+    "keyClues": [
+      "對稱無力",
+      "CSF蛋白高",
+      "呼吸肌弱"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "肺活量與血氣",
+      "category": "respiratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "FVC 下降，二氧化碳輕微上升。",
+      "interpretation": "呼吸肌受累，需加護監測。"
+    },
+    {
+      "id": "inv-2",
+      "name": "腰椎穿刺",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 60,
+      "result": "腦脊髓液蛋白明顯升高，細胞數正常。",
+      "interpretation": "蛋白細胞分離支持發炎性神經根病變。"
+    },
+    {
+      "id": "inv-3",
+      "name": "神經傳導檢查（安排）",
+      "category": "neurophysiology",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "安排檢查，初步脫髓鞘型變化。",
+      "interpretation": "協助分型與預後。"
+    },
+    {
+      "id": "inv-4",
+      "name": "電解質與生化",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "鉀鈉正常，腎功能正常。",
+      "interpretation": "排除低血鉀無力。"
+    },
+    {
+      "id": "inv-5",
+      "name": "MRI 脊椎（選擇性）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 35,
+      "timeMinutes": 60,
+      "result": "無脊髓壓迫，神經根輕微顯影。",
+      "interpretation": "排除脊髓壓迫。"
+    },
+    {
+      "id": "inv-6",
+      "name": "ECG 連續監測",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "心跳速率大幅波動，無持續心律不整。",
+      "interpretation": "自律神經不穩需持續監測。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "加護監測呼吸、自律神經與心律，準備氣道支持。",
+      "神經科評估 IVIG 或血漿置換治療時機。",
+      "預防血栓、壓瘡與吸入，早期復健評估。"
+    ],
+    "avoid": [
+      "避免快速降壓處理自律神經高血壓造成波動",
+      "不要忽略呼吸肌監測"
+    ],
+    "consultation": [
+      "神經內科",
+      "重症醫學",
+      "復健科"
+    ],
+    "disposition": "加護病房住院，呼吸與自律神經監測",
+    "followUp": [
+      "肌力與呼吸復健",
+      "神經傳導追蹤"
+    ],
+    "redFlags": [
+      "呼吸變淺或咳嗽無力",
+      "心跳血壓劇烈波動",
+      "吞嚥困難嗆咳"
+    ]
+  },
+  "explanation": "腹瀉後對稱上升無力、反射消失、腦脊髓液蛋白高細胞正常，加上自律神經不穩，符合格林巴利症候群。呼吸肌與自律神經監測、IVIG/血漿置換評估為處置核心。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2019 台灣急診醫學會可信賴專業活動(EPAs)第一版",
+      "publisher": "台灣急診醫學會",
+      "url": "https://tsem.blob.core.windows.net/newscontainer/%E5%8F%B0%E7%81%A3%E6%80%A5%E8%A8%BA%E9%86%AB%E5%AD%B8%E6%9C%83EPAs(%E5%85%AC%E5%91%8A).pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

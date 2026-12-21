@@ -1,0 +1,263 @@
+{
+  "id": "inpatient-catalog-pleural-effusion-postop",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後漸進喘與肺底濁音",
+  "chiefComplaint": "「這兩天越來越喘，平躺更不舒服。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肺部",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "胸腹手術後"
+    ],
+    "medications": [
+      "止痛藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "胸腹手術後第5天，病患漸進呼吸困難，右肺底呼吸音減弱、敲診濁音，低燒不明顯。",
+    "vitals": {
+      "temp": [
+        36.9,
+        37.7
+      ],
+      "hr": [
+        94,
+        112
+      ],
+      "sbp": [
+        112,
+        136
+      ],
+      "dbp": [
+        64,
+        84
+      ],
+      "spo2": [
+        90,
+        94
+      ],
+      "rr": [
+        22,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "喘的時程",
+        "cost": 5,
+        "result": "兩天漸進加重，非突然發作。"
+      },
+      {
+        "id": "h2",
+        "label": "姿勢影響",
+        "cost": 5,
+        "result": "平躺更喘，坐起稍緩。"
+      },
+      {
+        "id": "h3",
+        "label": "咳嗽與痰",
+        "cost": 5,
+        "result": "乾咳，痰少非膿性。"
+      },
+      {
+        "id": "h4",
+        "label": "發燒與胸痛",
+        "cost": 5,
+        "result": "低燒，右下胸悶痛。"
+      },
+      {
+        "id": "h5",
+        "label": "水分與尿量",
+        "cost": 5,
+        "result": "術後輸液多，尿量尚可。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "右肺底呼吸音明顯減弱。"
+      },
+      {
+        "id": "e2",
+        "label": "敲診",
+        "cost": 10,
+        "result": "右肺底敲診濁音。"
+      },
+      {
+        "id": "e3",
+        "label": "呼吸狀態",
+        "cost": 10,
+        "result": "呼吸快，血氧偏低。"
+      },
+      {
+        "id": "e4",
+        "label": "頸靜脈與水腫",
+        "cost": 10,
+        "result": "頸靜脈輕怒張，下肢輕水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-pleural-effusion-postop-diff-1",
+      "name": "肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-pleural-effusion-postop-diff-2",
+      "name": "肺水腫",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-pleural-effusion-postop-diff-3",
+      "name": "血胸",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-pleural-effusion-postop-diff-4",
+      "name": "肺擴張不全",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "pleural-effusion-postop",
+    "name": "術後肋膜積液",
+    "englishName": "Postoperative pleural effusion",
+    "keyClues": [
+      "術後漸進喘",
+      "肺底呼吸音減弱與濁音",
+      "平躺更喘",
+      "影像液體聚集"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "右側肋膜腔液體，肺底受壓。",
+      "interpretation": "確認液體量與肺部狀態。"
+    },
+    {
+      "id": "inv-2",
+      "name": "胸部超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 25,
+      "result": "右側中量液體，無明顯分隔，標記安全穿刺點。",
+      "interpretation": "指導診斷性抽液與引流評估。"
+    },
+    {
+      "id": "inv-3",
+      "name": "診斷性肋膜液分析與培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 120,
+      "result": "液體淡黃色，蛋白與LDH中度，培養待結果。",
+      "interpretation": "區分漏出/滲出與感染、血胸。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CBC、CRP與白蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "白血球輕升，白蛋白偏低。",
+      "interpretation": "發炎與營養/水分狀態評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "BNP與ECG",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 45,
+      "result": "BNP輕升，ECG竇性心跳稍快。",
+      "interpretation": "心衰竭可能參與，但單側液體需局部原因評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血氧/動脈血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "輕中度低血氧。",
+      "interpretation": "決定氧療與抽液急迫性。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "給氧、坐起並監測血氧呼吸",
+      "通知原手術/胸腔團隊評估診斷性抽液或引流",
+      "檢視輸液平衡，依病因評估利尿或感染治療"
+    ],
+    "disposition": "病房監測；抽液後觀察呼吸與血壓",
+    "avoid": [
+      "勿未影像定位就盲目穿刺",
+      "勿僅利尿而忽略感染或血胸可能"
+    ],
+    "consultation": [
+      "胸腔科",
+      "原手術團隊"
+    ],
+    "followUp": [
+      "血氧、液體量與抽液結果",
+      "體溫與培養追蹤"
+    ],
+    "redFlags": [
+      "喘快速加劇、血氧下降",
+      "高燒、胸痛或抽液呈血性/膿性"
+    ]
+  },
+  "explanation": "術後漸進喘、肺底呼吸音減弱與濁音、影像液體，符合肋膜積液。肺炎有膿痰高燒浸潤；肺水腫多雙側囉音；血胸液體呈血性且血紅素下降；肺擴張不全容積減少但濁音範圍不同。抽液分析有助區分感染、血胸與心衰竭相關原因。",
+  "sources": [
+    {
+      "title": "食道癌術後照護",
+      "publisher": "衛生福利部桃園醫院",
+      "url": "https://www.tygh.mohw.gov.tw/?aid=53&pid=137&page_name=detail&iid=100",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

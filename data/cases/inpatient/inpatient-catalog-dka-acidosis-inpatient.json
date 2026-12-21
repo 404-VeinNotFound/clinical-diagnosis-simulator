@@ -1,0 +1,290 @@
+{
+  "id": "inpatient-catalog-dka-acidosis-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "感染住院後腹痛與深快呼吸",
+  "chiefComplaint": "肚子痛、一直口渴尿多，呼吸變得很深。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "酸鹼異常",
+    "糖尿病",
+    "感染",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "糖尿病",
+      "泌尿道感染住院"
+    ],
+    "medications": [
+      "胰島素",
+      "抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "糖尿病患者因泌尿道感染住院第3天，今晨腹痛、噁心、多尿後尿量減少，呼吸深快且有水果味。",
+    "vitals": {
+      "temp": [
+        37.6,
+        38.6
+      ],
+      "hr": [
+        112,
+        134
+      ],
+      "sbp": [
+        94,
+        118
+      ],
+      "dbp": [
+        56,
+        74
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        26,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "血糖與胰島素",
+        "cost": 5,
+        "result": "食慾差，胰島素多次減量或漏打，血糖持續偏高。"
+      },
+      {
+        "id": "h2",
+        "label": "多尿口渴",
+        "cost": 5,
+        "result": "前2天多尿、極口渴，今日尿量轉少。"
+      },
+      {
+        "id": "h3",
+        "label": "腹痛噁心",
+        "cost": 5,
+        "result": "瀰漫腹痛、噁心嘔吐，無血便。"
+      },
+      {
+        "id": "h4",
+        "label": "感染症狀",
+        "cost": 5,
+        "result": "發燒、排尿灼熱，腰側不適。"
+      },
+      {
+        "id": "h5",
+        "label": "呼吸改變",
+        "cost": 5,
+        "result": "呼吸深快，家人聞到水果味，無胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "脫水評估",
+        "cost": 10,
+        "result": "黏膜乾燥、皮膚彈性差、眼窩凹陷。"
+      },
+      {
+        "id": "e2",
+        "label": "呼吸",
+        "cost": 10,
+        "result": "深而快的呼吸型態，肺部清澈。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部",
+        "cost": 10,
+        "result": "瀰漫壓痛，無反彈痛，腸音減弱。"
+      },
+      {
+        "id": "e4",
+        "label": "神經",
+        "cost": 10,
+        "result": "倦怠但可對答，無局部缺損。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-dka-acidosis-inpatient-diff-1",
+      "name": "乳酸酸中毒",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-dka-acidosis-inpatient-diff-2",
+      "name": "腎衰竭",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-dka-acidosis-inpatient-diff-3",
+      "name": "中毒",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-dka-acidosis-inpatient-diff-4",
+      "name": "高滲透壓高血糖狀態",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "dka-acidosis-inpatient",
+    "name": "住院糖尿病酮酸中毒",
+    "englishName": "Inpatient DKA",
+    "keyClues": [
+      "陰離子間隙高",
+      "脫水",
+      "血鉀假性正常高"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "血糖與血酮",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血糖486 mg/dL，β-羥丁酸明顯升高。",
+      "interpretation": "高血糖合併酮體累積是核心證據。"
+    },
+    {
+      "id": "inv2",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "pH 7.16，HCO3- 10 mmol/L，PaCO2 24 mmHg。",
+      "interpretation": "代謝性酸中毒合併呼吸代償。"
+    },
+    {
+      "id": "inv3",
+      "name": "電解質與陰離子間隙",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "陰離子間隙28，鉀5.1 mmol/L。",
+      "interpretation": "高間隙酸中毒；血鉀看似正常高但總量多已流失。"
+    },
+    {
+      "id": "inv4",
+      "name": "腎功能與滲透壓",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐上升，滲透壓中度升高。",
+      "interpretation": "脫水與腎灌流不足，滲透壓未達高滲狀態典型程度。"
+    },
+    {
+      "id": "inv5",
+      "name": "尿液與感染篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "尿糖、尿酮強陽性，膿尿與細菌尿。",
+      "interpretation": "支持泌尿感染為誘因。"
+    },
+    {
+      "id": "inv6",
+      "name": "乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "乳酸輕度上升。",
+      "interpretation": "灌流不足可併存，但不足以解釋全部高間隙。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "積極輸液補充容量並監測心腎負荷",
+      "依原則給予胰島素並密切管理鉀離子與血糖下降速度",
+      "治療感染誘因，監測意識、腦水腫徵象與電解質趨勢"
+    ],
+    "disposition": "轉加護或高依賴病房，酸中毒與電解質穩定後回病房",
+    "avoid": [
+      "避免在鉀未評估時貿然大量胰島素",
+      "避免只降血糖而不處理容量與誘因"
+    ],
+    "consultation": [
+      "內分泌科",
+      "腎臟科",
+      "感染科"
+    ],
+    "followUp": [
+      "血糖、酮體、血氣與鉀趨勢",
+      "出院前胰島素與生病日衛教"
+    ],
+    "redFlags": [
+      "意識惡化或頭痛嘔吐",
+      "鉀離子劇烈波動",
+      "呼吸代償衰竭"
+    ]
+  },
+  "explanation": "感染與胰島素不足使脂肪分解與酮體生成增加，形成高陰離子間隙代謝酸中毒、脫水與深快呼吸；血鉀因酸中毒移出細胞而假性正常高。高滲透壓狀態通常滲透壓更高且酮體不明顯。治療需輸液、胰島素、鉀管理與處理誘因並行。",
+  "sources": [
+    {
+      "title": "體液與電解質衛教平台",
+      "publisher": "財團法人陳萬裕教授學術基金會",
+      "url": "https://www.chenwy-kidney.org.tw/h/data?key=n6q0y&set=8&page=2",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

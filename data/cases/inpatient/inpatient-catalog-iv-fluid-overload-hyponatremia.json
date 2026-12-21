@@ -1,0 +1,267 @@
+{
+  "id": "inpatient-catalog-iv-fluid-overload-hyponatremia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後輸液後喘與體重增加",
+  "chiefComplaint": "「手術後一直打點滴，體重變重、越來越喘。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "營養與再餵食",
+    "住院併發症",
+    "輸液",
+    "電解質",
+    "呼吸困難"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "高齡術後",
+      "心腎功能不佳"
+    ],
+    "medications": [
+      "低張靜脈輸液",
+      "降壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡術後病患接受大量低張輸液數日，體重增加、呼吸困難、下肢水腫，血鈉下降。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.4
+      ],
+      "hr": [
+        96,
+        118
+      ],
+      "sbp": [
+        132,
+        156
+      ],
+      "dbp": [
+        70,
+        90
+      ],
+      "spo2": [
+        89,
+        94
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "輸液量與種類",
+        "cost": 5,
+        "result": "術後連續低張輸液，入量遠大於尿量。"
+      },
+      {
+        "id": "h2",
+        "label": "體重變化",
+        "cost": 5,
+        "result": "三天體重增加數公斤。"
+      },
+      {
+        "id": "h3",
+        "label": "喘與水腫",
+        "cost": 5,
+        "result": "平躺喘，下肢水腫加重。"
+      },
+      {
+        "id": "h4",
+        "label": "發燒胸痛",
+        "cost": 5,
+        "result": "無發燒膿痰，無突發胸痛。"
+      },
+      {
+        "id": "h5",
+        "label": "口服進食",
+        "cost": 5,
+        "result": "進食少，主要靠輸液。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "雙肺囉音，端坐呼吸。"
+      },
+      {
+        "id": "e2",
+        "label": "頸靜脈水腫",
+        "cost": 10,
+        "result": "頸靜脈怒張，凹陷水腫。"
+      },
+      {
+        "id": "e3",
+        "label": "傷口腹部",
+        "cost": 10,
+        "result": "傷口乾淨，腹部柔軟。"
+      },
+      {
+        "id": "e4",
+        "label": "意識",
+        "cost": 10,
+        "result": "輕微倦怠，無抽搐。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-iv-fluid-overload-hyponatremia-diff-1",
+      "name": "心衰竭進展",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-iv-fluid-overload-hyponatremia-diff-2",
+      "name": "肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-iv-fluid-overload-hyponatremia-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-iv-fluid-overload-hyponatremia-diff-4",
+      "name": "SIADH",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "iv-fluid-overload-hyponatremia",
+    "name": "靜脈輸液過量低鈉與肺水腫",
+    "englishName": "IV fluid overload with hyponatremia",
+    "keyClues": [
+      "正體液平衡體重增加",
+      "低張輸液過量",
+      "血鈉下降",
+      "心腎功能差"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "體液平衡與體重紀錄",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "累計正平衡數公升。",
+      "interpretation": "量化過量程度。"
+    },
+    {
+      "id": "inv-2",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鈉下降，肌酸酐輕升。",
+      "interpretation": "低張液稀釋與腎負荷。"
+    },
+    {
+      "id": "inv-3",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "肺充血與肋膜積液。",
+      "interpretation": "支持肺水腫。"
+    },
+    {
+      "id": "inv-4",
+      "name": "BNP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "中度上升。",
+      "interpretation": "心臟負荷增加，需結合臨床。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血氧/血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "低血氧。",
+      "interpretation": "氧療評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "尿鈉與滲透壓（視需要）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "結果需結合輸液判讀。",
+      "interpretation": "鑑別 SIADH 等原因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "停用或大幅減少輸液，改用適當張力並每日重估需求",
+      "氧療、坐起，依血壓腎功能評估利尿",
+      "每日電解質、體重、出入量，遵循輸液評估原則"
+    ],
+    "disposition": "住院監測，氧合惡化轉高依賴病房",
+    "avoid": [
+      "勿繼續低張輸液",
+      "勿快速矯正低鈉"
+    ],
+    "consultation": [
+      "腎臟科",
+      "心臟科（視需要）",
+      "麻醉/外科團隊"
+    ],
+    "followUp": [
+      "體重出入量電解質追蹤",
+      "輸液處方每日重估"
+    ],
+    "redFlags": [
+      "血氧下降、意識改變",
+      "尿量驟減"
+    ]
+  },
+  "explanation": "術後低張輸液過量、正平衡、體重增加、肺水腫與鈉下降，符合輸液過量合併低鈉。心衰竭進展可重疊但輸液紀錄是關鍵；肺炎有發燒浸潤；肺栓塞突發胸痛；SIADH 無明顯正平衡水腫。停減輸液、利尿評估與每日重估是核心。",
+  "sources": [
+    {
+      "title": "Intravenous fluid therapy in adults in hospital: NICE Clinical Guidelines No. 174",
+      "publisher": "National Institute for Health and Care Excellence",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554180/",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

@@ -1,0 +1,285 @@
+{
+  "id": "emergency-catalog-eclampsia-seizure",
+  "version": 1,
+  "setting": "emergency",
+  "title": "孕婦高血壓後全身抽搐",
+  "chiefComplaint": "懷孕的太太突然全身抽搐，叫不醒，血壓很高。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "懷孕",
+    "抽搐",
+    "高血壓"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      45
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "懷孕三十六週孕婦在家頭痛後突然全身抽搐約一分鐘，意識不清、口吐白沫，救護人員量到血壓明顯升高送急診。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        86,
+        104
+      ],
+      "sbp": [
+        162,
+        184
+      ],
+      "dbp": [
+        104,
+        118
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "emergency-catalog-eclampsia-seizure-h-1",
+        "label": "抽搐經過",
+        "cost": 5,
+        "result": "全身僵直後抽動約一分鐘，之後意識不清、嗜睡。"
+      },
+      {
+        "id": "emergency-catalog-eclampsia-seizure-h-2",
+        "label": "前驅症狀",
+        "cost": 5,
+        "result": "抽搐前頭痛、視力模糊與上腹痛。"
+      },
+      {
+        "id": "emergency-catalog-eclampsia-seizure-h-3",
+        "label": "孕期狀況",
+        "cost": 5,
+        "result": "懷孕三十六週，產檢血壓偏高，有蛋白尿紀錄。"
+      },
+      {
+        "id": "emergency-catalog-eclampsia-seizure-h-4",
+        "label": "胎動與出血",
+        "cost": 5,
+        "result": "抽搐後胎動不明，無大量陰道出血。"
+      },
+      {
+        "id": "emergency-catalog-eclampsia-seizure-h-5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "無癲癇病史，未服用抗癲癇藥，無藥物濫用。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "emergency-catalog-eclampsia-seizure-e-1",
+        "label": "氣道與意識",
+        "cost": 10,
+        "result": "抽搐已停止，意識遲鈍，呼吸不規則需監測。"
+      },
+      {
+        "id": "emergency-catalog-eclampsia-seizure-e-2",
+        "label": "血壓與反射",
+        "cost": 10,
+        "result": "血壓明顯升高，反射亢進。"
+      },
+      {
+        "id": "emergency-catalog-eclampsia-seizure-e-3",
+        "label": "口腔與外傷",
+        "cost": 10,
+        "result": "舌頭側邊咬傷，無頭部外傷。"
+      },
+      {
+        "id": "emergency-catalog-eclampsia-seizure-e-4",
+        "label": "腹部與胎兒",
+        "cost": 10,
+        "result": "子宮張力正常，胎心監測進行中。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-eclampsia-seizure-diff-1",
+      "name": "癲癇",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與主訴或初步表現部分重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+      ]
+    },
+    {
+      "id": "emergency-catalog-eclampsia-seizure-diff-2",
+      "name": "腦出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與主訴或初步表現部分重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+      ]
+    },
+    {
+      "id": "emergency-catalog-eclampsia-seizure-diff-3",
+      "name": "低血糖",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與主訴或初步表現部分重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+      ]
+    },
+    {
+      "id": "emergency-catalog-eclampsia-seizure-diff-4",
+      "name": "藥物中毒",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與主訴或初步表現部分重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "eclampsia-seizure",
+    "name": "子癲症",
+    "englishName": "Eclampsia",
+    "keyClues": [
+      "抽搐合併高血壓蛋白尿",
+      "產前產後皆可",
+      "全身僵直後抽動約一分鐘，之後意識不清、嗜睡。"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "emergency-catalog-eclampsia-seizure-inv-1",
+      "name": "ABC、血糖與血壓",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "血糖正常，血壓嚴重升高，氣道需保護。",
+      "interpretation": "先排除低血糖並穩定氣道循環。"
+    },
+    {
+      "id": "emergency-catalog-eclampsia-seizure-inv-2",
+      "name": "尿蛋白檢查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "尿蛋白明顯陽性。",
+      "interpretation": "支持妊娠高血壓疾病背景。"
+    },
+    {
+      "id": "emergency-catalog-eclampsia-seizure-inv-3",
+      "name": "血小板、肝腎與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血小板下降，肝酵素上升。",
+      "interpretation": "評估器官損傷與生產風險。"
+    },
+    {
+      "id": "emergency-catalog-eclampsia-seizure-inv-4",
+      "name": "胎兒監測",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "抽搐後胎心減速，逐漸恢復中。",
+      "interpretation": "母體穩定後評估胎兒狀態。"
+    },
+    {
+      "id": "emergency-catalog-eclampsia-seizure-inv-5",
+      "name": "腦部影像（穩定後）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 40,
+      "result": "待母體穩定後安排，排除出血。",
+      "interpretation": "抽搐不典型或意識不恢復時更重要。"
+    },
+    {
+      "id": "emergency-catalog-eclampsia-seizure-inv-6",
+      "name": "電解質與鈣鎂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "電解質大致正常。",
+      "interpretation": "排除代謝性抽搐原因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "保護氣道、側臥給氧，抽搐時勿塞入異物，監測血壓與胎兒。",
+      "依醫囑給予硫酸鎂控制與預防再抽搐，並降壓治療。",
+      "婦產緊急評估生產時機，母體穩定後進行。"
+    ],
+    "avoid": [
+      "不要在抽搐時塞東西入口或強行壓制",
+      "不要只用一般抗癲癇藥而忽略妊娠背景"
+    ],
+    "consultation": [
+      "婦產科",
+      "麻醉科",
+      "加護病房",
+      "新生兒科"
+    ],
+    "disposition": "加護或產房高依賴監測，婦產主導生產與產後照護。",
+    "followUp": [
+      "產後血壓與抽搐預防追蹤",
+      "神經學恢復評估"
+    ],
+    "redFlags": [
+      "再次抽搐",
+      "意識不恢復或呼吸抑制",
+      "胎心異常或陰道出血"
+    ]
+  },
+  "explanation": "孕婦嚴重高血壓、蛋白尿與前驅頭痛視力症狀後發生全身抽搐，最符合妊娠高血壓疾病進展至抽搐。癲癇多有既往病史且血壓蛋白尿不突出，腦出血常合併局部神經缺損，低血糖可由血糖排除，藥物中毒需暴露史。硫酸鎂、降壓、氣道保護與生產評估是核心。",
+  "sources": [
+    {
+      "title": "診所病人安全年度目標六簡介及生產六大風險管控重點",
+      "publisher": "台灣婦產科醫學會／台灣醫誌",
+      "url": "https://www.tma.tw/ltk/112660408.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則，病例內容為合成原創敘述。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

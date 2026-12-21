@@ -1,0 +1,289 @@
+{
+  "id": "inpatient-catalog-respiratory-alkalosis-pe",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院中突發喘不過氣與手麻",
+  "chiefComplaint": "剛才突然很喘、胸口悶，手腳發麻。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "酸鹼異常",
+    "呼吸困難",
+    "血栓",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "肺炎住院",
+      "臥床多日"
+    ],
+    "medications": [
+      "抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "因肺炎住院第5天，臥床多日，今晨下床如廁後突發呼吸困難、胸痛與手麻，血氧下降。",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.6
+      ],
+      "hr": [
+        112,
+        132
+      ],
+      "sbp": [
+        104,
+        128
+      ],
+      "dbp": [
+        64,
+        82
+      ],
+      "spo2": [
+        88,
+        93
+      ],
+      "rr": [
+        26,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發作經過",
+        "cost": 5,
+        "result": "數分鐘內突發喘與右側胸痛，深呼吸更痛。"
+      },
+      {
+        "id": "h2",
+        "label": "手麻與頭暈",
+        "cost": 5,
+        "result": "雙手與口周發麻、頭暈，無抽搐。"
+      },
+      {
+        "id": "h3",
+        "label": "腿部症狀",
+        "cost": 5,
+        "result": "左小腿腫脹疼痛2天，以為是臥床造成。"
+      },
+      {
+        "id": "h4",
+        "label": "血栓風險",
+        "cost": 5,
+        "result": "近期臥床、感染，未用抗凝藥。"
+      },
+      {
+        "id": "h5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "無喘鳴，輕微乾咳，痰中帶血絲一次。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "呼吸評估",
+        "cost": 10,
+        "result": "呼吸急促、使用輔助肌，肺部大致清澈。"
+      },
+      {
+        "id": "e2",
+        "label": "下肢",
+        "cost": 10,
+        "result": "左小腿周徑較右側大3公分，壓痛明顯。"
+      },
+      {
+        "id": "e3",
+        "label": "心血管",
+        "cost": 10,
+        "result": "心跳快，頸靜脈略怒張。"
+      },
+      {
+        "id": "e4",
+        "label": "神經",
+        "cost": 10,
+        "result": "意識清楚，手足輕微抽動感。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-respiratory-alkalosis-pe-diff-1",
+      "name": "焦慮過度換氣",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-respiratory-alkalosis-pe-diff-2",
+      "name": "敗血症早期",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-respiratory-alkalosis-pe-diff-3",
+      "name": "肝衰竭",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-respiratory-alkalosis-pe-diff-4",
+      "name": "水楊酸中毒",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "respiratory-alkalosis-pe",
+    "name": "肺栓塞呼吸性鹼中毒",
+    "englishName": "Respiratory alkalosis in PE",
+    "keyClues": [
+      "心跳快",
+      "腿腫",
+      "胸痛"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "動脈血氣分析",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "pH 7.52，PaCO2 26 mmHg，PaO2 62 mmHg。",
+      "interpretation": "低碳酸血症造成鹼血症並解釋手麻，合併低血氧不應只歸因焦慮。"
+    },
+    {
+      "id": "inv2",
+      "name": "胸部電腦斷層血管攝影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "右下肺動脈分支充盈缺損。",
+      "interpretation": "證實肺血管阻塞並評估範圍。"
+    },
+    {
+      "id": "inv3",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "竇性心搏過速，右心負荷徵象。",
+      "interpretation": "支持急性右心壓力。"
+    },
+    {
+      "id": "inv4",
+      "name": "肌鈣蛋白與BNP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "兩者輕至中度上升。",
+      "interpretation": "提示右心受壓，協助風險分層。"
+    },
+    {
+      "id": "inv5",
+      "name": "下肢靜脈超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "左膕靜脈不可壓縮，血流缺損。",
+      "interpretation": "找到深部靜脈血栓來源。"
+    },
+    {
+      "id": "inv6",
+      "name": "電解質與乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "游離鈣偏低，乳酸略升。",
+      "interpretation": "鹼血症降低游離鈣；乳酸評估灌流。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即給氧、連續監測血氧血壓與心律，建立靜脈通路",
+      "出血風險評估後儘速啟動抗凝治療原則，評估再灌流治療需求",
+      "避免僅以鎮靜或紙袋呼吸處理，先排除危及生命病因"
+    ],
+    "disposition": "轉加護或高依賴病房監測，血流動力穩定後回病房抗凝治療",
+    "avoid": [
+      "避免未評估即給鎮靜壓抑呼吸",
+      "避免延誤影像與抗凝評估"
+    ],
+    "consultation": [
+      "胸腔科",
+      "心臟科",
+      "放射科"
+    ],
+    "followUp": [
+      "抗凝療程與出血監測",
+      "下床活動與血栓預防衛教"
+    ],
+    "redFlags": [
+      "血壓下降或昏厥",
+      "血氧持續惡化",
+      "大咳血"
+    ]
+  },
+  "explanation": "突發呼吸困難、胸膜性胸痛、低血氧與單側腿腫，血氣呈低PaCO2的呼吸性鹼中毒，手麻源於游離鈣下降；焦慮過度換氣通常無低血氧與腿腫。影像證實肺血管阻塞後，依血流動力與右心負荷決定抗凝與再灌流策略。",
+  "sources": [
+    {
+      "title": "2019 ESC Guidelines for the Diagnosis and Management of Acute PE",
+      "publisher": "American College of Cardiology",
+      "url": "https://www.ACC.org/latest-in-cardiology/articles/2020/07/10/08/44/2019-esc-guidelines-for-the-diagnosis-and-management-of-acute-pe",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

@@ -1,0 +1,264 @@
+{
+  "id": "inpatient-catalog-rhabdomyolysis-compartment",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "骨折固定後小腿劇痛與茶色尿",
+  "chiefComplaint": "「小腿痛到受不了，尿變成茶色。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腎臟/疼痛",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      70
+    ],
+    "sex": "any",
+    "background": [
+      "小腿骨折固定後"
+    ],
+    "medications": [
+      "鴉片類止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "小腿骨折固定後，病患小腿劇痛、緊繃，被動伸展腳趾更痛，尿色茶色、尿量減少。",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.6
+      ],
+      "hr": [
+        104,
+        124
+      ],
+      "sbp": [
+        118,
+        142
+      ],
+      "dbp": [
+        66,
+        86
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        19,
+        25
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "骨折與固定",
+        "cost": 5,
+        "result": "昨日小腿骨折石膏固定，疼痛持續加劇。"
+      },
+      {
+        "id": "h2",
+        "label": "疼痛特徵",
+        "cost": 5,
+        "result": "深部緊繃劇痛，止痛藥效果差。"
+      },
+      {
+        "id": "h3",
+        "label": "感覺活動",
+        "cost": 5,
+        "result": "腳趾麻木，活動無力。"
+      },
+      {
+        "id": "h4",
+        "label": "尿色與尿量",
+        "cost": 5,
+        "result": "尿茶色，尿量減少。"
+      },
+      {
+        "id": "h5",
+        "label": "壓迫經過",
+        "cost": 5,
+        "result": "受傷後曾長時間壓迫患肢。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "小腿觸診",
+        "cost": 10,
+        "result": "小腿腔室緊繃如木板，壓痛明顯。"
+      },
+      {
+        "id": "e2",
+        "label": "被動伸展",
+        "cost": 10,
+        "result": "被動伸展腳趾引發劇痛。"
+      },
+      {
+        "id": "e3",
+        "label": "神經血管",
+        "cost": 10,
+        "result": "腳趾感覺減退，足背脈搏仍可摸到。"
+      },
+      {
+        "id": "e4",
+        "label": "石膏檢查",
+        "cost": 10,
+        "result": "石膏緊，患肢腫脹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-rhabdomyolysis-compartment-diff-1",
+      "name": "血腫",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-rhabdomyolysis-compartment-diff-2",
+      "name": "深部靜脈栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-rhabdomyolysis-compartment-diff-3",
+      "name": "蜂窩組織炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-rhabdomyolysis-compartment-diff-4",
+      "name": "腎前性AKI",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "rhabdomyolysis-compartment",
+    "name": "橫紋肌溶解合併腔室症候群",
+    "englishName": "Rhabdomyolysis",
+    "keyClues": [
+      "骨折固定後小腿劇痛緊繃",
+      "被動伸展痛",
+      "茶色尿與少尿",
+      "CK與鉀上升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "CK趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "CK明顯上升至數萬。",
+      "interpretation": "支持大量肌肉損傷。"
+    },
+    {
+      "id": "inv-2",
+      "name": "腎功能、鉀、鈣、磷與酸鹼",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 40,
+      "result": "肌酸酐與鉀上升，代謝性酸中毒。",
+      "interpretation": "評估AKI與高鉀風險。"
+    },
+    {
+      "id": "inv-3",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 12,
+      "timeMinutes": 30,
+      "result": "尿潛血陽性但紅血球少，尿色茶色。",
+      "interpretation": "肌紅蛋白尿的典型不一致。"
+    },
+    {
+      "id": "inv-4",
+      "name": "腔室壓評估（不確定時）",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 20,
+      "result": "前腔室壓明顯上升，與舒張壓差縮小。",
+      "interpretation": "輔助判斷，但明顯臨床表現不應延誤手術。"
+    },
+    {
+      "id": "inv-5",
+      "name": "ECG",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "高鉀相關T波變化。",
+      "interpretation": "高鉀心臟風險評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "下肢X光/血管評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "骨折對位尚可，脈搏存在。",
+      "interpretation": "血腫/血管損傷需平行評估，脈搏存在不排除腔室問題。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即移除/鬆開石膏與束縛，患肢與心臟同高，緊急骨科評估筋膜切開",
+      "積極輸液保護腎臟，監測尿量、鉀與酸鹼",
+      "高鉀與AKI處置評估，監測CK趨勢"
+    ],
+    "disposition": "緊急住院手術評估，術後高依賴監測",
+    "avoid": [
+      "勿僅加強止痛掩蓋進展",
+      "勿將患肢高舉過心臟或冰敷壓迫"
+    ],
+    "consultation": [
+      "骨科",
+      "腎臟科",
+      "重症醫學科"
+    ],
+    "followUp": [
+      "CK、腎功能、鉀與尿量趨勢",
+      "傷口與神經功能恢復"
+    ],
+    "redFlags": [
+      "疼痛麻木加劇、腳趾蒼白",
+      "尿量持續減少、胸悶心悸"
+    ]
+  },
+  "explanation": "骨折固定後不成比例劇痛、腔室緊繃、被動伸展痛與感覺異常，指向腔室症候群；茶色尿、CK極高與高鉀顯示橫紋肌溶解與腎損傷風險。血腫可腫痛但被動伸展痛較不典型；DVT腫脹但無緊繃劇痛；蜂窩組織炎紅腫熱發燒；腎前性AKI無法解釋CK與尿色。移除束縛、筋膜切開評估與腎保護須同時進行。",
+  "sources": [
+    {
+      "title": "腔室症候群(Compartment Syndrome)",
+      "publisher": "林口長庚紀念醫院",
+      "url": "https://cghdpt.cgmh.org.tw/branch/lnk/m/1581/article/847",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

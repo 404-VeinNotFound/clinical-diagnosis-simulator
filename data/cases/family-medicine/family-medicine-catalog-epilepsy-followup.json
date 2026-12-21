@@ -1,0 +1,289 @@
+{
+  "id": "family-medicine-catalog-epilepsy-followup",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "半年無發作詢問停藥與開車",
+  "chiefComplaint": "「我吃藥後半年都沒發作了，可以停藥嗎？什麼時候可以開車？」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "發作追蹤",
+    "停藥諮詢",
+    "駕駛安全",
+    "神經"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      60
+    ],
+    "sex": "any",
+    "background": [
+      "長期抗發作藥物治療"
+    ],
+    "medications": [
+      "抗發作藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位成人規律服用抗發作藥物後半年無發作，門診詢問停藥與駕駛。過去發作型態為全身抽搐，睡眠剝奪曾誘發，服藥遵從性良好。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        68,
+        84
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發作型態與頻率",
+        "cost": 5,
+        "result": "過去全身抽搐，治療後半年無發作。"
+      },
+      {
+        "id": "history-2",
+        "label": "遵醫囑",
+        "cost": 5,
+        "result": "規律服藥，未自行停藥，偶漏服一次。"
+      },
+      {
+        "id": "history-3",
+        "label": "誘因",
+        "cost": 5,
+        "result": "睡眠剝奪、飲酒曾誘發。"
+      },
+      {
+        "id": "history-4",
+        "label": "副作用",
+        "cost": 5,
+        "result": "輕微嗜睡，無皮疹或情緒明顯改變。"
+      },
+      {
+        "id": "history-5",
+        "label": "駕駛需求",
+        "cost": 5,
+        "result": "工作需駕車，詢問法規與安全。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "神經學檢查",
+        "cost": 10,
+        "result": "正常，無局灶缺損。"
+      },
+      {
+        "id": "exam-2",
+        "label": "認知情緒",
+        "cost": 10,
+        "result": "大致正常，情緒穩定。"
+      },
+      {
+        "id": "exam-3",
+        "label": "皮膚與全身",
+        "cost": 10,
+        "result": "無藥物皮疹。"
+      },
+      {
+        "id": "exam-4",
+        "label": "血壓體重",
+        "cost": 10,
+        "result": "正常，體重穩定。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-epilepsy-followup-diff-1",
+      "name": "昏厥",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "短暫意識喪失"
+      ],
+      "opposingFeatures": [
+        "過去有明確抽搐型態與誘因"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-epilepsy-followup-diff-2",
+      "name": "心因性非癲癇發作",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "發作樣事件"
+      ],
+      "opposingFeatures": [
+        "需專科評估事件性質"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-epilepsy-followup-diff-3",
+      "name": "TIA",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "短暫神經症狀"
+      ],
+      "opposingFeatures": [
+        "發作型態非局灶缺損為主"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-epilepsy-followup-diff-4",
+      "name": "低血糖",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "抽搐樣表現"
+      ],
+      "opposingFeatures": [
+        "無低血糖紀錄與冒汗顫抖型態"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "epilepsy-followup",
+    "name": "癲癇門診追蹤與駕駛安全",
+    "englishName": "Epilepsy follow-up",
+    "keyClues": [
+      "發作型態",
+      "遵醫囑",
+      "誘因睡眠剝奪",
+      "半年無發作",
+      "規律服藥遵從性"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-epilepsy-followup-inv-1",
+      "name": "發作日記與遵醫囑檢視",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 15,
+      "result": "半年無發作，遵從性佳。",
+      "interpretation": "停藥與駕駛評估基礎。"
+    },
+    {
+      "id": "family-medicine-catalog-epilepsy-followup-inv-2",
+      "name": "藥物濃度（依藥物種類）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "在治療範圍內。",
+      "interpretation": "評估遵從性與副作用，非所有藥物需要。"
+    },
+    {
+      "id": "family-medicine-catalog-epilepsy-followup-inv-3",
+      "name": "肝腎功能與血球",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "正常。",
+      "interpretation": "長期用藥安全監測。"
+    },
+    {
+      "id": "family-medicine-catalog-epilepsy-followup-inv-4",
+      "name": "腦波紀錄檢視",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 60,
+      "result": "過去紀錄有異常放電。",
+      "interpretation": "停藥風險評估參考。"
+    },
+    {
+      "id": "family-medicine-catalog-epilepsy-followup-inv-5",
+      "name": "腦部 MRI 紀錄檢視",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "過去影像無明顯結構病灶。",
+      "interpretation": "病因與復發風險評估。"
+    },
+    {
+      "id": "family-medicine-catalog-epilepsy-followup-inv-6",
+      "name": "睡眠與情緒篩檢",
+      "category": "clinical",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "睡眠偶不足。",
+      "interpretation": "誘因管理。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "衛教勿自行停藥，停藥需專科依無發作期間、病因與腦波等逐步評估",
+      "睡眠規律、避免飲酒與漏服，發作急救計畫給家屬",
+      "駕駛法規衛教：依台灣現行規定與專科評估，未達條件前勿駕駛"
+    ],
+    "disposition": "門診追蹤轉神經科共同決策",
+    "avoid": [
+      "避免自行停藥或減藥",
+      "避免未達法規條件駕駛"
+    ],
+    "consultation": [
+      "神經科"
+    ],
+    "followUp": [
+      "3–6 個月專科追蹤發作與副作用",
+      "停藥計畫需長期追蹤"
+    ],
+    "redFlags": [
+      "再次發作",
+      "藥物皮疹或情緒改變",
+      "漏服後不適"
+    ]
+  },
+  "explanation": "服藥後半年無發作的門診追蹤重點是遵醫囑、誘因管理、停藥風險與駕駛安全，而非立即停藥。停藥需專科依病因、無發作期間與檢查逐步評估，駕駛須符合法規條件。",
+  "sources": [
+    {
+      "title": "WHO issues new and updated recommendations on treatment of mental, neurological and substance use conditions (mhGAP)",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news/item/20-11-2023-who-issues-new-and-updated-recommendations-on-treatment-of-mental--neurological-and-substance-use-conditions",
+      "sourceRegion": "global",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "country": "Global",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源事實合成原創病例，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、藥物原則與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

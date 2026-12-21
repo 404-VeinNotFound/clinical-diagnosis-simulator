@@ -1,0 +1,294 @@
+{
+  "id": "family-medicine-catalog-frailty-falls",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "走路慢體重減輕半年跌倒三次",
+  "chiefComplaint": "「我走路慢、沒力氣、體重一直掉，半年跌倒三次，不敢出門了。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "衰弱",
+    "跌倒",
+    "老年綜合評估",
+    "老年"
+  ],
+  "patient": {
+    "ageRange": [
+      75,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "糖尿病",
+      "多重用藥"
+    ],
+    "medications": [
+      "降壓藥",
+      "安眠藥",
+      "降糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡病患走路慢、疲倦、體重減輕，半年跌倒三次，多重用藥，居家有地毯電線等 hazards。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        62,
+        88
+      ],
+      "sbp": [
+        112,
+        138
+      ],
+      "dbp": [
+        66,
+        86
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "跌倒經過",
+        "cost": 5,
+        "result": "三次跌倒，多在夜間起床或浴室，無暈厥。"
+      },
+      {
+        "id": "history-2",
+        "label": "衰弱症狀",
+        "cost": 5,
+        "result": "疲倦、活動量低、握力弱、體重減輕。"
+      },
+      {
+        "id": "history-3",
+        "label": "用藥情況",
+        "cost": 5,
+        "result": "降壓安眠藥多種，晨起頭暈。"
+      },
+      {
+        "id": "history-4",
+        "label": "視力居家",
+        "cost": 5,
+        "result": "視力模糊，家中地毯鬆動、燈光暗。"
+      },
+      {
+        "id": "history-5",
+        "label": "營養共病",
+        "cost": 5,
+        "result": "食慾差，蛋白質少，血糖控制波動。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "步速握力",
+        "cost": 10,
+        "result": "步速慢、握力低，起立困難。"
+      },
+      {
+        "id": "exam-2",
+        "label": "臥站血壓",
+        "cost": 10,
+        "result": "站立後血壓明顯下降並頭暈。"
+      },
+      {
+        "id": "exam-3",
+        "label": "步態平衡",
+        "cost": 10,
+        "result": "小碎步、轉身不穩。"
+      },
+      {
+        "id": "exam-4",
+        "label": "視力足部",
+        "cost": 10,
+        "result": "視力下降，足部感覺輕減。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-frailty-falls-diff-1",
+      "name": "肌少症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「走路慢體重減輕半年跌倒三次」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-frailty-falls-diff-2",
+      "name": "姿勢性低血壓",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「走路慢體重減輕半年跌倒三次」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-frailty-falls-diff-3",
+      "name": "巴金森",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「走路慢體重減輕半年跌倒三次」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-frailty-falls-diff-4",
+      "name": "視力障礙",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「走路慢體重減輕半年跌倒三次」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "frailty-falls",
+    "name": "衰弱與反覆跌倒",
+    "englishName": "Frailty and recurrent falls",
+    "keyClues": [
+      "衰弱表型多項符合",
+      "反覆跌倒",
+      "多重用藥與居家 hazards"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "步速握力與衰弱評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "多項衰弱指標陽性。",
+      "interpretation": "量化功能風險。"
+    },
+    {
+      "id": "inv-2",
+      "name": "臥站血壓",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "姿勢性血壓下降。",
+      "interpretation": "跌倒重要因素。"
+    },
+    {
+      "id": "inv-3",
+      "name": "用藥檢視",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "鎮靜與降壓藥負荷高。",
+      "interpretation": "去處方機會。"
+    },
+    {
+      "id": "inv-4",
+      "name": "視力與足部評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "白內障與周邊感覺下降。",
+      "interpretation": "可矯正因素。"
+    },
+    {
+      "id": "inv-5",
+      "name": "CBC、生化、維生素 D",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輕度貧血，維生素 D 不足。",
+      "interpretation": "營養與骨骼評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "居家環境評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "浴室無扶手、燈光暗、地毯鬆動。",
+      "interpretation": "環境改造清單。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "多因子介入：肌力平衡訓練、營養、輔具與居家改造。",
+      "藥師與醫師檢視去處方，處理姿勢性低血壓與視力。",
+      "安排物理治療與跌倒後傷害評估，骨鬆風險一併處理。"
+    ],
+    "avoid": [
+      "避免只叫病患小心一點",
+      "避免長期臥床不動"
+    ],
+    "consultation": [
+      "老年醫學",
+      "復健科",
+      "藥師"
+    ],
+    "disposition": "門診追蹤；跌倒受傷、暈厥或胸痛需急診。",
+    "followUp": [
+      "四週追蹤跌倒與步速",
+      "檢視用藥與居家改造"
+    ],
+    "redFlags": [
+      "跌倒骨折或頭部撞擊",
+      "暈厥胸痛",
+      "快速功能下降"
+    ]
+  },
+  "explanation": "疲倦、減重、肌力步速下降與低活動符合衰弱，反覆跌倒常多因子。肌少症、姿勢性低血壓、巴金森與視力障礙需逐一評估。多因子介入比單一處置有效。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "避免老年跌倒與骨折：長者關節健康守則",
+      "publisher": "上醫預防醫學發展協會（台灣）",
+      "url": "https://gcm.org.tw/blog/prevent-elderly-falls-and-fractures/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

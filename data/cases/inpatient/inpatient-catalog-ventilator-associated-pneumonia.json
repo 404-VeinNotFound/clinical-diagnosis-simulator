@@ -1,0 +1,275 @@
+{
+  "id": "inpatient-catalog-ventilator-associated-pneumonia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "插管第4天新發燒膿痰氧合變差",
+  "chiefComplaint": "插管第四天開始發燒、痰變膿，血氧變差。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "呼吸器",
+    "肺炎",
+    "加護",
+    "呼吸衰竭"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "加護病房",
+      "氣管插管"
+    ],
+    "medications": [
+      "鎮靜藥",
+      "抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "加護病房插管病人第4天新發燒、膿性分泌物增加、氧合變差，影像新浸潤，團隊需評估呼吸器相關感染。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.6
+      ],
+      "hr": [
+        114,
+        138
+      ],
+      "sbp": [
+        98,
+        126
+      ],
+      "dbp": [
+        56,
+        74
+      ],
+      "spo2": [
+        86,
+        93
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-ventilator-associated-pneumonia-h-1",
+        "label": "插管天數",
+        "cost": 5,
+        "result": "插管第4天新發燒。"
+      },
+      {
+        "id": "inpatient-catalog-ventilator-associated-pneumonia-h-2",
+        "label": "分泌物",
+        "cost": 5,
+        "result": "膿痰增加，抽痰頻率上升。"
+      },
+      {
+        "id": "inpatient-catalog-ventilator-associated-pneumonia-h-3",
+        "label": "氧合",
+        "cost": 5,
+        "result": "氧氣需求與呼吸器設定上升。"
+      },
+      {
+        "id": "inpatient-catalog-ventilator-associated-pneumonia-h-4",
+        "label": "其他感染源",
+        "cost": 5,
+        "result": "尿液與傷口無明顯感染。"
+      },
+      {
+        "id": "inpatient-catalog-ventilator-associated-pneumonia-h-5",
+        "label": "血壓尿量",
+        "cost": 5,
+        "result": "血壓偏低，尿量減少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-ventilator-associated-pneumonia-e-1",
+        "label": "肺部",
+        "cost": 10,
+        "result": "局部濕囉音，呼吸音減弱。"
+      },
+      {
+        "id": "inpatient-catalog-ventilator-associated-pneumonia-e-2",
+        "label": "分泌物",
+        "cost": 10,
+        "result": "氣管內膿性分泌物。"
+      },
+      {
+        "id": "inpatient-catalog-ventilator-associated-pneumonia-e-3",
+        "label": "灌流",
+        "cost": 10,
+        "result": "皮膚溫熱，脈搏快。"
+      },
+      {
+        "id": "inpatient-catalog-ventilator-associated-pneumonia-e-4",
+        "label": "呼吸器",
+        "cost": 10,
+        "result": "氣道壓力上升。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-ventilator-associated-pneumonia-diff-1",
+      "name": "肺水腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-ventilator-associated-pneumonia-diff-2",
+      "name": "ARDS進展",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-ventilator-associated-pneumonia-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-ventilator-associated-pneumonia-diff-4",
+      "name": "肺出血",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "ventilator-associated-pneumonia",
+    "name": "呼吸器相關肺炎惡化",
+    "englishName": "Ventilator-associated pneumonia deterioration",
+    "keyClues": [
+      "插管48小時後新發燒膿痰",
+      "新肺浸潤",
+      "氧合變差",
+      "白血球上升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-ventilator-associated-pneumonia-inv-1",
+      "name": "氣管內痰培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "培養送驗，革蘭氏染色見細菌與白血球。",
+      "interpretation": "病原確認。"
+    },
+    {
+      "id": "inpatient-catalog-ventilator-associated-pneumonia-inv-2",
+      "name": "血培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "培養送驗。",
+      "interpretation": "菌血症評估。"
+    },
+    {
+      "id": "inpatient-catalog-ventilator-associated-pneumonia-inv-3",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "新出現肺浸潤。",
+      "interpretation": "支持肺部感染。"
+    },
+    {
+      "id": "inpatient-catalog-ventilator-associated-pneumonia-inv-4",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "氧合變差。",
+      "interpretation": "呼吸衰竭程度。"
+    },
+    {
+      "id": "inpatient-catalog-ventilator-associated-pneumonia-inv-5",
+      "name": "乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "乳酸上升。",
+      "interpretation": "灌流評估。"
+    },
+    {
+      "id": "inpatient-catalog-ventilator-associated-pneumonia-inv-6",
+      "name": "全血球計數",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球上升。",
+      "interpretation": "感染反應。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "培養後儘早抗生素，依在地抗藥性調整",
+      "呼吸器照護 bundle：床頭抬高、口腔照護、鎮靜評估",
+      "肺保護通氣與每日拔管評估"
+    ],
+    "disposition": "加護病房續住院",
+    "avoid": [
+      "延遲培養與抗生素",
+      "不必要的長期鎮靜"
+    ],
+    "consultation": [
+      "重症醫學",
+      "感染科",
+      "胸腔科"
+    ],
+    "followUp": [
+      "氧合、分泌物與乳酸",
+      "培養結果與抗生素降階"
+    ],
+    "redFlags": [
+      "休克惡化",
+      "氧合持續下降",
+      "氣道阻塞"
+    ]
+  },
+  "explanation": "插管第4天新發燒、膿痰、新浸潤與氧合變差，符合呼吸器相關肺炎。需與肺水腫、ARDS進展、肺栓塞與肺出血區分。處置需培養後抗生素、呼吸器照護 bundle 與肺保護通氣。",
+  "sources": [
+    {
+      "title": "台灣醫院感染管制與抗藥性監測管理系統監視報告",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/files/82319432-e318-43e0-873b-ba588b8f7b6c.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

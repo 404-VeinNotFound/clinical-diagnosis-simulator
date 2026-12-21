@@ -1,0 +1,272 @@
+{
+  "id": "inpatient-catalog-postop-ileus",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "腹部手術後腹脹無排氣噁心",
+  "chiefComplaint": "開完肚子後一直腹脹、想吐，還沒有排氣。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "術後",
+    "腹脹",
+    "腸蠕動",
+    "腸胃"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "腹部手術後"
+    ],
+    "medications": [
+      "鴉片類止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病人腹部手術後數日仍腹脹、噁心，未排氣排便，進食後更不舒服，團隊需區分術後腸道蠕動恢復延遲與機械性阻塞或吻合口併發症。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.6
+      ],
+      "hr": [
+        90,
+        112
+      ],
+      "sbp": [
+        116,
+        140
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-postop-ileus-h-1",
+        "label": "排氣排便",
+        "cost": 5,
+        "result": "術後尚未排氣，腹脹逐漸明顯。"
+      },
+      {
+        "id": "inpatient-catalog-postop-ileus-h-2",
+        "label": "噁心嘔吐",
+        "cost": 5,
+        "result": "噁心、少量嘔吐，無血性嘔吐物。"
+      },
+      {
+        "id": "inpatient-catalog-postop-ileus-h-3",
+        "label": "腹痛性質",
+        "cost": 5,
+        "result": "瀰漫脹痛，無陣發性絞痛。"
+      },
+      {
+        "id": "inpatient-catalog-postop-ileus-h-4",
+        "label": "止痛與活動",
+        "cost": 5,
+        "result": "鴉片類止痛用量不少，下床活動少。"
+      },
+      {
+        "id": "inpatient-catalog-postop-ileus-h-5",
+        "label": "發燒與傷口",
+        "cost": 5,
+        "result": "無高燒，傷口無大量滲液。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-postop-ileus-e-1",
+        "label": "腹部視診",
+        "cost": 10,
+        "result": "腹部瀰漫膨脹，傷口乾燥。"
+      },
+      {
+        "id": "inpatient-catalog-postop-ileus-e-2",
+        "label": "腸音聽診",
+        "cost": 10,
+        "result": "腸音明顯減弱。"
+      },
+      {
+        "id": "inpatient-catalog-postop-ileus-e-3",
+        "label": "腹部觸診",
+        "cost": 10,
+        "result": "柔軟、輕壓痛，無反彈痛或僵硬。"
+      },
+      {
+        "id": "inpatient-catalog-postop-ileus-e-4",
+        "label": "體液狀態",
+        "cost": 10,
+        "result": "黏膜略乾，尿量偏少。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-postop-ileus-diff-1",
+      "name": "機械性阻塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-postop-ileus-diff-2",
+      "name": "吻合口漏",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-postop-ileus-diff-3",
+      "name": "腹腔膿瘍",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-postop-ileus-diff-4",
+      "name": "便秘",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "postop-ileus",
+    "name": "術後腸麻痺",
+    "englishName": "Postoperative ileus",
+    "keyClues": [
+      "術後瀰漫腹脹、無排氣",
+      "腸音減弱而非亢進",
+      "鴉片類藥物與活動不足",
+      "無腹膜徵象"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-postop-ileus-inv-1",
+      "name": "電解質含鉀鎂",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "鉀與鎂偏低。",
+      "interpretation": "電解質異常會延遲腸蠕動恢復。"
+    },
+    {
+      "id": "inpatient-catalog-postop-ileus-inv-2",
+      "name": "全血球計數",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球輕微上升，無明顯貧血。",
+      "interpretation": "評估感染或出血。"
+    },
+    {
+      "id": "inpatient-catalog-postop-ileus-inv-3",
+      "name": "腹部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "瀰漫小腸與大腸脹氣，無單一過渡點。",
+      "interpretation": "支持瀰漫蠕動不良而非機械阻塞。"
+    },
+    {
+      "id": "inpatient-catalog-postop-ileus-inv-4",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐略升，符合體液不足。",
+      "interpretation": "指導輸液與藥物調整。"
+    },
+    {
+      "id": "inpatient-catalog-postop-ileus-inv-5",
+      "name": "腹部CT",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "無明確阻塞過渡點、無大量腹水或膿瘍。",
+      "interpretation": "症狀持續或惡化時排除併發症。"
+    },
+    {
+      "id": "inpatient-catalog-postop-ileus-inv-6",
+      "name": "乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "乳酸正常。",
+      "interpretation": "降低腸缺血或嚴重感染可能性。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "暫時禁食或減壓，依嘔吐與腹脹程度評估鼻胃管",
+      "補充鉀、鎂與體液，減少鴉片類藥物並採多模式止痛",
+      "鼓勵早期下床活動與咀嚼等促進蠕動措施"
+    ],
+    "disposition": "病房續住院觀察，出現腹膜徵象或惡化時外科緊急評估",
+    "avoid": [
+      "腹脹未改善即強行進食",
+      "過量鴉片類藥物"
+    ],
+    "consultation": [
+      "外科原手術團隊",
+      "營養團隊"
+    ],
+    "followUp": [
+      "每日排氣、腹圍與進出量",
+      "電解質追蹤"
+    ],
+    "redFlags": [
+      "劇烈腹痛或腹膜徵象",
+      "高燒、血壓下降",
+      "嘔吐物帶血或腹脹快速惡化"
+    ]
+  },
+  "explanation": "術後瀰漫腹脹、無排氣、腸音減弱，加上鴉片類藥物、活動不足與低鉀低鎂，符合術後腸蠕動恢復延遲。影像無過渡點有助區分機械性阻塞；仍須警覺吻合口漏與腹腔膿瘍等不可漏併發症，惡化時應及時影像與外科評估。",
+  "sources": [
+    {
+      "title": "脊椎手術怡樂適療程(術後加速康復ERAS)之照護",
+      "publisher": "臺北榮民總醫院",
+      "url": "https://ihealth.vghtpe.gov.tw/media/4125",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

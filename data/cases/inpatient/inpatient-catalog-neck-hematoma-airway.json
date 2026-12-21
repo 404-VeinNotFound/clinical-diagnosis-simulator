@@ -1,0 +1,291 @@
+{
+  "id": "inpatient-catalog-neck-hematoma-airway",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "甲狀腺術後頸部腫起、呼吸有喘鳴",
+  "chiefComplaint": "甲狀腺手術後 3 小時，病人頸部快速腫脹、聲音沙啞、吸氣有喘鳴聲。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "氣道急症",
+    "術後出血",
+    "出血",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "甲狀腺切除術後 3 小時"
+    ],
+    "medications": [
+      "術後止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "甲狀腺切除術後恢復中，護理師發現頸部敷料被血滲濕、頸圍變大，病人呼吸費力、焦躁不安。",
+    "vitals": {
+      "temp": [
+        36.7,
+        37.3
+      ],
+      "hr": [
+        114,
+        130
+      ],
+      "sbp": [
+        128,
+        148
+      ],
+      "dbp": [
+        74,
+        90
+      ],
+      "spo2": [
+        90,
+        93
+      ],
+      "rr": [
+        25,
+        31
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "頸部變化",
+        "cost": 5,
+        "result": "術後頸部逐漸腫脹，敷料滲血，頸圍明顯增加。"
+      },
+      {
+        "id": "h2",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "吸氣喘鳴、呼吸費力，坐起稍緩。"
+      },
+      {
+        "id": "h3",
+        "label": "聲音變化",
+        "cost": 5,
+        "result": "聲音沙啞、說話困難，吞嚥卡卡的。"
+      },
+      {
+        "id": "h4",
+        "label": "抽搐症狀",
+        "cost": 5,
+        "result": "無手腳麻木抽搐，無嘴角麻。"
+      },
+      {
+        "id": "h5",
+        "label": "過敏症狀",
+        "cost": 5,
+        "result": "無皮疹、嘴唇腫脹或新藥暴露。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "頸部檢查",
+        "cost": 10,
+        "result": "頸部緊繃腫脹、瘀青，切口滲血。"
+      },
+      {
+        "id": "e2",
+        "label": "呼吸評估",
+        "cost": 10,
+        "result": "吸氣喘鳴，輔助呼吸肌使用，血氧下降。"
+      },
+      {
+        "id": "e3",
+        "label": "口腔檢查",
+        "cost": 10,
+        "result": "舌頭與嘴唇無腫脹，口腔無血腫。"
+      },
+      {
+        "id": "e4",
+        "label": "神經肌肉",
+        "cost": 10,
+        "result": "無腕足痙攣，敲擊顏面神經無抽動。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-neck-hematoma-airway-diff-1",
+      "name": "喉水腫",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-neck-hematoma-airway-diff-2",
+      "name": "低鈣抽搐",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-neck-hematoma-airway-diff-3",
+      "name": "氣胸",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-neck-hematoma-airway-diff-4",
+      "name": "過敏反應",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "neck-hematoma-airway",
+    "name": "頸部手術後血腫壓迫氣道",
+    "englishName": "Neck hematoma with airway compromise",
+    "keyClues": [
+      "頸部快速腫脹",
+      "聲音改變",
+      "呼吸困難"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "氣道即時評估",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 15,
+      "result": "上呼吸道受壓，喘鳴與血氧下降進行中。",
+      "interpretation": "氣道威脅需立即處置，檢查不可延誤減壓。"
+    },
+    {
+      "id": "inv2",
+      "name": "頸部傷口床邊評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "傷口下大量積血，張力高。",
+      "interpretation": "床邊打開傷口減壓是救命步驟。"
+    },
+    {
+      "id": "inv3",
+      "name": "血鈣與副甲狀腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血鈣正常。",
+      "interpretation": "排除低鈣喉痙攣為喘鳴主因。"
+    },
+    {
+      "id": "inv4",
+      "name": "血液常規與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "Hb 輕度下降，凝血正常。",
+      "interpretation": "評估失血與凝血狀態。"
+    },
+    {
+      "id": "inv5",
+      "name": "頸部超音波",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "氣道穩定後可評估殘餘積血。",
+      "interpretation": "僅在氣道安全後進行。"
+    },
+    {
+      "id": "inv6",
+      "name": "血氧與二氧化碳監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "血氧下降，二氧化碳上升。",
+      "interpretation": "連續監測呼吸衰竭進展。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即呼叫外科與麻醉科，床邊打開傷口縫線減壓、清除血腫。",
+      "給氧並準備困難氣道處置，必要時緊急插管。",
+      "減壓後送回手術室徹底止血，術後密切監測氣道。"
+    ],
+    "avoid": [
+      "送去做影像檢查延誤減壓",
+      "僅給類固醇或抗組織胺觀察"
+    ],
+    "consultation": [
+      "外科",
+      "麻醉科",
+      "耳鼻喉科"
+    ],
+    "disposition": "手術止血後加護或高依賴病房監測氣道。",
+    "followUp": [
+      "頸圍與呼吸狀態",
+      "血鈣與聲音恢復"
+    ],
+    "redFlags": [
+      "喘鳴加劇或血氧驟降",
+      "頸部再腫脹",
+      "意識改變"
+    ]
+  },
+  "explanation": "甲狀腺術後數小時頸部快速腫脹、滲血、聲音改變與喘鳴，是頸部血腫壓迫氣道的典型表現。低鈣抽搐會有麻木痙攣且血鈣低，過敏反應則有皮疹與黏膜腫脹。救命步驟是立即打開傷口減壓並處理氣道。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "骨科傷口照護注意事項",
+      "publisher": "中國醫藥大學附設醫院",
+      "url": "https://www.cmuh.cmu.edu.tw/HealthEdus/Detail?no=7348",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

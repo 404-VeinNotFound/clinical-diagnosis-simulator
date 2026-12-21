@@ -1,0 +1,263 @@
+{
+  "id": "emergency-catalog-emerg-abd-gi-16",
+  "version": 1,
+  "setting": "emergency",
+  "title": "右下腹痛合併發燒兩日",
+  "chiefComplaint": "「醫生，我右下邊肚子痛兩天了，還有點發燒，吃東西倒是還可以。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "abdomen",
+    "abdomen-gi",
+    "ct",
+    "diverticulitis",
+    "right-lower-quadrant-pain"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      70
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "中年患者因右下腹疼痛兩日就醫，伴隨發燒與食慾略降；疼痛位置較偏外側，沒有明顯噁心嘔吐，家人擔心是闌尾出了問題。",
+    "vitals": {
+      "temp": [
+        37.8,
+        38.6
+      ],
+      "hr": [
+        92,
+        108
+      ],
+      "sbp": [
+        118,
+        138
+      ],
+      "dbp": [
+        70,
+        86
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "疼痛位置與變化",
+        "cost": 5,
+        "result": "疼痛起初就在右下腹偏外側，沒有從肚臍周圍轉移過來，咳嗽或走路時會加重。"
+      },
+      {
+        "id": "history-2",
+        "label": "發燒與食慾",
+        "cost": 5,
+        "result": "兩天來體溫約 38 度上下，食慾稍差但仍能進食，沒有嘔吐。"
+      },
+      {
+        "id": "history-3",
+        "label": "排便習慣",
+        "cost": 5,
+        "result": "排便次數略增、偏軟，沒有血便或黏液便，也沒有腹瀉到脫水。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "過去曾在健檢大腸鏡被告知大腸有多個小憩室，沒有開過腹部手術。"
+      },
+      {
+        "id": "history-5",
+        "label": "泌尿與其他症狀",
+        "cost": 5,
+        "result": "小便正常、無頻尿灼熱，女性患者月經規律、無陰道出血。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "腹部觸診",
+        "cost": 10,
+        "result": "右下腹偏外側有局部壓痛與輕微反彈痛，麥氏點壓痛不明顯，腹部其餘柔軟。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腸音與腹壁",
+        "cost": 10,
+        "result": "腸音正常，無腹脹或板狀腹，咳嗽試驗僅引起右下腹輕痛。"
+      },
+      {
+        "id": "exam-3",
+        "label": "全身與生命徵象",
+        "cost": 10,
+        "result": "神智清楚，皮膚溫熱，無黃疸，毛細血管回填正常。"
+      },
+      {
+        "id": "exam-4",
+        "label": "泌尿與骨盆檢查",
+        "cost": 10,
+        "result": "肋脊角無敲痛，骨盆檢查無明顯子宮頸搖晃痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-emerg-abd-gi-16-diff-1",
+      "name": "急性闌尾炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-16-diff-2",
+      "name": "克隆氏症",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-16-diff-3",
+      "name": "感染性腸炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-16-diff-4",
+      "name": "盲腸癌",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "emerg-abd-gi-16",
+    "name": "右側大腸憩室炎",
+    "englishName": "Right-sided colonic diverticulitis",
+    "keyClues": [
+      "亞洲人右側憩室比例高",
+      "右下腹痛易誤認闌尾炎",
+      "發燒與CRP上升",
+      "CT升結腸憩室發炎而闌尾正常"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血液常規與 CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "白血球 13,800/µL，中性球比例上升，CRP 86 mg/L。",
+      "interpretation": "顯示急性細菌性發炎，但無法區分闌尾或大腸來源。"
+    },
+    {
+      "id": "inv-2",
+      "name": "尿液常規",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "尿液清澈，無膿尿、血尿或亞硝酸鹽。",
+      "interpretation": "較不支持泌尿道感染或結石造成的右下腹痛。"
+    },
+    {
+      "id": "inv-3",
+      "name": "肝腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "腎功能與電解質正常，肝功能無明顯異常。",
+      "interpretation": "作為輸液與顯影劑檢查前的安全評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "腹部顯影 CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 90,
+      "result": "升結腸一處憩室壁增厚、周圍脂肪浸潤，闌尾大小正常且無發炎，未見自由空氣或大型膿瘍。",
+      "interpretation": "影像定位發炎來源在升結腸憩室而非闌尾，並排除穿孔。"
+    },
+    {
+      "id": "inv-5",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "右下腹腸壁局部增厚，闌尾未見腫大，無游離腹水。",
+      "interpretation": "可輔助鑑別，但腸氣可能限制判讀。"
+    },
+    {
+      "id": "inv-6",
+      "name": "糞便潛血與培養",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 12,
+      "timeMinutes": 120,
+      "result": "潛血弱陽性，糞便培養未長出常見致病菌。",
+      "interpretation": "較不支持感染性腸炎，弱陽性需日後大腸鏡追蹤。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "禁食或清流質、靜脈輸液並給予止痛與退燒，密切觀察腹痛與生命徵象。",
+      "依嚴重度與影像結果給予涵蓋腸道菌的抗生素，並請外科與腸胃科共同評估是否需引流或手術。",
+      "若出現腹膜炎、穿孔或膿瘍擴大，立即升級處置。"
+    ],
+    "avoid": [
+      "避免在未排除穿孔前給予灌腸或強力瀉劑。",
+      "不要僅憑右下腹痛就直接安排闌尾切除而未做影像鑑別。"
+    ],
+    "consultation": [
+      "一般外科",
+      "腸胃科"
+    ],
+    "disposition": "住院觀察治療，症狀緩解後安排門診追蹤與大腸鏡。",
+    "followUp": [
+      "出院後數週安排大腸鏡排除腫瘤或其他大腸病變。",
+      "高纖飲食與排便習慣衛教，腹痛發燒再發時及早就醫。"
+    ],
+    "redFlags": [
+      "腹痛加劇擴散、板狀腹或高燒不退",
+      "嘔吐無法進食、血便或頭暈"
+    ]
+  },
+  "explanation": "亞洲族群右側大腸憩室並不少見，發炎時表現與闌尾炎高度重疊。偏外側壓痛、食慾相對保留、過去憩室病史，加上 CT 顯示升結腸憩室發炎而闌尾正常，是區分關鍵；同時必須排除穿孔、膿瘍與盲腸腫瘤，緩解後以大腸鏡追蹤。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "肚子左邊痛、右邊痛原因與看什麼科",
+      "publisher": "青心診所",
+      "url": "https://clarityheartclinic.com.tw/gastroenterology/abdominal/left-right",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-20",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例情節為合成原創，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄的主題、關鍵線索與來源方向合成原創病例，病患情節為虛構且已去識別化，未複製來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

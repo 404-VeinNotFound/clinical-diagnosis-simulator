@@ -1,0 +1,263 @@
+{
+  "id": "emergency-catalog-em-inf-20",
+  "version": 1,
+  "setting": "emergency",
+  "title": "長者發燒腹瀉後頭痛意識混亂",
+  "chiefComplaint": "「醫生，我爸爸吃了冷藏即食食品後發燒拉肚子，現在頭痛、講話混亂。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "confusion",
+    "elderly",
+    "foodborne",
+    "infection",
+    "meningitis"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      95
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡患者食用冷藏即食食品後發燒腹瀉，繼而頭痛、意識混亂與頸部僵硬，家人送醫。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.8
+      ],
+      "hr": [
+        104,
+        128
+      ],
+      "sbp": [
+        98,
+        124
+      ],
+      "dbp": [
+        60,
+        78
+      ],
+      "spo2": [
+        94,
+        99
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "飲食史",
+        "cost": 5,
+        "result": "三天前食用冷藏即食肉品與生菜沙拉，未充分加熱。"
+      },
+      {
+        "id": "history-2",
+        "label": "腸胃症狀",
+        "cost": 5,
+        "result": "先腹瀉腹痛兩天，之後發燒加劇。"
+      },
+      {
+        "id": "history-3",
+        "label": "神經症狀",
+        "cost": 5,
+        "result": "今日頭痛、意識混亂、說話語無倫次，步態不穩。"
+      },
+      {
+        "id": "history-4",
+        "label": "免疫狀態",
+        "cost": 5,
+        "result": "糖尿病與長期類固醇使用，免疫功能低下。"
+      },
+      {
+        "id": "history-5",
+        "label": "接觸者",
+        "cost": 5,
+        "result": "家人同食者僅輕微腹瀉，無人意識改變。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "神經檢查",
+        "cost": 10,
+        "result": "意識混亂、頸部僵硬，克氏徵象陽性，無局部無力。"
+      },
+      {
+        "id": "exam-2",
+        "label": "全身外觀",
+        "cost": 10,
+        "result": "皮膚溫熱、倦怠，黏膜乾燥。"
+      },
+      {
+        "id": "exam-3",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部柔軟輕壓痛，腸音活躍。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心跳快、雙肺清晰，血壓偏低。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-inf-20-diff-1",
+      "name": "其他細菌腦膜炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-20-diff-2",
+      "name": "食物中毒",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-em-inf-20-diff-3",
+      "name": "病毒腸胃炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-em-inf-20-diff-4",
+      "name": "中風",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "em-inf-20",
+    "name": "李斯特菌症併腦膜炎",
+    "englishName": "Listeriosis with meningitis",
+    "keyClues": [
+      "冷藏即食食品",
+      "長者/孕婦/免疫低下",
+      "菌血症腦膜炎"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 1440,
+      "result": "血液培養革蘭氏陽性桿菌，鑑定為李斯特菌。",
+      "interpretation": "菌血症確診，抗生素前抽取。"
+    },
+    {
+      "id": "inv-2",
+      "name": "腰椎穿刺腦脊髓液",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 240,
+      "result": "腦脊髓液白血球上升、蛋白高、葡萄糖低，革蘭氏染色見陽性桿菌。",
+      "interpretation": "細菌性腦膜炎圖像，需與其他病原區分。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血液常規與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "白血球上升，乳酸 3.2 mmol/L，肌酸酐輕升。",
+      "interpretation": "敗血症與器官功能評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "頭部 CT",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 60,
+      "result": "無出血或大片梗塞，無明顯水腫。",
+      "interpretation": "意識改變者腰椎穿刺前安全評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "糞便檢查",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 12,
+      "timeMinutes": 720,
+      "result": "糞便培養未長出常見腸道病原。",
+      "interpretation": "降低一般食物中毒可能性。"
+    },
+    {
+      "id": "inv-6",
+      "name": "電解質與肝腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 12,
+      "timeMinutes": 60,
+      "result": "鈉離子偏低，腎功能輕度受損。",
+      "interpretation": "支持治療與藥物安全評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "抽培養後立即經驗性腦膜炎治療，必須涵蓋 ampicillin 以覆蓋此病原。",
+      "敗血症復甦、監測意識與呼吸，依法通報並做飲食調查。",
+      "孕婦或免疫低下者請相關專科共同照護。"
+    ],
+    "avoid": [
+      "避免只用頭孢子素而漏掉不被涵蓋的病原。",
+      "不要把意識混亂只歸因於脫水而延遲腦膜炎評估。"
+    ],
+    "consultation": [
+      "感染科",
+      "神經科",
+      "加護病房"
+    ],
+    "disposition": "住院治療，意識不佳者加護監測。",
+    "followUp": [
+      "完成完整療程並追蹤神經功能，食品保存衛教。",
+      "高風險族群避免冷藏即食食品未加熱食用。"
+    ],
+    "redFlags": [
+      "意識惡化、抽搐或呼吸困難",
+      "高燒不退或血壓下降"
+    ]
+  },
+  "explanation": "長者或免疫低下者食用冷藏即食食品後先腸胃症狀、繼而菌血症與腦膜炎，符合李斯特菌症；經驗性治療若只用頭孢子素會漏掉此病原，必須加入 ampicillin。需與其他細菌腦膜炎、食物中毒與中風區分，並通報調查飲食來源。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "不可不知的李斯特菌",
+      "publisher": "苗栗縣政府衛生局",
+      "url": "https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=258255",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例情節為合成原創，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄的主題、關鍵線索與來源方向合成原創病例，病患情節為虛構且已去識別化，未複製來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

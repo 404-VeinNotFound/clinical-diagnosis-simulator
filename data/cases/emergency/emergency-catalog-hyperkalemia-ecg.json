@@ -1,0 +1,291 @@
+{
+  "id": "emergency-catalog-hyperkalemia-ecg",
+  "version": 1,
+  "setting": "emergency",
+  "title": "無力心跳慢合併腎衰竭",
+  "chiefComplaint": "「我這幾天全身無力、心跳很慢，洗腎時間還沒到，胸口悶悶的。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "電解質",
+    "心跳過緩",
+    "腎衰竭",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "末期腎病變洗腎",
+      "糖尿病"
+    ],
+    "medications": [
+      "降血壓藥（ACE 抑制劑）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "洗腎病人錯過透析後全身無力、心跳緩慢送醫，心電圖異常，血壓偏低。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.0
+      ],
+      "hr": [
+        38,
+        56
+      ],
+      "sbp": [
+        96,
+        124
+      ],
+      "dbp": [
+        54,
+        74
+      ],
+      "spo2": [
+        93,
+        98
+      ],
+      "rr": [
+        14,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "透析病程",
+        "cost": 5,
+        "result": "錯過兩次洗腎，尿量幾乎沒有，體重增加。"
+      },
+      {
+        "id": "h2",
+        "label": "症狀",
+        "cost": 5,
+        "result": "全身無力、心跳慢、胸悶、輕微喘。"
+      },
+      {
+        "id": "h3",
+        "label": "飲食藥物",
+        "cost": 5,
+        "result": "近期吃香蕉與低鹽鹽替代品，服用 ACE 抑制劑。"
+      },
+      {
+        "id": "h4",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "噁心、肌肉無力，無胸痛放射。"
+      },
+      {
+        "id": "h5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "糖尿病腎病變洗腎三年。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "心臟聽診",
+        "cost": 10,
+        "result": "心跳緩慢規律，無明顯雜音。"
+      },
+      {
+        "id": "e2",
+        "label": "肌力檢查",
+        "cost": 10,
+        "result": "四肢無力對稱，腱反射減弱。"
+      },
+      {
+        "id": "e3",
+        "label": "水分狀態",
+        "cost": 10,
+        "result": "輕微水腫，頸靜脈怒張，肺底囉音。"
+      },
+      {
+        "id": "e4",
+        "label": "意識",
+        "cost": 10,
+        "result": "清醒疲倦，定向感正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-hyperkalemia-ecg-diff-1",
+      "name": "完全心阻斷",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與完全心阻斷重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-hyperkalemia-ecg-diff-2",
+      "name": "心肌梗塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與心肌梗塞重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-hyperkalemia-ecg-diff-3",
+      "name": "藥物中毒",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與藥物中毒重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-hyperkalemia-ecg-diff-4",
+      "name": "低體溫",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與低體溫重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hyperkalemia-ecg",
+    "name": "高血鉀心電圖異常",
+    "englishName": "Hyperkalemia ECG changes",
+    "keyClues": [
+      "鉀6.8",
+      "ECG變化",
+      "酸血"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "血鉀 6.8 mmol/L，肌酸酐與尿素氮高。",
+      "interpretation": "嚴重高血鉀需立即處理。"
+    },
+    {
+      "id": "inv-2",
+      "name": "ECG 連續監測",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "高尖 T 波、P 波變平、QRS 增寬，心跳緩慢。",
+      "interpretation": "高血鉀心臟毒性徵象。"
+    },
+    {
+      "id": "inv-3",
+      "name": "靜脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "代謝性酸中毒。",
+      "interpretation": "酸血加重鉀離子外移。"
+    },
+    {
+      "id": "inv-4",
+      "name": "鈣磷與血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "鈣偏低，血糖偏高。",
+      "interpretation": "影響膜穩定與胰島素治療監測。"
+    },
+    {
+      "id": "inv-5",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "肺血管紋路增加，輕微肺水腫。",
+      "interpretation": "水分過多評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "藥物與飲食核對",
+      "category": "history",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "ACE 抑制劑與高鉀飲食、錯過透析。",
+      "interpretation": "多重誘因需一併處理。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即心電監測，給鈣劑穩定心肌膜（依醫囑），並以胰島素葡萄糖等措施將鉀移入細胞。",
+      "安排緊急透析移除鉀與水分，停用升鉀藥物。",
+      "頻繁監測血鉀、血糖與心電圖，處理酸中毒。"
+    ],
+    "avoid": [
+      "不要只給移鉀治療而不安排移除鉀",
+      "避免給含鉀輸液或升鉀藥物"
+    ],
+    "consultation": [
+      "腎臟科",
+      "心臟內科"
+    ],
+    "disposition": "加護或密切監測病房，緊急透析",
+    "followUp": [
+      "透析規律與飲食衛教",
+      "藥物調整"
+    ],
+    "redFlags": [
+      "心跳更慢或心律不整",
+      "胸悶喘加劇",
+      "無力惡化"
+    ]
+  },
+  "explanation": "洗腎錯過透析、高鉀飲食與 ACE 抑制劑，加上無力心跳慢、ECG 高尖 T 寬 QRS 與鉀 6.8，確立高血鉀心臟毒性。鈣穩定膜、移鉀與緊急透析移除為三步驟。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2019 台灣急診醫學會可信賴專業活動(EPAs)第一版",
+      "publisher": "台灣急診醫學會",
+      "url": "https://tsem.blob.core.windows.net/newscontainer/%E5%8F%B0%E7%81%A3%E6%80%A5%E8%A8%BA%E9%86%AB%E5%AD%B8%E6%9C%83EPAs(%E5%85%AC%E5%91%8A).pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

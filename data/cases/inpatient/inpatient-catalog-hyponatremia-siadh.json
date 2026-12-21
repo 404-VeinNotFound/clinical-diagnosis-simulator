@@ -1,0 +1,292 @@
+{
+  "id": "inpatient-catalog-hyponatremia-siadh",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "肺炎住院噁心混亂血鈉低",
+  "chiefComplaint": "肺炎住院病人變得噁心混亂，血鈉只有 122，看起來不缺水。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "低血鈉",
+    "肺炎",
+    "混亂",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      88
+    ],
+    "sex": "any",
+    "background": [
+      "肺炎"
+    ],
+    "medications": [
+      "抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "肺炎治療中的住院病人噁心、注意力差、輕度混亂，血鈉 122 mmol/L，臨床等容積，無明顯水腫或脫水。",
+    "vitals": {
+      "temp": [
+        37.2,
+        38.0
+      ],
+      "hr": [
+        88,
+        106
+      ],
+      "sbp": [
+        116,
+        138
+      ],
+      "dbp": [
+        64,
+        82
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "意識變化",
+        "cost": 5,
+        "result": "兩天噁心、頭痛、注意力不集中，家屬說反應變慢。"
+      },
+      {
+        "id": "h2",
+        "label": "水分狀態",
+        "cost": 5,
+        "result": "口渴正常，無腹瀉嘔吐，尿量正常。"
+      },
+      {
+        "id": "h3",
+        "label": "用藥狀況",
+        "cost": 5,
+        "result": "未使用利尿劑，近期無新藥。"
+      },
+      {
+        "id": "h4",
+        "label": "肺部病程",
+        "cost": 5,
+        "result": "肺炎治療中，咳嗽發燒逐漸改善。"
+      },
+      {
+        "id": "h5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "無抽搐、無明顯水腫或呼吸困難。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "容積評估",
+        "cost": 10,
+        "result": "黏膜濕潤，皮膚彈性正常，無水腫，頸靜脈正常。"
+      },
+      {
+        "id": "e2",
+        "label": "神經檢查",
+        "cost": 10,
+        "result": "輕度混亂，無局部神經缺損。"
+      },
+      {
+        "id": "e3",
+        "label": "肺部檢查",
+        "cost": 10,
+        "result": "右下肺囉音，呼吸稍快。"
+      },
+      {
+        "id": "e4",
+        "label": "全身評估",
+        "cost": 10,
+        "result": "血壓正常，無姿勢性頭暈。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-hyponatremia-siadh-diff-1",
+      "name": "利尿劑",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hyponatremia-siadh-diff-2",
+      "name": "低血容",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hyponatremia-siadh-diff-3",
+      "name": "心衰竭",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hyponatremia-siadh-diff-4",
+      "name": "腎上腺低下",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hyponatremia-siadh",
+    "name": "SIAD低血鈉",
+    "englishName": "SIAD hyponatremia",
+    "keyClues": [
+      "尿滲透壓高",
+      "尿鈉高",
+      "甲狀腺腎上腺正常"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "血漿與尿滲透壓",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血漿滲透壓低，尿滲透壓不適當偏高。",
+      "interpretation": "腎臟未適當排出自由水。"
+    },
+    {
+      "id": "inv2",
+      "name": "尿鈉",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "尿鈉偏高。",
+      "interpretation": "等容積下支持抗利尿激素作用。"
+    },
+    {
+      "id": "inv3",
+      "name": "甲狀腺與腎上腺功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "TSH 與皮質醇正常。",
+      "interpretation": "排除內分泌原因。"
+    },
+    {
+      "id": "inv4",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血鈉 122，腎功能正常，血糖正常。",
+      "interpretation": "真性低血鈉，非高血糖假象。"
+    },
+    {
+      "id": "inv5",
+      "name": "藥物檢視",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "無利尿劑或已知誘因藥。",
+      "interpretation": "減少藥物性原因。"
+    },
+    {
+      "id": "inv6",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "肺炎浸潤改善中。",
+      "interpretation": "肺部感染為可能誘因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "限制自由水攝取，治療肺炎並停用可能誘因。",
+      "若症狀嚴重或惡化，依專科指導使用高張食鹽水。",
+      "頻繁監測血鈉，控制矯正速度避免過快。"
+    ],
+    "avoid": [
+      "大量給予低張輸液",
+      "快速把血鈉矯正到正常",
+      "未查尿滲透壓就大量輸生理食鹽水"
+    ],
+    "consultation": [
+      "腎臟科",
+      "胸腔科"
+    ],
+    "disposition": "住院監測意識與血鈉，肺炎改善後評估限水與門診追蹤。",
+    "followUp": [
+      "血鈉矯正速度",
+      "意識與噁心",
+      "水分攝取紀錄"
+    ],
+    "redFlags": [
+      "抽搐、意識惡化",
+      "血鈉快速上升",
+      "呼吸困難"
+    ]
+  },
+  "explanation": "等容積、血鈉 122、尿滲透壓與尿鈉偏高，甲狀腺腎上腺正常，合併肺炎，符合 SIAD 低血鈉。利尿劑、低血容、心衰竭與腎上腺低下較不符合容積與檢驗。處置為限水、治療病因、嚴重症狀高張食鹽水並控制矯正速度。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "體液與電解質衛教平台",
+      "publisher": "財團法人陳萬裕教授學術基金會",
+      "url": "https://www.chenwy-kidney.org.tw/h/data?key=n6q0y&set=8&page=2",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "id": "inpatient-catalog-peripheral-iv-phlebitis-bacteremia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "靜脈留置處紅痛化膿與寒顫",
+  "chiefComplaint": "「打針的地方紅腫流膿，還一直發燒發冷。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "管路/導管",
+    "住院併發症",
+    "臨床推理"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "住院靜脈治療",
+      "糖尿病"
+    ],
+    "medications": [
+      "周邊靜脈留置針多日"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "周邊靜脈留置多日的住院病患，留置處沿靜脈紅痛化膿，合併發燒寒顫，團隊評估感染源與菌血症。",
+    "vitals": {
+      "temp": [
+        38.6,
+        39.5
+      ],
+      "hr": [
+        106,
+        124
+      ],
+      "sbp": [
+        104,
+        126
+      ],
+      "dbp": [
+        60,
+        78
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "留置時間",
+        "cost": 5,
+        "result": "同一留置針已多日未更換。"
+      },
+      {
+        "id": "h2",
+        "label": "局部症狀",
+        "cost": 5,
+        "result": "紅痛、化膿，沿靜脈紅線延伸。"
+      },
+      {
+        "id": "h3",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "發燒寒顫。"
+      },
+      {
+        "id": "h4",
+        "label": "其他感染源",
+        "cost": 5,
+        "result": "無咳嗽、排尿疼痛或腹痛。"
+      },
+      {
+        "id": "h5",
+        "label": "免疫狀態",
+        "cost": 5,
+        "result": "糖尿病，血糖控制不佳。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "留置處檢查",
+        "cost": 10,
+        "result": "紅腫壓痛、膿液，沿靜脈條索。"
+      },
+      {
+        "id": "e2",
+        "label": "患肢腫脹",
+        "cost": 10,
+        "result": "輕度腫脹，無整肢明顯水腫。"
+      },
+      {
+        "id": "e3",
+        "label": "心臟聽診",
+        "cost": 10,
+        "result": "無新心雜音。"
+      },
+      {
+        "id": "e4",
+        "label": "其他部位",
+        "cost": 10,
+        "result": "肺腹檢查無感染徵象。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-peripheral-iv-phlebitis-bacteremia-diff-1",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-peripheral-iv-phlebitis-bacteremia-diff-2",
+      "name": "深部血栓",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-peripheral-iv-phlebitis-bacteremia-diff-3",
+      "name": "其他菌血症源",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-peripheral-iv-phlebitis-bacteremia-diff-4",
+      "name": "藥疹",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "peripheral-iv-phlebitis-bacteremia",
+    "name": "周邊靜脈炎合併菌血症",
+    "englishName": "Peripheral IV phlebitis with bacteremia",
+    "keyClues": [
+      "留置過久",
+      "沿靜脈紅線",
+      "金黃色葡萄球菌風險",
+      "沿靜脈紅線化膿",
+      "菌血症合併寒顫"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "周邊血液培養（拔管前）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "培養長出金黃色葡萄球菌。",
+      "interpretation": "證實菌血症並指導治療。"
+    },
+    {
+      "id": "inv-2",
+      "name": "局部膿液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "與血液菌種一致。",
+      "interpretation": "支持留置處為來源。"
+    },
+    {
+      "id": "inv-3",
+      "name": "局部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "靜脈周圍積液/膿瘍小範圍。",
+      "interpretation": "評估引流必要。"
+    },
+    {
+      "id": "inv-4",
+      "name": "CBC、CRP 與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "白血球與 CRP 上升。",
+      "interpretation": "嚴重度與藥物劑量。"
+    },
+    {
+      "id": "inv-5",
+      "name": "心臟超音波（依菌種）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "未見明顯贅生物，需追蹤。",
+      "interpretation": "金黃色葡萄球菌菌血症需排除心內膜炎。"
+    },
+    {
+      "id": "inv-6",
+      "name": "重複血培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "追蹤清除情形。",
+      "interpretation": "決定療程與深部感染評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即拔除留置針並留培養，依嚴重度給抗生素",
+      "評估膿瘍引流與深部感染，通知感控紀錄",
+      "重複血培養並依菌種安排心臟超音波等評估"
+    ],
+    "disposition": "住院病房監測，敗血症徵象升級照護",
+    "avoid": [
+      "勿保留化膿留置針繼續輸液",
+      "勿將金黃色葡萄球菌血培養視為污染"
+    ],
+    "consultation": [
+      "感染科",
+      "感控團隊",
+      "外科（膿瘍時）"
+    ],
+    "followUp": [
+      "血培養清除與療程規劃",
+      "留置針更換流程稽核"
+    ],
+    "redFlags": [
+      "低血壓、意識改變",
+      "持續菌血症、新心雜音或背痛"
+    ]
+  },
+  "explanation": "周邊留置過久、沿靜脈紅痛化膿合併寒顫與金黃色葡萄球菌菌血症，符合靜脈炎合併菌血症。蜂窩性組織炎範圍較瀰漫；深部血栓腫脹為主；他源菌血症與藥疹證據不足。拔管、抗生素與深部感染評估為重點。",
+  "sources": [
+    {
+      "title": "醫療照護相關感染監測定義",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/cc55716e-e815-4677-8a32-40c902c6d793.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

@@ -1,0 +1,294 @@
+{
+  "id": "emergency-catalog-emerg-abd-gi-09",
+  "version": 1,
+  "setting": "emergency",
+  "title": "肝硬化突發大量嘔鮮血黑便",
+  "chiefComplaint": "「他有肝硬化，剛剛吐了一大口鮮血，整個人軟掉。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腹部",
+    "消化道出血",
+    "肝硬化"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "肝硬化",
+      "腹水"
+    ],
+    "medications": [
+      "利尿劑",
+      "乙型阻斷劑（不規則）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "肝硬化患者突發大量嘔鮮血與黑便，合併腹水、黃疸、脾腫大，血壓下降，家屬緊急送醫。",
+    "vitals": {
+      "temp": [
+        36.3,
+        37.2
+      ],
+      "hr": [
+        110,
+        140
+      ],
+      "sbp": [
+        80,
+        105
+      ],
+      "dbp": [
+        45,
+        65
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "出血表現",
+        "cost": 5,
+        "result": "突發大量嘔鮮血，之後黑便，頭暈無力。"
+      },
+      {
+        "id": "history-2",
+        "label": "肝病史",
+        "cost": 5,
+        "result": "肝硬化多年，腹水黃疸，曾被告知食道靜脈曲張。"
+      },
+      {
+        "id": "history-3",
+        "label": "誘因",
+        "cost": 5,
+        "result": "近期飲酒，乙型阻斷劑不規則服用。"
+      },
+      {
+        "id": "history-4",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "腹脹、尿量減少，意識較遲鈍。"
+      },
+      {
+        "id": "history-5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "無劇烈腹痛，無先劇烈嘔吐。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "灌流與意識",
+        "cost": 10,
+        "result": "蒼白濕冷，嗜睡反應慢。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹水膨脹，脾腫大，蜘蛛痣與掌紅斑。"
+      },
+      {
+        "id": "exam-3",
+        "label": "黃疸與皮膚",
+        "cost": 10,
+        "result": "鞏膜黃疸，瘀斑易見。"
+      },
+      {
+        "id": "exam-4",
+        "label": "肛門指診",
+        "cost": 10,
+        "result": "黑便合併鮮血。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-emerg-abd-gi-09-diff-1",
+      "name": "消化性潰瘍出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "嘔血黑便可重疊"
+      ],
+      "opposingFeatures": [
+        "肝硬化門脈高壓與大量無痛嘔血更指向曲張"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-09-diff-2",
+      "name": "Mallory-Weiss撕裂",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "嘔血可重疊"
+      ],
+      "opposingFeatures": [
+        "無嘔吐在前、出血量大"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-09-diff-3",
+      "name": "胃靜脈曲張出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "曲張出血可重疊"
+      ],
+      "opposingFeatures": [
+        "胃鏡定位區分食道或胃"
+      ]
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-09-diff-4",
+      "name": "Dieulafoy病灶",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "大量出血需考慮"
+      ],
+      "opposingFeatures": [
+        "胃鏡檢查定位"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "emerg-abd-gi-09",
+    "name": "食道靜脈曲張破裂出血",
+    "englishName": "Esophageal variceal bleeding",
+    "keyClues": [
+      "已知肝硬化與門脈高壓徵象",
+      "大量無痛嘔血",
+      "血小板低與凝血異常",
+      "腹水或肝性腦病變"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "CBC、凝血與血型交叉配血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血紅素下降，血小板低，凝血延長。",
+      "interpretation": "出血與肝功能評估，備血。"
+    },
+    {
+      "id": "inv-2",
+      "name": "肝腎功能、電解質與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "膽紅素高，白蛋白低，腎功能上升，乳酸高。",
+      "interpretation": "器官功能與預後評估。"
+    },
+    {
+      "id": "inv-3",
+      "name": "心電圖與血氧監測",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "竇性心搏過速，血氧邊緣。",
+      "interpretation": "休克與氣道風險監測。"
+    },
+    {
+      "id": "inv-4",
+      "name": "緊急胃鏡（穩定氣道血流後）",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 90,
+      "result": "食道靜脈曲張出血，經結紮止血。",
+      "interpretation": "定位並治療出血。"
+    },
+    {
+      "id": "inv-5",
+      "name": "腹部超音波（穩定後）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "肝硬化脾腫大腹水，門脈擴張。",
+      "interpretation": "門脈高壓評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血氨與感染評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血氨上升，感染指標待回。",
+      "interpretation": "肝性腦病變與感染誘因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "保護氣道、限制性輸血與輸液、連續監測，避免過量擴容",
+      "血管收縮劑與預防性抗生素依醫囑，矯正凝血評估",
+      "內視鏡結紮，難控制時球囊壓迫、TIPS 或轉診評估"
+    ],
+    "avoid": [
+      "避免過量輸液輸血升高門脈壓",
+      "不可延誤氣道評估與胃鏡止血"
+    ],
+    "consultation": [
+      "腸胃科",
+      "重症醫學",
+      "放射科",
+      "肝臟移植團隊（依情境）"
+    ],
+    "disposition": "住院至加護病房",
+    "followUp": [
+      "曲張再出血預防與乙型阻斷劑",
+      "肝硬化併發症追蹤"
+    ],
+    "redFlags": [
+      "再次大量嘔血",
+      "意識惡化呼吸困難",
+      "尿量減少腹痛發燒"
+    ]
+  },
+  "explanation": "肝硬化門脈高壓、腹水黃疸脾腫大與大量無痛嘔血，典型為食道靜脈曲張破裂出血，血小板低凝血異常支持肝病背景。潰瘍與 Mallory-Weiss 需胃鏡區分。處置是氣道保護、限制性復甦、血管收縮劑抗生素與內視鏡結紮，難控制時 TIPS。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Esophageal Varices and Bleeding 食道靜脈曲張及出血",
+      "publisher": "中國醫藥大學附設醫院",
+      "url": "https://www.cmuh.cmu.edu.tw/HealthEdus/Detail?no=5847",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與情境均為虛構合成，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與用藥處置原則。"
+  }
+}

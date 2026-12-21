@@ -1,0 +1,289 @@
+{
+  "id": "inpatient-catalog-metformin-lactic-acidosis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "腎損傷後腹痛呼吸急促嚴重酸血症",
+  "chiefComplaint": "肚子痛、喘得很厲害，整個人很虛弱。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "藥物不良反應",
+    "乳酸中毒",
+    "腎損傷",
+    "重症"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "糖尿病",
+      "急性腎損傷"
+    ],
+    "medications": [
+      "口服降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "糖尿病長期服用口服降血糖藥，因脫水急性腎損傷住院，今晨腹痛、呼吸急促、血壓偏低，血氣嚴重酸血症。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.0
+      ],
+      "hr": [
+        112,
+        134
+      ],
+      "sbp": [
+        88,
+        110
+      ],
+      "dbp": [
+        50,
+        68
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        28,
+        38
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "用藥背景",
+        "cost": 5,
+        "result": "長期服用該口服藥，腎功能惡化後未停藥。"
+      },
+      {
+        "id": "h2",
+        "label": "誘因",
+        "cost": 5,
+        "result": "數日腹瀉食慾差、進水少，尿量減少。"
+      },
+      {
+        "id": "h3",
+        "label": "症狀",
+        "cost": 5,
+        "result": "腹痛、噁心、呼吸深快、全身無力。"
+      },
+      {
+        "id": "h4",
+        "label": "血糖",
+        "cost": 5,
+        "result": "血糖僅中度升高，無多尿口渴加重。"
+      },
+      {
+        "id": "h5",
+        "label": "其他",
+        "cost": 5,
+        "result": "無飲酒中毒，無胸痛，輕微發燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "呼吸",
+        "cost": 10,
+        "result": "深快呼吸，肺部清澈。"
+      },
+      {
+        "id": "e2",
+        "label": "灌流",
+        "cost": 10,
+        "result": "四肢涼、血壓偏低、意識倦怠。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部",
+        "cost": 10,
+        "result": "瀰漫壓痛，無反彈痛，腸音弱。"
+      },
+      {
+        "id": "e4",
+        "label": "容量",
+        "cost": 10,
+        "result": "黏膜乾燥，尿量少。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-metformin-lactic-acidosis-diff-1",
+      "name": "敗血性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-metformin-lactic-acidosis-diff-2",
+      "name": "腸缺血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-metformin-lactic-acidosis-diff-3",
+      "name": "DKA",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-metformin-lactic-acidosis-diff-4",
+      "name": "中毒",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "metformin-lactic-acidosis",
+    "name": "Metformin 相關乳酸中毒",
+    "englishName": "Metformin-associated lactic acidosis",
+    "keyClues": [
+      "高乳酸",
+      "陰離子間隙大",
+      "AKI 背景"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "pH 7.05，HCO3- 6 mmol/L，PaCO2 18 mmHg。",
+      "interpretation": "嚴重代謝性酸中毒合併呼吸代償。"
+    },
+    {
+      "id": "inv2",
+      "name": "乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "乳酸14 mmol/L，明顯升高。",
+      "interpretation": "乳酸累積解釋高陰離子間隙。"
+    },
+    {
+      "id": "inv3",
+      "name": "電解質與陰離子間隙",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "陰離子間隙32，鉀偏高。",
+      "interpretation": "高間隙酸中毒需緊急處理。"
+    },
+    {
+      "id": "inv4",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐大幅上升，尿量少。",
+      "interpretation": "藥物清除下降與酸排泄受阻。"
+    },
+    {
+      "id": "inv5",
+      "name": "血糖與酮體",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血糖中度升高，酮體陰性。",
+      "interpretation": "較不支持酮酸主因。"
+    },
+    {
+      "id": "inv6",
+      "name": "感染與灌流評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "培養送檢，影像無腸缺血明確證據。",
+      "interpretation": "仍需排除敗血症與腸缺血並行。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用可疑口服藥，轉加護監測氣道與血流動力",
+      "支持治療：輸液、灌流與電解質管理，避免加重酸血症因素",
+      "腎臟科緊急評估血液透析適應症，處理腎損傷誘因"
+    ],
+    "disposition": "轉加護病房，腎臟科共同照護並評估透析",
+    "avoid": [
+      "避免繼續該藥或腎毒性藥物",
+      "避免只給碳酸氫鈉而延誤透析評估"
+    ],
+    "consultation": [
+      "腎臟科",
+      "重症醫學",
+      "內分泌科"
+    ],
+    "followUp": [
+      "乳酸、血氣、腎功能趨勢",
+      "康復後降血糖藥重新評估"
+    ],
+    "redFlags": [
+      "意識惡化",
+      "血壓持續下降",
+      "高鉀或心律不整"
+    ]
+  },
+  "explanation": "急性腎損傷使藥物累積並干擾乳酸代謝，形成嚴重高乳酸、高陰離子間隙酸中毒；酮體陰性與血糖不高有助區分酮酸。敗血症與腸缺血仍須並行排除。停藥、支持治療與透析評估是核心。",
+  "sources": [
+    {
+      "title": "藥品嚴重不良反應通報辦法",
+      "publisher": "衛生福利部食品藥物管理署",
+      "url": "https://www.fda.gov.tw:443/TC/lawContent.aspx?cid=55&id=3568",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

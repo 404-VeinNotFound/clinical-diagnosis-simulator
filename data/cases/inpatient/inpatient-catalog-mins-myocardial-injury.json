@@ -1,0 +1,265 @@
+{
+  "id": "inpatient-catalog-mins-myocardial-injury",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後無胸痛但心肌酵素上升",
+  "chiefComplaint": "護理師：「病患沒有胸痛，但術後追蹤的troponin上升了。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心臟",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "冠心病風險",
+      "高血壓",
+      "糖尿病"
+    ],
+    "medications": [
+      "降血壓藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高風險年長病患非心臟手術後第1天，無胸痛，例行troponin上升，術中曾低血壓與貧血。",
+    "vitals": {
+      "temp": [
+        36.7,
+        37.5
+      ],
+      "hr": [
+        88,
+        108
+      ],
+      "sbp": [
+        102,
+        128
+      ],
+      "dbp": [
+        58,
+        78
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        17,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "胸痛症狀",
+        "cost": 5,
+        "result": "無胸痛或放射痛，僅傷口痛。"
+      },
+      {
+        "id": "h2",
+        "label": "手術經過",
+        "cost": 5,
+        "result": "非心臟重大手術，術中血壓曾下降。"
+      },
+      {
+        "id": "h3",
+        "label": "喘與心悸",
+        "cost": 5,
+        "result": "輕喘，無心悸暈厥。"
+      },
+      {
+        "id": "h4",
+        "label": "出血與貧血",
+        "cost": 5,
+        "result": "術後血紅素下降，傷口少量滲血。"
+      },
+      {
+        "id": "h5",
+        "label": "心臟病史",
+        "cost": 5,
+        "result": "有高血壓糖尿病，無近期心絞痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "心臟檢查",
+        "cost": 10,
+        "result": "心跳稍快，節律規則。"
+      },
+      {
+        "id": "e2",
+        "label": "肺部檢查",
+        "cost": 10,
+        "result": "肺底呼吸音稍弱，無明顯囉音。"
+      },
+      {
+        "id": "e3",
+        "label": "灌流狀態",
+        "cost": 10,
+        "result": "末梢溫暖，尿量尚可。"
+      },
+      {
+        "id": "e4",
+        "label": "傷口檢查",
+        "cost": 10,
+        "result": "傷口少量滲血，無血腫擴大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-mins-myocardial-injury-diff-1",
+      "name": "心肌梗塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-mins-myocardial-injury-diff-2",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-mins-myocardial-injury-diff-3",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-mins-myocardial-injury-diff-4",
+      "name": "心衰竭",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "mins-myocardial-injury",
+    "name": "非心臟手術後心肌損傷",
+    "englishName": "Myocardial injury after noncardiac surgery",
+    "keyClues": [
+      "非心臟手術後troponin上升",
+      "無典型胸痛",
+      "高心血管風險",
+      "低血壓/貧血誘因"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "連續troponin趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "troponin上升後逐步下降。",
+      "interpretation": "符合急性心肌損傷型態，需判讀幅度與趨勢。"
+    },
+    {
+      "id": "inv-2",
+      "name": "12導程ECG",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "無ST上升，輕度非特異ST-T變化。",
+      "interpretation": "無STEMI證據，但不能排除缺血。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血紅素與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 35,
+      "result": "血紅素較術前下降，乳酸正常。",
+      "interpretation": "貧血可能增加心肌氧供需失衡。"
+    },
+    {
+      "id": "inv-4",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "肌酸酐輕升，鉀正常。",
+      "interpretation": "腎功能影響troponin判讀與藥物。"
+    },
+    {
+      "id": "inv-5",
+      "name": "BNP與胸部X光",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 40,
+      "result": "BNP輕升，肺部無明顯水腫。",
+      "interpretation": "心衰竭較不像主因。"
+    },
+    {
+      "id": "inv-6",
+      "name": "心臟超音波（依心臟科評估）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 45,
+      "result": "左心功能大致保留，無明顯新局部壁運動異常。",
+      "interpretation": "協助區分供需失衡與斑塊事件。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "通知心臟科與原手術團隊，監測心律血壓血氧",
+      "校正低血壓、貧血、缺氧、心跳快等供需誘因",
+      "評估抗血小板/statin等次級預防與出血風險"
+    ],
+    "disposition": "病房心律監測，視趨勢升級",
+    "avoid": [
+      "勿因無胸痛就忽略troponin上升",
+      "勿未評估出血就給予強效抗血栓治療"
+    ],
+    "consultation": [
+      "心臟科",
+      "原手術團隊/麻醉科"
+    ],
+    "followUp": [
+      "troponin、ECG與血紅素趨勢",
+      "出院後心血管風險管理"
+    ],
+    "redFlags": [
+      "胸痛、喘或心律不整",
+      "血壓下降、血氧下降"
+    ]
+  },
+  "explanation": "非心臟手術後troponin上升即使無胸痛，也代表心肌損傷並與預後相關，常由低血壓貧血等供需失衡誘發。心肌梗塞需缺血症狀/ECG/影像證據；肺栓塞有突發喘低血氧；敗血症有感染源；心衰竭有充血徵象。重點是找誘因、心臟科評估與出血平衡。",
+  "sources": [
+    {
+      "title": "外科病人手術前後心血管風險評估及內科處理",
+      "publisher": "內科學誌",
+      "url": "http://211-20-8-125.hinet-ip.hinet.net/journal/jour23-6/05.PDF",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

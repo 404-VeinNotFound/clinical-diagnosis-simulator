@@ -1,0 +1,291 @@
+{
+  "id": "inpatient-catalog-deep-ssi-fascial",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "傷口深處痛、滲液惡臭又發燒",
+  "chiefComplaint": "術後第 9 天傷口深部疼痛、滲液惡臭，體溫 38.8°C，病人覺得全身不舒服。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "傷口感染",
+    "深部感染",
+    "傷口",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "腹部手術後第 9 天",
+      "糖尿病"
+    ],
+    "medications": [
+      "抗生素使用中"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "腹部手術後第 9 天，傷口表面看似還好，但深處壓痛明顯、滲液量多且惡臭，病人發燒倦怠。",
+    "vitals": {
+      "temp": [
+        38.5,
+        39.1
+      ],
+      "hr": [
+        104,
+        120
+      ],
+      "sbp": [
+        100,
+        120
+      ],
+      "dbp": [
+        60,
+        76
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        17,
+        23
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "疼痛特徵",
+        "cost": 5,
+        "result": "傷口深處鈍痛，咳嗽與翻身時加劇。"
+      },
+      {
+        "id": "h2",
+        "label": "滲液情形",
+        "cost": 5,
+        "result": "滲液量多、混濁惡臭，敷料一天換多次。"
+      },
+      {
+        "id": "h3",
+        "label": "發燒症狀",
+        "cost": 5,
+        "result": "持續發燒寒顫，食慾差、全身倦怠。"
+      },
+      {
+        "id": "h4",
+        "label": "傷口外觀",
+        "cost": 5,
+        "result": "皮膚紅腫不嚴重，但傷口邊緣分開。"
+      },
+      {
+        "id": "h5",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "輕微腹脹，無嘔吐，尿量稍減。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "傷口檢查",
+        "cost": 10,
+        "result": "切口部分分開，深部壓痛明顯，探查見筋膜層積膿。"
+      },
+      {
+        "id": "e2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "切口周圍肌衛，餘腹部柔軟。"
+      },
+      {
+        "id": "e3",
+        "label": "皮膚評估",
+        "cost": 10,
+        "result": "周圍紅腫範圍中等，無紫斑水泡。"
+      },
+      {
+        "id": "e4",
+        "label": "全身評估",
+        "cost": 10,
+        "result": "臉色蒼白，皮膚溫熱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-deep-ssi-fascial-diff-1",
+      "name": "表淺SSI",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-deep-ssi-fascial-diff-2",
+      "name": "腹腔膿瘍",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-deep-ssi-fascial-diff-3",
+      "name": "壞死性筋膜炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-deep-ssi-fascial-diff-4",
+      "name": "血腫感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "deep-ssi-fascial",
+    "name": "深部手術部位感染",
+    "englishName": "Deep surgical site infection",
+    "keyClues": [
+      "筋膜層壓痛",
+      "全身症狀",
+      "病程時序與術後天數吻合"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "腹部電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "筋膜層積液積氣，深部膿瘍形成。",
+      "interpretation": "確認感染深度與範圍，指導引流。"
+    },
+    {
+      "id": "inv2",
+      "name": "傷口深部培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "混合腸道菌生長。",
+      "interpretation": "指導廣效抗生素調整。"
+    },
+    {
+      "id": "inv3",
+      "name": "血液常規與 CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "WBC 16,800/µL，CRP 大幅上升。",
+      "interpretation": "全身性感染反應明顯。"
+    },
+    {
+      "id": "inv4",
+      "name": "血液培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "培養送檢中。",
+      "interpretation": "評估血流感染。"
+    },
+    {
+      "id": "inv5",
+      "name": "血糖與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血糖偏高，腎功能輕度異常。",
+      "interpretation": "影響癒合與用藥。"
+    },
+    {
+      "id": "inv6",
+      "name": "乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "乳酸 2.2 mmol/L。",
+      "interpretation": "評估灌流與嚴重度。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "外科緊急評估深部引流與清創，不可僅靠抗生素。",
+      "給予廣效抗生素並依培養調整，加強血糖控制。",
+      "密切監測生命徵象與傷口滲液，評估筋膜完整性。"
+    ],
+    "avoid": [
+      "僅換藥觀察延誤深部引流",
+      "未評估筋膜就縫合傷口"
+    ],
+    "consultation": [
+      "外科",
+      "感染科"
+    ],
+    "disposition": "住院治療，必要時加護病房監測。",
+    "followUp": [
+      "傷口引流量與發燒趨勢",
+      "筋膜癒合與營養狀態"
+    ],
+    "redFlags": [
+      "低血壓、意識改變",
+      "傷口大量滲液或腸管外露",
+      "皮膚紫斑快速擴散"
+    ]
+  },
+  "explanation": "傷口深部壓痛、惡臭滲液、全身發燒與影像顯示筋膜層積膿，感染已達深部組織，較表淺感染嚴重。壞死性感染疼痛更劇烈且皮膚壞死快速，腹腔膿瘍則在腹腔內。處置需外科引流清創合併抗生素。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Global guidelines for the prevention of surgical site infection",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/publications/i/item/9789241550475",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "country": "Global",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

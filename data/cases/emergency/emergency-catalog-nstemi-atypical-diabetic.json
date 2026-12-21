@@ -1,0 +1,294 @@
+{
+  "id": "emergency-catalog-nstemi-atypical-diabetic",
+  "version": 1,
+  "setting": "emergency",
+  "title": "上腹悶、噁心疲倦數小時",
+  "chiefComplaint": "「胃一直悶悶的、想吐，整個人很累，休息也沒比較好。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "非典型胸痛",
+    "糖尿病",
+    "上腹悶",
+    "急性冠心症"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      85
+    ],
+    "sex": "female",
+    "background": [
+      "第二型糖尿病",
+      "高血壓"
+    ],
+    "medications": [
+      "口服降血糖藥",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年長女性糖尿病患由女兒陪同就醫，自述上腹悶脹與噁心數小時，沒有明顯胸痛；臉色略蒼白，顯得疲倦，生命徵象大致穩定。",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.9
+      ],
+      "hr": [
+        88,
+        108
+      ],
+      "sbp": [
+        128,
+        152
+      ],
+      "dbp": [
+        72,
+        88
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "今天早上起上腹悶脹、噁心，逐漸加重已數小時，休息與胃藥都未緩解。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀特徵",
+        "cost": 5,
+        "result": "悶感位於上腹與下胸交界，不隨進食或姿勢改變，無灼熱感往上竄。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "伴隨異常疲倦、輕微冒汗與走路會喘；無嘔吐、腹瀉或發燒。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病與高血壓多年，血糖控制不佳；無已知藥物過敏。"
+      },
+      {
+        "id": "history-5",
+        "label": "危險因子與接觸史",
+        "cost": 5,
+        "result": "近期無手術、長途旅行或下肢腫痛；食慾與排便無明顯改變。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心跳略快、規則，雙肺呼吸音清晰，無喘鳴或濕囉音。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，上腹僅輕微不適，無 Murphy 徵象、無反彈痛。"
+      },
+      {
+        "id": "exam-3",
+        "label": "皮膚與四肢",
+        "cost": 10,
+        "result": "皮膚微濕冷，脈搏可觸及，雙下肢無水腫或壓痛。"
+      },
+      {
+        "id": "exam-4",
+        "label": "神經學檢查",
+        "cost": 10,
+        "result": "意識清楚，略顯疲倦，四肢肌力對稱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-nstemi-atypical-diabetic-diff-1",
+      "name": "胃食道逆流",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-nstemi-atypical-diabetic-diff-2",
+      "name": "膽囊炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-nstemi-atypical-diabetic-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-nstemi-atypical-diabetic-diff-4",
+      "name": "貧血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "nstemi-atypical-diabetic",
+    "name": "糖尿病患非典型NSTEMI",
+    "englishName": "Atypical NSTEMI in diabetes",
+    "keyClues": [
+      "消化不良感",
+      "ECG ST下降",
+      "troponin上升",
+      "糖尿病患非典型症狀",
+      "休息與胃藥無法緩解"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "12導程心電圖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "多個導程 ST 節段壓低伴 T 波倒置，無 ST 上升。",
+      "interpretation": "提示心肌缺血圖形，非典型症狀下更不能忽略。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "連續高敏感度心肌肌鈣蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "初值上升，追蹤值進一步明顯升高，呈動態變化。",
+      "interpretation": "動態上升支持急性心肌損傷，而非慢性穩定升高。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "血糖與電解質、腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血糖偏高，鉀離子與腎功能大致正常。",
+      "interpretation": "糖尿病控制不佳為背景風險，也供後續治療評估。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "血液常規",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血紅素正常，白血球輕度上升。",
+      "interpretation": "不支持貧血造成症狀。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "膽囊壁無增厚、無結石嵌頓，膽管無擴張。",
+      "interpretation": "不支持膽囊炎為主要原因。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "肺野清晰，心影未明顯擴大，無肺水腫。",
+      "interpretation": "無肺炎或明顯心衰竭影像。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即心電監測與靜脈通路，依急性冠心症流程評估抗血小板與抗凝治療。",
+      "進行風險分層並與心臟內科討論心導管檢查時機。",
+      "控制血糖與血壓，避免劇烈活動，持續監測症狀與心電圖變化。"
+    ],
+    "avoid": [
+      "不要僅以胃食道逆流或消化不良解釋而延誤心電圖與肌鈣蛋白檢查",
+      "避免在未評估出血風險前貿然給予抗凝治療"
+    ],
+    "consultation": [
+      "心臟內科"
+    ],
+    "disposition": "住院監測並安排心導管評估",
+    "followUp": [
+      "住院連續心電監測與肌鈣蛋白追蹤",
+      "出院後糖尿病、三高與心臟科長期追蹤"
+    ],
+    "redFlags": [
+      "胸悶加重、冒冷汗或呼吸困難",
+      "血壓下降或心律不整",
+      "意識改變"
+    ]
+  },
+  "explanation": "糖尿病與年長女性常以消化不良、疲倦、噁心等非典型方式表現心肌缺血，缺乏胸痛不能排除。心電圖缺血變化合併肌鈣蛋白動態上升，指向急性心肌損傷。胃食道逆流與膽囊炎無法解釋檢查結果，貧血亦被排除。重點是及早辨識非典型表現、風險分層並決定侵入性評估時機。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "響應世界心臟日 善用護心4法 三高無所遁形",
+      "publisher": "衛生福利部國民健康署",
+      "url": "https://www.mohw.gov.tw/cp-16-88064-1.html",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

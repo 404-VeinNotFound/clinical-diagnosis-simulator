@@ -1,0 +1,294 @@
+{
+  "id": "emergency-catalog-vt-stable",
+  "version": 1,
+  "setting": "emergency",
+  "title": "心悸胸痛、血壓邊緣，心跳寬而快",
+  "chiefComplaint": "「心跳很快又胸痛，頭暈站不穩。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心悸",
+    "寬QRS",
+    "心律不整",
+    "胸痛"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      80
+    ],
+    "sex": "male",
+    "background": [
+      "既往心肌梗塞",
+      "心臟衰竭"
+    ],
+    "medications": [
+      "心臟衰竭與抗血小板藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "有心肌梗塞病史的中年男性突發心悸與胸悶，脈搏快而規則，血壓邊緣偏低，皮膚濕冷。",
+    "vitals": {
+      "temp": [
+        36.2,
+        36.8
+      ],
+      "hr": [
+        164,
+        188
+      ],
+      "sbp": [
+        88,
+        108
+      ],
+      "dbp": [
+        54,
+        70
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "約四十分鐘前突發心悸與胸悶，逐漸頭暈。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀特徵",
+        "cost": 5,
+        "result": "心跳感覺快速規則，胸口壓迫感，無撕裂痛。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "伴隨冒汗、輕微喘；無發燒或咳血。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "數年前心肌梗塞並置放支架，心臟收縮功能不佳；無藥物過敏。"
+      },
+      {
+        "id": "history-5",
+        "label": "危險因子與接觸史",
+        "cost": 5,
+        "result": "近期無感染、手術或自行停藥；下肢無單側腫痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "脈搏與心臟",
+        "cost": 10,
+        "result": "脈搏快而規則，血壓邊緣，頸靜脈可見間歇大波。"
+      },
+      {
+        "id": "exam-2",
+        "label": "肺部檢查",
+        "cost": 10,
+        "result": "雙肺底少許濕囉音，呼吸稍快。"
+      },
+      {
+        "id": "exam-3",
+        "label": "皮膚與四肢",
+        "cost": 10,
+        "result": "皮膚濕冷，末梢偏涼，無明顯水腫。"
+      },
+      {
+        "id": "exam-4",
+        "label": "神經學檢查",
+        "cost": 10,
+        "result": "意識清楚但不安，四肢肌力對稱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-vt-stable-diff-1",
+      "name": "SVT伴差異傳導",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-vt-stable-diff-2",
+      "name": "高血鉀",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-vt-stable-diff-3",
+      "name": "WPW AF",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-vt-stable-diff-4",
+      "name": "起搏節律",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "vt-stable",
+    "name": "單形性心室頻脈",
+    "englishName": "Monomorphic ventricular tachycardia",
+    "keyClues": [
+      "寬QRS規則快",
+      "AV分離",
+      "規則寬 QRS 快速心律",
+      "房室分離",
+      "既往心肌梗塞與心衰竭"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "12導程心電圖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "規則寬 QRS 心搏過速，QRS 形態一致，可見房室分離與融合波。",
+      "interpretation": "寬 QRS 快速心律伴房室分離，強烈指向心室來源。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "電解質與鎂、鈣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "鉀與鎂偏低，鈣正常。",
+      "interpretation": "電解質異常為誘發因素，需矯正。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "心肌肌鈣蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "輕至中度上升。",
+      "interpretation": "可能為需求性損傷或急性缺血，需結合處置後趨勢。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "左心室收縮功能明顯減弱，舊梗塞區域運動異常。",
+      "interpretation": "結構性心臟病背景支持心室性心律不整風險。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "血液常規與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血紅素正常，腎功能略差。",
+      "interpretation": "供藥物選擇與劑量評估。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "心影擴大，輕度肺充血。",
+      "interpretation": "心衰竭背景評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即監測、貼上電擊貼片並建立靜脈通路，緊急會診心臟內科。",
+      "血壓邊緣或惡化時準備同步電擊；穩定時依專科指示評估抗心律不整藥物。",
+      "矯正鉀、鎂等電解質，評估急性缺血誘因與後續裝置治療需求。"
+    ],
+    "avoid": [
+      "不要把寬 QRS 心搏過速預設為上心室來源而給予鈣離子通道阻斷劑",
+      "不穩定時不要延誤電擊"
+    ],
+    "consultation": [
+      "心臟內科（電生理）",
+      "重症醫學科"
+    ],
+    "disposition": "加護病房監測",
+    "followUp": [
+      "評估植入式去顫器與電燒適應症",
+      "心衰竭與電解質長期管理"
+    ],
+    "redFlags": [
+      "血壓下降、意識改變或暈厥",
+      "胸痛加劇、喘惡化",
+      "心律轉為更不規則或停止"
+    ]
+  },
+  "explanation": "既往梗塞與心衰竭背景下，規則寬 QRS 快速心律合併房室分離，應視為心室頻脈處理。上心室頻脈伴差異傳導、高血鉀與預激合併心房顫動皆為鑑別，但誤判並給錯藥物可能致命。核心是監測、備妥電擊、專科會診與矯正誘因。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2019 台灣急診醫學會可信賴專業活動(EPAs)第一版",
+      "publisher": "台灣急診醫學會",
+      "url": "https://tsem.blob.core.windows.net/newscontainer/%E5%8F%B0%E7%81%A3%E6%80%A5%E8%A8%BA%E9%86%AB%E5%AD%B8%E6%9C%83EPAs(%E5%85%AC%E5%91%8A).pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

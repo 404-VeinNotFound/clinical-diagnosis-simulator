@@ -1,0 +1,293 @@
+{
+  "id": "emergency-catalog-em-med-15",
+  "version": 1,
+  "setting": "emergency",
+  "title": "結核治療數週後黃疸、茶色尿",
+  "chiefComplaint": "「吃結核藥幾週後越來越沒胃口，尿變茶色，眼睛也黃了。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "黃疸",
+    "肝炎",
+    "結核治療",
+    "藥物安全"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "肺結核治療中"
+    ],
+    "medications": [
+      "第一線抗結核藥物組合"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一名接受結核治療數週的病患出現噁心、食慾差、茶色尿與黃疸，抽血顯示肝指數明顯上升，轉急診評估。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.5
+      ],
+      "hr": [
+        80,
+        104
+      ],
+      "sbp": [
+        104,
+        134
+      ],
+      "dbp": [
+        62,
+        86
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "治療時間軸",
+        "cost": 5,
+        "result": "抗結核藥已服用約四週，近一週噁心食慾差逐漸加重。"
+      },
+      {
+        "id": "history-2",
+        "label": "黃疸症狀",
+        "cost": 5,
+        "result": "茶色尿、眼睛與皮膚變黃，糞便顏色變淡。"
+      },
+      {
+        "id": "history-3",
+        "label": "其他暴露",
+        "cost": 5,
+        "result": "無飲酒習慣，無新保健食品或中草藥，無額外止痛藥過量。"
+      },
+      {
+        "id": "history-4",
+        "label": "肝炎背景",
+        "cost": 5,
+        "result": "過去未被告知B型或C型肝炎，無輸血史。"
+      },
+      {
+        "id": "history-5",
+        "label": "結核症狀",
+        "cost": 5,
+        "result": "咳嗽已改善，無發燒或夜間盜汗加重。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "皮膚與眼睛",
+        "cost": 10,
+        "result": "鞏膜與皮膚黃染，無疹子或瘀青。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "右上腹輕壓痛，肝臟未明顯腫大，無腹水。"
+      },
+      {
+        "id": "exam-3",
+        "label": "意識狀態",
+        "cost": 10,
+        "result": "意識清楚，無嗜睡。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心肺大致正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-med-15-diff-1",
+      "name": "B/C型肝炎發作",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "黃疸與肝指數上升可重疊"
+      ],
+      "opposingFeatures": [
+        "須以病毒標記排除，時間軸與抗結核藥吻合"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-15-diff-2",
+      "name": "酒精性肝炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "肝炎原因之一"
+      ],
+      "opposingFeatures": [
+        "無飲酒史"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-15-diff-3",
+      "name": "膽道阻塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "黃疸原因之一"
+      ],
+      "opposingFeatures": [
+        "無膽道絞痛或發燒，仍以影像排除"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-15-diff-4",
+      "name": "其他肝毒性藥物",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "其他藥物亦可傷肝"
+      ],
+      "opposingFeatures": [
+        "藥袋核對顯示主要暴露為抗結核藥組合"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-med-15",
+    "name": "抗結核藥物性肝炎",
+    "englishName": "Anti-tuberculosis drug-induced hepatitis",
+    "keyClues": [
+      "第一線抗結核藥暴露",
+      "肝炎症狀與黃疸",
+      "需排除病毒性肝炎發作"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "肝功能、膽紅素與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 45,
+      "result": "肝酵素與膽紅素明顯上升，凝血時間輕度延長。",
+      "interpretation": "證實肝損傷並評估嚴重度與合成能力。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "病毒性肝炎標記",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 120,
+      "result": "B、C型肝炎標記未顯示急性發作。",
+      "interpretation": "排除病毒性肝炎發作為主因。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "酒精與用藥史核對",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "無飲酒與額外肝毒性物質，抗結核藥服用規律。",
+      "interpretation": "暴露時間軸支持藥物性肝損傷。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "膽道無擴張，無結石阻塞徵象。",
+      "interpretation": "不支持膽道阻塞。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "CBC與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血小板大致正常，腎功能正常。",
+      "interpretation": "評估其他器官受累與治療背景。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "結核治療紀錄與痰液狀態回顧",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 15,
+      "result": "治療依從性良好，咳嗽改善，傳染性評估依專科紀錄。",
+      "interpretation": "停藥決策須兼顧結核控制與抗藥風險。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依指引暫停肝毒性抗結核藥，避免酒精與額外肝毒性物質。",
+      "監測肝功能、膽紅素、凝血與意識變化。",
+      "轉結核專科與肝膽科，規劃替代 regimen 與再引入時機。"
+    ],
+    "avoid": [
+      "不要自行繼續或停掉全部結核藥而不告知專科",
+      "不要飲酒或服用來路不明保肝產品",
+      "不要忽略凝血與意識惡化的肝衰竭警訊"
+    ],
+    "consultation": [
+      "結核專科／胸腔科",
+      "肝膽腸胃科",
+      "藥師"
+    ],
+    "disposition": "住院監測肝功能，待專科規劃後續結核治療",
+    "followUp": [
+      "定期追蹤肝功能至恢復",
+      "結核專科追蹤替代與再引入計畫"
+    ],
+    "redFlags": [
+      "嗜睡、意識改變",
+      "出血傾向或嘔血",
+      "黃疸快速加深"
+    ]
+  },
+  "explanation": "第一線抗結核藥治療數週後出現肝炎症狀、黃疸與肝指數明顯上升，符合抗結核藥物性肝炎；病毒標記、飲酒史與影像協助排除病毒性肝炎發作、酒精性肝炎與膽道阻塞。處置須依指引暫停肝毒性藥物並由結核專科規劃替代與再引入，避免自行停藥造成抗藥風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "結核病診治指引",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/9796749f-e092-448a-ab4e-514055fb8600.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "id": "emergency-catalog-delirium-uti-polypharmacy",
+  "version": 1,
+  "setting": "emergency",
+  "title": "老人急性混亂合併發燒尿濁",
+  "chiefComplaint": "「媽媽這兩天晚上特別糊塗，白天又好像好一點，還一直說要上廁所。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "老年",
+    "譫妄",
+    "多重用藥"
+  ],
+  "patient": {
+    "ageRange": [
+      75,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "輕度認知障礙"
+    ],
+    "medications": [
+      "安眠藥",
+      "抗膽鹼藥物",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡長者近兩日急性意識混亂，夜間加重、注意力無法集中，合併低燒與尿液混濁，家屬表示平時認知尚可，近期新增多種藥物。",
+    "vitals": {
+      "temp": [
+        37.6,
+        38.6
+      ],
+      "hr": [
+        92,
+        118
+      ],
+      "sbp": [
+        110,
+        150
+      ],
+      "dbp": [
+        60,
+        88
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "認知變化時間軸",
+        "cost": 5,
+        "result": "兩天內急性起伏，夜間更躁動，白天嗜睡，注意力差。"
+      },
+      {
+        "id": "history-2",
+        "label": "感染症狀",
+        "cost": 5,
+        "result": "低燒、頻尿與尿濁，輕微下腹不適，無明顯咳嗽。"
+      },
+      {
+        "id": "history-3",
+        "label": "藥物回顧",
+        "cost": 5,
+        "result": "近期新增安眠與感冒藥，含抗膽鹼成分，劑量曾自行加倍。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去認知",
+        "cost": 5,
+        "result": "平時可自理、認得家人，無數年漸進失智病程。"
+      },
+      {
+        "id": "history-5",
+        "label": "其他誘因",
+        "cost": 5,
+        "result": "喝水少、便秘兩天，無頭部外傷，無局灶無力。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "意識與注意力",
+        "cost": 10,
+        "result": "嗜睡與躁動交替，無法倒數月份，注意力明顯受損。"
+      },
+      {
+        "id": "exam-2",
+        "label": "生命徵象與灌流",
+        "cost": 10,
+        "result": "低燒、心跳偏快，黏膜乾，皮膚彈性差。"
+      },
+      {
+        "id": "exam-3",
+        "label": "腹部與泌尿",
+        "cost": 10,
+        "result": "下腹輕壓痛，無肋脊角明顯敲痛。"
+      },
+      {
+        "id": "exam-4",
+        "label": "神經學",
+        "cost": 10,
+        "result": "無局灶無力，瞳孔對稱，反射大致對稱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-delirium-uti-polypharmacy-diff-1",
+      "name": "失智症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "老人認知差可重疊"
+      ],
+      "opposingFeatures": [
+        "急性起伏與注意力障礙不符慢性失智"
+      ]
+    },
+    {
+      "id": "emergency-catalog-delirium-uti-polypharmacy-diff-2",
+      "name": "憂鬱症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "退縮嗜睡可重疊"
+      ],
+      "opposingFeatures": [
+        "急性混亂與發燒更提示器質性誘因"
+      ]
+    },
+    {
+      "id": "emergency-catalog-delirium-uti-polypharmacy-diff-3",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "急性混亂需排除"
+      ],
+      "opposingFeatures": [
+        "無局灶神經缺損"
+      ]
+    },
+    {
+      "id": "emergency-catalog-delirium-uti-polypharmacy-diff-4",
+      "name": "精神病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "躁動妄想可重疊"
+      ],
+      "opposingFeatures": [
+        "注意力障礙與意識起伏為主"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "delirium-uti-polypharmacy",
+    "name": "譫妄（感染與多重用藥）",
+    "englishName": "Delirium",
+    "keyClues": [
+      "急性起伏",
+      "注意力障礙",
+      "誘因多重"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血糖與電解質、腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血糖正常，鈉偏低，腎功能輕度上升。",
+      "interpretation": "代謝異常是常見譫妄誘因，需矯正。"
+    },
+    {
+      "id": "inv-2",
+      "name": "尿液常規與培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "膿尿與亞硝酸鹽陽性，培養送檢。",
+      "interpretation": "支持泌尿道感染，但無症狀菌尿需謹慎判讀。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC、CRP 與血培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球與 CRP 上升，血培養待回。",
+      "interpretation": "評估全身感染嚴重度。"
+    },
+    {
+      "id": "inv-4",
+      "name": "藥物回顧與抗膽鹼負荷評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "近期新增多種鎮靜與抗膽鹼藥物。",
+      "interpretation": "多重用藥是可逆誘因，需停用或調整。"
+    },
+    {
+      "id": "inv-5",
+      "name": "頭部 CT（依指徵）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 30,
+      "timeMinutes": 60,
+      "result": "無外傷與局灶徵象，暫緩並觀察。",
+      "interpretation": "有外傷、抗凝血或局灶徵象時再做。"
+    },
+    {
+      "id": "inv-6",
+      "name": "心電圖與血氧監測",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "竇性心搏過速，血氧尚可。",
+      "interpretation": "排除心肺誘因與藥物影響。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "尋找並治療誘因：感染評估、補液、矯正電解質，停用或調整致譫妄藥物",
+      "定向感支持、眼鏡助聽器、家屬陪伴、日夜作息與早期活動",
+      "避免束縛與常規鎮靜，躁動危險時依醫囑謹慎處理並監測"
+    ],
+    "avoid": [
+      "避免身體束縛與多重鎮靜藥",
+      "不可僅以尿液陽性就忽略其他誘因"
+    ],
+    "consultation": [
+      "老年醫學",
+      "藥師",
+      "精神科（必要時）"
+    ],
+    "disposition": "急診留觀後住院評估（老年/內科病房）",
+    "followUp": [
+      "出院後藥物整合與認知追蹤",
+      "家屬譫妄衛教與跌倒預防"
+    ],
+    "redFlags": [
+      "高燒寒顫或血壓下降",
+      "意識持續惡化或抽搐",
+      "尿量減少、呼吸困難"
+    ]
+  },
+  "explanation": "急性起伏、注意力障礙與意識改變是譫妄核心，與慢性失智不同。本案同時有感染徵象、脫水與多重用藥，屬多因子誘發。處置是找誘因、藥物整合與非藥物支持，避免束縛鎮靜加重病程；中風等危險病因依神經徵象排除。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "譫妄症",
+      "publisher": "衛生福利部臺北醫院",
+      "url": "https://www.tph.mohw.gov.tw/?aid=801&pid=29&page_name=detail&iid=1172aid=801&pid=29&page_name=detail&iid=1172",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與情境均為虛構合成，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與用藥處置原則。"
+  }
+}

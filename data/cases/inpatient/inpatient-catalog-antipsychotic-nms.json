@@ -1,0 +1,289 @@
+{
+  "id": "inpatient-catalog-antipsychotic-nms",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "新精神科藥後全身僵硬高燒",
+  "chiefComplaint": "他全身僵硬、發高燒，叫他反應很慢。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "藥物不良反應",
+    "高熱",
+    "僵硬",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "精神症狀住院"
+    ],
+    "medications": [
+      "新用抗精神病藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院新用抗精神病藥數日後，鉛管樣僵硬、高燒、意識改變、出汗與血壓波動。",
+    "vitals": {
+      "temp": [
+        38.8,
+        40.0
+      ],
+      "hr": [
+        114,
+        138
+      ],
+      "sbp": [
+        104,
+        150
+      ],
+      "dbp": [
+        60,
+        96
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "藥物時序",
+        "cost": 5,
+        "result": "4天前開始新抗精神病藥，劑量曾增加。"
+      },
+      {
+        "id": "h2",
+        "label": "肌肉症狀",
+        "cost": 5,
+        "result": "全身僵硬、動作遲緩、吞嚥困難。"
+      },
+      {
+        "id": "h3",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "高燒、出汗、流口水，尿色變深。"
+      },
+      {
+        "id": "h4",
+        "label": "意識",
+        "cost": 5,
+        "result": "反應遲鈍、緘默，逐漸混亂。"
+      },
+      {
+        "id": "h5",
+        "label": "其他暴露",
+        "cost": 5,
+        "result": "無麻醉、無新血清素藥物，無傷口感染。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "神經肌肉",
+        "cost": 10,
+        "result": "鉛管樣僵硬，腱反射降低，無陣攣。"
+      },
+      {
+        "id": "e2",
+        "label": "意識",
+        "cost": 10,
+        "result": "木僵樣，定向差。"
+      },
+      {
+        "id": "e3",
+        "label": "自主神經",
+        "cost": 10,
+        "result": "出汗、血壓心跳波動。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚傷口",
+        "cost": 10,
+        "result": "無破傷風傷口或痙攣笑容。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-antipsychotic-nms-diff-1",
+      "name": "血清素症候群",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-antipsychotic-nms-diff-2",
+      "name": "惡性高熱",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-antipsychotic-nms-diff-3",
+      "name": "腦膜炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-antipsychotic-nms-diff-4",
+      "name": "破傷風",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、時序與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "antipsychotic-nms",
+    "name": "抗精神病藥惡性症候群",
+    "englishName": "Neuroleptic malignant syndrome",
+    "keyClues": [
+      "僵硬",
+      "CK 高",
+      "自律神經不穩",
+      "反射降低"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "肌酸激酶CK",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "CK大幅上升逾數千。",
+      "interpretation": "肌肉僵硬壞死與橫紋肌溶解風險。"
+    },
+    {
+      "id": "inv2",
+      "name": "腎功能電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐上升，鉀偏高。",
+      "interpretation": "監測腎損傷與高鉀。"
+    },
+    {
+      "id": "inv3",
+      "name": "全血球與發炎指標",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球上升。",
+      "interpretation": "可伴隨此症候群，仍需排除感染。"
+    },
+    {
+      "id": "inv4",
+      "name": "藥物時序核對",
+      "category": "history",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "症狀於新藥與加量後數日出現。",
+      "interpretation": "時序支持藥物誘發。"
+    },
+    {
+      "id": "inv5",
+      "name": "腦部影像評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "無出血或大面積病灶。",
+      "interpretation": "意識改變時排除結構病因。"
+    },
+    {
+      "id": "inv6",
+      "name": "腰椎穿刺評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "在影像與凝血評估後進行，腦脊液大致正常。",
+      "interpretation": "較不支持腦膜炎。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用抗精神病藥，轉加護監測氣道與自主神經",
+      "積極降溫、輸液、苯二氮平類與支持治療，專科評估特定藥物",
+      "監測CK、腎功能、鉀與凝血，預防血栓與吸入"
+    ],
+    "disposition": "轉加護病房，精神科與重症共同照護",
+    "avoid": [
+      "避免再給抗精神病藥或多巴胺拮抗止吐藥",
+      "避免只退燒而忽略僵硬與橫紋肌溶解"
+    ],
+    "consultation": [
+      "重症醫學",
+      "精神科",
+      "腎臟科"
+    ],
+    "followUp": [
+      "CK腎功能趨勢",
+      "康復後精神科用藥重新規劃與警示"
+    ],
+    "redFlags": [
+      "體溫持續升高",
+      "尿量減少或高鉀",
+      "意識惡化"
+    ]
+  },
+  "explanation": "抗精神病藥後鉛管僵硬、高燒、意識改變、自主神經不穩、反射降低與CK大幅上升，構成典型圖像；血清素症候群多陣攣反射亢進，腦膜炎需排除。停藥、降溫輸液與加護支持是核心。",
+  "sources": [
+    {
+      "title": "藥品嚴重不良反應通報辦法",
+      "publisher": "衛生福利部食品藥物管理署",
+      "url": "https://www.fda.gov.tw:443/TC/lawContent.aspx?cid=55&id=3568",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

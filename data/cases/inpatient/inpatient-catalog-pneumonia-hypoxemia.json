@@ -1,0 +1,274 @@
+{
+  "id": "inpatient-catalog-pneumonia-hypoxemia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "氧氣需求快速上升呼吸速率32",
+  "chiefComplaint": "肺炎住院後氧氣越用越多，呼吸很快。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肺炎",
+    "呼吸衰竭",
+    "低血氧"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "高齡",
+      "糖尿病"
+    ],
+    "medications": [
+      "抗生素",
+      "氧氣治療"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "老年肺炎病人氧氣需求快速上升、呼吸速率達32次/分、發燒黃痰，團隊需評估重症肺炎與呼吸衰竭進展。",
+    "vitals": {
+      "temp": [
+        38.6,
+        39.8
+      ],
+      "hr": [
+        116,
+        140
+      ],
+      "sbp": [
+        102,
+        130
+      ],
+      "dbp": [
+        60,
+        80
+      ],
+      "spo2": [
+        84,
+        91
+      ],
+      "rr": [
+        28,
+        38
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-pneumonia-hypoxemia-h-1",
+        "label": "呼吸",
+        "cost": 5,
+        "result": "呼吸急促，說話困難。"
+      },
+      {
+        "id": "inpatient-catalog-pneumonia-hypoxemia-h-2",
+        "label": "痰液發燒",
+        "cost": 5,
+        "result": "黃痰、高燒寒顫。"
+      },
+      {
+        "id": "inpatient-catalog-pneumonia-hypoxemia-h-3",
+        "label": "氧氣需求",
+        "cost": 5,
+        "result": "氧氣流量持續增加仍喘。"
+      },
+      {
+        "id": "inpatient-catalog-pneumonia-hypoxemia-h-4",
+        "label": "胸痛",
+        "cost": 5,
+        "result": "咳嗽胸痛，無壓迫感。"
+      },
+      {
+        "id": "inpatient-catalog-pneumonia-hypoxemia-h-5",
+        "label": "意識尿量",
+        "cost": 5,
+        "result": "疲倦，尿量減少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-pneumonia-hypoxemia-e-1",
+        "label": "肺部",
+        "cost": 10,
+        "result": "多處濕囉音，呼吸費力。"
+      },
+      {
+        "id": "inpatient-catalog-pneumonia-hypoxemia-e-2",
+        "label": "呼吸型態",
+        "cost": 10,
+        "result": "使用輔助肌，無法平躺。"
+      },
+      {
+        "id": "inpatient-catalog-pneumonia-hypoxemia-e-3",
+        "label": "灌流",
+        "cost": 10,
+        "result": "皮膚溫熱，脈搏快。"
+      },
+      {
+        "id": "inpatient-catalog-pneumonia-hypoxemia-e-4",
+        "label": "心臟",
+        "cost": 10,
+        "result": "頸靜脈未怒張，無明顯水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-pneumonia-hypoxemia-diff-1",
+      "name": "ARDS",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-pneumonia-hypoxemia-diff-2",
+      "name": "肺水腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-pneumonia-hypoxemia-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-pneumonia-hypoxemia-diff-4",
+      "name": "胸腔積液",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "pneumonia-hypoxemia",
+    "name": "重症肺炎低血氧呼吸衰竭",
+    "englishName": "Hypoxemic respiratory failure from pneumonia",
+    "keyClues": [
+      "重症肺炎多葉浸潤",
+      "低血氧呼吸衰竭",
+      "氧氣需求快速上升",
+      "乳酸升高"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-pneumonia-hypoxemia-inv-1",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "嚴重低血氧。",
+      "interpretation": "評估呼吸衰竭與插管時機。"
+    },
+    {
+      "id": "inpatient-catalog-pneumonia-hypoxemia-inv-2",
+      "name": "胸部CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "多葉浸潤，無大量積液。",
+      "interpretation": "評估肺炎範圍與併發症。"
+    },
+    {
+      "id": "inpatient-catalog-pneumonia-hypoxemia-inv-3",
+      "name": "痰與血培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "培養送驗。",
+      "interpretation": "病原確認。"
+    },
+    {
+      "id": "inpatient-catalog-pneumonia-hypoxemia-inv-4",
+      "name": "流感/新冠檢測",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 120,
+      "result": "病毒檢測送驗。",
+      "interpretation": "感染管制與治療。"
+    },
+    {
+      "id": "inpatient-catalog-pneumonia-hypoxemia-inv-5",
+      "name": "心臟超音波",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 60,
+      "result": "左心功能尚可。",
+      "interpretation": "排除肺水腫。"
+    },
+    {
+      "id": "inpatient-catalog-pneumonia-hypoxemia-inv-6",
+      "name": "乳酸與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "乳酸上升，肌酸酐上升。",
+      "interpretation": "嚴重度評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "升級氧療如高流量鼻導管，密切監測呼吸功",
+      "儘早抗生素與感染源評估",
+      "插管時機評估，避免延遲"
+    ],
+    "disposition": "加護或高依賴病房住院",
+    "avoid": [
+      "延遲升級呼吸支持",
+      "忽略呼吸功惡化"
+    ],
+    "consultation": [
+      "胸腔科",
+      "重症醫學",
+      "感染科"
+    ],
+    "followUp": [
+      "血氧、呼吸速率與乳酸",
+      "培養結果"
+    ],
+    "redFlags": [
+      "血氧持續下降",
+      "意識惡化",
+      "呼吸疲乏"
+    ]
+  },
+  "explanation": "多葉肺炎浸潤、發燒黃痰、氧氣需求快速上升與嚴重低血氧，符合重症肺炎呼吸衰竭。需與ARDS、肺水腫、肺栓塞與胸腔積液區分。處置強調升級氧療、抗生素與及早評估插管時機。",
+  "sources": [
+    {
+      "title": "新型冠狀病毒感染併發急性呼吸衰竭臨床處置指引",
+      "publisher": "台灣胸腔暨重症加護醫學會",
+      "url": "https://www.taccn.org.tw/files/news/1666922305311.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

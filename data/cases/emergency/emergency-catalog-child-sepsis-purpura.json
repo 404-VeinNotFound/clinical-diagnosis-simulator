@@ -1,0 +1,287 @@
+{
+  "id": "emergency-catalog-child-sepsis-purpura",
+  "version": 1,
+  "setting": "emergency",
+  "title": "發燒兒童嗜睡合併壓不退紫斑",
+  "chiefComplaint": "「他燒得很高、叫不太醒，腿上紫色斑點越來越多，按下去也不會退。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "兒科",
+    "敗血症",
+    "紫斑",
+    "休克"
+  ],
+  "patient": {
+    "ageRange": [
+      0,
+      12
+    ],
+    "sex": "any",
+    "background": [
+      "無已知免疫缺陷"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家長抱著學齡前兒童衝進急診，孩子發燒、嗜睡、四肢冰冷，雙下肢出現壓不退色的紫斑並快速擴大，呼吸急促。",
+    "vitals": {
+      "temp": [
+        38.8,
+        40.2
+      ],
+      "hr": [
+        150,
+        185
+      ],
+      "sbp": [
+        70,
+        95
+      ],
+      "dbp": [
+        40,
+        60
+      ],
+      "spo2": [
+        90,
+        96
+      ],
+      "rr": [
+        30,
+        44
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病時間軸",
+        "cost": 5,
+        "result": "昨晚開始高燒與嘔吐，數小時內變得嗜睡、反應差。"
+      },
+      {
+        "id": "history-2",
+        "label": "皮疹變化",
+        "cost": 5,
+        "result": "起初小紅點，現為紫色斑點與瘀斑，壓玻璃杯不退色且擴大。"
+      },
+      {
+        "id": "history-3",
+        "label": "灌流與尿量",
+        "cost": 5,
+        "result": "手腳冰冷、尿量明顯減少，喝水就吐。"
+      },
+      {
+        "id": "history-4",
+        "label": "接觸與疫苗",
+        "cost": 5,
+        "result": "幼兒園有同學感冒；疫苗史家長不確定是否完整。"
+      },
+      {
+        "id": "history-5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "無外傷、無新藥；頸部僵硬不明顯但極度倦怠。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "意識與灌流",
+        "cost": 10,
+        "result": "嗜睡、對呼喚反應遲鈍，微血管回填 >3 秒，四肢冰冷。"
+      },
+      {
+        "id": "exam-2",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "下肢與臀部多發壓不退紫斑，部分融合成瘀斑。"
+      },
+      {
+        "id": "exam-3",
+        "label": "呼吸與心臟",
+        "cost": 10,
+        "result": "呼吸急促、心跳快，肺部無明顯囉音。"
+      },
+      {
+        "id": "exam-4",
+        "label": "神經與頸部",
+        "cost": 10,
+        "result": "瞳孔對光反應存在，無局灶無力；頸部活動受限評估困難。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-child-sepsis-purpura-diff-1",
+      "name": "病毒疹",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "發燒皮疹常見"
+      ],
+      "opposingFeatures": [
+        "壓不退紫斑與灌流差不符單純病毒疹"
+      ]
+    },
+    {
+      "id": "emergency-catalog-child-sepsis-purpura-diff-2",
+      "name": "川崎病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "發燒皮疹可重疊"
+      ],
+      "opposingFeatures": [
+        "病程以小時惡化且紫斑休克表現不同"
+      ]
+    },
+    {
+      "id": "emergency-catalog-child-sepsis-purpura-diff-3",
+      "name": "過敏",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "皮疹可由過敏造成"
+      ],
+      "opposingFeatures": [
+        "紫斑壓不退且伴嗜睡低灌流"
+      ]
+    },
+    {
+      "id": "emergency-catalog-child-sepsis-purpura-diff-4",
+      "name": "凝血疾病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "紫斑需考慮凝血異常"
+      ],
+      "opposingFeatures": [
+        "急性發燒休克更提示侵襲性感染"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "child-sepsis-purpura",
+    "name": "兒童敗血症合併紫斑",
+    "englishName": "Pediatric sepsis with purpura",
+    "keyClues": [
+      "灌流差",
+      "紫斑",
+      "乳酸高"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血液培養、乳酸與血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 45,
+      "result": "乳酸明顯上升，血糖偏低；血培養已抽取送檢。",
+      "interpretation": "高乳酸與低血糖提示組織灌流不足，培養不可延誤治療。"
+    },
+    {
+      "id": "inv-2",
+      "name": "CBC、CRP 與凝血功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "白血球異常、血小板下降，凝血時間延長。",
+      "interpretation": "支持感染合併凝血消耗，需監測出血。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血氣與電解質、腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 45,
+      "result": "代謝性酸中毒，肌酸酐上升。",
+      "interpretation": "評估器官功能與復甦反應。"
+    },
+    {
+      "id": "inv-4",
+      "name": "尿量與血壓連續監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "尿量減少，血壓偏低且脈壓窄。",
+      "interpretation": "灌流指標指導輸液與升壓評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "腦脊髓液檢查（穩定後評估）",
+      "category": "procedure",
+      "priority": "optional",
+      "cost": 30,
+      "timeMinutes": 90,
+      "result": "目前血流動力不穩，暫緩腰椎穿刺。",
+      "interpretation": "不穩時先復甦與抗生素，避免延誤。"
+    },
+    {
+      "id": "inv-6",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無大片浸潤，心影大小正常。",
+      "interpretation": "排除肺部感染源與肺水腫。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即啟動兒童敗血症復甦：氧氣、靜脈通路、依兒科指引輸液與早期廣效抗生素，不等培養結果",
+      "連續監測血壓、尿量、乳酸與意識，準備升壓藥物與 PICU 轉送",
+      "矯正低血糖與電解質，處理凝血異常並避免侵入性處置延誤復甦"
+    ],
+    "avoid": [
+      "不可等待培養或腰椎穿刺才給抗生素",
+      "避免過量輸液未評估呼吸與肝腫大"
+    ],
+    "consultation": [
+      "兒科加護",
+      "感染科"
+    ],
+    "disposition": "住院至兒童加護病房（PICU）",
+    "followUp": [
+      "培養結果與抗生素調整",
+      "接觸者預防性投藥評估依公衛與感染科建議"
+    ],
+    "redFlags": [
+      "紫斑快速擴大或出血",
+      "意識更差、抽搐",
+      "呼吸困難或尿量持續減少"
+    ]
+  },
+  "explanation": "急性發燒、嗜睡、四肢冰冷、壓不退紫斑與高乳酸是侵襲性細菌感染合併敗血性休克與凝血異常的危險組合。病毒疹、川崎病或過敏難以解釋低灌流與紫斑進展。處置核心是早期抗生素、輸液復甦、升壓與 PICU 監測，檢查不可延誤治療。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Suspected sepsis in under 16s: recognition, diagnosis and early management",
+      "publisher": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng254/chapter/Managing-suspected-sepsis",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與情境均為虛構合成，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與用藥處置原則。"
+  }
+}

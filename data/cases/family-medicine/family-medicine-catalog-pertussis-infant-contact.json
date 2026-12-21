@@ -1,0 +1,267 @@
+{
+  "id": "family-medicine-catalog-pertussis-infant-contact",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "兩個月寶寶哥哥咳到吐，會傳染嗎",
+  "chiefComplaint": "哥哥一咳停不下來還吐，寶寶還小很擔心",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "兒科",
+    "感染",
+    "通報"
+  ],
+  "patient": {
+    "ageRange": [
+      0,
+      2
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "兩個月嬰兒五歲兄姊一週陣發咳嗽嘔吐吸氣哮吼樣。嬰兒輕咳吃奶少，家長擔心傳染呼吸。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.8
+      ],
+      "hr": [
+        130,
+        170
+      ],
+      "sbp": [
+        70,
+        100
+      ],
+      "dbp": [
+        40,
+        65
+      ],
+      "spo2": [
+        94,
+        99
+      ],
+      "rr": [
+        36,
+        58
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "接觸",
+        "cost": 5,
+        "result": "兄姊陣咳嘔吐一週同住夜間明顯。"
+      },
+      {
+        "id": "history-2",
+        "label": "嬰兒",
+        "cost": 5,
+        "result": "輕咳兩天吃奶減無高燒咳後臉紅。"
+      },
+      {
+        "id": "history-3",
+        "label": "接種",
+        "cost": 5,
+        "result": "嬰兒未完整兄姊待查。"
+      },
+      {
+        "id": "history-4",
+        "label": "呼吸",
+        "cost": 5,
+        "result": "咳時呼吸快未明顯喘。"
+      },
+      {
+        "id": "history-5",
+        "label": "其他",
+        "cost": 5,
+        "result": "成人輕咳托嬰不清。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "呼吸",
+        "cost": 10,
+        "result": "精神尚可呼吸快輕鼻翼搧動無發紺。"
+      },
+      {
+        "id": "exam-2",
+        "label": "肺部",
+        "cost": 10,
+        "result": "呼吸粗無明顯哮鳴囉音。"
+      },
+      {
+        "id": "exam-3",
+        "label": "血氧",
+        "cost": 10,
+        "result": "安靜尚可陣咳短暫下降。"
+      },
+      {
+        "id": "exam-4",
+        "label": "水分",
+        "cost": 10,
+        "result": "口腔濕尿布略減囟平。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-pertussis-infant-contact-diff-1",
+      "name": "RSV細支氣管炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-pertussis-infant-contact-diff-2",
+      "name": "哮喘",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-pertussis-infant-contact-diff-3",
+      "name": "異物吸入",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-pertussis-infant-contact-diff-4",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "pertussis-infant-contact",
+    "name": "百日咳接觸者評估",
+    "englishName": "Pertussis exposure assessment",
+    "keyClues": [
+      "兄姊陣咳嘔吐哮吼吸氣",
+      "未完整接種密切接觸",
+      "嬰兒輕咳吃奶減",
+      "陣咳血氧下降"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-pertussis-infant-contact-inv-1",
+      "name": "血氧呼吸監測",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "安靜尚可陣咳下降。",
+      "interpretation": "可能快速惡化需轉診。"
+    },
+    {
+      "id": "family-medicine-catalog-pertussis-infant-contact-inv-2",
+      "name": "鼻咽PCR轉介",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "採檢送驗待回。",
+      "interpretation": "確認病原通報接觸處置。"
+    },
+    {
+      "id": "family-medicine-catalog-pertussis-infant-contact-inv-3",
+      "name": "接種紀錄",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "嬰兒未完整兄姊待查。",
+      "interpretation": "評估易感補打。"
+    },
+    {
+      "id": "family-medicine-catalog-pertussis-infant-contact-inv-4",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 30,
+      "result": "轉診評估無大浸潤。",
+      "interpretation": "排除肺炎。"
+    },
+    {
+      "id": "family-medicine-catalog-pertussis-infant-contact-inv-5",
+      "name": "CBC",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球淋巴比例高。",
+      "interpretation": "支持不能單獨確診。"
+    },
+    {
+      "id": "family-medicine-catalog-pertussis-infant-contact-inv-6",
+      "name": "病毒檢測",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "鑑別其他病毒。",
+      "interpretation": "排除細支氣管炎。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "隔離急轉兒科監測呼吸血氧依指引通報",
+      "專科評估抗生素與接觸預防不自行用藥",
+      "衛教咳嗽禮儀避接觸核全家接種"
+    ],
+    "disposition": "急轉兒科急診住院觀察不宜等待",
+    "avoid": [
+      "當感冒居家觀察",
+      "未評估給止咳藥"
+    ],
+    "consultation": [
+      "兒科急診",
+      "感染科衛生通報"
+    ],
+    "followUp": [
+      "追蹤呼吸餵食檢驗",
+      "接觸者依指示追蹤"
+    ],
+    "redFlags": [
+      "呼吸暫停發紺血氧降",
+      "吃奶困難嗜睡脫水",
+      "抽搐陣咳加重"
+    ]
+  },
+  "explanation": "兄姊陣咳嘔吐哮吼、未完整接種嬰兒接觸已輕咳高度警戒。RSV、哮喘、異物、肺炎需鑑別但嬰兒不能等待。下一步隔離通報PCR急轉與接觸預防評估。",
+  "sources": [
+    {
+      "title": "百日咳防治工作手冊",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/3318bd52-fec2-4049-9894-0d4ad279f6b6.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，敘述與數值虛構，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

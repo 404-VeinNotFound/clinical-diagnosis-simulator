@@ -1,0 +1,289 @@
+{
+  "id": "family-medicine-catalog-hf-hfref-new",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "喘又腳腫晚上要坐著睡",
+  "chiefComplaint": "「我走幾步就喘，腳腫，晚上躺平會喘醒，要墊高枕頭。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心衰",
+    "呼吸困難",
+    "水腫"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "冠心病",
+      "高血壓"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位中年以上病患數週活動喘、下肢水腫，夜間端坐呼吸。曾有心肌梗塞病史，未規律追蹤心臟。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        92,
+        108
+      ],
+      "sbp": [
+        128,
+        146
+      ],
+      "dbp": [
+        76,
+        92
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "喘的時間軸",
+        "cost": 5,
+        "result": "數週逐漸活動喘，夜間需墊高枕頭。"
+      },
+      {
+        "id": "history-2",
+        "label": "水腫體重",
+        "cost": 5,
+        "result": "雙腳水腫，體重增加3公斤。"
+      },
+      {
+        "id": "history-3",
+        "label": "胸痛心悸",
+        "cost": 5,
+        "result": "無急性胸痛，偶心悸。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去心臟史",
+        "cost": 5,
+        "result": "曾心肌梗塞放支架，後續追蹤不規律。"
+      },
+      {
+        "id": "history-5",
+        "label": "誘因",
+        "cost": 5,
+        "result": "近期鹽分攝取高，偶服止痛藥。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "頸靜脈與水腫",
+        "cost": 10,
+        "result": "頸靜脈怒張，雙下肢凹陷水腫。"
+      },
+      {
+        "id": "exam-2",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "雙肺基底濕囉音。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心臟聽診",
+        "cost": 10,
+        "result": "心跳快，可聞第三心音。"
+      },
+      {
+        "id": "exam-4",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "肝臟輕度腫大壓痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-hf-hfref-new-diff-1",
+      "name": "COPD",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「喘、水腫、夜間端坐呼吸」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-hf-hfref-new-diff-2",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「喘、水腫、夜間端坐呼吸」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-hf-hfref-new-diff-3",
+      "name": "貧血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「喘、水腫、夜間端坐呼吸」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-hf-hfref-new-diff-4",
+      "name": "腎病症候群",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「喘、水腫、夜間端坐呼吸」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hf-hfref-new",
+    "name": "新診斷射出分率降低心衰",
+    "englishName": "New HFrEF",
+    "keyClues": [
+      "頸靜脈怒張",
+      "肺囉音",
+      "EF≤40%",
+      "BNP高"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "BNP/NT-proBNP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "BNP 明顯升高。",
+      "interpretation": "支持心臟壓力負荷增加。"
+    },
+    {
+      "id": "inv-2",
+      "name": "12 導程心電圖",
+      "category": "cardiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "陳舊前壁 Q 波，心跳偏快。",
+      "interpretation": "提示既往梗塞與心肌損傷。"
+    },
+    {
+      "id": "inv-3",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "心臟擴大、肺血管充血與輕度肺水腫。",
+      "interpretation": "支持肺充血。"
+    },
+    {
+      "id": "inv-4",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "左心室射出分率約32%，左心室擴大。",
+      "interpretation": "EF≤40% 符合射出分率降低型。"
+    },
+    {
+      "id": "inv-5",
+      "name": "腎功能電解質鐵質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐輕升，鐵蛋白偏低。",
+      "interpretation": "治療前基線與缺鐵評估。"
+    },
+    {
+      "id": "inv-6",
+      "name": "肌鈣蛋白與 CBC",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌鈣蛋白輕升，血色素正常。",
+      "interpretation": "排除急性冠心症與貧血。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "利尿劑緩解充血，監測腎功能電解質血壓。",
+      "逐步啟動四柱藥物（依血壓腎功能調整順序）。",
+      "轉心臟科評估病因、限鹽、每日體重衛教。"
+    ],
+    "avoid": [
+      "避免 NSAID 與高鹽",
+      "避免自行停心臟藥"
+    ],
+    "consultation": [
+      "心臟科"
+    ],
+    "disposition": "門診或急診評估後轉心臟科；喘惡化住院。",
+    "followUp": [
+      "短期回診調整藥物與實驗室",
+      "每日體重血壓記錄"
+    ],
+    "redFlags": [
+      "端坐呼吸加重、血氧下降",
+      "胸痛",
+      "體重一天增1公斤以上"
+    ]
+  },
+  "explanation": "喘、水腫、端坐呼吸、頸靜脈怒張、肺囉音、BNP 高與 EF 32%，符合射出分率降低型心衰。COPD 以哮鳴長期吸菸為主，肺炎有發燒浸潤，貧血與腎病症候群無法解釋 EF 下降。下一步利尿、四柱藥物與心臟科共照。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "心臟衰竭治療新指引",
+      "publisher": "林口長庚紀念醫院",
+      "url": "https://www.cgmh.org.tw/cgmn/cgmn_file/2307221.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

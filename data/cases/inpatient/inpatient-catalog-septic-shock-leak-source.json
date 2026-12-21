@@ -1,0 +1,294 @@
+{
+  "id": "inpatient-catalog-septic-shock-leak-source",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後血壓掉、意識混亂、尿變少",
+  "chiefComplaint": "護理師急call：術後第 5 天病人血壓 82/48 mmHg、叫不太醒，過去 4 小時尿量只有 40 mL。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "敗血症",
+    "休克",
+    "術後併發症",
+    "術後發燒",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "大腸手術後第 5 天",
+      "高血壓"
+    ],
+    "medications": [
+      "術後抗生素",
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "大腸手術後第 5 天，病人昨晚開始腹痛加劇、引流液變混濁，今早意識混亂、四肢冰冷，血壓持續下降。",
+    "vitals": {
+      "temp": [
+        38.6,
+        39.2
+      ],
+      "hr": [
+        120,
+        136
+      ],
+      "sbp": [
+        72,
+        92
+      ],
+      "dbp": [
+        40,
+        56
+      ],
+      "spo2": [
+        91,
+        94
+      ],
+      "rr": [
+        23,
+        29
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "病情變化時序",
+        "cost": 5,
+        "result": "術後前 3 天恢復尚可，第 4 天起發燒腹痛，今早快速惡化。"
+      },
+      {
+        "id": "h2",
+        "label": "腹部症狀",
+        "cost": 5,
+        "result": "全腹脹痛、噁心，引流袋出現混濁帶異味液體，量增加。"
+      },
+      {
+        "id": "h3",
+        "label": "尿量與意識",
+        "cost": 5,
+        "result": "尿量明顯減少，家屬說病人認不得人、答非所問。"
+      },
+      {
+        "id": "h4",
+        "label": "出血相關",
+        "cost": 5,
+        "result": "引流液非鮮紅色，無吐血或血便，傷口無大量滲血。"
+      },
+      {
+        "id": "h5",
+        "label": "心肺症狀",
+        "cost": 5,
+        "result": "呼吸變快，無胸痛，躺平更喘。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識與灌流",
+        "cost": 10,
+        "result": "意識混亂，皮膚濕冷、微血管回填時間延長。"
+      },
+      {
+        "id": "e2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "全腹壓痛合併肌衛，腸音消失，引流液混濁有異味。"
+      },
+      {
+        "id": "e3",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心跳快而規律，肺底囉音，無頸靜脈怒張。"
+      },
+      {
+        "id": "e4",
+        "label": "傷口與管路",
+        "cost": 10,
+        "result": "傷口周圍紅腫，導尿管尿液濃縮量少。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-septic-shock-leak-source-diff-1",
+      "name": "出血性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-septic-shock-leak-source-diff-2",
+      "name": "心因性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-septic-shock-leak-source-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-septic-shock-leak-source-diff-4",
+      "name": "腎上腺危象",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "septic-shock-leak-source",
+    "name": "敗血性休克—腹腔來源",
+    "englishName": "Septic shock from intra-abdominal source",
+    "keyClues": [
+      "MAP<65",
+      "乳酸上升",
+      "腹痛/引流混濁"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "血乳酸與動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "乳酸 4.6 mmol/L，代謝性酸中毒。",
+      "interpretation": "乳酸升高顯示組織灌流不足，支持休克嚴重度與追蹤治療反應。"
+    },
+    {
+      "id": "inv2",
+      "name": "血液培養與引流液培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "已抽取兩套血液培養並送引流液培養，結果待回。",
+      "interpretation": "應在抗生素前盡快採檢，但不可因此延誤抗生素。"
+    },
+    {
+      "id": "inv3",
+      "name": "血液常規與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "WBC 18,400/µL，血小板下降，PT 延長。",
+      "interpretation": "感染合併凝血異常提示病情嚴重，須監測瀰漫性凝血問題。"
+    },
+    {
+      "id": "inv4",
+      "name": "腹部電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "腹腔游離液體與氣體增加，吻合口周圍積液。",
+      "interpretation": "影像支持腹腔內感染源，需源頭控制而非僅用藥。"
+    },
+    {
+      "id": "inv5",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐上升至基線兩倍，鉀離子偏高。",
+      "interpretation": "急性腎損傷為器官功能障礙表現。"
+    },
+    {
+      "id": "inv6",
+      "name": "心電圖與心臟超音波",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "竇性心搏過速，心臟收縮功能正常，無右心擴大。",
+      "interpretation": "不支持心因性休克或大範圍肺栓塞為主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即啟動敗血症處置：採培養後儘速給予廣效抗生素、晶體輸液復甦並監測乳酸與尿量。",
+      "輸液後血壓仍低時使用升壓劑維持平均動脈壓，並安排加護病房照護。",
+      "緊急會診外科評估源頭控制，包括引流或再手術，不可只靠抗生素。"
+    ],
+    "avoid": [
+      "等待培養結果才給抗生素",
+      "大量輸液後不重新評估肺水腫與灌流"
+    ],
+    "consultation": [
+      "外科",
+      "重症醫學科",
+      "感染科"
+    ],
+    "disposition": "轉加護病房，源頭控制處置後持續血流動力監測。",
+    "followUp": [
+      "連續追蹤乳酸、尿量與器官功能",
+      "依培養結果調整抗生素"
+    ],
+    "redFlags": [
+      "血壓持續下降或意識惡化",
+      "無尿、呼吸衰竭",
+      "腹痛加劇或引流液糞性"
+    ]
+  },
+  "explanation": "術後第 5 天發燒、腹痛、混濁引流液合併低血壓、意識混亂、少尿與乳酸上升，符合腹腔感染源引起的敗血性休克與器官功能障礙。出血性休克通常有鮮血引流與血紅素驟降，心因性休克則有心臟功能異常。治療須同步抗生素、輸液、升壓劑與源頭控制。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Surviving Sepsis Campaign Guidelines 2021",
+      "publisher": "Society of Critical Care Medicine",
+      "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "country": "Global",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

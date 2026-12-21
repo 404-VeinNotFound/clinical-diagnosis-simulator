@@ -1,0 +1,290 @@
+{
+  "id": "family-medicine-catalog-resp-asthma-exacerbation-viral",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "感冒後喘哮鳴說話短句",
+  "chiefComplaint": "「感冒後我喘得很厲害，講話只能講短句，急救藥效果不好。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "氣喘",
+    "急性惡化",
+    "呼吸困難",
+    "氣喘/COPD"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      65
+    ],
+    "sex": "any",
+    "background": [
+      "氣喘"
+    ],
+    "medications": [
+      "ICS",
+      "SABA"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位氣喘病患感冒兩天後喘、哮鳴、胸悶，說話短句，SABA 反應差。家屬陪同就醫。",
+    "vitals": {
+      "temp": [
+        37.2,
+        38.0
+      ],
+      "hr": [
+        108,
+        126
+      ],
+      "sbp": [
+        124,
+        142
+      ],
+      "dbp": [
+        74,
+        90
+      ],
+      "spo2": [
+        92,
+        96
+      ],
+      "rr": [
+        24,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "誘發經過",
+        "cost": 5,
+        "result": "感冒流鼻水後喘逐漸加重。"
+      },
+      {
+        "id": "history-2",
+        "label": "嚴重度",
+        "cost": 5,
+        "result": "說話短句，夜間無法平躺，SABA 每小時仍喘。"
+      },
+      {
+        "id": "history-3",
+        "label": "過去重症",
+        "cost": 5,
+        "result": "曾急診，未插管，近期控制普通。"
+      },
+      {
+        "id": "history-4",
+        "label": "過敏誘因",
+        "cost": 5,
+        "result": "無新食物藥物，無蕁麻疹喉頭腫。"
+      },
+      {
+        "id": "history-5",
+        "label": "胸痛水腫",
+        "cost": 5,
+        "result": "無胸痛腳腫，痰白量少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "呼吸狀態",
+        "cost": 10,
+        "result": "呼吸快，使用輔助肌，說話短句。"
+      },
+      {
+        "id": "exam-2",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "廣泛哮鳴，呼氣延長，進氣量減少。"
+      },
+      {
+        "id": "exam-3",
+        "label": "血氧",
+        "cost": 10,
+        "result": "血氧偏低，需氧氣評估。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心臟皮膚",
+        "cost": 10,
+        "result": "心跳快，無蕁麻疹或水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-resp-asthma-exacerbation-viral-diff-1",
+      "name": "肺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「感冒後喘哮鳴、說話短句」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-resp-asthma-exacerbation-viral-diff-2",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「感冒後喘哮鳴、說話短句」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-resp-asthma-exacerbation-viral-diff-3",
+      "name": "心衰",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「感冒後喘哮鳴、說話短句」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-resp-asthma-exacerbation-viral-diff-4",
+      "name": "過敏性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「感冒後喘哮鳴、說話短句」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "resp-asthma-exacerbation-viral",
+    "name": "氣喘急性惡化",
+    "englishName": "Asthma exacerbation",
+    "keyClues": [
+      "血氧",
+      "PEF下降",
+      "急救藥反應差"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血氧與生命徵象",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "SpO2 93%，呼吸28，心跳118。",
+      "interpretation": "中重度惡化需急處置。"
+    },
+    {
+      "id": "inv-2",
+      "name": "尖峰呼氣流速 PEF",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "PEF 明顯低於個人最佳值。",
+      "interpretation": "量化阻塞嚴重度。"
+    },
+    {
+      "id": "inv-3",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "肺過度充氣，無明顯肺炎浸潤或氣胸。",
+      "interpretation": "排除併發症。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血氣分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "二氧化碳低正常，需監測疲勞。",
+      "interpretation": "嚴重時 CO2 上升為危險訊號。"
+    },
+    {
+      "id": "inv-5",
+      "name": "CBC 與電解質",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球輕升，鉀正常。",
+      "interpretation": "治療監測。"
+    },
+    {
+      "id": "inv-6",
+      "name": "心電圖",
+      "category": "cardiology",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "竇性心搏過速。",
+      "interpretation": "排除心臟因素。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即急救支氣管擴張、氧氣與全身類固醇評估，密切監測。",
+      "反應不佳或血氧低立即急轉急診。",
+      "出院後檢視控制藥與行動計畫。"
+    ],
+    "avoid": [
+      "避免延遲就醫只靠 SABA",
+      "避免鎮靜藥物"
+    ],
+    "consultation": [
+      "急診",
+      "胸腔科"
+    ],
+    "disposition": "急診留觀或住院，依反應決定。",
+    "followUp": [
+      "惡化後1週內回診",
+      "吸入技巧與順從性複查"
+    ],
+    "redFlags": [
+      "說話更困難、嗜睡",
+      "血氧下降",
+      "胸痛"
+    ]
+  },
+  "explanation": "病毒感染誘發、哮鳴、PEF 下降、說話短句與 SABA 反應差，符合氣喘急性惡化。肺炎、肺栓塞、心衰、過敏性休克需以發燒浸潤、胸痛、水腫、蕁麻疹低血壓區分。下一步急救擴張、類固醇與急轉門檻。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "台灣成人氣喘診療指引",
+      "publisher": "台灣胸腔暨重症加護醫學會",
+      "url": "https://asthma-copd.tw/med-asthma/content/2-%E5%8F%B0%E7%81%A3%E6%88%90%E4%BA%BA%E6%B0%A3%E5%96%98%E8%A8%BA%E7%99%82%E6%8C%87%E5%BC%95.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

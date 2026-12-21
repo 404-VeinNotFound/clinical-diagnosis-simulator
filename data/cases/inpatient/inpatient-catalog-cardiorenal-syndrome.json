@@ -1,0 +1,274 @@
+{
+  "id": "inpatient-catalog-cardiorenal-syndrome",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "心衰竭利尿中腎功能上升仍充血",
+  "chiefComplaint": "心臟衰竭住院利尿，喘還沒完全好，醫師說腎功能又變差。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心衰竭",
+    "急性腎損傷",
+    "充血",
+    "腎臟/心臟"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "慢性心衰竭",
+      "高血壓"
+    ],
+    "medications": [
+      "利尿劑",
+      "心衰竭藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "老年病人因心衰竭急性惡化住院，接受利尿治療後呼吸稍改善，但仍有水腫與頸靜脈怒張，追蹤肌酸酐上升，團隊需判斷是否應停止去充血治療。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        96,
+        118
+      ],
+      "sbp": [
+        132,
+        162
+      ],
+      "dbp": [
+        76,
+        94
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-cardiorenal-syndrome-h-1",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "平躺喘、夜間需墊高枕頭，利尿後略改善但仍喘。"
+      },
+      {
+        "id": "inpatient-catalog-cardiorenal-syndrome-h-2",
+        "label": "體重與尿量",
+        "cost": 5,
+        "result": "入院後體重下降有限，尿量反應普通。"
+      },
+      {
+        "id": "inpatient-catalog-cardiorenal-syndrome-h-3",
+        "label": "水腫變化",
+        "cost": 5,
+        "result": "雙腳水腫仍明顯，鞋子穿不下。"
+      },
+      {
+        "id": "inpatient-catalog-cardiorenal-syndrome-h-4",
+        "label": "胸痛與心悸",
+        "cost": 5,
+        "result": "無明顯胸痛，偶有心悸。"
+      },
+      {
+        "id": "inpatient-catalog-cardiorenal-syndrome-h-5",
+        "label": "用藥與飲食",
+        "cost": 5,
+        "result": "近期鹽分攝取偏高，未自行停心衰竭藥。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-cardiorenal-syndrome-e-1",
+        "label": "頸靜脈與心臟",
+        "cost": 10,
+        "result": "頸靜脈怒張，心跳快，可聞第三心音。"
+      },
+      {
+        "id": "inpatient-catalog-cardiorenal-syndrome-e-2",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "雙下肺濕囉音，呼吸費力。"
+      },
+      {
+        "id": "inpatient-catalog-cardiorenal-syndrome-e-3",
+        "label": "下肢水腫",
+        "cost": 10,
+        "result": "雙下肢凹陷性水腫至小腿。"
+      },
+      {
+        "id": "inpatient-catalog-cardiorenal-syndrome-e-4",
+        "label": "灌流評估",
+        "cost": 10,
+        "result": "四肢溫暖，意識清楚，無明顯低灌流徵象。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-cardiorenal-syndrome-diff-1",
+      "name": "腎前性AKI",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-cardiorenal-syndrome-diff-2",
+      "name": "ATN",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-cardiorenal-syndrome-diff-3",
+      "name": "阻塞",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-cardiorenal-syndrome-diff-4",
+      "name": "藥物腎毒性",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "cardiorenal-syndrome",
+    "name": "急性心腎症候群",
+    "englishName": "Acute cardiorenal syndrome",
+    "keyClues": [
+      "持續充血徵象：頸靜脈怒張與水腫",
+      "利尿去充血過程中肌酸酐上升",
+      "尿鈉反應可評估利尿效果",
+      "灌流相對穩定、無休克"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-cardiorenal-syndrome-inv-1",
+      "name": "體液狀態評估與每日體重",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 15,
+      "result": "體重下降緩慢，仍有明顯充血。",
+      "interpretation": "顯示去充血尚未完成。"
+    },
+    {
+      "id": "inpatient-catalog-cardiorenal-syndrome-inv-2",
+      "name": "尿鈉檢測",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 60,
+      "result": "利尿後尿鈉反應偏低。",
+      "interpretation": "提示利尿反應不足，需調整策略而非盲目停藥。"
+    },
+    {
+      "id": "inpatient-catalog-cardiorenal-syndrome-inv-3",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升，鉀與鎂需密切追蹤。",
+      "interpretation": "監測去充血治療的安全性。"
+    },
+    {
+      "id": "inpatient-catalog-cardiorenal-syndrome-inv-4",
+      "name": "腎臟與下腔靜脈超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 60,
+      "result": "無水腎，下腔靜脈擴張、呼吸變異小。",
+      "interpretation": "支持靜脈充血而非阻塞。"
+    },
+    {
+      "id": "inpatient-catalog-cardiorenal-syndrome-inv-5",
+      "name": "BNP與肌鈣蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "BNP明顯升高，肌鈣蛋白輕微上升。",
+      "interpretation": "支持心衰竭惡化，需排除急性冠心症。"
+    },
+    {
+      "id": "inpatient-catalog-cardiorenal-syndrome-inv-6",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心臟擴大、肺血管充血與肋膜積液。",
+      "interpretation": "符合充血狀態。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "在監測下持續去充血治療，不因肌酸酐上升盲目停止利尿",
+      "密切監測電解質、腎功能、尿量與體重，調整利尿策略",
+      "評估心衰竭誘因並優化長期治療"
+    ],
+    "disposition": "病房/心臟科續住院，呼吸惡化或低灌流時轉加護病房",
+    "avoid": [
+      "未評估充血即大量輸液",
+      "僅因肌酸酐上升就完全停止去充血"
+    ],
+    "consultation": [
+      "心臟科",
+      "腎臟科"
+    ],
+    "followUp": [
+      "每日體重、進出量與電解質",
+      "出院後心衰竭門診與腎功能追蹤"
+    ],
+    "redFlags": [
+      "呼吸困難加劇或血氧下降",
+      "尿量驟減、低血壓",
+      "高血鉀或嚴重電解質異常"
+    ]
+  },
+  "explanation": "心衰竭病人仍有頸靜脈怒張、水腫與肺充血時，靜脈充血本身會使腎功能惡化；利尿過程中肌酸酐上升不必然代表應停止去充血。需區分腎前性損傷、腎小管壞死、阻塞與藥物腎毒性，並以尿鈉、體重與充血徵象共同判斷，心腎共照與電解質監測是關鍵。",
+  "sources": [
+    {
+      "title": "KDIGO Guidelines on AKI",
+      "publisher": "KDIGO",
+      "url": "https://kdigo.org/wp-content/uploads/2017/04/KDIGO-AKI-Guideline_Cass-2014.pdf",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

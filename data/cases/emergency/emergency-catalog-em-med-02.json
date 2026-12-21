@@ -1,0 +1,291 @@
+{
+  "id": "emergency-catalog-em-med-02",
+  "version": 1,
+  "setting": "emergency",
+  "title": "新藥兩週後嘴破皮痛",
+  "chiefComplaint": "「吃新藥兩週，發燒、嘴巴破、眼睛紅，皮膚碰到就痛。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "藥物不良反應",
+    "皮膚急症",
+    "黏膜糜爛",
+    "眼科"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "三叉神經痛"
+    ],
+    "medications": [
+      "carbamazepine（兩週前開始）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病人開始抗癲癇／三叉神經痛藥物約兩週後，出現發燒、喉嚨痛、口腔潰瘍、眼睛發紅，皮膚出現疼痛性紅斑與小水泡，被家人帶來急診。",
+    "vitals": {
+      "temp": [
+        38.3,
+        39.4
+      ],
+      "hr": [
+        102,
+        122
+      ],
+      "sbp": [
+        108,
+        130
+      ],
+      "dbp": [
+        62,
+        80
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "用藥時間軸",
+        "cost": 5,
+        "result": "兩週前開始 carbamazepine，劑量未再調整。"
+      },
+      {
+        "id": "h2",
+        "label": "黏膜症狀",
+        "cost": 5,
+        "result": "口腔潰瘍、吞嚥痛，眼睛紅痛。"
+      },
+      {
+        "id": "h3",
+        "label": "皮膚症狀",
+        "cost": 5,
+        "result": "紅斑逐漸擴大，皮膚觸碰疼痛，出現水泡。"
+      },
+      {
+        "id": "h4",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "發燒倦怠，食慾差。"
+      },
+      {
+        "id": "h5",
+        "label": "基因檢測紀錄",
+        "cost": 5,
+        "result": "開始用藥前未做 HLA 基因檢測。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "皮膚檢查",
+        "cost": 10,
+        "result": "廣泛紅斑伴疼痛，部分水泡與表皮剝離跡象。"
+      },
+      {
+        "id": "e2",
+        "label": "口腔黏膜",
+        "cost": 10,
+        "result": "多處潰瘍糜爛，嘴唇結痂。"
+      },
+      {
+        "id": "e3",
+        "label": "眼睛檢查",
+        "cost": 10,
+        "result": "結膜充血分泌物增加。"
+      },
+      {
+        "id": "e4",
+        "label": "生殖器黏膜",
+        "cost": 10,
+        "result": "輕微糜爛疼痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-med-02-diff-1",
+      "name": "多形性紅斑",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與多形性紅斑重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-02-diff-2",
+      "name": "中毒性表皮溶解症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與中毒性表皮溶解症重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-02-diff-3",
+      "name": "天疱瘡",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與天疱瘡重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-02-diff-4",
+      "name": "病毒性口腔炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與病毒性口腔炎重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-med-02",
+    "name": "Carbamazepine誘發史蒂芬強生症候群",
+    "englishName": "Carbamazepine-induced Stevens-Johnson syndrome",
+    "keyClues": [
+      "服藥初期出現黏膜潰爛",
+      "皮膚疼痛與水泡",
+      "亞洲族群HLA-B*1502風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "皮膚黏膜與眼部評估",
+      "category": "examination",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "多處黏膜糜爛，皮膚疼痛水泡，眼部受累。",
+      "interpretation": "嚴重皮膚不良反應徵象。"
+    },
+    {
+      "id": "inv-2",
+      "name": "CBC 與分類",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球上升，嗜伊紅性球未顯著增加。",
+      "interpretation": "感染與反應型態評估。"
+    },
+    {
+      "id": "inv-3",
+      "name": "肝腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肝酵素上升，腎功能輕度異常。",
+      "interpretation": "器官受累監測。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血糖偏高。",
+      "interpretation": "壓力反應與治療監測。"
+    },
+    {
+      "id": "inv-5",
+      "name": "皮膚傷口培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "已採檢，結果待回。",
+      "interpretation": "監測繼發感染。"
+    },
+    {
+      "id": "inv-6",
+      "name": "藥物暴露與基因紀錄回顧",
+      "category": "examination",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "確認新藥開始時間與 HLA-B*1502 未檢測。",
+      "interpretation": "藥物因果與未來警示。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用可疑藥物並記錄過敏警示。",
+      "保護皮膚黏膜與眼睛，輸液支持與感染監測。",
+      "轉皮膚科、眼科與燒傷／加護照護，並依規定通報藥物不良反應。"
+    ],
+    "avoid": [
+      "不要繼續服用可疑藥物觀察",
+      "不要粗暴撕除水泡表皮"
+    ],
+    "consultation": [
+      "皮膚科",
+      "眼科",
+      "燒傷中心／重症醫學科"
+    ],
+    "disposition": "急診處置後轉住院或燒傷加護照護",
+    "followUp": [
+      "藥物過敏警示與替代藥物評估",
+      "眼部與黏膜長期追蹤"
+    ],
+    "redFlags": [
+      "表皮剝離範圍擴大",
+      "眼睛疼痛視力變化",
+      "發燒加劇、敗血症徵象"
+    ]
+  },
+  "explanation": "開始 carbamazepine 兩週後發燒、口腔潰瘍、眼睛紅與疼痛性紅斑水泡，符合藥物誘發史蒂芬強生症候群，亞洲族群 HLA-B*1502 風險需注意。多形性紅斑黏膜受累較輕，中毒性表皮溶解症剝離範圍更大需連續鑑別。立即停藥、保護皮膚眼睛與專科轉介是核心。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "含Carbamazepine成分藥品的臨床效益仍高於風險，高危險族群宜進行HLA-B＊1502基因檢測",
+      "publisher": "衛生福利部食品藥物管理署",
+      "url": "https://www.fda.gov.tw/tc/siteListContent.aspx?sid=1571&id=2550",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

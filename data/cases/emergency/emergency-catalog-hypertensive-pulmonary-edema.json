@@ -1,0 +1,294 @@
+{
+  "id": "emergency-catalog-hypertensive-pulmonary-edema",
+  "version": 1,
+  "setting": "emergency",
+  "title": "端坐呼吸、粉紅泡沫痰，血壓極高",
+  "chiefComplaint": "「喘到躺不下來，咳出粉紅色泡沫痰。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "呼吸困難",
+    "肺水腫",
+    "高血壓",
+    "端坐呼吸"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "心臟衰竭"
+    ],
+    "medications": [
+      "降血壓藥（近期漏服）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年長病患半夜突發呼吸困難，端坐呼吸、咳粉紅泡沫痰，血壓極高，血氧下降，雙肺滿布濕囉音。",
+    "vitals": {
+      "temp": [
+        36.2,
+        36.8
+      ],
+      "hr": [
+        108,
+        128
+      ],
+      "sbp": [
+        196,
+        228
+      ],
+      "dbp": [
+        104,
+        128
+      ],
+      "spo2": [
+        84,
+        91
+      ],
+      "rr": [
+        28,
+        36
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "半夜突然喘醒，無法平躺，症狀在數十分鐘內惡化。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀特徵",
+        "cost": 5,
+        "result": "呼吸困難合併胸悶，咳出粉紅色泡沫痰。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "伴隨冒汗、焦躁；無發燒、胸痛撕裂感或單側腿腫。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓與心衰竭多年，近期漏服藥物且飲食偏鹹；無藥物過敏。"
+      },
+      {
+        "id": "history-5",
+        "label": "危險因子與接觸史",
+        "cost": 5,
+        "result": "近期無感染、手術或長途旅行。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "呼吸與肺部",
+        "cost": 10,
+        "result": "端坐呼吸，雙肺滿布濕囉音，呼吸急促費力。"
+      },
+      {
+        "id": "exam-2",
+        "label": "心臟與頸部",
+        "cost": 10,
+        "result": "心跳快，頸靜脈怒張，可聞第三心音。"
+      },
+      {
+        "id": "exam-3",
+        "label": "四肢與皮膚",
+        "cost": 10,
+        "result": "皮膚濕冷，雙下肢水腫，末梢偏涼。"
+      },
+      {
+        "id": "exam-4",
+        "label": "神經學檢查",
+        "cost": 10,
+        "result": "意識清楚但焦躁不安，四肢肌力正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-hypertensive-pulmonary-edema-diff-1",
+      "name": "肺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-hypertensive-pulmonary-edema-diff-2",
+      "name": "ARDS",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-hypertensive-pulmonary-edema-diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-hypertensive-pulmonary-edema-diff-4",
+      "name": "氣喘",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hypertensive-pulmonary-edema",
+    "name": "高血壓合併急性肺水腫",
+    "englishName": "Hypertensive acute pulmonary edema",
+    "keyClues": [
+      "濕囉音",
+      "低血氧",
+      "胸片肺水腫",
+      "粉紅泡沫痰",
+      "血壓極高"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "血氧與血液氣體",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血氧低，輕度呼吸性酸中毒。",
+      "interpretation": "通氣與氧合受損，需呼吸支持評估。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "雙側肺水腫、Kerley 線，心影擴大。",
+      "interpretation": "急性肺水腫影像，支持心因性方向。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "BNP、肌鈣蛋白與心電圖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "BNP 明顯上升，肌鈣蛋白輕升，心電圖左心室肥厚無 ST 上升。",
+      "interpretation": "心臟壓力負荷證據，需排除急性冠心症誘因。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "床邊心臟與肺部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "左心室功能減弱，雙肺多條 B 線，下腔靜脈擴張。",
+      "interpretation": "支持肺間質水腫與心衰竭。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "肌酸酐上升，鉀正常。",
+      "interpretation": "利尿與降壓治療前基準。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "血液常規與感染指標",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "白血球輕度上升，無明顯感染證據。",
+      "interpretation": "肺炎誘因評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即給氧並評估非侵入性正壓通氣，坐起減少回心血量。",
+      "依專科指示使用硝酸鹽與利尿劑降低前後負荷，受控降壓。",
+      "監測血氧、血壓、尿量與電解質，會診心臟內科與重症團隊。"
+    ],
+    "avoid": [
+      "避免大量輸液",
+      "避免血壓驟降或過度利尿造成腎損傷"
+    ],
+    "consultation": [
+      "心臟內科",
+      "重症醫學科"
+    ],
+    "disposition": "加護或高依賴病房監測",
+    "followUp": [
+      "心衰竭藥物最佳化與飲食衛教",
+      "血壓、體重與腎功能追蹤"
+    ],
+    "redFlags": [
+      "血氧持續下降、意識改變",
+      "胸痛加劇或血壓失控",
+      "尿量減少"
+    ]
+  },
+  "explanation": "極高血壓、端坐呼吸、粉紅泡沫痰與雙肺濕囉音，構成高血壓合併急性肺水腫的典型圖像。肺炎多有發燒痰，ARDS 有誘因且血壓不高，肺栓塞肺部多清晰。治療以呼吸支持、降低前後負荷與受控降壓為核心，並尋找漏藥、飲食或缺血等誘因。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "心臟衰竭治療新指引",
+      "publisher": "林口長庚醫院",
+      "url": "https://www.cgmh.org.tw/cgmn/cgmn_file/2307221.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

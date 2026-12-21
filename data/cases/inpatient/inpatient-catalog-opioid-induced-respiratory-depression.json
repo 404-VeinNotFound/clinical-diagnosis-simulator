@@ -1,0 +1,273 @@
+{
+  "id": "inpatient-catalog-opioid-induced-respiratory-depression",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "止痛幫浦使用後嗜睡呼吸變慢",
+  "chiefComplaint": "家人發現病人很想睡、叫不太醒，呼吸變得很慢。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "術後",
+    "呼吸抑制",
+    "藥物安全",
+    "疼痛"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "術後疼痛控制",
+      "腎功能不佳"
+    ],
+    "medications": [
+      "鴉片類止痛藥（PCA）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "術後使用病人自控式止痛的病人被發現嗜睡、呼吸緩慢淺表、血氧下降，瞳孔縮小，護理團隊立即呼叫評估。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.0
+      ],
+      "hr": [
+        62,
+        84
+      ],
+      "sbp": [
+        100,
+        128
+      ],
+      "dbp": [
+        58,
+        76
+      ],
+      "spo2": [
+        84,
+        92
+      ],
+      "rr": [
+        6,
+        10
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-opioid-induced-respiratory-depression-h-1",
+        "label": "止痛使用",
+        "cost": 5,
+        "result": "PCA使用頻繁，近期劑量增加。"
+      },
+      {
+        "id": "inpatient-catalog-opioid-induced-respiratory-depression-h-2",
+        "label": "意識變化",
+        "cost": 5,
+        "result": "逐漸嗜睡，叫喚反應遲鈍。"
+      },
+      {
+        "id": "inpatient-catalog-opioid-induced-respiratory-depression-h-3",
+        "label": "呼吸情形",
+        "cost": 5,
+        "result": "呼吸慢而淺，偶有停頓。"
+      },
+      {
+        "id": "inpatient-catalog-opioid-induced-respiratory-depression-h-4",
+        "label": "其他藥物",
+        "cost": 5,
+        "result": "合併使用鎮靜安眠藥。"
+      },
+      {
+        "id": "inpatient-catalog-opioid-induced-respiratory-depression-h-5",
+        "label": "腎功能",
+        "cost": 5,
+        "result": "已知腎功能不佳，藥物代謝較慢。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-opioid-induced-respiratory-depression-e-1",
+        "label": "意識與瞳孔",
+        "cost": 10,
+        "result": "嗜睡，雙側瞳孔縮小。"
+      },
+      {
+        "id": "inpatient-catalog-opioid-induced-respiratory-depression-e-2",
+        "label": "呼吸檢查",
+        "cost": 10,
+        "result": "呼吸速率明顯降低，胸廓起伏小。"
+      },
+      {
+        "id": "inpatient-catalog-opioid-induced-respiratory-depression-e-3",
+        "label": "神經學",
+        "cost": 10,
+        "result": "無單側無力，肌力對稱。"
+      },
+      {
+        "id": "inpatient-catalog-opioid-induced-respiratory-depression-e-4",
+        "label": "皮膚與灌流",
+        "cost": 10,
+        "result": "嘴唇略發紺，四肢溫暖。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-opioid-induced-respiratory-depression-diff-1",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-opioid-induced-respiratory-depression-diff-2",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-opioid-induced-respiratory-depression-diff-3",
+      "name": "低血糖",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-opioid-induced-respiratory-depression-diff-4",
+      "name": "鎮靜藥過量",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "opioid-induced-respiratory-depression",
+    "name": "鴉片類藥物呼吸抑制",
+    "englishName": "Opioid-induced respiratory depression",
+    "keyClues": [
+      "鴉片類藥物後呼吸速率明顯降低",
+      "瞳孔縮小與嗜睡",
+      "血氧低、二氧化碳滯留",
+      "腎功能差增加累積風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-opioid-induced-respiratory-depression-inv-1",
+      "name": "血氧與吐氣末二氧化碳監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血氧低，通氣不足。",
+      "interpretation": "立即評估呼吸抑制嚴重度。"
+    },
+    {
+      "id": "inpatient-catalog-opioid-induced-respiratory-depression-inv-2",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "二氧化碳升高、呼吸性酸中毒。",
+      "interpretation": "證實低通氣。"
+    },
+    {
+      "id": "inpatient-catalog-opioid-induced-respiratory-depression-inv-3",
+      "name": "血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血糖正常。",
+      "interpretation": "排除低血糖。"
+    },
+    {
+      "id": "inpatient-catalog-opioid-induced-respiratory-depression-inv-4",
+      "name": "用藥紀錄檢視",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "PCA總量高，合併鎮靜藥。",
+      "interpretation": "找出誘因。"
+    },
+    {
+      "id": "inpatient-catalog-opioid-induced-respiratory-depression-inv-5",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升。",
+      "interpretation": "藥物累積風險。"
+    },
+    {
+      "id": "inpatient-catalog-opioid-induced-respiratory-depression-inv-6",
+      "name": "頭部CT",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 40,
+      "timeMinutes": 60,
+      "result": "無急性出血或大範圍梗塞。",
+      "interpretation": "反應未改善時排除中風。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用鴉片類藥物，給氧並協助通氣，呼叫急救/麻醉團隊",
+      "評估 naloxone 滴定給予並監測再鎮靜",
+      "持續監測呼吸、血氧與意識，調整止痛計畫"
+    ],
+    "disposition": "加護或高依賴病房監測至呼吸穩定",
+    "avoid": [
+      "繼續PCA或追加鎮靜藥",
+      "無監測下離開病人"
+    ],
+    "consultation": [
+      "麻醉科/疼痛團隊",
+      "重症醫學"
+    ],
+    "followUp": [
+      "呼吸速率、血氧與意識連續監測",
+      "止痛方案重新評估"
+    ],
+    "redFlags": [
+      "呼吸停止或血氧持續下降",
+      "意識昏迷",
+      "naloxone後再次嗜睡"
+    ]
+  },
+  "explanation": "鴉片類藥物使用後嗜睡、瞳孔縮小、呼吸緩慢與二氧化碳滯留，指向藥物引起的呼吸抑制。需與中風、敗血症、低血糖與鎮靜藥過量區分。第一步是停藥、通氣支持與 naloxone 評估，並監測長效藥物造成的再鎮靜。",
+  "sources": [
+    {
+      "title": "麻醉科與術後止痛/病人自控式止痛",
+      "publisher": "恩主公醫院",
+      "url": "https://www.eck.org.tw/medical_team/specialist/independent/%e9%ba%bb%e9%86%89%e7%a7%91/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

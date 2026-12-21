@@ -1,0 +1,289 @@
+{
+  "id": "family-medicine-catalog-kid-ckd-stage3a-new",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "健檢 eGFR 52 沒症狀",
+  "chiefComplaint": "「健檢說我腎功能 eGFR 52，我沒任何不舒服，是不是要洗腎了？」",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腎臟",
+    "健檢異常",
+    "慢性病"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "糖尿病前期"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位年長病患帶健檢報告就診，有高血壓與糖尿病前期，尿量正常、無水腫，擔心進展到洗腎。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        66,
+        80
+      ],
+      "sbp": [
+        132,
+        148
+      ],
+      "dbp": [
+        76,
+        90
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "過去腎功能",
+        "cost": 5,
+        "result": "一年前 eGFR 約58，半年前55，緩慢下降。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀",
+        "cost": 5,
+        "result": "無水腫、泡泡尿不明顯、尿量正常。"
+      },
+      {
+        "id": "history-3",
+        "label": "共病控制",
+        "cost": 5,
+        "result": "血壓居家約135/82，血糖偏高。"
+      },
+      {
+        "id": "history-4",
+        "label": "用藥與止痛藥",
+        "cost": 5,
+        "result": "偶服 NSAID 止痛，未長期使用中草藥。"
+      },
+      {
+        "id": "history-5",
+        "label": "泌尿症狀",
+        "cost": 5,
+        "result": "無排尿困難、血尿或反覆感染。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "血壓與水腫",
+        "cost": 10,
+        "result": "血壓偏高，下肢無水腫。"
+      },
+      {
+        "id": "exam-2",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心跳規則，肺部清晰。"
+      },
+      {
+        "id": "exam-3",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，膀胱無脹。"
+      },
+      {
+        "id": "exam-4",
+        "label": "皮膚",
+        "cost": 10,
+        "result": "無尿毒性搔癢或蒼白。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-kid-ckd-stage3a-new-diff-1",
+      "name": "急性腎損傷",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「健檢eGFR52、無症狀」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-kid-ckd-stage3a-new-diff-2",
+      "name": "脫水",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「健檢eGFR52、無症狀」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-kid-ckd-stage3a-new-diff-3",
+      "name": "藥物影響",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「健檢eGFR52、無症狀」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-kid-ckd-stage3a-new-diff-4",
+      "name": "肌肉量影響creatinine",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「健檢eGFR52、無症狀」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "kid-ckd-stage3a-new",
+    "name": "新發現CKD第3a期",
+    "englishName": "Newly identified CKD stage 3a",
+    "keyClues": [
+      "持續>3個月",
+      "UACR",
+      "血壓糖尿病"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "複檢肌酸酐與 eGFR",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "eGFR 52，與過去數值相近且持續超過3個月。",
+      "interpretation": "符合慢性腎臟病第3a期範圍。"
+    },
+    {
+      "id": "inv-2",
+      "name": "尿液白蛋白肌酸酐比 UACR",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "UACR 輕度升高。",
+      "interpretation": "評估腎損傷與心血管風險分期。"
+    },
+    {
+      "id": "inv-3",
+      "name": "尿沉渣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無血尿或圓柱體。",
+      "interpretation": "不支持活動性腎絲球發炎。"
+    },
+    {
+      "id": "inv-4",
+      "name": "電解質與鈣磷",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "鉀、鈣、磷大致正常。",
+      "interpretation": "第3a期併發症篩檢。"
+    },
+    {
+      "id": "inv-5",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "雙腎大小正常，無水腎或阻塞。",
+      "interpretation": "排除阻塞與結構異常。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血糖血脂與 CBC",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "HbA1c 偏高，血色素正常。",
+      "interpretation": "共病與貧血評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "確認慢性性後衛教分期意義，多數不需洗腎，重點是延緩進展。",
+      "控制血壓血糖、限鹽、戒菸、體重管理。",
+      "腎毒性藥物衛教：NSAID、來路不明草藥、造影前告知。"
+    ],
+    "avoid": [
+      "避免長期 NSAID 與不明草藥",
+      "避免高鹽與過量蛋白保健品"
+    ],
+    "consultation": [
+      "腎臟科（進展或蛋白尿加重時）",
+      "營養師"
+    ],
+    "disposition": "門診追蹤，依風險安排腎臟科或共照。",
+    "followUp": [
+      "3–6個月追蹤 eGFR/UACR",
+      "年度併發症篩檢"
+    ],
+    "redFlags": [
+      "尿量驟減、水腫喘",
+      "血尿泡泡尿加重",
+      "噁心食慾差"
+    ]
+  },
+  "explanation": "eGFR 持續3個月以上在45–59且有白蛋白尿，符合 CKD 3a。急性腎損傷為短期變化，脫水與藥物可暫時降低 eGFR，肌肉量也會影響肌酸酐。下一步確認分期、控制血壓血糖與腎毒藥，避免進展。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "護腎知識",
+      "publisher": "台灣腎臟醫學會-腎利人生",
+      "url": "https://www.ckd-tsn.org.tw/topic.php?sn=2",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

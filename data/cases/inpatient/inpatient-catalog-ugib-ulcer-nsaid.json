@@ -1,0 +1,293 @@
+{
+  "id": "inpatient-catalog-ugib-ulcer-nsaid",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "黑便頭暈上腹痛",
+  "chiefComplaint": "長者解黑便、頭暈心跳快，上腹部悶痛，長期吃止痛藥。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "黑便",
+    "潰瘍",
+    "NSAID",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      92
+    ],
+    "sex": "any",
+    "background": [
+      "退化性關節炎",
+      "高血壓"
+    ],
+    "medications": [
+      "NSAID",
+      "抗血小板藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院長者兩天黑便、頭暈、上腹痛，長期服用 NSAID 與抗血小板藥，站起來更暈。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        104,
+        122
+      ],
+      "sbp": [
+        98,
+        118
+      ],
+      "dbp": [
+        58,
+        72
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "黑便經過",
+        "cost": 5,
+        "result": "兩天黑便多次，黏稠發亮，無鮮血。"
+      },
+      {
+        "id": "h2",
+        "label": "上腹症狀",
+        "cost": 5,
+        "result": "上腹悶痛、噁心，進食後稍緩。"
+      },
+      {
+        "id": "h3",
+        "label": "用藥史",
+        "cost": 5,
+        "result": "NSAID 每日服用，合併抗血小板藥。"
+      },
+      {
+        "id": "h4",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "頭暈、疲倦，活動易喘。"
+      },
+      {
+        "id": "h5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "曾有胃潰瘍，未檢驗幽門螺旋桿菌。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "灌流評估",
+        "cost": 10,
+        "result": "臉色蒼白，脈搏快，皮膚稍涼。"
+      },
+      {
+        "id": "e2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "上腹壓痛，無反彈痛。"
+      },
+      {
+        "id": "e3",
+        "label": "肛門指診",
+        "cost": 10,
+        "result": "黑色黏稠糞便，無鮮血。"
+      },
+      {
+        "id": "e4",
+        "label": "姿勢血壓",
+        "cost": 10,
+        "result": "站立後血壓下降並頭暈。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-ugib-ulcer-nsaid-diff-1",
+      "name": "下消化道出血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-ugib-ulcer-nsaid-diff-2",
+      "name": "靜脈曲張出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-ugib-ulcer-nsaid-diff-3",
+      "name": "胃癌出血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-ugib-ulcer-nsaid-diff-4",
+      "name": "鐵劑黑便",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "ugib-ulcer-nsaid",
+    "name": "NSAID潰瘍上消化道出血",
+    "englishName": "NSAID ulcer bleeding",
+    "keyClues": [
+      "NSAID/抗血小板",
+      "貧血",
+      "姿勢性低血壓"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "血液常規與血型",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "Hb 下降，MCV 偏低，已備血。",
+      "interpretation": "急性失血合併慢性缺鐵可能。"
+    },
+    {
+      "id": "inv2",
+      "name": "腎功能與尿素氮",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "BUN 上升，肌酸酐輕升。",
+      "interpretation": "上消化道出血與低血容表現。"
+    },
+    {
+      "id": "inv3",
+      "name": "胃鏡",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "胃潰瘍底部可見血管，經內視鏡止血。",
+      "interpretation": "定位出血並治療。"
+    },
+    {
+      "id": "inv4",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "PT/aPTT 正常。",
+      "interpretation": "排除凝血異常主因。"
+    },
+    {
+      "id": "inv5",
+      "name": "心電圖",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 90,
+      "result": "竇性心搏過速，無缺血變化。",
+      "interpretation": "評估貧血對心臟影響。"
+    },
+    {
+      "id": "inv6",
+      "name": "幽門螺旋桿菌檢測",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "後續安排檢測。",
+      "interpretation": "影響潰瘍復發預防。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "禁食、建立靜脈通路，評估輸液與輸血需求。",
+      "給予質子幫浦抑制劑並安排胃鏡止血，停用 NSAID。",
+      "與心臟科評估抗血小板藥暫停與恢復時機。"
+    ],
+    "avoid": [
+      "繼續服用 NSAID 止痛",
+      "未評估血流動力就安排進食"
+    ],
+    "consultation": [
+      "腸胃科",
+      "心臟科（抗血小板藥評估）"
+    ],
+    "disposition": "住院監測再出血，胃鏡止血後逐步進食並規劃潰瘍治療。",
+    "followUp": [
+      "糞便顏色與血紅素",
+      "止痛藥替代方案",
+      "幽門螺旋桿菌治療"
+    ],
+    "redFlags": [
+      "吐血或黑便量增加",
+      "血壓下降、胸痛",
+      "劇烈腹痛"
+    ]
+  },
+  "explanation": "黑便、上腹痛、貧血與 NSAID／抗血小板藥使用，胃鏡證實胃潰瘍出血。靜脈曲張出血缺乏肝硬化背景，鐵劑黑便不會造成 Hb 大幅下降。處置為復甦、PPI、胃鏡止血與停 NSAID。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "腸胃道出血",
+      "publisher": "臺北榮民總醫院臺東分院",
+      "url": "https://org.vghtpe.gov.tw:443/vhtt/freePage/-1/44",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

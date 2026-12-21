@@ -1,0 +1,296 @@
+{
+  "id": "inpatient-catalog-hypovolemic-diarrhea",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "腹瀉數日後站起來就頭暈少尿",
+  "chiefComplaint": "「拉了好幾天，口很乾，站起來眼前發黑，尿也變少了。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院惡化",
+    "腹瀉",
+    "脫水",
+    "少尿",
+    "休克",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "慢性腎臟病早期"
+    ],
+    "medications": [
+      "利尿劑",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡住院病人連續腹瀉數日、進食差，今日姿勢性頭暈明顯，心跳快、血壓偏低，護理師記錄尿量逐漸減少。",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.8
+      ],
+      "hr": [
+        112,
+        132
+      ],
+      "sbp": [
+        86,
+        104
+      ],
+      "dbp": [
+        52,
+        68
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "腹瀉病程",
+        "cost": 5,
+        "result": "三天水瀉多次，夜間也會，無明顯血便。"
+      },
+      {
+        "id": "h2",
+        "label": "攝取與尿量",
+        "cost": 5,
+        "result": "食慾差、喝水少，尿量明顯減少、顏色深。"
+      },
+      {
+        "id": "h3",
+        "label": "姿勢症狀",
+        "cost": 5,
+        "result": "坐起與站立頭暈，躺下改善。"
+      },
+      {
+        "id": "h4",
+        "label": "用藥",
+        "cost": 5,
+        "result": "持續服用利尿劑與降血壓藥，未調整。"
+      },
+      {
+        "id": "h5",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "輕微腹痛，無高燒寒顫，無嘔血或黑便。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "脫水徵象",
+        "cost": 10,
+        "result": "口黏膜乾、皮膚彈性差、眼窩略凹。"
+      },
+      {
+        "id": "e2",
+        "label": "姿勢血壓",
+        "cost": 10,
+        "result": "臥位到站立血壓下降、心跳上升。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部",
+        "cost": 10,
+        "result": "輕壓痛，腸音活躍，無腹膜徵象。"
+      },
+      {
+        "id": "e4",
+        "label": "灌流",
+        "cost": 10,
+        "result": "四肢稍涼，微血管回填延遲。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-hypovolemic-diarrhea-diff-1",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與敗血症重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無高燒與感染源明確證據，但仍需培養排除"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hypovolemic-diarrhea-diff-2",
+      "name": "腎上腺危象",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與腎上腺危象重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無色素沉著或類固醇停藥史"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hypovolemic-diarrhea-diff-3",
+      "name": "消化道出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與消化道出血重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "血紅素穩定、無黑便嘔血"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hypovolemic-diarrhea-diff-4",
+      "name": "藥物低血壓",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與藥物低血壓重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "藥物可能加重，但脫水證據更完整"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hypovolemic-diarrhea",
+    "name": "嚴重腹瀉低血容休克",
+    "englishName": "Hypovolemic shock from diarrhea",
+    "keyClues": [
+      "皮膚彈性差",
+      "BUN/Cr升高",
+      "心跳快"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "BUN/Cr 比值升高，鈉鉀異常，腎功能惡化。",
+      "interpretation": "支持容積不足與腎前性損傷。"
+    },
+    {
+      "id": "inv-2",
+      "name": "乳酸與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸輕中度升高，代謝性酸中毒。",
+      "interpretation": "灌流不足需輸液後追蹤清除。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "血紅素無明顯下降，白血球輕升。",
+      "interpretation": "較不支持急性大量出血。"
+    },
+    {
+      "id": "inv-4",
+      "name": "糞便檢查與培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "送檢中，初步無大量白血球。",
+      "interpretation": "協助找腹瀉病因與感染控制。"
+    },
+    {
+      "id": "inv-5",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "竇性心搏過速。",
+      "interpretation": "與容積不足及電解質相關需監測。"
+    },
+    {
+      "id": "inv-6",
+      "name": "床邊血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "血糖正常偏低。",
+      "interpretation": "排除低血糖造成頭暈。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "建立靜脈通路，給平衡晶體輸液並監測反應與尿量。",
+      "矯正電解質，檢視暫停利尿劑/降壓藥的必要性。",
+      "找腹瀉病因、感染控制，監測腎功能與乳酸趨勢。"
+    ],
+    "avoid": [
+      "避免繼續利尿劑而不評估",
+      "不要只給止瀉藥忽略容積",
+      "高齡心衰風險者輸液需分段評估"
+    ],
+    "consultation": [
+      "腎臟科（視腎功能）",
+      "感染科（視糞便結果）"
+    ],
+    "disposition": "留院監測輸液反應，必要時高依賴病房",
+    "followUp": [
+      "腎功能與電解質追蹤",
+      "出院藥物與補水衛教"
+    ],
+    "redFlags": [
+      "血壓持續下降",
+      "無尿或意識改變",
+      "血便或劇烈腹痛",
+      "呼吸喘或肺水腫徵象"
+    ]
+  },
+  "explanation": "多日腹瀉、攝取不足、利尿劑持續使用，合併口乾、皮膚彈性差、姿勢性低血壓、少尿與 BUN/Cr 升高，指向容積不足。需排除敗血、腎上腺危象、消化道出血與藥物低血壓。處置是輸液、電解質矯正、藥物檢視與病因搜尋。",
+  "sources": [
+    {
+      "title": "其他重症：休克",
+      "publisher": "高雄榮民總醫院重症醫學部",
+      "url": "https://org.vghks.gov.tw/ccm/cp.aspx?n=FE4D0CDCB63D68C6",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

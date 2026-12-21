@@ -1,18 +1,19 @@
 import { describe, expect, it } from 'vitest';
 import { caseCounts, cases } from '../src/cases';
 import { scoreDiagnosis } from '../src/scoring';
+import { ShuffleBag } from '../src/random';
 
 describe('migrated cases', () => {
-  it('loads the 18 prototype cases from JSON', () => {
-    expect(cases).toHaveLength(18);
+  it('loads 600 playable cases from JSON', () => {
+    expect(cases).toHaveLength(600);
     expect(caseCounts()).toEqual({
-      emergency: 15,
-      'family-medicine': 3,
-      inpatient: 0,
+      emergency: 200,
+      'family-medicine': 200,
+      inpatient: 200,
     });
   });
 
-  it('keeps migrated cases in needs-review status', () => {
+  it('keeps cases in needs-review status before human medical review', () => {
     expect(cases.every((clinicalCase) => clinicalCase.review.status === 'needs-review')).toBe(true);
   });
 });
@@ -27,5 +28,14 @@ describe('scoreDiagnosis', () => {
   it('applies the expert multiplier and gives no points for a wrong answer', () => {
     expect(scoreDiagnosis(true, 45, true)).toEqual({ grade: 'S', points: 225 });
     expect(scoreDiagnosis(false, 100, true)).toEqual({ grade: 'C', points: 0 });
+  });
+});
+
+
+describe('ShuffleBag', () => {
+  it('draws every case once before repeating', () => {
+    const bag = new ShuffleBag<number>(() => 0.5);
+    const drawn = Array.from({ length: 5 }, () => bag.draw([1, 2, 3, 4, 5]));
+    expect(new Set(drawn).size).toBe(5);
   });
 });

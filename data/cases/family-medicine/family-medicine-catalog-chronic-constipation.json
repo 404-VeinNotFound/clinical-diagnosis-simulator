@@ -1,0 +1,263 @@
+{
+  "id": "family-medicine-catalog-chronic-constipation",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "排便困難硬便每週少於三次",
+  "chiefComplaint": "大便很硬、要用力，常常好幾天才一次，肚子脹脹的",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腸胃"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人排便困難、硬便、每週少於三次數月，不完全排空感，活動少、水喝少。無血便體重下降，他擔心大腸癌。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        68,
+        84
+      ],
+      "sbp": [
+        120,
+        142
+      ],
+      "dbp": [
+        72,
+        88
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "排便型態",
+        "cost": 5,
+        "result": "硬便、用力排便、不完全排空，每週少於三次，持續數月。"
+      },
+      {
+        "id": "history-2",
+        "label": "警訊篩檢",
+        "cost": 5,
+        "result": "無血便、體重下降、貧血、嘔吐或腹痛劇烈，家族無大腸癌早發。"
+      },
+      {
+        "id": "history-3",
+        "label": "生活與藥物",
+        "cost": 5,
+        "result": "纖維水分不足、久坐，服用鈣片與偶止痛藥。"
+      },
+      {
+        "id": "history-4",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "無怕冷、疲倦明顯或水腫；無腹脹嘔吐。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去治療",
+        "cost": 5,
+        "result": "偶用軟便藥，效果不穩定，怕依賴瀉劑。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部輕脹，左下腹可觸及糞便樣腫塊，無壓痛反跳。"
+      },
+      {
+        "id": "exam-2",
+        "label": "肛門指診",
+        "cost": 10,
+        "result": "肛門括約肌張力正常，直腸有硬便，無血便或腫塊。"
+      },
+      {
+        "id": "exam-3",
+        "label": "一般與甲狀腺",
+        "cost": 10,
+        "result": "無明顯甲低外觀，體重穩定。"
+      },
+      {
+        "id": "exam-4",
+        "label": "神經學",
+        "cost": 10,
+        "result": "下肢肌力感覺正常，無會陰麻木。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-chronic-constipation-diff-1",
+      "name": "大腸癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-chronic-constipation-diff-2",
+      "name": "甲狀腺低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-chronic-constipation-diff-3",
+      "name": "腸阻塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-chronic-constipation-diff-4",
+      "name": "腸躁症便秘型",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "chronic-constipation",
+    "name": "慢性便秘",
+    "englishName": "Chronic constipation",
+    "keyClues": [
+      "用力排便",
+      "不完全排空",
+      "藥物/活動量因素",
+      "無警訊"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-chronic-constipation-inv-1",
+      "name": "腹部與肛門指診再評估",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "直腸硬便，無腫塊血便。",
+      "interpretation": "支持糞便滯留並排除局部病變。"
+    },
+    {
+      "id": "family-medicine-catalog-chronic-constipation-inv-2",
+      "name": "藥物回顧",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "鈣片與止痛藥可能加重便秘。",
+      "interpretation": "調整可逆因素。"
+    },
+    {
+      "id": "family-medicine-catalog-chronic-constipation-inv-3",
+      "name": "糞便潛血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 60,
+      "result": "陰性。",
+      "interpretation": "降低出血性病變，但不完全排除腫瘤。"
+    },
+    {
+      "id": "family-medicine-catalog-chronic-constipation-inv-4",
+      "name": "TSH 與鈣離子",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 120,
+      "result": "大致正常。",
+      "interpretation": "排除甲低與高血鈣。"
+    },
+    {
+      "id": "family-medicine-catalog-chronic-constipation-inv-5",
+      "name": "CBC",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血紅素正常。",
+      "interpretation": "無貧血警訊。"
+    },
+    {
+      "id": "family-medicine-catalog-chronic-constipation-inv-6",
+      "name": "大腸鏡",
+      "category": "specialist-exam",
+      "priority": "optional",
+      "cost": 100,
+      "timeMinutes": 45,
+      "result": "依年齡篩檢與警訊決定，目前安排篩檢評估。",
+      "interpretation": "排除大腸癌與狹窄。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "纖維、水分、運動與如廁習慣衛教",
+      "滲透性瀉劑依反應評估並說明使用方式",
+      "檢視加重便秘藥物與飲食"
+    ],
+    "disposition": "門診追蹤，依年齡安排大腸癌篩檢",
+    "avoid": [
+      "避免長期用力憋氣與忽略警訊",
+      "避免只靠刺激性瀉劑而無生活調整"
+    ],
+    "consultation": [
+      "必要時胃腸科"
+    ],
+    "followUp": [
+      "4 週評估排便次數與脹氣",
+      "血便體重下降立即回診"
+    ],
+    "redFlags": [
+      "血便、體重下降、貧血",
+      "嘔吐、劇烈腹痛或完全無法排氣排便"
+    ]
+  },
+  "explanation": "慢性硬便、用力與不完全排空、無警訊且藥物生活因素存在，符合慢性便秘。大腸癌需以警訊與篩檢排除，甲低有全身症狀，腸阻塞有嘔吐腹脹無法排氣，腸躁症便秘型腹痛與排便關係突出。纖維水分運動與滲透性瀉劑是基礎。",
+  "sources": [
+    {
+      "title": "胃腸肝膽科常見疾病與症狀",
+      "publisher": "馬偕紀念醫院胃腸肝膽科",
+      "url": "https://www.mmh.org.tw/gi/patient_corner/health/gi_ds.htm",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為虛構合成，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

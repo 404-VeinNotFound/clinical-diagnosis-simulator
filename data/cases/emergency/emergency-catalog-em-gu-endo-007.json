@@ -1,0 +1,291 @@
+{
+  "id": "emergency-catalog-em-gu-endo-007",
+  "version": 1,
+  "setting": "emergency",
+  "title": "寒流中越來越叫不醒",
+  "chiefComplaint": "「她這幾天很怕冷、很想睡，今天幾乎叫不醒。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "甲狀腺低下",
+    "低體溫",
+    "意識改變",
+    "內分泌急症"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "甲狀腺低下",
+      "近期停藥"
+    ],
+    "medications": [
+      "甲狀腺素（已停用）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "老年女性有甲狀腺低下病史，近期自行停藥。寒冷天氣下她逐漸嗜睡、反應遲鈍，體溫偏低、心跳緩慢，呼吸也變得淺慢，家人趕緊送醫。",
+    "vitals": {
+      "temp": [
+        34.6,
+        35.6
+      ],
+      "hr": [
+        42,
+        56
+      ],
+      "sbp": [
+        92,
+        112
+      ],
+      "dbp": [
+        54,
+        70
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        8,
+        12
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "停藥經過",
+        "cost": 5,
+        "result": "甲狀腺素已停用數週，自認沒症狀。"
+      },
+      {
+        "id": "h2",
+        "label": "意識與活動",
+        "cost": 5,
+        "result": "數日來嗜睡、說話變慢，今天叫喚反應差。"
+      },
+      {
+        "id": "h3",
+        "label": "怕冷與腫脹",
+        "cost": 5,
+        "result": "非常怕冷，臉部與手腳浮腫。"
+      },
+      {
+        "id": "h4",
+        "label": "感染線索",
+        "cost": 5,
+        "result": "輕微咳嗽，無高燒。"
+      },
+      {
+        "id": "h5",
+        "label": "鎮靜藥使用",
+        "cost": 5,
+        "result": "未服用安眠藥或酒精過量。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識與體溫",
+        "cost": 10,
+        "result": "嗜睡，皮膚冰涼乾燥，核心體溫偏低。"
+      },
+      {
+        "id": "e2",
+        "label": "心臟與呼吸",
+        "cost": 10,
+        "result": "心搏過緩，呼吸淺慢。"
+      },
+      {
+        "id": "e3",
+        "label": "水腫與反射",
+        "cost": 10,
+        "result": "非凹陷性水腫，深部反射放鬆期延遲。"
+      },
+      {
+        "id": "e4",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "呼吸音減弱，無明顯囉音。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-gu-endo-007-diff-1",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與敗血症重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-007-diff-2",
+      "name": "藥物鎮靜過量",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與藥物鎮靜過量重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-007-diff-3",
+      "name": "腎上腺危象",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現可與腎上腺危象重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-gu-endo-007-diff-4",
+      "name": "低血糖",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現可與低血糖重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-gu-endo-007",
+    "name": "黏液水腫昏迷",
+    "englishName": "Myxedema coma",
+    "keyClues": [
+      "低體溫與意識下降",
+      "心搏過緩",
+      "甲狀腺低下病史"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "TSH 與 free T4",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "TSH 顯著升高、free T4 極低。",
+      "interpretation": "嚴重甲狀腺低下。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血液氣體",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "二氧化碳滯留，換氣不足。",
+      "interpretation": "需呼吸支持評估。"
+    },
+    {
+      "id": "inv-3",
+      "name": "電解質與血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血鈉偏低，血糖偏低。",
+      "interpretation": "常見伴隨異常，需謹慎矯正。"
+    },
+    {
+      "id": "inv-4",
+      "name": "皮質醇",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "已抽血送檢，結果待回。",
+      "interpretation": "合併腎上腺不全不能排除。"
+    },
+    {
+      "id": "inv-5",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心搏過緩，電壓偏低。",
+      "interpretation": "與低體溫、甲狀腺低下相符。"
+    },
+    {
+      "id": "inv-6",
+      "name": "感染篩檢（CBC、CRP、尿液、胸部 X 光）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "尿液有膿尿，發炎指標上升。",
+      "interpretation": "感染可能是誘因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "確保呼吸道與換氣，給氧並評估呼吸支持，被動緩慢加溫。",
+      "給甲狀腺素前先依原則給予 hydrocortisone，避免誘發腎上腺危象。",
+      "靜脈 levothyroxine 由專科指導，並治療感染等誘因。"
+    ],
+    "avoid": [
+      "不要快速主動加溫造成血管擴張休克",
+      "不要未給類固醇就先給甲狀腺素"
+    ],
+    "consultation": [
+      "內分泌科",
+      "重症醫學科"
+    ],
+    "disposition": "急診處置後加護病房監測",
+    "followUp": [
+      "甲狀腺素長期服藥衛教",
+      "誘因感染治療與追蹤"
+    ],
+    "redFlags": [
+      "呼吸衰竭或意識惡化",
+      "心律不整、低血壓",
+      "低血糖或低血鈉惡化"
+    ]
+  },
+  "explanation": "老年甲狀腺低下停藥後在寒冷天氣出現嗜睡、低體溫、心搏過緩、低血鈉與換氣不足，符合黏液水腫昏迷。敗血症、鎮靜藥過量、腎上腺危象與低血糖都需排除且可能共存。處置順序重要：呼吸與加溫支持、先給 hydrocortisone、再給靜脈甲狀腺素並治療誘因。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "甲狀腺機能低下 及時治療預後好",
+      "publisher": "中國醫藥大學附設醫院",
+      "url": "https://www.cmuh.org.tw/NewsInfo/NewsArticle?no=5630",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "id": "inpatient-catalog-postop-fever-early-inflammatory",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後第一天低燒，病人卻說還好",
+  "chiefComplaint": "護理師通報：昨天大腸手術後第一天，體溫 38.3°C，病人自覺尚可，想下床走走。",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "術後發燒",
+    "術後照護",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "結腸腫瘤術後第一天",
+      "無糖尿病"
+    ],
+    "medications": [
+      "術後止痛藥",
+      "預防性抗生素已依常規停用"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "術後第一天查房，病人精神不錯、傷口疼痛可忍受，但耳溫量到 38.3°C，心跳比術前稍快。家屬擔心是不是感染了。",
+    "vitals": {
+      "temp": [
+        38.0,
+        38.6
+      ],
+      "hr": [
+        94,
+        110
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        66,
+        82
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        15,
+        21
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發燒時序",
+        "cost": 5,
+        "result": "手術結束約 30 小時後開始低燒，未曾寒顫，退燒藥後可降至 37.6°C。"
+      },
+      {
+        "id": "h2",
+        "label": "呼吸道症狀",
+        "cost": 5,
+        "result": "無咳嗽、無痰、無胸痛，深呼吸時傷口牽扯痛但可配合呼吸訓練。"
+      },
+      {
+        "id": "h3",
+        "label": "泌尿道症狀",
+        "cost": 5,
+        "result": "導尿管已移除，自行解尿順暢，無尿痛、尿頻或混濁尿。"
+      },
+      {
+        "id": "h4",
+        "label": "傷口與引流",
+        "cost": 5,
+        "result": "傷口敷料乾淨，引流液量少且清澈淡血色，無異味。"
+      },
+      {
+        "id": "h5",
+        "label": "輸血與用藥",
+        "cost": 5,
+        "result": "術中未輸血；新用藥僅止痛與止吐藥，無皮疹或搔癢。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "傷口檢查",
+        "cost": 10,
+        "result": "敷料乾燥，傷口邊緣無紅腫熱痛或滲液。"
+      },
+      {
+        "id": "e2",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "雙肺呼吸音清楚，肺底輕微囉音，咳嗽後改善。"
+      },
+      {
+        "id": "e3",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部柔軟輕脹，腸音弱，壓痛限於切口周圍，無反跳痛。"
+      },
+      {
+        "id": "e4",
+        "label": "管路與四肢",
+        "cost": 10,
+        "result": "無中心導管，周邊靜脈留置針處無紅腫；雙腿無腫痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-postop-fever-early-inflammatory-diff-1",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-postop-fever-early-inflammatory-diff-2",
+      "name": "傷口感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-postop-fever-early-inflammatory-diff-3",
+      "name": "輸血反應",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-postop-fever-early-inflammatory-diff-4",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "postop-fever-early-inflammatory",
+    "name": "術後早期非感染性發燒",
+    "englishName": "Early postoperative inflammatory fever",
+    "keyClues": [
+      "大手術後24-48h低燒",
+      "心跳略快",
+      "傷口乾淨",
+      "無咳嗽尿痛"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "血液常規與 CRP 趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "WBC 11,200/µL，CRP 86 mg/L，較術後當日上升但幅度符合大手術後反應。",
+      "interpretation": "術後早期白血球與 CRP 本會上升，單一數值不能證明感染，需看趨勢與臨床表現。"
+    },
+    {
+      "id": "inv2",
+      "name": "血液培養兩套",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "培養 48 小時無菌生長。",
+      "interpretation": "無寒顫與低血壓時陽性率低，陰性結果支持先觀察而非升級抗生素。"
+    },
+    {
+      "id": "inv3",
+      "name": "尿液常規與培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "尿液清澈，白血球酯酶陰性，培養無生長。",
+      "interpretation": "不支持泌尿道感染作為發燒來源。"
+    },
+    {
+      "id": "inv4",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "肺底輕微肺擴張不全，無明確浸潤或肋膜積液。",
+      "interpretation": "肺擴張不全常見於術後早期，與低燒可並存，但無肺炎證據。"
+    },
+    {
+      "id": "inv5",
+      "name": "傷口與引流液評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "傷口乾淨，引流液清澈、量逐漸減少。",
+      "interpretation": "無膿性滲液或傷口裂開，不支持手術部位感染。"
+    },
+    {
+      "id": "inv6",
+      "name": "乳酸與腎功能",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "乳酸 1.2 mmol/L，肌酸酐與術前相近。",
+      "interpretation": "無組織灌流不足或器官功能惡化跡象。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "持續監測生命徵象與體溫趨勢，鼓勵早期下床活動與深呼吸、咳痰訓練。",
+      "給予退燒與足夠止痛以利活動和呼吸訓練，並補充水分。",
+      "系統性檢查傷口、肺部、尿液與管路；無敗血症徵象時不反射性給予廣效抗生素。"
+    ],
+    "avoid": [
+      "僅因術後 24–48 小時低燒就升級廣效抗生素",
+      "長時間臥床不活動"
+    ],
+    "consultation": [
+      "原手術團隊"
+    ],
+    "disposition": "繼續住院觀察，體溫與活動恢復穩定後依原術後計畫出院。",
+    "followUp": [
+      "每日檢視體溫曲線與傷口",
+      "若發燒超過術後第 3 天或出現新症狀，重新搜尋感染源"
+    ],
+    "redFlags": [
+      "寒顫、高燒或低血壓",
+      "傷口紅腫滲膿、咳嗽痰多或尿痛",
+      "呼吸喘或血氧下降"
+    ]
+  },
+  "explanation": "大手術後 24–48 小時，組織損傷引發的發炎反應常造成低燒與心跳略快，此時病人整體舒適、傷口乾淨、無呼吸或泌尿症狀，較符合非感染性發炎反應而非肺炎或傷口感染。重點是排除危險徵象、鼓勵活動與呼吸訓練並追蹤趨勢；若發燒持續或惡化，須重新評估感染與血栓等原因。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "醫療照護相關感染監測定義",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/cc55716e-e815-4677-8a32-40c902c6d793.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

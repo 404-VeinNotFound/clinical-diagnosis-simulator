@@ -1,0 +1,292 @@
+{
+  "id": "inpatient-catalog-upper-extremity-catheter-dvt",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "PICC 同側手臂腫脹",
+  "chiefComplaint": "病人放 PICC 的那隻手臂腫起來，脖子也不舒服，輸液變慢。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "血栓",
+    "PICC",
+    "上肢腫脹",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "癌症",
+      "PICC 留置"
+    ],
+    "medications": [
+      "化療藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "癌症住院病人左上臂留置 PICC 兩週，左手臂腫脹、頸部不適，導管輸液與回抽變差，無高燒。",
+    "vitals": {
+      "temp": [
+        36.7,
+        37.5
+      ],
+      "hr": [
+        86,
+        102
+      ],
+      "sbp": [
+        112,
+        134
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        15,
+        21
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "手臂變化",
+        "cost": 5,
+        "result": "左上臂與前臂腫脹兩天，握拳時緊繃。"
+      },
+      {
+        "id": "h2",
+        "label": "導管功能",
+        "cost": 5,
+        "result": "輸液速度變慢，回抽不易。"
+      },
+      {
+        "id": "h3",
+        "label": "感染症狀",
+        "cost": 5,
+        "result": "無寒顫高燒，導管出口無膿液。"
+      },
+      {
+        "id": "h4",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "無喘或胸痛。"
+      },
+      {
+        "id": "h5",
+        "label": "用藥狀況",
+        "cost": 5,
+        "result": "未使用治療性抗凝，血小板正常。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "上肢檢查",
+        "cost": 10,
+        "result": "左上臂周徑較右側大，輕壓痛，無明顯紅熱。"
+      },
+      {
+        "id": "e2",
+        "label": "導管出口",
+        "cost": 10,
+        "result": "出口乾淨，無滲液或紅腫擴大。"
+      },
+      {
+        "id": "e3",
+        "label": "頸部檢查",
+        "cost": 10,
+        "result": "左頸側輕不適，頸靜脈稍明顯。"
+      },
+      {
+        "id": "e4",
+        "label": "手部灌流",
+        "cost": 10,
+        "result": "手掌溫暖，橈動脈脈搏正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-upper-extremity-catheter-dvt-diff-1",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-upper-extremity-catheter-dvt-diff-2",
+      "name": "淋巴水腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-upper-extremity-catheter-dvt-diff-3",
+      "name": "導管感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-upper-extremity-catheter-dvt-diff-4",
+      "name": "肌肉拉傷",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀或背景重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程、檢查或檢驗結果較不支持為主因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "upper-extremity-catheter-dvt",
+    "name": "導管相關上肢血栓",
+    "englishName": "Catheter-related upper extremity DVT",
+    "keyClues": [
+      "導管留置",
+      "輸液不順",
+      "癌症"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "上肢靜脈超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "導管周圍腋靜脈血栓，血流受阻。",
+      "interpretation": "證實導管相關上肢深靜脈血栓。"
+    },
+    {
+      "id": "inv2",
+      "name": "血液常規",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球正常，血小板正常。",
+      "interpretation": "抗凝前評估且較不支持感染。"
+    },
+    {
+      "id": "inv3",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐正常。",
+      "interpretation": "影響抗凝選擇。"
+    },
+    {
+      "id": "inv4",
+      "name": "血培養（視需要）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "無發燒，先觀察未常規抽取。",
+      "interpretation": "若發燒需排除導管感染。"
+    },
+    {
+      "id": "inv5",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "PT/aPTT 正常。",
+      "interpretation": "抗凝基線。"
+    },
+    {
+      "id": "inv6",
+      "name": "胸部影像（視需要）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "無呼吸症狀，未立即安排。",
+      "interpretation": "若喘需評估肺栓塞。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估出血風險後開始抗凝，抬高手臂減輕腫脹。",
+      "與團隊評估導管是否仍需要、功能與感染，決定保留或移除。",
+      "監測腫脹、疼痛與肺栓塞症狀。"
+    ],
+    "avoid": [
+      "未評估就強行沖管或拔管",
+      "只當蜂窩性組織炎給抗生素"
+    ],
+    "consultation": [
+      "腫瘤科",
+      "血管外科／介入放射科"
+    ],
+    "disposition": "住院開始抗凝並觀察手臂腫脹，導管去留由治療需求共同決定。",
+    "followUp": [
+      "手臂周徑與疼痛",
+      "導管功能與出口",
+      "出血徵象"
+    ],
+    "redFlags": [
+      "手臂劇痛、蒼白或麻木",
+      "發燒寒顫",
+      "突然喘或胸痛"
+    ]
+  },
+  "explanation": "PICC 同側上肢腫脹、輸液不順與超音波導管周圍血栓，符合導管相關上肢血栓。蜂窩性組織炎與導管感染通常紅熱、發燒較明顯。處置為抗凝，並依導管需求、功能與感染狀況決定保留或移除。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "簡介深層靜脈栓塞 DVT 藥物治療",
+      "publisher": "中國醫藥大學附設醫院",
+      "url": "https://cmuh.cmu.edu.tw/FileUploads/FileUpload/27_1.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
+  }
+}

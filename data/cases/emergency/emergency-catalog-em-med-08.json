@@ -1,0 +1,294 @@
+{
+  "id": "emergency-catalog-em-med-08",
+  "version": 1,
+  "setting": "emergency",
+  "title": "心悸後暈倒、心電圖波形異常",
+  "chiefComplaint": "家屬：「他說心跳亂跳，接著就暈倒了，醒來後還是頭暈。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "暈厥",
+    "心悸",
+    "QT延長",
+    "藥物交互作用"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "近期呼吸道感染與噁心症狀"
+    ],
+    "medications": [
+      "clarithromycin",
+      "domperidone"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一名同時服用抗生素與止吐藥數日的病患，出現心悸、頭暈並短暫暈厥。急診心電圖顯示QT間期延長，監測中曾出現多型性心室心律不整。",
+    "vitals": {
+      "temp": [
+        36.3,
+        37.1
+      ],
+      "hr": [
+        52,
+        118
+      ],
+      "sbp": [
+        96,
+        138
+      ],
+      "dbp": [
+        58,
+        84
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發作經過",
+        "cost": 5,
+        "result": "今天站起時心悸、眼前發黑，隨即暈厥約半分鐘，醒後仍頭暈。"
+      },
+      {
+        "id": "history-2",
+        "label": "用藥時間軸",
+        "cost": 5,
+        "result": "抗生素與止吐藥已併用三天，暈厥前無新增其他藥物。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛、呼吸困難或冒冷汗；無抽搐或舌頭咬傷。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去心臟史",
+        "cost": 5,
+        "result": "無已知心臟病或家族猝死史；過去心電圖未被告知異常。"
+      },
+      {
+        "id": "history-5",
+        "label": "飲食與其他藥物",
+        "cost": 5,
+        "result": "食慾正常，無腹瀉嘔吐；無自行服用保健食品或中藥。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "心臟檢查",
+        "cost": 10,
+        "result": "心律不整齊，間歇出現快速不規則跳動，無明顯雜音。"
+      },
+      {
+        "id": "exam-2",
+        "label": "意識與神經",
+        "cost": 10,
+        "result": "意識清楚但頭暈，無局部神經缺損。"
+      },
+      {
+        "id": "exam-3",
+        "label": "皮膚與灌流",
+        "cost": 10,
+        "result": "皮膚微涼蒼白，脈搏強弱不一。"
+      },
+      {
+        "id": "exam-4",
+        "label": "肺部與腹部",
+        "cost": 10,
+        "result": "肺部清晰，腹部柔軟無壓痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-med-08-diff-1",
+      "name": "先天性QT延長",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "QT延長與暈厥可由先天因素造成"
+      ],
+      "opposingFeatures": [
+        "成年後在併用兩種藥物後才發作，較支持後天藥物因素"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-08-diff-2",
+      "name": "低血鉀低血鎂",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "電解質異常可延長QT"
+      ],
+      "opposingFeatures": [
+        "仍須檢驗排除，且可能與藥物效應疊加"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-08-diff-3",
+      "name": "急性心肌梗塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "暈厥與心律不整需排除缺血"
+      ],
+      "opposingFeatures": [
+        "無胸痛，但仍須以心電圖與肌鈣蛋白評估"
+      ]
+    },
+    {
+      "id": "emergency-catalog-em-med-08-diff-4",
+      "name": "其他心律不整藥毒性",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "其他藥物亦可致心律不整"
+      ],
+      "opposingFeatures": [
+        "藥袋核對顯示明確的兩藥併用組合"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "em-med-08",
+    "name": "Clarithromycin與domperidone併用致QT延長",
+    "englishName": "QT prolongation from clarithromycin-domperidone interaction",
+    "keyClues": [
+      "兩種QT延長藥併用",
+      "CYP3A4抑制交互作用",
+      "暈厥與心悸"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "12導程心電圖與連續心律監測",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "QTc明顯延長，監測捕捉到短暫多型性心室心律不整。",
+      "interpretation": "證實再極化異常與暈厥機轉，需立即監測與急救準備。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "鉀、鎂、鈣與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 45,
+      "result": "鉀鎂位於低正常範圍，腎功能輕度下降。",
+      "interpretation": "電解質偏低會放大藥物效應，須矯正並追蹤。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "用藥交互作用核對（藥袋與處方紀錄）",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "確認clarithromycin與domperidone同時使用，另無其他QT延長藥。",
+      "interpretation": "兩藥皆延長QT且前者抑制後者代謝，是本案核心線索。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "心肌肌鈣蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌鈣蛋白未明顯上升。",
+      "interpretation": "不支持急性心肌梗塞為暈厥主因。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "CBC與肝功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "大致正常，輕度發炎指標上升與感染相符。",
+      "interpretation": "評估感染狀態與藥物代謝背景。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "心臟超音波（穩定後）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 30,
+      "timeMinutes": 60,
+      "result": "心室功能大致正常，無明顯結構異常。",
+      "interpretation": "排除結構性心臟病作為暈厥原因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用兩種可疑藥物並註記交互作用，改用替代治療前請藥師核對。",
+      "連續心律監測、備妥急救設備，依流程矯正鉀鎂等電解質。",
+      "會診心臟科與藥師，通報藥物交互作用事件並衛教病患。"
+    ],
+    "avoid": [
+      "不要繼續使用任一QT延長藥物",
+      "不要在未監測下讓病患下床活動或出院",
+      "不要忽略其他處方與成藥中的QT延長成分"
+    ],
+    "consultation": [
+      "心臟科",
+      "藥師",
+      "臨床毒物科"
+    ],
+    "disposition": "住院心律監測，待QT恢復與心律穩定後出院追蹤",
+    "followUp": [
+      "出院前複查心電圖與電解質",
+      "門診追蹤並攜帶用藥清單供各科核對"
+    ],
+    "redFlags": [
+      "再次暈厥或心悸加重",
+      "心律監測出現持續性心室心律不整",
+      "胸痛或呼吸困難"
+    ]
+  },
+  "explanation": "兩種QT延長藥物併用，加上CYP3A4抑制使domperidone血中濃度上升，造成QT延長與多型性心室心律不整及暈厥。先天性QT延長通常較早表現或有家族史；電解質異常可疊加效應須矯正；心肌梗塞以胸痛與肌鈣蛋白排除。立即停藥、監測與電解質矯正是處置重點。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "轉載台灣衛福部食藥署公告 Clarithromycin 成分藥品之安全資訊",
+      "publisher": "高雄榮民總醫院藥物不良反應小組",
+      "url": "https://wwwfs.vghks.gov.tw/Download.ashx?u=LzAwMS9WZ2hrc1VwbG9hZEZpbGVzLzI4OC9ja2ZpbGUvZTlkMDZhOTktZWI0OC00M2Y5LTliODAtOTg4OWU0MGFhNzlmLnBkZg%3D%3D&n=6auY5qau6Jel54mp5LiN6Imv5Y%2BN5oeJ5bCP57WE5YWs5ZGKMjAxOeW5tDbmnIgxNOaXpV%2FpgJrlkYoxLnBkZg%3D%3D",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

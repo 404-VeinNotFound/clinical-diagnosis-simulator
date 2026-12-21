@@ -1,0 +1,267 @@
+{
+  "id": "family-medicine-catalog-pulmonary-tb-chronic-cough",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "咳嗽三週夜汗體重下降偶血痰",
+  "chiefComplaint": "咳了快一個月，晚上盜汗、體重掉了，還咳過一點血絲",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "呼吸道",
+    "感染"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "糖尿病"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人咳嗽超過三週，低燒夜汗、體重下降、偶血痰，食慾差。家人曾有肺病，他有糖尿病，擔心傳染給家人。",
+    "vitals": {
+      "temp": [
+        37.4,
+        38.3
+      ],
+      "hr": [
+        86,
+        104
+      ],
+      "sbp": [
+        106,
+        128
+      ],
+      "dbp": [
+        64,
+        82
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "咳嗽與血痰",
+        "cost": 5,
+        "result": "咳嗽三週以上，痰中偶血絲，夜間較咳。"
+      },
+      {
+        "id": "history-2",
+        "label": "全身消耗",
+        "cost": 5,
+        "result": "低燒夜汗、體重下降、疲倦食慾差。"
+      },
+      {
+        "id": "history-3",
+        "label": "接觸與風險",
+        "cost": 5,
+        "result": "家人曾長期咳嗽治療，糖尿病控制不佳，工作環境擁擠。"
+      },
+      {
+        "id": "history-4",
+        "label": "呼吸紅旗",
+        "cost": 5,
+        "result": "活動喘，無大量咳血或胸痛劇烈。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去治療",
+        "cost": 5,
+        "result": "感冒藥與抗生素短暫使用未改善。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "上肺野呼吸音粗、細囉音，無明顯哮鳴。"
+      },
+      {
+        "id": "exam-2",
+        "label": "一般與營養",
+        "cost": 10,
+        "result": "消瘦、疲倦，淋巴結未明顯腫大。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心臟與下肢",
+        "cost": 10,
+        "result": "心律規則，無水腫。"
+      },
+      {
+        "id": "exam-4",
+        "label": "口腔與皮膚",
+        "cost": 10,
+        "result": "無皮疹或口腔潰瘍。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-pulmonary-tb-chronic-cough-diff-1",
+      "name": "社區型肺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-pulmonary-tb-chronic-cough-diff-2",
+      "name": "肺癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-pulmonary-tb-chronic-cough-diff-3",
+      "name": "支氣管擴張症",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-pulmonary-tb-chronic-cough-diff-4",
+      "name": "黴漿菌肺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "pulmonary-tb-chronic-cough",
+    "name": "肺結核",
+    "englishName": "Pulmonary tuberculosis",
+    "keyClues": [
+      "慢性咳嗽",
+      "發燒夜汗",
+      "接觸史/糖尿病",
+      "上肺葉病灶"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-pulmonary-tb-chronic-cough-inv-1",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 30,
+      "result": "上肺葉浸潤與空洞樣變化。",
+      "interpretation": "高度警覺需微生物確認與隔離。"
+    },
+    {
+      "id": "family-medicine-catalog-pulmonary-tb-chronic-cough-inv-2",
+      "name": "痰液 AFB 塗片與 NAAT",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 1440,
+      "result": "抗酸菌塗片陽性，核酸檢測支持結核菌。",
+      "interpretation": "確認診斷並評估傳染性。"
+    },
+    {
+      "id": "family-medicine-catalog-pulmonary-tb-chronic-cough-inv-3",
+      "name": "痰液培養與藥敏",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 43200,
+      "result": "培養送檢中，待藥物敏感性結果。",
+      "interpretation": "指導完整治療療程。"
+    },
+    {
+      "id": "family-medicine-catalog-pulmonary-tb-chronic-cough-inv-4",
+      "name": "HIV 與血糖評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 120,
+      "result": "血糖偏高，HIV 篩檢已安排。",
+      "interpretation": "共病影響治療與預後。"
+    },
+    {
+      "id": "family-medicine-catalog-pulmonary-tb-chronic-cough-inv-5",
+      "name": "CBC、肝腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "貧血與發炎變化，肝腎功能作為治療前基準。",
+      "interpretation": "抗結核藥需監測。"
+    },
+    {
+      "id": "family-medicine-catalog-pulmonary-tb-chronic-cough-inv-6",
+      "name": "血氧與生命徵象",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血氧略低，呼吸稍快。",
+      "interpretation": "評估嚴重度與住院需求。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即空氣隔離、戴口罩並依規定通報",
+      "轉介結核治療單位，安排標準抗結核治療評估",
+      "接觸者評估與衛教，避免自行停藥"
+    ],
+    "disposition": "轉診／住院評估並隔離，依傳染性與嚴重度決定",
+    "avoid": [
+      "避免只用一般抗生素延誤診斷",
+      "避免未隔離在候診區久留"
+    ],
+    "consultation": [
+      "胸腔科／感染科",
+      "公共衛生單位"
+    ],
+    "followUp": [
+      "治療單位追蹤痰液、肝功能與藥物副作用",
+      "接觸者篩檢與預防治療評估"
+    ],
+    "redFlags": [
+      "大量咳血、喘或血氧下降",
+      "意識改變、高燒或體重持續下降"
+    ]
+  },
+  "explanation": "慢性咳嗽、夜汗體重下降、血痰、上肺葉空洞與痰液檢測陽性，符合肺結核。社區肺炎病程較急，肺癌需影像與組織鑑別，支氣管擴張多大量膿痰，黴漿菌病程較短。隔離、通報與完整治療是關鍵。",
+  "sources": [
+    {
+      "title": "Tuberculosis",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/tuberculosis",
+      "sourceRegion": "global",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為虛構合成，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

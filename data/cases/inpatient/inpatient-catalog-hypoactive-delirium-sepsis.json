@@ -1,0 +1,295 @@
+{
+  "id": "inpatient-catalog-hypoactive-delirium-sepsis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "安靜嗜睡進食差被以為憂鬱",
+  "chiefComplaint": "家屬：「她整天睡、不吃東西，叫她反應很慢，不像以前。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院",
+    "嗜睡",
+    "進食差",
+    "注意力差",
+    "譫妄",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      70,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "糖尿病",
+      "慢性腎臟病"
+    ],
+    "medications": [
+      "降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡住院病人數日來安靜嗜睡、進食差、反應慢，體溫僅輕微升高，團隊原以為情緒低落，但注意力明顯變差。",
+    "vitals": {
+      "temp": [
+        37.4,
+        38.4
+      ],
+      "hr": [
+        96,
+        116
+      ],
+      "sbp": [
+        104,
+        128
+      ],
+      "dbp": [
+        60,
+        78
+      ],
+      "spo2": [
+        93,
+        96
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "急性變化",
+        "cost": 5,
+        "result": "三天內從可聊天變嗜睡，波動明顯。"
+      },
+      {
+        "id": "h2",
+        "label": "進食活動",
+        "cost": 5,
+        "result": "食慾差、幾乎不下床，尿量減少。"
+      },
+      {
+        "id": "h3",
+        "label": "感染症狀",
+        "cost": 5,
+        "result": "輕咳、排尿灼熱，發燒不明顯。"
+      },
+      {
+        "id": "h4",
+        "label": "情緒基線",
+        "cost": 5,
+        "result": "平時開朗，無長期憂鬱治療史。"
+      },
+      {
+        "id": "h5",
+        "label": "藥物",
+        "cost": 5,
+        "result": "無新鎮靜藥，止痛藥劑量低。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識注意力",
+        "cost": 10,
+        "result": "嗜睡、反應慢、注意力無法維持。"
+      },
+      {
+        "id": "e2",
+        "label": "感染徵象",
+        "cost": 10,
+        "result": "肺部散在囉音，下腹輕壓痛。"
+      },
+      {
+        "id": "e3",
+        "label": "脫水",
+        "cost": 10,
+        "result": "口乾、皮膚彈性差。"
+      },
+      {
+        "id": "e4",
+        "label": "神經學",
+        "cost": 10,
+        "result": "無局灶無力，瞳孔對稱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-hypoactive-delirium-sepsis-diff-1",
+      "name": "憂鬱症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與憂鬱症重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "急性波動與注意力差不像原發憂鬱"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hypoactive-delirium-sepsis-diff-2",
+      "name": "失智",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與失智重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "變化太急性，不像失智緩慢進展"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hypoactive-delirium-sepsis-diff-3",
+      "name": "甲狀腺低下",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與甲狀腺低下重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "TSH 正常且有感染證據"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-hypoactive-delirium-sepsis-diff-4",
+      "name": "鎮靜藥作用",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與鎮靜藥作用重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無鎮靜藥暴露"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hypoactive-delirium-sepsis",
+    "name": "低活動型譫妄（感染）",
+    "englishName": "Hypoactive delirium from infection",
+    "keyClues": [
+      "反應慢",
+      "注意力差",
+      "發燒不明顯"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "CAM 評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "CAM 陽性，低活動型表現。",
+      "interpretation": "急性注意力障礙支持譫妄。"
+    },
+    {
+      "id": "inv-2",
+      "name": "感染篩檢與培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球/CRP 高，尿液與血液培養送檢。",
+      "interpretation": "找感染源。"
+    },
+    {
+      "id": "inv-3",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腎功能惡化，鈉偏低。",
+      "interpretation": "代謝誘因評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血糖與血氧",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血糖正常，血氧略低。",
+      "interpretation": "排除低血糖與低氧。"
+    },
+    {
+      "id": "inv-5",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "單側浸潤。",
+      "interpretation": "肺部感染源線索。"
+    },
+    {
+      "id": "inv-6",
+      "name": "TSH",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "大致正常。",
+      "interpretation": "較不支持甲狀腺低下主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "找感染源並依指引抗生素、補水與氧療評估。",
+      "藥物檢視、定向照護、早期活動與營養支持。",
+      "密切監測意識、尿量與敗血徵象。"
+    ],
+    "avoid": [
+      "不要只當憂鬱而延誤感染評估",
+      "避免鎮靜藥加重嗜睡",
+      "不要忽略低活動型表現"
+    ],
+    "consultation": [
+      "老年醫學",
+      "感染科"
+    ],
+    "disposition": "留院監測，視敗血程度轉高依賴病房",
+    "followUp": [
+      "認知與感染恢復追蹤",
+      "出院後功能評估"
+    ],
+    "redFlags": [
+      "血壓下降",
+      "呼吸喘血氧低",
+      "意識更差",
+      "無尿"
+    ]
+  },
+  "explanation": "安靜嗜睡、反應慢、注意力差與急性波動是低活動型譫妄，常被誤認憂鬱或失智；發燒不明顯在高齡感染常見。感染篩檢、電解質與血氧可找誘因。處置是治療感染、補水、藥物檢視與早期活動。",
+  "sources": [
+    {
+      "title": "New NICE guideline set to encourage healthcare professionals to 'think delirium'",
+      "publisher": "National Institute for Health and Care Excellence",
+      "url": "https://www.nice.org.uk/guidance/cg103/resources/new-nice-guideline-set-to-encourage-healthcare-professionals-to-think-delirium-and-take-steps-to-prevent-it3",
+      "sourceRegion": "global",
+      "country": "Global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

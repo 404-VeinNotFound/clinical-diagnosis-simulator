@@ -1,0 +1,291 @@
+{
+  "id": "inpatient-catalog-mesh-infection",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "疝氣術後數週傷口竇道滲液不癒",
+  "chiefComplaint": "疝氣修補術後 6 週，傷口有個小洞一直滲液，好了又犯，病人反覆回診。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "傷口感染",
+    "疝氣手術",
+    "傷口",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "疝氣網膜修補術後 6 週",
+      "糖尿病"
+    ],
+    "medications": [
+      "間歇口服抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "腹股溝疝氣網膜修補術後 6 週，傷口竇道持續滲液，曾口服抗生素短暫改善，停藥後又復發。",
+    "vitals": {
+      "temp": [
+        37.3,
+        37.9
+      ],
+      "hr": [
+        84,
+        100
+      ],
+      "sbp": [
+        114,
+        134
+      ],
+      "dbp": [
+        66,
+        82
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        13,
+        19
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "滲液經過",
+        "cost": 5,
+        "result": "傷口竇道滲液數週，時好時壞，停抗生素即復發。"
+      },
+      {
+        "id": "h2",
+        "label": "疼痛發燒",
+        "cost": 5,
+        "result": "局部輕微疼痛，偶爾低燒。"
+      },
+      {
+        "id": "h3",
+        "label": "腫塊情形",
+        "cost": 5,
+        "result": "腹股溝無明顯突出腫塊，咳嗽不突出。"
+      },
+      {
+        "id": "h4",
+        "label": "傷口外觀",
+        "cost": 5,
+        "result": "竇道口紅腫，滲液混濁。"
+      },
+      {
+        "id": "h5",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "精神食慾正常，無寒顫。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "傷口視診",
+        "cost": 10,
+        "result": "竇道口肉芽組織，混濁滲液。"
+      },
+      {
+        "id": "e2",
+        "label": "觸診",
+        "cost": 10,
+        "result": "深部壓痛，可摸及網膜邊緣感，無波動大腫塊。"
+      },
+      {
+        "id": "e3",
+        "label": "疝氣檢查",
+        "cost": 10,
+        "result": "站立咳嗽無明顯疝氣突出。"
+      },
+      {
+        "id": "e4",
+        "label": "皮膚評估",
+        "cost": 10,
+        "result": "周圍紅腫範圍局限。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-mesh-infection-diff-1",
+      "name": "漿液腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-mesh-infection-diff-2",
+      "name": "血腫",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-mesh-infection-diff-3",
+      "name": "縫線膿瘍",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-mesh-infection-diff-4",
+      "name": "復發疝氣",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "mesh-infection",
+    "name": "疝氣修補網膜感染",
+    "englishName": "Mesh infection",
+    "keyClues": [
+      "慢性竇道",
+      "反覆SSI",
+      "病程時序與術後天數吻合"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "傷口超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "網膜周圍液體積聚與竇道相通。",
+      "interpretation": "定位感染與網膜關係。"
+    },
+    {
+      "id": "inv2",
+      "name": "電腦斷層",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "網膜周圍積液與發炎，評估範圍。",
+      "interpretation": "手術規劃參考。"
+    },
+    {
+      "id": "inv3",
+      "name": "滲液培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 1440,
+      "result": "培養長出葡萄球菌。",
+      "interpretation": "指導抗生素。"
+    },
+    {
+      "id": "inv4",
+      "name": "血液常規與 CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "CRP 輕度上升。",
+      "interpretation": "慢性感染反應。"
+    },
+    {
+      "id": "inv5",
+      "name": "血糖評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "血糖控制不佳。",
+      "interpretation": "影響癒合。"
+    },
+    {
+      "id": "inv6",
+      "name": "竇道探查評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "探查深度達網膜層。",
+      "interpretation": "確認竇道與網膜相通。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "給予抗生素並外科評估引流與網膜移除必要性。",
+      "傷口照護與血糖控制，安排密切追蹤。",
+      "衛教復發警訊與長期追蹤計畫。"
+    ],
+    "avoid": [
+      "反覆短期抗生素不評估網膜",
+      "自行探挖竇道"
+    ],
+    "consultation": [
+      "外科",
+      "感染科"
+    ],
+    "disposition": "住院或門診治療，視手術計畫決定。",
+    "followUp": [
+      "竇道滲液量",
+      "疝氣復發徵象"
+    ],
+    "redFlags": [
+      "紅腫快速擴散或高燒",
+      "大量膿液或腹痛",
+      "傷口裂開"
+    ]
+  },
+  "explanation": "網膜修補術後數週慢性竇道、反覆感染、抗生素停藥即復發，指向網膜相關感染。漿液腫無竇道與膿液，縫線膿瘍較表淺局限。處置需抗生素合併外科評估移除網膜。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Global guidelines for the prevention of surgical site infection",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/publications/i/item/9789241550475",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "country": "Global",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

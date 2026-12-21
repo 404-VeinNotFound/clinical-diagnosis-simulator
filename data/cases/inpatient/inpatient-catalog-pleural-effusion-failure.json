@@ -1,0 +1,271 @@
+{
+  "id": "inpatient-catalog-pleural-effusion-failure",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "漸進喘患側呼吸音消失血氧低",
+  "chiefComplaint": "越來越喘，一邊胸部聽不到呼吸聲。",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "胸腔積液",
+    "呼吸衰竭"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "癌症病史",
+      "心衰竭"
+    ],
+    "medications": [
+      "利尿劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病人漸進呼吸困難、血氧低，患側呼吸音消失、叩診濁音，有癌症或心衰病史，團隊需評估大量胸腔積液。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.6
+      ],
+      "hr": [
+        104,
+        128
+      ],
+      "sbp": [
+        118,
+        146
+      ],
+      "dbp": [
+        68,
+        86
+      ],
+      "spo2": [
+        86,
+        93
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-pleural-effusion-failure-h-1",
+        "label": "呼吸",
+        "cost": 5,
+        "result": "漸進喘，平躺更明顯。"
+      },
+      {
+        "id": "inpatient-catalog-pleural-effusion-failure-h-2",
+        "label": "胸痛咳嗽",
+        "cost": 5,
+        "result": "乾咳，胸部悶痛。"
+      },
+      {
+        "id": "inpatient-catalog-pleural-effusion-failure-h-3",
+        "label": "病史",
+        "cost": 5,
+        "result": "癌症治療中，體重下降。"
+      },
+      {
+        "id": "inpatient-catalog-pleural-effusion-failure-h-4",
+        "label": "發燒",
+        "cost": 5,
+        "result": "無高燒。"
+      },
+      {
+        "id": "inpatient-catalog-pleural-effusion-failure-h-5",
+        "label": "水腫",
+        "cost": 5,
+        "result": "下肢輕微水腫。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-pleural-effusion-failure-e-1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "患側呼吸音消失，對側清晰。"
+      },
+      {
+        "id": "inpatient-catalog-pleural-effusion-failure-e-2",
+        "label": "叩診",
+        "cost": 10,
+        "result": "患側叩診濁音。"
+      },
+      {
+        "id": "inpatient-catalog-pleural-effusion-failure-e-3",
+        "label": "氣管",
+        "cost": 10,
+        "result": "氣管略向對側偏移。"
+      },
+      {
+        "id": "inpatient-catalog-pleural-effusion-failure-e-4",
+        "label": "呼吸型態",
+        "cost": 10,
+        "result": "呼吸急促，使用輔助肌。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-pleural-effusion-failure-diff-1",
+      "name": "肺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-pleural-effusion-failure-diff-2",
+      "name": "肺塌陷",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-pleural-effusion-failure-diff-3",
+      "name": "氣胸",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-pleural-effusion-failure-diff-4",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "pleural-effusion-failure",
+    "name": "大量胸腔積液呼吸衰竭",
+    "englishName": "Respiratory failure from large pleural effusion",
+    "keyClues": [
+      "患側呼吸音消失與濁音",
+      "漸進喘與低血氧",
+      "大量積液氣管偏移",
+      "癌症或心衰病史"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-pleural-effusion-failure-inv-1",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "患側大量積液，肺塌陷。",
+      "interpretation": "確認積液量。"
+    },
+    {
+      "id": "inpatient-catalog-pleural-effusion-failure-inv-2",
+      "name": "胸部超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "大量無回音積液，可定位穿刺。",
+      "interpretation": "導引安全穿刺。"
+    },
+    {
+      "id": "inpatient-catalog-pleural-effusion-failure-inv-3",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "低血氧。",
+      "interpretation": "呼吸衰竭程度。"
+    },
+    {
+      "id": "inpatient-catalog-pleural-effusion-failure-inv-4",
+      "name": "胸水分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 240,
+      "result": "穿刺後送生化、細胞學與培養。",
+      "interpretation": "區分滲出液與漏出液、惡性。"
+    },
+    {
+      "id": "inpatient-catalog-pleural-effusion-failure-inv-5",
+      "name": "BNP與心臟超音波",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 60,
+      "result": "BNP輕微上升。",
+      "interpretation": "評估心衰貢獻。"
+    },
+    {
+      "id": "inpatient-catalog-pleural-effusion-failure-inv-6",
+      "name": "胸部CT",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "積液與肺部病灶。",
+      "interpretation": "進一步病因評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "氧氣支持，坐起改善呼吸",
+      "超音波導引胸腔穿刺引流評估，監測引流量",
+      "治療病因並評估復發預防"
+    ],
+    "disposition": "病房或高依賴住院，引流後監測",
+    "avoid": [
+      "無超音波導引盲目穿刺",
+      "一次引流過量不監測"
+    ],
+    "consultation": [
+      "胸腔科",
+      "腫瘤科/心臟科"
+    ],
+    "followUp": [
+      "血氧與呼吸",
+      "胸水結果與影像"
+    ],
+    "redFlags": [
+      "血氧持續下降",
+      "穿刺後胸痛呼吸惡化",
+      "低血壓"
+    ]
+  },
+  "explanation": "漸進喘、患側呼吸音消失、叩診濁音與影像大量積液，指向大量胸腔積液造成呼吸衰竭。需與肺炎、肺塌陷、氣胸與肺栓塞區分。氧氣、超音波導引引流與病因治療是重點。",
+  "sources": [
+    {
+      "title": "認識肺炎",
+      "publisher": "臺北榮民總醫院鳳林分院",
+      "url": "https://org.vghtpe.gov.tw:443/flvh/freePage/-1/15",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

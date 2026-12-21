@@ -1,0 +1,287 @@
+{
+  "id": "family-medicine-catalog-lipid-high-ldl-primary",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "健檢LDL 165、沒有症狀",
+  "chiefComplaint": "「健檢說壞膽固醇165，我沒症狀，需要吃藥嗎？」",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "血脂",
+    "LDL",
+    "初級預防",
+    "心血管風險"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      60
+    ],
+    "sex": "any",
+    "background": [
+      "吸菸",
+      "血壓偏高"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "中年病患健檢發現LDL膽固醇偏高，無胸痛或中風症狀，有吸菸與血壓偏高，來門診評估心血管風險。",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.8
+      ],
+      "hr": [
+        68,
+        84
+      ],
+      "sbp": [
+        128,
+        144
+      ],
+      "dbp": [
+        80,
+        92
+      ],
+      "spo2": [
+        98,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "健檢結果",
+        "cost": 5,
+        "result": "LDL 165 mg/dL，過去也偏高，無胸痛或跛行。"
+      },
+      {
+        "id": "history-2",
+        "label": "家族史",
+        "cost": 5,
+        "result": "父親中年曾心血管疾病，家人血脂偏高。"
+      },
+      {
+        "id": "history-3",
+        "label": "生活習慣",
+        "cost": 5,
+        "result": "吸菸、飲食油膩、運動少，飲酒中等。"
+      },
+      {
+        "id": "history-4",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無怕冷、水腫、尿泡泡或黃疸。"
+      },
+      {
+        "id": "history-5",
+        "label": "用藥史",
+        "cost": 5,
+        "result": "未用類固醇或影響血脂藥物。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "血壓與脈搏",
+        "cost": 10,
+        "result": "血壓偏高，脈搏規則。"
+      },
+      {
+        "id": "exam-2",
+        "label": "皮膚與肌腱",
+        "cost": 10,
+        "result": "無明顯黃色瘤或角膜弓。"
+      },
+      {
+        "id": "exam-3",
+        "label": "甲狀腺檢查",
+        "cost": 10,
+        "result": "無甲狀腺腫大。"
+      },
+      {
+        "id": "exam-4",
+        "label": "心肺與水腫",
+        "cost": 10,
+        "result": "心肺無異常，下肢無水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-lipid-high-ldl-primary-diff-1",
+      "name": "家族性高膽固醇血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-lipid-high-ldl-primary-diff-2",
+      "name": "甲狀腺低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-lipid-high-ldl-primary-diff-3",
+      "name": "腎病症候群",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-lipid-high-ldl-primary-diff-4",
+      "name": "藥物影響",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "lipid-high-ldl-primary",
+    "name": "高LDL膽固醇初級預防",
+    "englishName": "High LDL-C, primary prevention",
+    "keyClues": [
+      "LDL 165 mg/dL且無ASCVD症狀",
+      "家族早發心血管病、吸菸與高血壓",
+      "需排除甲低、腎病症候群等次發性原因",
+      "治療依整體風險而非單一數值"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "血脂複檢（空腹）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "LDL仍明顯偏高，三酸甘油酯輕度升高。",
+      "interpretation": "確認數值並作為治療基準。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "甲狀腺功能（TSH）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 120,
+      "result": "TSH正常。",
+      "interpretation": "排除甲狀腺低下次發性高血脂。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "空腹血糖/HbA1c",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 120,
+      "result": "血糖偏高。",
+      "interpretation": "整體心血管風險評估。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "肝腎功能與尿蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肝腎功能正常，尿蛋白不明顯。",
+      "interpretation": "排除腎病症候群並建立用藥基準。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "心血管風險評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 15,
+      "result": "合併吸菸、高血壓與家族史，風險偏高。",
+      "interpretation": "決定生活型態與藥物治療強度。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "血壓與腰圍量測",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "血壓與腰圍偏高。",
+      "interpretation": "代謝風險需同步介入。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "衛教低飽和脂肪飲食、運動、戒菸、減重與血壓控制",
+      "依整體風險評估statin治療並設定LDL追蹤目標"
+    ],
+    "avoid": [
+      "避免高飽和脂肪與反式脂肪飲食",
+      "避免只吃保健品取代風險評估"
+    ],
+    "consultation": [
+      "心臟科（高風險時）",
+      "營養師"
+    ],
+    "disposition": "家庭醫學科門診追蹤，風險高或疑家族性時轉介專科",
+    "followUp": [
+      "治療後追蹤LDL與肝功能、肌肉症狀",
+      "血壓、血糖與戒菸進展追蹤"
+    ],
+    "redFlags": [
+      "胸痛、呼吸困難或神經症狀應立即就醫"
+    ]
+  },
+  "explanation": "無症狀但LDL明顯偏高，合併吸菸、高血壓與家族史，屬初級預防需積極介入；甲低與腎病症候群未見，家族性高膽固醇血症需依LDL程度與家族史再評估。決策應看整體ASCVD風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "中華民國血脂及動脈硬化學會攜手健保署 血脂衛教上架全民健保行動快易通",
+      "publisher": "中華民國血脂及動脈硬化學會",
+      "url": "https://www.tas.org.tw/?action=about&id=121",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、必要檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄（catalog）主題合成原創病例，病患敘述、檢查結果與數值皆為教學用虛構，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置建議。"
+  }
+}

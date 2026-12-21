@@ -1,0 +1,272 @@
+{
+  "id": "inpatient-catalog-sepsis-cholangitis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "黃疸右上腹痛寒顫後意識混亂",
+  "chiefComplaint": "眼睛變黃、右上腹痛，發抖發燒後人變得糊塗。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "黃疸",
+    "敗血症",
+    "膽道"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "膽結石"
+    ],
+    "medications": [
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "老年病人出現黃疸、右上腹痛、寒顫高燒，隨後意識混亂與血壓下降，團隊需立即評估膽道阻塞感染。",
+    "vitals": {
+      "temp": [
+        38.8,
+        40.0
+      ],
+      "hr": [
+        118,
+        144
+      ],
+      "sbp": [
+        84,
+        106
+      ],
+      "dbp": [
+        48,
+        66
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-sepsis-cholangitis-h-1",
+        "label": "腹痛黃疸",
+        "cost": 5,
+        "result": "右上腹痛，眼睛皮膚變黃，尿色深。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-cholangitis-h-2",
+        "label": "發燒寒顫",
+        "cost": 5,
+        "result": "高燒合併寒顫。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-cholangitis-h-3",
+        "label": "意識",
+        "cost": 5,
+        "result": "逐漸混亂、嗜睡。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-cholangitis-h-4",
+        "label": "過去膽道史",
+        "cost": 5,
+        "result": "已知膽結石，曾膽囊發炎。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-cholangitis-h-5",
+        "label": "糞便",
+        "cost": 5,
+        "result": "糞便顏色變淡。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-sepsis-cholangitis-e-1",
+        "label": "黃疸評估",
+        "cost": 10,
+        "result": "鞏膜與皮膚黃疸明顯。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-cholangitis-e-2",
+        "label": "腹部",
+        "cost": 10,
+        "result": "右上腹壓痛，Murphy徵象不明顯。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-cholangitis-e-3",
+        "label": "意識",
+        "cost": 10,
+        "result": "混亂，注意力差。"
+      },
+      {
+        "id": "inpatient-catalog-sepsis-cholangitis-e-4",
+        "label": "灌流",
+        "cost": 10,
+        "result": "皮膚濕冷，脈搏快弱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-sepsis-cholangitis-diff-1",
+      "name": "肝膿瘍",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cholangitis-diff-2",
+      "name": "胰臟炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cholangitis-diff-3",
+      "name": "肺炎敗血症",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cholangitis-diff-4",
+      "name": "膽囊炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "sepsis-cholangitis",
+    "name": "急性膽管炎敗血症",
+    "englishName": "Acute cholangitis with sepsis",
+    "keyClues": [
+      "黃疸、右上腹痛、發燒三聯徵",
+      "意識混亂與低血壓",
+      "膽紅素與ALP升高",
+      "膽道阻塞影像"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-sepsis-cholangitis-inv-1",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 60,
+      "result": "膽管擴張，疑結石阻塞。",
+      "interpretation": "快速評估膽道阻塞。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cholangitis-inv-2",
+      "name": "肝功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "膽紅素與ALP明顯升高。",
+      "interpretation": "膽汁淤積型態。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cholangitis-inv-3",
+      "name": "血培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "培養送驗。",
+      "interpretation": "菌血症評估。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cholangitis-inv-4",
+      "name": "乳酸與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "乳酸升高，凝血延長。",
+      "interpretation": "嚴重度與引流前評估。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cholangitis-inv-5",
+      "name": "腹部CT",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "膽管擴張，無肝膿瘍。",
+      "interpretation": "進一步評估阻塞原因。"
+    },
+    {
+      "id": "inpatient-catalog-sepsis-cholangitis-inv-6",
+      "name": "全血球與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球上升，肌酸酐上升。",
+      "interpretation": "器官功能。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "培養後儘早廣效抗生素，輸液復甦與灌流監測",
+      "緊急膽道引流評估（內視鏡或經皮）",
+      "加護監測意識與血壓"
+    ],
+    "disposition": "加護病房住院，緊急膽道引流評估",
+    "avoid": [
+      "僅抗生素不處理阻塞",
+      "延遲引流評估"
+    ],
+    "consultation": [
+      "腸胃科",
+      "感染科",
+      "外科/放射科"
+    ],
+    "followUp": [
+      "膽紅素、乳酸與意識",
+      "培養結果"
+    ],
+    "redFlags": [
+      "休克惡化",
+      "意識昏迷",
+      "凝血異常出血"
+    ]
+  },
+  "explanation": "黃疸、右上腹痛、發燒寒顫合併意識混亂與低血壓，為急性膽管炎併敗血症的典型重症表現。需與肝膿瘍、胰臟炎、肺炎敗血症與膽囊炎區分。抗生素與輸液之外，緊急膽道引流是關鍵。",
+  "sources": [
+    {
+      "title": "新型冠狀病毒（SARS-CoV-2）感染臨床處置指引",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/f89aade8-629c-4a98-a47b-a005d0383799.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

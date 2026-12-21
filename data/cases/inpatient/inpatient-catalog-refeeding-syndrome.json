@@ -1,0 +1,267 @@
+{
+  "id": "inpatient-catalog-refeeding-syndrome",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "管灌第二天水腫喘",
+  "chiefComplaint": "「開始管灌後第二天腳腫、喘，心跳也亂。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "營養與再餵食",
+    "住院併發症",
+    "營養",
+    "電解質",
+    "心衰竭"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "長期營養不良",
+      "體重明顯下降"
+    ],
+    "medications": [
+      "管灌營養",
+      "胰島素（血糖高時）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "長期營養不良病患開始管灌第二天出現水腫、呼吸困難與心律不整，電解質多項驟降。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        102,
+        128
+      ],
+      "sbp": [
+        104,
+        130
+      ],
+      "dbp": [
+        60,
+        80
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "營養史",
+        "cost": 5,
+        "result": "數週進食極少，體重下降多。"
+      },
+      {
+        "id": "h2",
+        "label": "餵食時序",
+        "cost": 5,
+        "result": "管灌熱量快速增加後第二天發病。"
+      },
+      {
+        "id": "h3",
+        "label": "心肺症狀",
+        "cost": 5,
+        "result": "水腫、喘、心悸。"
+      },
+      {
+        "id": "h4",
+        "label": "維生素補充",
+        "cost": 5,
+        "result": "未先補 thiamine 與電解質。"
+      },
+      {
+        "id": "h5",
+        "label": "感染徵象",
+        "cost": 5,
+        "result": "無發燒咳嗽排尿痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "體液與肺部",
+        "cost": 10,
+        "result": "下肢水腫，雙肺囉音。"
+      },
+      {
+        "id": "e2",
+        "label": "心臟節律",
+        "cost": 10,
+        "result": "心跳快不規則。"
+      },
+      {
+        "id": "e3",
+        "label": "肌肉力量",
+        "cost": 10,
+        "result": "全身無力。"
+      },
+      {
+        "id": "e4",
+        "label": "營養狀態",
+        "cost": 10,
+        "result": "肌肉萎縮，皮下脂肪少。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-refeeding-syndrome-diff-1",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-refeeding-syndrome-diff-2",
+      "name": "心衰竭他因",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-refeeding-syndrome-diff-3",
+      "name": "電解質流失",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-refeeding-syndrome-diff-4",
+      "name": "胰島素效應",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "refeeding-syndrome",
+    "name": "再餵食症候群",
+    "englishName": "Refeeding syndrome",
+    "keyClues": [
+      "長期營養不良後快速餵食",
+      "磷鉀鎂驟降以低磷為核心",
+      "心衰竭水腫與心律不整",
+      "thiamine 缺乏風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "磷、鉀、鎂、鈣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "三者皆明顯下降，磷最低。",
+      "interpretation": "診斷與補充依據。"
+    },
+    {
+      "id": "inv-2",
+      "name": "心電圖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心律不整與 QT 變化。",
+      "interpretation": "監測致命風險。"
+    },
+    {
+      "id": "inv-3",
+      "name": "血糖與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血糖上升，腎功能尚可。",
+      "interpretation": "胰島素效應參與機轉。"
+    },
+    {
+      "id": "inv-4",
+      "name": "BNP 與胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "肺充血與心臟負荷增加。",
+      "interpretation": "評估心衰竭程度。"
+    },
+    {
+      "id": "inv-5",
+      "name": "營養史與體重紀錄",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "高風險營養不良。",
+      "interpretation": "後續熱量調整依據。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血氣與乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "輕度低血氧。",
+      "interpretation": "評估呼吸衰竭。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "減慢或暫停熱量增加，補充磷鉀鎂與 thiamine",
+      "心肺監測與氧療，依體液狀態處理心衰竭",
+      "每日甚至更頻繁追蹤電解質，營養團隊調整配方"
+    ],
+    "disposition": "住院高依賴監測，心律不整轉加護病房",
+    "avoid": [
+      "勿繼續快速增加熱量",
+      "勿只補鉀而忽略磷鎂與 thiamine"
+    ],
+    "consultation": [
+      "營養團隊",
+      "重症醫學科",
+      "心臟科（心律不整時）"
+    ],
+    "followUp": [
+      "電解質與體重出入量追蹤",
+      "熱量漸進增加計畫"
+    ],
+    "redFlags": [
+      "心律不整、呼吸衰竭",
+      "電解質持續下降"
+    ]
+  },
+  "explanation": "長期營養不良快速餵食後磷鉀鎂驟降、心衰竭水腫，符合再餵食症候群。敗血症有感染源發燒；其他心衰竭無餵食時序與電解質型態；電解質流失需腸胃損失；胰島素效應是機轉一環而非全貌。減慢熱量、補電解質與 thiamine 是核心。",
+  "sources": [
+    {
+      "title": "Intravenous fluid therapy in adults in hospital: NICE Clinical Guidelines No. 174",
+      "publisher": "National Institute for Health and Care Excellence",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554180/",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

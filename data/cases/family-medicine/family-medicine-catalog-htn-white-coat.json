@@ -1,0 +1,285 @@
+{
+  "id": "family-medicine-catalog-htn-white-coat",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "診間血壓很高、在家卻正常",
+  "chiefComplaint": "「每次到醫院血壓就飆高，在家量都很正常，我是不是不用吃藥？」",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "高血壓",
+    "白袍效應",
+    "ABPM",
+    "居家血壓"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      60
+    ],
+    "sex": "female",
+    "background": [
+      "就醫時容易緊張"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "女性病患因診間血壓多次偏高被轉介確認，但她表示在家量測一向正常，量血壓時容易緊張、心跳變快，擔心被貼上長期服藥標籤。",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.8
+      ],
+      "hr": [
+        82,
+        102
+      ],
+      "sbp": [
+        158,
+        174
+      ],
+      "dbp": [
+        94,
+        104
+      ],
+      "spo2": [
+        98,
+        100
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "診間與居家差異",
+        "cost": 5,
+        "result": "診間常量到170/100 mmHg左右，在家休息後多在正常範圍，差距明顯。"
+      },
+      {
+        "id": "history-2",
+        "label": "緊張情境",
+        "cost": 5,
+        "result": "看到血壓計就緊張，候診越久越不舒服，但回家後症狀消失。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "無陣發性頭痛、心悸合併盜汗，也無手抖、怕熱或體重驟降。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史與家族史",
+        "cost": 5,
+        "result": "無腎臟病、糖尿病或甲狀腺疾病，家族無早發心血管疾病。"
+      },
+      {
+        "id": "history-5",
+        "label": "生活型態與用藥",
+        "cost": 5,
+        "result": "飲食清淡、規律運動，未服用升壓藥物或大量咖啡因。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "血壓複量",
+        "cost": 10,
+        "result": "安靜休息後診間血壓仍偏高，心跳偏快。"
+      },
+      {
+        "id": "exam-2",
+        "label": "甲狀腺與頸部",
+        "cost": 10,
+        "result": "無甲狀腺腫大、無手抖或眼突。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心肺聽診",
+        "cost": 10,
+        "result": "心律規則、無雜音，肺部清晰。"
+      },
+      {
+        "id": "exam-4",
+        "label": "水腫與外觀",
+        "cost": 10,
+        "result": "無下肢水腫，無滿月臉或紫紋。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-htn-white-coat-diff-1",
+      "name": "原發性高血壓",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-htn-white-coat-diff-2",
+      "name": "焦慮發作",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-htn-white-coat-diff-3",
+      "name": "甲亢",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-htn-white-coat-diff-4",
+      "name": "嗜鉻細胞瘤",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分主訴或風險因子重疊，需檢查區分"
+      ],
+      "opposingFeatures": [
+        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "htn-white-coat",
+    "name": "白袍高血壓",
+    "englishName": "White-coat hypertension",
+    "keyClues": [
+      "診間血壓明顯升高但居家722平均正常",
+      "量測時緊張、心跳加快",
+      "無尿蛋白或ECG標的器官損傷證據",
+      "無陣發頭痛、心悸、盜汗三聯症狀"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "居家722血壓紀錄",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10080,
+      "result": "居家平均在正常範圍，早晚差異不大。",
+      "interpretation": "與診間值落差大，支持診間情境相關升高而非持續性高血壓。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "24小時動態血壓（ABPM）",
+      "category": "monitoring",
+      "priority": "useful",
+      "cost": 40,
+      "timeMinutes": 1440,
+      "result": "日間與夜間平均皆未達高血壓標準，夜間有正常下降。",
+      "interpretation": "進一步確認血壓型態，協助避免不必要藥物。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "尿液白蛋白/肌酸酐比（UACR）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "UACR正常，無血尿。",
+      "interpretation": "無腎臟標的器官損傷證據。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "12導程心電圖（ECG）",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 15,
+      "result": "竇性心律偏快，無左心室肥厚。",
+      "interpretation": "不支持長期血壓負荷造成的心臟變化。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "腎功能與血鉀正常。",
+      "interpretation": "無腎實質疾病或低血鉀線索。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "甲狀腺功能（TSH）",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 120,
+      "result": "TSH正常。",
+      "interpretation": "不支持甲狀腺亢進解釋診間血壓升高。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "暫不急著啟動降壓藥，先以居家722或ABPM確認並衛教正確量測姿勢與休息時間",
+      "維持減鹽、運動、體重控制與放鬆技巧，安排定期居家監測"
+    ],
+    "avoid": [
+      "避免只依診間單次高值就長期服藥",
+      "避免量測前喝咖啡、運動或憋尿"
+    ],
+    "consultation": [
+      "心臟科（ABPM異常或風險上升時）"
+    ],
+    "disposition": "家庭醫學科門診年度追蹤，若居家值上升再重新評估",
+    "followUp": [
+      "每年至少一次居家722與門診複評",
+      "追蹤血糖、血脂與尿蛋白等心血管風險"
+    ],
+    "redFlags": [
+      "居家血壓持續升高、胸痛或呼吸困難應就醫"
+    ]
+  },
+  "explanation": "診間高、居家722與ABPM正常，且無標的器官損傷，最符合白袍效應相關的血壓型態；仍需與焦慮發作、甲亢及罕見的陣發性升壓疾病區分。這類病患未來發展為持續性高血壓的風險較高，應定期監測而非完全放著不管。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2022 Guidelines of the Taiwan Society of Cardiology and the Taiwan Hypertension Society for the Management of Hypertension",
+      "publisher": "Taiwan Society of Cardiology / Taiwan Hypertension Society (via Chang Gung University)",
+      "url": "https://pure.lib.cgu.edu.tw/zh/publications/2022-guidelines-of-the-taiwan-society-of-cardiology-and-the-taiwa/",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、必要檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄（catalog）主題合成原創病例，病患敘述、檢查結果與數值皆為教學用虛構，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置建議。"
+  }
+}

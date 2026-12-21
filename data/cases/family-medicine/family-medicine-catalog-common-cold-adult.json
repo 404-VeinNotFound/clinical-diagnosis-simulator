@@ -1,0 +1,261 @@
+{
+  "id": "family-medicine-catalog-common-cold-adult",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "流鼻水鼻塞喉嚨癢兩天",
+  "chiefComplaint": "一直流鼻水、鼻塞，喉嚨癢癢的，咳一點點，沒有發高燒",
+  "difficulty": "foundation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "呼吸道",
+    "感染"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      65
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "成人兩天來清水鼻涕、鼻塞、打噴嚏與喉嚨癢，輕微咳嗽，精神食慾尚可。他擔心是不是流感，想知道要不要吃抗生素。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        70,
+        86
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "症狀與病程",
+        "cost": 5,
+        "result": "鼻部症狀為主兩天，喉嚨癢、輕咳，無高燒或全身痠痛。"
+      },
+      {
+        "id": "history-2",
+        "label": "接觸與流行",
+        "cost": 5,
+        "result": "同事有感冒，未知流感或新冠接觸，疫苗接種不確定。"
+      },
+      {
+        "id": "history-3",
+        "label": "呼吸紅旗",
+        "cost": 5,
+        "result": "無喘、胸痛或呼吸困難，痰少清澈。"
+      },
+      {
+        "id": "history-4",
+        "label": "過敏史",
+        "cost": 5,
+        "result": "偶季節性打噴嚏，但本次伴喉嚨癢與倦怠。"
+      },
+      {
+        "id": "history-5",
+        "label": "用藥",
+        "cost": 5,
+        "result": "自行服綜合感冒藥稍緩解，未用抗生素。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "鼻咽檢查",
+        "cost": 10,
+        "result": "鼻黏膜紅腫、清水分泌物，咽部輕紅，無扁桃腺膿苔。"
+      },
+      {
+        "id": "exam-2",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "呼吸音清，無哮鳴囉音。"
+      },
+      {
+        "id": "exam-3",
+        "label": "耳部與淋巴結",
+        "cost": 10,
+        "result": "耳膜正常，頸淋巴結未明顯腫大。"
+      },
+      {
+        "id": "exam-4",
+        "label": "一般狀態",
+        "cost": 10,
+        "result": "精神佳，無脫水徵象。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-common-cold-adult-diff-1",
+      "name": "流感",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-common-cold-adult-diff-2",
+      "name": "COVID-19",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-common-cold-adult-diff-3",
+      "name": "過敏性鼻炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-common-cold-adult-diff-4",
+      "name": "急性鼻竇炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "common-cold-adult",
+    "name": "普通感冒",
+    "englishName": "Common cold",
+    "keyClues": [
+      "清澈鼻涕",
+      "打噴嚏",
+      "咳嗽輕微",
+      "體溫正常或低燒"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-common-cold-adult-inv-1",
+      "name": "生命徵象與血氧",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "體溫正常至低燒，血氧正常。",
+      "interpretation": "無重症徵象。"
+    },
+    {
+      "id": "family-medicine-catalog-common-cold-adult-inv-2",
+      "name": "流感快篩",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 15,
+      "result": "陰性。",
+      "interpretation": "全身症狀輕，較不支持流感。"
+    },
+    {
+      "id": "family-medicine-catalog-common-cold-adult-inv-3",
+      "name": "新冠抗原檢測",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 15,
+      "result": "陰性。",
+      "interpretation": "降低新冠可能性，症狀變化再複檢。"
+    },
+    {
+      "id": "family-medicine-catalog-common-cold-adult-inv-4",
+      "name": "CBC 與 CRP",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "未安排，無全身毒性。",
+      "interpretation": "常規抽血不改變處置。"
+    },
+    {
+      "id": "family-medicine-catalog-common-cold-adult-inv-5",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "not-recommended",
+      "cost": 30,
+      "timeMinutes": 30,
+      "result": "未安排，無局部肺徵象。",
+      "interpretation": "無肺炎疑慮時不需影像。"
+    },
+    {
+      "id": "family-medicine-catalog-common-cold-adult-inv-6",
+      "name": "鼻竇評估",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "無臉部壓痛或膿涕超過十天。",
+      "interpretation": "較不支持急性細菌鼻竇炎。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "症狀治療、休息補水與鼻部照護衛教",
+      "說明不常規使用抗生素與病程約一週",
+      "給予返診警訊與隔離禮節衛教"
+    ],
+    "disposition": "門診衛教後居家照護，症狀惡化回診",
+    "avoid": [
+      "避免不必要抗生素",
+      "避免多種複方感冒藥重複成分"
+    ],
+    "consultation": [],
+    "followUp": [
+      "症狀超過十天未改善或先好轉再惡化回診"
+    ],
+    "redFlags": [
+      "高燒不退、喘或胸痛",
+      "耳痛劇烈、臉部腫痛或意識改變"
+    ]
+  },
+  "explanation": "以鼻部症狀為主、清涕噴嚏、無高燒與全身毒性，符合普通感冒。流感全身症狀突出，新冠需檢測排除，過敏性鼻炎多癢與季節性且無喉嚨感染症狀，鼻竇炎需膿涕臉痛或病程遷延。支持治療即可。",
+  "sources": [
+    {
+      "title": "上呼吸道感染護理",
+      "publisher": "臺北榮民總醫院臺東分院",
+      "url": "https://org.vghtpe.gov.tw:443/vhtt/freePage/-1/47",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為虛構合成，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

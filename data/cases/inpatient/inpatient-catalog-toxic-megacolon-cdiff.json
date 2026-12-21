@@ -1,0 +1,275 @@
+{
+  "id": "inpatient-catalog-toxic-megacolon-cdiff",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "腹瀉後嚴重腹脹發燒心跳快",
+  "chiefComplaint": "拉肚子幾天後肚子脹得很大、發燒、心跳很快。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腹脹",
+    "重症",
+    "腸道",
+    "腸胃"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "近期抗生素相關腹瀉"
+    ],
+    "medications": [
+      "抗生素",
+      "止瀉藥曾使用"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "老年病人腹瀉治療中突然腹脹加劇、發燒、心跳快，腹部壓痛明顯，影像顯示結腸顯著擴張，團隊需立即評估重症腸道併發症。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.6
+      ],
+      "hr": [
+        118,
+        142
+      ],
+      "sbp": [
+        92,
+        118
+      ],
+      "dbp": [
+        52,
+        72
+      ],
+      "spo2": [
+        93,
+        98
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "inpatient-catalog-toxic-megacolon-cdiff-h-1",
+        "label": "病程",
+        "cost": 5,
+        "result": "水瀉數日後腹脹快速惡化，排便反而減少。"
+      },
+      {
+        "id": "inpatient-catalog-toxic-megacolon-cdiff-h-2",
+        "label": "腹痛",
+        "cost": 5,
+        "result": "瀰漫腹痛，觸碰更痛。"
+      },
+      {
+        "id": "inpatient-catalog-toxic-megacolon-cdiff-h-3",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "高燒、寒顫、頭暈。"
+      },
+      {
+        "id": "inpatient-catalog-toxic-megacolon-cdiff-h-4",
+        "label": "藥物",
+        "cost": 5,
+        "result": "曾自行服用止瀉藥。"
+      },
+      {
+        "id": "inpatient-catalog-toxic-megacolon-cdiff-h-5",
+        "label": "尿量",
+        "cost": 5,
+        "result": "尿量明顯減少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "inpatient-catalog-toxic-megacolon-cdiff-e-1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部顯著膨脹、瀰漫壓痛，腸音減弱。"
+      },
+      {
+        "id": "inpatient-catalog-toxic-megacolon-cdiff-e-2",
+        "label": "腹膜徵象",
+        "cost": 10,
+        "result": "輕微反彈痛，腹肌緊繃。"
+      },
+      {
+        "id": "inpatient-catalog-toxic-megacolon-cdiff-e-3",
+        "label": "灌流",
+        "cost": 10,
+        "result": "皮膚濕冷、脈搏快而弱。"
+      },
+      {
+        "id": "inpatient-catalog-toxic-megacolon-cdiff-e-4",
+        "label": "意識",
+        "cost": 10,
+        "result": "疲倦但可喚醒。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-toxic-megacolon-cdiff-diff-1",
+      "name": "腸阻塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-toxic-megacolon-cdiff-diff-2",
+      "name": "缺血性腸炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-toxic-megacolon-cdiff-diff-3",
+      "name": "腹腔膿瘍",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "inpatient-catalog-toxic-megacolon-cdiff-diff-4",
+      "name": "腸穿孔",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "toxic-megacolon-cdiff",
+    "name": "毒性巨腸症",
+    "englishName": "Toxic megacolon",
+    "keyClues": [
+      "腹瀉後結腸顯著擴張",
+      "全身毒性反應：高燒、心跳快、低血壓",
+      "腹膜徵象與乳酸上升",
+      "抗蠕動藥可能加重"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inpatient-catalog-toxic-megacolon-cdiff-inv-1",
+      "name": "腹部X光/CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 90,
+      "result": "結腸顯著擴張、腸壁增厚，無游離空氣。",
+      "interpretation": "評估擴張程度與穿孔。"
+    },
+    {
+      "id": "inpatient-catalog-toxic-megacolon-cdiff-inv-2",
+      "name": "全血球與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球明顯上升，乳酸升高。",
+      "interpretation": "重症與灌流不足指標。"
+    },
+    {
+      "id": "inpatient-catalog-toxic-megacolon-cdiff-inv-3",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "低鉀、肌酸酐上升。",
+      "interpretation": "指導輸液與電解質矯正。"
+    },
+    {
+      "id": "inpatient-catalog-toxic-megacolon-cdiff-inv-4",
+      "name": "糞便毒素檢測",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 240,
+      "result": "毒素陽性。",
+      "interpretation": "支持困難梭菌為誘因。"
+    },
+    {
+      "id": "inpatient-catalog-toxic-megacolon-cdiff-inv-5",
+      "name": "血培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "培養進行中。",
+      "interpretation": "排除菌血症。"
+    },
+    {
+      "id": "inpatient-catalog-toxic-megacolon-cdiff-inv-6",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "凝血時間延長。",
+      "interpretation": "手術前評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即加護病房評估、禁食與鼻胃管減壓，積極輸液與灌流監測",
+      "停用抗蠕動藥，給予重症困難梭菌治療並評估合併療法",
+      "緊急外科會診評估手術時機"
+    ],
+    "disposition": "加護病房住院，外科共同照護",
+    "avoid": [
+      "抗蠕動止瀉藥",
+      "延遲外科評估",
+      "口服進食"
+    ],
+    "consultation": [
+      "外科",
+      "感染科",
+      "重症醫學"
+    ],
+    "followUp": [
+      "腹圍、乳酸與尿量",
+      "連續腹部檢查與影像"
+    ],
+    "redFlags": [
+      "腹膜徵象惡化",
+      "休克、乳酸持續上升",
+      "腸穿孔徵象"
+    ]
+  },
+  "explanation": "腹瀉後結腸顯著擴張合併高燒、心跳快、低血壓與腹膜徵象，屬毒性巨腸症的重症表現，常由困難梭菌感染引發。需與阻塞、缺血性腸炎、膿瘍與穿孔區分；處置需加護、外科與感染科共同照護，停抗蠕動藥並及早評估手術。",
+  "sources": [
+    {
+      "title": "Dificid醫療科技評估報告",
+      "publisher": "衛生福利部中央健康保險署/醫藥品查驗中心",
+      "url": "https://www.nhi.gov.tw/ch/dl-11904-0bda12664a464f639d4a1746f9755f8b-1.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

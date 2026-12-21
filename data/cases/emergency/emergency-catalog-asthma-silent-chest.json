@@ -1,0 +1,294 @@
+{
+  "id": "emergency-catalog-asthma-silent-chest",
+  "version": 1,
+  "setting": "emergency",
+  "title": "喘到嗜睡、呼吸音幾乎消失",
+  "chiefComplaint": "家屬表示：「喘了一整晚，現在叫他反應很慢，呼吸聲反而變小。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "呼吸困難",
+    "氣喘",
+    "意識改變",
+    "通氣衰竭"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      60
+    ],
+    "sex": "any",
+    "background": [
+      "氣喘（曾住院）"
+    ],
+    "medications": [
+      "氣喘吸入劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "氣喘病患整夜呼吸困難，使用吸入劑無效，送達時嗜睡、呼吸淺慢，胸部幾乎聽不到呼吸音，血氧下降。",
+    "vitals": {
+      "temp": [
+        36.2,
+        36.8
+      ],
+      "hr": [
+        52,
+        72
+      ],
+      "sbp": [
+        96,
+        118
+      ],
+      "dbp": [
+        60,
+        76
+      ],
+      "spo2": [
+        82,
+        90
+      ],
+      "rr": [
+        10,
+        16
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "呼吸困難自昨夜逐漸加重，反覆使用吸入劑效果越來越差。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀特徵",
+        "cost": 5,
+        "result": "胸口緊繃、無法說完整句子，近一小時變得嗜睡。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "伴隨咳嗽、痰少；無發燒、胸痛或下肢腫痛。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "氣喘多年，曾因惡化住院；無藥物過敏。"
+      },
+      {
+        "id": "history-5",
+        "label": "危險因子與接觸史",
+        "cost": 5,
+        "result": "近期感冒後症狀加重，無新藥物或鎮靜劑使用。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "呼吸與胸部",
+        "cost": 10,
+        "result": "呼吸淺而費力，胸廓起伏小，雙側呼吸音幾乎消失、僅微弱哮鳴。"
+      },
+      {
+        "id": "exam-2",
+        "label": "意識與皮膚",
+        "cost": 10,
+        "result": "嗜睡、反應遲鈍，嘴唇發紺，皮膚濕冷。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心臟與脈搏",
+        "cost": 10,
+        "result": "心跳偏慢，脈搏弱，血壓邊緣。"
+      },
+      {
+        "id": "exam-4",
+        "label": "四肢與神經",
+        "cost": 10,
+        "result": "四肢肌力減弱，無單側無力，瞳孔大小正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-asthma-silent-chest-diff-1",
+      "name": "COPD高碳酸",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-asthma-silent-chest-diff-2",
+      "name": "肺水腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-asthma-silent-chest-diff-3",
+      "name": "鴉片中毒",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-asthma-silent-chest-diff-4",
+      "name": "氣胸",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "asthma-silent-chest",
+    "name": "氣喘靜默胸瀕危型",
+    "englishName": "Near-fatal asthma silent chest",
+    "keyClues": [
+      "CO2滯留",
+      "意識差",
+      "心跳慢",
+      "靜默胸",
+      "二氧化碳滯留"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "血液氣體",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "二氧化碳明顯上升，呼吸性酸中毒，血氧低。",
+      "interpretation": "通氣衰竭與二氧化碳滯留，屬瀕危徵象。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "血氧與連續監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "血氧下降，心跳由快轉慢。",
+      "interpretation": "心跳慢在此為缺氧警訊而非改善。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "12導程心電圖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "竇性心搏過緩，無缺血變化。",
+      "interpretation": "缺氧與酸中毒的心臟影響監測。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "肺過度充氣，無氣胸或明顯肺炎。",
+      "interpretation": "排除氣胸與肺炎誘因。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "電解質與血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "鉀偏低，血糖上升。",
+      "interpretation": "支氣管擴張治療相關影響監測。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "血液常規與感染指標",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "白血球輕度上升。",
+      "interpretation": "感染誘因評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即給氧、監測並通知重症與麻醉團隊，準備進階呼吸道與通氣支持。",
+      "依流程給予支氣管擴張與全身性類固醇等治療，密切追蹤血氣與意識。",
+      "入住加護病房，避免鎮靜藥物未備妥通氣支持。"
+    ],
+    "avoid": [
+      "不要把呼吸音變小或心跳變慢誤判為改善",
+      "避免未監測下給予鎮靜劑"
+    ],
+    "consultation": [
+      "重症醫學科",
+      "胸腔科",
+      "麻醉科"
+    ],
+    "disposition": "加護病房，通氣支持準備",
+    "followUp": [
+      "氣喘控制計畫與吸入技巧檢視",
+      "出院後肺功能與專科追蹤"
+    ],
+    "redFlags": [
+      "意識再惡化、呼吸更淺",
+      "血氧下降或心跳更慢",
+      "無法說話、發紺加重"
+    ]
+  },
+  "explanation": "氣喘惡化時呼吸音幾乎消失（靜默胸）、嗜睡、心跳轉慢與二氧化碳滯留，代表通氣衰竭而非好轉。COPD 高碳酸、肺水腫與鴉片中毒為鑑別，但病史與瞳孔、肺部徵象指向氣喘瀕危型。核心是加護監測、支氣管擴張與類固醇，並及早準備通氣支持。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2026 Global Initiative for Asthma (GINA) Strategy Report: Executive Summary",
+      "publisher": "GINA / Respirology",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/resp.70343",
+      "sourceRegion": "global",
+      "country": "Global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

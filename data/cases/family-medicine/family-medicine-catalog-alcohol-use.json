@@ -1,0 +1,288 @@
+{
+  "id": "family-medicine-catalog-alcohol-use",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "每日飲酒晨飲手抖肝功能異常",
+  "chiefComplaint": "「我每天都要喝，早上不喝手就抖，家人一直跟我吵。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "酒精",
+    "戒斷",
+    "肝功能",
+    "精神心理"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      65
+    ],
+    "sex": "male",
+    "background": [
+      "高血壓"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "中年男性每日大量飲酒多年，晨飲緩解手抖，嘗試減少失敗，肝功能異常，家庭衝突增加。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        92,
+        118
+      ],
+      "sbp": [
+        128,
+        152
+      ],
+      "dbp": [
+        66,
+        86
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "飲酒量型態",
+        "cost": 5,
+        "result": "每日飲烈酒，量逐年增加，晨起需飲酒。"
+      },
+      {
+        "id": "history-2",
+        "label": "耐受戒斷",
+        "cost": 5,
+        "result": "越喝越多，停酒手抖焦慮冒汗。"
+      },
+      {
+        "id": "history-3",
+        "label": "控制與後果",
+        "cost": 5,
+        "result": "多次想減量失敗，影響工作與家庭。"
+      },
+      {
+        "id": "history-4",
+        "label": "身體症狀",
+        "cost": 5,
+        "result": "食慾差、右上腹不適，無吐血黑便。"
+      },
+      {
+        "id": "history-5",
+        "label": "情緒睡眠",
+        "cost": 5,
+        "result": "焦慮失眠，靠酒助眠。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "生命徵象",
+        "cost": 10,
+        "result": "心率與血壓偏高，手部顫抖。"
+      },
+      {
+        "id": "exam-2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "肝臟輕腫大，無腹水或黃疸明顯。"
+      },
+      {
+        "id": "exam-3",
+        "label": "神經檢查",
+        "cost": 10,
+        "result": "顫抖為姿勢性，無巴金森僵硬步態。"
+      },
+      {
+        "id": "exam-4",
+        "label": "營養外觀",
+        "cost": 10,
+        "result": "體型偏瘦，肌肉量減少。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-alcohol-use-diff-1",
+      "name": "甲亢",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「每日飲酒晨飲手抖肝功能異常」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-alcohol-use-diff-2",
+      "name": "焦慮症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「每日飲酒晨飲手抖肝功能異常」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-alcohol-use-diff-3",
+      "name": "巴金森顫抖",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「每日飲酒晨飲手抖肝功能異常」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-alcohol-use-diff-4",
+      "name": "低血糖",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「每日飲酒晨飲手抖肝功能異常」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "alcohol-use",
+    "name": "酒精使用障礙",
+    "englishName": "Alcohol use disorder",
+    "keyClues": [
+      "耐受與晨飲緩解戒斷",
+      "減量失敗與家庭衝突",
+      "手抖與肝功能異常"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "AUDIT 與飲酒史",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "分數在高風險範圍，符合依賴型態。",
+      "interpretation": "量化嚴重度。"
+    },
+    {
+      "id": "inv-2",
+      "name": "肝功能與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "轉胺酶與 GGT 升高，膽紅素輕升。",
+      "interpretation": "評估肝損傷程度。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC 與 MCV",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "MCV 偏大，血小板偏低。",
+      "interpretation": "長期飲酒相關線索。"
+    },
+    {
+      "id": "inv-4",
+      "name": "電解質、血糖與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鎂偏低，血糖波動。",
+      "interpretation": "戒斷與營養風險評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "戒斷嚴重度評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "手抖焦慮冒汗，無幻覺或癲癇史。",
+      "interpretation": "決定戒酒場域。"
+    },
+    {
+      "id": "inv-6",
+      "name": "TSH",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "甲狀腺功能正常。",
+      "interpretation": "較不支持甲亢顫抖。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "簡短介入與動機晤談，評估戒酒藥物與轉介成癮治療。",
+      "衛教不可在未評估下突然停酒，安排醫療監督下減量或戒斷治療。",
+      "補充營養評估、肝臟追蹤與家庭支持。"
+    ],
+    "avoid": [
+      "避免突然自行停酒",
+      "避免以鎮靜藥自行替代"
+    ],
+    "consultation": [
+      "成癮精神科",
+      "肝膽腸胃科",
+      "營養師"
+    ],
+    "disposition": "門診密切追蹤或轉介戒酒治療；嚴重戒斷、幻覺或癲癇急診住院。",
+    "followUp": [
+      "一週內追蹤飲酒與戒斷症狀",
+      "追蹤肝功能"
+    ],
+    "redFlags": [
+      "幻覺、癲癇或嚴重顫抖",
+      "吐血黑便黃疸",
+      "意識混亂"
+    ]
+  },
+  "explanation": "耐受、戒斷、晨飲、控制失敗與社會後果符合酒精使用障礙。甲亢、焦慮、巴金森顫抖與低血糖可模仿部分症狀。戒斷風險評估決定治療場域。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "WHO issues new and updated recommendations on treatment of mental, neurological and substance use conditions (mhGAP)",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news/item/20-11-2023-who-issues-new-and-updated-recommendations-on-treatment-of-mental--neurological-and-substance-use-conditions",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

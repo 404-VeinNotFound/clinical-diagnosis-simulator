@@ -1,0 +1,266 @@
+{
+  "id": "family-medicine-catalog-resp-aco-overlap",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "吸菸多年又反覆哮鳴喘不過氣",
+  "chiefComplaint": "喘和哮鳴好幾年，最近越來越常發作，吸入劑效果不穩定",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "呼吸道",
+    "慢性病"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "過敏性鼻炎",
+      "長期吸菸"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位長年吸菸的成人來門診說，從年輕時就有過敏和夜間哮鳴，近幾年走快一點就喘、咳痰也變多，一年內兩次因呼吸困難到急診。他想知道為什麼藥越用越多還是控制不好。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.1
+      ],
+      "hr": [
+        82,
+        98
+      ],
+      "sbp": [
+        124,
+        146
+      ],
+      "dbp": [
+        76,
+        90
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "呼吸症狀的型態與變化",
+        "cost": 5,
+        "result": "哮鳴與胸悶時好時壞，夜間與清晨較明顯；但近三年 活動時呼吸困難與慢性咳痰逐漸加重，不再完全回到以往狀態。"
+      },
+      {
+        "id": "history-2",
+        "label": "過敏與過去病史",
+        "cost": 5,
+        "result": "年輕時有過敏性鼻炎與濕疹，家人有氣喘；中年後才被告知肺功能有阻塞。"
+      },
+      {
+        "id": "history-3",
+        "label": "吸菸與暴露史",
+        "cost": 5,
+        "result": "吸菸逾三十包年，仍未完全戒除；工作環境曾有粉塵暴露。"
+      },
+      {
+        "id": "history-4",
+        "label": "惡化與用藥反應",
+        "cost": 5,
+        "result": "過去一年兩次急性惡化需全身性類固醇；短效支氣管擴張劑可部分緩解哮鳴，但日常喘仍存在。"
+      },
+      {
+        "id": "history-5",
+        "label": "紅旗與全身症狀",
+        "cost": 5,
+        "result": "無咳血、體重明顯下降或端坐呼吸；痰量增加時顏色變黃綠。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "一般與呼吸狀態",
+        "cost": 10,
+        "result": "說話可成句，呼氣期延長，雙肺散在哮鳴音，基底部呼吸音稍減弱。"
+      },
+      {
+        "id": "exam-2",
+        "label": "心臟與頸靜脈",
+        "cost": 10,
+        "result": "心律規則，無頸靜脈怒張，下肢無水腫。"
+      },
+      {
+        "id": "exam-3",
+        "label": "鼻腔與皮膚",
+        "cost": 10,
+        "result": "鼻黏膜蒼白水腫，手肘屈側有濕疹樣變化。"
+      },
+      {
+        "id": "exam-4",
+        "label": "胸廓與杵狀指",
+        "cost": 10,
+        "result": "胸廓前後徑略增，無杵狀指，呼吸輔助肌未明顯使用。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-resp-aco-overlap-diff-1",
+      "name": "單純氣喘",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-resp-aco-overlap-diff-2",
+      "name": "單純COPD",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-resp-aco-overlap-diff-3",
+      "name": "支氣管擴張症",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-resp-aco-overlap-diff-4",
+      "name": "心衰",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "resp-aco-overlap",
+    "name": "氣喘-COPD重疊表現",
+    "englishName": "Asthma-COPD overlap features",
+    "keyClues": [
+      "過敏史與固定阻塞並存",
+      "惡化頻繁",
+      "病程與檢查結果互相支持"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-resp-aco-overlap-inv-1",
+      "name": "肺功能檢查含支氣管擴張試驗",
+      "category": "pulmonary-function",
+      "priority": "essential",
+      "cost": 40,
+      "timeMinutes": 45,
+      "result": "阻塞性通氣障礙，支氣管擴張後 FEV1 明顯改善但仍未恢復正常，顯示可逆成分與固定阻塞並存。",
+      "interpretation": "同時支持氣喘樣可逆性與慢性阻塞，單一疾病較難解釋全部表現。"
+    },
+    {
+      "id": "family-medicine-catalog-resp-aco-overlap-inv-2",
+      "name": "血液嗜酸性球與總 IgE",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 120,
+      "result": "嗜酸性球比例與絕對值偏高，總 IgE 上升。",
+      "interpretation": "提示第二型發炎特徵，影響含吸入性類固醇療法的評估。"
+    },
+    {
+      "id": "family-medicine-catalog-resp-aco-overlap-inv-3",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 30,
+      "result": "肺過度充氣，無局部浸潤、心臟未明顯擴大。",
+      "interpretation": "較不支持肺炎或明顯心衰竭作為主因。"
+    },
+    {
+      "id": "family-medicine-catalog-resp-aco-overlap-inv-4",
+      "name": "血氧與動脈/靜脈血氣評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 20,
+      "result": "休息血氧略低，無明顯二氧化碳滯留。",
+      "interpretation": "評估慢性低氧與惡化風險。"
+    },
+    {
+      "id": "family-medicine-catalog-resp-aco-overlap-inv-5",
+      "name": "CBC 與 CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球大致正常，CRP 輕度上升。",
+      "interpretation": "目前無強烈急性細菌感染證據。"
+    },
+    {
+      "id": "family-medicine-catalog-resp-aco-overlap-inv-6",
+      "name": "心電圖與 BNP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "心電圖竇性心律，BNP 未明顯升高。",
+      "interpretation": "降低心衰竭為主要喘因的可能性。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估呼吸狀態與血氧，惡化時依急性呼吸困難流程給氧與支氣管擴張治療並考慮急診轉送",
+      "檢視吸入器技巧與遵醫囑情形，依指引評估含吸入性類固醇的維持治療，避免只用長效支氣管擴張劑而忽略氣喘成分",
+      "強力戒菸介入並安排疫苗與肺復健評估"
+    ],
+    "disposition": "門診追蹤並轉診胸腔科共同評估；若血氧下降或惡化加劇則急診留觀",
+    "avoid": [
+      "避免在未評估氣喘成分下長期單用長效支氣管擴張劑",
+      "避免反覆全身性類固醇而無維持治療檢討"
+    ],
+    "consultation": [
+      "胸腔科"
+    ],
+    "followUp": [
+      "短期回診檢視症狀、吸入技巧與惡化次數",
+      "追蹤肺功能與嗜酸性球，調整維持治療"
+    ],
+    "redFlags": [
+      "休息時喘、說話困難或血氧下降",
+      "咳血、胸痛或痰量驟增合併高燒"
+    ]
+  },
+  "explanation": "過敏與哮鳴多變、嗜酸球上升指向氣喘成分，長期吸菸、固定阻塞與慢性咳痰則指向 COPD；兩者並存時惡化風險高，需同時處理發炎與阻塞並戒菸。單純氣喘難以解釋固定阻塞，單純 COPD 難以解釋明顯可逆性與第二型發炎，心衰竭則缺乏水腫與 BNP 上升。",
+  "sources": [
+    {
+      "title": "台灣成人氣喘診療指引",
+      "publisher": "台灣胸腔暨重症加護醫學會",
+      "url": "https://asthma-copd.tw/med-asthma/content/2-%E5%8F%B0%E7%81%A3%E6%88%90%E4%BA%BA%E6%B0%A3%E5%96%98%E8%A8%BA%E7%99%82%E6%8C%87%E5%BC%95.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為虛構合成，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

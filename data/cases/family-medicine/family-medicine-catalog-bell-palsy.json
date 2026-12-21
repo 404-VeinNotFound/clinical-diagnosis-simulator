@@ -1,0 +1,286 @@
+{
+  "id": "family-medicine-catalog-bell-palsy",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "一夜醒來單側全臉無力",
+  "chiefComplaint": "「早上醒來右邊臉歪掉，眼睛閉不起來，喝水會漏，耳朵後面痛。」",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "臉部無力",
+    "閉眼不全",
+    "護眼",
+    "神經"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      60
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "一位成人一夜之間單側全臉無力，包括額頭皺紋消失、閉眼不全、嘴角下垂，耳後疼痛，味覺改變，無肢體無力或言語不清。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.0
+      ],
+      "hr": [
+        68,
+        84
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發作時間",
+        "cost": 5,
+        "result": "一夜醒來發現，24小時內達明顯。"
+      },
+      {
+        "id": "history-2",
+        "label": "臉部範圍",
+        "cost": 5,
+        "result": "額頭與下臉都無力，閉眼不全。"
+      },
+      {
+        "id": "history-3",
+        "label": "耳後與味覺",
+        "cost": 5,
+        "result": "耳後痛，同側味覺改變、聲音敏感。"
+      },
+      {
+        "id": "history-4",
+        "label": "神經症狀",
+        "cost": 5,
+        "result": "無肢體無力、複視、言語不清。"
+      },
+      {
+        "id": "history-5",
+        "label": "耳部與皮疹",
+        "cost": 5,
+        "result": "無耳流膿、耳部水泡或腮腺腫脹；近期感冒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "臉部運動",
+        "cost": 10,
+        "result": "單側額紋消失、閉眼不全、鼻唇溝變淺、嘴角下垂。"
+      },
+      {
+        "id": "exam-2",
+        "label": "眼部",
+        "cost": 10,
+        "result": "角膜暴露風險，眨眼減少。"
+      },
+      {
+        "id": "exam-3",
+        "label": "耳鏡與腮腺",
+        "cost": 10,
+        "result": "耳膜正常，無水泡，腮腺無腫塊。"
+      },
+      {
+        "id": "exam-4",
+        "label": "神經其他",
+        "cost": 10,
+        "result": "肢體肌力感覺正常，言語清楚。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-bell-palsy-diff-1",
+      "name": "腦中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "臉部無力"
+      ],
+      "opposingFeatures": [
+        "額頭也受累且無肢體缺損，較周邊型"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-bell-palsy-diff-2",
+      "name": "萊姆病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "臉部無力"
+      ],
+      "opposingFeatures": [
+        "無蜱蟲暴露或遊走性紅斑，台灣較少見"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-bell-palsy-diff-3",
+      "name": "中耳炎併發症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "耳痛臉無力"
+      ],
+      "opposingFeatures": [
+        "耳鏡正常、無流膿發燒"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-bell-palsy-diff-4",
+      "name": "腮腺腫瘤",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "臉部腫脹無力"
+      ],
+      "opposingFeatures": [
+        "無腮腺腫塊且急性全臉受累"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "bell-palsy",
+    "name": "貝爾氏顏面神經麻痺",
+    "englishName": "Bell palsy",
+    "keyClues": [
+      "額頭也受累",
+      "味覺改變",
+      "無肢體無力",
+      "單側全臉含額頭無力",
+      "閉眼不全"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-bell-palsy-inv-1",
+      "name": "神經學檢查（額頭是否受累）",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 15,
+      "result": "全臉含額頭受累，無肢體缺損。",
+      "interpretation": "周邊型與中樞型鑑別關鍵。"
+    },
+    {
+      "id": "family-medicine-catalog-bell-palsy-inv-2",
+      "name": "耳鏡檢查",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "正常，無水泡。",
+      "interpretation": "排除中耳炎與帶狀疱疹耳部受累。"
+    },
+    {
+      "id": "family-medicine-catalog-bell-palsy-inv-3",
+      "name": "血糖檢測",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "偏高。",
+      "interpretation": "糖尿病與此症相關，也影響類固醇使用。"
+    },
+    {
+      "id": "family-medicine-catalog-bell-palsy-inv-4",
+      "name": "眼角膜評估",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "閉眼不全、角膜乾燥。",
+      "interpretation": "立即護眼預防角膜損傷。"
+    },
+    {
+      "id": "family-medicine-catalog-bell-palsy-inv-5",
+      "name": "血壓測量",
+      "category": "clinical",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "正常偏高。",
+      "interpretation": "基線與中風風險評估。"
+    },
+    {
+      "id": "family-medicine-catalog-bell-palsy-inv-6",
+      "name": "腦部影像",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 40,
+      "timeMinutes": 60,
+      "result": "典型周邊型，未安排。",
+      "interpretation": "額頭保留、肢體缺損或不典型時急診影像。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "早期類固醇治療評估（發作72小時內效果較佳，依禁忌）",
+      "護眼：人工淚液、夜間眼罩或貼合，預防角膜損傷",
+      "臉部復健與追蹤，說明多數數週至數月恢復"
+    ],
+    "disposition": "門診治療密切追蹤；中樞徵象立即急診",
+    "avoid": [
+      "避免眼睛乾燥暴露不處理",
+      "避免自行針灸電療延誤早期治療"
+    ],
+    "consultation": [
+      "耳鼻喉科／神經科（不典型或未恢復）",
+      "眼科（角膜症狀）"
+    ],
+    "followUp": [
+      "一週追蹤閉眼與臉部功能",
+      "3 個月未恢復轉介評估"
+    ],
+    "redFlags": [
+      "肢體無力言語不清",
+      "眼痛視力下降",
+      "耳部水泡或聽力下降"
+    ]
+  },
+  "explanation": "急性單側全臉無力含額頭、閉眼不全、耳後痛與味覺改變，無肢體缺損，最符合貝爾氏顏面神經麻痺。額頭受累指向周邊型，與中風鑑別。早期類固醇與護眼是重點。",
+  "sources": [
+    {
+      "title": "WHO issues new and updated recommendations on treatment of mental, neurological and substance use conditions (mhGAP)",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news/item/20-11-2023-who-issues-new-and-updated-recommendations-on-treatment-of-mental--neurological-and-substance-use-conditions",
+      "sourceRegion": "global",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "country": "Global",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題與來源事實合成原創病例，未使用真實病患資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、藥物原則與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

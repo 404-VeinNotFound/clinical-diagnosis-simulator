@@ -1,0 +1,264 @@
+{
+  "id": "emergency-catalog-emerg-abd-gi-21",
+  "version": 1,
+  "setting": "emergency",
+  "title": "突發全腹劇痛但腹部柔軟",
+  "chiefComplaint": "「醫生，我肚子突然痛到受不了，可是你們摸起來好像又沒有那麼硬…」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "abdomen-gi",
+    "abdominal-pain",
+    "atrial-fibrillation",
+    "cta",
+    "ischemia"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "心房顫動高齡者突發全腹劇烈疼痛，坐立難安，但腹部柔軟、壓痛輕微，數小時後排出少量血便。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.4
+      ],
+      "hr": [
+        108,
+        130
+      ],
+      "sbp": [
+        104,
+        132
+      ],
+      "dbp": [
+        62,
+        80
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "疼痛發作",
+        "cost": 5,
+        "result": "一小時前突然全腹劇痛，程度 9 分，止痛藥效果差，沒有漸進過程。"
+      },
+      {
+        "id": "history-2",
+        "label": "心臟病史",
+        "cost": 5,
+        "result": "心房顫動多年，近期因擔心出血自行停用抗凝藥數日。"
+      },
+      {
+        "id": "history-3",
+        "label": "腸胃症狀",
+        "cost": 5,
+        "result": "噁心嘔吐一次，剛排出少量暗紅血便，先前無腹瀉。"
+      },
+      {
+        "id": "history-4",
+        "label": "血管危險因子",
+        "cost": 5,
+        "result": "高血壓、糖尿病與抽菸史，曾有周邊動脈疾病。"
+      },
+      {
+        "id": "history-5",
+        "label": "其他症狀",
+        "cost": 5,
+        "result": "無胸痛背痛，呼吸稍快，覺得全身冒冷汗。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部柔軟、僅輕微瀰漫壓痛，無反彈痛與板狀腹，腸音減弱。"
+      },
+      {
+        "id": "exam-2",
+        "label": "全身灌流",
+        "cost": 10,
+        "result": "臉色蒼白、冒冷汗，四肢稍涼，意識焦躁。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心臟聽診",
+        "cost": 10,
+        "result": "心律不整、快慢不一，無明顯雜音。"
+      },
+      {
+        "id": "exam-4",
+        "label": "肛門指診",
+        "cost": 10,
+        "result": "指套沾少量暗紅血，無腫塊。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-emerg-abd-gi-21-diff-1",
+      "name": "急性胰臟炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-21-diff-2",
+      "name": "腸阻塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-21-diff-3",
+      "name": "消化性潰瘍穿孔",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-emerg-abd-gi-21-diff-4",
+      "name": "腹主動脈剝離",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "emerg-abd-gi-21",
+    "name": "急性腸繫膜缺血",
+    "englishName": "Acute mesenteric ischemia",
+    "keyClues": [
+      "疼痛與理學檢查不成比例",
+      "心房顫動或動脈粥樣硬化",
+      "代謝性酸中毒與乳酸上升",
+      "CTA腸繫膜動脈栓塞"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "乳酸與動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸 4.6 mmol/L，代謝性酸中毒，鹼缺失增加。",
+      "interpretation": "組織灌流不足的警訊，需立即影像而非等待。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血液常規與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "白血球 15,200/µL，血紅素正常，凝血時間正常。",
+      "interpretation": "發炎與缺血反應，作為手術與抗凝前評估。"
+    },
+    {
+      "id": "inv-3",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肌酸酐上升，鉀離子偏高。",
+      "interpretation": "器官灌流受損，但不應因此延遲顯影檢查。"
+    },
+    {
+      "id": "inv-4",
+      "name": "腹部 CT 血管攝影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 60,
+      "result": "上腸繫膜動脈近端栓塞，遠端血流中斷，多段小腸壁增強減弱，無自由空氣。",
+      "interpretation": "直接定位血管阻塞與腸道缺血範圍，導引再灌流。"
+    },
+    {
+      "id": "inv-5",
+      "name": "心電圖",
+      "category": "cardiology",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "心房顫動，心室率約 118 次/分，無急性 ST 變化。",
+      "interpretation": "支持心源性栓塞來源並評估心率控制。"
+    },
+    {
+      "id": "inv-6",
+      "name": "腹部 X 光",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 12,
+      "timeMinutes": 30,
+      "result": "腸管輕度擴張，無明顯游離空氣。",
+      "interpretation": "敏感度低，不能排除腸缺血，不應延遲 CTA。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即輸液復甦、禁食、鼻胃管減壓，給予廣效抗生素並校正酸中毒與電解質。",
+      "無禁忌時盡早肝素抗凝，同時緊急召集血管外科、一般外科與介入團隊評估再灌流或手術。",
+      "持續監測乳酸、尿量與腹部徵象，腹膜炎出現時直接手術探查。"
+    ],
+    "avoid": [
+      "避免因肌酸酐上升而延遲 CT 血管攝影。",
+      "不要把疼痛與檢查不成比例誤判為功能性腹痛而出院。"
+    ],
+    "consultation": [
+      "血管外科",
+      "一般外科",
+      "介入放射科",
+      "加護病房"
+    ],
+    "disposition": "加護病房住院，緊急再灌流或手術處置。",
+    "followUp": [
+      "術後抗凝與心房顫動長期管理，評估腸道功能與營養。",
+      "衛教不可自行停用抗凝藥，腹痛再發立即就醫。"
+    ],
+    "redFlags": [
+      "腹痛加劇、板狀腹或大量血便",
+      "血壓下降、意識改變或尿量驟減"
+    ]
+  },
+  "explanation": "疼痛程度與理學檢查不成比例是腸繫膜缺血的經典警訊，尤其在心房顫動且停用抗凝的高齡者；乳酸上升與酸中毒進一步支持組織缺血。時間決定腸道存活，必須立即 CTA 並同步復甦、抗凝與多專科再灌流評估，與胰臟炎、穿孔和主動脈剝離區分。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery",
+      "publisher": "World Journal of Emergency Surgery／WSES",
+      "url": "https://app.cochat.ai/papers/10.1186/s13017-022-00443-x",
+      "sourceRegion": "global",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例情節為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄的主題、關鍵線索與來源方向合成原創病例，病患情節為虛構且已去識別化，未複製來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

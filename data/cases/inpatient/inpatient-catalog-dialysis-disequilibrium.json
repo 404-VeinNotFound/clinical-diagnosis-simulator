@@ -1,0 +1,265 @@
+{
+  "id": "inpatient-catalog-dialysis-disequilibrium",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "初次透析後頭痛混亂",
+  "chiefComplaint": "「頭很痛、一直吐，人也變得迷迷糊糊。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "透析",
+    "住院併發症",
+    "神經",
+    "腎臟"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "末期腎臟病初次透析",
+      "嚴重尿毒症"
+    ],
+    "medications": [
+      "降壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "嚴重尿毒症病患首次接受血液透析，透析後數小時頭痛、嘔吐、意識混亂，血壓較前上升，家屬發現反應變慢。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        84,
+        104
+      ],
+      "sbp": [
+        152,
+        178
+      ],
+      "dbp": [
+        84,
+        102
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "透析前尿素程度",
+        "cost": 5,
+        "result": "透析前尿素氮極高，長期未治療。"
+      },
+      {
+        "id": "h2",
+        "label": "首次透析處方",
+        "cost": 5,
+        "result": "首次即長時間、高效率透析，尿素下降幅度大。"
+      },
+      {
+        "id": "h3",
+        "label": "神經症狀",
+        "cost": 5,
+        "result": "頭痛嘔吐後逐漸嗜睡、定向感差。"
+      },
+      {
+        "id": "h4",
+        "label": "局部無力",
+        "cost": 5,
+        "result": "無單側肢體無力或言語不清。"
+      },
+      {
+        "id": "h5",
+        "label": "血糖與藥物",
+        "cost": 5,
+        "result": "無鎮靜藥物，進食量差。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "意識與定向",
+        "cost": 10,
+        "result": "嗜睡但可喚醒，定向感混亂。"
+      },
+      {
+        "id": "e2",
+        "label": "瞳孔與眼球",
+        "cost": 10,
+        "result": "瞳孔等大，輕微眼球震顫。"
+      },
+      {
+        "id": "e3",
+        "label": "肢體與反射",
+        "cost": 10,
+        "result": "四肢肌力對稱，反射偏強。"
+      },
+      {
+        "id": "e4",
+        "label": "體液與肺部",
+        "cost": 10,
+        "result": "輕度水腫，肺部無明顯囉音。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-dialysis-disequilibrium-diff-1",
+      "name": "中風",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-dialysis-disequilibrium-diff-2",
+      "name": "尿毒腦病",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-dialysis-disequilibrium-diff-3",
+      "name": "低血糖",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-dialysis-disequilibrium-diff-4",
+      "name": "高血壓腦病",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "dialysis-disequilibrium",
+    "name": "透析不平衡症候群",
+    "englishName": "Dialysis disequilibrium syndrome",
+    "keyClues": [
+      "嚴重尿毒首次透析",
+      "尿素快速清除後發病",
+      "頭痛嘔吐意識混亂血壓上升",
+      "無局部神經缺損"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "電解質、尿素與滲透壓趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "尿素大幅下降，鈉變化不大。",
+      "interpretation": "支持快速溶質清除造成腦部滲透壓差。"
+    },
+    {
+      "id": "inv-2",
+      "name": "血糖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血糖正常。",
+      "interpretation": "排除低血糖。"
+    },
+    {
+      "id": "inv-3",
+      "name": "神經學評估與意識量表",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "瀰漫性腦功能異常，無局部缺損。",
+      "interpretation": "追蹤腦水腫進展。"
+    },
+    {
+      "id": "inv-4",
+      "name": "腦部影像（視需要）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 45,
+      "result": "無出血或大面積梗塞，輕度腦水腫徵象。",
+      "interpretation": "排除中風等結構病灶。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血氣與酸鹼",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "代謝性酸中毒已部分矯正。",
+      "interpretation": "評估通氣與酸鹼變化。"
+    },
+    {
+      "id": "inv-6",
+      "name": "心電圖與血壓趨勢",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "血壓上升，心律規則。",
+      "interpretation": "監測高血壓腦病風險。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即神經監測、保護呼吸道，評估是否需腦影像排除出血或中風",
+      "後續透析改為短時間、低效率漸進處方，由腎臟科調整",
+      "支持治療並密切追蹤意識、血壓與電解質"
+    ],
+    "disposition": "住院高依賴監測，意識惡化轉加護病房",
+    "avoid": [
+      "勿在首次透析追求快速大量清除尿素",
+      "勿未排除低血糖與中風即歸因於透析"
+    ],
+    "consultation": [
+      "腎臟科",
+      "神經科（意識惡化或局部徵象時）"
+    ],
+    "followUp": [
+      "後續透析處方漸進調整",
+      "意識與電解質趨勢追蹤"
+    ],
+    "redFlags": [
+      "意識持續下降、抽搐",
+      "瞳孔不等大或局部無力"
+    ]
+  },
+  "explanation": "嚴重尿毒首次透析且尿素快速下降後出現頭痛、嘔吐、混亂與血壓上升，符合透析不平衡症候群，機轉與腦水腫有關。中風多有局部缺損；尿毒腦病在透析前即存在；低血糖可快速檢測排除；高血壓腦病需影像與血壓趨勢鑑別。預防重於治療：首次透析應短而緩。",
+  "sources": [
+    {
+      "title": "末期腎臟疾病之治療模式選擇醫病共享決策輔助評估表",
+      "publisher": "高雄市立聯合醫院",
+      "url": "https://www.kmuh.gov.tw/Webadmin/CKE_Files/201807301609241638.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

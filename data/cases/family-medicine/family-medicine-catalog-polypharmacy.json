@@ -1,0 +1,272 @@
+{
+  "id": "family-medicine-catalog-polypharmacy",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "吃十幾種藥後口乾、便秘又跌倒",
+  "chiefComplaint": "最近口很乾、便秘、尿不太出來，晚上還糊塗，昨天差點跌倒",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "老年",
+    "用藥安全",
+    "跌倒"
+  ],
+  "patient": {
+    "ageRange": [
+      75,
+      92
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "失眠"
+    ],
+    "medications": [
+      "多科別處方與保健品"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "八十多歲長者由女兒陪同。近兩個月口乾、便秘、小便變細，傍晚常搞不清時間，昨晚起床如廁扶牆才沒跌倒。桌上攤著不同科別藥袋與保健品，家人想知道是不是老化或失智。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        72,
+        92
+      ],
+      "sbp": [
+        118,
+        146
+      ],
+      "dbp": [
+        66,
+        86
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        19
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "藥物清單",
+        "cost": 5,
+        "result": "三家院所藥袋合計十二種，含助眠、止痛、過敏與膀胱藥，另有保健品，部分成分重複。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀時序",
+        "cost": 5,
+        "result": "口乾便秘與夜間混亂在新增助眠與過敏藥後數週漸明顯，白天較清醒。"
+      },
+      {
+        "id": "history-3",
+        "label": "排尿腸胃",
+        "cost": 5,
+        "result": "尿流變細需用力，尿不乾淨；三四天才解便。"
+      },
+      {
+        "id": "history-4",
+        "label": "跌倒功能",
+        "cost": 5,
+        "result": "近月兩次近跌倒，起身頭暈；日常需提醒但能自理進食。"
+      },
+      {
+        "id": "history-5",
+        "label": "認知情緒",
+        "cost": 5,
+        "result": "未見逐年遺忘，注意力起伏大，睡眠淺，無自傷念頭。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "姿勢血壓步態",
+        "cost": 10,
+        "result": "站立血壓略降，步伐小慢，轉身需扶持。"
+      },
+      {
+        "id": "exam-2",
+        "label": "口腔腹部",
+        "cost": 10,
+        "result": "黏膜乾燥，腹輕脹，下腹膀胱脹滿感。"
+      },
+      {
+        "id": "exam-3",
+        "label": "神經認知",
+        "cost": 10,
+        "result": "清醒但注意力不集中，短期記憶尚可，無局部無力。"
+      },
+      {
+        "id": "exam-4",
+        "label": "皮膚水腫",
+        "cost": 10,
+        "result": "皮膚乾燥，下肢輕水腫，無外傷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-polypharmacy-diff-1",
+      "name": "失智",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-polypharmacy-diff-2",
+      "name": "攝護腺肥大",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-polypharmacy-diff-3",
+      "name": "憂鬱",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-polypharmacy-diff-4",
+      "name": "甲狀腺低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "polypharmacy",
+    "name": "多重用藥與抗膽鹼負荷",
+    "englishName": "Polypharmacy",
+    "keyClues": [
+      "十二種藥且成分重複",
+      "新增鎮靜抗膽鹼藥後口乾便秘尿滯留",
+      "注意力起伏與近跌倒",
+      "症狀與用藥改變時序相關"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-polypharmacy-inv-1",
+      "name": "藥物整合與抗膽鹼負荷評估",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "多種藥具鎮靜或抗膽鹼作用且同類重複。",
+      "interpretation": "支持藥物負荷造成多系統症狀，需檢視適應症。"
+    },
+    {
+      "id": "family-medicine-catalog-polypharmacy-inv-2",
+      "name": "腎功能電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "肌酸酐略升，鈉鉀正常。",
+      "interpretation": "評估藥物清除與混亂其他原因。"
+    },
+    {
+      "id": "family-medicine-catalog-polypharmacy-inv-3",
+      "name": "膀胱餘尿量",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 15,
+      "result": "排尿後餘尿偏高。",
+      "interpretation": "尿滯留需處理並檢視致因。"
+    },
+    {
+      "id": "family-medicine-catalog-polypharmacy-inv-4",
+      "name": "認知篩檢",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "注意力差、記憶相對保留。",
+      "interpretation": "較像注意力波動，藥物整理後複評。"
+    },
+    {
+      "id": "family-medicine-catalog-polypharmacy-inv-5",
+      "name": "甲狀腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "TSH 正常。",
+      "interpretation": "降低甲狀腺低下可能性。"
+    },
+    {
+      "id": "family-medicine-catalog-polypharmacy-inv-6",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無膿尿血尿。",
+      "interpretation": "不支持泌尿感染為主因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "逐項核對適應症、重複成分與鎮靜抗膽鹼負荷，與開藥醫師藥師制定逐步去處方計畫",
+      "處理尿滯留便秘與跌倒風險，衛教夜間照明與起身緩慢",
+      "約定停減藥追蹤與症狀日誌，不可自行一次停所有藥"
+    ],
+    "disposition": "門診整合照護與藥局追蹤；完全尿不出、急性混亂或跌倒受傷急診",
+    "avoid": [
+      "再加助眠抗膽鹼藥處理混亂",
+      "未評估一次停所有慢性病藥"
+    ],
+    "consultation": [
+      "藥師藥物整合",
+      "老年醫學或原開藥科別"
+    ],
+    "followUp": [
+      "一至兩週回診檢視停減藥反應",
+      "藥物整理後複評認知步態"
+    ],
+    "redFlags": [
+      "完全無法排尿",
+      "發燒意識變差",
+      "跌倒撞頭或無法站立"
+    ]
+  },
+  "explanation": "多系統症狀在新增鎮靜抗膽鹼藥後出現，十二種藥與重複成分符合藥物負荷累積。失智多漸進記憶受損；攝護腺難解釋口乾混亂；憂鬱甲狀腺低下需排除。下一步跨科整合、逐步去處方並監測停藥症狀。",
+  "sources": [
+    {
+      "title": "健檢後的下一步：異常項目怎麼追？",
+      "publisher": "臺北榮民總醫院",
+      "url": "https://www.vghtpe.gov.tw/vghtpe/files/PDF/tpvghb/115%E5%B9%B43%E6%9C%88502%E6%9C%9F-%E5%85%A7%E6%96%87_22-24.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，敘述與數值虛構，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

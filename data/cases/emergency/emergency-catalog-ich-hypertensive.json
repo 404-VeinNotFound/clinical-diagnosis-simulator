@@ -1,0 +1,294 @@
+{
+  "id": "emergency-catalog-ich-hypertensive",
+  "version": 1,
+  "setting": "emergency",
+  "title": "突發頭痛嘔吐、單側無力、意識下降",
+  "chiefComplaint": "家屬表示：「突然頭痛吐，右邊手腳沒力，人越來越昏。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "頭痛",
+    "嘔吐",
+    "單側無力",
+    "意識改變"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓（控制不佳）"
+    ],
+    "medications": [
+      "降血壓藥（服藥不規律）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年長高血壓病患突發劇烈頭痛與嘔吐，右側肢體無力，血壓極高，意識逐漸下降。",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.9
+      ],
+      "hr": [
+        64,
+        84
+      ],
+      "sbp": [
+        192,
+        224
+      ],
+      "dbp": [
+        104,
+        128
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "發病經過",
+        "cost": 5,
+        "result": "約一小時前突發劇烈頭痛，隨即嘔吐與右側無力。"
+      },
+      {
+        "id": "history-2",
+        "label": "症狀特徵",
+        "cost": 5,
+        "result": "頭痛快速達最強，伴隨噁心，無發燒或頸部僵硬。"
+      },
+      {
+        "id": "history-3",
+        "label": "伴隨症狀",
+        "cost": 5,
+        "result": "意識逐漸遲鈍，說話含糊；無抽搐。"
+      },
+      {
+        "id": "history-4",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓多年控制不佳；無藥物過敏，未使用抗凝藥。"
+      },
+      {
+        "id": "history-5",
+        "label": "危險因子與接觸史",
+        "cost": 5,
+        "result": "無頭部外傷、飲酒過量或新藥物使用。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "神經學檢查",
+        "cost": 10,
+        "result": "意識遲鈍，右側肢體肌力明顯減弱，左側正常，瞳孔對稱。"
+      },
+      {
+        "id": "exam-2",
+        "label": "眼部檢查",
+        "cost": 10,
+        "result": "眼底可見高血壓視網膜變化。"
+      },
+      {
+        "id": "exam-3",
+        "label": "心肺檢查",
+        "cost": 10,
+        "result": "心跳略慢，雙肺大致清晰，血壓極高。"
+      },
+      {
+        "id": "exam-4",
+        "label": "皮膚與四肢",
+        "cost": 10,
+        "result": "末梢溫暖，無外傷痕跡或水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-ich-hypertensive-diff-1",
+      "name": "缺血中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-ich-hypertensive-diff-2",
+      "name": "SAH",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-ich-hypertensive-diff-3",
+      "name": "腫瘤出血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    },
+    {
+      "id": "emergency-catalog-ich-hypertensive-diff-4",
+      "name": "低血糖",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需主動排除"
+      ],
+      "opposingFeatures": [
+        "關鍵病史、理學檢查或檢查結果不支持此方向"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "ich-hypertensive",
+    "name": "高血壓性腦出血",
+    "englishName": "Hypertensive intracerebral hemorrhage",
+    "keyClues": [
+      "CT基底核出血",
+      "血壓200",
+      "嘔吐",
+      "血壓約 200 mmHg",
+      "基底核出血"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "investigation-1",
+      "name": "頭部電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "左側基底核高密度出血，輕度周邊水腫，無明顯腦室擴大。",
+      "interpretation": "證實腦實質出血位置與範圍，決定神經外科評估。"
+    },
+    {
+      "id": "investigation-2",
+      "name": "凝血功能與血液常規",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "凝血功能正常，血小板正常。",
+      "interpretation": "排除凝血異常，作為手術基準。"
+    },
+    {
+      "id": "investigation-3",
+      "name": "指尖血糖與生化",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "血糖偏高，腎功能略差。",
+      "interpretation": "排除低血糖，評估器官狀態。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "連續血壓監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "血壓約 200/115 mmHg。",
+      "interpretation": "需受控降壓以減少出血擴大與灌流受損。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "心電圖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "左心室肥厚圖形。",
+      "interpretation": "長期高血壓背景。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "腦部血管影像（必要時）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 40,
+      "result": "未見明顯血管畸形或動脈瘤。",
+      "interpretation": "排除次發性出血原因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即監測呼吸道與意識，緊急會診神經外科與重症團隊。",
+      "依指引受控降壓，頭部抬高，處理嘔吐與顱內壓上升徵象。",
+      "禁食、監測神經狀態與血壓，入住加護病房，評估手術適應症。"
+    ],
+    "avoid": [
+      "避免血壓驟降或失控上升",
+      "避免抗血小板或抗凝藥物"
+    ],
+    "consultation": [
+      "神經外科",
+      "重症醫學科",
+      "神經科"
+    ],
+    "disposition": "加護病房監測，視狀況手術評估",
+    "followUp": [
+      "復健與吞嚥評估",
+      "長期血壓控制與影像追蹤"
+    ],
+    "redFlags": [
+      "意識再惡化、瞳孔不等大",
+      "嘔吐加劇、呼吸不規則",
+      "血壓失控或抽搐"
+    ]
+  },
+  "explanation": "突發頭痛嘔吐、單側無力、血壓約兩百與意識下降，合併電腦斷層基底核出血，是高血壓性腦出血的典型圖像。缺血中風與蜘蛛膜下腔出血需影像區分，低血糖已被排除。處置核心是呼吸道與意識監測、受控降壓、神經外科與加護評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2023台灣腦中風學會自發性腦出血處置指引",
+      "publisher": "台灣腦中風學會",
+      "url": "https://www.stroke.org.tw/files/magazine/magN/05_04_003.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-20",
+      "license": "待查核",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

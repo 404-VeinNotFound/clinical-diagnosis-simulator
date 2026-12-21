@@ -1,0 +1,264 @@
+{
+  "id": "family-medicine-catalog-mycoplasma-pneumonia-young",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "年輕人乾咳低燒頭痛一週",
+  "chiefComplaint": "乾咳一週、低燒頭痛，宿舍好幾個人都在咳，吃感冒藥沒好",
+  "difficulty": "intermediate",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "呼吸道",
+    "感染"
+  ],
+  "patient": {
+    "ageRange": [
+      15,
+      40
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "年輕成人乾咳遷延一週，低燒、頭痛喉嚨痛，住宿舍多人咳嗽。聽診不嚴重，但他咳到夜裡睡不好。",
+    "vitals": {
+      "temp": [
+        37.4,
+        38.4
+      ],
+      "hr": [
+        84,
+        102
+      ],
+      "sbp": [
+        108,
+        128
+      ],
+      "dbp": [
+        66,
+        82
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "咳嗽與全身",
+        "cost": 5,
+        "result": "乾咳一週逐漸加重，低燒頭痛疲倦，痰少。"
+      },
+      {
+        "id": "history-2",
+        "label": "群聚接觸",
+        "cost": 5,
+        "result": "宿舍多人類似咳嗽，近距離生活。"
+      },
+      {
+        "id": "history-3",
+        "label": "耳鼻喉症狀",
+        "cost": 5,
+        "result": "喉嚨痛、鼻塞輕微，偶耳痛。"
+      },
+      {
+        "id": "history-4",
+        "label": "呼吸紅旗",
+        "cost": 5,
+        "result": "無明顯喘或胸痛，活動稍喘，無咳血。"
+      },
+      {
+        "id": "history-5",
+        "label": "過去病史",
+        "cost": 5,
+        "result": "無氣喘，未吸菸，疫苗接種大致完整。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "肺部聽診",
+        "cost": 10,
+        "result": "呼吸音稍粗，散在細囉音，程度輕於症狀。"
+      },
+      {
+        "id": "exam-2",
+        "label": "咽部與淋巴結",
+        "cost": 10,
+        "result": "咽部紅腫，頸淋巴結輕腫。"
+      },
+      {
+        "id": "exam-3",
+        "label": "一般與血氧",
+        "cost": 10,
+        "result": "低燒，血氧尚可。"
+      },
+      {
+        "id": "exam-4",
+        "label": "皮膚與關節",
+        "cost": 10,
+        "result": "無皮疹或關節腫痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-mycoplasma-pneumonia-young-diff-1",
+      "name": "病毒性肺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-mycoplasma-pneumonia-young-diff-2",
+      "name": "典型細菌肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-mycoplasma-pneumonia-young-diff-3",
+      "name": "氣喘",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-mycoplasma-pneumonia-young-diff-4",
+      "name": "肺結核",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "mycoplasma-pneumonia-young",
+    "name": "黴漿菌肺炎",
+    "englishName": "Mycoplasma pneumoniae pneumonia",
+    "keyClues": [
+      "咳嗽遷延",
+      "肺部徵象輕於影像",
+      "群聚宿舍",
+      "喉嚨痛"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "family-medicine-catalog-mycoplasma-pneumonia-young-inv-1",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 30,
+      "timeMinutes": 30,
+      "result": "雙側間質性浸潤，範圍較聽診明顯。",
+      "interpretation": "影像與聽診不一致是重要線索。"
+    },
+    {
+      "id": "family-medicine-catalog-mycoplasma-pneumonia-young-inv-2",
+      "name": "黴漿菌 PCR／血清",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 35,
+      "timeMinutes": 1440,
+      "result": "呼吸道檢體 PCR 陽性。",
+      "interpretation": "支持非典型病原感染。"
+    },
+    {
+      "id": "family-medicine-catalog-mycoplasma-pneumonia-young-inv-3",
+      "name": "血氧與生命徵象",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血氧尚可，呼吸稍快。",
+      "interpretation": "目前無重症徵象。"
+    },
+    {
+      "id": "family-medicine-catalog-mycoplasma-pneumonia-young-inv-4",
+      "name": "CBC 與 CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球大致正常，CRP 輕中度上升。",
+      "interpretation": "與典型細菌肺炎的明顯白血球上升不同。"
+    },
+    {
+      "id": "family-medicine-catalog-mycoplasma-pneumonia-young-inv-5",
+      "name": "流感／新冠檢測",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 15,
+      "result": "陰性。",
+      "interpretation": "降低病毒性肺炎可能。"
+    },
+    {
+      "id": "family-medicine-catalog-mycoplasma-pneumonia-young-inv-6",
+      "name": "痰液培養",
+      "category": "microbiology",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 1440,
+      "result": "痰少，未取得合格檢體。",
+      "interpretation": "典型細菌培養不易檢出此病原。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依肺炎嚴重度評估經驗性治療，含非典型病原覆蓋的必要性",
+      "退燒補水、休息與宿舍感染控制衛教",
+      "追蹤呼吸狀態，惡化時急診評估"
+    ],
+    "disposition": "門診治療並短期追蹤；血氧下降或喘加重住院評估",
+    "avoid": [
+      "避免只用 beta-lactam 而忽略非典型覆蓋評估",
+      "避免延誤群聚感染衛教"
+    ],
+    "consultation": [
+      "必要時胸腔科／感染科"
+    ],
+    "followUp": [
+      "3–5 天追蹤體溫咳嗽與血氧",
+      "咳嗽遷延或影像惡化再評估"
+    ],
+    "redFlags": [
+      "喘、胸痛、血氧下降",
+      "高燒不退、皮疹或意識改變"
+    ]
+  },
+  "explanation": "年輕成人、群聚、乾咳遷延、低燒頭痛、聽診輕於影像與 PCR 陽性，符合黴漿菌肺炎。病毒性肺炎檢測陰性，典型細菌肺炎多高燒膿痰局部浸潤，氣喘有哮鳴，結核多慢性消耗。治療需考慮非典型覆蓋。",
+  "sources": [
+    {
+      "title": "台灣肺炎指引發展歷程／台灣肺炎診治指引相關簡報",
+      "publisher": "台灣胸腔暨重症加護醫學會",
+      "url": "https://www.tspccm.org.tw/media/download/6427/?auth=e96939d6f8e445d607e78dd2ce3941a0",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為虛構合成，不含真實個人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

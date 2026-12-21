@@ -1,0 +1,264 @@
+{
+  "id": "emergency-catalog-em-inf-11",
+  "version": 1,
+  "setting": "emergency",
+  "title": "生食海鮮後高燒與下肢出血水泡",
+  "chiefComplaint": "「醫生，我昨天吃了生蠔，現在高燒、腳腫起來還長出血水泡，頭很暈。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "bullae",
+    "infection",
+    "liver-disease",
+    "seafood-exposure",
+    "sepsis"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      80
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "肝硬化患者生食海鮮後高燒、下肢疼痛腫脹並出現出血性水泡，血壓下降，病程進展快速。",
+    "vitals": {
+      "temp": [
+        38.6,
+        39.8
+      ],
+      "hr": [
+        114,
+        138
+      ],
+      "sbp": [
+        80,
+        100
+      ],
+      "dbp": [
+        46,
+        62
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "海鮮與傷口暴露",
+        "cost": 5,
+        "result": "昨日生食海鮮，小腿原有小傷口曾接觸海水。"
+      },
+      {
+        "id": "history-2",
+        "label": "下肢變化",
+        "cost": 5,
+        "result": "今晨小腿劇痛紅腫，數小時內出現大片出血性水泡。"
+      },
+      {
+        "id": "history-3",
+        "label": "肝病史",
+        "cost": 5,
+        "result": "肝硬化多年，合併糖尿病，近期腹水控制中。"
+      },
+      {
+        "id": "history-4",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "高燒寒顫、頭暈、尿量減少，無腹瀉嘔吐。"
+      },
+      {
+        "id": "history-5",
+        "label": "其他接觸",
+        "cost": 5,
+        "result": "同桌家人未生病，無新藥物或過敏史。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "下肢檢查",
+        "cost": 10,
+        "result": "小腿紅腫熱痛、出血性水泡與紫斑，壓痛劇烈，足背脈搏可觸及。"
+      },
+      {
+        "id": "exam-2",
+        "label": "循環檢查",
+        "cost": 10,
+        "result": "血壓低、心跳快，四肢稍涼。"
+      },
+      {
+        "id": "exam-3",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹部膨脹、移動性濁音陽性，脾臟腫大。"
+      },
+      {
+        "id": "exam-4",
+        "label": "皮膚全身",
+        "cost": 10,
+        "result": "鞏膜黃染，無其他皮疹，意識倦怠。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-inf-11-diff-1",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-em-inf-11-diff-2",
+      "name": "壞死性筋膜炎其他病原",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-11-diff-3",
+      "name": "類鼻疽",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-11-diff-4",
+      "name": "過敏性休克",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "em-inf-11",
+    "name": "創傷弧菌敗血症",
+    "englishName": "Vibrio vulnificus sepsis",
+    "keyClues": [
+      "慢性肝病",
+      "生海鮮/海水傷口暴露",
+      "出血性水泡與快速休克"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血液與水泡液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 1440,
+      "result": "血液與水泡液培養長出革蘭氏陰性弧菌，鑑定中。",
+      "interpretation": "告知暴露史有助實驗室快速鑑定。"
+    },
+    {
+      "id": "inv-2",
+      "name": "乳酸與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "乳酸 4.8 mmol/L，血小板下降、凝血延長。",
+      "interpretation": "休克與凝血異常評估。"
+    },
+    {
+      "id": "inv-3",
+      "name": "肝腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "膽紅素上升、白蛋白低，肌酸酐上升。",
+      "interpretation": "肝硬化基礎上的多器官受損。"
+    },
+    {
+      "id": "inv-4",
+      "name": "下肢影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "軟組織腫脹與筋膜水腫，無明顯氣體。",
+      "interpretation": "評估深部壞死範圍，不延遲外科會診。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血液常規與 CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "白血球上升，CRP 明顯上升。",
+      "interpretation": "嚴重感染發炎反應。"
+    },
+    {
+      "id": "inv-6",
+      "name": "傷口革蘭氏染色",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 12,
+      "timeMinutes": 60,
+      "result": "水泡液見革蘭氏陰性彎曲桿菌。",
+      "interpretation": "早期提示弧菌類病原。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即休克復甦並給予涵蓋創傷弧菌的抗生素組合（依指引），抽培養不延遲治療。",
+      "緊急外科評估清創與筋膜壞死，標記紅腫範圍連續觀察。",
+      "加護監測器官功能，處理肝硬化相關合併症。"
+    ],
+    "avoid": [
+      "避免只當一般蜂窩性組織炎口服抗生素觀察。",
+      "不要延遲外科會診等待影像或培養。"
+    ],
+    "consultation": [
+      "感染科",
+      "整形外科／一般外科",
+      "加護病房",
+      "肝膽科"
+    ],
+    "disposition": "加護病房住院，緊急外科處置評估。",
+    "followUp": [
+      "衛教肝病患者避免生食海鮮與海水傷口接觸。",
+      "追蹤傷口癒合與肝功能。"
+    ],
+    "redFlags": [
+      "水泡擴大、劇痛加劇或皮膚壞死",
+      "血壓持續下降、意識改變"
+    ]
+  },
+  "explanation": "慢性肝病患者生食海鮮或海水傷口暴露後快速高燒、出血性水泡與休克，是創傷弧菌敗血症的危險組合；需與一般蜂窩性組織炎、其他壞死性筋膜炎與類鼻疽區分。立即涵蓋性抗生素、復甦與外科清創評估是救命關鍵。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "創傷性弧菌症",
+      "publisher": "臺大醫院健康電子報",
+      "url": "https://epaper.ntuh.gov.tw/health/202409/PDF/%E5%89%B5%E5%82%B7%E6%80%A7%E5%BC%A7%E8%8F%8C%E7%97%87(Vibrio%20vulnificus%20Infection).pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例情節為合成原創，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄的主題、關鍵線索與來源方向合成原創病例，病患情節為虛構且已去識別化，未複製來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}

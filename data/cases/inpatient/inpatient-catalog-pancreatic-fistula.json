@@ -1,0 +1,264 @@
+{
+  "id": "inpatient-catalog-pancreatic-fistula",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "胰臟手術後引流混濁與發燒",
+  "chiefComplaint": "「手術後肚子又痛起來，引流液變混濁，還一直發燒。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "吻合口",
+    "住院併發症",
+    "術後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "胰臟腫瘤術後"
+    ],
+    "medications": [
+      "止痛藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "胰臟手術後第6天，病患原本逐步恢復，現腹痛、發燒，引流液量增加且混濁，團隊擔心腹腔感染與出血風險。",
+    "vitals": {
+      "temp": [
+        38.0,
+        38.8
+      ],
+      "hr": [
+        104,
+        122
+      ],
+      "sbp": [
+        102,
+        126
+      ],
+      "dbp": [
+        60,
+        78
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        19,
+        25
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "手術與時程",
+        "cost": 5,
+        "result": "胰臟手術後第6天，近兩日症狀惡化。"
+      },
+      {
+        "id": "h2",
+        "label": "腹痛與進食",
+        "cost": 5,
+        "result": "上腹痛、噁心，進食量下降。"
+      },
+      {
+        "id": "h3",
+        "label": "引流變化",
+        "cost": 5,
+        "result": "引流量增加、混濁，皮膚周圍刺激。"
+      },
+      {
+        "id": "h4",
+        "label": "發燒與出血徵象",
+        "cost": 5,
+        "result": "發燒畏寒，無吐血或黑便。"
+      },
+      {
+        "id": "h5",
+        "label": "血糖與營養",
+        "cost": 5,
+        "result": "血糖波動，食慾差、體重下降。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "上腹壓痛，輕度腹脹，腸音減弱。"
+      },
+      {
+        "id": "e2",
+        "label": "引流檢查",
+        "cost": 10,
+        "result": "引流液混濁偏灰，管路通暢。"
+      },
+      {
+        "id": "e3",
+        "label": "傷口與皮膚",
+        "cost": 10,
+        "result": "引流出口周圍皮膚發紅糜爛。"
+      },
+      {
+        "id": "e4",
+        "label": "心肺與灌流",
+        "cost": 10,
+        "result": "心跳快，末梢溫暖，尿量稍減。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-pancreatic-fistula-diff-1",
+      "name": "膽漏",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-pancreatic-fistula-diff-2",
+      "name": "腹腔膿瘍",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-pancreatic-fistula-diff-3",
+      "name": "胃排空延遲",
+      "mustNotMiss": false
+    },
+    {
+      "id": "inpatient-catalog-pancreatic-fistula-diff-4",
+      "name": "出血",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "pancreatic-fistula",
+    "name": "術後胰瘻",
+    "englishName": "Postoperative pancreatic fistula",
+    "keyClues": [
+      "胰臟手術後引流液澱粉酶高",
+      "引流混濁合併發燒腹痛",
+      "術後第6天惡化",
+      "皮膚受引流液刺激"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "引流液澱粉酶（與血清比較）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "引流液澱粉酶遠高於血清上限數倍。",
+      "interpretation": "強烈支持胰液經引流路徑滲出。"
+    },
+    {
+      "id": "inv-2",
+      "name": "腹部CT合併顯影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 60,
+      "timeMinutes": 60,
+      "result": "胰臟吻合附近液體聚集，引流管在聚集內，無明顯活動性出血。",
+      "interpretation": "評估聚集是否被充分引流及血管併發症。"
+    },
+    {
+      "id": "inv-3",
+      "name": "CBC、CRP與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 40,
+      "result": "白血球與CRP上升，乳酸正常至輕升。",
+      "interpretation": "感染/發炎存在，需監測敗血症。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血紅素與凝血功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "血紅素穩定，凝血大致正常。",
+      "interpretation": "目前無明顯出血，但胰液侵蝕血管風險仍需警戒。"
+    },
+    {
+      "id": "inv-5",
+      "name": "引流液培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "培養生長腸道菌叢。",
+      "interpretation": "支持受污染的腹腔液，指導抗生素。"
+    },
+    {
+      "id": "inv-6",
+      "name": "血糖與電解質、營養指標",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 40,
+      "result": "血糖偏高，白蛋白偏低。",
+      "interpretation": "胰臟功能與營養狀態需同步處理。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "維持引流管通暢與皮膚保護，記錄輸出量",
+      "培養後抗生素、輸液與電解質校正",
+      "通知胰臟外科，評估追加引流、營養支持與出血監測"
+    ],
+    "disposition": "病房密切監測；若感染或出血惡化轉加護",
+    "avoid": [
+      "勿任意拔管或夾管試驗而未與外科討論",
+      "勿忽略引流液突然變血性"
+    ],
+    "consultation": [
+      "胰臟外科",
+      "介入性放射科",
+      "營養與內分泌團隊"
+    ],
+    "followUp": [
+      "引流澱粉酶與量趨勢",
+      "血糖、營養與傷口皮膚照護"
+    ],
+    "redFlags": [
+      "引流變鮮紅、血壓下降",
+      "高燒、腹痛擴大或尿量減少"
+    ]
+  },
+  "explanation": "胰臟手術後引流澱粉酶遠高於血清，合併混濁引流、發燒腹痛，符合術後胰瘻並可能感染。膽漏以膽紅素高為主；膿瘍可能是未引流聚集；胃排空延遲以嘔吐腹脹為主；出血需看血紅素與血性引流。維持有效引流、感染控制、營養與出血警戒是重點。",
+  "sources": [
+    {
+      "title": "胰臟癌手術病患需注意事項與常見併發症",
+      "publisher": "台灣癌症基金會/高雄醫學大學附設醫院",
+      "url": "http://web.tccf.org.tw/lifetype/index.php?articleId=5159&blogId=1&op=ViewArticle",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

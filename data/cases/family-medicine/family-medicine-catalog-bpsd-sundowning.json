@@ -1,0 +1,289 @@
+{
+  "id": "family-medicine-catalog-bpsd-sundowning",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "傍晚躁動懷疑被偷夜間遊走",
+  "chiefComplaint": "「她傍晚就開始躁動，說東西被偷，半夜起來遊走，我們快撐不住了。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "失智行為",
+    "日落症候群",
+    "照顧者",
+    "老年"
+  ],
+  "patient": {
+    "ageRange": [
+      75,
+      95
+    ],
+    "sex": "any",
+    "background": [
+      "失智症"
+    ],
+    "medications": [
+      "失智相關藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡失智病患傍晚躁動、懷疑被偷、夜間遊走，照顧者疲憊。無急性發燒，但需排除疼痛感染便秘。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        62,
+        88
+      ],
+      "sbp": [
+        112,
+        138
+      ],
+      "dbp": [
+        66,
+        86
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "行為型態",
+        "cost": 5,
+        "result": "傍晚加重，懷疑被偷、想回家、夜間遊走。"
+      },
+      {
+        "id": "history-2",
+        "label": "認知病程",
+        "cost": 5,
+        "result": "失智數年，近期環境改變後加重。"
+      },
+      {
+        "id": "history-3",
+        "label": "誘因症狀",
+        "cost": 5,
+        "result": "便秘、膝痛，排尿頻繁，無發燒。"
+      },
+      {
+        "id": "history-4",
+        "label": "睡眠作息",
+        "cost": 5,
+        "result": "白天多睡，夜間清醒遊走。"
+      },
+      {
+        "id": "history-5",
+        "label": "照顧者負荷",
+        "cost": 5,
+        "result": "家人睡眠不足，衝突增加。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "精神狀態",
+        "cost": 10,
+        "result": "焦慮多疑，定向差，無急性意識波動明顯。"
+      },
+      {
+        "id": "exam-2",
+        "label": "身體檢查",
+        "cost": 10,
+        "result": "膝部壓痛，腹部脹，無發燒。"
+      },
+      {
+        "id": "exam-3",
+        "label": "神經檢查",
+        "cost": 10,
+        "result": "步態慢，無局灶缺損。"
+      },
+      {
+        "id": "exam-4",
+        "label": "環境評估",
+        "cost": 10,
+        "result": "家中燈光昏暗，作息不規律。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "family-medicine-catalog-bpsd-sundowning-diff-1",
+      "name": "譫妄",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「傍晚躁動懷疑被偷夜間遊走」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-bpsd-sundowning-diff-2",
+      "name": "憂鬱",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「傍晚躁動懷疑被偷夜間遊走」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-bpsd-sundowning-diff-3",
+      "name": "疼痛/便秘未表達",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案主訴「傍晚躁動懷疑被偷夜間遊走」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    },
+    {
+      "id": "family-medicine-catalog-bpsd-sundowning-diff-4",
+      "name": "環境改變",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案主訴「傍晚躁動懷疑被偷夜間遊走」部分重疊，需主動區分"
+      ],
+      "opposingFeatures": [
+        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "bpsd-sundowning",
+    "name": "失智精神行為症狀與日落症候群",
+    "englishName": "BPSD / sundowning",
+    "keyClues": [
+      "傍晚躁動與被偷妄想",
+      "夜間遊走睡眠障礙",
+      "照顧者負荷高"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "誘因評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "便秘與疼痛存在，無明顯感染徵象。",
+      "interpretation": "先處理未表達不適。"
+    },
+    {
+      "id": "inv-2",
+      "name": "感染與代謝篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "尿液與電解質大致正常。",
+      "interpretation": "排除譫妄誘因。"
+    },
+    {
+      "id": "inv-3",
+      "name": "疼痛量表",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "活動時膝痛明顯。",
+      "interpretation": "疼痛常以躁動表現。"
+    },
+    {
+      "id": "inv-4",
+      "name": "用藥檢視",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "有一種抗膽鹼藥物。",
+      "interpretation": "評估加重因素。"
+    },
+    {
+      "id": "inv-5",
+      "name": "睡眠作息紀錄",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "日夜節律顛倒。",
+      "interpretation": "指導作息介入。"
+    },
+    {
+      "id": "inv-6",
+      "name": "照顧者負荷量表",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 20,
+      "result": "負荷分數高。",
+      "interpretation": "安排支持資源。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "非藥物優先：規律作息、白天光照活動、傍晚安撫與熟悉物品。",
+      "治療疼痛便秘，檢視藥物與環境安全，預防夜間跌倒。",
+      "藥物僅在嚴重危險或痛苦時由專科謹慎評估。"
+    ],
+    "avoid": [
+      "避免身體約束",
+      "避免未評估誘因就鎮靜"
+    ],
+    "consultation": [
+      "失智共照中心",
+      "老年精神科"
+    ],
+    "disposition": "門診追蹤與照顧支持；急性混亂、危險行為或照顧崩潰需急評估。",
+    "followUp": [
+      "兩週追蹤行為與睡眠",
+      "照顧者支持轉介"
+    ],
+    "redFlags": [
+      "急性發燒混亂",
+      "攻擊危險行為",
+      "跌倒走失"
+    ]
+  },
+  "explanation": "失智背景下傍晚躁動、妄想與夜間遊走屬精神行為症狀。譫妄急性波動需排除，憂鬱、疼痛便秘與環境改變常是誘因。非藥物與誘因處理優先，藥物謹慎。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "失智症者的精神行為症狀與問題，只需吃藥就好了?",
+      "publisher": "衛生福利部國民健康署",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=13504",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
+  }
+}

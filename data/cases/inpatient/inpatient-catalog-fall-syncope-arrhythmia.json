@@ -1,0 +1,296 @@
+{
+  "id": "inpatient-catalog-fall-syncope-arrhythmia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "無預兆倒地心悸臉部外傷",
+  "chiefComplaint": "家屬：「沒有頭暈警告，突然倒下去，臉撞傷，醒來心悸。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院",
+    "暈倒",
+    "心悸",
+    "臉部外傷",
+    "跌倒",
+    "inpatient"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      92
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "心臟傳導疾病疑慮"
+    ],
+    "medications": [
+      "降血壓藥",
+      "心率控制藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡住院病人無預兆倒地、短暫意識喪失，臉部外傷，醒後心悸，監測顯示心跳忽慢忽快。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        42,
+        118
+      ],
+      "sbp": [
+        96,
+        138
+      ],
+      "dbp": [
+        58,
+        84
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "倒地經過",
+        "cost": 5,
+        "result": "站立時無頭暈噁心前驅，突然倒地。"
+      },
+      {
+        "id": "h2",
+        "label": "心悸胸悶",
+        "cost": 5,
+        "result": "醒後心悸，輕微胸悶，無撕裂痛。"
+      },
+      {
+        "id": "h3",
+        "label": "過去暈厥",
+        "cost": 5,
+        "result": "曾兩次短暫暈倒，未完整檢查。"
+      },
+      {
+        "id": "h4",
+        "label": "藥物",
+        "cost": 5,
+        "result": "使用心率控制與降壓藥。"
+      },
+      {
+        "id": "h5",
+        "label": "抽搐徵象",
+        "cost": 5,
+        "result": "無舌咬傷、失禁或抽搐後混亂久。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "臉部傷勢",
+        "cost": 10,
+        "result": "額臉擦傷血腫，牙齒無鬆動。"
+      },
+      {
+        "id": "e2",
+        "label": "脈搏心臟",
+        "cost": 10,
+        "result": "脈搏不規則，忽慢忽快。"
+      },
+      {
+        "id": "e3",
+        "label": "神經學",
+        "cost": 10,
+        "result": "意識清醒，無局灶無力。"
+      },
+      {
+        "id": "e4",
+        "label": "臥立血壓",
+        "cost": 10,
+        "result": "姿勢血壓差不明顯。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-fall-syncope-arrhythmia-diff-1",
+      "name": "姿勢性低血壓",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與姿勢性低血壓重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無前驅頭暈，臥立血壓差不明顯"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fall-syncope-arrhythmia-diff-2",
+      "name": "癲癇",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與癲癇重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無抽搐後狀態與舌咬傷"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fall-syncope-arrhythmia-diff-3",
+      "name": "低血糖",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "部分表現與低血糖重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "血糖正常"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fall-syncope-arrhythmia-diff-4",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "部分表現與肺栓塞重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "無突發喘與低血氧主表現"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "fall-syncope-arrhythmia",
+    "name": "心律不整暈厥跌倒",
+    "englishName": "Arrhythmic syncope fall",
+    "keyClues": [
+      "心跳慢/快",
+      "ECG傳導異常",
+      "無前驅頭暈"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "12 導程心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "傳導阻滯/心搏過緩與心房顫動交替。",
+      "interpretation": "心律問題直接證據。"
+    },
+    {
+      "id": "inv-2",
+      "name": "連續遙測監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "捕捉長間歇與快速心律。",
+      "interpretation": "暈厥與心律相關性評估。"
+    },
+    {
+      "id": "inv-3",
+      "name": "肌鈣蛋白與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "肌鈣蛋白輕升，鉀鎂異常輕微。",
+      "interpretation": "缺血與電解質誘因評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "左心功能輕度下降，無嚴重瓣膜狹窄。",
+      "interpretation": "結構性心臟病評估。"
+    },
+    {
+      "id": "inv-5",
+      "name": "血糖與 CBC",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "血糖正常，血紅素正常。",
+      "interpretation": "排除低血糖貧血。"
+    },
+    {
+      "id": "inv-6",
+      "name": "頭部影像（視傷勢）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "無顱內出血。",
+      "interpretation": "臉部外傷後評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "臥床連續心電監測，防跌一對一觀察。",
+      "停/調整致心律藥物，矯正電解質。",
+      "心臟科評估節律器或進一步電生理檢查。"
+    ],
+    "avoid": [
+      "避免未監測下床活動",
+      "不要只當姿勢性低血壓出院",
+      "避免忽略藥物誘因"
+    ],
+    "consultation": [
+      "心臟內科",
+      "老年醫學"
+    ],
+    "disposition": "留院遙測監測，必要時加護/節律器評估",
+    "followUp": [
+      "心律與藥物追蹤",
+      "防跌與駕駛安全衛教"
+    ],
+    "redFlags": [
+      "再暈厥",
+      "胸痛喘",
+      "心跳過慢或過快",
+      "意識改變"
+    ]
+  },
+  "explanation": "無預兆倒地、臉部外傷、心悸與 ECG 傳導異常，指向心律不整暈厥跌倒。需與姿勢性低血壓、癲癇、低血糖、肺栓塞鑑別；前驅症狀缺乏與遙測捕捉是關鍵。處置是監測、藥物檢視與節律器/專科評估。",
+  "sources": [
+    {
+      "title": "防跌五招+量六力　揪出長者隱形風險",
+      "publisher": "衛生福利部國民健康署",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=19872",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+  },
+  "scoring": {
+    "actionPoints": 100
+  }
+}

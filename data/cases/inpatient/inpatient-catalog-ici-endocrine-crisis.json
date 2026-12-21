@@ -1,0 +1,266 @@
+{
+  "id": "inpatient-catalog-ici-endocrine-crisis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "免疫治療後頭痛低血壓",
+  "chiefComplaint": "「免疫治療後頭痛、很累，血壓一直低。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "化療/免疫抑制",
+    "住院併發症",
+    "免疫治療",
+    "內分泌",
+    "低血壓"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "惡性腫瘤免疫治療中"
+    ],
+    "medications": [
+      "免疫檢查點抑制劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "免疫治療病患頭痛疲倦、噁心、低血壓與低鈉，視野邊緣模糊，近日食慾差。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.0
+      ],
+      "hr": [
+        88,
+        112
+      ],
+      "sbp": [
+        78,
+        98
+      ],
+      "dbp": [
+        44,
+        62
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "治療時序",
+        "cost": 5,
+        "result": "免疫治療後數週逐漸疲倦頭痛。"
+      },
+      {
+        "id": "h2",
+        "label": "低血壓症狀",
+        "cost": 5,
+        "result": "站起頭暈，噁心食慾差。"
+      },
+      {
+        "id": "h3",
+        "label": "視野變化",
+        "cost": 5,
+        "result": "視野邊緣模糊，無單側無力。"
+      },
+      {
+        "id": "h4",
+        "label": "發燒感染",
+        "cost": 5,
+        "result": "無發燒咳嗽排尿痛。"
+      },
+      {
+        "id": "h5",
+        "label": "類固醇使用",
+        "cost": 5,
+        "result": "未長期使用類固醇或突然停藥。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "血壓灌流",
+        "cost": 10,
+        "result": "臥位血壓低，心跳快。"
+      },
+      {
+        "id": "e2",
+        "label": "視野與眼球",
+        "cost": 10,
+        "result": "視野缺損輕微，眼球活動正常。"
+      },
+      {
+        "id": "e3",
+        "label": "皮膚色素",
+        "cost": 10,
+        "result": "無明顯色素沉著。"
+      },
+      {
+        "id": "e4",
+        "label": "神經",
+        "cost": 10,
+        "result": "意識清楚但疲倦，反應慢。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-ici-endocrine-crisis-diff-1",
+      "name": "敗血休克",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-ici-endocrine-crisis-diff-2",
+      "name": "腦轉移",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-ici-endocrine-crisis-diff-3",
+      "name": "中風",
+      "mustNotMiss": true
+    },
+    {
+      "id": "inpatient-catalog-ici-endocrine-crisis-diff-4",
+      "name": "類固醇停用",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "ici-endocrine-crisis",
+    "name": "免疫治療腦下垂體炎腎上腺危象",
+    "englishName": "ICI hypophysitis with adrenal crisis",
+    "keyClues": [
+      "免疫治療後頭痛疲倦",
+      "低血壓低鈉",
+      "ACTH/TSH 軸異常",
+      "視野改變"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "皮質醇與 ACTH（治療前抽血）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "皮質醇低，ACTH 低或不適當正常。",
+      "interpretation": "支持中樞性腎上腺不足，勿延誤治療。"
+    },
+    {
+      "id": "inv-2",
+      "name": "甲狀腺功能與腦下垂體激素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "游離 T4 低，TSH 未上升。",
+      "interpretation": "評估多軸受侵犯。"
+    },
+    {
+      "id": "inv-3",
+      "name": "電解質與血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鈉低，血糖偏低，鉀正常。",
+      "interpretation": "中樞型與原發型鑑別線索。"
+    },
+    {
+      "id": "inv-4",
+      "name": "腦下垂體 MRI",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "腦下垂體腫大強化。",
+      "interpretation": "支持發炎而非轉移。"
+    },
+    {
+      "id": "inv-5",
+      "name": "感染評估與乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無感染灶，乳酸輕升。",
+      "interpretation": "排除敗血休克。"
+    },
+    {
+      "id": "inv-6",
+      "name": "視野檢查",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "雙顳側視野輕度缺損。",
+      "interpretation": "追蹤壓迫影響。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先抽血後立即給予壓力劑量類固醇，勿等待結果延誤",
+      "輸液支持血壓，矯正低鈉低血糖並監測",
+      "內分泌科與腫瘤科評估，暫停免疫治療"
+    ],
+    "disposition": "住院高依賴監測，血壓不穩轉加護病房",
+    "avoid": [
+      "勿先給甲狀腺素而未補類固醇",
+      "勿等待 MRI 才治療腎上腺危象"
+    ],
+    "consultation": [
+      "內分泌科",
+      "血液腫瘤科",
+      "神經外科/眼科（視野惡化時）"
+    ],
+    "followUp": [
+      "激素替代與電解質追蹤",
+      "腦下垂體功能長期評估"
+    ],
+    "redFlags": [
+      "意識下降、血壓持續低",
+      "視力快速惡化"
+    ]
+  },
+  "explanation": "免疫治療後頭痛、低血壓、低鈉與多軸激素異常，指向腦下垂體炎合併腎上腺危象。敗血休克多發燒感染灶；腦轉移影像型態不同；中風有局部缺損；類固醇停用需用藥史。抽血後立即類固醇是救命關鍵。",
+  "sources": [
+    {
+      "title": "抗癌免疫療法與免疫相關不良反應",
+      "publisher": "台灣免疫暨腫瘤學會",
+      "url": "https://www.tsitc.org.tw/uploads/guide_taiwan_file/1682072507_057c3cd5f6c92973a6cb.pdf",
+      "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-20",
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
+    "reviewers": []
+  },
+  "scoring": {}
+}

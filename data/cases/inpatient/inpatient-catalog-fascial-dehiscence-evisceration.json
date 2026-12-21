@@ -1,0 +1,293 @@
+{
+  "id": "inpatient-catalog-fascial-dehiscence-evisceration",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "傷口滲粉紅液後腸管外露",
+  "chiefComplaint": "術後第 7 天傷口先滲大量粉紅色液體，接著家屬看到腸子從傷口凸出來。",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "傷口急症",
+    "術後併發症",
+    "傷口",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "腹部手術後第 7 天",
+      "慢性咳嗽",
+      "營養不良"
+    ],
+    "medications": [
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "腹部手術後第 7 天，病人起身用力後傷口裂開、腸管外露，疼痛驚慌，敷料被粉紅色液體浸濕。",
+    "vitals": {
+      "temp": [
+        37.5,
+        38.1
+      ],
+      "hr": [
+        110,
+        126
+      ],
+      "sbp": [
+        94,
+        114
+      ],
+      "dbp": [
+        56,
+        72
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        19,
+        25
+      ]
+    },
+    "history": [
+      {
+        "id": "h1",
+        "label": "發生經過",
+        "cost": 5,
+        "result": "起身用力、咳嗽後傷口突然裂開。"
+      },
+      {
+        "id": "h2",
+        "label": "前驅滲液",
+        "cost": 5,
+        "result": "前一天傷口滲出大量粉紅色清亮液體。"
+      },
+      {
+        "id": "h3",
+        "label": "疼痛情形",
+        "cost": 5,
+        "result": "傷口劇痛，腹部緊繃感。"
+      },
+      {
+        "id": "h4",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "頭暈、心跳快，無發燒寒顫。"
+      },
+      {
+        "id": "h5",
+        "label": "進食情形",
+        "cost": 5,
+        "result": "今早已進食少量流質。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "e1",
+        "label": "傷口視診",
+        "cost": 10,
+        "result": "切口全層裂開，腸管外露，表面濕潤粉紅。"
+      },
+      {
+        "id": "e2",
+        "label": "腹部檢查",
+        "cost": 10,
+        "result": "腹脹輕微，外露腸管無發黑壞死。"
+      },
+      {
+        "id": "e3",
+        "label": "灌流評估",
+        "cost": 10,
+        "result": "臉色蒼白，皮膚稍涼。"
+      },
+      {
+        "id": "e4",
+        "label": "全身評估",
+        "cost": 10,
+        "result": "意識清楚但焦慮疼痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "inpatient-catalog-fascial-dehiscence-evisceration-diff-1",
+      "name": "表淺裂開",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fascial-dehiscence-evisceration-diff-2",
+      "name": "SSI",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fascial-dehiscence-evisceration-diff-3",
+      "name": "腸瘻管",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    },
+    {
+      "id": "inpatient-catalog-fascial-dehiscence-evisceration-diff-4",
+      "name": "疝氣嵌頓",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案部分症狀重疊，需鑑別"
+      ],
+      "opposingFeatures": [
+        "整體病程與檢查結果較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "fascial-dehiscence-evisceration",
+    "name": "筋膜裂開合併內臟外露",
+    "englishName": "Fascial dehiscence with evisceration",
+    "keyClues": [
+      "先有 salmon-pink discharge",
+      "腹壓增加",
+      "病程時序與術後天數吻合"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv1",
+      "name": "生命徵象連續監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "心跳快、血壓偏低。",
+      "interpretation": "評估休克與手術風險。"
+    },
+    {
+      "id": "inv2",
+      "name": "傷口覆蓋評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "外露腸管活力尚可，無明顯壞死。",
+      "interpretation": "床邊評估決定緊急手術內容。"
+    },
+    {
+      "id": "inv3",
+      "name": "血液常規與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "Hb 穩定，凝血正常。",
+      "interpretation": "術前評估。"
+    },
+    {
+      "id": "inv4",
+      "name": "血型交叉配血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "已備血。",
+      "interpretation": "手術預備。"
+    },
+    {
+      "id": "inv5",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "輕度脫水，腎功能正常。",
+      "interpretation": "輸液指導。"
+    },
+    {
+      "id": "inv6",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "竇性心搏過速。",
+      "interpretation": "麻醉前評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即以無菌濕紗布覆蓋外露腸管，禁止推回腹腔。",
+      "禁食、輸液、止痛與抗生素，緊急通知外科安排手術。",
+      "病人平躺、屈膝減少腹壓，避免咳嗽用力。"
+    ],
+    "avoid": [
+      "將外露腸管推回腹腔",
+      "乾紗布直接覆蓋腸管",
+      "延誤手術先做影像"
+    ],
+    "consultation": [
+      "外科",
+      "麻醉科"
+    ],
+    "disposition": "緊急手術修補後加護或高依賴病房監測。",
+    "followUp": [
+      "傷口癒合與營養支持",
+      "腹壓控制與咳嗽治療"
+    ],
+    "redFlags": [
+      "腸管顏色變暗",
+      "血壓驟降",
+      "發燒腹痛加劇"
+    ]
+  },
+  "explanation": "術後第 7 天先有大量粉紅色滲液（salmon-pink discharge）後傷口全層裂開、腸管外露，是筋膜裂開的典型病程。表淺裂開筋膜完整、無內臟外露。處置為濕紗覆蓋、禁食與緊急手術。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "居家傷口換藥",
+      "publisher": "臺中榮民總醫院",
+      "url": "https://ihealth.vghtc.gov.tw/media/825",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-20",
+      "country": "Taiwan",
+      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
+  }
+}

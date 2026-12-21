@@ -1,0 +1,263 @@
+{
+  "id": "emergency-catalog-em-inf-03",
+  "version": 1,
+  "setting": "emergency",
+  "title": "颱風後高燒咳嗽喘與血壓低",
+  "chiefComplaint": "「醫生，颱風後我清理淤泥，現在高燒、咳嗽胸痛，喘到不行。」",
+  "difficulty": "advanced",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "diabetes",
+    "infection",
+    "pneumonia",
+    "septic-shock",
+    "typhoon-exposure"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      80
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "糖尿病患者颱風後清理污泥數日，出現高燒、咳嗽、胸痛與呼吸急促，血壓偏低、意識倦怠，由家人送醫。",
+    "vitals": {
+      "temp": [
+        38.8,
+        40.0
+      ],
+      "hr": [
+        116,
+        138
+      ],
+      "sbp": [
+        82,
+        102
+      ],
+      "dbp": [
+        48,
+        64
+      ],
+      "spo2": [
+        88,
+        94
+      ],
+      "rr": [
+        26,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "history-1",
+        "label": "暴露史",
+        "cost": 5,
+        "result": "颱風淹水後赤腳清理污泥與積水，手腳有小傷口。"
+      },
+      {
+        "id": "history-2",
+        "label": "呼吸症狀",
+        "cost": 5,
+        "result": "三天來高燒咳嗽、痰帶血絲，胸痛且呼吸越來越喘。"
+      },
+      {
+        "id": "history-3",
+        "label": "糖尿病史",
+        "cost": 5,
+        "result": "糖尿病多年控制不佳，近期血糖偏高。"
+      },
+      {
+        "id": "history-4",
+        "label": "全身症狀",
+        "cost": 5,
+        "result": "寒顫、肌肉痠痛、倦怠，尿量減少。"
+      },
+      {
+        "id": "history-5",
+        "label": "其他接觸",
+        "cost": 5,
+        "result": "家人未生病，無旅遊，無接觸肺結核患者。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "exam-1",
+        "label": "呼吸檢查",
+        "cost": 10,
+        "result": "呼吸急促、使用輔助肌，右肺囉音與支氣管呼吸音。"
+      },
+      {
+        "id": "exam-2",
+        "label": "循環檢查",
+        "cost": 10,
+        "result": "血壓低、心跳快，四肢溫熱但脈搏弱。"
+      },
+      {
+        "id": "exam-3",
+        "label": "皮膚與傷口",
+        "cost": 10,
+        "result": "小腿有污泥刮傷與紅腫，無焦痂或水泡。"
+      },
+      {
+        "id": "exam-4",
+        "label": "意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒，定向感稍差。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "emergency-catalog-em-inf-03-diff-1",
+      "name": "社區型肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-03-diff-2",
+      "name": "肺結核",
+      "mustNotMiss": false
+    },
+    {
+      "id": "emergency-catalog-em-inf-03-diff-3",
+      "name": "鉤端螺旋體病",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-catalog-em-inf-03-diff-4",
+      "name": "恙蟲病",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "em-inf-03",
+    "name": "類鼻疽肺炎併敗血性休克",
+    "englishName": "Melioidosis pneumonia with septic shock",
+    "keyClues": [
+      "颱風/污水土壤暴露",
+      "糖尿病高風險",
+      "肺炎合併敗血症"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "inv-1",
+      "name": "血液與痰培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 18,
+      "timeMinutes": 1440,
+      "result": "血液與痰培養長出革蘭氏陰性桿菌，實驗室依暴露史做進一步鑑定。",
+      "interpretation": "事先告知疑似特殊病原可提高鑑定與生物安全。"
+    },
+    {
+      "id": "inv-2",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右上肺葉緻密浸潤合併空洞樣變化，雙側斑片影。",
+      "interpretation": "肺炎範圍大，需與結核及其他肺炎鑑別。"
+    },
+    {
+      "id": "inv-3",
+      "name": "乳酸與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸 4.2 mmol/L，低血氧與代謝性酸中毒。",
+      "interpretation": "敗血性休克與呼吸衰竭評估。"
+    },
+    {
+      "id": "inv-4",
+      "name": "血液常規與肝腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "白血球上升，肌酸酐與轉氨酶上升，血糖 312 mg/dL。",
+      "interpretation": "多器官受損與糖尿病高風險。"
+    },
+    {
+      "id": "inv-5",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "脾臟與肝臟多處小低回音病灶。",
+      "interpretation": "尋找深部膿瘍等轉移感染來源。"
+    },
+    {
+      "id": "inv-6",
+      "name": "流感與新冠檢測",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 12,
+      "timeMinutes": 120,
+      "result": "流感與新冠核酸檢測陰性。",
+      "interpretation": "降低病毒性肺炎可能性。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依敗血症與休克原則復甦：氧氣、輸液、血管收縮劑評估與加護監測。",
+      "抽培養並告知實驗室暴露史後，盡早給予涵蓋疑似病原的抗生素（如 ceftazidime 或 meropenem 依指引與嚴重度）。",
+      "依法通報，控制血糖並尋找膿瘍來源。"
+    ],
+    "avoid": [
+      "避免只給一般社區肺炎抗生素而未涵蓋暴露相關病原。",
+      "不要延遲通報與實驗室告知。"
+    ],
+    "consultation": [
+      "感染科",
+      "胸腔科",
+      "加護病房"
+    ],
+    "disposition": "加護病房住院治療。",
+    "followUp": [
+      "完成完整療程與追蹤影像，糖尿病長期控制。",
+      "衛教颱風後避免赤腳接觸污泥污水，傷口妥善保護。"
+    ],
+    "redFlags": [
+      "呼吸衰竭、血壓持續下降或意識惡化",
+      "咳血增加或胸痛加劇"
+    ]
+  },
+  "explanation": "颱風後污水土壤暴露、糖尿病、高燒肺炎合併休克，是台灣類鼻疽的重要警訊組合；影像可類似結核，培養需事先告知實驗室。早期涵蓋性抗生素、休克復甦、通報與尋找深部膿瘍，決定預後。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "國內類鼻疽疫情提醒高風險族群速就醫並告知暴露史",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Bulletin/Detail/qwVHHPGV87FgYmburMdD5A?typeId=9",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-20",
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例情節為合成原創，未複製原文。",
+      "country": "Taiwan"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "由查證目錄的主題、關鍵線索與來源方向合成原創病例，病患情節為虛構且已去識別化，未複製來源原文。"
+  },
+  "review": {
+    "status": "needs-review",
+    "reviewers": [],
+    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
+  }
+}
