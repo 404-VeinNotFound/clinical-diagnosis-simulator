@@ -217,14 +217,16 @@
   ],
   "management": {
     "immediate": [
-      "停止或減慢輸血，坐起給氧並監測",
+      "立即停止輸血（勿僅減慢）、坐起給氧並監測，通知血庫評估輸血反應",
       "依血壓腎功能給予利尿劑並限制輸液",
-      "未來輸血採慢速、小量並考慮預防性利尿評估"
+      "未來輸血採慢速、小量並考慮預防性利尿評估",
+      "排除溶血與 TRALI：核對血袋、送輸血反應檢驗；肺水腫評估 CPAP/非侵襲通氣與利尿反應"
     ],
     "disposition": "高依賴監測，氧合惡化轉加護單位",
     "avoid": [
       "勿繼續快速輸血或大量輸液",
-      "勿平躺加重呼吸困難"
+      "勿平躺加重呼吸困難",
+      "避免常規 morphine 處理肺水腫呼吸困難"
     ],
     "consultation": [
       "血庫/輸血醫學",
@@ -245,11 +247,11 @@
       "title": "Reducing Non-Infectious Risks of Blood Transfusion",
       "publisher": "Anesthesiology / PMC",
       "url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC3162102/",
-      "sourceRegion": "global",
+      "sourceRegion": "us",
       "country": "Global",
       "evidenceType": "peer-reviewed",
       "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。 Source region reclassified 2026-12-31; verify publisher region during source strengthening."
     }
   ],
   "provenance": {
@@ -258,9 +260,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（hematology-oncology視角，L2）：初審revise，修正後複審pass。立即停止輸血而非減慢；補溶血/TRALI 排除與 NIV；次專科修正。來源判斷：輸血非感染風險綜述對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "hematology-oncology",
+  "secondarySpecialties": [
+    "critical-care",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

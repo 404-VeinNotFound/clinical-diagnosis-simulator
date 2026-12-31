@@ -122,47 +122,23 @@
   "differentials": [
     {
       "id": "inpatient-catalog-hypokalemia-diuretic-vomiting-diff-1",
-      "name": "甲狀腺毒性週期麻痺",
-      "mustNotMiss": true,
-      "supportingFeatures": [
-        "與本案部分症狀或背景重疊，需鑑別"
-      ],
-      "opposingFeatures": [
-        "整體病程、檢查或檢驗結果較不支持為主因"
-      ]
+      "name": "甲狀腺毒性週期性麻痺",
+      "mustNotMiss": true
     },
     {
       "id": "inpatient-catalog-hypokalemia-diuretic-vomiting-diff-2",
-      "name": "腎小管酸中毒",
-      "mustNotMiss": false,
-      "supportingFeatures": [
-        "與本案部分症狀或背景重疊，需鑑別"
-      ],
-      "opposingFeatures": [
-        "整體病程、檢查或檢驗結果較不支持為主因"
-      ]
+      "name": "Gitelman/Bartter 症候群",
+      "mustNotMiss": false
     },
     {
       "id": "inpatient-catalog-hypokalemia-diuretic-vomiting-diff-3",
-      "name": "腹瀉",
-      "mustNotMiss": false,
-      "supportingFeatures": [
-        "與本案部分症狀或背景重疊，需鑑別"
-      ],
-      "opposingFeatures": [
-        "整體病程、檢查或檢驗結果較不支持為主因"
-      ]
+      "name": "原發性高醛固酮症",
+      "mustNotMiss": false
     },
     {
       "id": "inpatient-catalog-hypokalemia-diuretic-vomiting-diff-4",
-      "name": "胰島素移鉀",
-      "mustNotMiss": false,
-      "supportingFeatures": [
-        "與本案部分症狀或背景重疊，需鑑別"
-      ],
-      "opposingFeatures": [
-        "整體病程、檢查或檢驗結果較不支持為主因"
-      ]
+      "name": "腎小管酸中毒",
+      "mustNotMiss": false
     }
   ],
   "diagnosis": {
@@ -241,12 +217,14 @@
     "immediate": [
       "心電監測下補充鉀與鎂，依腎功能與複驗調整速度。",
       "暫停或調整利尿劑，治療嘔吐並補充水分。",
-      "監測肌力、腸蠕動與心律變化。"
+      "監測肌力、腸蠕動與心律變化。",
+      "血鉀 2.6 合併 ECG 變化與無力：心電監測下靜脈補鉀並同步補鎂，頻繁複驗；核對毛地黃使用"
     ],
     "avoid": [
       "只補鉀忽略低血鎂",
       "未監測就快速大量補鉀",
-      "繼續原劑量利尿劑不檢視"
+      "繼續原劑量利尿劑不檢視",
+      "避免葡萄糖輸液、胰島素或乙型促效劑造成鉀往細胞內移位加重低血鉀（必要時監測）"
     ],
     "consultation": [
       "腎臟科",
@@ -286,8 +264,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（nephrology視角，L1）：初審revise，修正後複審pass。專科 neurology 改 nephrology；鑑別重做；補靜脈補鉀鎂與移位警告。來源判斷：台灣電解質衛教平台對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
+  },
+  "difficultyLevel": "L1",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "medication-safety",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

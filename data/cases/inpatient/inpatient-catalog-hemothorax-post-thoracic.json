@@ -4,7 +4,7 @@
   "setting": "inpatient",
   "title": "胸管一小時引流 350 mL 鮮血",
   "chiefComplaint": "胸腔手術後胸管引流大量鮮血，病人越來越喘，血壓下降。",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "targetRoles": [
     "physician",
     "nurse",
@@ -203,7 +203,7 @@
       "cost": 40,
       "timeMinutes": 90,
       "result": "手術側胸腔大片混濁，肺擴張受限。",
-      "interpretation": "評估積血範圍與肺壓迫。"
+      "interpretation": "床邊進行且不得延誤復甦與外科再探查評估；確認胸腔混濁與肺擴張。"
     },
     {
       "id": "inv4",
@@ -267,14 +267,24 @@
   },
   "sources": [
     {
-      "title": "食道癌術後照護",
-      "publisher": "衛生福利部桃園醫院",
-      "url": "https://www.tygh.mohw.gov.tw/?aid=53&pid=137&page_name=detail&iid=100",
-      "sourceRegion": "taiwan",
-      "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
-      "country": "Taiwan",
-      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+      "title": "Post-operative Bleeding (TSRA Primer in Cardiothoracic Surgery)",
+      "publisher": "The American Association for Thoracic Surgery",
+      "url": "https://www.aats.org/tsra-primer-post-operative-bleeding",
+      "sourceRegion": "us",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-31",
+      "notes": "直接支持胸腔術後出血處置：胸管引流>200 mL/小時通常需再探查，須確認胸管通暢、保暖並矯正凝血異常。病例為合成原創。",
+      "country": "United States"
+    },
+    {
+      "title": "Hemothorax",
+      "publisher": "StatPearls / NCBI Bookshelf (National Library of Medicine)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK538219/",
+      "sourceRegion": "us",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-31",
+      "notes": "直接支持血胸診斷與持續>200 mL/小時出血時手術探查之門檻；與術後引流、Hb下降及低血壓情境對應。病例為合成原創。",
+      "country": "United States"
     }
   ],
   "provenance": {
@@ -283,8 +293,22 @@
     "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill) — not a human physician"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：原 reject（來源錯置／不可信）→ 換上允許地區直接來源並完成臨床修正後複審 pass。胸腔外科視角（高風險）：肺葉切除後350 mL/小時鮮血、休克與濁音一致；復甦輸血、胸管通暢與再探查評估正確。 難度 L2 / surgery 適當。非真人醫師人工審核。"
+  },
+  "difficultyLevel": "L2",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

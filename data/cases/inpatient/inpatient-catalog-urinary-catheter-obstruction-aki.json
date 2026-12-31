@@ -20,7 +20,7 @@
       65,
       95
     ],
-    "sex": "any",
+    "sex": "male",
     "background": [
       "攝護腺肥大",
       "慢性腎病"
@@ -122,22 +122,46 @@
     {
       "id": "inpatient-catalog-urinary-catheter-obstruction-aki-diff-1",
       "name": "腎前性 AKI",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "尿量減少與肌酸酐上升可見"
+      ],
+      "opposingFeatures": [
+        "輸液足夠、血壓不低、膀胱脹滿且沖洗不通"
+      ]
     },
     {
       "id": "inpatient-catalog-urinary-catheter-obstruction-aki-diff-2",
       "name": "敗血症",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "AKI 與尿量減少需排除感染"
+      ],
+      "opposingFeatures": [
+        "無高燒寒顫，阻塞徵象明確；解除後仍監測感染"
+      ]
     },
     {
       "id": "inpatient-catalog-urinary-catheter-obstruction-aki-diff-3",
-      "name": "腎小管壞死",
-      "mustNotMiss": false
+      "name": "急性腎小管壞死",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "肌酸酐上升與少尿可重疊"
+      ],
+      "opposingFeatures": [
+        "膀胱脹痛、沖洗不通與雙側腎水腫指向阻塞為主因"
+      ]
     },
     {
       "id": "inpatient-catalog-urinary-catheter-obstruction-aki-diff-4",
       "name": "腹腔高壓",
-      "mustNotMiss": false
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "少尿與腹脹需鑑別"
+      ],
+      "opposingFeatures": [
+        "腹脹集中恥骨上膀胱區，無瀰漫腹部緊繃徵象"
+      ]
     }
   ],
   "diagnosis": {
@@ -216,9 +240,9 @@
   ],
   "management": {
     "immediate": [
-      "立即檢查管路並更換尿管或依規範沖洗解除阻塞",
-      "解除後監測阻塞後利尿、電解質與血壓",
-      "評估攝護腺與尿管照護、拔管計畫"
+      "立即檢查管路扭折並更換尿管解除阻塞；沖洗僅依規範輕柔進行，不通時不強行沖洗。",
+      "解除後監測阻塞後利尿、電解質、血壓與出入量；高鉀時做心電圖並依 AKI 原則處理。",
+      "評估攝護腺、尿管照護與拔管計畫，停用／調整腎毒性藥物。"
     ],
     "disposition": "住院病房密切監測尿量與電解質",
     "avoid": [
@@ -241,14 +265,24 @@
   "explanation": "尿袋無尿、膀胱脹痛、沖洗不通與肌酸酐上升，符合尿管阻塞致 AKI。腎前性 AKI 膀胱不脹；敗血症與腎小管壞死時程證據不同；腹腔高壓缺腹部徵象。解除阻塞並監測後利尿是核心。",
   "sources": [
     {
-      "title": "醫療照護相關感染監測定義",
-      "publisher": "衛生福利部疾病管制署",
-      "url": "https://www.cdc.gov.tw/Uploads/cc55716e-e815-4677-8a32-40c902c6d793.pdf",
+      "title": "超音波輔助和導引的基礎緊急處置",
+      "publisher": "台灣急診醫學通訊（台灣急診醫學會）",
+      "url": "https://www.sem.org.tw/EJournal/Detail/666",
       "sourceRegion": "taiwan",
       "country": "Taiwan",
-      "evidenceType": "government",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-31",
+      "notes": "台灣來源直接說明膀胱掃描確認尿滯留、尿管少尿／引流不順的超音波排除與沖洗處置。"
+    },
+    {
+      "title": "Acute Kidney Injury: Diagnosis and Management",
+      "publisher": "American Family Physician",
+      "url": "https://www.aafp.org/afp/2019/1201/p687.pdf",
+      "sourceRegion": "us",
+      "country": "United States",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "notes": "直接支持 AKI 分類、阻塞風險時腎臟超音波、容量與電解質監測及停用腎毒性藥物原則。"
     }
   ],
   "provenance": {
@@ -257,9 +291,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：原 reject 修正後獨立複審 pass。sex 修正 male（攝護腺背景），補換管優先於強行沖洗、高鉀心電圖與阻塞後利尿監測；保留台灣來源並加美國 AKI 文獻。 本標記為 ai-expert-reviewed，非真人醫師人工審核，不得宣稱人工醫學審核完成。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L1",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "urology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

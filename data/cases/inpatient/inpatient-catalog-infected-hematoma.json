@@ -273,7 +273,7 @@
       "url": "https://www.cmuh.cmu.edu.tw/HealthEdus/Detail?no=7348",
       "sourceRegion": "taiwan",
       "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
+      "accessedAt": "2026-12-31",
       "country": "Taiwan",
       "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
     }
@@ -284,8 +284,22 @@
     "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
-  }
+    "status": "ai-expert-reviewed",
+    "notes": "AI expert review 2026-12-31（clinical_expert_reviewer skill，AI 專家角色、非真人醫師）：初審 revise——專科改外科，難度 L1→L2（引流與抗凝重啟平衡），複審通過。。修正後複審 pass。",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31"
+  },
+  "difficultyLevel": "L2",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

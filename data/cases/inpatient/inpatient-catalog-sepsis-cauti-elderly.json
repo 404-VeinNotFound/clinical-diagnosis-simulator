@@ -20,7 +20,7 @@
       70,
       90
     ],
-    "sex": "any",
+    "sex": "female",
     "background": [
       "高齡",
       "留置導尿管",
@@ -168,8 +168,8 @@
       "priority": "essential",
       "cost": 15,
       "timeMinutes": 1440,
-      "result": "膿尿與細菌尿，培養送驗。",
-      "interpretation": "評估泌尿道感染源。"
+      "result": "更換導尿管後採集尿液：膿尿與細菌尿，培養送驗（留置導尿管者膿尿本身不能確診感染）。",
+      "interpretation": "須合併全身徵象並排除其他感染源；培養應在抗生素前、由新導管或移除後中段尿取得。"
     },
     {
       "id": "inpatient-catalog-sepsis-cauti-elderly-inv-2",
@@ -224,9 +224,9 @@
   ],
   "management": {
     "immediate": [
-      "評估移除或更換導尿管，培養後儘早抗生素",
-      "輸液復甦與血壓、尿量監測",
-      "每日評估導尿管必要性，盡早移除"
+      "先評估其他感染源與休克原因；抽血培養、更換或移除導尿管並採尿培養後，儘早給予經驗性抗生素。",
+      "輸液復甦依心肺與腎功能調整，監測血壓、尿量、乳酸與意識；評估阻塞或腎盂腎炎影像指徵。",
+      "每日評估導尿管必要性，盡早移除；不要只因尿液混濁或膿尿治療無症狀菌尿。"
     ],
     "disposition": "病房高依賴或加護病房監測",
     "avoid": [
@@ -250,13 +250,13 @@
   "explanation": "高齡者感染可不發燒，以嗜睡與低血壓表現。留置導尿管、尿液混濁、膿尿、白血球與乳酸上升，指向導尿管相關泌尿道感染併敗血症。需與其他譫妄原因、脫水、低血鈉與中風區分；更換或移除導管、培養後抗生素與輸液是重點。",
   "sources": [
     {
-      "title": "台灣醫院感染管制與抗藥性監測管理系統監視報告",
+      "title": "醫療照護相關感染監測定義",
       "publisher": "衛生福利部疾病管制署",
-      "url": "https://www.cdc.gov.tw/Uploads/files/82319432-e318-43e0-873b-ba588b8f7b6c.pdf",
+      "url": "https://www.cdc.gov.tw/Uploads/cc55716e-e815-4677-8a32-40c902c6d793.pdf",
       "sourceRegion": "taiwan",
       "evidenceType": "government",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+      "accessedAt": "2026-12-31",
+      "notes": "台灣疾管署定義支持導尿管相關泌尿道感染判定；敗血症處置依培養、源頭控制與灌流監測原則。"
     }
   ],
   "provenance": {
@@ -265,9 +265,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核 pass（非真人醫師審核）：感染／老年視角：膿尿判讀限制與換管培養，難度修正後通過。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "urology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

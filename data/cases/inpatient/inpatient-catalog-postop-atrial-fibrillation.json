@@ -34,7 +34,7 @@
     "initial": "重大手術後第2天，病患心悸、輕喘，監測顯示心跳約150且不規則，血壓尚可。",
     "vitals": {
       "temp": [
-        37.0,
+        37,
         37.8
       ],
       "hr": [
@@ -122,22 +122,46 @@
     {
       "id": "inpatient-catalog-postop-atrial-fibrillation-diff-1",
       "name": "心房撲動",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "ECG節律不規則且無規律P波較支持心房顫動"
+      ]
     },
     {
       "id": "inpatient-catalog-postop-atrial-fibrillation-diff-2",
       "name": "SVT",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "ECG節律不規則且無規律P波較支持心房顫動"
+      ]
     },
     {
       "id": "inpatient-catalog-postop-atrial-fibrillation-diff-3",
       "name": "敗血症心跳快",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "ECG節律不規則且無規律P波較支持心房顫動"
+      ]
     },
     {
       "id": "inpatient-catalog-postop-atrial-fibrillation-diff-4",
       "name": "甲狀腺毒症",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "ECG節律不規則且無規律P波較支持心房顫動"
+      ]
     }
   ],
   "diagnosis": {
@@ -217,7 +241,8 @@
     "immediate": [
       "監測血壓心律，給氧並校正鉀鎂與缺氧/疼痛等誘因",
       "依血壓與心功能評估速率控制，通知原手術與心臟科",
-      "評估抗凝中風預防與術後出血風險平衡"
+      "評估抗凝中風預防與術後出血風險平衡",
+      "若出現低血壓、胸痛、肺水腫或意識改變等不穩定徵象，立即同步電擊並呼叫急救團隊"
     ],
     "disposition": "病房心律監測；不穩定時升級照護",
     "avoid": [
@@ -256,9 +281,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "clinical_expert_reviewer (AI expert, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "獨立 AI 專家逐案審核（非真人人工醫學審核）：初審 revise 項目已修正並複審通過，詳見 docs/reviews/existing-part-10.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "surgery"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

@@ -36,7 +36,7 @@
     "vitals": {
       "temp": [
         38.8,
-        40.0
+        40
       ],
       "hr": [
         120,
@@ -124,29 +124,45 @@
       "id": "inpatient-catalog-sepsis-central-line-diff-1",
       "name": "輸血反應",
       "mustNotMiss": false,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "輸液時寒顫發燒"
+      ],
+      "opposingFeatures": [
+        "近期無輸血，導管入口紅腫"
+      ]
     },
     {
       "id": "inpatient-catalog-sepsis-central-line-diff-2",
       "name": "藥物過敏",
       "mustNotMiss": false,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "輸液時症狀加劇"
+      ],
+      "opposingFeatures": [
+        "無皮疹、血管水腫或喘鳴"
+      ]
     },
     {
       "id": "inpatient-catalog-sepsis-central-line-diff-3",
       "name": "腫瘤熱",
       "mustNotMiss": false,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "化療病人發燒"
+      ],
+      "opposingFeatures": [
+        "寒顫、低血壓與入口紅腫指向感染"
+      ]
     },
     {
       "id": "inpatient-catalog-sepsis-central-line-diff-4",
       "name": "肺栓塞",
       "mustNotMiss": true,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "低血壓"
+      ],
+      "opposingFeatures": [
+        "發燒寒顫與入口感染徵象為主，無突發低血氧胸痛"
+      ]
     }
   ],
   "diagnosis": {
@@ -224,7 +240,7 @@
   ],
   "management": {
     "immediate": [
-      "評估立即拔除導管，勿經疑似感染導管給藥",
+      "建立周邊通路給藥；休克、隧道感染或入口化膿時儘早拔除導管並送尖端培養，不要經疑似感染導管繼續輸液",
       "經驗性抗生素含抗MRSA考量，輸液與升壓評估",
       "監測灌流並尋找其他感染源"
     ],
@@ -266,9 +282,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（非真人醫師）2026-12-31：以 infectious-disease 視角逐案審核，revise 修正後複審 pass。L4→L3；補齊鑑別特徵與拔管/給藥路徑決策。來源為院感監測報告（相鄰）。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "hematology-oncology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

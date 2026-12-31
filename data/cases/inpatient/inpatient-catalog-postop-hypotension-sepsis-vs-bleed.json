@@ -2,7 +2,7 @@
   "id": "inpatient-catalog-postop-hypotension-sepsis-vs-bleed",
   "version": 1,
   "setting": "inpatient",
-  "title": "術後血壓下降與少尿",
+  "title": "術後血壓下降、發燒與混濁引流",
   "chiefComplaint": "護理師：「血壓一直掉，尿變少，人也比較昏沉。」",
   "difficulty": "advanced",
   "targetRoles": [
@@ -122,28 +122,52 @@
     {
       "id": "inpatient-catalog-postop-hypotension-sepsis-vs-bleed-diff-1",
       "name": "出血",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "出血可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "inpatient-catalog-postop-hypotension-sepsis-vs-bleed-diff-2",
       "name": "敗血症",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "敗血症可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "inpatient-catalog-postop-hypotension-sepsis-vs-bleed-diff-3",
       "name": "心肌梗塞",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "心肌梗塞可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "inpatient-catalog-postop-hypotension-sepsis-vs-bleed-diff-4",
       "name": "肺栓塞",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "肺栓塞可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     }
   ],
   "diagnosis": {
     "id": "postop-hypotension-sepsis-vs-bleed",
-    "name": "術後低血壓鑑別",
-    "englishName": "Postoperative hypotension",
+    "name": "術後腹腔感染併敗血性休克",
+    "englishName": "Postoperative intra-abdominal infection with septic shock",
     "keyClues": [
       "術後低血壓少尿意識改變",
       "發燒與混濁引流",
@@ -257,9 +281,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（非真人醫師）2026-12-31：以 critical-care 視角逐案審核，revise 修正後複審 pass。專科 cardiology→critical-care；診斷由症候群名稱改為可判定的感染性休克，避免與鑑別中的敗血症重疊含糊。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "surgery",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

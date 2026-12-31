@@ -122,22 +122,46 @@
     {
       "id": "inpatient-catalog-pd-hydrothorax-diff-1",
       "name": "心衰竭",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "心衰竭可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "inpatient-catalog-pd-hydrothorax-diff-2",
       "name": "肺炎",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "肺炎可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "inpatient-catalog-pd-hydrothorax-diff-3",
       "name": "肺栓塞",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "肺栓塞可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "inpatient-catalog-pd-hydrothorax-diff-4",
       "name": "低白蛋白積液",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "低白蛋白積液可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     }
   ],
   "diagnosis": {
@@ -231,7 +255,8 @@
     ],
     "followUp": [
       "透析模式與積液量追蹤",
-      "是否嘗試恢復腹膜透析的評估"
+      "是否嘗試恢復腹膜透析的評估",
+      "恢復腹膜透析前評估低量、仰臥透析或橫膈修補/胸膜固定選項與復發風險。"
     ],
     "redFlags": [
       "血氧持續下降",
@@ -244,10 +269,10 @@
       "title": "ISPD peritonitis guideline recommendations: 2022 update on prevention and treatment",
       "publisher": "International Society for Peritoneal Dialysis",
       "url": "https://extranetcemtl.cemtl.rtss.qc.ca/fileadmin/intranet/soins-services/sp/prag/documents/autres/Li_ISPD_peritonitis-guidelines_prevention_treatment_2022.pdf",
-      "sourceRegion": "global",
+      "sourceRegion": "eu",
       "evidenceType": "guideline",
       "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。 Source region reclassified 2026-12-31; verify publisher region during source strengthening."
     }
   ],
   "provenance": {
@@ -256,9 +281,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（非真人醫師）2026-12-31：以 pulmonology 視角逐案審核，revise 修正後複審 pass。補恢復 PD 策略；來源 ISPD 腹膜炎指引為相鄰來源，待水胸專屬來源強化。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "nephrology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

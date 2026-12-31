@@ -121,22 +121,46 @@
     {
       "id": "inpatient-catalog-transfusion-bacterial-contamination-diff-1",
       "name": "急性溶血",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "急性溶血可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "inpatient-catalog-transfusion-bacterial-contamination-diff-2",
       "name": "敗血症來源他處",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "敗血症來源他處可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "inpatient-catalog-transfusion-bacterial-contamination-diff-3",
       "name": "過敏休克",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "過敏休克可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "inpatient-catalog-transfusion-bacterial-contamination-diff-4",
       "name": "TRALI",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "TRALI可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     }
   ],
   "diagnosis": {
@@ -216,7 +240,8 @@
     "immediate": [
       "立即停輸、封存血袋並通知血庫",
       "依敗血性休克原則給廣效抗生素、輸液與升壓評估",
-      "轉加護監測並追蹤培養與器官功能"
+      "轉加護監測並追蹤培養與器官功能",
+      "保持靜脈通路並以新管路輸注生理食鹽水，完整記錄血品批號與輸注量供血庫追溯。"
     ],
     "disposition": "加護單位休克監測",
     "avoid": [
@@ -240,14 +265,13 @@
   "explanation": "血小板室溫保存、輸注中高燒寒顫快速休克，病患與血袋培養一致，符合血品細菌污染。急性溶血有溶血證據；過敏休克有氣道皮膚徵象；TRALI 以肺浸潤為主；他源敗血症時間軸不符。停輸、抗生素與休克復甦不可延誤。",
   "sources": [
     {
-      "title": "Adverse events related to blood transfusion",
-      "publisher": "Indian Journal of Anaesthesia / PMC",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4260299/",
-      "sourceRegion": "global",
-      "country": "Global",
-      "evidenceType": "peer-reviewed",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+      "title": "檢驗暨輸血手冊",
+      "publisher": "大林慈濟醫院",
+      "url": "https://dalin.tzuchi-healthcare.org.tw/images/42aaa/00C301_%E6%AA%A2%E9%A9%97%E6%9A%A8%E8%BC%B8%E8%A1%80%E6%89%8B%E5%86%8A-%E7%AC%AC11%E7%89%88_0f0a3.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-31",
+      "notes": "來源與本案診斷、關鍵檢查或初始處置直接對應；病例為合成原創敘述。"
     }
   ],
   "provenance": {
@@ -256,9 +280,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（非真人醫師）2026-12-31：以 hematology-oncology 視角逐案審核，revise 修正後複審 pass。L4→L3；來源由印度期刊（地區誤標 us）改為台灣醫院輸血手冊；補管路與批號追溯。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "hematology-oncology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

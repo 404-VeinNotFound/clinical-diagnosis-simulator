@@ -243,7 +243,8 @@
     "immediate": [
       "立即心電監測，依醫囑給予鈣劑保護心臟並採取移鉀措施。",
       "停用 ACE 抑制劑、保鉀藥與含鉀輸液，限制鉀攝取。",
-      "安排排鉀治療與透析評估，頻繁複驗血鉀與心電圖。"
+      "安排排鉀治療與透析評估，頻繁複驗血鉀與心電圖。",
+      "鈣劑用於有高血鉀心電圖變化者以穩定心肌膜，不降低血鉀，須同步移鉀與排鉀"
     ],
     "avoid": [
       "只限制飲食等待血鉀自行下降",
@@ -277,7 +278,7 @@
       "url": "https://epaper.ntuh.gov.tw/health/202506/project_3.html",
       "sourceRegion": "taiwan",
       "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
+      "accessedAt": "2026-12-31",
       "country": "Taiwan",
       "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
     }
@@ -288,8 +289,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置安全性。"
-  }
+    "status": "ai-expert-reviewed",
+    "notes": "AI expert review 2026-12-31（clinical_expert_reviewer skill，AI 專家角色、非真人醫師）：初審 revise——次專科誤標（神經）改心臟，補鈣劑適應症限心電圖變化，複審通過。。修正後複審 pass。",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31"
+  },
+  "difficultyLevel": "L3",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "cardiology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

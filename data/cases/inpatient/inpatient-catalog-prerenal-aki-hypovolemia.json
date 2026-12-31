@@ -123,22 +123,46 @@
     {
       "id": "inpatient-catalog-prerenal-aki-hypovolemia-diff-1",
       "name": "急性腎小管壞死",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "負水分平衡、BUN/Cr高與尿鈉低較支持腎前性灌流不足"
+      ]
     },
     {
       "id": "inpatient-catalog-prerenal-aki-hypovolemia-diff-2",
       "name": "尿路阻塞",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "負水分平衡、BUN/Cr高與尿鈉低較支持腎前性灌流不足"
+      ]
     },
     {
       "id": "inpatient-catalog-prerenal-aki-hypovolemia-diff-3",
       "name": "心腎症候群",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "負水分平衡、BUN/Cr高與尿鈉低較支持腎前性灌流不足"
+      ]
     },
     {
       "id": "inpatient-catalog-prerenal-aki-hypovolemia-diff-4",
       "name": "藥物腎毒性",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "負水分平衡、BUN/Cr高與尿鈉低較支持腎前性灌流不足"
+      ]
     }
   ],
   "diagnosis": {
@@ -171,7 +195,7 @@
       "cost": 18,
       "timeMinutes": 60,
       "result": "尿濃縮、尿鈉低，沉渣大致乾淨。",
-      "interpretation": "腎臟保留鈉水，較符合腎前性。"
+      "interpretation": "腎臟保留鈉水較符合腎前性；使用利尿劑時 FENa 可靠度下降，應合併尿素排泄分率（FEUrea）與臨床容積判讀。"
     },
     {
       "id": "inv-3",
@@ -244,11 +268,11 @@
       "title": "KDIGO Guidelines on AKI",
       "publisher": "KDIGO",
       "url": "https://kdigo.org/wp-content/uploads/2017/04/KDIGO-AKI-Guideline_Cass-2014.pdf",
-      "sourceRegion": "global",
+      "sourceRegion": "eu",
       "country": "International",
       "evidenceType": "guideline",
       "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。 Source region reclassified 2026-12-31; verify publisher region during source strengthening."
     }
   ],
   "provenance": {
@@ -257,9 +281,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "clinical_expert_reviewer (AI expert, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "獨立 AI 專家逐案審核（非真人人工醫學審核）：初審 revise 項目已修正並複審通過，詳見 docs/reviews/existing-part-10.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "surgery"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

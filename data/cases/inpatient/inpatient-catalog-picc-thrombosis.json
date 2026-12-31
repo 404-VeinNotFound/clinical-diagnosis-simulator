@@ -122,22 +122,46 @@
     {
       "id": "inpatient-catalog-picc-thrombosis-diff-1",
       "name": "蜂窩性組織炎",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "手臂腫痛可重疊"
+      ],
+      "opposingFeatures": [
+        "無發燒、明顯紅熱或出口膿液"
+      ]
     },
     {
       "id": "inpatient-catalog-picc-thrombosis-diff-2",
       "name": "淋巴水腫",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "手臂腫脹可見"
+      ],
+      "opposingFeatures": [
+        "兩天急性腫痛合併淺靜脈怒張與導管回血變慢，較指向靜脈血栓"
+      ]
     },
     {
       "id": "inpatient-catalog-picc-thrombosis-diff-3",
-      "name": "導管感染",
-      "mustNotMiss": true
+      "name": "導管相關感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "PICC 留置與手臂腫痛需排除"
+      ],
+      "opposingFeatures": [
+        "無發燒、出口乾淨；若發燒需血培養並評估拔管"
+      ]
     },
     {
       "id": "inpatient-catalog-picc-thrombosis-diff-4",
       "name": "上腔靜脈症候群",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "頸部淺靜脈怒張需鑑別"
+      ],
+      "opposingFeatures": [
+        "腫脹限於導管側單臂，臉與對側手臂正常"
+      ]
     }
   ],
   "diagnosis": {
@@ -216,9 +240,9 @@
   ],
   "management": {
     "immediate": [
-      "依出血風險開始抗凝治療評估",
-      "抬高患肢、止痛，監測腫脹與呼吸症狀",
-      "與腫瘤/血管團隊決定保留或拔除導管（仍需使用且功能可時常保留）"
+      "評估出血風險（血小板、近期手術／出血、化療時程）後開始治療劑量抗凝，療程至少 3 個月且導管留置期間持續，依專科調整。",
+      "抬高患肢、止痛，監測腫脹與呼吸症狀；不例行溶栓。",
+      "與腫瘤／血管團隊決定保留或拔除導管：仍需使用、功能可、位置正確且無感染時常保留；感染、功能異常、位置異常或不再需要時拔除。"
     ],
     "disposition": "住院或門診抗凝追蹤，依症狀與癌症治療計畫",
     "avoid": [
@@ -242,14 +266,14 @@
   "explanation": "PICC 同側手臂腫脹疼痛、淺靜脈怒張、超音波證實血栓，符合 PICC 相關上肢 DVT。蜂窩性組織炎有紅熱發燒；淋巴水腫較慢性；感染出口與培養不支持；上腔靜脈症候群多臉頸雙側腫脹。抗凝與導管決策為核心。",
   "sources": [
     {
-      "title": "醫療照護相關感染監測定義",
-      "publisher": "衛生福利部疾病管制署",
-      "url": "https://www.cdc.gov.tw/Uploads/cc55716e-e815-4677-8a32-40c902c6d793.pdf",
-      "sourceRegion": "taiwan",
-      "country": "Taiwan",
-      "evidenceType": "government",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+      "title": "How I treat central venous access device–related upper extremity deep vein thrombosis",
+      "publisher": "Blood (American Society of Hematology)",
+      "url": "https://ashpublications.org/blood/article-pdf/129/20/2727/1400644/blood693671.pdf",
+      "sourceRegion": "us",
+      "country": "United States",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "notes": "直接支持 PICC 等中心導管相關上肢 DVT：靜脈超音波診斷、抗凝至少 3 個月或導管留置期間、導管保留／拔除條件與不例行溶栓。原台灣來源為感染監測定義錯置，故改美國 ASH 文獻。"
     }
   ],
   "provenance": {
@@ -258,9 +282,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：原 reject 修正後獨立複審 pass。補齊鑑別、抗凝療程與導管保留／拔除條件；來源改 ASH 直接文獻（台灣無直接對應來源可保留）。 本標記為 ai-expert-reviewed，非真人醫師人工審核，不得宣稱人工醫學審核完成。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "hematology-oncology",
+  "secondarySpecialties": [
+    "surgery"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

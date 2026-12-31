@@ -26,7 +26,7 @@
       "心房顫動"
     ],
     "medications": [
-      "口服抗凝藥（術後已恢復）"
+      "warfarin（術後已恢復）"
     ],
     "allergies": []
   },
@@ -75,7 +75,7 @@
         "id": "h3",
         "label": "抗凝用藥",
         "cost": 5,
-        "result": "術後第 1 天恢復口服抗凝藥，未曾漏服或加倍。"
+        "result": "術後第 1 天恢復 warfarin，未曾漏服或加倍；近期 INR 待查。"
       },
       {
         "id": "h4",
@@ -187,13 +187,13 @@
     },
     {
       "id": "inv2",
-      "name": "凝血功能",
+      "name": "INR 與凝血功能",
       "category": "laboratory",
       "priority": "essential",
       "cost": 15,
       "timeMinutes": 60,
-      "result": "凝血時間延長，與抗凝藥作用相符。",
-      "interpretation": "確認抗凝強度是否過高。"
+      "result": "INR 高於治療範圍。",
+      "interpretation": "warfarin 過度抗凝加重血腫；DOAC 則需專屬檢測，PT/aPTT 不能量化。"
     },
     {
       "id": "inv3",
@@ -240,7 +240,9 @@
     "immediate": [
       "局部壓迫並抬高、冰敷評估，標記腫塊範圍連續觀察。",
       "與原團隊討論暫停或調整抗凝藥，評估是否需逆轉。",
-      "腫塊持續擴大、皮膚受壓或血紅素下降時，外科引流或探查止血。"
+      "腫塊持續擴大、皮膚受壓或血紅素下降時，外科引流或探查止血。",
+      "評估股神經壓迫、皮膚壞死與腔室症候群徵象；標記範圍並連續 Hb/INR 趨勢",
+      "暫停 warfarin 並與外科討論 vitamin K 或凝血因子逆轉門檻（依擴大速度、Hb 與血栓風險）"
     ],
     "avoid": [
       "未評估抗凝狀態就切開引流",
@@ -283,8 +285,20 @@
     "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（surgery視角，L2）：初審revise，修正後複審pass。抗凝藥明確化 warfarin/INR；補神經壓迫與逆轉門檻。來源判斷：中國醫傷口照護衛教，註明血腫原則。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
+  },
+  "difficultyLevel": "L2",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

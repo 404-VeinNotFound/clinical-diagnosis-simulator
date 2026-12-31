@@ -216,12 +216,14 @@
     "immediate": [
       "立即通知心臟外科與重症團隊，準備緊急引流/再手術",
       "輸液/輸血支持灌流，校正凝血，監測血壓尿量",
-      "避免正壓通氣加重填塞生理，麻醉團隊共同評估"
+      "避免正壓通氣加重填塞生理，麻醉團隊共同評估",
+      "術後局部血塊填塞超音波可能漏診：高度懷疑且不穩時勿等待完整影像，緊急再開胸/手術室引流評估"
     ],
     "disposition": "加護單位，緊急手術評估",
     "avoid": [
       "勿僅升壓觀察而延誤引流",
-      "勿因引流變少就認為出血已停止"
+      "勿因引流變少就認為出血已停止",
+      "避免利尿劑與血管擴張劑加重填塞生理；輸液/升壓僅為引流前橋接"
     ],
     "consultation": [
       "心臟外科",
@@ -256,9 +258,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（cardiology視角，L2）：初審revise，修正後複審pass。補局部血塊超音波漏診、再開胸評估、避免利尿擴張。來源判斷：心臟學會指引索引，註明填塞原則。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "surgery"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

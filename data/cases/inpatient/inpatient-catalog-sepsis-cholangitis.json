@@ -34,7 +34,7 @@
     "vitals": {
       "temp": [
         38.8,
-        40.0
+        40
       ],
       "hr": [
         118,
@@ -142,7 +142,7 @@
     {
       "id": "inpatient-catalog-sepsis-cholangitis-diff-4",
       "name": "膽囊炎",
-      "mustNotMiss": false,
+      "mustNotMiss": true,
       "supportingFeatures": [],
       "opposingFeatures": []
     }
@@ -249,13 +249,14 @@
   "explanation": "黃疸、右上腹痛、發燒寒顫合併意識混亂與低血壓，為急性膽管炎併敗血症的典型重症表現。需與肝膿瘍、胰臟炎、肺炎敗血症與膽囊炎區分。抗生素與輸液之外，緊急膽道引流是關鍵。",
   "sources": [
     {
-      "title": "新型冠狀病毒（SARS-CoV-2）感染臨床處置指引",
-      "publisher": "衛生福利部疾病管制署",
-      "url": "https://www.cdc.gov.tw/Uploads/f89aade8-629c-4a98-a47b-a005d0383799.pdf",
-      "sourceRegion": "taiwan",
-      "evidenceType": "government",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+      "title": "Choledocholithiasis and Cholangitis",
+      "publisher": "MSD Manual Professional Edition",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/choledocholithiasis-and-cholangitis",
+      "sourceRegion": "us",
+      "country": "United States",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-31",
+      "notes": "AI expert review 2026-12-31：來源與本案診斷、關鍵檢查及初始處置原則直接對應；病例為合成原創。"
     }
   ],
   "provenance": {
@@ -264,9 +265,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "notes": "AI expert review 2026-12-31（clinical_expert_reviewer skill，AI 專家角色、非真人醫師）：初審 revise——來源錯置（新冠指引）換膽管炎專文，專科改腸胃（移除眼科），難度 L2→L3，膽囊炎列 must-not-miss，複審通過。。修正後複審 pass。",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

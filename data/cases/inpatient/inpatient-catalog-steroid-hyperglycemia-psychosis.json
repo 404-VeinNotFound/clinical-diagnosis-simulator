@@ -271,7 +271,7 @@
       "sourceRegion": "taiwan",
       "evidenceType": "government",
       "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+      "notes": "來源限制：藥品嚴重不良反應通報辦法僅支持通報義務脈絡，非類固醇不良反應直接指引；減量依原專科評估。病例為合成原創敘述。"
     }
   ],
   "provenance": {
@@ -280,9 +280,24 @@
     "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核 pass（非真人醫師審核）：藥物安全／精神視角：劑量相關高血糖精神症狀、不可驟停類固醇與安全監測正確；來源限制註明後通過。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "psychiatry",
+    "endocrinology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }
