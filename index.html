@@ -59,6 +59,17 @@
                         </button>
                     </div>
 
+                    <h2 class="mb-3 mt-7 flex items-center gap-2 text-base font-black"><span class="flex h-7 w-7 items-center justify-center rounded-full bg-teal-600 text-sm text-white">3</span>選擇想看的病例</h2>
+                    <div class="flex flex-col gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-4 sm:flex-row sm:items-center sm:justify-between">
+                        <div>
+                            <p id="settings-summary" class="text-sm font-bold text-slate-800">全部難度・全部專科・全部年齡</p>
+                            <p id="settings-match-count" class="mt-1 text-xs text-slate-500">正在計算符合條件的病例…</p>
+                        </div>
+                        <button id="btn-open-settings-home" class="shrink-0 rounded-xl bg-slate-900 px-4 py-2.5 text-sm font-bold text-white transition hover:bg-slate-700">
+                            <i class="fa-solid fa-sliders mr-2"></i>病例設定
+                        </button>
+                    </div>
+
                     <button id="btn-start-game" class="mt-7 flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-teal-600 to-emerald-600 px-6 py-4 text-lg font-black text-white shadow-lg shadow-teal-600/25 transition-all hover:from-teal-700 hover:to-emerald-700 active:scale-[0.99]">
                         開始接診 <i class="fa-solid fa-arrow-right"></i>
                     </button>
@@ -111,6 +122,10 @@
                     <option value="family-medicine">家醫／門診</option>
                     <option value="inpatient">住院併發症</option>
                 </select>
+
+                <button id="btn-open-settings" title="病例設定" class="rounded-lg border border-slate-700 bg-slate-800 px-2.5 py-1.5 text-xs font-medium text-slate-200 transition hover:bg-slate-700">
+                    <i class="fa-solid fa-sliders mr-1"></i><span class="hidden sm:inline">設定</span>
+                </button>
 
                 <!-- 難度切換按鈕 -->
                 <div class="flex bg-slate-800 p-1 rounded-lg border border-slate-700">
@@ -454,6 +469,54 @@
                     接診下一位病患
                     <i class="fa-solid fa-arrow-right"></i>
                 </button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- 病例設定 Modal -->
+    <div id="settings-modal" class="fixed inset-0 z-[60] hidden items-center justify-center bg-slate-900/70 p-4 backdrop-blur-sm">
+        <div class="fade-in flex max-h-[92vh] w-full max-w-2xl flex-col overflow-hidden rounded-2xl bg-white shadow-2xl">
+            <div class="flex items-center justify-between bg-slate-900 px-6 py-5 text-white">
+                <div>
+                    <h3 class="text-xl font-black"><i class="fa-solid fa-sliders mr-2 text-teal-300"></i>病例設定</h3>
+                    <p class="mt-1 text-sm text-slate-300">選擇你想看的情境、難度、專科與年齡；符合條件後仍隨機抽題，不能挑病患。</p>
+                </div>
+                <button id="btn-close-settings" class="rounded-full bg-white/10 px-3 py-2 text-sm font-bold hover:bg-white/20" aria-label="關閉設定"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="flex-1 space-y-6 overflow-y-auto p-6">
+                <section>
+                    <h4 class="mb-3 font-black text-slate-800">情境</h4>
+                    <div id="settings-setting-options" class="grid grid-cols-2 gap-2 sm:grid-cols-4"></div>
+                </section>
+                <section>
+                    <h4 class="mb-3 font-black text-slate-800">難度</h4>
+                    <div id="settings-difficulty-options" class="grid grid-cols-2 gap-2 sm:grid-cols-5"></div>
+                    <p class="mt-2 text-xs text-slate-400">L1 基礎、L2 進階、L3 困難、L4 專家；數字為目前實際可玩病例。</p>
+                </section>
+                <section>
+                    <h4 class="mb-3 font-black text-slate-800">專科</h4>
+                    <select id="settings-specialty-select" class="w-full rounded-xl border border-slate-300 bg-white px-3 py-3 text-sm font-bold text-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500"></select>
+                </section>
+                <section>
+                    <h4 class="mb-3 font-black text-slate-800">年齡層</h4>
+                    <div id="settings-age-options" class="grid grid-cols-2 gap-2 sm:grid-cols-4"></div>
+                </section>
+                <section>
+                    <h4 class="mb-3 font-black text-slate-800">顯示提示</h4>
+                    <label class="flex cursor-pointer items-center justify-between gap-4 rounded-xl border border-slate-200 p-4">
+                        <span><span class="block text-sm font-bold text-slate-800">顯示異常／重點標記</span><span class="mt-1 block text-xs text-slate-500">關閉後不標紅生命徵象，也不直接標示異常報告與重點線索，適合想自己判讀的人。</span></span>
+                        <input id="settings-show-abnormal" type="checkbox" class="h-5 w-5 accent-teal-600" />
+                    </label>
+                </section>
+                <div class="rounded-xl bg-teal-50 p-4 text-sm text-teal-900">
+                    <span class="font-black">目前符合：</span><span id="settings-modal-match-count">-- 案</span>
+                    <span class="mt-1 block text-xs text-teal-700">進行中的病例不會被換掉；情境、難度、專科與年齡設定會套用到下一案。</span>
+                </div>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-3 border-t border-slate-200 bg-slate-50 px-6 py-4">
+                <button id="btn-reset-settings" class="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-bold text-slate-700 hover:bg-slate-100">重設全部</button>
+                <button id="btn-apply-settings" class="rounded-xl bg-teal-600 px-6 py-2.5 text-sm font-bold text-white hover:bg-teal-700">套用設定</button>
             </div>
         </div>
     </div>

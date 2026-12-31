@@ -4,13 +4,15 @@
   "description": "供線上醫護人員日常刷題與回味臨床推理的互動病例訓練工具",
   "scripts": {
     "dev": "vite",
-    "build": "npm run validate:cases && npm run validate:catalog && tsc --noEmit && vite build",
+    "build": "npm run validate:cases && npm run validate:catalog && npm run generate:manifest && tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
     "validate:cases": "node scripts/validate-cases.mjs",
     "migrate:legacy": "node scripts/migrate-legacy-cases.mjs",
     "test:e2e": "playwright test",
-    "validate:catalog": "node scripts/validate-catalog.mjs"
+    "validate:catalog": "node scripts/validate-catalog.mjs",
+    "generate:manifest": "node scripts/classify-and-manifest.mjs",
+    "build:sandbox": "npm run validate:cases && npm run generate:manifest && tsc --noEmit && SANDBOX_BUILD=1 vite build && node scripts/build-sandbox.mjs"
   },
   "license": "GPL-3.0-only",
   "devDependencies": {

@@ -296,6 +296,7 @@
           "enum": [
             "draft",
             "needs-review",
+            "ai-expert-reviewed",
             "reviewed",
             "published",
             "retired"
@@ -358,7 +359,10 @@
           "sourceRegion": {
             "enum": [
               "taiwan",
-              "global"
+              "eu",
+              "japan",
+              "korea",
+              "us"
             ],
             "type": "string"
           },
@@ -406,6 +410,36 @@
     "version": {
       "minimum": 1,
       "type": "integer"
+    },
+    "difficultyLevel": {
+      "enum": [
+        "L1",
+        "L2",
+        "L3",
+        "L4"
+      ],
+      "type": "string"
+    },
+    "primarySpecialty": {
+      "type": "string",
+      "minLength": 1
+    },
+    "secondarySpecialties": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "audienceTracks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "presentationType": {
+      "type": "string"
     }
   },
   "required": [
@@ -423,7 +457,10 @@
     "management",
     "explanation",
     "sources",
-    "review"
+    "review",
+    "difficultyLevel",
+    "primarySpecialty",
+    "secondarySpecialties"
   ],
   "title": "Clinical Diagnosis Simulator Case",
   "type": "object"
