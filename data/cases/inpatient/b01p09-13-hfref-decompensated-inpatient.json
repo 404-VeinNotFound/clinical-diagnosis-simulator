@@ -1,0 +1,305 @@
+{
+  "id": "b01p09-13-hfref-decompensated-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院呼吸困難與下肢水腫",
+  "chiefComplaint": "躺平就喘、晚上要坐起來睡，腳腫得很厲害，體重一週增加很多。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "nephrology",
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心臟衰竭",
+    "鬱血",
+    "呼吸困難"
+  ],
+  "patient": {
+    "ageRange": [
+      62,
+      84
+    ],
+    "sex": "male",
+    "background": [
+      "冠心症",
+      "高血壓",
+      "糖尿病"
+    ],
+    "medications": [
+      "利尿劑",
+      "心臟衰竭藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "躺平就喘、晚上要坐起來睡，腳腫得很厲害，體重一週增加很多。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        96,
+        118
+      ],
+      "sbp": [
+        118,
+        152
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "呼吸困難、端坐呼吸與夜間醒來喘，活動耐受下降。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "一週體重明顯增加，下肢水腫加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "冠心症與心臟衰竭，曾接受心導管治療。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "近期飲食偏鹹、利尿劑偶漏服；無發燒。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛、咳血或單側腿痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸偏快，血氧略低，心跳偏快。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部略脹，肝臟輕度腫大。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，略疲倦。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "頸靜脈壓上升，肺底濕囉音，雙下肢凹陷性水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "copd-exacerbation",
+      "name": "COPD急性惡化",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "呼吸困難"
+      ],
+      "opposingFeatures": [
+        "水腫與端坐呼吸較支持心衰竭"
+      ]
+    },
+    {
+      "id": "pneumonia",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "呼吸困難與咳嗽"
+      ],
+      "opposingFeatures": [
+        "無高燒，鬱血徵象明顯"
+      ]
+    },
+    {
+      "id": "pulmonary-embolism",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "呼吸困難"
+      ],
+      "opposingFeatures": [
+        "數日漸進且雙側水腫"
+      ]
+    },
+    {
+      "id": "nephrotic-syndrome",
+      "name": "腎病症候群",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "水腫與體重增加"
+      ],
+      "opposingFeatures": [
+        "肺鬱血與心臟病史較支持心衰竭"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hfref-decompensation",
+    "name": "射出分率降低心臟衰竭急性失代償",
+    "englishName": "Acute decompensated HFrEF",
+    "keyClues": [
+      "端坐呼吸、夜間陣發性呼吸困難與水腫",
+      "體重短期增加提示鬱血",
+      "心臟超音波射出分率降低"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "左心室射出分率降低，充盈壓上升。",
+      "interpretation": "確認HFrEF與鬱血。"
+    },
+    {
+      "id": "test-2",
+      "name": "利鈉肽",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "明顯上升。",
+      "interpretation": "支持心臟衰竭失代償。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "心臟擴大、肺鬱血與肋膜積液。",
+      "interpretation": "評估肺水腫。"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖與心臟酵素",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "竇性心搏過速，無急性缺血變化。",
+      "interpretation": "排除急性冠心症誘發。"
+    },
+    {
+      "id": "test-5",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "肌酸酐輕度上升，鉀需追蹤。",
+      "interpretation": "利尿與藥物調整安全。"
+    },
+    {
+      "id": "test-6",
+      "name": "血液常規與鐵質評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "輕度貧血，鐵質偏低。",
+      "interpretation": "尋找失代償誘因與共病。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "給予氧氣並監測呼吸，靜脈利尿解除鬱血。",
+      "每日體重、出入量、腎功能與電解質追蹤。",
+      "尋找誘因如缺血、心律不整、感染、貧血與服藥問題。"
+    ],
+    "disposition": "住院治療，呼吸衰竭或低血壓時轉加護病房。",
+    "consultation": [
+      "心臟內科",
+      "營養師",
+      "臨床藥學"
+    ],
+    "followUp": [
+      "穩定後優化心衰竭藥物並教育低鹽與體重監測。",
+      "安排出院後早期回診與檢驗追蹤。"
+    ],
+    "redFlags": [
+      "血氧下降、無法平躺或意識改變",
+      "胸痛、低血壓或尿量驟減"
+    ],
+    "avoid": [
+      "未監測腎功能與電解質大量利尿",
+      "出院未確認體重與服藥計畫"
+    ]
+  },
+  "explanation": "端坐呼吸、水腫與體重驟增合併射出分率降低，符合HFrEF急性失代償；住院重點是解除鬱血、尋找誘因並在穩定後優化長期治療。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+      "publisher": "American Heart Association / American College of Cardiology / Heart Failure Society of America",
+      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（cardiology視角，L2）：初審revise（來源換2022 HF指引），修正後重審pass。診斷由線索支持、鑑別含must-not-miss、處置與disposition安全、來源與診斷對應。非真人醫學審核。詳見docs/reviews/batch-01-part-09.md。"
+  }
+}

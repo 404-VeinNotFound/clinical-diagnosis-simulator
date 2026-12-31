@@ -4,7 +4,7 @@
   "setting": "inpatient",
   "title": "心衰竭利尿中腎功能上升仍充血",
   "chiefComplaint": "心臟衰竭住院利尿，喘還沒完全好，醫師說腎功能又變差。",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "targetRoles": [
     "physician",
     "nurse",
@@ -125,29 +125,45 @@
       "id": "inpatient-catalog-cardiorenal-syndrome-diff-1",
       "name": "腎前性AKI",
       "mustNotMiss": false,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "利尿後肌酸酐上升"
+      ],
+      "opposingFeatures": [
+        "仍有頸靜脈怒張、水腫與肺充血，靜脈充血本身可致腎損傷"
+      ]
     },
     {
       "id": "inpatient-catalog-cardiorenal-syndrome-diff-2",
       "name": "ATN",
       "mustNotMiss": true,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "肌酸酐上升、尿量反應普通"
+      ],
+      "opposingFeatures": [
+        "無休克或腎毒性暴露，灌流相對穩定"
+      ]
     },
     {
       "id": "inpatient-catalog-cardiorenal-syndrome-diff-3",
       "name": "阻塞",
       "mustNotMiss": false,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "尿量減少"
+      ],
+      "opposingFeatures": [
+        "超音波無水腎、膀胱未脹"
+      ]
     },
     {
       "id": "inpatient-catalog-cardiorenal-syndrome-diff-4",
       "name": "藥物腎毒性",
       "mustNotMiss": true,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "住院用藥需核對"
+      ],
+      "opposingFeatures": [
+        "時間軸與充血及利尿反應更吻合，仍須逐項核對藥物"
+      ]
     }
   ],
   "diagnosis": {
@@ -251,13 +267,13 @@
   "explanation": "心衰竭病人仍有頸靜脈怒張、水腫與肺充血時，靜脈充血本身會使腎功能惡化；利尿過程中肌酸酐上升不必然代表應停止去充血。需區分腎前性損傷、腎小管壞死、阻塞與藥物腎毒性，並以尿鈉、體重與充血徵象共同判斷，心腎共照與電解質監測是關鍵。",
   "sources": [
     {
-      "title": "KDIGO Guidelines on AKI",
-      "publisher": "KDIGO",
-      "url": "https://kdigo.org/wp-content/uploads/2017/04/KDIGO-AKI-Guideline_Cass-2014.pdf",
-      "sourceRegion": "global",
+      "title": "2026 Expert Consensus on the Clinical Diagnosis and Management of Cardiorenal Syndrome: TSOC and TSN Part II",
+      "publisher": "Acta Cardiologica Sinica / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13809836/",
+      "sourceRegion": "taiwan",
       "evidenceType": "guideline",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+      "accessedAt": "2026-12-31",
+      "notes": "來源與本案診斷、關鍵檢查或初始處置直接對應；病例為合成原創敘述。"
     }
   ],
   "provenance": {
@@ -266,9 +282,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（非真人醫師）2026-12-31：以 nephrology 視角逐案審核，revise 修正後複審 pass。來源由舊 KDIGO AKI 改為台灣心腎症候群共識；補齊鑑別特徵。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

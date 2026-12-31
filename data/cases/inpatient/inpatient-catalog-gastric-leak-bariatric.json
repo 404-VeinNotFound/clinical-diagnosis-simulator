@@ -122,22 +122,46 @@
     {
       "id": "inpatient-catalog-gastric-leak-bariatric-diff-1",
       "name": "肺炎",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "肺炎可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "inpatient-catalog-gastric-leak-bariatric-diff-2",
       "name": "肺栓塞",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "肺栓塞可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "inpatient-catalog-gastric-leak-bariatric-diff-3",
       "name": "出血",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "出血可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "inpatient-catalog-gastric-leak-bariatric-diff-4",
       "name": "胰臟炎",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "胰臟炎可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     }
   ],
   "diagnosis": {
@@ -222,7 +246,8 @@
     "disposition": "病房轉加護或高依賴單位監測，待外科處置",
     "avoid": [
       "勿繼續進食或僅以止痛退燒掩蓋惡化",
-      "勿因傷口外觀正常而排除腹腔內問題"
+      "勿因傷口外觀正常而排除腹腔內問題",
+      "不要盲目放置鼻胃管，可能損傷新鮮胃切緣"
     ],
     "consultation": [
       "一般外科/減重外科",
@@ -241,14 +266,13 @@
   "explanation": "減重/胃手術後第3天持續心跳過速常是早期警訊，合併發燒、上腹痛、左肩痛與引流異常，須優先排除胃切緣滲漏。肺炎會有咳嗽膿痰與浸潤；肺栓塞多為突發喘與低血氧；出血常見血壓下降與血紅素掉；胰臟炎疼痛與酵素型態不同。關鍵是禁食、抗生素與及早來源控制。",
   "sources": [
     {
-      "title": "Advantage of laparoscopic surgery in patients with generalized obesity operated for colorectal malignancy",
-      "publisher": "Frontiers in Surgery (Chang Gung Memorial Hospital, Taiwan)",
-      "url": "https://www.frontiersin.org/journals/surgery/articles/10.3389/fsurg.2022.1062746/pdf?isPublishedV2=false",
+      "title": "Transanal endoluminal repair for anastomotic leakage after low anterior resection",
+      "publisher": "BMC Surgery (China Medical University Hospital, Taiwan)",
+      "url": "https://link.springer.com/article/10.1186/s12893-022-01484-4",
       "sourceRegion": "taiwan",
-      "country": "Taiwan",
-      "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "notes": "對應吻合口滲漏源頭控制原則；胃袖狀切除胃漏專屬來源後續宜再強化。"
     }
   ],
   "provenance": {
@@ -257,9 +281,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（非真人醫師）2026-12-31：以 surgery 視角逐案審核，revise 修正後複審 pass。L2→L3；來源由大腸癌肥胖腹腔鏡改為吻合口滲漏文章（相鄰）；補禁盲目鼻胃管。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

@@ -1,0 +1,301 @@
+{
+  "id": "b01p04-29-inpatient-hyperglycemia-t2d",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院血糖高與口渴多尿",
+  "chiefComplaint": "住院檢查血糖很高，最近口渴、多尿、體重下降。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "family-medicine",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "第二型糖尿病",
+    "住院高血糖"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      65
+    ],
+    "sex": "male",
+    "background": [
+      "高血壓",
+      "肥胖",
+      "肺炎"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院檢查血糖很高，最近口渴、多尿、體重下降。",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.8
+      ],
+      "hr": [
+        80,
+        105
+      ],
+      "sbp": [
+        135,
+        160
+      ],
+      "dbp": [
+        80,
+        100
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "口渴、多尿、夜尿，體重下降，視力模糊。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數月症狀，肺炎住院發現高血糖。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、肥胖、家族糖尿病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無類固醇長期使用。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "倦怠，無腹痛深呼吸。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，肺部輕囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，腰圍大。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚乾燥，足部無潰瘍。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "stress-hyperglycemia",
+      "name": "壓力性高血糖",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "住院感染可升血糖"
+      ],
+      "opposingFeatures": [
+        "HbA1c 高與症狀支持糖尿病"
+      ]
+    },
+    {
+      "id": "type1-diabetes",
+      "name": "第一型糖尿病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "多尿體重下降可見"
+      ],
+      "opposingFeatures": [
+        "年齡體型與無酮症較支持第二型"
+      ]
+    },
+    {
+      "id": "steroid-hyperglycemia",
+      "name": "類固醇高血糖",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "住院用藥可誘發"
+      ],
+      "opposingFeatures": [
+        "症狀在用藥前已存在"
+      ]
+    },
+    {
+      "id": "pancreatitis-diabetes",
+      "name": "胰臟炎相關糖尿病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "高血糖可見"
+      ],
+      "opposingFeatures": [
+        "無胰臟炎病史"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "new-t2d-inpatient-hyperglycemia",
+    "name": "新診斷第二型糖尿病合併住院高血糖",
+    "englishName": "Newly diagnosed type 2 diabetes with inpatient hyperglycemia",
+    "keyClues": [
+      "口渴多尿體重下降",
+      "血糖與 HbA1c 明顯上升",
+      "無酮酸中毒徵象"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血糖與 HbA1c",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "兩者明顯上升",
+      "interpretation": "證實慢性高血糖"
+    },
+    {
+      "id": "test-2",
+      "name": "酮體酸鹼電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無酮酸中毒",
+      "interpretation": "排除急症"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能尿蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輕度異常待追蹤",
+      "interpretation": "併發症篩檢"
+    },
+    {
+      "id": "test-4",
+      "name": "血脂血壓評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血脂異常",
+      "interpretation": "心血管風險"
+    },
+    {
+      "id": "test-5",
+      "name": "眼底與足部檢查",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "安排門診",
+      "interpretation": "併發症篩檢"
+    },
+    {
+      "id": "test-6",
+      "name": "感染評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "肺炎改善中",
+      "interpretation": "住院血糖誘因"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "住院期間依血糖與進食狀況使用胰島素策略並監測低血糖。",
+      "糖尿病教育、飲食與出院藥物計畫。",
+      "篩檢腎臟、眼底、足部與心血管風險。"
+    ],
+    "avoid": [
+      "不要只用滑動式胰島素而無基礎計畫。",
+      "不要出院未安排追蹤與血糖監測。"
+    ],
+    "consultation": [
+      "內分泌科",
+      "糖尿病衛教師",
+      "營養師"
+    ],
+    "disposition": "住院穩定感染與血糖後門診追蹤。",
+    "followUp": [
+      "HbA1c 與併發症追蹤",
+      "生活型態與心腎保護治療"
+    ],
+    "redFlags": [
+      "腹痛、深呼吸或意識改變",
+      "持續嘔吐脫水",
+      "低血糖症狀"
+    ]
+  },
+  "explanation": "住院高血糖需區分壓力性與既有糖尿病，HbA1c 與症狀可確認新診斷第二型糖尿病並啟動併發症篩檢。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes—2026",
+      "publisher": "American Diabetes Association",
+      "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S339/163925/16-Diabetes-Care-in-the-Hospital-Standards-of-Care",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (內分泌 perspective; not human review): revise→pass. 來源為醫院衛教頁；換 ADA 住院糖尿病標準 2026。新診斷 T2D 排除酮酸、基礎胰島素策略與併發症篩檢正確。Difficulty L1 / endocrinology appropriate."
+  }
+}

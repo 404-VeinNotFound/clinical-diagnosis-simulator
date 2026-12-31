@@ -1,0 +1,305 @@
+{
+  "id": "b01p09-37-aki-on-ckd-dialysis-decision",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "感染後尿量驟減與酸中毒",
+  "chiefComplaint": "住院治療感染後尿越來越少，呼吸變喘，醫師說腎功能急速惡化。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "critical-care",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "急性腎損傷",
+    "慢性腎臟病",
+    "透析評估"
+  ],
+  "patient": {
+    "ageRange": [
+      68,
+      88
+    ],
+    "sex": "male",
+    "background": [
+      "慢性腎臟病",
+      "糖尿病",
+      "高血壓"
+    ],
+    "medications": [
+      "抗生素",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院治療感染後尿越來越少，呼吸變喘，醫師說腎功能急速惡化。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        96,
+        122
+      ],
+      "sbp": [
+        94,
+        122
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "尿量驟減、疲倦、噁心與呼吸喘。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "感染住院數日後腎功能快速惡化。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "慢性腎臟病、糖尿病與高血壓。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "近期低血壓、使用抗生素與利尿劑。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無血尿、腰痛或排尿困難。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸快、血氧略低，血壓偏低。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，膀胱未脹大。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "下肢水腫，肺底濕囉音。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "ckd-progression",
+      "name": "慢性腎病自然進展",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "腎功能下降"
+      ],
+      "opposingFeatures": [
+        "數日驟變與尿量減少支持急性損傷"
+      ]
+    },
+    {
+      "id": "urinary-obstruction",
+      "name": "泌尿道阻塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "尿量減少"
+      ],
+      "opposingFeatures": [
+        "超音波排除"
+      ]
+    },
+    {
+      "id": "atn",
+      "name": "急性腎小管壞死",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "感染後腎功能惡化"
+      ],
+      "opposingFeatures": [
+        "可為AKI機制之一"
+      ]
+    },
+    {
+      "id": "cardiorenal",
+      "name": "心腎症候群",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "呼吸喘與腎功能惡化"
+      ],
+      "opposingFeatures": [
+        "感染與低灌流為主要誘因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "aki-on-ckd",
+    "name": "慢性腎臟病合併急性腎損傷",
+    "englishName": "Acute kidney injury on CKD",
+    "keyClues": [
+      "感染與低灌流後尿量驟減",
+      "肌酸酐快速上升合併酸中毒",
+      "需評估透析適應症與可逆原因"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "腎功能與電解質趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐快速上升，鉀上升、碳酸氫根下降。",
+      "interpretation": "AKI分期與透析評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "尿液分析與沉渣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "顆粒圓柱體線索。",
+      "interpretation": "腎小管損傷評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "腎臟略小，無水腎。",
+      "interpretation": "排除阻塞並支持慢性背景。"
+    },
+    {
+      "id": "test-4",
+      "name": "血氣與乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "代謝性酸中毒，乳酸下降中。",
+      "interpretation": "嚴重度評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "心電圖",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "高鉀變化監測。",
+      "interpretation": "安全評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "藥物與灌流評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "核對腎毒性藥物與血壓趨勢。",
+      "interpretation": "尋找可逆原因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "停止或調整腎毒性藥物，優化灌流與感染治療。",
+      "監測鉀、酸中毒、容量與尿量，腎臟科評估透析適應症。",
+      "嚴格出入量與每日體重，避免容量過負荷。"
+    ],
+    "disposition": "住院監測，必要時加護病房與腎臟替代治療。",
+    "consultation": [
+      "腎臟科",
+      "重症醫學科",
+      "臨床藥學"
+    ],
+    "followUp": [
+      "追蹤腎功能恢復與藥物重啟時機。",
+      "出院後腎臟科追蹤與用藥教育。"
+    ],
+    "redFlags": [
+      "難治高鉀、酸中毒、肺水腫或意識惡化",
+      "無尿持續或尿毒併發症"
+    ],
+    "avoid": [
+      "持續使用腎毒性藥物不調整",
+      "只補液不評估肺水腫"
+    ]
+  },
+  "explanation": "慢性腎病病人感染後尿量驟減與肌酸酐快速上升，符合AKI on CKD；處置需處理可逆原因並依高鉀、酸中毒與容量狀態評估透析。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The Japanese Clinical Practice Guideline for acute kidney injury 2016",
+      "publisher": "Japanese Society of Nephrology and collaborating societies",
+      "url": "https://link.springer.com/article/10.1186/s41100-018-0177-4",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（nephrology視角，L4）：初審pass。診斷由線索支持、鑑別含must-not-miss、處置與disposition安全、來源與診斷對應。非真人醫學審核。詳見docs/reviews/batch-01-part-09.md。"
+  }
+}

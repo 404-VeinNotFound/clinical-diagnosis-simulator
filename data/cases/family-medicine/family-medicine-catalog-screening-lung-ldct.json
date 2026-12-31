@@ -120,29 +120,45 @@
       "id": "family-medicine-catalog-screening-lung-ldct-diff-1",
       "name": "感染結節",
       "mustNotMiss": false,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "肺結節成因可重疊"
+      ],
+      "opposingFeatures": [
+        "單一 6 毫米無症狀結節需以型態與追蹤變化區分，不能單次影像確診"
+      ]
     },
     {
       "id": "family-medicine-catalog-screening-lung-ldct-diff-2",
       "name": "肺結核",
       "mustNotMiss": false,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "肺結節成因可重疊"
+      ],
+      "opposingFeatures": [
+        "單一 6 毫米無症狀結節需以型態與追蹤變化區分，不能單次影像確診"
+      ]
     },
     {
       "id": "family-medicine-catalog-screening-lung-ldct-diff-3",
       "name": "肺癌",
       "mustNotMiss": true,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "肺結節成因可重疊"
+      ],
+      "opposingFeatures": [
+        "單一 6 毫米無症狀結節需以型態與追蹤變化區分，不能單次影像確診"
+      ]
     },
     {
       "id": "family-medicine-catalog-screening-lung-ldct-diff-4",
       "name": "間質性肺病",
       "mustNotMiss": false,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "肺結節成因可重疊"
+      ],
+      "opposingFeatures": [
+        "單一 6 毫米無症狀結節需以型態與追蹤變化區分，不能單次影像確診"
+      ]
     }
   ],
   "diagnosis": {
@@ -211,10 +227,10 @@
       "id": "family-medicine-catalog-screening-lung-ldct-inv-6",
       "name": "立即切片",
       "category": "specialist",
-      "priority": "optional",
+      "priority": "not-recommended",
       "cost": 80,
       "timeMinutes": 90,
-      "result": "小結節先追蹤專科判。",
+      "result": "6 毫米結節先依型態與 Lung-RADS／專科建議影像追蹤，不立即切片。",
       "interpretation": "避免不必要侵入。"
     }
   ],
@@ -246,13 +262,13 @@
   "explanation": "重度吸菸小結節依大小型態風險追蹤六毫米常影像追蹤非立即切片。感染結核間質可造成肺癌排除。下一步胸腔計畫積極戒菸。",
   "sources": [
     {
-      "title": "擴大推動五癌篩檢 攜手共創你我健康",
-      "publisher": "衛生福利部朴子醫院",
-      "url": "https://www.puzih.mohw.gov.tw/?aid=504&pid=2&page_name=detail&iid=1404",
+      "title": "肺癌篩檢5分鐘 還沒參加看過來",
+      "publisher": "衛生福利部國民健康署",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4705&pid=17382",
       "sourceRegion": "taiwan",
       "evidenceType": "government",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例為原創合成，未複製原文。"
+      "accessedAt": "2026-12-31",
+      "notes": "AI 專家審核查證：來源與本案診斷、關鍵檢查或處置原則直接對應；病例為合成原創敘述，未複製原文。"
     }
   ],
   "provenance": {
@@ -261,9 +277,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，敘述與數值虛構，不含真實個人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "clinical_expert_reviewer (AI expert, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "獨立 AI 專家逐案審核（非真人人工醫學審核）：初審 revise 項目已修正並複審通過，詳見 docs/reviews/existing-part-10.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

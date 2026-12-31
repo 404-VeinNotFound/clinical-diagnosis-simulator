@@ -2,7 +2,7 @@
   "id": "family-medicine-zoster-001",
   "version": 1,
   "setting": "family-medicine",
-  "title": "帶狀皰疹",
+  "title": "單側胸背灼熱痛後成群水泡",
   "chiefComplaint": "「醫生，我右邊胸口到背後這幾天像被火燒又像電擊一樣痛，今天早上突然長出一整排紅疹跟水泡！」",
   "difficulty": "intermediate",
   "targetRoles": [
@@ -115,22 +115,46 @@
     {
       "id": "ami",
       "name": "急性心肌梗塞",
-      "mustNotMiss": false
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "出疹前胸痛可模仿心臟痛"
+      ],
+      "opposingFeatures": [
+        "成群水泡沿單一皮節且不跨中線，ECG 無缺血"
+      ]
     },
     {
       "id": "pneumothorax",
-      "name": "自發性氣胸",
-      "mustNotMiss": false
+      "name": "單純疱疹",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "成群水泡"
+      ],
+      "opposingFeatures": [
+        "大片單一皮節分布與出疹前神經痛較支持帶狀疱疹"
+      ]
     },
     {
       "id": "cholecystitis",
-      "name": "急性膽囊炎",
-      "mustNotMiss": false
+      "name": "接觸性皮膚炎／蜂窩性組織炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "紅疹水泡或疼痛"
+      ],
+      "opposingFeatures": [
+        "嚴格單側皮節、不跨中線且無擴散性紅熱"
+      ]
     },
     {
       "id": "gout",
-      "name": "痛風性關節炎",
-      "mustNotMiss": false
+      "name": "眼部帶狀疱疹",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "三叉神經眼支受累時可危及視力"
+      ],
+      "opposingFeatures": [
+        "本案為胸部皮節，仍須檢查臉部與眼部有無病灶"
+      ]
     }
   ],
   "diagnosis": {
@@ -151,7 +175,7 @@
       "priority": "optional",
       "cost": 15,
       "result": "WBC 7,200 /μL，Hb 13.9 g/dL，CRP 0.4 mg/dL，皆正常。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "大致正常，不支持全身細菌感染。"
     },
     {
       "id": "biochem",
@@ -160,7 +184,7 @@
       "priority": "optional",
       "cost": 20,
       "result": "肝腎功能、血糖及心肌酵素皆正常。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "肝腎與血糖正常，作為抗病毒藥安全基線；心肌酵素正常。"
     },
     {
       "id": "urine",
@@ -169,7 +193,7 @@
       "priority": "optional",
       "cost": 15,
       "result": "正常。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "正常。"
     },
     {
       "id": "ecg",
@@ -178,7 +202,7 @@
       "priority": "optional",
       "cost": 15,
       "result": "正常竇性心律，無缺血變化。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "無缺血變化，較不支持心肌梗塞。"
     },
     {
       "id": "cxr",
@@ -187,7 +211,7 @@
       "priority": "optional",
       "cost": 20,
       "result": "心肺野正常。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "心肺野正常，較不支持氣胸或肺炎。"
     },
     {
       "id": "imaging",
@@ -196,38 +220,73 @@
       "priority": "optional",
       "cost": 25,
       "result": "無需特殊影像學檢查，臨床視診即可確診。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "典型皮節水泡可臨床診斷，不需常規影像。"
     }
   ],
   "management": {
     "immediate": [
-      "發疹 72 小時內儘早給予口服抗病毒藥物（如 Valacyclovir 或 Acyclovir）以縮短病程並降低皰疹後神經痛風險，合併神經痛止痛藥與傷口照護。"
+      "發疹 72 小時內儘早口服抗病毒藥；超過 72 小時若仍有新水泡、眼部受累或免疫抑制仍應治療",
+      "依腎功能調整抗病毒藥，合併止痛、傷口照護與保持病灶清潔覆蓋",
+      "檢查臉部、鼻尖與眼睛，免疫狀態與疫苗史一併評估"
     ],
-    "avoid": [],
+    "avoid": [
+      "避免抓破水泡或塗抹刺激性偏方",
+      "避免單用類固醇而未合併抗病毒治療",
+      "病灶結痂前避免直接接觸孕婦、新生兒與免疫抑制者"
+    ],
     "consultation": [
-      "皮膚科 / 神經內科"
+      "皮膚科",
+      "眼科（臉部／眼部病灶或視力症狀時）"
     ],
-    "disposition": "待依新版玩法與臨床 review 補齊",
-    "followUp": [],
+    "disposition": "門診治療與追蹤；眼部受累、播散性病灶或免疫抑制者急診／專科評估",
+    "followUp": [
+      "追蹤疼痛、水泡結痂與皰疹後神經痛",
+      "痊癒後依年齡與免疫狀態討論帶狀疱疹疫苗"
+    ],
     "redFlags": [
-      "出疹前數日即出現單側灼熱/電擊般神經痛",
-      "成群水泡沿單一皮節帶狀分布，不跨越身體中線",
-      "近期熬夜壓力大與兒童期水痘病史"
+      "眼痛、視力下降或鼻尖水泡",
+      "水泡播散、發燒或皮膚紅腫擴大",
+      "疼痛加劇或免疫抑制狀態"
     ]
   },
-  "explanation": "帶狀皰疹（俗稱皮蛇）是潛伏於感覺神經節的水痘-帶狀皰疹病毒 (VZV) 再度活化所致。單側皮節分布的成群水泡為極具特異性的診斷依據。",
+  "explanation": "出疹前數日單側灼熱電擊痛，隨後成群水泡沿單一胸部皮節分布且不跨中線，符合水痘-帶狀疱疹病毒再活化。心肌梗塞需以 ECG 排除出疹前胸痛；單純疱疹與皮膚炎分布不同。早期抗病毒、止痛、傷口照護與眼部檢查是重點。",
   "scoring": {
     "actionPoints": 100
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "Clinical Features of Shingles (Herpes Zoster)",
+      "publisher": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/shingles/hcp/clinical-signs/index.html",
+      "sourceRegion": "us",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
   "provenance": {
     "origin": "migrated-prototype",
     "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
     "deidentified": true
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "clinical_expert_reviewer (AI expert, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "獨立 AI 專家逐案審核（非真人人工醫學審核）：初審 revise 項目已修正並複審通過，詳見 docs/reviews/existing-part-10.md。"
+  },
+  "difficultyLevel": "L3",
+  "primarySpecialty": "dermatology",
+  "secondarySpecialties": [
+    "neurology",
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

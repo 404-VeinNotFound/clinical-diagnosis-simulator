@@ -1,0 +1,304 @@
+{
+  "id": "b01p06-031-vascular-dementia-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "中風後記性與做事能力變差",
+  "chiefComplaint": "住院復健中，常忘記指令、判斷變差",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "neurology",
+  "secondarySpecialties": [
+    "psychiatry",
+    "geriatrics"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "neurology",
+    "vascular-dementia",
+    "stroke"
+  ],
+  "patient": {
+    "ageRange": [
+      74,
+      82
+    ],
+    "sex": "male",
+    "background": [
+      "高血壓",
+      "糖尿病",
+      "多次腦中風"
+    ],
+    "medications": [
+      "抗血小板藥物",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "78歲男性多次小中風後，認知階梯式下降，步態不穩。",
+    "vitals": {
+      "temp": [
+        36.4,
+        36.9
+      ],
+      "hr": [
+        72,
+        88
+      ],
+      "sbp": [
+        134,
+        152
+      ],
+      "dbp": [
+        72,
+        86
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "記憶、執行功能與步態變差"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "每次中風後階梯式退步"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "血管風險因子多年"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒感染"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "情緒淡漠、尿失禁偶發"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心律不整需評估，肺部清澈"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "執行功能差，步態緩慢，局灶神經徵象"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無皮疹水腫"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "vascular-dementia",
+      "name": "血管性失智症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "中風後階梯式認知下降"
+      ],
+      "opposingFeatures": [
+        "需排除譫妄與憂鬱"
+      ]
+    },
+    {
+      "id": "alzheimer-disease",
+      "name": "阿茲海默症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "記憶下降"
+      ],
+      "opposingFeatures": [
+        "階梯式與步態執行功能明顯"
+      ]
+    },
+    {
+      "id": "delirium",
+      "name": "譫妄",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "住院認知差"
+      ],
+      "opposingFeatures": [
+        "病程慢性且注意力相對穩定"
+      ]
+    },
+    {
+      "id": "depression-pseudodementia",
+      "name": "憂鬱相關認知障礙",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "情緒淡漠"
+      ],
+      "opposingFeatures": [
+        "神經徵象與中風史"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "vascular-dementia",
+    "name": "血管性失智症",
+    "englishName": "Vascular dementia",
+    "keyClues": [
+      "多次中風",
+      "階梯式退步",
+      "執行功能與步態受損"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "認知功能評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "執行功能與處理速度明顯下降",
+      "interpretation": "失智型態評估"
+    },
+    {
+      "id": "test-2",
+      "name": "腦部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "多發梗塞與白質病變",
+      "interpretation": "支持血管性病因"
+    },
+    {
+      "id": "test-3",
+      "name": "甲狀腺與維生素B12",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無明顯異常",
+      "interpretation": "排除可逆原因"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖與血管風險評估",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "評估心房顫動與血壓血脂",
+      "interpretation": "次級預防"
+    },
+    {
+      "id": "test-5",
+      "name": "憂鬱與譫妄篩檢",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "輕度憂鬱症狀，無譫妄",
+      "interpretation": "共病處理"
+    },
+    {
+      "id": "test-6",
+      "name": "功能與照顧需求評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "日常生活需協助",
+      "interpretation": "復健與支持計畫"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "控制血管風險因子並檢視抗血栓治療",
+      "復健、認知訓練與跌倒防護",
+      "照顧者衛教與安全評估"
+    ],
+    "disposition": "住院復健後門診追蹤",
+    "consultation": [
+      "神經科",
+      "復健科",
+      "精神科（必要時）"
+    ],
+    "followUp": [
+      "認知、功能、血壓與中風預防追蹤"
+    ],
+    "avoid": [
+      "把所有認知下降歸因老化",
+      "忽略憂鬱與藥物影響"
+    ],
+    "redFlags": [
+      "突然神經缺損或意識改變",
+      "跌倒外傷或走失"
+    ]
+  },
+  "explanation": "多次中風後階梯式認知與執行功能下降指向血管性失智，重點是次級預防與功能支持。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "血管性失智症的診斷及照顧",
+      "publisher": "National Taiwan University Hospital, Department of Neurology",
+      "url": "https://www.ntuh.gov.tw/neur/content?id=pag-r1914m8e7xeb",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 多次中風階梯式退步執行功能/步態受損；排譫妄憂鬱、次級預防。修正/問題：難度上修。來源：台大醫院血管性失智頁直接對應。Not human-reviewed."
+  }
+}

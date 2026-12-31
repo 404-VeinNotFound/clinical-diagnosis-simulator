@@ -1,0 +1,274 @@
+{
+  "id": "b01p01-urticaria-angioedema-observation",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "全身癢腫嘴唇也腫",
+  "chiefComplaint": "住院觀察中全身風疹塊，嘴唇和舌頭慢慢腫起來。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "dermatology",
+  "secondarySpecialties": [
+    "allergy-immunology",
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "蕁麻疹",
+    "血管性水腫",
+    "氣道觀察"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      60
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "全身風疹塊合併嘴唇舌頭腫脹，喉嚨微緊。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        92,
+        116
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "全身癢、風疹塊，嘴唇舌頭腫。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "新藥後數小時出現，逐漸加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓使用ACE抑制劑，另有新抗生素。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "晚餐海鮮，過去無嚴重過敏。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "輕微喉嚨緊，無喘鳴。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓正常，心率稍快，血氧正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，說話稍含糊。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "多處風疹塊，嘴唇與舌頭腫脹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b01p01-urticaria-angioedema-observation-d1",
+      "name": "過敏性休克",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-urticaria-angioedema-observation-d2",
+      "name": "ACE抑制劑血管性水腫",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-urticaria-angioedema-observation-d3",
+      "name": "遺傳性血管性水腫",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b01p01-urticaria-angioedema-observation-d4",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b01p01-urticaria-angioedema-airway-observation",
+    "name": "蕁麻疹合併血管性水腫的氣道觀察決策",
+    "englishName": "Urticaria with angioedema: airway observation decisions",
+    "keyClues": [
+      "風疹塊合併嘴唇舌頭腫脹",
+      "氣道受壓風險需連續評估",
+      "藥物或食物誘因需核對"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "氣道與生命徵象監測",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無喘鳴，血氧正常，但舌腫進展。",
+      "interpretation": "需密切觀察。"
+    },
+    {
+      "id": "test-2",
+      "name": "用藥與食物時間軸",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "新抗生素與海鮮時間接近，ACE抑制劑長期使用。",
+      "interpretation": "誘因不只一個。"
+    },
+    {
+      "id": "test-3",
+      "name": "CBC與嗜酸性球",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "嗜酸性球輕度上升。",
+      "interpretation": "過敏反應線索。"
+    },
+    {
+      "id": "test-4",
+      "name": "補體評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "若反覆無風疹塊水腫再安排。",
+      "interpretation": "遺傳性血管性水腫鑑別。"
+    },
+    {
+      "id": "test-5",
+      "name": "皮膚檢查",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "風疹塊可消退，無水泡或疼痛。",
+      "interpretation": "較像蕁麻疹。"
+    },
+    {
+      "id": "test-6",
+      "name": "過敏紀錄核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "過去藥物疹未詳記。",
+      "interpretation": "需補完整紀錄。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即氣道評估與連續監測，準備過敏性休克處置",
+      "停用高度懷疑新藥；舌腫進展合併喉嚨緊時立即肌肉注射腎上腺素，不等待抗組織胺效果，並準備進階氣道",
+      "會診過敏專科，討論ACE抑制劑是否停用"
+    ],
+    "disposition": "住院或急診觀察至腫脹明確消退；氣道症狀進展需加護。",
+    "avoid": [
+      "避免只給抗組織胺就出院不觀察舌腫",
+      "避免再次暴露未記錄的懷疑藥物"
+    ],
+    "consultation": [
+      "過敏免疫科",
+      "耳鼻喉科（氣道需求）"
+    ],
+    "followUp": [
+      "過敏紀錄與緊急處置衛教",
+      "追蹤風疹塊是否超過六週"
+    ],
+    "redFlags": [
+      "喉嚨緊、喘鳴或血氧下降",
+      "血壓下降、頭暈",
+      "舌腫快速擴大"
+    ]
+  },
+  "explanation": "蕁麻疹合併舌頭腫脹的重點是氣道與過敏性休克風險；誘因核對與觀察時間不可省略。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Taiwanese dermatological association consensus for the definition, classification, diagnosis, and management of urticaria: A 2021 update",
+      "publisher": "Journal of the Formosan Medical Association / DOAJ",
+      "url": "https://doaj.org/article/5e0a75524d95450881c4fb4df17f70c2",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (過敏免疫／急診氣道 perspective; not human review): revise→pass. 舌腫進展+喉嚨緊僅寫腎上腺素評估不足；改立即肌肉注射腎上腺素不待抗組織胺。氣道觀察、誘因時間軸與 ACE 抑制劑討論正確。Difficulty L2 / dermatology appropriate."
+  }
+}

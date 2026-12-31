@@ -4,7 +4,7 @@
   "setting": "inpatient",
   "title": "廣效抗生素壓不住的術後發燒",
   "chiefComplaint": "術後兩週、中心導管留置中，換了廣效抗生素還是每天燒，病人說看東西有黑點。",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "targetRoles": [
     "physician",
     "nurse",
@@ -39,7 +39,7 @@
     "vitals": {
       "temp": [
         38.4,
-        39.0
+        39
       ],
       "hr": [
         102,
@@ -203,11 +203,11 @@
       "id": "inv3",
       "name": "心臟超音波",
       "category": "cardiac",
-      "priority": "essential",
+      "priority": "useful",
       "cost": 20,
       "timeMinutes": 30,
       "result": "瓣膜無明顯贅生物，心功能正常。",
-      "interpretation": "排除心內膜炎等深部播散病灶。"
+      "interpretation": "持續念珠菌血症、新心雜音或栓塞徵象時評估心內膜炎；不延誤抗黴菌與拔管。"
     },
     {
       "id": "inv4",
@@ -242,8 +242,8 @@
   ],
   "management": {
     "immediate": [
-      "立即會診感染科並開始抗黴菌治療，依菌種與眼部侵犯調整藥物。",
-      "儘速移除或更換中心導管，並送導管尖端培養。",
+      "立即會診感染科並開始抗黴菌治療（初始通常echinocandin）；若眼部侵犯，依感染科／眼科調整為眼內穿透較佳藥物，勿只靠echinocandin處理眼病灶。",
+      "儘速移除或更換疑似來源之中心導管（可安全移除時），勿保留原導管繼續輸注全靜脈營養。",
       "安排眼底與心臟超音波尋找深部播散病灶，重複血液培養確認清除。"
     ],
     "avoid": [
@@ -272,14 +272,14 @@
   },
   "sources": [
     {
-      "title": "抗生素管理與感染管制(IPCAS)指標執行手冊",
-      "publisher": "衛生福利部疾病管制署",
-      "url": "http://www.cdc.gov.tw/Uploads/71047aef-99d7-416d-9297-999206618a4d.pdf",
-      "sourceRegion": "taiwan",
-      "evidenceType": "government",
-      "accessedAt": "2026-12-20",
-      "country": "Taiwan",
-      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+      "title": "Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by the Infectious Diseases Society of America",
+      "publisher": "Infectious Diseases Society of America",
+      "url": "https://www.idsociety.org/globalassets/idsa/practice-guidelines/clinical-practice-guideline-for-the-management-of-candidiasis-2016-update-by-the-infectious-diseases-society-of-america.pdf",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "直接支持念珠菌血症：非嗜中性球低下者初始echinocandin、儘早移除疑似來源之中心導管、第一週內散瞳眼底檢查、重複血培養至清除；眼部侵犯需依專科調整藥物（echinocandin眼內穿透不足）。病例為合成原創。",
+      "country": "United States"
     }
   ],
   "provenance": {
@@ -288,8 +288,22 @@
     "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill) — not a human physician"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：原 reject（來源錯置／不可信）→ 換上允許地區直接來源並完成臨床修正後複審 pass。感染科視角：TPN、中心導管、廣效抗生素與酵母菌血培養／眼部病灶一致；拔管、抗黴菌與深部病灶搜尋正確。 難度 L2 / infectious-disease 適當。非真人醫師人工審核。"
+  },
+  "difficultyLevel": "L2",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "surgery"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

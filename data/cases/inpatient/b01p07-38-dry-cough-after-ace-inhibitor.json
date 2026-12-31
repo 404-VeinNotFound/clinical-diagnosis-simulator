@@ -1,0 +1,304 @@
+{
+  "id": "b01p07-38-dry-cough-after-ace-inhibitor",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "新降壓藥後持續乾咳",
+  "chiefComplaint": "住院調整降壓藥後乾咳不止，無發燒喘",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "cardiology",
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "medication-related",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "medication-safety",
+    "inpatient",
+    "L1",
+    "medication-related"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      68
+    ],
+    "sex": "female",
+    "background": [
+      "高血壓",
+      "糖尿病腎病變"
+    ],
+    "medications": [
+      "血管張力素轉化酶抑制劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "55至68歲病患，住院調整降壓藥後乾咳不止，無發燒喘。",
+    "vitals": {
+      "temp": [
+        36.4,
+        36.8
+      ],
+      "hr": [
+        78,
+        90
+      ],
+      "sbp": [
+        124,
+        140
+      ],
+      "dbp": [
+        73,
+        83
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "乾咳整天，夜間也咳，無痰"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "新降壓藥使用兩週後開始"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、糖尿病腎病變"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無感冒接觸、無吸菸"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無喘、無胸痛、無發燒"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓控制改善，肺部清晰"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "喉嚨輕微刺激，無皮疹水腫"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "呼吸道感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "咳嗽"
+      ],
+      "opposingFeatures": [
+        "無發燒痰液且與新藥時序相關"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "心臟衰竭",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "咳嗽喘"
+      ],
+      "opposingFeatures": [
+        "無端坐呼吸、水腫或肺充血"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "氣喘",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "乾咳"
+      ],
+      "opposingFeatures": [
+        "無喘鳴與夜間發作型態"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "胃食道逆流",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "乾咳"
+      ],
+      "opposingFeatures": [
+        "新藥時序更明確"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "dry-cough-after-ace-inhibitor",
+    "name": "血管張力素轉化酶抑制劑引起咳嗽",
+    "englishName": "ACE inhibitor-induced cough",
+    "keyClues": [
+      "新藥後持續乾咳",
+      "無感染或心衰竭徵象",
+      "停藥後改善預期"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "藥物時序核對",
+      "category": "medication-review",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "咳嗽於新藥後出現",
+      "interpretation": "不良反應因果評估第一步"
+    },
+    {
+      "id": "test-2",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "無肺炎或肺水腫",
+      "interpretation": "排除心肺原因"
+    },
+    {
+      "id": "test-3",
+      "name": "血氧與肺部評估",
+      "category": "monitoring",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "血氧正常",
+      "interpretation": "嚴重度評估"
+    },
+    {
+      "id": "test-4",
+      "name": "腎功能與鉀",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "穩定",
+      "interpretation": "降壓藥調整安全監測"
+    },
+    {
+      "id": "test-5",
+      "name": "尿白蛋白追蹤",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 90,
+      "result": "腎病變追蹤中",
+      "interpretation": "替代藥物需兼顧腎保護"
+    },
+    {
+      "id": "test-6",
+      "name": "不良反應通報紀錄",
+      "category": "planning",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "已記錄藥物、時序與處置",
+      "interpretation": "藥物安全通報與病歷警示"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "與醫師藥師討論停用或更換降壓藥物",
+      "記錄不良反應並依院內流程通報",
+      "監測血壓、腎功能與鉀變化",
+      "衛教血管性水腫警訊與就醫時機"
+    ],
+    "disposition": "住院觀察咳嗽與血壓，穩定後出院追蹤",
+    "consultation": [
+      "臨床藥師",
+      "心臟內科或腎臟科"
+    ],
+    "followUp": [
+      "咳嗽改善、血壓與腎功能追蹤",
+      "病歷藥物不良反應標註"
+    ],
+    "redFlags": [
+      "嘴唇舌頭腫脹或呼吸困難",
+      "喘、胸痛或咳血",
+      "血壓失控或尿量減少"
+    ],
+    "avoid": [
+      "只加止咳藥而忽略藥物時序",
+      "自行停藥後不追蹤血壓與腎功能"
+    ]
+  },
+  "explanation": "新藥後乾咳且無感染心肺徵象，指向藥物不良反應。決策包括因果評估、替代治療、病歷標註與通報，而非單純止咳。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Angiotensin-converting enzyme inhibitor induced cough compared with placebo and other antihypertensives: systematic review and network meta-analysis",
+      "publisher": "Journal of Clinical Hypertension / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10423763/",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31 (batch 1 part 07): pass after re-review. 來源換 ACEi 咳嗽系統性回顧（原不良反應通報法規不對應診斷） Not human-reviewed."
+  }
+}

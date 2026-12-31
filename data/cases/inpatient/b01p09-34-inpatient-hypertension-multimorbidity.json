@@ -1,0 +1,305 @@
+{
+  "id": "b01p09-34-inpatient-hypertension-multimorbidity",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院中血壓反覆偏高與多重共病",
+  "chiefComplaint": "住院這幾天血壓一直高，頭有點脹，我平常藥很多，怕吃錯。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "cardiology",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "高血壓",
+    "多重共病",
+    "用藥整合"
+  ],
+  "patient": {
+    "ageRange": [
+      66,
+      86
+    ],
+    "sex": "female",
+    "background": [
+      "高血壓",
+      "糖尿病",
+      "慢性腎臟病"
+    ],
+    "medications": [
+      "多種降血壓藥",
+      "降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院這幾天血壓一直高，頭有點脹，我平常藥很多，怕吃錯。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        158,
+        186
+      ],
+      "dbp": [
+        88,
+        108
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "頭脹、疲倦，無胸痛、呼吸困難或視力改變。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "住院數日血壓反覆偏高，居家紀錄也不穩定。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、糖尿病與慢性腎臟病，藥物種類多。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "近期使用止痛藥與含鹽飲食，睡眠差。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無肢體無力、說話困難或尿量驟減。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "正確袖帶與休息後血壓仍偏高，心跳穩定。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無神經缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "下肢輕度水腫，皮膚完整。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "hypertensive-emergency",
+      "name": "高血壓急症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "血壓高與頭脹"
+      ],
+      "opposingFeatures": [
+        "無胸痛、神經缺損或肺水腫"
+      ]
+    },
+    {
+      "id": "white-coat-effect",
+      "name": "白袍效應",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "住院血壓偏高"
+      ],
+      "opposingFeatures": [
+        "多次正確測量仍高"
+      ]
+    },
+    {
+      "id": "pain-anxiety",
+      "name": "疼痛焦慮導致血壓上升",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "住院不適"
+      ],
+      "opposingFeatures": [
+        "休息後仍偏高"
+      ]
+    },
+    {
+      "id": "secondary-hypertension",
+      "name": "次發性高血壓",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "血壓難控制"
+      ],
+      "opposingFeatures": [
+        "年長與長期高血壓，仍需基本評估"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "uncontrolled-hypertension-inpatient",
+    "name": "住院未控制高血壓",
+    "englishName": "Uncontrolled hypertension in inpatient with multimorbidity",
+    "keyClues": [
+      "住院期間血壓反覆偏高",
+      "多重共病與多重用藥增加調整複雜度",
+      "需正確測量並排除疼痛、焦慮與藥物因素"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "標準化血壓測量與趨勢",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "多次測量偏高。",
+      "interpretation": "避免單次數值誤判。"
+    },
+    {
+      "id": "test-2",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腎功能輕度下降，鉀需追蹤。",
+      "interpretation": "藥物調整安全。"
+    },
+    {
+      "id": "test-3",
+      "name": "尿液白蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "上升。",
+      "interpretation": "高血壓腎損傷評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖與心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "左心室肥厚線索。",
+      "interpretation": "靶器官損傷評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "血糖與血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "控制需加強。",
+      "interpretation": "心血管風險管理。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥核對",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "發現止痛藥與漏服問題。",
+      "interpretation": "多重用藥整合。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "以正確技術重測血壓，評估靶器官警訊。",
+      "核對藥物、疼痛、睡眠、鹽分與止痛藥影響。",
+      "依腎功能與共病調整降壓治療，避免過快下降。"
+    ],
+    "disposition": "住院觀察調整，出院後家庭醫學追蹤。",
+    "consultation": [
+      "心臟內科",
+      "臨床藥學",
+      "營養師"
+    ],
+    "followUp": [
+      "居家血壓紀錄與回診檢驗。",
+      "簡化藥物並建立服藥提醒。"
+    ],
+    "redFlags": [
+      "胸痛、呼吸困難、神經缺損或視力驟變",
+      "血壓驟升合併器官損傷症狀"
+    ],
+    "avoid": [
+      "依單次血壓大幅加藥",
+      "忽略止痛藥與漏服因素"
+    ]
+  },
+  "explanation": "多重共病住院病人血壓偏高，需先正確測量並排除疼痛、藥物與漏服，再依腎功能與靶器官狀態調整；家庭醫學整合用藥是關鍵。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Key Points of the 2019 Japanese Society of Hypertension Guidelines for the Management of Hypertension",
+      "publisher": "Korean Circulation Journal / Japanese Society of Hypertension",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6875598/",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（family-medicine視角，L2）：初審pass。診斷由線索支持、鑑別含must-not-miss、處置與disposition安全、來源與診斷對應。非真人醫學審核。詳見docs/reviews/batch-01-part-09.md。"
+  }
+}

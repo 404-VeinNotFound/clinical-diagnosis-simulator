@@ -4,7 +4,7 @@
   "setting": "family-medicine",
   "title": "停經兩年後突然陰道出血",
   "chiefComplaint": "「停經兩年了，昨天突然出血，量不多但嚇到我了。」",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "targetRoles": [
     "physician",
     "nurse",
@@ -180,7 +180,7 @@
       "cost": 30,
       "timeMinutes": 30,
       "result": "子宮內膜厚度增加，子宮大小正常，卵巢無明顯腫塊。",
-      "interpretation": "內膜增厚需進一步取樣評估。"
+      "interpretation": "內膜增厚（>4 mm）不能以萎縮解釋，須內膜取樣；即使 ≤4 mm，持續或復發出血仍需進一步評估。"
     },
     {
       "id": "investigation-2",
@@ -241,7 +241,8 @@
     ],
     "avoid": [
       "避免自行使用荷爾蒙或止血藥掩蓋出血",
-      "避免因出血停止而取消檢查"
+      "避免因出血停止而取消檢查",
+      "避免以抹片正常或出血自行停止取代內膜評估"
     ],
     "consultation": [
       "婦產科"
@@ -260,13 +261,13 @@
   "explanation": "停經後任何陰道出血都需視為警訊。萎縮性陰道炎與息肉常見，但子宮內膜癌不可漏，尤其合併肥胖與代謝風險。處置核心是快速婦科評估、經陰道超音波與內膜取樣，而非觀察等待。",
   "sources": [
     {
-      "title": "擴大推動五癌篩檢 攜手共創你我健康",
-      "publisher": "衛生福利部國民健康署",
-      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=19088",
-      "sourceRegion": "taiwan",
-      "evidenceType": "government",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+      "title": "ACOG Committee Opinion No. 734: The Role of Transvaginal Ultrasonography in Evaluating the Endometrium of Women With Postmenopausal Bleeding",
+      "publisher": "American College of Obstetricians and Gynecologists",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29683909/",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "直接支持停經後出血須即時有效評估以排除子宮內膜癌／癌前病變，經陰道超音波與內膜取樣之角色，及持續／復發出血需進一步檢查。 病例為合成原創，未複製來源原文。"
     }
   ],
   "provenance": {
@@ -275,9 +276,23 @@
     "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill) — not a human physician"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：reject-fix-3 修正後複審 pass（L2／obstetrics-gynecology）。已換直接允許地區來源並修正臨床細節，詳見 docs/reviews/reject-fix-3.md。非真人醫師人工審核，不得宣稱人工 reviewed。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "obstetrics-gynecology",
+  "secondarySpecialties": [
+    "hematology-oncology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

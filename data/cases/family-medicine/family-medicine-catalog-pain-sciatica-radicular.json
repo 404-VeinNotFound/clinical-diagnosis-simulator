@@ -29,7 +29,7 @@
     "vitals": {
       "temp": [
         36.4,
-        37.0
+        37
       ],
       "hr": [
         68,
@@ -114,32 +114,24 @@
   },
   "differentials": [
     {
-      "id": "family-medicine-catalog-pain-sciatica-radicular-diff-1",
+      "id": "cauda-equina",
+      "name": "馬尾症候群",
+      "mustNotMiss": true
+    },
+    {
+      "id": "hip-arthritis",
       "name": "髖關節炎",
-      "mustNotMiss": true,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "mustNotMiss": false
     },
     {
-      "id": "family-medicine-catalog-pain-sciatica-radicular-diff-2",
+      "id": "peripheral-neuropathy",
       "name": "周邊神經病變",
-      "mustNotMiss": false,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "mustNotMiss": false
     },
     {
-      "id": "family-medicine-catalog-pain-sciatica-radicular-diff-3",
+      "id": "piriformis",
       "name": "梨狀肌症候群",
-      "mustNotMiss": false,
-      "supportingFeatures": [],
-      "opposingFeatures": []
-    },
-    {
-      "id": "family-medicine-catalog-pain-sciatica-radicular-diff-4",
-      "name": "血管性跛行",
-      "mustNotMiss": false,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "mustNotMiss": false
     }
   ],
   "diagnosis": {
@@ -148,8 +140,8 @@
     "englishName": "Sciatica / lumbar radiculopathy",
     "keyClues": [
       "直腿抬高陽性",
-      "皮節分布",
-      "反射改變"
+      "L5 皮節分布感覺減退與大腳趾背屈無力",
+      "咳嗽與久坐加重放射痛"
     ]
   },
   "investigations": [
@@ -238,16 +230,16 @@
       "下肢無力快速進展或雙側症狀"
     ]
   },
-  "explanation": "放射痛至小腿腳背、皮節麻木、對應肌力下降與直腿抬高陽性，指向腰神經根病變。髖關節炎多腹股溝痛，周邊神經病變多雙側襪套分布，血管跛行與活動距離相關且脈搏異常。無紅旗時先保守並監測神經功能。",
+  "explanation": "放射痛至小腿腳背、L5 皮節麻木、對應肌力下降與直腿抬高陽性，指向腰神經根病變。馬尾症候群為 must-not-miss（大小便失禁、會陰麻木、雙側症狀）；髖關節炎多腹股溝痛，周邊神經病變多雙側襪套分布。無紅旗時先保守治療、保持活動並監測神經功能，影像保留給進展或治療無效者。",
   "sources": [
     {
       "title": "Low back pain and sciatica in over 16s: assessment and management (NG59)",
       "publisher": "National Institute for Health and Care Excellence",
       "url": "https://www.nice.org.uk/guidance/ng59/resources/low-back-pain-and-sciatica-in-over-16sassessment-and-management-1837521693637",
-      "sourceRegion": "global",
+      "sourceRegion": "eu",
       "evidenceType": "education",
       "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例內容為原創合成，未複製原文。"
+      "notes": "NICE NG59 支持無紅旗腰痛／坐骨神經痛先保守治療、活動與物理治療，影像依紅旗與治療反應決定。"
     }
   ],
   "provenance": {
@@ -256,9 +248,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為虛構合成，不含真實個人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核 pass（非真人醫師審核）：骨科／神經視角：馬尾症候群鑑別與專科修正後通過。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "orthopedics",
+  "secondarySpecialties": [
+    "neurology",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

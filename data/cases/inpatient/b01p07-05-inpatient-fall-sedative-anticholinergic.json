@@ -1,0 +1,309 @@
+{
+  "id": "b01p07-05-inpatient-fall-sedative-anticholinergic",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院夜間跌倒與嗜睡",
+  "chiefComplaint": "住院第三天夜間下床跌倒，白天嗜睡",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "family-medicine",
+    "neurology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "medication-related",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "medication-safety",
+    "inpatient",
+    "L2",
+    "medication-related"
+  ],
+  "patient": {
+    "ageRange": [
+      78,
+      86
+    ],
+    "sex": "female",
+    "background": [
+      "高血壓",
+      "輕度認知障礙",
+      "膝關節退化"
+    ],
+    "medications": [
+      "安眠藥",
+      "抗組織胺",
+      "膀胱過動藥物",
+      "降壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "78至86歲病患，住院第三天夜間下床跌倒，白天嗜睡。",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.7
+      ],
+      "hr": [
+        70,
+        82
+      ],
+      "sbp": [
+        96,
+        112
+      ],
+      "dbp": [
+        57,
+        67
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "夜間想上廁所下床時跌倒，白天嗜睡、反應慢"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "住院後新增加安眠與止癢藥物，症狀隨後出現"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "輕度認知障礙、高血壓，過去一年曾跌倒一次"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無頭部外傷目擊，無新感染接觸"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "口乾、便秘、排尿困難，無發燒"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏低，站立時頭暈，心肺無明顯異常"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部脹，膀胱可觸及"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒，注意力差，無局灶缺損"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "臀部瘀青，皮膚乾燥，四肢肌力大致對稱"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "腦中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "跌倒與嗜睡"
+      ],
+      "opposingFeatures": [
+        "無局灶缺損且症狀與用藥時序相關"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "感染性譫妄",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "嗜睡與混亂"
+      ],
+      "opposingFeatures": [
+        "無發燒，藥物負荷明顯增加"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "低血糖",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "嗜睡與跌倒"
+      ],
+      "opposingFeatures": [
+        "血糖正常"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "姿勢性低血壓單一原因",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "夜間下床頭暈"
+      ],
+      "opposingFeatures": [
+        "同時有鎮靜與抗膽鹼徵象"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "inpatient-fall-sedative-anticholinergic",
+    "name": "潛在不適當用藥與多重用藥導致跌倒",
+    "englishName": "Fall related to potentially inappropriate medication and polypharmacy",
+    "keyClues": [
+      "高齡住院病患新加鎮靜與抗膽鹼藥物",
+      "嗜睡、口乾、尿滯留與步態不穩",
+      "跌倒發生於夜間下床"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "藥物清單與抗膽鹼負荷檢視",
+      "category": "medication-review",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "多種鎮靜與抗膽鹼藥物重疊",
+      "interpretation": "用藥時序與症狀高度相關"
+    },
+    {
+      "id": "test-2",
+      "name": "血糖與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "血糖正常，輕度低鈉",
+      "interpretation": "排除常見代謝原因並評估藥物影響"
+    },
+    {
+      "id": "test-3",
+      "name": "頭部電腦斷層",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "無急性出血",
+      "interpretation": "跌倒後嗜睡需排除顱內出血"
+    },
+    {
+      "id": "test-4",
+      "name": "尿液檢查與膀胱掃描",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "尿滯留，無明確感染證據",
+      "interpretation": "抗膽鹼作用可造成排尿困難"
+    },
+    {
+      "id": "test-5",
+      "name": "姿勢性血壓與步態評估",
+      "category": "functional",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 90,
+      "result": "站立血壓下降，步態不穩",
+      "interpretation": "量化跌倒風險並指導復健"
+    },
+    {
+      "id": "test-6",
+      "name": "髖部與骨盆影像",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無骨折",
+      "interpretation": "跌倒後需排除隱匿骨折"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先排除頭部與髖部傷害，監測意識與生命徵象",
+      "立即檢視並停用或減量非必要鎮靜與抗膽鹼藥物，與藥師共同核對",
+      "夜間如廁協助、床邊警示與輔具安排",
+      "處理尿滯留、便秘與姿勢性低血壓"
+    ],
+    "disposition": "住院觀察與藥物調整，安全評估後出院",
+    "consultation": [
+      "臨床藥師",
+      "老年醫學或家醫科",
+      "復健科"
+    ],
+    "followUp": [
+      "出院藥單去處方化與家屬教育",
+      "跌倒風險、視力、居家環境與骨骼健康評估"
+    ],
+    "redFlags": [
+      "意識惡化、嘔吐或頭痛加劇",
+      "無法負重或髖部劇痛",
+      "發燒、尿量減少或譫妄加重"
+    ],
+    "avoid": [
+      "再加鎮靜藥處理夜間躁動而不檢視原因",
+      "出院時恢復所有住院前與住院中新藥而不核對"
+    ]
+  },
+  "explanation": "高齡、認知障礙與新加鎮靜及抗膽鹼藥物的時序，加上嗜睡、口乾、尿滯留與夜間跌倒，指向潛在不適當用藥。決策核心是藥物檢視與去處方化，同時排除出血與骨折。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Potentially inappropriate medication use, polypharmacy, and falls among hospitalized patients",
+      "publisher": "Geriatrics & Gerontology International / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36054744/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31 (batch 1 part 07): pass after re-review. 逐案審核通過：病史/理學/生命徵象一致，鑑別含 must-not-miss，處置與 disposition 安全，來源與診斷對應。 Not human-reviewed."
+  }
+}

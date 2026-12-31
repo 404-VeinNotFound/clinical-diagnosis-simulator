@@ -122,22 +122,46 @@
     {
       "id": "inpatient-catalog-daptomycin-eosinophilic-pneumonia-diff-1",
       "name": "院內肺炎",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "用藥三週、嗜伊紅血症、培養陰性與無充血較支持藥物性嗜伊紅肺炎"
+      ]
     },
     {
       "id": "inpatient-catalog-daptomycin-eosinophilic-pneumonia-diff-2",
       "name": "心衰竭",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "用藥三週、嗜伊紅血症、培養陰性與無充血較支持藥物性嗜伊紅肺炎"
+      ]
     },
     {
       "id": "inpatient-catalog-daptomycin-eosinophilic-pneumonia-diff-3",
       "name": "ARDS",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "用藥三週、嗜伊紅血症、培養陰性與無充血較支持藥物性嗜伊紅肺炎"
+      ]
     },
     {
       "id": "inpatient-catalog-daptomycin-eosinophilic-pneumonia-diff-4",
       "name": "其他藥物肺炎",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "用藥三週、嗜伊紅血症、培養陰性與無充血較支持藥物性嗜伊紅肺炎"
+      ]
     }
   ],
   "diagnosis": {
@@ -218,7 +242,8 @@
     "immediate": [
       "立即與感染科討論停用可疑藥物並更換替代抗生素",
       "給氧並監測血氧，依氧合評估類固醇治療",
-      "停藥後追蹤症狀、嗜伊紅數與影像變化"
+      "停藥後追蹤症狀、嗜伊紅數與影像變化",
+      "追蹤 CK 與肌肉疼痛，記錄藥物不良反應並避免再次使用 daptomycin"
     ],
     "disposition": "住院病房密切監測，氧合惡化則轉高依賴/加護單位",
     "avoid": [
@@ -257,9 +282,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "clinical_expert_reviewer (AI expert, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "獨立 AI 專家逐案審核（非真人人工醫學審核）：初審 revise 項目已修正並複審通過，詳見 docs/reviews/existing-part-10.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

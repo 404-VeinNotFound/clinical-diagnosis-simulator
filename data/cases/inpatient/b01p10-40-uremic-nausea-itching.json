@@ -1,0 +1,306 @@
+{
+  "id": "b01p10-40-uremic-nausea-itching",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "噁心搔癢與尿量減少",
+  "chiefComplaint": "「我腎功能越來越差，最近噁心、皮膚癢、吃不下，尿也變少。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "噁心",
+    "搔癢",
+    "尿量減少"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      85
+    ],
+    "sex": "any",
+    "background": [
+      "慢性腎臟病晚期",
+      "糖尿病",
+      "高血壓"
+    ],
+    "medications": [
+      "降血壓藥",
+      "降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我腎功能越來越差，最近噁心、皮膚癢、吃不下，尿也變少。」",
+    "vitals": {
+      "temp": [
+        36.3,
+        37
+      ],
+      "hr": [
+        92,
+        116
+      ],
+      "sbp": [
+        132,
+        160
+      ],
+      "dbp": [
+        74,
+        96
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "噁心、搔癢、食慾差、疲倦，尿量減少。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數月腎功能逐漸惡化，近期症狀加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病、高血壓與慢性腎臟病晚期。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "飲食鹽分與蛋白質攝取需評估。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "輕微呼吸喘、腳腫，無胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "肺底輕囉音，心跳偏快。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無反彈痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但疲倦，注意力稍差。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚乾燥抓痕，雙下肢水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "gastroenteritis",
+      "name": "腸胃炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "噁心食慾差可相似"
+      ],
+      "opposingFeatures": [
+        "慢性腎病、搔癢與尿少較支持尿毒症狀"
+      ]
+    },
+    {
+      "id": "heart-failure",
+      "name": "心臟衰竭",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "呼吸喘與水腫可並存"
+      ],
+      "opposingFeatures": [
+        "需同步評估體液與心臟功能"
+      ]
+    },
+    {
+      "id": "medication-adverse-effect",
+      "name": "藥物不良反應",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "多重用藥可造成噁心搔癢"
+      ],
+      "opposingFeatures": [
+        "腎功能惡化與尿毒症狀需優先處理"
+      ]
+    },
+    {
+      "id": "depression",
+      "name": "憂鬱症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "食慾差疲倦可相似"
+      ],
+      "opposingFeatures": [
+        "身體症狀與檢驗異常不能只以憂鬱解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "kidney-failure-uremic-symptoms",
+    "name": "腎衰竭合併尿毒症狀",
+    "englishName": "Kidney failure with uremic symptoms",
+    "keyClues": [
+      "慢性腎臟病進展至晚期",
+      "噁心、搔癢、食慾差與尿少",
+      "腎功能與電解質明顯異常"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "腎功能、電解質與酸鹼狀態",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腎功能明顯惡化，鉀與酸中毒需處理。",
+      "interpretation": "決定緊急透析評估與藥物調整。"
+    },
+    {
+      "id": "test-2",
+      "name": "血液常規與鈣磷評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "貧血與礦物質骨病變指標異常。",
+      "interpretation": "慢性腎臟病併發症評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "心電圖",
+      "category": "cardiology",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "評估高血鉀與心臟風險。",
+      "interpretation": "尿毒與電解質異常可影響心律。"
+    },
+    {
+      "id": "test-4",
+      "name": "體液狀態與胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肺鬱血與水腫。",
+      "interpretation": "評估透析與利尿策略。"
+    },
+    {
+      "id": "test-5",
+      "name": "用藥核對",
+      "category": "medication-safety",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "多種藥物需依腎功能調整。",
+      "interpretation": "避免藥物累積與腎毒性。"
+    },
+    {
+      "id": "test-6",
+      "name": "透析與保守照護偏好評估",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "病人與家人需討論治療目標與生活品質。",
+      "interpretation": "共享決策是晚期腎病照護核心。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "住院由腎臟科評估緊急透析適應症與血管通路計畫。",
+      "處理高血鉀、酸中毒、體液過負荷與藥物調整。",
+      "與病人家人討論透析、移植評估或保守照護的目標與負擔。"
+    ],
+    "avoid": [
+      "不要自行服用止痛藥或保健品加重腎負擔。",
+      "不要只處理搔癢而忽略鉀、酸中毒與體液狀態。"
+    ],
+    "consultation": [
+      "腎臟科",
+      "家醫科",
+      "臨床藥學"
+    ],
+    "disposition": "住院評估與治療，依電解質與呼吸狀態決定病房層級。",
+    "followUp": [
+      "追蹤尿毒症狀、電解質、體液與營養。",
+      "完成透析教育、通路或保守照護計畫。"
+    ],
+    "redFlags": [
+      "呼吸困難或胸痛",
+      "意識改變或抽搐",
+      "尿量持續減少或水腫加重"
+    ]
+  },
+  "explanation": "慢性腎臟病晚期出現噁心、搔癢、食慾差、尿少與電解質異常，符合腎衰竭合併尿毒症狀。處置包括緊急併發症處理、透析評估、藥物調整，以及尊重病人目標的共享決策。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "護腎知識：慢性腎臟病與腎臟替代療法",
+      "publisher": "Taiwan Society of Nephrology",
+      "url": "https://www.ckd-tsn.org.tw/topic.php?sn=2",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「腎衰竭合併尿毒症狀」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（nephrology/family-medicine視角，L3）：初審revise，修正後重審pass。難度L4→L3（尿毒症狀與透析共享決策為進階但無L4衝突）；來源標題過泛→明示慢性腎臟病與腎臟替代療法內容。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "id": "b01p10-12-icu-hypoxemia-pneumonia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "肺炎住院後血氧持續下降",
+  "chiefComplaint": "「我肺炎住院後越來越喘，戴氧氣面罩血氧還是上不去。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "pulmonology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "低血氧",
+    "呼吸衰竭",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "肺炎住院治療中"
+    ],
+    "medications": [
+      "抗菌藥物（依培養調整）",
+      "氧氣治療"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我肺炎住院後越來越喘，戴氧氣面罩血氧還是上不去。」",
+    "vitals": {
+      "temp": [
+        38,
+        38.9
+      ],
+      "hr": [
+        112,
+        134
+      ],
+      "sbp": [
+        104,
+        130
+      ],
+      "dbp": [
+        62,
+        84
+      ],
+      "spo2": [
+        84,
+        90
+      ],
+      "rr": [
+        28,
+        36
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "呼吸急促、乾咳，氧氣需求快速上升。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "肺炎住院數日後惡化，發燒與痰量曾改善但血氧變差。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無已知心臟衰竭；近期感染為主要病史。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "住院環境接觸史，無新旅遊。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "疲倦、說話困難，無胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "使用輔助呼吸肌，雙肺瀰漫囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無明顯肝腫大。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但焦慮，無局灶缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "四肢溫暖，無明顯水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "cardiogenic-pulmonary-edema",
+      "name": "心因性肺水腫",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "雙側浸潤與低血氧可相似"
+      ],
+      "opposingFeatures": [
+        "心臟超音波與體液狀態未支持左心衰竭為主因"
+      ]
+    },
+    {
+      "id": "hospital-acquired-pneumonia",
+      "name": "院內肺炎惡化",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "可造成發燒與血氧下降"
+      ],
+      "opposingFeatures": [
+        "瀰漫雙側變化與嚴重分流較符合 ARDS，感染仍可能為誘因"
+      ]
+    },
+    {
+      "id": "pulmonary-embolism",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "急性低血氧需排除"
+      ],
+      "opposingFeatures": [
+        "雙側瀰漫浸潤與肺炎病程較支持 ARDS"
+      ]
+    },
+    {
+      "id": "diffuse-alveolar-hemorrhage",
+      "name": "瀰漫性肺泡出血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "可造成雙側浸潤與低血氧"
+      ],
+      "opposingFeatures": [
+        "無咳血與腎炎症狀，血紅素穩定"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "ards",
+    "name": "急性呼吸窘迫症候群",
+    "englishName": "Acute respiratory distress syndrome",
+    "keyClues": [
+      "肺炎後急性低血氧呼吸衰竭",
+      "雙側肺部浸潤",
+      "低血氧不能只以心臟衰竭解釋"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "動脈血液氣體與氧合評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "嚴重低血氧，氧合指標明顯下降。",
+      "interpretation": "量化呼吸衰竭並決定通氣策略。"
+    },
+    {
+      "id": "test-2",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "雙側瀰漫浸潤，無單側大片實質化。",
+      "interpretation": "符合 ARDS 影像模式，需排除心因性水腫。"
+    },
+    {
+      "id": "test-3",
+      "name": "心臟超音波",
+      "category": "cardiology",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "左心功能保留，無明顯容量過負荷證據。",
+      "interpretation": "協助區分心因性肺水腫。"
+    },
+    {
+      "id": "test-4",
+      "name": "感染培養與發炎指標",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "已送檢並依結果調整抗菌治療。",
+      "interpretation": "控制誘因是治療核心。"
+    },
+    {
+      "id": "test-5",
+      "name": "體液平衡與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "尿量與電解質需密切追蹤。",
+      "interpretation": "保守體液策略需避免腎灌流不足。"
+    },
+    {
+      "id": "test-6",
+      "name": "肺栓塞影像評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "由重症團隊依風險與穩定度決定。",
+      "interpretation": "不能延誤通氣與氧合處置。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即轉加護病房，由重症團隊評估插管與肺保護通氣策略。",
+      "治療肺炎誘因，採保守體液管理並監測腎功能與灌流。",
+      "嚴重低血氧時評估俯臥通氣與進階氧合支持的適用性。"
+    ],
+    "avoid": [
+      "不要只提高氧氣而延誤通氣評估。",
+      "不要大量輸液造成肺水腫惡化，除非有休克證據。"
+    ],
+    "consultation": [
+      "重症醫學科",
+      "胸腔內科",
+      "感染科"
+    ],
+    "disposition": "加護病房治療與監測。",
+    "followUp": [
+      "追蹤氧合、通氣、感染與器官功能。",
+      "康復期安排呼吸與肌力復健評估。"
+    ],
+    "redFlags": [
+      "血氧持續下降或意識改變",
+      "血壓下降或尿量減少",
+      "胸痛或咳血"
+    ]
+  },
+  "explanation": "肺炎後急性嚴重低血氧、雙側瀰漫浸潤且不能以心臟衰竭解釋，符合急性呼吸窘迫症候群。治療重點是控制誘因、肺保護通氣、保守體液與必要時俯臥或進階氧合支持。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Clinical Practice Guideline of Acute Respiratory Distress Syndrome",
+      "publisher": "Korean Society of Critical Care Medicine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5077725/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「急性呼吸窘迫症候群」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（critical-care/pulmonology視角，L3）：初審pass。肺炎後雙側浸潤、嚴重低血氧、非心因性，肺保護通氣/保守體液/俯臥評估符合現行原則；來源為直接對應之ARDS指引。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

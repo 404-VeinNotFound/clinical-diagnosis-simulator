@@ -1,0 +1,303 @@
+{
+  "id": "b01p10-16-ra-flare-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院中多關節腫痛加重",
+  "chiefComplaint": "「我住院復健時手指和手腕又腫起來，早上僵硬到拿不住杯子。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "rheumatology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "關節腫痛",
+    "晨僵",
+    "住院併發症"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      76
+    ],
+    "sex": "any",
+    "background": [
+      "類風濕性關節炎"
+    ],
+    "medications": [
+      "疾病修飾藥物（依專科）",
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我住院復健時手指和手腕又腫起來，早上僵硬到拿不住杯子。」",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        76,
+        94
+      ],
+      "sbp": [
+        116,
+        140
+      ],
+      "dbp": [
+        68,
+        88
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        19
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "雙手與手腕腫痛、晨僵，握杯困難。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "住院數日後逐漸加重，近期曾因感染疑慮暫停部分藥物。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "類風濕性關節炎多年，接受疾病修飾治療。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "病房內無新接觸感染，家人無症狀。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "輕微疲倦，無高燒、皮疹或咳嗽。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺無異常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，握力下降。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "雙手小關節與手腕滑膜腫脹，無單一關節明顯熱痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "septic-arthritis",
+      "name": "化膿性關節炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "免疫調節治療中關節痛必須排除"
+      ],
+      "opposingFeatures": [
+        "多關節對稱發作且無高燒或單一劇痛關節"
+      ]
+    },
+    {
+      "id": "gout",
+      "name": "痛風",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "急性關節紅腫可相似"
+      ],
+      "opposingFeatures": [
+        "對稱小關節與晨僵較支持類風濕發作"
+      ]
+    },
+    {
+      "id": "osteoarthritis",
+      "name": "退化性關節炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "住院活動增加可疼痛"
+      ],
+      "opposingFeatures": [
+        "滑膜腫脹與晨僵久較支持發炎"
+      ]
+    },
+    {
+      "id": "viral-infection",
+      "name": "病毒感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "可造成關節痛與疲倦"
+      ],
+      "opposingFeatures": [
+        "無呼吸道症狀且有典型滑膜腫"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "rheumatoid-arthritis-flare",
+    "name": "類風濕性關節炎急性發作",
+    "englishName": "Rheumatoid arthritis flare",
+    "keyClues": [
+      "已知類風濕性關節炎",
+      "多個小關節對稱腫痛與晨僵",
+      "無單一關節感染徵象"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "發炎指標與血液常規",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "發炎指標上升，血球穩定。",
+      "interpretation": "支持發炎發作並監測藥物安全。"
+    },
+    {
+      "id": "test-2",
+      "name": "肝腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "大致穩定。",
+      "interpretation": "調整免疫調節藥物前需確認。"
+    },
+    {
+      "id": "test-3",
+      "name": "感染評估",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "體溫正常，無局部感染源。",
+      "interpretation": "重新啟動免疫治療前需排除感染。"
+    },
+    {
+      "id": "test-4",
+      "name": "關節超音波評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "滑膜增厚與血流增加。",
+      "interpretation": "協助確認活動性滑膜炎。"
+    },
+    {
+      "id": "test-5",
+      "name": "用藥核對",
+      "category": "medication-safety",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "發現部分藥物暫停後未重新評估。",
+      "interpretation": "避免治療中斷造成發作。"
+    },
+    {
+      "id": "test-6",
+      "name": "功能與復健評估",
+      "category": "clinical",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "握力與日常活動受影響。",
+      "interpretation": "制定關節保護與復健目標。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "通知風濕免疫科檢視是否恢復或調整疾病修飾治療。",
+      "短期症狀控制由醫師評估，同時監測感染、血球與肝腎功能。",
+      "安排職能治療、關節保護與住院跌倒預防。"
+    ],
+    "avoid": [
+      "不要把所有關節痛都當發作而忽略化膿性關節炎。",
+      "不要自行增加類固醇或免疫藥物。"
+    ],
+    "consultation": [
+      "風濕免疫科",
+      "復健科"
+    ],
+    "disposition": "繼續住院觀察與復健，穩定後門診追蹤。",
+    "followUp": [
+      "追蹤晨僵、關節腫痛與功能恢復。",
+      "出院前確認藥物清單與回診時間。"
+    ],
+    "redFlags": [
+      "單一關節劇痛紅腫或高燒",
+      "咳嗽、呼吸困難或黃疸",
+      "無法自理或跌倒"
+    ]
+  },
+  "explanation": "已知類風濕性關節炎患者出現對稱小關節滑膜腫痛與晨僵，符合疾病發作；但免疫調節治療中仍必須先排除化膿性關節炎與感染，再由專科調整治療並配合復健。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Drug treatment algorithm and recommendations from the 2020 update of the Japan College of Rheumatology clinical practice guidelines for rheumatoid arthritis",
+      "publisher": "Japan College of Rheumatology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35297492/",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「類風濕性關節炎急性發作」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（rheumatology/family-medicine視角，L2）：初審revise，修正後重審pass。難度L1→L2：免疫調節治療中需先排除化膿性關節炎再調整治療，非基礎題。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

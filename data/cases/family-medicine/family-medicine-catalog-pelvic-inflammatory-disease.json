@@ -4,7 +4,7 @@
   "setting": "family-medicine",
   "title": "下腹痛發燒合併異常分泌物與性交痛",
   "chiefComplaint": "「下腹痛三天、發燒，分泌物變多有味道，親密時很痛。」",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "targetRoles": [
     "physician",
     "nurse",
@@ -31,7 +31,7 @@
     "initial": "一位年輕女性因三天下腹痛、發燒與異常分泌物就診，月經剛結束不久，性交疼痛明顯，擔心感染。",
     "vitals": {
       "temp": [
-        38.0,
+        38,
         39.2
       ],
       "hr": [
@@ -238,7 +238,8 @@
     "immediate": [
       "及早開始涵蓋常見病原的經驗性抗生素原則治療，不等待 NAAT 結果",
       "衛教伴侶通知、檢查與治療，治療期間避免性行為",
-      "評估住院需求：懷孕、高燒、嘔吐、膿瘍或門診治療無改善者"
+      "評估住院需求：懷孕、高燒、嘔吐、膿瘍或門診治療無改善者",
+      "若有子宮內避孕器，不因 PID 常規立即移除，由婦產科評估；治療後約 3 個月再篩檢披衣菌/淋病"
     ],
     "avoid": [
       "避免只治療本人而忽略伴侶",
@@ -262,13 +263,14 @@
   "explanation": "年輕女性下腹痛、發燒、膿性分泌物、子宮頸舉痛與附件壓痛，加上性接觸風險與披衣菌陽性，符合骨盆腔發炎。子宮外孕必須以懷孕檢測排除，扭轉多為突發單側劇痛，闌尾炎疼痛定位不同。及早治療與伴侶處理可降低不孕等後遺症。",
   "sources": [
     {
-      "title": "長庚醫訊：乳酸菌與婦女生殖健康",
-      "publisher": "長庚紀念醫院",
-      "url": "https://www.cgmh.org.tw/cgmn/category.asp?id_seq=1207012",
-      "sourceRegion": "taiwan",
-      "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+      "title": "Pelvic Inflammatory Disease (PID) - STI Treatment Guidelines",
+      "publisher": "U.S. Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/std/treatment-guidelines/pid.htm",
+      "sourceRegion": "us",
+      "country": "United States",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "AI expert review 2026-12-31：來源與本案診斷、關鍵檢查及初始處置原則直接對應；病例為合成原創。"
     }
   ],
   "provenance": {
@@ -277,9 +279,24 @@
     "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "notes": "AI expert review 2026-12-31（clinical_expert_reviewer skill，AI 專家角色、非真人醫師）：初審 revise——來源錯置（乳酸菌）換 CDC PID 指引，難度 L3→L2，補 IUD 不常規移除與 3 個月再篩檢，複審通過。。修正後複審 pass。",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "obstetrics-gynecology",
+  "secondarySpecialties": [
+    "gastroenterology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

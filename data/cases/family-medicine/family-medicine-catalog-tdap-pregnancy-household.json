@@ -119,29 +119,45 @@
       "id": "family-medicine-catalog-tdap-pregnancy-household-diff-1",
       "name": "嚴重過敏",
       "mustNotMiss": true,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "接種前必須篩檢"
+      ],
+      "opposingFeatures": [
+        "無嚴重過敏史"
+      ]
     },
     {
       "id": "family-medicine-catalog-tdap-pregnancy-household-diff-2",
       "name": "腦病變史",
       "mustNotMiss": true,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "百日咳疫苗接種後腦病變為禁忌考量"
+      ],
+      "opposingFeatures": [
+        "無相關病史"
+      ]
     },
     {
       "id": "family-medicine-catalog-tdap-pregnancy-household-diff-3",
       "name": "急性疾病",
       "mustNotMiss": false,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "中重度急性疾病可延後接種"
+      ],
+      "opposingFeatures": [
+        "目前無發燒或急性不適"
+      ]
     },
     {
       "id": "family-medicine-catalog-tdap-pregnancy-household-diff-4",
       "name": "接種紀錄/時程誤判需核對",
       "mustNotMiss": false,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "成人紀錄不清"
+      ],
+      "opposingFeatures": [
+        "孕婦未接種、照顧者待查證後補打"
+      ]
     }
   ],
   "diagnosis": {
@@ -219,7 +235,7 @@
   ],
   "management": {
     "immediate": [
-      "依建議孕期接種，照顧者出生前依紀錄補打",
+      "孕婦於妊娠 27–36 週（本案 28 週）接種 Tdap；照顧者依紀錄補打，理想上在接觸新生兒至少兩週前完成",
       "衛教咳嗽禮儀手衛生症狀者避新生兒",
       "說明反應回診紀錄供產科"
     ],
@@ -259,9 +275,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，敘述與數值虛構，不含真實個人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（非真人醫師）2026-12-31：以 obstetrics-gynecology 視角逐案審核，revise 修正後複審 pass。補齊禁忌鑑別特徵與接種時機（27–36 週、照顧者提前兩週）。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "obstetrics-gynecology",
+  "secondarySpecialties": [
+    "pediatrics",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

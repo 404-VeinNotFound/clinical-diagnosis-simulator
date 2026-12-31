@@ -1,0 +1,275 @@
+{
+  "id": "b01p01-atopic-dermatitis-herpeticum",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "濕疹突然很多小水泡很痛",
+  "chiefComplaint": "異位性皮膚炎住院，臉上突然很多疼痛小水泡、發燒。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "dermatology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "ophthalmology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "異位性皮膚炎",
+    "濕疹疱疹",
+    "皮膚感染"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      45
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "重度濕疹病人臉頸群聚疼痛水泡、發燒與眼紅。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.4
+      ],
+      "hr": [
+        98,
+        124
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "臉頸疼痛水泡、結痂，皮膚很癢又痛。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩天快速擴散，伴發燒。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "重度異位性皮膚炎，使用外用藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "家人有唇疱疹。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "眼睛紅、畏光。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "發燒，心率稍快。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，疼痛明顯。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "群聚小水泡、糜爛與黃色結痂。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b01p01-atopic-dermatitis-herpeticum-d1",
+      "name": "細菌性蜂窩性組織炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-atopic-dermatitis-herpeticum-d2",
+      "name": "水痘",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-atopic-dermatitis-herpeticum-d3",
+      "name": "膿疱瘡",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b01p01-atopic-dermatitis-herpeticum-d4",
+      "name": "接觸性皮膚炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b01p01-atopic-dermatitis-eczema-herpeticum",
+    "name": "異位性皮膚炎合併濕疹疱疹鑑別與處置",
+    "englishName": "Atopic dermatitis with eczema herpeticum",
+    "keyClues": [
+      "異位性皮膚炎皮膚屏障受損",
+      "群聚疼痛水泡與糜爛",
+      "發燒與眼部侵犯風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "病灶病毒PCR",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "單純疱疹病毒陽性。",
+      "interpretation": "確認濕疹疱疹。"
+    },
+    {
+      "id": "test-2",
+      "name": "細菌培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "金黃色葡萄球菌生長。",
+      "interpretation": "合併細菌感染。"
+    },
+    {
+      "id": "test-3",
+      "name": "眼科檢查",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "結膜炎，無角膜潰瘍。",
+      "interpretation": "眼部侵犯需排除。"
+    },
+    {
+      "id": "test-4",
+      "name": "CBC與CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球與CRP上升。",
+      "interpretation": "感染嚴重度。"
+    },
+    {
+      "id": "test-5",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "正常。",
+      "interpretation": "抗病毒藥安全監測。"
+    },
+    {
+      "id": "test-6",
+      "name": "皮膚嚴重度評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "大面積糜爛，疼痛高。",
+      "interpretation": "住院照護需求。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即會診皮膚科與感染科，儘速抗病毒治療評估",
+      "傷口照護、止痛與細菌感染治療，監測眼部症狀",
+      "暫停刺激性外用治療，依專科調整濕疹照護"
+    ],
+    "disposition": "住院治療；眼部侵犯、敗血症或大面積糜爛需高監測。",
+    "avoid": [
+      "避免只當濕疹惡化加強類固醇",
+      "避免抓破水泡造成擴散"
+    ],
+    "consultation": [
+      "皮膚科",
+      "感染科",
+      "眼科"
+    ],
+    "followUp": [
+      "追蹤皮膚癒合與濕疹長期控制",
+      "疱疹復發警訊衛教"
+    ],
+    "redFlags": [
+      "視力模糊、眼痛",
+      "高燒、血壓下降",
+      "水泡快速擴散"
+    ]
+  },
+  "explanation": "異位性皮膚炎出現疼痛群聚水泡要想到濕疹疱疹；及早抗病毒、細菌感染與眼部評估可避免嚴重併發症。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Eczema herpeticum in atopic dermatitis",
+      "publisher": "Journal of Allergy and Clinical Immunology / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33844308/",
+      "sourceRegion": "eu",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (皮膚／感染／眼科 perspective; not human review): revise→pass. 來源為 2009 異位性皮膚炎指引過舊；換濕疹疱疹綜述。疼痛群聚水泡+眼紅，PCR 與及早抗病毒正確。Difficulty L3 / dermatology appropriate."
+  }
+}

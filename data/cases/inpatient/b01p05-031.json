@@ -1,0 +1,306 @@
+{
+  "id": "b01p05-031",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院貧血檢查發現大腸腫瘤",
+  "chiefComplaint": "「健檢糞便潛血陽性，住院檢查說腸子有腫瘤。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "gastroenterology",
+    "surgery",
+    "hematology-oncology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "糞便潛血",
+    "缺鐵性貧血",
+    "大腸癌篩檢",
+    "多專科照護"
+  ],
+  "patient": {
+    "ageRange": [
+      58,
+      76
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "糖尿病前期"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「健檢糞便潛血陽性，住院檢查說腸子有腫瘤。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.1
+      ],
+      "hr": [
+        82,
+        104
+      ],
+      "sbp": [
+        118,
+        140
+      ],
+      "dbp": [
+        70,
+        88
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "健檢糞便潛血陽性，近月疲倦與排便習慣改變。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "無明顯血便，但體重下降。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓與糖尿病前期，過去未做大腸鏡。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "父親曾有大腸癌。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無腹痛、嘔吐或黃疸。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常，無呼吸窘迫。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無明顯腫塊或腹膜徵象。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無局灶缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "結膜蒼白，無黃疸。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "hemorrhoids",
+      "name": "痔瘡出血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "糞便潛血可相符"
+      ],
+      "opposingFeatures": [
+        "缺鐵性貧血、排便習慣改變與家族史需排除大腸腫瘤"
+      ]
+    },
+    {
+      "id": "inflammatory-bowel-disease",
+      "name": "發炎性腸道疾病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "排便改變、貧血與體重下降可相符"
+      ],
+      "opposingFeatures": [
+        "大腸鏡腫塊與切片證實腺癌"
+      ]
+    },
+    {
+      "id": "diverticular-bleeding",
+      "name": "憩室出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "貧血與糞便潛血需考慮"
+      ],
+      "opposingFeatures": [
+        "慢性病程與腫瘤病灶更支持惡性腫瘤"
+      ]
+    },
+    {
+      "id": "upper-gi-bleeding",
+      "name": "上消化道出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "缺鐵性貧血需考慮"
+      ],
+      "opposingFeatures": [
+        "大腸鏡已找到可解釋病灶，仍依症狀評估上消化道"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "colorectal-adenocarcinoma-screening",
+    "name": "篩檢發現大腸腺癌",
+    "englishName": "Colorectal adenocarcinoma detected through screening",
+    "keyClues": [
+      "糞便潛血陽性合併缺鐵性貧血",
+      "排便習慣改變與家族史",
+      "大腸鏡腫塊切片證實腺癌"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血球計數、鐵蛋白與糞便潛血紀錄",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "小球性貧血、鐵蛋白下降。",
+      "interpretation": "警訊與貧血需完整胃腸道評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "大腸鏡與切片",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乙狀結腸腫塊，切片為腺癌。",
+      "interpretation": "組織診斷與腫瘤位置決定治療。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸腹骨盆電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "評估淋巴結與遠處轉移。",
+      "interpretation": "手術與全身治療前分期。"
+    },
+    {
+      "id": "test-4",
+      "name": "癌胚抗原與肝腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "建立治療前基線。",
+      "interpretation": "不能單獨用於診斷或篩檢。"
+    },
+    {
+      "id": "test-5",
+      "name": "營養、體能與麻醉風險評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "體重下降但活動力尚可。",
+      "interpretation": "影響手術與復原。"
+    },
+    {
+      "id": "test-6",
+      "name": "家族史與遺傳風險評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "父親大腸癌。",
+      "interpretation": "決定病人與家屬篩檢建議。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "會診大腸直腸外科、腫瘤科與放射科，完成分期與多專科討論。",
+      "處理貧血與營養，衛教腸阻塞與出血警訊。",
+      "依分期討論手術、化學治療或放射治療順序。"
+    ],
+    "avoid": [
+      "避免把糞便潛血陽性只歸因痔瘡。",
+      "避免未分期就承諾治療方式。"
+    ],
+    "consultation": [
+      "大腸直腸外科",
+      "腫瘤科",
+      "家庭醫學科"
+    ],
+    "disposition": "住院完成分期後依計畫治療。",
+    "followUp": [
+      "追蹤病理、分期、營養與心理支持。",
+      "安排家屬大腸癌篩檢衛教。"
+    ],
+    "redFlags": [
+      "腹痛、嘔吐或無法排氣排便",
+      "血便增加、頭暈",
+      "發燒或體重快速下降"
+    ]
+  },
+  "explanation": "糞便潛血陽性合併缺鐵性貧血與排便習慣改變，必須排除大腸癌。大腸鏡切片確認後，重點是分期、多專科治療與家屬篩檢。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "定期癌篩 如有異常及早確診 醫療院所「主動追陽」助民眾就醫",
+      "publisher": "衛生福利部國民健康署",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4809&pid=17836",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 糞便潛血陽性+缺鐵性貧血+排便改變；大腸鏡切片後分期與家屬篩檢。修正/問題：來源為台灣健檢綜述（過泛），換國健署大腸癌篩檢追陽；難度 L3→L2。來源：換後直接對應。Not human-reviewed."
+  }
+}

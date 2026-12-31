@@ -1,0 +1,304 @@
+{
+  "id": "b01p09-36-severe-asthma-exacerbation-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "氣喘住院仍反覆喘鳴與夜間症狀",
+  "chiefComplaint": "住院吸藥後還是喘，晚上咳到醒，說話只能講短句。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "critical-care",
+    "allergy-immunology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "氣喘",
+    "喘鳴",
+    "急性發作"
+  ],
+  "patient": {
+    "ageRange": [
+      28,
+      58
+    ],
+    "sex": "female",
+    "background": [
+      "氣喘",
+      "過敏性鼻炎"
+    ],
+    "medications": [
+      "吸入型類固醇",
+      "短效支氣管擴張劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院吸藥後還是喘，晚上咳到醒，說話只能講短句。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        104,
+        128
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "喘鳴、胸悶、夜咳與活動受限，說話短句。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "感冒後數日加重，急救藥使用次數增加。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "氣喘多年，控制藥使用不規律，曾急診。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "塵蟎與冷空氣誘發，無新藥。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒、胸痛或下肢水腫。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸快、血氧略低，使用輔助呼吸肌。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但焦慮。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "雙肺瀰漫喘鳴，呼氣延長；鼻黏膜腫脹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "copd",
+      "name": "慢性阻塞性肺病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "喘鳴與呼吸困難"
+      ],
+      "opposingFeatures": [
+        "年齡與過敏史較支持氣喘"
+      ]
+    },
+    {
+      "id": "pneumonia",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "咳嗽與呼吸困難"
+      ],
+      "opposingFeatures": [
+        "無高燒與局部浸潤"
+      ]
+    },
+    {
+      "id": "anaphylaxis",
+      "name": "過敏性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘鳴與呼吸困難"
+      ],
+      "opposingFeatures": [
+        "無蕁麻疹、低血壓或暴露史"
+      ]
+    },
+    {
+      "id": "heart-failure",
+      "name": "心臟衰竭",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "夜間呼吸困難"
+      ],
+      "opposingFeatures": [
+        "喘鳴與氣喘史明確"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "severe-asthma-exacerbation",
+    "name": "氣喘急性重度發作",
+    "englishName": "Severe asthma exacerbation",
+    "keyClues": [
+      "已知氣喘且喘鳴、夜間症狀與說話困難",
+      "急救吸入藥使用頻繁仍未控制",
+      "需評估呼吸衰竭與治療升級"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血氧與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血氧，二氧化碳需追蹤。",
+      "interpretation": "呼吸衰竭評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "肺功能或尖峰流速",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "明顯下降。",
+      "interpretation": "嚴重度與治療反應。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "過度充氣，無肺炎或氣胸。",
+      "interpretation": "排除併發症。"
+    },
+    {
+      "id": "test-4",
+      "name": "血液嗜酸性球與IgE",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "偏高。",
+      "interpretation": "第二型發炎表型評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "電解質與血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "治療期間追蹤。",
+      "interpretation": "藥物副作用監測。"
+    },
+    {
+      "id": "test-6",
+      "name": "吸入器技巧評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "技巧不正確。",
+      "interpretation": "控制不佳原因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "給予氧氣、吸入支氣管擴張劑與全身性類固醇，依嚴重度評估鎂鹽等升級治療並監測血氣。",
+      "評估加護病房與通氣支持需求。",
+      "修正吸入技巧並建立氣喘行動計畫。"
+    ],
+    "disposition": "住院監測，惡化時轉加護病房。",
+    "consultation": [
+      "胸腔內科",
+      "過敏免疫科",
+      "呼吸治療"
+    ],
+    "followUp": [
+      "出院後評估控制藥物與生物製劑轉介。",
+      "追蹤夜間症狀與急救藥使用。"
+    ],
+    "redFlags": [
+      "說話困難加重、嗜睡或血氧下降",
+      "喘鳴消失但呼吸更費力"
+    ],
+    "avoid": [
+      "只增加急救藥不評估控制治療",
+      "未檢查吸入器技巧"
+    ]
+  },
+  "explanation": "氣喘病人說話短句、夜間症狀與喘鳴持續，屬重度發作；住院需監測呼吸衰竭並修正控制治療與吸入技巧。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Summary of Korean Asthma Guideline",
+      "publisher": "Korean Academy of Tuberculosis and Respiratory Diseases",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10323208/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（pulmonology視角，L3）：初審revise（加入升級治療評估），修正後重審pass。診斷由線索支持、鑑別含must-not-miss、處置與disposition安全、來源與診斷對應。非真人醫學審核。詳見docs/reviews/batch-01-part-09.md。"
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "id": "b01p01-child-asthma-inpatient-plan",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "孩子氣喘住院出院怎麼顧",
+  "chiefComplaint": "八歲氣喘發作住院，爸媽問回家藥要怎麼用。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "pediatrics",
+  "secondarySpecialties": [
+    "allergy-immunology",
+    "pharmacy"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "兒童氣喘",
+    "住院",
+    "出院計畫"
+  ],
+  "patient": {
+    "ageRange": [
+      6,
+      12
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "八歲兒童氣喘惡化住院，控制藥漏用且技巧不佳。",
+    "vitals": {
+      "temp": [
+        37.6,
+        38.6
+      ],
+      "hr": [
+        118,
+        142
+      ],
+      "sbp": [
+        98,
+        120
+      ],
+      "dbp": [
+        58,
+        78
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        26,
+        36
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "喘、咳嗽、胸悶，講話短句。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "感冒兩天後惡化，急救吸入藥效果短。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "氣喘、濕疹，控制藥常忘記。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "學校流感流行，家中有人抽菸。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "夜咳、活動受限。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸急促，血氧偏低，雙肺喘鳴。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，使用輔助肌。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "焦躁但意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "濕疹皮膚，無蕁麻疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b01p01-child-asthma-inpatient-plan-d1",
+      "name": "肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-child-asthma-inpatient-plan-d2",
+      "name": "異物吸入",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-child-asthma-inpatient-plan-d3",
+      "name": "過敏性休克",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-child-asthma-inpatient-plan-d4",
+      "name": "聲帶功能異常",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b01p01-school-age-asthma-exacerbation-discharge-plan",
+    "name": "學齡兒童氣喘惡化住院的控制藥物調整",
+    "englishName": "School-age asthma exacerbation: inpatient and discharge plan",
+    "keyClues": [
+      "氣喘惡化需住院氧氣與支氣管擴張治療",
+      "控制藥物順從性與吸入技巧不佳",
+      "出院需行動計畫與追蹤"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血氧與呼吸評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血氧偏低，呼吸功增加。",
+      "interpretation": "嚴重度評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肺過度充氣，無明顯肺炎。",
+      "interpretation": "排除併發症。"
+    },
+    {
+      "id": "test-3",
+      "name": "病毒檢測",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "流感陽性。",
+      "interpretation": "誘因與隔離。"
+    },
+    {
+      "id": "test-4",
+      "name": "吸入技巧與順從性",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "間隔器技巧錯誤，控制藥漏用。",
+      "interpretation": "惡化主因之一。"
+    },
+    {
+      "id": "test-5",
+      "name": "過敏與環境評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "塵蟎過敏，二手菸暴露。",
+      "interpretation": "長期控制。"
+    },
+    {
+      "id": "test-6",
+      "name": "肺功能安排",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "急性期後再測。",
+      "interpretation": "基準與追蹤。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "住院監測氧合，給予支氣管擴張與全身類固醇評估",
+      "重新教導吸入技巧並調整長期控制計畫",
+      "出院前提供書面行動計畫與急救藥使用門檻"
+    ],
+    "disposition": "住院至呼吸穩定、血氧正常且照顧者能正確用藥；惡化需加護評估。",
+    "avoid": [
+      "避免只給急救藥不調整控制藥",
+      "避免未回示範就出院"
+    ],
+    "consultation": [
+      "小兒科",
+      "小兒過敏氣喘科",
+      "藥師"
+    ],
+    "followUp": [
+      "出院後一至兩週追蹤控制",
+      "流感疫苗與二手菸衛教"
+    ],
+    "redFlags": [
+      "嘴唇發紫、胸凹陷",
+      "急救藥效果短暫",
+      "嗜睡或說話困難"
+    ]
+  },
+  "explanation": "兒童氣喘住院是重新評估控制的機會；技巧、順從性、環境誘因與書面計畫決定出院後風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Japanese guidelines for childhood asthma 2020",
+      "publisher": "Japanese Society of Pediatric Allergy and Clinical Immunology",
+      "url": "https://www.jstage.jst.go.jp/article/allergolint/69/3/69_314/_article",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (小兒過敏氣喘 perspective; not human review): revise→pass. 來源為學會出版品清單頁；換日本兒童氣喘指引。住院惡化與出院行動計畫、技巧回示範完整。Difficulty L3 / pediatrics appropriate."
+  }
+}

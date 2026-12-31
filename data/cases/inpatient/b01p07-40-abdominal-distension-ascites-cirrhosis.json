@@ -1,0 +1,304 @@
+{
+  "id": "b01p07-40-abdominal-distension-ascites-cirrhosis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "腹脹、下肢水腫與黃疸",
+  "chiefComplaint": "腹圍增加、腳腫、食慾差、輕微黃疸",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "nephrology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "typical",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "gastroenterology",
+    "inpatient",
+    "L1",
+    "typical"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      70
+    ],
+    "sex": "male",
+    "background": [
+      "酒精相關肝硬化",
+      "高血壓"
+    ],
+    "medications": [
+      "利尿劑不規律"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "55至70歲病患，腹圍增加、腳腫、食慾差、輕微黃疸。",
+    "vitals": {
+      "temp": [
+        36.9,
+        37.3
+      ],
+      "hr": [
+        92,
+        104
+      ],
+      "sbp": [
+        100,
+        116
+      ],
+      "dbp": [
+        59,
+        69
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        18,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "腹圍逐漸增加，腳腫，食慾差"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "症狀數週，鹽分攝取高、利尿劑不規律"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "酒精相關肝硬化，已戒酒一段時間"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新藥或感染接觸"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "輕微腹脹，無劇痛、無意識混亂"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏低、心跳略快，肺底呼吸音減弱"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部膨隆、移動性濁音，輕微壓痛"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無撲翼震顫"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "鞏膜黃疸、蜘蛛痣、下肢水腫"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "自發性細菌性腹膜炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腹水與腹痛發燒"
+      ],
+      "opposingFeatures": [
+        "需腹水檢查排除，不能只靠症狀"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "心臟衰竭",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "水腫喘"
+      ],
+      "opposingFeatures": [
+        "黃疸、蜘蛛痣與腹水型態支持肝硬化"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "腎病症候群",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "水腫蛋白尿"
+      ],
+      "opposingFeatures": [
+        "肝功能與門脈高壓徵象突出"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "腹腔惡性腫瘤",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腹水體重下降"
+      ],
+      "opposingFeatures": [
+        "腹水分析與影像協助區分"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "abdominal-distension-ascites-cirrhosis",
+    "name": "肝硬化失代償合併腹水",
+    "englishName": "Decompensated cirrhosis with ascites",
+    "keyClues": [
+      "肝硬化背景腹圍增加",
+      "腹水與下肢水腫",
+      "白蛋白低與凝血異常"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "診斷性腹腔穿刺",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腹水嗜中性白血球未達感染標準，培養追蹤",
+      "interpretation": "住院腹水必須排除自發性腹膜炎"
+    },
+    {
+      "id": "test-2",
+      "name": "肝功能、白蛋白與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "白蛋白低、膽紅素上升、凝血延長",
+      "interpretation": "肝功能分級"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "肌酸酐輕升、低鈉",
+      "interpretation": "肝腎風險評估"
+    },
+    {
+      "id": "test-4",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肝硬化、脾腫大、腹水，無明顯腫瘤",
+      "interpretation": "門脈高壓與腫瘤篩檢"
+    },
+    {
+      "id": "test-5",
+      "name": "全血球與感染評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 90,
+      "result": "血小板低，無明確感染源",
+      "interpretation": "出血與感染風險"
+    },
+    {
+      "id": "test-6",
+      "name": "營養與肌少症評估",
+      "category": "functional",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌肉量下降",
+      "interpretation": "長期預後與照護"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "住院監測體液、腎功能、電解質與意識",
+      "依腹水結果決定抗生素與白蛋白等治療討論",
+      "調整利尿與鹽分管理，評估大量腹水放液需求",
+      "戒酒支持、營養與肝癌監測計畫"
+    ],
+    "disposition": "住院治療失代償與併發症評估",
+    "consultation": [
+      "肝膽腸胃科",
+      "營養師"
+    ],
+    "followUp": [
+      "腹水、腎功能、電解質與肝性腦病追蹤",
+      "疫苗、肝癌監測與移植評估時機"
+    ],
+    "redFlags": [
+      "腹痛發燒、意識混亂或尿量減少",
+      "嘔血黑便或嚴重喘",
+      "腹圍快速增加或血壓下降"
+    ],
+    "avoid": [
+      "腹水住院未做診斷性穿刺就假設無感染",
+      "過度利尿造成腎損傷與電解質異常"
+    ]
+  },
+  "explanation": "肝硬化腹水是失代償徵象，住院決策第一步是腹水檢查排除自發性腹膜炎，同時評估腎功能、電解質與肝性腦病風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "EASL Clinical Practice Guidelines",
+      "publisher": "European Association for the Study of the Liver",
+      "url": "https://easl.eu/resources/clinical-practice-guidelines/",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31 (batch 1 part 07): pass after re-review. 逐案審核通過：病史/理學/生命徵象一致，鑑別含 must-not-miss，處置與 disposition 安全，來源與診斷對應。 Not human-reviewed."
+  }
+}

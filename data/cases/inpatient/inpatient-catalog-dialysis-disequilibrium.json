@@ -218,7 +218,8 @@
     "immediate": [
       "立即神經監測、保護呼吸道，評估是否需腦影像排除出血或中風",
       "後續透析改為短時間、低效率漸進處方，由腎臟科調整",
-      "支持治療並密切追蹤意識、血壓與電解質"
+      "支持治療並密切追蹤意識、血壓與電解質",
+      "首次透析處方以限制尿素下降率為原則（短時間、低血流／低效率、增加頻次），嚴重腦水腫徵象時諮詢腎臟科高滲透壓治療"
     ],
     "disposition": "住院高依賴監測，意識惡化轉加護病房",
     "avoid": [
@@ -241,14 +242,13 @@
   "explanation": "嚴重尿毒首次透析且尿素快速下降後出現頭痛、嘔吐、混亂與血壓上升，符合透析不平衡症候群，機轉與腦水腫有關。中風多有局部缺損；尿毒腦病在透析前即存在；低血糖可快速檢測排除；高血壓腦病需影像與血壓趨勢鑑別。預防重於治療：首次透析應短而緩。",
   "sources": [
     {
-      "title": "末期腎臟疾病之治療模式選擇醫病共享決策輔助評估表",
-      "publisher": "高雄市立聯合醫院",
-      "url": "https://www.kmuh.gov.tw/Webadmin/CKE_Files/201807301609241638.pdf",
-      "sourceRegion": "taiwan",
-      "country": "Taiwan",
-      "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+      "title": "Half the V by 120: A practical approach to the prevention of the dialysis disequilibrium syndrome",
+      "publisher": "Hemodialysis International (2021)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34145961/",
+      "sourceRegion": "us",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "notes": "直接支持透析不平衡症候群之滲透壓機轉、高尿素風險與首次透析尿素下降率不宜過快（約 ≤40–45%/2h）之預防處方。 病例為合成原創，未複製來源原文。"
     }
   ],
   "provenance": {
@@ -257,9 +257,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill) — not a human physician"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：reject-fix-3 修正後複審 pass（L3／nephrology）。已換直接允許地區來源並修正臨床細節，詳見 docs/reviews/reject-fix-3.md。非真人醫師人工審核，不得宣稱人工 reviewed。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "neurology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

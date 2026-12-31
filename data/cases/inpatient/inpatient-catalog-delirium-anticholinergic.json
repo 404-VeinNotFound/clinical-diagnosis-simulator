@@ -39,7 +39,7 @@
     "vitals": {
       "temp": [
         37.2,
-        38.0
+        38
       ],
       "hr": [
         108,
@@ -244,7 +244,8 @@
     "immediate": [
       "停用可疑抗膽鹼/鎮靜藥，藥師檢視替代方案。",
       "導尿評估、通便、補水與定向支持照護。",
-      "監測心跳、體溫、意識，避免再加鎮靜。"
+      "監測心跳、體溫、意識，避免再加鎮靜。",
+      "physostigmine 僅在專科評估且排除三環抗憂鬱藥毒性/QRS 增寬等禁忌後考慮，不常規使用"
     ],
     "avoid": [
       "避免再給抗膽鹼或鎮靜藥",
@@ -277,7 +278,7 @@
       "sourceRegion": "taiwan",
       "country": "Taiwan",
       "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
+      "accessedAt": "2026-12-31",
       "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
     }
   ],
@@ -287,11 +288,26 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+    "status": "ai-expert-reviewed",
+    "notes": "AI expert review 2026-12-31（clinical_expert_reviewer skill，AI 專家角色、非真人醫師）：初審 revise——專科改用藥安全，難度 L1→L2，補 physostigmine 限制，複審通過。。修正後複審 pass。",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31"
   },
   "scoring": {
     "actionPoints": 100
-  }
+  },
+  "difficultyLevel": "L2",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "neurology",
+    "urology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

@@ -1,0 +1,304 @@
+{
+  "id": "b01p09-21-cre-bacteremia-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院菌血症且抗生素反應不佳",
+  "chiefComplaint": "住院發燒好幾天，換了抗生素還是燒，醫師說培養是抗藥菌。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "critical-care",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "抗藥菌",
+    "菌血症",
+    "感染管制"
+  ],
+  "patient": {
+    "ageRange": [
+      64,
+      86
+    ],
+    "sex": "male",
+    "background": [
+      "長期住院",
+      "中央靜脈導管",
+      "近期廣效抗生素"
+    ],
+    "medications": [
+      "廣效抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院發燒好幾天，換了抗生素還是燒，醫師說培養是抗藥菌。",
+    "vitals": {
+      "temp": [
+        38.6,
+        39.8
+      ],
+      "hr": [
+        112,
+        136
+      ],
+      "sbp": [
+        92,
+        116
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "反覆發燒畏寒、疲倦，尿量減少。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "住院兩週後發燒，抗生素治療反應不佳。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病、腎功能下降，近期多次廣效抗生素。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "留置導管與尿管，近期加護病房照護。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無咳嗽加重或腹痛，導管出口輕微紅。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "體溫上升、心跳快，血壓偏低。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無明顯壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚濕冷，導管出口輕紅。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "mrsa-bacteremia",
+      "name": "MRSA菌血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "住院發燒與導管"
+      ],
+      "opposingFeatures": [
+        "培養結果為抗藥腸桿菌"
+      ]
+    },
+    {
+      "id": "fungemia",
+      "name": "念珠菌血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "長期住院與抗生素"
+      ],
+      "opposingFeatures": [
+        "細菌培養已確認病原"
+      ]
+    },
+    {
+      "id": "pneumonia-source",
+      "name": "肺炎來源敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒與住院"
+      ],
+      "opposingFeatures": [
+        "需尋找菌血症來源"
+      ]
+    },
+    {
+      "id": "drug-fever",
+      "name": "藥物熱",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "住院發燒"
+      ],
+      "opposingFeatures": [
+        "陽性血液培養不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "cre-bacteremia",
+    "name": "碳青黴烯抗藥腸桿菌菌血症",
+    "englishName": "Carbapenem-resistant Enterobacterales bacteremia",
+    "keyClues": [
+      "長期住院與廣效抗生素暴露",
+      "血液培養為碳青黴烯抗藥腸桿菌",
+      "需感染控制隔離與專科治療"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血液培養與藥敏",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "碳青黴烯抗藥腸桿菌，藥敏待完整報告。",
+      "interpretation": "感染科依藥敏選擇治療。"
+    },
+    {
+      "id": "test-2",
+      "name": "重複血液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "追蹤清除。",
+      "interpretation": "持續陽性提示感染源未控制。"
+    },
+    {
+      "id": "test-3",
+      "name": "尿液與導管培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "評估來源。",
+      "interpretation": "移除或更換疑似感染裝置。"
+    },
+    {
+      "id": "test-4",
+      "name": "影像檢查",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "依症狀評估肺、腹腔與泌尿道來源。",
+      "interpretation": "感染源控制。"
+    },
+    {
+      "id": "test-5",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "腎功能惡化。",
+      "interpretation": "藥物劑量與毒性監測。"
+    },
+    {
+      "id": "test-6",
+      "name": "感染控制篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "依院內流程進行接觸隔離與通報。",
+      "interpretation": "防止院內傳播。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即感染科會診，依藥敏與來源調整治療。",
+      "實施接觸隔離、手部衛生與環境清潔，通知感染管制。",
+      "移除或更換疑似感染導管並搜尋深部感染源。"
+    ],
+    "disposition": "住院隔離治療，血流動力不穩時轉加護病房。",
+    "consultation": [
+      "感染科",
+      "感染管制",
+      "臨床藥學"
+    ],
+    "followUp": [
+      "追蹤培養清除與器官功能。",
+      "出院或轉院時完整交班抗藥菌狀態。"
+    ],
+    "redFlags": [
+      "低血壓、意識惡化或持續菌血症",
+      "新出現呼吸衰竭或無尿"
+    ],
+    "avoid": [
+      "未隔離即轉送或共用設備",
+      "自行使用未經藥敏支持的抗生素組合"
+    ]
+  },
+  "explanation": "長期住院、裝置留置與廣效抗生素暴露後出現抗藥腸桿菌菌血症，治療與感染管制必須並行；專科依藥敏治療，同時移除感染源並防止傳播。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "IDSA Guidance on the Treatment of Antimicrobial Resistant Gram-Negative Infections (CRE treatment table)",
+      "publisher": "Infectious Diseases Society of America",
+      "url": "https://www.idsociety.org/globalassets/idsa/practice-guidelines/amr-guidance/table-3.pdf",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（infectious-disease視角，L3）：初審revise（來源換IDSA CRE治療指引），修正後重審pass。診斷由線索支持、鑑別含must-not-miss、處置與disposition安全、來源與診斷對應。非真人醫學審核。詳見docs/reviews/batch-01-part-09.md。"
+  }
+}

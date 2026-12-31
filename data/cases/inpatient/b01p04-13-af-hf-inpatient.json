@@ -1,0 +1,301 @@
+{
+  "id": "b01p04-13-af-hf-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "心房顫動合併喘與水腫住院",
+  "chiefComplaint": "心跳不規則又快，躺下就喘，腳腫得更厲害。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "critical-care",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心房顫動",
+    "心臟衰竭"
+  ],
+  "patient": {
+    "ageRange": [
+      70,
+      90
+    ],
+    "sex": "female",
+    "background": [
+      "高血壓",
+      "慢性腎臟病"
+    ],
+    "medications": [
+      "降壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "心跳不規則又快，躺下就喘，腳腫得更厲害。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        125,
+        155
+      ],
+      "sbp": [
+        90,
+        115
+      ],
+      "dbp": [
+        55,
+        75
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "心悸、端坐呼吸、夜間喘醒，下肢水腫。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "一週漸進，近兩天明顯。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、慢性腎臟病，曾跌倒。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒、胸痛或新藥。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾差、尿量減少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快不規則，血壓偏低，肺底濕囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "肝臟輕腫大，下肢水腫。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但倦怠。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚蒼白微涼。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "sepsis-tachycardia",
+      "name": "敗血症頻脈",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "心跳快喘可見"
+      ],
+      "opposingFeatures": [
+        "節律為心房顫動且無感染證據"
+      ]
+    },
+    {
+      "id": "hyperthyroidism",
+      "name": "甲狀腺亢進",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "心房顫動誘因"
+      ],
+      "opposingFeatures": [
+        "需檢驗排除"
+      ]
+    },
+    {
+      "id": "pulmonary-embolism",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘與頻脈可見"
+      ],
+      "opposingFeatures": [
+        "水腫肺囉音較支持心衰"
+      ]
+    },
+    {
+      "id": "anemia",
+      "name": "貧血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "喘與頻脈可見"
+      ],
+      "opposingFeatures": [
+        "血紅素未明顯下降"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "af-rapid-response-heart-failure",
+    "name": "心房顫動快速心室反應合併心臟衰竭惡化",
+    "englishName": "Atrial fibrillation with rapid ventricular response and heart failure decompensation",
+    "keyClues": [
+      "心電圖心房顫動快速反應",
+      "肺水腫與下肢水腫",
+      "高齡高血壓與結構性心臟病"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心房顫動快速心室反應",
+      "interpretation": "證實節律問題"
+    },
+    {
+      "id": "test-2",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "左心室功能下降與心房擴大",
+      "interpretation": "評估心衰型態與血栓風險"
+    },
+    {
+      "id": "test-3",
+      "name": "BNP 與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "BNP 上升，腎功能惡化",
+      "interpretation": "心衰與治療安全"
+    },
+    {
+      "id": "test-4",
+      "name": "電解質甲狀腺",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鉀鎂待校正，甲狀腺待結果",
+      "interpretation": "心律控制前評估"
+    },
+    {
+      "id": "test-5",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "肺水腫與心臟擴大",
+      "interpretation": "支持心衰"
+    },
+    {
+      "id": "test-6",
+      "name": "血球凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "貧血與出血風險評估",
+      "interpretation": "抗凝決策"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "監測血壓與灌流，治療肺水腫並謹慎控制心室速率。",
+      "評估中風與出血風險，依專科決定抗凝與節律策略。",
+      "校正電解質並檢視誘因與腎功能。"
+    ],
+    "avoid": [
+      "不要在低血壓肺水腫時盲目強力降心跳。",
+      "不要忽略跌倒出血風險就直接長期抗凝。"
+    ],
+    "consultation": [
+      "心臟內科",
+      "藥師"
+    ],
+    "disposition": "住院心臟監測病房。",
+    "followUp": [
+      "心衰藥物與抗凝共享決策",
+      "跌倒與居家安全評估"
+    ],
+    "redFlags": [
+      "胸痛、昏厥或血壓下降",
+      "血氧下降",
+      "尿量減少或意識改變"
+    ]
+  },
+  "explanation": "心房顫動快速反應可誘發心衰惡化，治療需同時處理容量、速率、誘因與抗凝出血風險的平衡。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2024 ESC Guidelines for the Management of Atrial Fibrillation",
+      "publisher": "European Society of Cardiology",
+      "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/atrial-fibrillation/",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (心臟科 perspective; not human review): pass. AF 快速反應合併肺水腫與低血壓，謹慎速率控制、抗凝出血平衡正確。Difficulty L3 / cardiology appropriate."
+  }
+}

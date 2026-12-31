@@ -1,0 +1,279 @@
+{
+  "id": "b01p03-15-cardiorenal-hyperkalemia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "心腎症候群合併高血鉀",
+  "chiefComplaint": "住院心衰竭治療中尿量變少、血鉀升高、心電圖變尖",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心腎症候群",
+    "高血鉀"
+  ],
+  "patient": {
+    "ageRange": [
+      62,
+      88
+    ],
+    "sex": "any",
+    "background": [
+      "心衰竭",
+      "慢性腎臟病",
+      "糖尿病"
+    ],
+    "medications": [
+      "心衰竭藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院心衰竭治療中尿量變少、血鉀升高、心電圖變尖",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        92,
+        116
+      ],
+      "sbp": [
+        102,
+        130
+      ],
+      "dbp": [
+        62,
+        82
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "喘與下肢水腫住院，近日尿量減少"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "利尿後體重下降但肌酸酐上升"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "心衰竭、慢性腎臟病、糖尿病"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新旅遊，近期調整心腎藥物"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "疲倦、噁心，無胸痛"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "肺底囉音減少，心音不規則"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部輕微脹，肝頸靜脈回流不明顯"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "下肢水腫改善，四肢稍涼"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "aki-sepsis",
+      "name": "敗血症急性腎損傷",
+      "mustNotMiss": true
+    },
+    {
+      "id": "obstruction",
+      "name": "尿路阻塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "drug-effect",
+      "name": "藥物性腎損傷",
+      "mustNotMiss": false
+    },
+    {
+      "id": "hypovolemia",
+      "name": "低血容量",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "cardiorenal",
+    "name": "心腎症候群合併高血鉀",
+    "englishName": "Cardiorenal Syndrome with Hyperkalemia",
+    "keyClues": [
+      "心衰竭合併腎功能惡化",
+      "利尿治療中尿量與體重變化",
+      "高血鉀與心電圖變化"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鉀升高、肌酸酐上升",
+      "interpretation": "需立即處理高鉀並評估腎損傷"
+    },
+    {
+      "id": "test-2",
+      "name": "心電圖",
+      "category": "other",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "T波高尖，心律不規則需確認是否心房顫動",
+      "interpretation": "高血鉀心臟影響"
+    },
+    {
+      "id": "test-3",
+      "name": "尿量與體重紀錄",
+      "category": "other",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "尿量下降、體重快速變化",
+      "interpretation": "評估去充血與灌流平衡"
+    },
+    {
+      "id": "test-4",
+      "name": "心衰竭指標與血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心衰竭指標高，輕度酸中毒",
+      "interpretation": "心腎交互作用"
+    },
+    {
+      "id": "test-5",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無腎水腫",
+      "interpretation": "排除阻塞"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥回顧",
+      "category": "other",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "含腎素血管張力素系統抑制劑與保鉀藥",
+      "interpretation": "藥物貢獻評估"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即處理高血鉀並連續心電監測",
+      "心臟與腎臟科共同調整利尿與心衰竭藥物",
+      "嚴密記錄出入量、體重、血壓與電解質"
+    ],
+    "avoid": [
+      "勿在高血鉀未處理下繼續保鉀藥物",
+      "勿只看肌酸酐上升就完全停止去充血而未評估"
+    ],
+    "consultation": [
+      "心臟內科",
+      "腎臟科"
+    ],
+    "disposition": "住院密切監測，必要時加護病房",
+    "followUp": [
+      "出院後短期腎功能與鉀追蹤",
+      "低鉀飲食衛教"
+    ],
+    "redFlags": [
+      "心律不整",
+      "尿量持續減少",
+      "呼吸困難加劇"
+    ]
+  },
+  "explanation": "心腎症候群是心臟與腎臟互相惡化，治療需平衡去充血與腎灌流，並優先處理高血鉀等危險電解質異常。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2026 Expert Consensus on the Clinical Diagnosis and Management of Cardiorenal Syndrome: TSOC and TSN Part II",
+      "publisher": "Acta Cardiologica Sinica / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13809836/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（AI專家審核，非真人人工醫學審核）。專科視角：腎臟／心臟（高風險）。初審：revise→pass（修正後複審通過）。修正：正常生命徵象與心腎惡化不一致修正；ECG補節律確認。理由：心衰竭去充血中腎功能惡化、高鉀與T波高尖一致；去充血與灌流平衡決策成立。"
+  }
+}

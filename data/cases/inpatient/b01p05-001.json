@@ -1,0 +1,304 @@
+{
+  "id": "b01p05-001",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院中水腫、泡泡尿與尿量減少",
+  "chiefComplaint": "「這幾天臉和腳越來越腫，尿也變少，泡泡很多。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "rheumatology",
+  "secondarySpecialties": [
+    "nephrology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "水腫",
+    "蛋白尿",
+    "急性腎損傷",
+    "自體免疫"
+  ],
+  "patient": {
+    "ageRange": [
+      24,
+      38
+    ],
+    "sex": "female",
+    "background": [
+      "系統性紅斑狼瘡病史，近月追蹤不規律"
+    ],
+    "medications": [
+      "羥氯奎寧",
+      "間歇使用非類固醇消炎止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「這幾天臉和腳越來越腫，尿也變少，泡泡很多。」",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.6
+      ],
+      "hr": [
+        92,
+        112
+      ],
+      "sbp": [
+        138,
+        158
+      ],
+      "dbp": [
+        86,
+        102
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "三週來晨起眼瞼水腫、下肢凹陷性水腫與明顯泡泡尿，近兩天尿量減少。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "住院前曾有臉頰紅疹、口腔潰瘍與手指關節痛，疲倦逐漸加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "已知系統性紅斑狼瘡，過去腎功能正常；近期因關節痛自行增加止痛藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新感染接觸、旅遊或草藥使用；無血尿肉眼可見變化。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "伴輕微活動喘、體重增加，無胸痛、發燒或意識改變。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，心跳偏快；雙肺底細囉音，無明顯呼吸窘迫。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟無壓痛，肝脾未觸及腫大。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無局灶神經缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "蝶形紅疹、口腔潰瘍、雙下肢明顯凹陷性水腫與小關節壓痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "acute-interstitial-nephritis",
+      "name": "藥物引起的急性間質性腎炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "近期止痛藥使用增加且腎功能惡化"
+      ],
+      "opposingFeatures": [
+        "大量蛋白尿、紅疹、關節痛與補體變化較不支持單純藥物反應"
+      ]
+    },
+    {
+      "id": "thrombotic-microangiopathy",
+      "name": "血栓性微血管病變",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "狼瘡病人出現腎損傷與高血壓，需排除"
+      ],
+      "opposingFeatures": [
+        "血小板與溶血指標未呈現典型變化"
+      ]
+    },
+    {
+      "id": "urinary-tract-infection-sepsis",
+      "name": "泌尿道感染合併敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "尿量減少與疲倦可見於感染"
+      ],
+      "opposingFeatures": [
+        "無發燒、排尿痛或膿尿，蛋白尿程度過高"
+      ]
+    },
+    {
+      "id": "membranous-nephropathy-primary",
+      "name": "原發性膜性腎病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "水腫與大量蛋白尿相符"
+      ],
+      "opposingFeatures": [
+        "同時有狼瘡活動的皮膚、關節與血清學線索"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "lupus-nephritis-flare",
+    "name": "系統性紅斑狼瘡腎炎急性發作",
+    "englishName": "Lupus nephritis flare",
+    "keyClues": [
+      "狼瘡病人出現水腫、泡泡尿與尿量減少",
+      "尿沉渣活動性、蛋白尿上升且腎功能惡化",
+      "補體下降與抗雙股 DNA 抗體上升支持疾病活動"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "尿液常規、尿沉渣與尿蛋白／肌酸酐比",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "蛋白尿明顯增加，沉渣見紅血球與細胞性圓柱體。",
+      "interpretation": "活動性沉渣提示腎絲球發炎，需與感染及單純腎病症候群區分。"
+    },
+    {
+      "id": "test-2",
+      "name": "肌酸酐、電解質、白蛋白與酸鹼狀態",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐較基線上升，白蛋白下降，鉀與碳酸氫根需密切追蹤。",
+      "interpretation": "評估腎損傷嚴重度及立即併發症。"
+    },
+    {
+      "id": "test-3",
+      "name": "補體 C3/C4 與抗雙股 DNA 抗體",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "補體下降，抗雙股 DNA 抗體上升。",
+      "interpretation": "支持狼瘡活動，但不能取代腎臟組織診斷。"
+    },
+    {
+      "id": "test-4",
+      "name": "血球計數、溶血指標與周邊血抹片",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "輕度貧血，血小板未明顯下降，未見大量裂片紅血球。",
+      "interpretation": "協助排除血栓性微血管病變。"
+    },
+    {
+      "id": "test-5",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "雙腎大小正常、皮質回音增加，無腎盂積水。",
+      "interpretation": "排除阻塞性原因並評估慢性化程度。"
+    },
+    {
+      "id": "test-6",
+      "name": "腎臟切片（專科評估後）",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "預期可區分狼瘡腎炎分型、活動性與慢性化程度。",
+      "interpretation": "在出血風險與感染狀態評估後，結果會影響免疫治療選擇。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "監測尿量、體重、血壓與電解質，停用可能傷腎藥物並評估容量狀態。",
+      "儘速會診風濕免疫科與腎臟科，排除感染後再決定免疫抑制治療。",
+      "若出現肺水腫、高血鉀、酸中毒或尿毒症狀，立即升級照護並評估透析需求。"
+    ],
+    "avoid": [
+      "避免在未排除感染與未完成專科評估前自行加用高強度免疫抑制劑。",
+      "避免非類固醇消炎止痛藥與不必要顯影劑。"
+    ],
+    "consultation": [
+      "風濕免疫科",
+      "腎臟科"
+    ],
+    "disposition": "住院治療與密切監測，必要時轉加護病房。",
+    "followUp": [
+      "追蹤尿蛋白、腎功能、補體與血壓，安排長期狼瘡及腎臟追蹤。",
+      "衛教感染警訊、疫苗與骨骼健康，並確認用藥順從性。"
+    ],
+    "redFlags": [
+      "呼吸困難或血氧下降",
+      "尿量持續減少或高血鉀",
+      "發燒、意識改變或血壓失控"
+    ]
+  },
+  "explanation": "狼瘡病人同時出現皮膚關節症狀、活動性尿沉渣、蛋白尿與腎功能惡化，合併補體下降，指向狼瘡腎炎發作。處置重點是先排除感染與阻塞、評估腎切片，並由風濕免疫與腎臟團隊共同決定治療。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The Taiwan College of Rheumatology Consensus for the Management of Systemic Lupus Erythematosus",
+      "publisher": "Taiwan College of Rheumatology / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41546150/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: pass. 狼瘡活動+活動性沉渣+補體下降一致；先排感染/阻塞、腎切片與雙專科決策安全。修正/問題：無。來源：台灣 SLE 共識直接對應。Not human-reviewed."
+  }
+}

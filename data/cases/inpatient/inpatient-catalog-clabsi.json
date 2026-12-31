@@ -120,22 +120,22 @@
   },
   "differentials": [
     {
-      "id": "inpatient-catalog-clabsi-diff-1",
+      "id": "pneumonia",
       "name": "肺炎",
-      "mustNotMiss": true
+      "mustNotMiss": false
     },
     {
-      "id": "inpatient-catalog-clabsi-diff-2",
-      "name": "泌尿感染",
-      "mustNotMiss": true
+      "id": "uti",
+      "name": "泌尿道感染",
+      "mustNotMiss": false
     },
     {
-      "id": "inpatient-catalog-clabsi-diff-3",
+      "id": "intraabdominal-infection",
       "name": "腹腔感染",
-      "mustNotMiss": true
+      "mustNotMiss": false
     },
     {
-      "id": "inpatient-catalog-clabsi-diff-4",
+      "id": "drug-fever",
       "name": "藥物熱",
       "mustNotMiss": false
     }
@@ -215,9 +215,9 @@
   ],
   "management": {
     "immediate": [
-      "培養後儘早給經驗性抗生素，依菌種調整",
-      "評估拔除導管（尤其金黃色葡萄球菌、念珠菌或不穩時）",
-      "通知感染科與感控，檢視導管照護流程"
+      "抽取成對血培養（導管與周邊，不延誤治療下）後儘早經驗性抗生素，依在地抗藥性與 MRSA／念珠菌風險調整。",
+      "評估拔除導管（金黃色葡萄球菌、念珠菌、綠膿桿菌、隧道感染或血流不穩時傾向拔除），不可只換敷料。",
+      "通知感染科與感控，檢視導管照護流程並每日評估導管必要性。"
     ],
     "disposition": "住院病房監測，不穩則轉加護單位",
     "avoid": [
@@ -247,7 +247,16 @@
       "country": "Taiwan",
       "evidenceType": "government",
       "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+      "notes": "台灣疾管署醫療照護相關感染監測定義支持導管相關血流感染判定；治療依培養與專科評估。"
+    },
+    {
+      "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+      "publisher": "Society of Critical Care Medicine",
+      "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持敗血症培養後儘早抗生素、感染源控制與灌流監測原則。"
     }
   ],
   "provenance": {
@@ -256,9 +265,21 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核 pass（非真人醫師審核）：感染視角：成對培養、拔管評估與鑑別標記修正後通過。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L1",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

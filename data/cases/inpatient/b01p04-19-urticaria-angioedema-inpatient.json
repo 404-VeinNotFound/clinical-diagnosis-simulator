@@ -1,0 +1,297 @@
+{
+  "id": "b01p04-19-urticaria-angioedema-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "反覆蕁麻疹與嘴唇腫住院觀察",
+  "chiefComplaint": "全身癢疹來來去去，這次嘴唇也腫，擔心喘不過氣。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "dermatology",
+  "secondarySpecialties": [
+    "allergy-immunology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "蕁麻疹",
+    "血管性水腫"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      55
+    ],
+    "sex": "female",
+    "background": [
+      "甲狀腺疾病"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "全身癢疹來來去去，這次嘴唇也腫，擔心喘不過氣。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "全身癢性風疹塊，單一病灶一天內消退，嘴唇腫。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "三個月反覆，無明確食物藥物誘因。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "甲狀腺疾病；偶用 NSAID 會加重。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新藥、感染或旅遊。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無喘、腹痛或昏厥。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓穩定，呼吸平順，無喘鳴。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無異常。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "多處風疹塊，嘴唇水腫，舌頭正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "anaphylaxis",
+      "name": "過敏性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "血管水腫必須排除"
+      ],
+      "opposingFeatures": [
+        "血壓穩定、無喘鳴與暴露時序"
+      ]
+    },
+    {
+      "id": "ace-inhibitor-angioedema",
+      "name": "ACE 抑制劑血管水腫",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "嘴唇腫可見"
+      ],
+      "opposingFeatures": [
+        "合併癢疹且未用 ACE 抑制劑"
+      ]
+    },
+    {
+      "id": "contact-dermatitis",
+      "name": "接觸性皮膚炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "癢疹可見"
+      ],
+      "opposingFeatures": [
+        "風疹塊短暫移行"
+      ]
+    },
+    {
+      "id": "cellulitis",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "紅腫可見"
+      ],
+      "opposingFeatures": [
+        "多處癢疹且消退快"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "chronic-spontaneous-urticaria-angioedema",
+    "name": "慢性自發性蕁麻疹合併血管性水腫",
+    "englishName": "Chronic spontaneous urticaria with angioedema",
+    "keyClues": [
+      "風疹塊反覆超過六週",
+      "嘴唇血管性水腫",
+      "無低血壓或支氣管痙攣"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "氣道與生命徵象監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血氧血壓穩定",
+      "interpretation": "排除進展性血管水腫"
+    },
+    {
+      "id": "test-2",
+      "name": "藥物檢視",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "NSAID 加重，無 ACE 抑制劑",
+      "interpretation": "誘因管理"
+    },
+    {
+      "id": "test-3",
+      "name": "血球與發炎指標",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "大致正常",
+      "interpretation": "慢性自發性多不需廣泛檢查"
+    },
+    {
+      "id": "test-4",
+      "name": "甲狀腺自體免疫評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "甲狀腺抗體陽性",
+      "interpretation": "共病評估"
+    },
+    {
+      "id": "test-5",
+      "name": "過敏原檢測",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "不建議廣泛篩檢",
+      "interpretation": "無明確誘因時效益低"
+    },
+    {
+      "id": "test-6",
+      "name": "症狀活動評分",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "瘙癢與風疹塊頻繁",
+      "interpretation": "治療反應追蹤"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "住院觀察氣道，備過敏性休克處置，症狀惡化立即升級。",
+      "依皮膚科建議使用抗組織胺策略，嚴重或難治時評估進階治療。",
+      "記錄誘因，避免 NSAID 與過熱摩擦。"
+    ],
+    "avoid": [
+      "不要把所有血管水腫都當食物過敏而廣泛忌口。",
+      "不要長期系統性類固醇控制慢性蕁麻疹。"
+    ],
+    "consultation": [
+      "皮膚科",
+      "過敏免疫科"
+    ],
+    "disposition": "住院短期觀察氣道後門診追蹤。",
+    "followUp": [
+      "蕁麻疹活動與生活品質追蹤",
+      "急症行動計畫"
+    ],
+    "redFlags": [
+      "舌頭喉嚨腫、聲音沙啞或喘",
+      "血壓下降或昏厥",
+      "腹痛嘔吐合併全身症狀"
+    ]
+  },
+  "explanation": "慢性自發性蕁麻疹可合併血管水腫，住院重點是氣道與過敏性休克鑑別，長期以抗組織胺與專科階梯治療為主。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Taiwanese dermatological association consensus for the definition, classification, diagnosis, and management of urticaria: A 2021 update",
+      "publisher": "Journal of the Formosan Medical Association / DOAJ",
+      "url": "https://doaj.org/article/5e0a75524d95450881c4fb4df17f70c2",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (皮膚／過敏免疫 perspective; not human review): pass. 慢性自發性蕁麻疹合併唇水腫，氣道觀察、避免長期類固醇與廣泛忌口正確。Difficulty L2 / dermatology appropriate."
+  }
+}

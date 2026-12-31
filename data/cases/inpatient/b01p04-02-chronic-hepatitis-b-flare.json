@@ -1,0 +1,296 @@
+{
+  "id": "b01p04-02-chronic-hepatitis-b-flare",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "黃疸與倦怠住院評估",
+  "chiefComplaint": "最近一週眼睛變黃、尿色變深，整個人很累，食慾也差。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "慢性B型肝炎",
+    "黃疸"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      60
+    ],
+    "sex": "male",
+    "background": [
+      "慢性 B 型肝炎"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "最近一週眼睛變黃、尿色變深，整個人很累，食慾也差。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.4
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右上腹輕悶，無劇痛；糞便顏色變淡。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "一週漸進黃疸與倦怠，過去曾被告知 B 肝帶原但未規律追蹤。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無飲酒過量；未使用抗病毒藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊、輸血或新刺青；家人有 B 肝。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒、皮疹或意識改變。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "鞏膜黃染，心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右上腹輕壓痛，無腹水或脾臟明顯腫大。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無撲翼樣震顫。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚黃染，無蜘蛛痣明顯增加。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "acute-hepatitis-a",
+      "name": "急性 A 型肝炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "黃疸與倦怠可見"
+      ],
+      "opposingFeatures": [
+        "既往 B 肝帶原與 HBV DNA 上升較支持惡化"
+      ]
+    },
+    {
+      "id": "drug-induced-liver-injury",
+      "name": "藥物性肝損傷",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "新藥可造成肝炎"
+      ],
+      "opposingFeatures": [
+        "無近期新藥或保健品"
+      ]
+    },
+    {
+      "id": "biliary-obstruction",
+      "name": "膽道阻塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "黃疸與深色尿可見"
+      ],
+      "opposingFeatures": [
+        "無腹痛發燒且影像無膽管擴張"
+      ]
+    },
+    {
+      "id": "autoimmune-hepatitis",
+      "name": "自體免疫肝炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "慢性肝炎可相似"
+      ],
+      "opposingFeatures": [
+        "病毒量變化更能解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "chronic-hepatitis-b-exacerbation",
+    "name": "慢性 B 型肝炎急性惡化",
+    "englishName": "Acute exacerbation of chronic hepatitis B",
+    "keyClues": [
+      "已知 B 型肝炎帶原多年",
+      "黃疸、深色尿與轉胺酶大幅上升",
+      "HBV DNA 高且凝血功能需監測"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "肝功能與膽紅素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "ALT 明顯上升，總膽紅素上升",
+      "interpretation": "符合肝細胞損傷與黃疸"
+    },
+    {
+      "id": "test-2",
+      "name": "HBsAg 與 HBV DNA",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "HBsAg 陽性，HBV DNA 高",
+      "interpretation": "支持 B 肝病毒活動"
+    },
+    {
+      "id": "test-3",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "INR 輕度延長",
+      "interpretation": "評估肝衰竭風險"
+    },
+    {
+      "id": "test-4",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肝實質粗糙，無膽管擴張或腫塊",
+      "interpretation": "排除阻塞並評估慢性肝病"
+    },
+    {
+      "id": "test-5",
+      "name": "血球與白蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "血小板偏低，白蛋白略低",
+      "interpretation": "提示慢性肝病背景"
+    },
+    {
+      "id": "test-6",
+      "name": "甲胎蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "未明顯上升",
+      "interpretation": "不能單獨排除肝癌，需影像追蹤"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "住院監測肝功能、凝血與意識，評估急性肝衰竭徵象。",
+      "照會腸胃肝膽科，依病毒量與嚴重度決定抗病毒治療時機。",
+      "停用可能肝毒性藥物與酒精，避免自行服用保健品。"
+    ],
+    "avoid": [
+      "不要只給退黃疸或保肝保健品而延誤病毒評估。",
+      "不要在未評估凝血下進行侵入性處置。"
+    ],
+    "consultation": [
+      "腸胃肝膽科"
+    ],
+    "disposition": "住院觀察並完成病毒與肝硬化評估。",
+    "followUp": [
+      "規律肝功能、HBV DNA 與肝癌監測",
+      "家人篩檢與疫苗接種評估"
+    ],
+    "redFlags": [
+      "嗜睡、意識混亂或出血",
+      "黃疸快速加深合併凝血惡化",
+      "腹水、吐血或黑便"
+    ]
+  },
+  "explanation": "慢性 B 肝可出現免疫清除相關急性惡化，轉胺酶與 HBV DNA 上升合併黃疸時需監測肝衰竭並由專科決定抗病毒治療與肝癌監測。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Taiwan consensus statement on the management of chronic hepatitis B",
+      "publisher": "Taiwan Association for the Study of the Liver / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30527436/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (肝膽科 perspective; not human review): pass. 黃疸、INR 輕延長與 HBV DNA 高，阻塞排除與抗病毒評估完整，台灣共識對應。Difficulty L1 / gastroenterology appropriate."
+  }
+}

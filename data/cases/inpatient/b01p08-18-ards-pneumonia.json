@@ -1,0 +1,278 @@
+{
+  "id": "b01p08-18-ards-pneumonia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "肺炎住院後血氧持續下降",
+  "chiefComplaint": "插管後雙肺浸潤、氧合差",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "pulmonology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "critical-care",
+    "ards"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      75
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "55–75歲病人因「插管後雙肺浸潤、氧合差」就醫。",
+    "vitals": {
+      "temp": [
+        37.8,
+        39
+      ],
+      "hr": [
+        104,
+        128
+      ],
+      "sbp": [
+        96,
+        122
+      ],
+      "dbp": [
+        58,
+        76
+      ],
+      "spo2": [
+        86,
+        93
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "呼吸衰竭、需呼吸器"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "肺炎三天內急速惡化"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無心衰竭史"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "發燒咳嗽"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血氧低、呼吸器支持中"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "鎮靜中"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "四肢溫暖"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "心因性肺水腫",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "diff-2",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "diff-3",
+      "name": "肺炎惡化",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "diff-4",
+      "name": "肺出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "ards",
+    "name": "急性呼吸窘迫症候群",
+    "englishName": "Acute Respiratory Distress Syndrome",
+    "keyClues": [
+      "肺炎後急性低血氧",
+      "雙側肺浸潤",
+      "非心因性肺水腫"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "氧合指數明顯下降",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-2",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "雙側瀰漫浸潤",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-3",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "左心功能大致正常",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-4",
+      "name": "培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "呼吸道病原送檢",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-5",
+      "name": "乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "上升",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-6",
+      "name": "呼吸器參數",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "需高氧濃度",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "肺保護通氣（低潮氣量、限制平台壓）、適當PEEP、治療肺炎與保守輸液；中重度低血氧評估俯臥通氣"
+    ],
+    "avoid": [
+      "避免大潮氣量通氣",
+      "避免未評估心因性水腫即大量補液"
+    ],
+    "consultation": [
+      "重症醫學科",
+      "胸腔科"
+    ],
+    "disposition": "加護病房持續照護",
+    "followUp": [
+      "追蹤氧合、呼吸器參數與感染培養，評估俯臥與ECMO轉介時機"
+    ],
+    "redFlags": [
+      "血氧持續下降",
+      "低血壓或乳酸上升",
+      "呼吸器壓力過高"
+    ]
+  },
+  "explanation": "ARDS是肺泡微血管屏障損傷造成非心因性肺水腫與嚴重低血氧，需支持性重症照護。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Caring for Patients With Acute Respiratory Distress Syndrome: Summary of the 2023 ESICM Practice Guidelines",
+      "publisher": "European Society of Intensive Care Medicine",
+      "url": "https://emergencymed.org.il/wp-content/uploads/2023/06/Caring-for-Patients-With-Acute-Respiratory-Distress-Syndrome.pdf",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31: initial revise -> fixed and re-reviewed -> pass. 補低潮氣量、平台壓、俯臥條件；來源改ESICM 2023摘要. Systemic fixes: redFlags replaced key-clue copies, mustNotMiss corrected, avoid/consultation/followUp made case-specific. Not human-reviewed."
+  }
+}

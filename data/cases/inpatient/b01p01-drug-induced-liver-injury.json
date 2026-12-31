@@ -1,0 +1,275 @@
+{
+  "id": "b01p01-drug-induced-liver-injury",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "新藥後黃疸與茶色尿",
+  "chiefComplaint": "住院用新藥一週後皮膚變黃，尿像濃茶。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "gastroenterology",
+    "pharmacology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "藥物性肝損傷",
+    "不良反應通報",
+    "停藥決策"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      70
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院使用新藥一週後黃疸、茶色尿與肝指數上升。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "疲倦、食慾差、黃疸與茶色尿，輕微搔癢。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "新藥使用約一週後逐漸出現。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "住院治療感染，另有高血壓；飲酒量少。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無生食或新保健食品，家人無黃疸。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無右上腹劇痛或發燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定，無發燒。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右上腹輕壓痛，無墨菲氏徵象。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無撲翼震顫。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "鞏膜黃染，無皮疹或淋巴腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b01p01-drug-induced-liver-injury-d1",
+      "name": "急性膽管炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-drug-induced-liver-injury-d2",
+      "name": "病毒性肝炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-drug-induced-liver-injury-d3",
+      "name": "缺血性肝炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b01p01-drug-induced-liver-injury-d4",
+      "name": "酒精性肝炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b01p01-drug-induced-liver-injury-stop-decision",
+    "name": "藥物性肝損傷的停藥與通報決策",
+    "englishName": "Drug-induced liver injury: stopping and reporting decisions",
+    "keyClues": [
+      "新藥使用後出現肝指數上升與黃疸",
+      "停藥後趨勢有助判斷因果",
+      "需排除膽道阻塞與病毒肝炎"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "肝功能與膽紅素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "ALT與AST明顯上升，膽紅素升高。",
+      "interpretation": "肝細胞型損傷合併黃疸需高度警覺。"
+    },
+    {
+      "id": "test-2",
+      "name": "凝血與白蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "INR輕度延長，白蛋白正常。",
+      "interpretation": "評估肝衰竭風險。"
+    },
+    {
+      "id": "test-3",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "膽管未擴張，無結石阻塞。",
+      "interpretation": "降低膽道阻塞可能性。"
+    },
+    {
+      "id": "test-4",
+      "name": "病毒肝炎血清學",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "A、B、C、E型肝炎初步陰性。",
+      "interpretation": "仍需依時程判讀。"
+    },
+    {
+      "id": "test-5",
+      "name": "用藥時間軸核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "新藥開始與肝指數上升時間相符，其他藥物長期未變。",
+      "interpretation": "因果評估核心。"
+    },
+    {
+      "id": "test-6",
+      "name": "CBC與嗜酸性球",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "嗜酸性球輕度上升。",
+      "interpretation": "可能提示藥物反應，但非必需條件。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用高度懷疑藥物並尋找替代治療，避免再次暴露",
+      "監測肝功能、凝血與意識，評估急性肝衰竭警訊",
+      "依規定通報藥物不良反應並在病歷與過敏紀錄註明"
+    ],
+    "disposition": "住院觀察至肝指數與膽紅素明確下降；凝血惡化或意識改變轉肝臟專科中心。",
+    "avoid": [
+      "避免減量續用懷疑藥物觀察",
+      "避免未核對保健食品與成藥成分"
+    ],
+    "consultation": [
+      "肝膽胃腸科",
+      "藥師",
+      "感染科"
+    ],
+    "followUp": [
+      "出院後追蹤肝功能至恢復",
+      "衛教病人攜帶藥物不良反應紀錄"
+    ],
+    "redFlags": [
+      "意識改變、出血或INR快速上升",
+      "嘔吐無法進食",
+      "發燒與右上腹劇痛"
+    ]
+  },
+  "explanation": "藥物性肝損傷最重要處置是及早停用懷疑藥物、排除其他原因並監測肝衰竭；通報與紀錄可避免再次暴露。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "ACG Clinical Guideline: Diagnosis and Management of Idiosyncratic Drug-Induced Liver Injury",
+      "publisher": "American College of Gastroenterology / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33929376/",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (肝膽／藥學 perspective; not human review): revise→pass. 來源僅不良反應通報法規；換 ACG DILI 指引。停懷疑藥、排除阻塞病毒、INR 監測與通報紀錄正確。Difficulty L2 / medication-safety appropriate."
+  }
+}

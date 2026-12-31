@@ -1,0 +1,305 @@
+{
+  "id": "b01p04-31-sedative-orthostatic-fall-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院夜間跌倒與站起頭暈",
+  "chiefComplaint": "晚上起來上廁所跌倒，站起來就頭暈，血壓掉很多。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "orthopedics",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "跌倒",
+    "姿勢性低血壓"
+  ],
+  "patient": {
+    "ageRange": [
+      75,
+      95
+    ],
+    "sex": "male",
+    "background": [
+      "高血壓",
+      "攝護腺肥大",
+      "失眠"
+    ],
+    "medications": [
+      "降壓藥",
+      "安眠藥",
+      "攝護腺藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "晚上起來上廁所跌倒，站起來就頭暈，血壓掉很多。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        95,
+        130
+      ],
+      "dbp": [
+        55,
+        80
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "起身頭暈、視線發黑，夜間跌倒臀部痛。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "住院加安眠與降壓調整後發生。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、攝護腺肥大、失眠。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無胸痛心悸。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "尿急、夜尿多次。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "臥站血壓明顯下降，心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無異常，髖部壓痛但可活動。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無 focal 缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "臀部瘀青，無頭部外傷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "syncope-arrhythmia",
+      "name": "心律不整暈厥",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "跌倒頭暈需排除"
+      ],
+      "opposingFeatures": [
+        "姿勢變化誘發且心電圖正常"
+      ]
+    },
+    {
+      "id": "anemia-bleed",
+      "name": "貧血出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "頭暈跌倒可見"
+      ],
+      "opposingFeatures": [
+        "血紅素穩定無黑便"
+      ]
+    },
+    {
+      "id": "hypoglycemia",
+      "name": "低血糖",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "夜間頭暈可見"
+      ],
+      "opposingFeatures": [
+        "血糖正常"
+      ]
+    },
+    {
+      "id": "parkinson-autonomic",
+      "name": "巴金森自律神經失調",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "姿勢低血壓可見"
+      ],
+      "opposingFeatures": [
+        "藥物時序更明顯"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "medication-orthostatic-hypotension-fall",
+    "name": "藥物相關姿勢性低血壓與跌倒",
+    "englishName": "Medication-related orthostatic hypotension and fall",
+    "keyClues": [
+      "夜間起身跌倒",
+      "姿勢性血壓下降",
+      "鎮靜與降壓藥併用"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "姿勢性血壓",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "站立血壓下降合併症狀",
+      "interpretation": "證實姿勢性低血壓"
+    },
+    {
+      "id": "test-2",
+      "name": "藥物檢視",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鎮靜、降壓與攝護腺藥併用",
+      "interpretation": "可逆因素"
+    },
+    {
+      "id": "test-3",
+      "name": "心電圖血糖血球",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "大致正常",
+      "interpretation": "排除心律貧血低血糖"
+    },
+    {
+      "id": "test-4",
+      "name": "髖部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無骨折",
+      "interpretation": "跌倒傷害評估"
+    },
+    {
+      "id": "test-5",
+      "name": "電解質腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "輕度脫水",
+      "interpretation": "容量評估"
+    },
+    {
+      "id": "test-6",
+      "name": "跌倒環境評估",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "夜尿與床邊照明不足",
+      "interpretation": "預防計畫"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "調整鎮靜與降壓藥時機劑量，藥師重整。",
+      "夜間協助如廁、床邊便器、照明與復健肌力。",
+      "補充容量並監測臥站血壓。"
+    ],
+    "avoid": [
+      "不要只加床欄限制活動。",
+      "不要繼續夜間鎮靜藥未評估跌倒。"
+    ],
+    "consultation": [
+      "老年醫學科",
+      "藥師",
+      "物理治療"
+    ],
+    "disposition": "住院觀察傷害與血壓。",
+    "followUp": [
+      "出院藥物與居家防跌",
+      "骨骼健康評估"
+    ],
+    "redFlags": [
+      "髖痛不能承重",
+      "昏厥胸痛心悸",
+      "頭痛嘔吐或意識改變"
+    ]
+  },
+  "explanation": "住院跌倒常是鎮靜、降壓與夜尿交互作用，姿勢血壓與藥物重整是預防再跌倒核心。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Potentially inappropriate medication use, polypharmacy, and falls among hospitalized patients",
+      "publisher": "Geriatrics & Gerontology International / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36054744/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (老年／藥學 perspective; not human review): pass. 姿勢性低血壓、夜尿跌倒與藥物時機調整，台灣住院跌倒研究對應。Difficulty L2 / medication-safety appropriate."
+  }
+}

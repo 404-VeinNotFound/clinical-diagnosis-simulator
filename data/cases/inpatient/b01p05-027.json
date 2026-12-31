@@ -1,0 +1,303 @@
+{
+  "id": "b01p05-027",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院中情緒高昂、話多與多日少眠",
+  "chiefComplaint": "「我精神很好，不用睡覺也可以做很多事。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "psychiatry",
+  "secondarySpecialties": [
+    "family-medicine",
+    "neurology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "躁症",
+    "睡眠減少",
+    "衝動行為",
+    "安全評估"
+  ],
+  "patient": {
+    "ageRange": [
+      24,
+      45
+    ],
+    "sex": "any",
+    "background": [
+      "雙相情緒障礙病史"
+    ],
+    "medications": [
+      "情緒穩定劑曾自行停用"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我精神很好，不用睡覺也可以做很多事。」",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        96,
+        118
+      ],
+      "sbp": [
+        126,
+        148
+      ],
+      "dbp": [
+        76,
+        92
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "一週情緒高昂、話多、計畫很多且睡眠需求減少。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "花費衝動、易怒，家人擔心安全。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "雙相情緒障礙多年，近期自行停用情緒穩定劑。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無酒精或興奮劑使用證據。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾增加，無發燒、意識混亂或幻覺命令。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳偏快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，言語快速、思緒奔逸，無局灶神經缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "活動量大，無甲狀腺腫大或震顫明顯。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "hyperthyroidism",
+      "name": "甲狀腺功能亢進",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "情緒激動、心跳快與失眠需排除"
+      ],
+      "opposingFeatures": [
+        "甲狀腺功能正常且有雙相病程與停藥史"
+      ]
+    },
+    {
+      "id": "substance-induced-mania",
+      "name": "物質引起的躁症樣表現",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "話多、衝動與少眠可相符"
+      ],
+      "opposingFeatures": [
+        "毒物篩檢陰性且症狀持續一週"
+      ]
+    },
+    {
+      "id": "schizophrenia-relapse",
+      "name": "思覺失調症復發",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "激動與功能下降可相符"
+      ],
+      "opposingFeatures": [
+        "以情緒高昂、睡眠需求減少與誇大計畫為主"
+      ]
+    },
+    {
+      "id": "delirium",
+      "name": "譫妄",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "住院激動與睡眠混亂需排除"
+      ],
+      "opposingFeatures": [
+        "意識清楚、注意力可維持且無急性身體感染證據"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "bipolar-manic-episode",
+    "name": "雙相情緒障礙躁症發作",
+    "englishName": "Bipolar manic episode",
+    "keyClues": [
+      "情緒高昂、話多、思緒奔逸與睡眠需求減少",
+      "衝動花費與功能受損",
+      "停用情緒穩定劑後發作且排除身體與物質原因"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "精神狀態、安全與衝動風險評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "誇大、易怒、衝動花費，無自殺意念。",
+      "interpretation": "決定住院與觀察層級。"
+    },
+    {
+      "id": "test-2",
+      "name": "甲狀腺功能、電解質、腎肝功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "大致正常。",
+      "interpretation": "排除身體原因並建立藥物基線。"
+    },
+    {
+      "id": "test-3",
+      "name": "毒物篩檢與酒精評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "陰性。",
+      "interpretation": "物質可模仿或誘發躁症。"
+    },
+    {
+      "id": "test-4",
+      "name": "血球、血糖、血脂與心電圖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "代謝指標需追蹤。",
+      "interpretation": "精神藥物治療前安全評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "睡眠、活動與身體健康評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "多日少眠、活動量高、飲食不規律。",
+      "interpretation": "身體活動與作息是長期照護一部分。"
+    },
+    {
+      "id": "test-6",
+      "name": "家屬病史與停藥時序確認",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "停藥後逐步發作。",
+      "interpretation": "協助復發預防計畫。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "提供低刺激、安全環境，評估自傷、傷人與衝動行為風險。",
+      "由精神科調整情緒穩定與急性躁症治療，監測睡眠與身體指標。",
+      "與家屬建立復發警訊、財務保護與服藥支持計畫。"
+    ],
+    "avoid": [
+      "避免使用抗憂鬱藥單獨治療躁症。",
+      "避免在未排除譫妄與物質原因前只用鎮靜處理。"
+    ],
+    "consultation": [
+      "精神科",
+      "家庭醫學科"
+    ],
+    "disposition": "住院治療至睡眠與衝動改善。",
+    "followUp": [
+      "追蹤情緒、睡眠、藥物濃度或副作用與代謝指標。",
+      "安排心理教育與規律身體活動。"
+    ],
+    "redFlags": [
+      "衝動行為、暴力或自傷意念",
+      "多日不睡、拒食或脫水",
+      "發燒、僵硬或意識改變"
+    ]
+  },
+  "explanation": "情緒高昂、話多、思緒奔逸、睡眠需求減少與衝動行為，合併雙相病史與停藥，符合躁症發作。處置以安全、睡眠恢復、專科藥物與復發預防為核心。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Practice Guidelines for Bipolar Disorder by the Japanese Society of Mood Disorders",
+      "publisher": "Japanese Society of Mood Disorders",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11804931/",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 情緒高昂/話多/少眠/衝動+停藥；排甲亢/物質/譫妄，安全與睡眠恢復。修正/問題：來源為 EPA 身體活動指引（錯置），換日本雙相情緒障礙指引；難度 L3→L2。來源：換後直接對應。Not human-reviewed."
+  }
+}

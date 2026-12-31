@@ -1,0 +1,271 @@
+{
+  "id": "b01p02-39-fever-rash-abdominal-pain",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "高燒出疹、肚子痛又想吐",
+  "chiefComplaint": "「燒了四天，身上紅紅的，肚子很痛。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "typical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "高燒",
+    "皮疹"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      50
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「燒了四天，身上紅紅的，肚子很痛。」",
+    "vitals": {
+      "temp": [
+        37.9,
+        38.5
+      ],
+      "hr": [
+        112,
+        124
+      ],
+      "sbp": [
+        94,
+        110
+      ],
+      "dbp": [
+        59,
+        69
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "高燒、頭痛、肌肉痛，腹部悶痛。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "發燒第四天退燒後腹痛嘔吐加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無重大病史。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "住家附近有登革熱病例，蚊蟲多。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "牙齦輕微出血，食慾差。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心搏偏快，血壓偏低。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右上腹壓痛，肝臟輕腫。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但倦怠。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "軀幹紅疹，止血帶試驗陽性傾向。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "influenza",
+      "name": "流感",
+      "mustNotMiss": false
+    },
+    {
+      "id": "leptospirosis",
+      "name": "鉤端螺旋體病",
+      "mustNotMiss": true
+    },
+    {
+      "id": "acute-abdomen",
+      "name": "急性腹症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "viral-exanthem",
+      "name": "其他病毒疹",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "severe-dengue-warning",
+    "name": "登革熱合併警示徵象",
+    "englishName": "Dengue with warning signs",
+    "keyClues": [
+      "流行地區高燒與皮疹",
+      "腹痛嘔吐與血小板下降",
+      "血比容上升提示血漿滲漏"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "登革熱抗原與抗體",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "抗原陽性。",
+      "interpretation": "支持急性感染。"
+    },
+    {
+      "id": "test-2",
+      "name": "全血球",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球與血小板低下，血比容上升。",
+      "interpretation": "血漿滲漏警訊。"
+    },
+    {
+      "id": "test-3",
+      "name": "肝功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "轉胺酶升高。",
+      "interpretation": "器官影響。"
+    },
+    {
+      "id": "test-4",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "膽囊壁增厚與少量腹水。",
+      "interpretation": "滲漏表現。"
+    },
+    {
+      "id": "test-5",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "大致正常。",
+      "interpretation": "出血風險評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "尿量與灌流評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "尿量減少，末梢偏冷。",
+      "interpretation": "休克前警訊。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "住院監測血壓、尿量與血比容",
+      "謹慎輸液並避免出血風險藥物",
+      "通報與防蚊隔離衛教"
+    ],
+    "disposition": "住院觀察治療",
+    "avoid": [
+      "勿使用可能增加出血的止痛藥",
+      "勿退燒就認為已痊癒",
+      "避免肌肉注射與可能增加出血風險的處置"
+    ],
+    "consultation": [
+      "感染科"
+    ],
+    "followUp": [
+      "血小板與血比容追蹤",
+      "社區防蚊"
+    ],
+    "redFlags": [
+      "腹痛加劇、持續嘔吐",
+      "出血、喘或尿量驟減"
+    ]
+  },
+  "explanation": "流行暴露、高燒皮疹、退燒期腹痛嘔吐、血小板下降與血比容上升，符合登革熱警示徵象。退燒期反而是滲漏與休克高風險期。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "登革熱臨床症狀、診斷與治療",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/files/201608/674662bb-1b84-4214-bfbc-d5a76295cc84.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（非真人人工醫學審核）。專科視角：感染科（高風險）。初審：revise→pass（修正後複審通過）。修正：來源換疾管署登革熱臨床手冊；補避免肌肉注射。 理由：流行暴露、退燒期腹痛嘔吐、血小板下降、血比容上升與抗原陽性，符合登革熱警示徵象。"
+  }
+}

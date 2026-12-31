@@ -1,0 +1,304 @@
+{
+  "id": "b01p05-006",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院中黃疸加深與肝功能惡化",
+  "chiefComplaint": "「眼睛越來越黃，人也很累。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "黃疸",
+    "肝炎發作",
+    "肝硬化",
+    "抗病毒治療"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      65
+    ],
+    "sex": "male",
+    "background": [
+      "慢性 B 型肝炎",
+      "肝硬化追蹤中"
+    ],
+    "medications": [
+      "抗病毒藥曾自行停用"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「眼睛越來越黃，人也很累。」",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.8
+      ],
+      "hr": [
+        88,
+        108
+      ],
+      "sbp": [
+        108,
+        130
+      ],
+      "dbp": [
+        64,
+        82
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "兩週來疲倦、食慾差、茶色尿與黃疸逐漸加深。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "已知慢性 B 型肝炎，數月前自行停用抗病毒藥。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "有肝硬化但過去無腹水或肝性腦病變。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新草藥、酒精大量攝取或旅遊接觸。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "右上腹輕微悶痛，無發燒、黑便或意識混亂。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常，無呼吸窘迫。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右上腹輕壓痛，脾臟略大，無明顯腹水。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無撲翼樣震顫。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "鞏膜與皮膚黃疸，蜘蛛痣與手掌紅斑。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "drug-induced-liver-injury",
+      "name": "藥物或草藥引起的肝損傷",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "黃疸與肝酵素上升可相符"
+      ],
+      "opposingFeatures": [
+        "停用抗病毒藥後 B 型肝炎病毒量大幅上升較支持病毒發作"
+      ]
+    },
+    {
+      "id": "choledocholithiasis-cholangitis",
+      "name": "膽管結石合併膽管炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "黃疸與右上腹不適需排除"
+      ],
+      "opposingFeatures": [
+        "無高燒、寒顫或膽管擴張，肝細胞型酵素上升更明顯"
+      ]
+    },
+    {
+      "id": "hepatocellular-carcinoma",
+      "name": "肝細胞癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "慢性 B 型肝炎與肝硬化是高風險"
+      ],
+      "opposingFeatures": [
+        "影像未見典型腫瘤，病毒量與酵素變化更符合急性發作"
+      ]
+    },
+    {
+      "id": "alcohol-associated-hepatitis",
+      "name": "酒精相關肝炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "黃疸與疲倦可相符"
+      ],
+      "opposingFeatures": [
+        "無大量飲酒史，病毒學變化明確"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "chronic-hepatitis-b-flare",
+    "name": "慢性 B 型肝炎急性發作",
+    "englishName": "Chronic hepatitis B flare",
+    "keyClues": [
+      "慢性 B 型肝炎病人停藥後黃疸與肝酵素上升",
+      "B 型肝炎病毒 DNA 明顯增加",
+      "影像排除膽道阻塞與典型肝腫瘤"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "肝功能、膽紅素、白蛋白與凝血功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "轉胺酶與膽紅素明顯上升，凝血時間延長。",
+      "interpretation": "評估肝臟合成與排泄功能及肝衰竭風險。"
+    },
+    {
+      "id": "test-2",
+      "name": "B 型肝炎病毒 DNA 與血清標記",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "病毒 DNA 高量，表面抗原陽性。",
+      "interpretation": "支持病毒複製增加造成的發作。"
+    },
+    {
+      "id": "test-3",
+      "name": "血球計數、腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血小板偏低，腎功能需追蹤。",
+      "interpretation": "肝硬化病人需監測門脈高壓與腎損傷。"
+    },
+    {
+      "id": "test-4",
+      "name": "腹部超音波與都卜勒",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肝硬化表現、脾臟腫大，無膽管擴張或明確腫瘤。",
+      "interpretation": "排除阻塞、血栓與腫瘤線索。"
+    },
+    {
+      "id": "test-5",
+      "name": "其他病毒性肝炎與藥物史檢視",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "未見 A、C、E 型肝炎急性感染證據。",
+      "interpretation": "避免漏掉重疊感染或藥物傷害。"
+    },
+    {
+      "id": "test-6",
+      "name": "甲型胎兒蛋白與必要時進階影像",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "未明顯上升，仍需依影像追蹤。",
+      "interpretation": "不能單獨排除肝細胞癌。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "儘速會診肝膽腸胃科，評估重新開始抗病毒治療與肝衰竭風險。",
+      "監測意識、凝血、腎功能、血糖與出血徵象，停用肝毒性物質。",
+      "衛教不可自行停用抗病毒藥，並安排肝癌與食道靜脈曲張追蹤。"
+    ],
+    "avoid": [
+      "避免酒精、草藥與不必要肝毒性藥物。",
+      "避免因黃疸就直接進行侵入性膽道處置而未排除病毒發作。"
+    ],
+    "consultation": [
+      "肝膽腸胃科",
+      "感染科"
+    ],
+    "disposition": "住院監測，惡化時轉加護或肝臟移植中心評估。",
+    "followUp": [
+      "追蹤病毒量、肝功能與凝血，確認長期抗病毒順從性。",
+      "安排肝細胞癌定期影像追蹤。"
+    ],
+    "redFlags": [
+      "意識混亂、嗜睡或行為改變",
+      "嘔血、黑便或腹痛加劇",
+      "尿量減少、發燒或黃疸快速加深"
+    ]
+  },
+  "explanation": "慢性 B 型肝炎病人停用抗病毒藥後出現病毒量上升、轉胺酶與膽紅素增加，符合急性發作。重點是及早恢復專科治療、監測肝衰竭與腎功能，並排除膽道阻塞和肝癌。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Taiwan consensus statement on the management of chronic hepatitis B",
+      "publisher": "Taiwan Association for the Study of the Liver / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30527436/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: pass. 停抗病毒藥後病毒量/酵素/膽紅素上升；排膽道阻塞與 HCC，監測肝衰竭。修正/問題：無。來源：台灣 B 肝共識直接對應。Not human-reviewed."
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "id": "b01p04-40-copd-mild-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "肺阻塞喘住院基本照護",
+  "chiefComplaint": "平常抽菸咳痰，這次喘到住院，但精神還清楚。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "COPD",
+    "急性惡化"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      80
+    ],
+    "sex": "female",
+    "background": [
+      "COPD",
+      "高血壓"
+    ],
+    "medications": [
+      "吸入藥物",
+      "降壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "平常抽菸咳痰，這次喘到住院，但精神還清楚。",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.8
+      ],
+      "hr": [
+        90,
+        115
+      ],
+      "sbp": [
+        125,
+        150
+      ],
+      "dbp": [
+        75,
+        95
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "喘、咳嗽、痰量增加，活動受限。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "三天惡化，吸入藥效果差。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "COPD、高血壓，抽菸。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "家人感冒。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛嗜睡。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸稍快血氧略低，哮鳴呼氣延長。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無異常。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "杵狀指，無水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "asthma-exacerbation",
+      "name": "氣喘惡化",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "喘哮鳴可見"
+      ],
+      "opposingFeatures": [
+        "長期抽菸固定阻塞較支持 COPD"
+      ]
+    },
+    {
+      "id": "pneumonia",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "痰喘可見"
+      ],
+      "opposingFeatures": [
+        "無高燒局灶浸潤"
+      ]
+    },
+    {
+      "id": "heart-failure",
+      "name": "心臟衰竭",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘可見"
+      ],
+      "opposingFeatures": [
+        "無水腫端坐呼吸"
+      ]
+    },
+    {
+      "id": "pulmonary-embolism",
+      "name": "肺栓塞",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "喘可見"
+      ],
+      "opposingFeatures": [
+        "漸進痰改變較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "copd-exacerbation-mild",
+    "name": "慢性阻塞性肺病急性惡化輕中度",
+    "englishName": "Mild to moderate COPD exacerbation",
+    "keyClues": [
+      "慢性咳痰喘與抽菸史",
+      "喘惡化痰量增加",
+      "無嗜睡酸血症"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血氧與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低氧但無酸血症",
+      "interpretation": "嚴重度分級"
+    },
+    {
+      "id": "test-2",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "過度充氣無浸潤氣胸",
+      "interpretation": "排除併發症"
+    },
+    {
+      "id": "test-3",
+      "name": "血球 CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輕度上升",
+      "interpretation": "感染評估"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "竇性頻脈",
+      "interpretation": "共病評估"
+    },
+    {
+      "id": "test-5",
+      "name": "吸入技巧",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "步驟錯誤",
+      "interpretation": "出院教育"
+    },
+    {
+      "id": "test-6",
+      "name": "疫苗戒菸評估",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "未戒菸疫苗不完整",
+      "interpretation": "預防計畫"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "支氣管擴張、控制氧氣與系統性類固醇評估。",
+      "依痰色與嚴重度決定抗生素。",
+      "戒菸、吸入技巧、疫苗與肺復健安排。"
+    ],
+    "avoid": [
+      "不要給過高氧氣未監測。",
+      "不要出院未教吸入器。"
+    ],
+    "consultation": [
+      "胸腔內科",
+      "呼吸治療"
+    ],
+    "disposition": "住院觀察改善後出院。",
+    "followUp": [
+      "門診肺功能與惡化計畫",
+      "戒菸追蹤"
+    ],
+    "redFlags": [
+      "嗜睡或血氧下降",
+      "胸痛",
+      "痰血或高燒"
+    ]
+  },
+  "explanation": "輕中度 COPD 惡化住院重點是氧氣目標、支氣管擴張、感染判斷與出院吸入戒菸計畫。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Update on guidelines for the treatment of COPD in Taiwan using evidence and GRADE system-based recommendations",
+      "publisher": "National Taiwan University Scholars",
+      "url": "https://scholars.lib.ntu.edu.tw/entities/publication/fbe90ecc-ad18-4b7d-9977-d385f063f8e4",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (胸腔科 perspective; not human review): revise→pass. 來源為 COPD 核心課程投影片；換台灣 COPD 指引。輕中度惡化無酸血症，控制氧氣、技巧與戒菸疫苗正確，與 15/22/33 決策點不同。Difficulty L1 / pulmonology appropriate."
+  }
+}

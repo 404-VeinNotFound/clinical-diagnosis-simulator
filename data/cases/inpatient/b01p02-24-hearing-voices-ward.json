@@ -1,0 +1,271 @@
+{
+  "id": "b01p02-24-hearing-voices-ward",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院中一直聽到有人罵他",
+  "chiefComplaint": "「他們在牆後面講我，我睡不著。」",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "psychiatry",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "typical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "幻聽",
+    "被害感"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      45
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「他們在牆後面講我，我睡不著。」",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.1
+      ],
+      "hr": [
+        90,
+        102
+      ],
+      "sbp": [
+        124,
+        140
+      ],
+      "dbp": [
+        77,
+        87
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        15,
+        19
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "聽到批評聲音，覺得被監視。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "停藥數週後逐漸加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "過去曾診斷思覺失調症。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無酒精或藥物使用證據。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "失眠、食慾差，情緒焦慮。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，注意力可維持，思維被害化。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無外傷或注射痕跡。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "bipolar-mania",
+      "name": "雙極性躁症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "substance-psychosis",
+      "name": "物質引發精神病",
+      "mustNotMiss": false
+    },
+    {
+      "id": "delirium",
+      "name": "譫妄",
+      "mustNotMiss": true
+    },
+    {
+      "id": "severe-depression",
+      "name": "重度憂鬱合併精神病症狀",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "schizophrenia-relapse",
+    "name": "思覺失調症急性復發",
+    "englishName": "Acute relapse of schizophrenia",
+    "keyClues": [
+      "幻聽與被害妄想",
+      "功能與睡眠受損",
+      "無譫妄或物質中毒證據"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "精神狀態檢查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "幻聽、被害妄想，無明顯躁症表現。",
+      "interpretation": "症狀型態核心。"
+    },
+    {
+      "id": "test-2",
+      "name": "自傷與傷人風險評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "否認立即計畫，但防衛性高。",
+      "interpretation": "安全計畫必要。"
+    },
+    {
+      "id": "test-3",
+      "name": "尿液毒物篩檢",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "陰性。",
+      "interpretation": "物質引發較不像。"
+    },
+    {
+      "id": "test-4",
+      "name": "甲狀腺與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "正常。",
+      "interpretation": "排除身體模仿原因。"
+    },
+    {
+      "id": "test-5",
+      "name": "藥物順從性檢視",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "停藥與回診中斷。",
+      "interpretation": "復發誘因。"
+    },
+    {
+      "id": "test-6",
+      "name": "代謝基線",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "體重與血糖偏高。",
+      "interpretation": "抗精神病治療監測。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "建立安全與低刺激環境",
+      "精神科評估藥物與心理社會治療",
+      "家屬衛教與復發警訊計畫"
+    ],
+    "disposition": "住院精神科治療與出院銜接",
+    "avoid": [
+      "勿與妄想爭辯或嘲笑",
+      "勿忽略自傷傷人風險評估"
+    ],
+    "consultation": [
+      "精神科"
+    ],
+    "followUp": [
+      "服藥、代謝與功能追蹤",
+      "社區支持連結",
+      "討論長效針劑等維持治療選項與副作用監測"
+    ],
+    "redFlags": [
+      "出現傷人或自傷意圖",
+      "拒食拒水或嚴重激動"
+    ]
+  },
+  "explanation": "幻聽、被害妄想、停藥後復發且意識清楚，符合思覺失調症急性復發；譫妄通常注意力波動，物質篩檢陰性。安全與持續治療銜接是重點。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Korean Medication Algorithm for Schizophrenia 2019, Second Revision: Treatment of Psychotic Symptoms",
+      "publisher": "Korean College of Neuropsychopharmacology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7383009/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（非真人人工醫學審核）。專科視角：精神科。初審：pass（僅微調）。修正：補長效針劑討論。 理由：幻聽、被害妄想、停藥後復發且意識注意力清楚，符合思覺失調症復發；譫妄與物質鑑別適當。"
+  }
+}

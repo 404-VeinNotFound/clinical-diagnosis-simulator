@@ -162,6 +162,11 @@
       "opposingFeatures": [
         "整體病程與檢查結果較不支持"
       ]
+    },
+    {
+      "id": "inpatient-catalog-anastomotic-bleed-diff-5",
+      "name": "吻合口漏",
+      "mustNotMiss": true
     }
   ],
   "diagnosis": {
@@ -240,11 +245,13 @@
     "immediate": [
       "輸液復甦、備血並連續監測血紅素與血流動力。",
       "立即通知外科，評估內視鏡止血、血管栓塞或再手術。",
-      "禁食並停用可能加重出血的藥物。"
+      "禁食並停用可能加重出血的藥物。",
+      "大口徑靜脈通路、連續 Hb 與乳酸趨勢，依血流動力評估輸血與凝血校正；不穩定者勿延誤手術/栓塞評估等待大腸鏡"
     ],
     "avoid": [
       "未通知外科就安排侵入性檢查",
-      "僅觀察血便而不追蹤血紅素"
+      "僅觀察血便而不追蹤血紅素",
+      "避免未與外科討論就做腸道準備或強力充氣大腸鏡危及吻合口"
     ],
     "consultation": [
       "外科",
@@ -268,14 +275,13 @@
   },
   "sources": [
     {
-      "title": "Clinical Outcomes after Intracorporeal versus Extracorporeal Anastomosis in Laparoscopic Right Hemicolectomy",
-      "publisher": "Medicina (Changhua Christian Hospital, Taiwan)",
-      "url": "https://www.mdpi.com/1648-9144/60/7/1073",
-      "sourceRegion": "taiwan",
-      "evidenceType": "peer-reviewed",
-      "accessedAt": "2026-12-20",
-      "country": "Taiwan",
-      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+      "title": "The European guideline on management of major bleeding and coagulopathy following trauma",
+      "publisher": "Critical Care",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27072503/",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持重大出血復甦與止血原則；吻合口出血處置由外科主導，病例為合成原創。"
     }
   ],
   "provenance": {
@@ -284,8 +290,20 @@
     "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（surgery視角，L2）：初審revise，修正後複審pass。來源改歐洲重大出血指引；補吻合口漏鑑別與不穩定處置。來源判斷：歐洲重大出血指引對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
+  },
+  "difficultyLevel": "L2",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

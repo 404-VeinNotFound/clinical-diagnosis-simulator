@@ -1,0 +1,300 @@
+{
+  "id": "b01p06-016-diabetic-ketoacidosis-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院中噁心腹痛、呼吸變深",
+  "chiefComplaint": "噁心嘔吐、腹痛、口渴與深快呼吸",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "critical-care",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "endocrinology",
+    "diabetic-ketoacidosis",
+    "hospital-diabetes"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      30
+    ],
+    "sex": "male",
+    "background": [
+      "第一型糖尿病"
+    ],
+    "medications": [
+      "胰島素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "24歲男性第一型糖尿病，因腸胃炎住院後血糖升高並出現酮酸中毒徵象。",
+    "vitals": {
+      "temp": [
+        37,
+        37.8
+      ],
+      "hr": [
+        112,
+        130
+      ],
+      "sbp": [
+        96,
+        112
+      ],
+      "dbp": [
+        56,
+        70
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        26,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "噁心嘔吐、腹痛、多尿口渴"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩天進食差且胰島素使用不規律"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "第一型糖尿病多年"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "腸胃炎接觸史"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "深快呼吸、脫水，無胸痛"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸深快，肺部清澈"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部瀰漫壓痛無腹膜徵象"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚乾燥、黏膜乾"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diabetic-ketoacidosis",
+      "name": "糖尿病酮酸中毒",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "高血糖、酮體、酸中毒、深快呼吸"
+      ],
+      "opposingFeatures": [
+        "需尋找誘因"
+      ]
+    },
+    {
+      "id": "hyperosmolar-hyperglycemic-state",
+      "name": "高滲透壓高血糖狀態",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "高血糖與脫水"
+      ],
+      "opposingFeatures": [
+        "酮體與酸中毒明顯"
+      ]
+    },
+    {
+      "id": "acute-abdomen",
+      "name": "急性腹症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腹痛嘔吐"
+      ],
+      "opposingFeatures": [
+        "無局部腹膜徵象"
+      ]
+    },
+    {
+      "id": "sepsis",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "心跳快與感染誘因"
+      ],
+      "opposingFeatures": [
+        "酸中毒型態指向酮酸中毒"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "diabetic-ketoacidosis",
+    "name": "糖尿病酮酸中毒",
+    "englishName": "Diabetic ketoacidosis",
+    "keyClues": [
+      "第一型糖尿病",
+      "高血糖與酮體",
+      "陰離子間隙酸中毒"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血糖與血酮",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血糖與酮體明顯上升",
+      "interpretation": "符合酮酸中毒"
+    },
+    {
+      "id": "test-2",
+      "name": "血氣與陰離子間隙",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "代謝性酸中毒，陰離子間隙增加",
+      "interpretation": "嚴重度評估"
+    },
+    {
+      "id": "test-3",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "鉀與腎功能需密切追蹤",
+      "interpretation": "胰島素治療前關鍵"
+    },
+    {
+      "id": "test-4",
+      "name": "感染評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "尋找腸胃炎以外感染來源",
+      "interpretation": "誘因處理"
+    },
+    {
+      "id": "test-5",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "竇性心搏過速",
+      "interpretation": "電解質異常監測"
+    },
+    {
+      "id": "test-6",
+      "name": "尿液檢查",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "尿酮陽性",
+      "interpretation": "輔助診斷"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "輸液復甦並監測電解質",
+      "依鉀離子與指引給予胰島素治療",
+      "尋找並治療感染等誘因"
+    ],
+    "disposition": "住院高依賴或加護監測",
+    "consultation": [
+      "內分泌科",
+      "重症醫學"
+    ],
+    "followUp": [
+      "酸中毒緩解後轉換胰島素與衛教病假管理"
+    ],
+    "avoid": [
+      "未看鉀離子即貿然胰島素",
+      "只降血糖不補液與監測"
+    ],
+    "redFlags": [
+      "意識惡化、呼吸衰竭",
+      "嚴重電解質異常或心律不整"
+    ]
+  },
+  "explanation": "糖尿病酮酸中毒以高血糖、酮體與酸中毒為核心，治療需輸液、胰島素、電解質監測與誘因處理。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes—2026",
+      "publisher": "American Diabetes Association",
+      "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S339/163925/16-Diabetes-Care-in-the-Hospital-Standards-of-Care",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: pass. 高血糖酮體陰離子間隙酸中毒；先看鉀、輸液胰島素、找誘因。修正/問題：無。來源：ADA 2026 住院糖尿病照護直接對應。Not human-reviewed."
+  }
+}

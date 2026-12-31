@@ -1,0 +1,304 @@
+{
+  "id": "b01p04-25-aki-triple-whammy",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "腹瀉後尿量減少住院",
+  "chiefComplaint": "腹瀉吃止痛藥後尿變很少，腳腫、很累。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "medication-safety",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "急性腎損傷",
+    "藥物安全"
+  ],
+  "patient": {
+    "ageRange": [
+      70,
+      90
+    ],
+    "sex": "female",
+    "background": [
+      "高血壓",
+      "糖尿病",
+      "心臟衰竭"
+    ],
+    "medications": [
+      "降壓藥",
+      "利尿劑",
+      "NSAID"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "腹瀉吃止痛藥後尿變很少，腳腫、很累。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        85,
+        110
+      ],
+      "sbp": [
+        95,
+        120
+      ],
+      "dbp": [
+        55,
+        75
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "腹瀉、食慾差、尿量減少，輕水腫。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "一週內惡化，膝痛自行吃 NSAID。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、糖尿病、心衰。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無顯影劑或新抗生素。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "噁心、抽筋。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏低，黏膜乾燥，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，下肢輕水腫。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚倦怠。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚乾燥彈性差。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "obstructive-aki",
+      "name": "阻塞性急性腎損傷",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "尿少可見"
+      ],
+      "opposingFeatures": [
+        "膀胱殘尿少且無水腎"
+      ]
+    },
+    {
+      "id": "glomerulonephritis",
+      "name": "腎絲球腎炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "水腫腎功能異常可見"
+      ],
+      "opposingFeatures": [
+        "無血尿蛋白尿明顯"
+      ]
+    },
+    {
+      "id": "cardiorenal",
+      "name": "心腎症候群",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "水腫尿少可見"
+      ],
+      "opposingFeatures": [
+        "容量不足與藥物時序明顯"
+      ]
+    },
+    {
+      "id": "sepsis-aki",
+      "name": "敗血症腎損傷",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "倦怠尿少可見"
+      ],
+      "opposingFeatures": [
+        "無發燒低血壓感染源"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "medication-volume-aki",
+    "name": "藥物與容量不足相關急性腎損傷",
+    "englishName": "Acute kidney injury from medication and volume depletion",
+    "keyClues": [
+      "腹瀉脫水後尿量減少",
+      "NSAID 與腎素血管系統藥物併用",
+      "肌酸酐快速上升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "腎功能電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升，鉀偏高",
+      "interpretation": "AKI 嚴重度"
+    },
+    {
+      "id": "test-2",
+      "name": "尿液檢查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "濃縮尿，沉渣不活躍",
+      "interpretation": "支持腎前性"
+    },
+    {
+      "id": "test-3",
+      "name": "膀胱殘尿與腎超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "殘尿少，無水腎",
+      "interpretation": "排除阻塞"
+    },
+    {
+      "id": "test-4",
+      "name": "酸鹼與血球",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "輕代謝酸中毒",
+      "interpretation": "併發症評估"
+    },
+    {
+      "id": "test-5",
+      "name": "藥物檢視",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "NSAID、利尿與降壓藥併用",
+      "interpretation": "可逆因素"
+    },
+    {
+      "id": "test-6",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "高鉀變化排除",
+      "interpretation": "安全監測"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "停用或調整腎毒性與血壓藥物，依容量狀態補液。",
+      "監測尿量、鉀、酸鹼與腎功能恢復。",
+      "藥師檢視出院用藥與止痛替代。"
+    ],
+    "avoid": [
+      "不要繼續 NSAID 止痛。",
+      "不要未評估心衰就大量快速輸液。"
+    ],
+    "consultation": [
+      "腎臟科",
+      "藥師"
+    ],
+    "disposition": "住院監測至腎功能改善。",
+    "followUp": [
+      "出院藥物重整與腎功能追蹤",
+      "腹瀉脫水時用藥衛教"
+    ],
+    "redFlags": [
+      "尿量持續少或喘",
+      "鉀上升或心律異常",
+      "意識改變"
+    ]
+  },
+  "explanation": "高齡病人脫水合併 NSAID、利尿劑與降壓藥易發生 AKI，早期停藥、容量評估與電解質監測可促進恢復。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "KDIGO Guidelines on AKI",
+      "publisher": "KDIGO",
+      "url": "https://kdigo.org/wp-content/uploads/2017/04/KDIGO-AKI-Guideline_Cass-2014.pdf",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (腎臟／藥學 perspective; not human review): revise→pass. 來源為 NKF 病人衛教 PDF；換 KDIGO AKI 指引。triple whammy 辨識、停腎毒藥與依容量補液（心衰警戒）正確。Difficulty L2 / nephrology appropriate."
+  }
+}

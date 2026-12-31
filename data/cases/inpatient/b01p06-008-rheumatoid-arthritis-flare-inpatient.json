@@ -1,0 +1,301 @@
+{
+  "id": "b01p06-008-rheumatoid-arthritis-flare-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院中雙手小關節腫痛",
+  "chiefComplaint": "住院治療期間手腕與手指關節腫痛、晨僵明顯",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "rheumatology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "orthopedics"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "rheumatology",
+    "rheumatoid-arthritis",
+    "dmard"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      62
+    ],
+    "sex": "female",
+    "background": [
+      "既往間歇關節痛未確診"
+    ],
+    "medications": [
+      "抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "58歲女性因肺炎住院改善中，卻出現對稱性小關節腫痛，團隊需分辨感染與發炎性關節炎。",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.6
+      ],
+      "hr": [
+        84,
+        100
+      ],
+      "sbp": [
+        118,
+        136
+      ],
+      "dbp": [
+        68,
+        82
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "雙手掌指與近端指間關節腫痛，晨僵超過一小時"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "過去一年反覆發作，住院後再次加重"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無外傷，家族有自體免疫疾病"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "肺炎治療中，無新皮疹或腹瀉"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "疲倦、握力下降，無單一關節紅熱劇痛"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "肺部囉音改善，心跳規則"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟無壓痛"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，握力下降"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "對稱性小關節滑膜腫脹，無結節或潰瘍"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "rheumatoid-arthritis",
+      "name": "類風濕性關節炎活動",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "對稱小關節滑膜炎與晨僵"
+      ],
+      "opposingFeatures": [
+        "需排除感染性關節炎"
+      ]
+    },
+    {
+      "id": "septic-arthritis",
+      "name": "化膿性關節炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "住院感染背景"
+      ],
+      "opposingFeatures": [
+        "多關節對稱且無單關節紅熱"
+      ]
+    },
+    {
+      "id": "viral-arthritis",
+      "name": "病毒性關節炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "呼吸道感染後"
+      ],
+      "opposingFeatures": [
+        "病程反覆一年且晨僵久"
+      ]
+    },
+    {
+      "id": "osteoarthritis",
+      "name": "退化性關節炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "中年手部疼痛"
+      ],
+      "opposingFeatures": [
+        "滑膜腫脹與長晨僵不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "rheumatoid-arthritis",
+    "name": "類風濕性關節炎活動",
+    "englishName": "Active rheumatoid arthritis",
+    "keyClues": [
+      "對稱性小關節滑膜炎",
+      "晨僵超過一小時",
+      "自體抗體陽性"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "關節超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "多處滑膜增厚與血流增加",
+      "interpretation": "支持活動性滑膜炎"
+    },
+    {
+      "id": "test-2",
+      "name": "類風濕因子與抗環瓜氨酸抗體",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "抗環瓜氨酸抗體陽性",
+      "interpretation": "支持類風濕性關節炎"
+    },
+    {
+      "id": "test-3",
+      "name": "發炎指標",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "發炎指標上升",
+      "interpretation": "需與肺炎病程共同判讀"
+    },
+    {
+      "id": "test-4",
+      "name": "血液培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無菌血症證據",
+      "interpretation": "降低播散感染可能"
+    },
+    {
+      "id": "test-5",
+      "name": "手部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "關節周邊骨質疏鬆，無明顯侵蝕",
+      "interpretation": "基線結構評估"
+    },
+    {
+      "id": "test-6",
+      "name": "治療前感染與肝腎篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "已安排結核、肝炎與血球肝腎檢查",
+      "interpretation": "免疫抑制治療前必要"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先排除化膿性關節炎與未控制感染",
+      "會診風濕免疫科評估疾病活動度",
+      "止痛與關節保護，避免在感染未明時貿然加強免疫抑制"
+    ],
+    "disposition": "住院完成感染排除後規劃疾病修飾治療",
+    "consultation": [
+      "風濕免疫科",
+      "感染科",
+      "復健科"
+    ],
+    "followUp": [
+      "以達標治療追蹤關節、功能與藥物安全"
+    ],
+    "avoid": [
+      "只用止痛藥長期掩蓋滑膜炎",
+      "未篩檢感染即啟動免疫抑制"
+    ],
+    "redFlags": [
+      "單一關節紅熱劇痛或高燒",
+      "呼吸困難或感染惡化"
+    ]
+  },
+  "explanation": "對稱小關節滑膜炎與長晨僵指向類風濕性關節炎；住院感染背景下，啟動疾病修飾治療前必須排除感染。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "EULAR Recommendations for the Management of Rheumatoid Arthritis with Synthetic and Biological DMARDs: 2022 Update",
+      "publisher": "EULAR / Annals of the Rheumatic Diseases",
+      "url": "https://ard.eular.org/article/S0003-4967(24)08619-9/fulltext",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: pass. 對稱小關節滑膜炎+晨僵>1h+anti-CCP；感染背景下先排化膿性關節炎再免疫抑制。修正/問題：無。來源：EULAR RA 建議直接對應。Not human-reviewed."
+  }
+}

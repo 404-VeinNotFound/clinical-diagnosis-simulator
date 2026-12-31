@@ -1,0 +1,302 @@
+{
+  "id": "b01p04-23-septic-shock-pyelonephritis-icu",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "尿路感染後低血壓住院加護",
+  "chiefComplaint": "發燒腰痛後血壓掉、尿變少，整個人很喘。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "nephrology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "敗血性休克",
+    "腎盂腎炎"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      85
+    ],
+    "sex": "female",
+    "background": [
+      "糖尿病",
+      "高血壓"
+    ],
+    "medications": [
+      "糖尿病與降壓藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "發燒腰痛後血壓掉、尿變少，整個人很喘。",
+    "vitals": {
+      "temp": [
+        38.5,
+        40
+      ],
+      "hr": [
+        110,
+        140
+      ],
+      "sbp": [
+        70,
+        95
+      ],
+      "dbp": [
+        40,
+        60
+      ],
+      "spo2": [
+        92,
+        97
+      ],
+      "rr": [
+        22,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右腰痛、發燒、排尿灼熱，後續頭暈喘。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩天惡化，糖尿病控制差。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病、高血壓。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊或新藥。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "噁心、尿量減少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "高燒心跳快血壓低，肺音清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右肋脊角敲痛，下腹輕壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚溫暖潮紅。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "cardiogenic-shock",
+      "name": "心因性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低血壓喘可見"
+      ],
+      "opposingFeatures": [
+        "感染證據與溫暖皮膚較支持敗血"
+      ]
+    },
+    {
+      "id": "hypovolemic-shock",
+      "name": "低血容休克",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "尿少低血壓可見"
+      ],
+      "opposingFeatures": [
+        "發燒腰痛與培養指向感染"
+      ]
+    },
+    {
+      "id": "pulmonary-embolism",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘低血壓可見"
+      ],
+      "opposingFeatures": [
+        "感染來源明確"
+      ]
+    },
+    {
+      "id": "adrenal-crisis",
+      "name": "腎上腺危象",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "低血壓倦怠可見"
+      ],
+      "opposingFeatures": [
+        "無類固醇停用史且感染明確"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "septic-shock-urinary-source",
+    "name": "泌尿道來源敗血性休克",
+    "englishName": "Septic shock from urinary source",
+    "keyClues": [
+      "發燒腰痛與排尿症狀",
+      "低血壓乳酸上升",
+      "尿液培養與腎盂腎炎影像"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "明顯上升",
+      "interpretation": "敗血性休克嚴重度"
+    },
+    {
+      "id": "test-2",
+      "name": "血液與尿液培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "已留取，尿液白血球細菌多",
+      "interpretation": "病原導引"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "急性腎損傷",
+      "interpretation": "器官損傷評估"
+    },
+    {
+      "id": "test-4",
+      "name": "泌尿道影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腎盂腎炎，無明顯阻塞",
+      "interpretation": "排除需引流阻塞"
+    },
+    {
+      "id": "test-5",
+      "name": "血球凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "白血球上升，血小板下降",
+      "interpretation": "敗血症監測"
+    },
+    {
+      "id": "test-6",
+      "name": "血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "上升",
+      "interpretation": "糖尿病感染管理"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即敗血症 bundle：培養、早期抗生素、液體與升壓藥評估。",
+      "加護監測乳酸、尿量與腎功能，排除阻塞需引流。",
+      "照會感染科與泌尿科。"
+    ],
+    "avoid": [
+      "不要等待培養才給抗生素。",
+      "不要只退燒觀察低血壓。"
+    ],
+    "consultation": [
+      "感染科",
+      "重症醫學",
+      "泌尿科"
+    ],
+    "disposition": "加護病房治療。",
+    "followUp": [
+      "培養調整抗生素",
+      "糖尿病與泌尿道結石追蹤"
+    ],
+    "redFlags": [
+      "血壓持續低或乳酸上升",
+      "意識惡化",
+      "尿量持續減少"
+    ]
+  },
+  "explanation": "泌尿道感染進展為敗血性休克時，早期培養、抗生素、灌流復甦與阻塞排除決定預後。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Surviving Sepsis Campaign Guidelines 2021",
+      "publisher": "Society of Critical Care Medicine",
+      "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (重症／感染 perspective; not human review): revise→pass. 來源為舊敗血症 bundle 爭議投影片；換 SSC 2021。泌尿來源敗血性休克 bundle、排除阻塞引流正確，高風險複審通過。Difficulty L2 / critical-care appropriate."
+  }
+}

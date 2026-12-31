@@ -1,0 +1,301 @@
+{
+  "id": "b01p10-11-positive-igra-before-biologic",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "使用免疫治療前篩檢異常",
+  "chiefComplaint": "「我住院準備打生物製劑，抽血說結核篩檢陽性，但我完全沒有咳嗽。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "rheumatology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "篩檢陽性",
+    "免疫治療前評估"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      65
+    ],
+    "sex": "any",
+    "background": [
+      "自體免疫疾病，計畫免疫抑制治療"
+    ],
+    "medications": [
+      "免疫調節藥物（依專科）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我住院準備打生物製劑，抽血說結核篩檢陽性，但我完全沒有咳嗽。」",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.9
+      ],
+      "hr": [
+        68,
+        86
+      ],
+      "sbp": [
+        112,
+        134
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        13,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "無咳嗽、發燒、夜汗或體重下降。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "住院準備免疫抑制治療，例行篩檢發現異常。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "自體免疫疾病；無已知結核治療史。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "多年前曾與結核病人同住，近期無新接觸。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾與活動力正常。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "肺部清晰，無呼吸急促。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無淋巴結腫大。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無疹，無頸部淋巴結腫塊。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "active-tuberculosis",
+      "name": "活動性結核病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "免疫抑制前必須排除"
+      ],
+      "opposingFeatures": [
+        "無咳嗽發燒體重下降，影像無活動病灶"
+      ]
+    },
+    {
+      "id": "false-positive-igra",
+      "name": "干擾素釋放試驗偽陽性",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "檢測可有不確定或偽陽性"
+      ],
+      "opposingFeatures": [
+        "需結合暴露史與專科判讀，不能直接忽略"
+      ]
+    },
+    {
+      "id": "old-healed-tb",
+      "name": "舊結核痊癒病灶",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "影像可留下纖維化"
+      ],
+      "opposingFeatures": [
+        "仍需評估再活化風險與預防治療"
+      ]
+    },
+    {
+      "id": "nontuberculous-mycobacteria",
+      "name": "非結核分枝桿菌感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "可造成肺部病灶"
+      ],
+      "opposingFeatures": [
+        "無症狀且影像未支持活動感染"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "latent-tuberculosis-infection",
+    "name": "潛伏結核感染",
+    "englishName": "Latent tuberculosis infection",
+    "keyClues": [
+      "免疫抑制治療前篩檢陽性",
+      "無活動性結核症狀",
+      "胸部影像與痰液評估未支持活動性疾病"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "干擾素釋放試驗",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "結果陽性。",
+      "interpretation": "提示曾感染結核菌，但不能區分潛伏或活動性。"
+    },
+    {
+      "id": "test-2",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無空洞或新浸潤，僅輕微舊纖維變化。",
+      "interpretation": "排除活動性肺結核的重要一步。"
+    },
+    {
+      "id": "test-3",
+      "name": "症狀與暴露史評估",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無活動症狀，有遠期接觸史。",
+      "interpretation": "結合檢測判讀再活化風險。"
+    },
+    {
+      "id": "test-4",
+      "name": "痰液檢測評估",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無咳嗽且影像無活動病灶，由專科決定是否需要。",
+      "interpretation": "有症狀或影像異常時必須檢測。"
+    },
+    {
+      "id": "test-5",
+      "name": "肝功能與血液常規",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "作為預防治療前基準。",
+      "interpretation": "部分預防藥物需監測肝毒性與交互作用。"
+    },
+    {
+      "id": "test-6",
+      "name": "愛滋病毒與共病篩檢評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "依風險與同意安排。",
+      "interpretation": "免疫狀態影響結核風險與治療選擇。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "在開始或升級免疫抑制前，請感染科與原專科共同評估預防治療時機。",
+      "衛教潛伏感染不等於活動性結核，但免疫抑制會增加再活化風險。",
+      "檢視肝功能、酒精使用與藥物交互作用後再決定預防方案。"
+    ],
+    "avoid": [
+      "不要在未排除活動性結核前只給單一預防藥物。",
+      "不要因無症狀就忽略陽性篩檢。"
+    ],
+    "consultation": [
+      "感染科",
+      "風濕免疫科"
+    ],
+    "disposition": "住院評估完成後門診追蹤；免疫治療時機由專科共同決定。",
+    "followUp": [
+      "追蹤預防治療依從性、肝功能與不良反應。",
+      "出現咳嗽、發燒、夜汗或體重下降立即回診。"
+    ],
+    "redFlags": [
+      "持續咳嗽或咳血",
+      "發燒夜汗或體重下降",
+      "黃疸、噁心或右上腹痛"
+    ]
+  },
+  "explanation": "免疫抑制治療前干擾素釋放試驗陽性、無活動症狀且影像無活動病灶，符合潛伏結核感染。關鍵是先排除活動性結核，再由感染科與原專科決定預防治療與免疫治療的先後順序。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Diagnosis and Treatment of Latent Tuberculosis Infection in Adults in South Korea",
+      "publisher": "Korean Academy of Tuberculosis and Respiratory Diseases",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11704725/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「潛伏結核感染」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（infectious-disease/rheumatology視角，L2）：初審revise，修正後重審pass。難度L3→L2：IGRA陽性、無活動症狀、影像無活動病灶之LTBI判讀為標準流程。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

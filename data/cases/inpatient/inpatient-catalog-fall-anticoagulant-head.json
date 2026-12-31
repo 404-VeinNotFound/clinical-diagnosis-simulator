@@ -241,7 +241,7 @@
   ],
   "management": {
     "immediate": [
-      "立即神經監測，停抗凝並依藥物評估逆轉劑（專科決策）。",
+      "立即神經監測，停抗凝；依藥物種類專科評估逆轉（warfarin 以 PCC 與維生素 K、DOAC 依藥物與腎功能選擇逆轉策略），並安排重複影像。",
       "神經外科會診，控制血壓與顱內壓原則。",
       "禁食、備血、防跌與一對一觀察。"
     ],
@@ -286,11 +286,26 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（非真人醫師）2026-12-31：以 neurology 視角逐案審核，revise 修正後複審 pass。專科 hematology-oncology→neurology；補依藥物逆轉策略與重複影像。來源為抗凝照護衛教（相鄰）。"
   },
   "scoring": {
     "actionPoints": 100
-  }
+  },
+  "difficultyLevel": "L3",
+  "primarySpecialty": "neurology",
+  "secondarySpecialties": [
+    "hematology-oncology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

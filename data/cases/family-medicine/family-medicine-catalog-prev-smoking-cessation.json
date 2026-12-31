@@ -31,7 +31,7 @@
     "vitals": {
       "temp": [
         36.4,
-        37.0
+        37
       ],
       "hr": [
         68,
@@ -116,37 +116,29 @@
   },
   "differentials": [
     {
-      "id": "family-medicine-catalog-prev-smoking-cessation-diff-1",
+      "id": "copd",
+      "name": "慢性阻塞性肺病",
+      "mustNotMiss": false
+    },
+    {
+      "id": "anxiety-depression",
       "name": "焦慮憂鬱",
-      "mustNotMiss": true,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "mustNotMiss": false
     },
     {
-      "id": "family-medicine-catalog-prev-smoking-cessation-diff-2",
-      "name": "酒精使用",
-      "mustNotMiss": false,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "id": "alcohol-use-disorder",
+      "name": "酒精使用障礙",
+      "mustNotMiss": false
     },
     {
-      "id": "family-medicine-catalog-prev-smoking-cessation-diff-3",
-      "name": "體重增加擔憂",
-      "mustNotMiss": false,
-      "supportingFeatures": [],
-      "opposingFeatures": []
-    },
-    {
-      "id": "family-medicine-catalog-prev-smoking-cessation-diff-4",
-      "name": "電子菸使用",
-      "mustNotMiss": false,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "id": "hyperthyroidism",
+      "name": "甲狀腺功能亢進",
+      "mustNotMiss": false
     }
   ],
   "diagnosis": {
     "id": "prev-smoking-cessation",
-    "name": "戒菸介入",
+    "name": "尼古丁依賴（戒菸介入）",
     "englishName": "Smoking cessation intervention",
     "keyClues": [
       "尼古丁依賴",
@@ -218,9 +210,9 @@
   ],
   "management": {
     "immediate": [
-      "以 5A 架構進行戒菸諮詢，訂定戒菸日與應對渴求計畫",
-      "評估尼古丁替代療法或 varenicline 等藥物的適應症、禁忌與副作用",
-      "安排戒菸門診／專線與短期追蹤，處理體重與飲酒觸發"
+      "以 5A 架構進行戒菸諮詢，訂定戒菸日與應對渴求、壓力及飲酒觸發的計畫。",
+      "評估尼古丁替代療法、varenicline 或 bupropion 的適應症與禁忌（近期心血管事件、精神症狀、癲癇與飲食疾患等），衛教副作用。",
+      "安排戒菸門診／專線與短期追蹤，處理體重增加擔憂。"
     ],
     "disposition": "門診戒菸追蹤，戒菸日後一週內聯繫",
     "avoid": [
@@ -240,7 +232,7 @@
       "情緒低落或自傷念頭"
     ]
   },
-  "explanation": "戒菸成功需同時處理尼古丁依賴、戒斷、動機與觸發情境。晨起即抽與多次失敗顯示依賴程度高，單靠意志力不足；諮詢合併藥物與追蹤可提高成功率，同時管理體重、酒精與情緒擔憂。",
+  "explanation": "每日近一包、起床 30 分鐘內第一支菸、戒斷渴求與多次失敗，符合中高程度尼古丁依賴；晨咳與活動喘需同時評估 COPD，焦慮憂鬱與酒精使用為復抽觸發。成功需諮詢合併藥物與追蹤，而非只勸戒。",
   "sources": [
     {
       "title": "預防「三高」有3個技巧",
@@ -249,7 +241,7 @@
       "sourceRegion": "taiwan",
       "evidenceType": "government",
       "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例內容為原創合成，未複製原文。"
+      "notes": "國民健康署三高預防衛教支持吸菸為心血管與代謝風險因子；戒菸藥物選擇依台灣戒菸門診實務與藥品仿單評估禁忌。"
     }
   ],
   "provenance": {
@@ -258,9 +250,21 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為虛構合成，不含真實個人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核 pass（非真人醫師審核）：家醫視角：尼古丁依賴藥物禁忌與鑑別修正後通過。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

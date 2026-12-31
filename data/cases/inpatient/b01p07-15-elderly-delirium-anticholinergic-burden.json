@@ -1,0 +1,309 @@
+{
+  "id": "b01p07-15-elderly-delirium-anticholinergic-burden",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "高齡住院後混亂、尿不出與便秘",
+  "chiefComplaint": "住院後逐漸混亂、口乾、尿滯留、便秘",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "family-medicine",
+    "neurology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "medication-related",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "medication-safety",
+    "inpatient",
+    "L3",
+    "medication-related"
+  ],
+  "patient": {
+    "ageRange": [
+      80,
+      90
+    ],
+    "sex": "male",
+    "background": [
+      "失智症",
+      "攝護腺肥大",
+      "失眠"
+    ],
+    "medications": [
+      "膀胱藥物",
+      "安眠藥",
+      "抗組織胺",
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "80至90歲病患，住院後逐漸混亂、口乾、尿滯留、便秘。",
+    "vitals": {
+      "temp": [
+        36.4,
+        36.8
+      ],
+      "hr": [
+        82,
+        94
+      ],
+      "sbp": [
+        118,
+        134
+      ],
+      "dbp": [
+        65,
+        75
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "注意力差、日夜顛倒，家屬說與平常明顯不同"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "住院新增多種藥物後三天逐漸惡化"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "失智症、攝護腺肥大、便秘"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒或新感染接觸"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "口乾、尿量少、腹部脹、嗜睡交替躁動"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓正常，心肺無明顯異常"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "下腹脹，膀胱可觸及"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "注意力不集中，定向感差，無局灶缺損"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚黏膜乾燥，四肢無明顯水腫"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "尿路感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "混亂與排尿困難"
+      ],
+      "opposingFeatures": [
+        "尿液培養陰性且藥物時序明顯"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "腦中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "急性混亂"
+      ],
+      "opposingFeatures": [
+        "無局灶缺損，注意力波動"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "電解質異常",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "譫妄"
+      ],
+      "opposingFeatures": [
+        "僅輕微異常不足以解釋全貌"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "失智症自然惡化",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "認知退化"
+      ],
+      "opposingFeatures": [
+        "數日內急性波動較符合譫妄"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "elderly-delirium-anticholinergic-burden",
+    "name": "高齡多重用藥抗膽鹼負荷導致譫妄",
+    "englishName": "Delirium from anticholinergic burden in an older adult",
+    "keyClues": [
+      "高齡失智背景",
+      "多種抗膽鹼與鎮靜藥物",
+      "混亂合併口乾尿滯留便秘"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "完整藥物核對",
+      "category": "medication-review",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "抗膽鹼與鎮靜藥物多重重疊",
+      "interpretation": "譫妄評估必須包含處方與非處方藥"
+    },
+    {
+      "id": "test-2",
+      "name": "電解質、腎功能與血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "輕度脫水與腎功能上升",
+      "interpretation": "排除或修正代謝誘因"
+    },
+    {
+      "id": "test-3",
+      "name": "尿液檢查與培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "無明確感染證據",
+      "interpretation": "無症狀菌尿不應自動歸因譫妄"
+    },
+    {
+      "id": "test-4",
+      "name": "膀胱掃描與腹部評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "尿滯留與糞便堆積",
+      "interpretation": "解除滯留與便秘可改善譫妄"
+    },
+    {
+      "id": "test-5",
+      "name": "頭部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 90,
+      "result": "無急性出血或大範圍梗塞",
+      "interpretation": "有外傷或局灶徵象時更重要"
+    },
+    {
+      "id": "test-6",
+      "name": "譫妄與疼痛評估",
+      "category": "functional",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "譫妄陽性，疼痛表達困難",
+      "interpretation": "疼痛本身也是誘因"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "停用或減量非必要抗膽鹼與鎮靜藥物，與藥師共同檢視",
+      "處理尿滯留、便秘、脫水、疼痛與睡眠環境",
+      "家屬陪伴、眼鏡助聽器、定向提示與早期活動",
+      "避免身體約束與新增鎮靜藥作為第一選擇"
+    ],
+    "disposition": "住院觀察至譫妄改善，出院藥單重新核對",
+    "consultation": [
+      "臨床藥師",
+      "老年醫學或家醫科",
+      "泌尿科"
+    ],
+    "followUp": [
+      "認知恢復與藥物去處方化追蹤",
+      "照顧者譫妄警訊教育"
+    ],
+    "redFlags": [
+      "意識持續惡化或無法喚醒",
+      "發燒、血壓下降或呼吸異常",
+      "尿量持續減少或腹痛加劇"
+    ],
+    "avoid": [
+      "把譫妄直接歸因尿路感染而忽略藥物",
+      "以新增鎮靜藥掩蓋可逆誘因"
+    ]
+  },
+  "explanation": "高齡失智病患急性注意力波動，合併口乾、尿滯留、便秘與多重抗膽鹼藥物，是藥物誘發譫妄的典型組合。處置核心是藥物檢視與非藥物譫妄照護，同時排除感染與代謝原因。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Guidance on Appropriate Medication for Elderly Patients (general)",
+      "publisher": "Ministry of Health, Labour and Welfare / Pharmaceuticals and Medical Devices Agency",
+      "url": "https://www.pmda.go.jp/files/000232249.pdf",
+      "sourceRegion": "japan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31 (batch 1 part 07): pass after re-review. 逐案審核通過：病史/理學/生命徵象一致，鑑別含 must-not-miss，處置與 disposition 安全，來源與診斷對應。 Not human-reviewed."
+  }
+}

@@ -4,7 +4,7 @@
   "setting": "inpatient",
   "title": "長期血壓藥後舌唇腫脹無蕁麻疹",
   "chiefComplaint": "舌頭和嘴唇腫起來，講話含糊，但不癢。",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "targetRoles": [
     "physician",
     "nurse",
@@ -240,12 +240,14 @@
     "immediate": [
       "立即停用可疑血壓藥並記錄警示，終身避免同類藥",
       "氣道優先：連續監測，耳鼻喉與麻醉團隊待命評估插管",
-      "觀察水腫消退，評估替代降壓藥，通報不良反應"
+      "觀察水腫消退，評估替代降壓藥，通報不良反應",
+      "若氣道快速惡化或無法排除過敏性休克，依急救流程評估腎上腺素並確保氣道。"
     ],
     "disposition": "轉加護或高依賴病房監測氣道，水腫明顯消退後回病房",
     "avoid": [
       "避免因長期使用而排除藥物原因",
-      "避免只靠抗組織胺觀察而忽略氣道"
+      "避免只靠抗組織胺觀察而忽略氣道",
+      "改用 ARB 前需專科評估交叉風險，不可自行替換"
     ],
     "consultation": [
       "耳鼻喉科",
@@ -265,13 +267,14 @@
   "explanation": "舌咽水腫、無蕁麻疹無搔癢、血壓正常，且長期使用該類血壓藥仍可遲發，是緩激肽媒介水腫的典型圖像；組織胺型過敏多伴蕁麻疹，遺傳性者常有家族史與低C4。氣道監測與停藥避免再用是核心。",
   "sources": [
     {
-      "title": "藥品嚴重不良反應通報辦法",
-      "publisher": "衛生福利部食品藥物管理署",
-      "url": "https://www.fda.gov.tw:443/TC/lawContent.aspx?cid=55&id=3568",
+      "title": "Taiwanese dermatological association consensus for the definition, classification, diagnosis, and management of urticaria: A 2021 update",
+      "publisher": "Journal of the Formosan Medical Association",
+      "url": "https://doaj.org/article/5e0a75524d95450881c4fb4df17f70c2",
       "sourceRegion": "taiwan",
-      "evidenceType": "government",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "license": "see source",
+      "notes": "支持血管性水腫分類與鑑別（含緩激肽媒介型）；病例為合成原創敘述。"
     }
   ],
   "provenance": {
@@ -280,9 +283,25 @@
     "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill) — not a human physician"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：revise 後複審 pass。非真人醫師人工審核。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "dermatology",
+    "cardiology",
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

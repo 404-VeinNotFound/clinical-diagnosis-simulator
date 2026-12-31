@@ -120,10 +120,10 @@
       "name": "周邊神經病變",
       "mustNotMiss": true,
       "supportingFeatures": [
-        "與本案主訴「夜間小腿蟲爬感需活動緩解」部分重疊，需主動區分"
+        "腿部麻木不適可重疊"
       ],
       "opposingFeatures": [
-        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+        "神經病變多持續麻木疼痛，較少休息加重、活動緩解的夜間節律"
       ]
     },
     {
@@ -131,10 +131,10 @@
       "name": "腿抽筋",
       "mustNotMiss": false,
       "supportingFeatures": [
-        "與本案主訴「夜間小腿蟲爬感需活動緩解」部分重疊，需主動區分"
+        "夜間腿部不適可見"
       ],
       "opposingFeatures": [
-        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+        "抽筋為突發肌肉收縮硬痛，非蟲爬感與活動衝動"
       ]
     },
     {
@@ -142,10 +142,10 @@
       "name": "靜脈曲張",
       "mustNotMiss": false,
       "supportingFeatures": [
-        "與本案主訴「夜間小腿蟲爬感需活動緩解」部分重疊，需主動區分"
+        "腿部沉重不適可見"
       ],
       "opposingFeatures": [
-        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+        "無明顯曲張、水腫或皮膚變化，且症狀有典型夜間節律"
       ]
     },
     {
@@ -153,10 +153,10 @@
       "name": "焦慮",
       "mustNotMiss": false,
       "supportingFeatures": [
-        "與本案主訴「夜間小腿蟲爬感需活動緩解」部分重疊，需主動區分"
+        "入睡困難可重疊"
       ],
       "opposingFeatures": [
-        "關鍵線索、病程型態與檢查結果較不支持此診斷為主要解釋"
+        "焦慮無法解釋休息誘發、活動緩解的腿部不適"
       ]
     }
   ],
@@ -178,8 +178,8 @@
       "priority": "essential",
       "cost": 15,
       "timeMinutes": 20,
-      "result": "四項核心特徵均符合。",
-      "interpretation": "以病史為主要診斷依據。"
+      "result": "五項核心特徵均符合，且已排除神經病變、抽筋等模仿者。",
+      "interpretation": "以病史為主要診斷依據，排除模仿者為必要條件。"
     },
     {
       "id": "inv-2",
@@ -240,7 +240,7 @@
     ],
     "avoid": [
       "避免自行長期服鎮靜藥",
-      "避免未查鐵就用多巴胺藥物"
+      "避免未查鐵與未評估 augmentation 風險就長期使用多巴胺促效劑；藥物選擇由神經／睡眠專科依嚴重度決定"
     ],
     "consultation": [
       "神經科或睡眠門診",
@@ -263,13 +263,24 @@
   },
   "sources": [
     {
-      "title": "睡眠呼吸中止症臨床指引",
-      "publisher": "台灣睡眠醫學學會/衛生福利部",
-      "url": "http://www.tssm.org.tw/file/OSA%E5%95%8F%E8%A8%BA%E6%8C%87%E5%BC%9520150608.pdf",
+      "title": "睡前老是腳麻、腳麻有蟲在爬？當心不寧腿症候群作怪",
+      "publisher": "新北市立聯合醫院",
+      "url": "https://www.ntch.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=7c85869309f68f57ddad5388a2b8a787&id=f545584b3fd42965",
       "sourceRegion": "taiwan",
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-31",
+      "notes": "台灣醫院直接說明夜間蟲爬感、休息加重、活動緩解、缺鐵與神經病變鑑別。"
+    },
+    {
+      "title": "Restless legs syndrome: abbreviated guidelines by the German sleep society and the German neurological society",
+      "publisher": "German Society for Neurology / German Society for Sleep Research and Sleep Medicine",
+      "url": "https://link.springer.com/article/10.1186/s42466-024-00353-0",
+      "sourceRegion": "eu",
+      "country": "Germany",
       "evidenceType": "guideline",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+      "accessedAt": "2026-12-31",
+      "notes": "歐盟（德國）指引直接支持五項診斷準則含排除模仿者、鐵狀態評估與治療選擇。"
     }
   ],
   "provenance": {
@@ -278,8 +289,22 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：原 reject 修正後獨立複審 pass。診斷準則修正為五項含排除模仿者，補多巴胺促效劑 augmentation 警示；保留台灣來源並加德國指引。 本標記為 ai-expert-reviewed，非真人醫師人工審核，不得宣稱人工醫學審核完成。"
+  },
+  "difficultyLevel": "L2",
+  "primarySpecialty": "neurology",
+  "secondarySpecialties": [
+    "psychiatry"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

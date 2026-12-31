@@ -218,7 +218,9 @@
     "immediate": [
       "立即壓迫、呼叫麻醉/血管外科/介入團隊並監測氣道",
       "若導管疑在動脈內勿自行拔除，依專科指示處置",
-      "評估停抗凝/逆轉、備血與影像導引修補"
+      "評估停抗凝/逆轉、備血與影像導引修補",
+      "區分僅針穿刺與已置入擴張器/導管：大口徑導管疑在動脈內勿拔除，固定導管並緊急血管外科/介入評估修補或支架",
+      "氣道惡化時由最有經驗者早期建立確定氣道，勿等待血腫壓迫至無法插管；監測中風徵象"
     ],
     "disposition": "加護或高依賴單位氣道與出血監測",
     "avoid": [
@@ -242,14 +244,14 @@
   "explanation": "置管後快速搏動性血腫、鮮紅搏動回血與聲音沙啞，符合誤穿動脈合併血腫壓迫。靜脈血腫較不搏動；過敏水腫無血腫；感染與淋巴漏時程不符。氣道監測、壓迫與血管專科處置最關鍵。",
   "sources": [
     {
-      "title": "醫療照護相關感染監測定義",
-      "publisher": "衛生福利部疾病管制署",
-      "url": "https://www.cdc.gov.tw/Uploads/cc55716e-e815-4677-8a32-40c902c6d793.pdf",
-      "sourceRegion": "taiwan",
-      "country": "Taiwan",
-      "evidenceType": "government",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+      "title": "Practice Guidelines for Central Venous Access",
+      "publisher": "American Society of Anesthesiologists",
+      "url": "https://medfam.umontreal.ca/wp-content/uploads/sites/33/ASA-Venous_Access__2012.pdf",
+      "sourceRegion": "us",
+      "country": "United States",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持中心靜脈導管動脈損傷處置原則；病例為合成原創。"
     }
   ],
   "provenance": {
@@ -258,9 +260,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（surgery視角，L2）：初審revise，修正後複審pass。區分針穿刺與導管置入勿拔除；來源感染定義錯置改 ASA 中心靜脈指引。來源判斷：ASA 指引對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "critical-care",
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

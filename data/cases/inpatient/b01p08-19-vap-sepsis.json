@@ -1,0 +1,278 @@
+{
+  "id": "b01p08-19-vap-sepsis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "呼吸器住院後新發燒與痰變多",
+  "chiefComplaint": "住院一週後發燒、痰量增加血壓下降",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "pulmonology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "critical-care",
+    "ventilator-associated-pneumonia-sepsis"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      80
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "60–80歲病人因「住院一週後發燒、痰量增加血壓下降」就醫。",
+    "vitals": {
+      "temp": [
+        38.5,
+        39.5
+      ],
+      "hr": [
+        110,
+        134
+      ],
+      "sbp": [
+        88,
+        110
+      ],
+      "dbp": [
+        52,
+        70
+      ],
+      "spo2": [
+        89,
+        95
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "發燒、痰變黃量多、氧需求上升"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "住院第七天出現"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "腦出血後呼吸器照護"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "中心導管與導尿管"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "意識受鎮靜影響"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "發燒心搏過速血壓偏低"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "鎮靜中"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚溫熱"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "肺水腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "diff-2",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "diff-3",
+      "name": "導管感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "diff-4",
+      "name": "尿路感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "ventilator-associated-pneumonia-sepsis",
+    "name": "呼吸器相關肺炎合併敗血症",
+    "englishName": "Ventilator-associated Pneumonia with Sepsis",
+    "keyClues": [
+      "插管超過48小時後新浸潤",
+      "膿痰與發燒",
+      "血壓下降"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "新局部浸潤",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-2",
+      "name": "痰培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "革蘭氏陰性菌",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-3",
+      "name": "血液培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "送檢中",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-4",
+      "name": "乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "升高",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-5",
+      "name": "CBC與CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "上升",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-6",
+      "name": "血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "氧合變差",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "敗血症評估：痰與血液培養後儘速抗菌治療、補液與升壓評估、呼吸支持，檢視所有管路與感染控制"
+    ],
+    "avoid": [
+      "避免未送培養即延誤抗菌治療",
+      "避免忽略中心導管與導尿管等其他感染源"
+    ],
+    "consultation": [
+      "重症醫學科",
+      "感染科"
+    ],
+    "disposition": "加護病房續照護",
+    "followUp": [
+      "追蹤培養藥敏並降階抗菌治療，評估呼吸器脫離與管路移除"
+    ],
+    "redFlags": [
+      "血壓持續下降",
+      "氧需求快速上升",
+      "乳酸上升或尿量減少"
+    ]
+  },
+  "explanation": "呼吸器相關肺炎可進展為敗血症，新浸潤加膿痰與氧合惡化是關鍵組合。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Infections and Appropriate Antibiotic Use in ICU",
+      "publisher": "Taiwan Society of Critical Care Medicine",
+      "url": "https://www.tsccm.org.tw/od/Elearning/e_l/%A7E%A4%E5%A8%7D.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31: initial revise -> fixed and re-reviewed -> pass. 補培養、升壓與管路感染源檢視. Systemic fixes: redFlags replaced key-clue copies, mustNotMiss corrected, avoid/consultation/followUp made case-specific. Not human-reviewed."
+  }
+}

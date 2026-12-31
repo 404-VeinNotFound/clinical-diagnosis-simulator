@@ -1,0 +1,305 @@
+{
+  "id": "b01p09-09-cardiorenal-hyperkalemia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "心臟衰竭住院後尿量減少與鉀上升",
+  "chiefComplaint": "住院利尿後比較不喘，但尿越來越少，醫師說腎功能和血鉀變差。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "cardiology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心腎症候群",
+    "高血鉀",
+    "心臟衰竭"
+  ],
+  "patient": {
+    "ageRange": [
+      70,
+      88
+    ],
+    "sex": "female",
+    "background": [
+      "心臟衰竭",
+      "慢性腎臟病",
+      "糖尿病"
+    ],
+    "medications": [
+      "利尿劑",
+      "腎素血管張力素系統抑制劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院利尿後比較不喘，但尿越來越少，醫師說腎功能和血鉀變差。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        88,
+        112
+      ],
+      "sbp": [
+        104,
+        138
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        92,
+        96
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "呼吸困難改善，但尿量減少、疲倦與食慾差。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "住院利尿數日後肌酸酐與鉀逐漸上升。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "心臟衰竭、慢性腎臟病與糖尿病多年。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新近顯影劑、非類固醇消炎藥或腹瀉。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "仍有下肢水腫與夜間呼吸不適，無胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸略快，肺底濕囉音減少。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，肝頸靜脈回流不明顯。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，略疲倦。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "下肢水腫，頸靜脈壓仍偏高，皮膚溫暖。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "prerenal-aki",
+      "name": "腎前性急性腎損傷",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "利尿後尿量減少"
+      ],
+      "opposingFeatures": [
+        "心衰竭鬱血仍存在，機制可重疊"
+      ]
+    },
+    {
+      "id": "atn",
+      "name": "急性腎小管壞死",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腎功能惡化"
+      ],
+      "opposingFeatures": [
+        "無 prolonged 低血壓或腎毒性暴露"
+      ]
+    },
+    {
+      "id": "urinary-obstruction",
+      "name": "泌尿道阻塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "尿量減少"
+      ],
+      "opposingFeatures": [
+        "超音波可排除"
+      ]
+    },
+    {
+      "id": "acei-effect",
+      "name": "藥物導致腎功能下降",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "使用相關藥物"
+      ],
+      "opposingFeatures": [
+        "合併鬱血與高血鉀需整體評估"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "cardiorenal-syndrome",
+    "name": "心腎症候群合併高血鉀",
+    "englishName": "Cardiorenal syndrome with hyperkalemia",
+    "keyClues": [
+      "心臟衰竭治療期間腎功能惡化與尿量減少",
+      "血鉀上升限制心衰竭藥物使用",
+      "鬱血與腎灌流需平衡處理"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐與鉀上升，碳酸氫根下降。",
+      "interpretation": "評估急性腎損傷與高血鉀嚴重度。"
+    },
+    {
+      "id": "test-2",
+      "name": "心電圖",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "高聳T波，無寬QRS。",
+      "interpretation": "高血鉀心臟毒性評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "尿液分析與尿鈉",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無明顯血尿或蛋白尿驟增，尿鈉偏低。",
+      "interpretation": "協助判斷腎灌流與利尿反應。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腎臟大小正常，無水腎。",
+      "interpretation": "排除阻塞。"
+    },
+    {
+      "id": "test-5",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "左心室收縮功能下降，充盈壓上升。",
+      "interpretation": "確認心衰竭與鬱血狀態。"
+    },
+    {
+      "id": "test-6",
+      "name": "體重與出入量趨勢",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "體重下降緩慢，尿量減少。",
+      "interpretation": "評估利尿反應與鬱血解除程度。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即處理高血鉀並連續心電監測，核對升鉀藥物。",
+      "由心臟與腎臟科共同調整利尿與心衰竭藥物，平衡鬱血與腎灌流。",
+      "嚴密記錄出入量、體重、血壓與電解質。"
+    ],
+    "disposition": "住院監測，必要時加護或腎臟替代治療評估。",
+    "consultation": [
+      "心臟內科",
+      "腎臟科",
+      "臨床藥學"
+    ],
+    "followUp": [
+      "出院前建立腎功能與鉀的追蹤計畫。",
+      "教育低鹽、體重監測與藥物調整警訊。"
+    ],
+    "redFlags": [
+      "心電圖惡化、嚴重高血鉀或酸中毒",
+      "肺水腫加重或無尿"
+    ],
+    "avoid": [
+      "只因肌酸酐上升就完全停止解除鬱血",
+      "忽略高血鉀藥物與飲食來源"
+    ]
+  },
+  "explanation": "心臟衰竭與腎功能互相影響形成心腎症候群，利尿、鬱血與腎灌流需同時考量；高血鉀是立即風險，處置應由心臟與腎臟團隊共同調整。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2026 Expert Consensus on the Clinical Diagnosis and Management of Cardiorenal Syndrome: TSOC and TSN Part II",
+      "publisher": "Acta Cardiologica Sinica / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13809836/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（nephrology視角，L4）：初審pass。診斷由線索支持、鑑別含must-not-miss、處置與disposition安全、來源與診斷對應。非真人醫學審核。詳見docs/reviews/batch-01-part-09.md。"
+  }
+}
