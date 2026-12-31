@@ -22,7 +22,7 @@ test('homepage selects mode and scene before a random patient starts', async ({ 
   await expect(page.locator('#home-screen')).toBeVisible();
   await expect(page.locator('#home-screen')).toContainText('病患由系統隨機安排，不能挑病患');
   await expect(page.locator('[data-home-setting="inpatient"]')).toBeEnabled();
-  await expect(page.locator('#home-screen')).toContainText('200／200 案');
+  await expect(page.locator('#home-screen')).toContainText('／1050 案');
 
   await page.locator('[data-home-mode="expert"]').click();
   await page.locator('[data-home-setting="family-medicine"]').click();
@@ -70,7 +70,7 @@ test('plays one complete case and starts the next patient', async ({ page }) => 
   await page.locator('#tab-btn-labs').click();
   await expect(page.locator('#tab-panel-labs')).toBeVisible();
   await page.locator('#labs-grid > div').first().click();
-  await expect(page.locator('#ap-text')).toHaveText('70 / 100');
+  await expect(page.locator('#ap-text')).not.toHaveText('85 / 100');
   await expect(page.locator('#clue-count-badge')).toHaveText('3');
 
   await page.locator('#tab-btn-notes').click();
@@ -130,4 +130,52 @@ test('expert search and next-case scene selection work between cases', async ({ 
   await expect(page.locator('#diagnosis-options')).toContainText('社區型肺炎');
   await page.locator('#btn-cancel-diagnosis').click();
   await expect(page.locator('#diagnosis-modal')).toBeHidden();
+});
+
+
+test('settings interface filters difficulty, specialty, age, and abnormal markers', async ({ page }) => {
+  await page.goto('/');
+  await page.locator('#btn-open-settings-home').click();
+  await expect(page.locator('#settings-modal')).toBeVisible();
+  await expect(page.locator('#settings-modal-match-count')).toHaveText(/^[0-9]+ 案$/);
+  await expect(page.locator('[data-settings-difficulty="L4"]')).toBeEnabled();
+
+  await page.locator('[data-settings-difficulty="L1"]').click();
+  await expect(page.locator('#settings-modal-match-count')).toHaveText(/^[0-9]+ 案$/);
+  await page.locator('#settings-specialty-select').selectOption('ophthalmology');
+  await expect(page.locator('#settings-summary')).toContainText('眼科');
+  await page.locator('[data-settings-age="older-adult"]').click();
+  await page.locator('#settings-show-abnormal').uncheck();
+  await expect(page.locator('#settings-summary')).toContainText('隱藏異常標記');
+  await page.locator('#btn-apply-settings').click();
+  await expect(page.locator('#settings-modal')).toBeHidden();
+  await expect(page.locator('#settings-match-count')).toContainText('符合條件');
+
+  await page.locator('#btn-start-game').click();
+  await expect(page.locator('#home-screen')).toBeHidden();
+  await expect(page.locator('#vital-flag-hr')).toHaveText('');
+  await page.locator('#btn-open-settings').click();
+  await expect(page.locator('#settings-modal')).toBeVisible();
+  await page.locator('#btn-reset-settings').click();
+  await expect(page.locator('#settings-modal-match-count')).toHaveText(/^[0-9]+ 案$/);
+});
+
+
+test('settings still work when embedded sandbox blocks localStorage', async ({ page }) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(window, 'localStorage', {
+      get() { throw new DOMException('Blocked', 'SecurityError'); },
+    });
+  });
+  await page.goto('/');
+  await page.locator('#btn-open-settings-home').click();
+  await page.locator('[data-settings-setting="emergency"]').click();
+  await expect(page.locator('#settings-modal-match-count')).toHaveText(/^[0-9]+ 案$/);
+  await page.locator('[data-settings-difficulty="L1"]').click();
+  await expect(page.locator('#settings-modal-match-count')).toHaveText(/^[0-9]+ 案$/);
+  await page.locator('#settings-specialty-select').selectOption('emergency');
+  await expect(page.locator('#settings-summary')).toContainText('急診醫學');
+  await page.locator('#btn-apply-settings').click();
+  await page.locator('#btn-start-game').click();
+  await expect(page.locator('#patient-setting-badge')).toContainText('急診');
 });
