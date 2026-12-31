@@ -1,0 +1,300 @@
+{
+  "id": "b01p06-017-schizophrenia-long-acting-injectable",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "吃藥常忘記、症狀反覆的年輕人",
+  "chiefComplaint": "想討論不用每天吃藥的治療方式",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "psychiatry",
+  "secondarySpecialties": [
+    "family-medicine",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "psychiatry",
+    "schizophrenia",
+    "long-acting-injectable"
+  ],
+  "patient": {
+    "ageRange": [
+      28,
+      35
+    ],
+    "sex": "female",
+    "background": [
+      "思覺失調症"
+    ],
+    "medications": [
+      "口服抗精神病藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "31歲女性思覺失調症目前穩定，但常漏藥，過去曾因此復發住院。",
+    "vitals": {
+      "temp": [
+        36.4,
+        36.8
+      ],
+      "hr": [
+        72,
+        86
+      ],
+      "sbp": [
+        110,
+        126
+      ],
+      "dbp": [
+        66,
+        80
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "目前無明顯幻聽，擔心漏藥復發"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "病程五年，漏藥後曾兩次復發"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "口服藥耐受性尚可，無嚴重副作用"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無物質濫用"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "睡眠與工作功能大致穩定"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，思緒連貫，無急性精神症狀"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無錐體外症狀或皮疹"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "schizophrenia-stable-adherence-risk",
+      "name": "思覺失調症穩定但順從性風險高",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "既往漏藥復發"
+      ],
+      "opposingFeatures": [
+        "目前症狀穩定"
+      ]
+    },
+    {
+      "id": "schizoaffective-disorder",
+      "name": "思覺失調情感疾患",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "精神症狀病史"
+      ],
+      "opposingFeatures": [
+        "無明顯情緒發作期"
+      ]
+    },
+    {
+      "id": "bipolar-disorder",
+      "name": "雙極性疾患",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "曾住院"
+      ],
+      "opposingFeatures": [
+        "無躁症病程"
+      ]
+    },
+    {
+      "id": "substance-induced-psychosis",
+      "name": "物質誘發精神病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "精神症狀史"
+      ],
+      "opposingFeatures": [
+        "無物質使用"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "schizophrenia-stable-adherence-risk",
+    "name": "思覺失調症穩定但順從性風險高",
+    "englishName": "Schizophrenia, stable with adherence risk",
+    "keyClues": [
+      "漏藥後復發史",
+      "目前穩定",
+      "長效針劑討論需求"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "精神症狀與復發史評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "目前穩定，漏藥與復發相關",
+      "interpretation": "長效劑型可能降低漏藥風險"
+    },
+    {
+      "id": "test-2",
+      "name": "副作用與代謝基線",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "體重、血糖血脂已記錄",
+      "interpretation": "藥物安全追蹤"
+    },
+    {
+      "id": "test-3",
+      "name": "心電圖（依藥物）",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無明顯異常",
+      "interpretation": "治療前評估"
+    },
+    {
+      "id": "test-4",
+      "name": "懷孕與避孕討論",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "已討論生育計畫",
+      "interpretation": "共同決策"
+    },
+    {
+      "id": "test-5",
+      "name": "支持系統評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "家人可陪同回診注射",
+      "interpretation": "提高持續治療機會"
+    },
+    {
+      "id": "test-6",
+      "name": "物質使用篩檢",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無物質濫用",
+      "interpretation": "復發因素評估"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "共同決策討論長效針劑利弊與轉換方式",
+      "確認口服藥耐受性與過渡期安排",
+      "建立復發警訊與回診提醒"
+    ],
+    "disposition": "精神科門診轉換與追蹤",
+    "consultation": [
+      "精神科",
+      "藥師"
+    ],
+    "followUp": [
+      "注射後症狀、副作用與代謝追蹤"
+    ],
+    "avoid": [
+      "未經同意強迫轉換",
+      "轉換期無追蹤計畫"
+    ],
+    "redFlags": [
+      "幻聽妄想再現或睡眠明顯減少",
+      "嚴重僵硬、高燒或自傷意念"
+    ]
+  },
+  "explanation": "對漏藥易復發者，長效針劑可作為共同決策選項，但需評估耐受性、轉換方式與追蹤支持。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Taiwan Expert Consensus Recommendations for Switching to Aripiprazole Long-Acting Once-Monthly in Patients with Schizophrenia",
+      "publisher": "Journal of Personalized Medicine / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8621108/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 穩定但漏藥復發，LAI 共同決策、耐受性與過渡追蹤。修正/問題：來源為雲端儲存 PDF 連結，換 PMC 原文。來源：台灣專家共識直接對應。Not human-reviewed."
+  }
+}

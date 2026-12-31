@@ -8,7 +8,7 @@
   "patient": {
     "ageRange": [
       5,
-      85
+      65
     ],
     "sex": "any",
     "background": [],
@@ -226,7 +226,8 @@
     "immediate": [
       "衛教以乾淨棉片由內向外清除分泌物，勤洗手不揉眼。",
       "依嚴重度評估局部抗生素眼藥水，說明使用方式與療程。",
-      "不共用毛巾枕頭，症狀期間避免配戴隱形眼鏡（若有）。"
+      "不共用毛巾枕頭，症狀期間避免配戴隱形眼鏡（若有）。",
+      "多數輕症可自癒，局部抗生素依嚴重度與傳染控制需求共享決策；大量膿性分泌物、眼瞼腫脹或性傳染風險時評估淋菌並緊急眼科"
     ],
     "disposition": "門診治療追蹤；視力下降、劇痛或隱形眼鏡相關者轉眼科。",
     "avoid": [
@@ -255,7 +256,7 @@
       "sourceRegion": "taiwan",
       "evidenceType": "hospital",
       "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與處置原則，病例內容為合成原創敘述。",
+      "notes": "支持眼科紅眼評估與轉介警訊；病例為合成原創。",
       "country": "Taiwan"
     }
   ],
@@ -265,9 +266,12 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與檢查結果均為虛構合成，未複製來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容與處置建議。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（ophthalmology視角，L1）：初審revise，修正後複審pass。年齡一致化；補自癒共享決策與淋菌警訊。來源判斷：北榮眼科衛教對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
   },
   "tags": [
     "紅眼",
@@ -279,5 +283,16 @@
     "nurse",
     "other-clinical-staff"
   ],
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L1",
+  "primarySpecialty": "ophthalmology",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

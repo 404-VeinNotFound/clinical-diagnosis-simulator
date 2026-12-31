@@ -2,7 +2,7 @@
   "id": "emergency-pe-001",
   "version": 1,
   "setting": "emergency",
-  "title": "肺栓塞",
+  "title": "長途飛行後突發喘與單側小腿腫",
   "chiefComplaint": "「醫生，我剛剛突然覺得吸不到氣、喘得很厲害，右胸口吸氣時會刺痛，心跳也跳得好快！」",
   "difficulty": "intermediate",
   "targetRoles": [
@@ -11,7 +11,10 @@
     "other-clinical-staff"
   ],
   "tags": [
-    "胸腔內科 / 心臟內科"
+    "肺栓塞",
+    "呼吸困難",
+    "胸痛",
+    "深層靜脈血栓"
   ],
   "patient": {
     "ageRange": [
@@ -74,7 +77,7 @@
         "id": "travel",
         "label": "旅遊與接觸史",
         "cost": 5,
-        "result": "【關鍵】昨天剛從歐洲搭了 14 小時的長途經濟艙飛機回台，全程幾乎沒起身走動。"
+        "result": "昨天剛從歐洲搭了 14 小時的長途經濟艙飛機回台，全程幾乎沒起身走動。"
       },
       {
         "id": "associated",
@@ -88,7 +91,7 @@
         "id": "cardiopulm",
         "label": "心肺聽診與叩診",
         "cost": 10,
-        "result": "【異常】呼吸急促、心跳過快，但雙側肺部聽診 surprisingly 清晰，無明顯囉音或哮鳴音！"
+        "result": "呼吸急促、心跳過快，但雙側肺部聽診清晰，無明顯囉音或哮鳴音！"
       },
       {
         "id": "abdomen",
@@ -106,7 +109,7 @@
         "id": "skin",
         "label": "皮膚、咽喉與四肢",
         "cost": 10,
-        "result": "【異常】檢查下肢發現左側小腿明顯腫脹、發熱且按壓疼痛 (單側下肢水腫，疑深層靜脈血栓 DVT)。"
+        "result": "檢查下肢發現左側小腿明顯腫脹、發熱且按壓疼痛 (單側下肢水腫，疑深層靜脈血栓 DVT)。"
       }
     ],
     "timeline": []
@@ -115,22 +118,46 @@
     {
       "id": "pneumothorax",
       "name": "自發性氣胸",
-      "mustNotMiss": false
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "突發呼吸困難與胸痛可重疊，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "單側小腿腫痛、長途久坐與 CTPA 血栓較支持肺栓塞，詳見解說"
+      ]
     },
     {
       "id": "ami",
       "name": "急性心肌梗塞",
-      "mustNotMiss": false
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "突發呼吸困難與胸痛可重疊，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "單側小腿腫痛、長途久坐與 CTPA 血栓較支持肺栓塞，詳見解說"
+      ]
     },
     {
       "id": "cap",
       "name": "社區型肺炎",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "突發呼吸困難與胸痛可重疊，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "單側小腿腫痛、長途久坐與 CTPA 血栓較支持肺栓塞，詳見解說"
+      ]
     },
     {
       "id": "asthma",
       "name": "氣喘急性發作",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "突發呼吸困難與胸痛可重疊，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "單側小腿腫痛、長途久坐與 CTPA 血栓較支持肺栓塞，詳見解說"
+      ]
     }
   ],
   "diagnosis": {
@@ -151,7 +178,7 @@
       "priority": "optional",
       "cost": 15,
       "result": "WBC 9,400 /μL，Hb 13.5 g/dL，血小板正常。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "無貧血或明顯感染徵象，不能排除肺栓塞。"
     },
     {
       "id": "biochem",
@@ -159,8 +186,8 @@
       "category": "laboratory",
       "priority": "essential",
       "cost": 20,
-      "result": "【異常】D-dimer 4,850 ng/mL (↑↑↑)，Troponin-I 輕微上升 (0.08 ng/mL)，動脈血氣顯示低血氧與呼吸性鹼中毒。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "result": "D-dimer 4,850 ng/mL (↑↑↑)，Troponin-I 輕微上升 (0.08 ng/mL)，動脈血氣顯示低血氧與呼吸性鹼中毒。",
+      "interpretation": "D-dimer 高但在高臨床機率下不能用來排除或確診；troponin 輕升提示右心負荷，須與心肌梗塞鑑別。"
     },
     {
       "id": "urine",
@@ -169,7 +196,7 @@
       "priority": "optional",
       "cost": 15,
       "result": "正常。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "無泌尿道感染證據，與主診斷無直接關係。"
     },
     {
       "id": "ecg",
@@ -177,8 +204,8 @@
       "category": "imaging",
       "priority": "essential",
       "cost": 15,
-      "result": "【異常】竇性心搏過速，並呈現典型 S1Q3T3 變化與右心室負荷徵象。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "result": "竇性心搏過速，並呈現典型 S1Q3T3 變化與右心室負荷徵象。",
+      "interpretation": "竇性心搏過速與右心負荷支持肺栓塞，但 S1Q3T3 敏感度低、缺如不能排除。"
     },
     {
       "id": "cxr",
@@ -187,7 +214,7 @@
       "priority": "optional",
       "cost": 20,
       "result": "雙側肺野大致清晰，無氣胸或大片肺炎（呈現「低血氧但 X 光正常」之特徵）。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "肺野清晰使肺炎與氣胸較不像主因；低血氧合併清晰 X 光須想到血管性原因。"
     },
     {
       "id": "imaging",
@@ -196,38 +223,73 @@
       "priority": "essential",
       "cost": 25,
       "result": "【胸部電腦斷層血管攝影 CTPA】右側主肺動脈及分支可見明顯血栓充盈缺損 (Filling defect)。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "interpretation": "CTPA 充盈缺損確立肺栓塞，並評估右心大小與血栓負荷。"
     }
   ],
   "management": {
     "immediate": [
-      "立即給予氧氣與血液動力學支持，若無禁忌症立即給予抗凝血治療（如低分子量肝素 LMWH 或直接口服抗凝血劑）；若合併休克則考慮血栓溶解治療。"
+      "立即給氧與監測；無出血禁忌時儘早抗凝，不要等待所有檢查完成。",
+      "評估血壓、右心負荷與出血風險；休克或持續低血壓時由專科評估再灌流治療。",
+      "停用含雌激素避孕藥並評估下肢深層靜脈血栓。"
     ],
-    "avoid": [],
+    "avoid": [
+      "血流動力穩定時不要常規溶栓",
+      "不要因 D-dimer 或心電圖型態單獨排除肺栓塞",
+      "不要在未評估出血風險前給抗凝"
+    ],
     "consultation": [
-      "胸腔內科 / 心臟內科"
+      "胸腔內科",
+      "心臟內科"
     ],
-    "disposition": "待依新版玩法與臨床 review 補齊",
-    "followUp": [],
+    "disposition": "住院監測氧合、血壓與右心功能；穩定且低風險者再評估門診抗凝路徑。",
+    "followUp": [
+      "抗凝療程與出血衛教，依誘因與復發風險決定期間",
+      "停用雌激素後避孕方式與血栓風險追蹤"
+    ],
     "redFlags": [
-      "長途飛行久坐史 + 單側小腿腫脹疼痛 (DVT)",
-      "突發呼吸困難、嚴重低血氧但肺部聽診與 X 光清晰",
-      "D-dimer 飆升、ECG 見 S1Q3T3、CTPA 證實肺動脈血栓"
+      "血壓下降、暈厥或意識改變",
+      "血氧持續下降或胸痛加劇",
+      "咳血增加或抗凝後出血"
     ]
   },
-  "explanation": "肺栓塞多由下肢深層靜脈血栓 (DVT) 脫落隨血流阻塞肺動脈所致，造成通氣/灌流失衡與急性右心負荷。",
+  "explanation": "長途久坐與口服避孕藥後突發呼吸困難、肋膜性胸痛、低血氧但肺部聽診清晰，合併單側小腿腫痛，高度懷疑深層靜脈血栓併肺栓塞，CTPA 充盈缺損確立診斷。氣胸多為單側呼吸音消失，心肌梗塞胸痛型態與心電圖不同，肺炎有發燒浸潤，氣喘有哮鳴。處置核心是氧療、儘早抗凝、右心與出血風險分層，休克時才評估再灌流。",
   "scoring": {
     "actionPoints": 100
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "超越Heparin：從急重症醫師視角看高風險性急性肺栓塞的治療決策新趨勢",
+      "publisher": "台灣急診醫學會",
+      "url": "https://www.sem.org.tw/EJournal/Detail/618",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-31",
+      "notes": "來源與本案診斷、關鍵檢查或初始處置直接對應；病例為合成原創敘述。"
+    }
+  ],
   "provenance": {
     "origin": "migrated-prototype",
     "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
     "deidentified": true
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（非真人醫師）2026-12-31：以 cardiology 視角逐案審核，revise 修正後複審 pass。重大修正：移除原型【關鍵/異常】洩漏與佔位判讀/處置，補 must-not-miss、avoid/followUp/redFlags、D-dimer 與 S1Q3T3 限制；來源由預防指引改為台灣肺栓塞治療文章；L1→L2。"
+  },
+  "difficultyLevel": "L2",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "pulmonology",
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

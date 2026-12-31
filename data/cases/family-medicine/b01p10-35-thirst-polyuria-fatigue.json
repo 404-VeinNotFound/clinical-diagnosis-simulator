@@ -1,0 +1,304 @@
+{
+  "id": "b01p10-35-thirst-polyuria-fatigue",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "口渴多尿與疲倦",
+  "chiefComplaint": "「我最近一直口渴、尿很多，晚上也要起來尿，人很疲倦。」",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "口渴",
+    "多尿",
+    "疲倦"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      65
+    ],
+    "sex": "any",
+    "background": [
+      "體重過重",
+      "家族糖尿病史"
+    ],
+    "medications": [
+      "無規律藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我最近一直口渴、尿很多，晚上也要起來尿，人很疲倦。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        76,
+        96
+      ],
+      "sbp": [
+        130,
+        152
+      ],
+      "dbp": [
+        78,
+        96
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        19
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "口渴、多尿、夜尿、疲倦，視力偶爾模糊。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "症狀數月逐漸明顯，體重略降。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "體重過重，家人有糖尿病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "飲食含糖飲料多，運動少。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無尿痛、發燒或傷口不癒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺無異常，血壓偏高。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，腰圍增加。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "雙足皮膚完整，感覺大致正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diabetes-insipidus",
+      "name": "尿崩症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "多尿口渴可相似"
+      ],
+      "opposingFeatures": [
+        "血糖明顯上升較支持糖尿病"
+      ]
+    },
+    {
+      "id": "urinary-tract-infection",
+      "name": "泌尿道感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "頻尿可相似"
+      ],
+      "opposingFeatures": [
+        "無尿痛發燒且尿量大、血糖高"
+      ]
+    },
+    {
+      "id": "hyperthyroidism",
+      "name": "甲狀腺機能亢進",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "疲倦體重變化可相似"
+      ],
+      "opposingFeatures": [
+        "多尿口渴與血糖異常較支持糖尿病"
+      ]
+    },
+    {
+      "id": "chronic-kidney-disease",
+      "name": "慢性腎臟病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "夜尿與疲倦可相似"
+      ],
+      "opposingFeatures": [
+        "需腎功能與尿蛋白評估是否為併發症"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "type-2-diabetes-mellitus",
+    "name": "第二型糖尿病",
+    "englishName": "Type 2 diabetes mellitus",
+    "keyClues": [
+      "口渴、多尿與疲倦",
+      "血糖與糖化血色素上升",
+      "體重過重與家族史"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "空腹血糖與糖化血色素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "兩者皆明顯上升。",
+      "interpretation": "證實糖尿病並評估控制程度。"
+    },
+    {
+      "id": "test-2",
+      "name": "腎功能與尿蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腎功能穩定，尿蛋白需追蹤。",
+      "interpretation": "篩檢糖尿病腎病變。"
+    },
+    {
+      "id": "test-3",
+      "name": "血壓與血脂",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血壓與血脂偏高。",
+      "interpretation": "心血管風險共同管理。"
+    },
+    {
+      "id": "test-4",
+      "name": "眼底檢查轉介",
+      "category": "ophthalmology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "安排糖尿病視網膜病變篩檢。",
+      "interpretation": "早期眼病變常無症狀。"
+    },
+    {
+      "id": "test-5",
+      "name": "足部檢查",
+      "category": "clinical",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "皮膚完整，脈搏與感覺大致正常。",
+      "interpretation": "建立足部風險基準。"
+    },
+    {
+      "id": "test-6",
+      "name": "飲食活動與用藥評估",
+      "category": "clinical",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "含糖飲料多，活動量低。",
+      "interpretation": "生活型態是治療核心。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "由家醫或內分泌科制定血糖、血壓、血脂與體重管理計畫。",
+      "衛教飲食、活動、足部照護與低血糖警訊（若使用相關藥物）。",
+      "安排眼底、腎臟、足部與心血管風險定期篩檢。"
+    ],
+    "avoid": [
+      "不要只靠保健品取代血糖監測與治療。",
+      "不要忽略傷口不癒、視力變化或胸痛。"
+    ],
+    "consultation": [
+      "家醫科",
+      "內分泌科",
+      "眼科"
+    ],
+    "disposition": "門診追蹤；若嘔吐、腹痛、呼吸急促或意識改變，立即急診。",
+    "followUp": [
+      "追蹤糖化血色素、腎功能、尿蛋白與血壓。",
+      "定期眼底、足部與心血管風險評估。"
+    ],
+    "redFlags": [
+      "噁心嘔吐、腹痛或呼吸急促",
+      "意識混亂或嚴重口渴脫水",
+      "足部傷口紅腫或發燒"
+    ]
+  },
+  "explanation": "口渴、多尿、疲倦合併血糖與糖化血色素上升，符合第二型糖尿病。門診處置不只降血糖，也要同步管理血壓、血脂、體重，並篩檢眼、腎、足與心血管併發症。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2026",
+      "publisher": "American Diabetes Association",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183/",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「第二型糖尿病」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（endocrinology/family-medicine視角，L1）：初審revise，修正後重審pass。難度L2→L1（典型三多症狀加血糖/HbA1c上升）；來源為醫院衛教頁→換ADA Standards of Care 2026診斷章節。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

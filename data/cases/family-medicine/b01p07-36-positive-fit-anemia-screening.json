@@ -1,0 +1,301 @@
+{
+  "id": "b01p07-36-positive-fit-anemia-screening",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "糞便潛血陽性與疲倦",
+  "chiefComplaint": "成人健檢糞便潛血陽性，近月疲倦、排便習慣改變",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "gastroenterology",
+    "hematology-oncology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "screening",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "family-medicine",
+    "L2",
+    "screening"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      68
+    ],
+    "sex": "male",
+    "background": [
+      "家族大腸癌史"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "55至68歲病患，成人健檢糞便潛血陽性，近月疲倦、排便習慣改變。",
+    "vitals": {
+      "temp": [
+        36.5,
+        36.9
+      ],
+      "hr": [
+        86,
+        98
+      ],
+      "sbp": [
+        120,
+        136
+      ],
+      "dbp": [
+        71,
+        81
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "排便變細、次數改變，偶有血絲，疲倦"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "症狀三個月，體重下降"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "父親大腸癌，未規律篩檢"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "飲食紅肉多、纖維少"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無腹痛劇烈、無嘔吐"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓正常，心肺清晰"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部輕微脹，無明顯腫塊"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "結膜蒼白，肛門指診無明顯腫塊"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "痔瘡出血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "血便"
+      ],
+      "opposingFeatures": [
+        "潛血陽性合併貧血與排便改變需排除腫瘤"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "發炎性腸病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腹瀉血便疲倦"
+      ],
+      "opposingFeatures": [
+        "大腸鏡腫瘤病灶與切片支持癌症"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "消化性潰瘍",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "貧血疲倦"
+      ],
+      "opposingFeatures": [
+        "下消化道症狀與大腸病灶更突出"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "憩室出血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "血便"
+      ],
+      "opposingFeatures": [
+        "慢性貧血與排便習慣改變不符合急性大量出血"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "positive-fit-anemia-screening",
+    "name": "大腸癌合併缺鐵性貧血",
+    "englishName": "Colorectal cancer with iron deficiency anemia",
+    "keyClues": [
+      "糞便潛血陽性",
+      "排便習慣改變與體重下降",
+      "大腸鏡腫瘤切片證實"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "全血球與鐵質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "缺鐵性貧血",
+      "interpretation": "慢性失血評估"
+    },
+    {
+      "id": "test-2",
+      "name": "糞便潛血結果回顧",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "陽性",
+      "interpretation": "陽性篩檢需診斷性大腸鏡"
+    },
+    {
+      "id": "test-3",
+      "name": "大腸鏡與切片",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "乙狀結腸腫瘤，切片腺癌",
+      "interpretation": "確診與位置評估"
+    },
+    {
+      "id": "test-4",
+      "name": "腹部骨盆電腦斷層",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "局部淋巴結腫大，無遠端轉移證據",
+      "interpretation": "分期評估"
+    },
+    {
+      "id": "test-5",
+      "name": "肝腎功能與腫瘤標記回顧",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 90,
+      "result": "治療前基準",
+      "interpretation": "標記不能取代影像與切片"
+    },
+    {
+      "id": "test-6",
+      "name": "營養與手術風險評估",
+      "category": "functional",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輕度營養不良",
+      "interpretation": "治療計畫準備"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "儘速腸胃科與大腸直腸外科轉介分期",
+      "糾正貧血並評估輸血需求依症狀",
+      "討論手術與輔助治療選項",
+      "家族篩檢與遺傳風險衛教"
+    ],
+    "disposition": "門診儘速專科評估，阻塞或大量出血急診",
+    "consultation": [
+      "大腸直腸外科",
+      "腸胃肝膽科",
+      "腫瘤科"
+    ],
+    "followUp": [
+      "分期、治療反應與營養追蹤",
+      "家族成員篩檢安排"
+    ],
+    "redFlags": [
+      "腹痛腹脹嘔吐無法排便",
+      "大量血便、頭暈或血壓下降",
+      "發燒或意識改變"
+    ],
+    "avoid": [
+      "潛血陽性只重複篩檢而不做大腸鏡",
+      "把貧血只補鐵不找出血來源"
+    ]
+  },
+  "explanation": "成人預防篩檢陽性必須完成診斷流程。糞便潛血陽性合併缺鐵性貧血與排便改變時，大腸鏡與分期轉介不可延誤。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Adult Preventive Healthcare Services",
+      "publisher": "Health Promotion Administration, Ministry of Health and Welfare, Taiwan",
+      "url": "https://www.hpa.gov.tw/EngPages/Detail.aspx?nodeid=1076&pid=18516",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31 (batch 1 part 07): pass after re-review. 難度 L3→L2（篩檢路徑明確）；診斷性大腸鏡改 essential Not human-reviewed."
+  }
+}

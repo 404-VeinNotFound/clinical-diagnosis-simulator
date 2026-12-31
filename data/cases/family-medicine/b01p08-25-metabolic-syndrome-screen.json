@@ -1,0 +1,277 @@
+{
+  "id": "b01p08-25-metabolic-syndrome-screen",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "健檢三高與腰圍過大",
+  "chiefComplaint": "無症狀健檢發現血壓血糖血脂異常",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "cardiology",
+    "endocrinology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "family-medicine",
+    "metabolic-syndrome"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      55
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "40–55歲病人因「無症狀健檢發現血壓血糖血脂異常」就醫。",
+    "vitals": {
+      "temp": [
+        36.3,
+        37
+      ],
+      "hr": [
+        70,
+        90
+      ],
+      "sbp": [
+        130,
+        150
+      ],
+      "dbp": [
+        80,
+        96
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        19
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "無明顯症狀、易疲倦"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "健檢發現"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "家族糖尿病"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "久坐少運動"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "打鼾"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腰圍過大、腹部柔軟"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "頸部黑棘皮"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "甲狀腺低下",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "diff-2",
+      "name": "庫欣症",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "diff-3",
+      "name": "藥物影響",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "diff-4",
+      "name": "單純肥胖",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "metabolic-syndrome",
+    "name": "代謝症候群預防評估",
+    "englishName": "Metabolic Syndrome",
+    "keyClues": [
+      "腰圍過大",
+      "血壓血糖血脂異常",
+      "無急性症狀"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "空腹血糖與HbA1c",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "糖尿病前期",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-2",
+      "name": "血脂",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "三酸甘油酯高",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-3",
+      "name": "肝功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "脂肪肝可能",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-4",
+      "name": "尿液白蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "正常",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-5",
+      "name": "血壓紀錄",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "偏高",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-6",
+      "name": "睡眠呼吸中止篩檢",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "高風險",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "以生活型態與整體心血管風險為核心，確認代謝症候群組成項目，安排追蹤、睡眠呼吸中止與脂肪肝篩檢"
+    ],
+    "avoid": [
+      "避免只看單一數值而忽略整體心血管風險",
+      "避免未篩檢睡眠呼吸中止與脂肪肝"
+    ],
+    "consultation": [
+      "家庭醫學科"
+    ],
+    "disposition": "家庭醫學門診定期追蹤",
+    "followUp": [
+      "定期追蹤腰圍、血壓、血糖、血脂與肝功能，訂定生活型態目標"
+    ],
+    "redFlags": [
+      "血糖持續上升",
+      "胸痛或喘",
+      "血壓控制惡化"
+    ]
+  },
+  "explanation": "三高與腹型肥胖聚集增加心血管與糖尿病風險，預防重點在長期風險管理。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "預防「三高」有3個技巧",
+      "publisher": "Health Promotion Administration, Ministry of Health and Welfare, Taiwan",
+      "url": "https://www.hpa.gov.tw/4576/15654/n",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31: initial revise -> fixed and re-reviewed -> pass. 補代謝症候群組成確認與共病篩檢. Systemic fixes: redFlags replaced key-clue copies, mustNotMiss corrected, avoid/consultation/followUp made case-specific. Not human-reviewed."
+  }
+}

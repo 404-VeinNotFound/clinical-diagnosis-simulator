@@ -4,7 +4,7 @@
   "setting": "family-medicine",
   "title": "LDL 240、父親45歲心肌梗塞",
   "chiefComplaint": "「我的膽固醇240，爸爸45歲就心肌梗塞，我會不會遺傳到？」",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "targetRoles": [
     "physician",
     "nurse",
@@ -120,23 +120,23 @@
     {
       "id": "family-medicine-catalog-lipid-familial-hyperchol-diff-1",
       "name": "多基因高血脂",
-      "mustNotMiss": true,
+      "mustNotMiss": false,
       "supportingFeatures": [
-        "與本案部分主訴或風險因子重疊，需檢查區分"
+        "LDL 上升與家族聚集可見"
       ],
       "opposingFeatures": [
-        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+        "LDL 240、肌腱黃色瘤與父親 45 歲心肌梗塞超出一般多基因型態"
       ]
     },
     {
       "id": "family-medicine-catalog-lipid-familial-hyperchol-diff-2",
-      "name": "甲低",
+      "name": "甲狀腺功能低下",
       "mustNotMiss": false,
       "supportingFeatures": [
-        "與本案部分主訴或風險因子重疊，需檢查區分"
+        "可造成 LDL 上升"
       ],
       "opposingFeatures": [
-        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+        "無怕冷水腫且 TSH 正常"
       ]
     },
     {
@@ -144,10 +144,10 @@
       "name": "腎病症候群",
       "mustNotMiss": false,
       "supportingFeatures": [
-        "與本案部分主訴或風險因子重疊，需檢查區分"
+        "可造成嚴重高膽固醇"
       ],
       "opposingFeatures": [
-        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+        "無水腫、腎功能正常且尿蛋白不明顯"
       ]
     },
     {
@@ -155,10 +155,10 @@
       "name": "膽汁淤積",
       "mustNotMiss": false,
       "supportingFeatures": [
-        "與本案部分主訴或風險因子重疊，需檢查區分"
+        "膽道疾病可使膽固醇上升"
       ],
       "opposingFeatures": [
-        "本案病史、檢查或檢驗結果與其典型表現不完全相符"
+        "無黃疸且肝功能與膽紅素正常"
       ]
     }
   ],
@@ -237,12 +237,13 @@
   ],
   "management": {
     "immediate": [
-      "儘早啟動高強度降LDL治療並評估合併ezetimibe等藥物，衛教飲食運動",
-      "安排家族篩檢與專科轉介，評估基因檢測與心血管影像風險"
+      "儘早啟動高強度 statin 降 LDL 治療，依反應與專科評估合併 ezetimibe 等藥物，不等待基因結果；衛教飲食運動與戒菸。",
+      "安排一等親家族篩檢（血脂，必要時基因）與專科轉介，評估基因檢測與心血管風險。"
     ],
     "avoid": [
       "避免只靠飲食延誤藥物治療",
-      "避免吸菸與忽略家族篩檢"
+      "避免吸菸與忽略家族篩檢",
+      "育齡者用藥前討論懷孕計畫與 statin 使用時機。"
     ],
     "consultation": [
       "心臟科",
@@ -263,14 +264,14 @@
   },
   "sources": [
     {
-      "title": "中華民國血脂及動脈硬化學會攜手健保署 血脂衛教上架全民健保行動快易通",
+      "title": "家族性高膽固醇血症患者指南手冊",
       "publisher": "中華民國血脂及動脈硬化學會",
-      "url": "https://www.tas.org.tw/?action=about&id=121",
+      "url": "https://www.tas.org.tw/upload/files/%E9%AB%98%E8%A1%80%E8%84%82%E7%97%85%E6%82%A3%E6%B2%BB%E7%99%82%E6%89%8B%E5%86%8A-02%20(1)(1).pdf",
       "sourceRegion": "taiwan",
       "country": "Taiwan",
       "evidenceType": "medical-society",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、必要檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+      "accessedAt": "2026-12-31",
+      "notes": "直接支持 LDL-C >190 mg/dL 疑似 FH、肌腱黃色瘤／角膜環、早發心血管病家族史、基因檢測、家族篩檢與 statin 為主的降 LDL 治療。"
     }
   ],
   "provenance": {
@@ -279,8 +280,23 @@
     "transformationNotes": "由查證目錄（catalog）主題合成原創病例，病患敘述、檢查結果與數值皆為教學用虛構，未使用真實病患資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置建議。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：原 reject 修正後獨立複審 pass。鑑別理由具體化，補不等待基因結果即治療與懷孕用藥討論；台灣學會 FH 手冊直接對應。 本標記為 ai-expert-reviewed，非真人醫師人工審核，不得宣稱人工醫學審核完成。"
+  },
+  "difficultyLevel": "L2",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "cardiology",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

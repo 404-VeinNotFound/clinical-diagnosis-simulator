@@ -1,0 +1,300 @@
+{
+  "id": "b01p06-025-cervical-intraepithelial-neoplasia-pregnancy",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "懷孕後抹片異常怎麼辦",
+  "chiefComplaint": "懷孕十八週，子宮頸抹片高度異常",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "obstetrics-gynecology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "obstetrics-gynecology",
+    "cin",
+    "pregnancy"
+  ],
+  "patient": {
+    "ageRange": [
+      28,
+      34
+    ],
+    "sex": "female",
+    "background": [
+      "懷孕十八週"
+    ],
+    "medications": [
+      "孕期維生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "30歲孕婦無出血腹痛，擔心檢查會影響胎兒，也怕延誤癌症。",
+    "vitals": {
+      "temp": [
+        36.4,
+        36.9
+      ],
+      "hr": [
+        78,
+        92
+      ],
+      "sbp": [
+        104,
+        122
+      ],
+      "dbp": [
+        62,
+        78
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "無陰道出血或腹痛"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "產檢抹片高度異常"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無免疫抑制病史"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "性伴侶固定"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "胎動尚未明顯，無分泌物異常"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "子宮大小符合週數，無壓痛"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "子宮頸病灶需陰道鏡評估"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "cervical-intraepithelial-neoplasia-pregnancy",
+      "name": "懷孕合併子宮頸上皮內贅瘤",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "抹片高度異常"
+      ],
+      "opposingFeatures": [
+        "需排除侵襲癌"
+      ]
+    },
+    {
+      "id": "invasive-cervical-cancer",
+      "name": "侵襲性子宮頸癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "高度異常抹片"
+      ],
+      "opposingFeatures": [
+        "無出血或明顯腫瘤"
+      ]
+    },
+    {
+      "id": "cervicitis-pregnancy",
+      "name": "懷孕合併子宮頸炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "抹片異常"
+      ],
+      "opposingFeatures": [
+        "高度異常不只發炎"
+      ]
+    },
+    {
+      "id": "threatened-miscarriage",
+      "name": "先兆性流產",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "懷孕"
+      ],
+      "opposingFeatures": [
+        "無出血腹痛"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "cervical-intraepithelial-neoplasia-pregnancy",
+    "name": "懷孕合併子宮頸上皮內贅瘤",
+    "englishName": "Cervical intraepithelial neoplasia in pregnancy",
+    "keyClues": [
+      "孕期高度異常抹片",
+      "陰道鏡無侵襲證據",
+      "需專科追蹤"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "陰道鏡評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "高度病變外觀，無明顯侵襲腫瘤",
+      "interpretation": "決定切片需求"
+    },
+    {
+      "id": "test-2",
+      "name": "子宮頸切片（專科判斷）",
+      "category": "pathology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "專科判斷疑侵襲時切片：上皮內贅瘤，無侵襲",
+      "interpretation": "排除癌症"
+    },
+    {
+      "id": "test-3",
+      "name": "HPV檢測",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "高風險型陽性",
+      "interpretation": "風險分層"
+    },
+    {
+      "id": "test-4",
+      "name": "產科超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "胎兒生長符合週數",
+      "interpretation": "孕期監測"
+    },
+    {
+      "id": "test-5",
+      "name": "性傳染病篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "陰性",
+      "interpretation": "排除合併感染"
+    },
+    {
+      "id": "test-6",
+      "name": "產後追蹤計畫",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "安排產後重新評估",
+      "interpretation": "避免失聯"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "轉介婦產科／婦癌科共同照護",
+      "說明孕期以排除侵襲癌與監測為主",
+      "避免不必要侵入性處置"
+    ],
+    "disposition": "門診產檢與專科追蹤",
+    "consultation": [
+      "婦產科",
+      "婦癌科"
+    ],
+    "followUp": [
+      "孕期定期陰道鏡評估與產後完整處置"
+    ],
+    "avoid": [
+      "未評估即延至產後完全不追蹤",
+      "孕期貿然錐狀切除",
+      "孕期子宮頸內搔刮"
+    ],
+    "redFlags": [
+      "陰道大量出血、腹痛或破水",
+      "發燒或分泌物惡臭"
+    ]
+  },
+  "explanation": "孕期高度異常抹片重點是排除侵襲癌並監測，治療時機需兼顧母胎安全。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "癌症與懷孕: Management of CIN lesions and cervical cancer in pregnancy",
+      "publisher": "Taipei Medical Association / MacKay Memorial Hospital",
+      "url": "https://www.taipei-cma.org/cma/webFiles/files/23_%E5%A9%A6%E5%A5%B3%E9%86%AB%E5%AD%B8%E9%83%A8-%E5%90%88-02.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 孕期高度異常抹片以排侵襲癌+監測為主，產後完整處置。修正/問題：孕期切片 essential→useful（疑侵襲才切）；avoid 加子宮頸內搔刮。來源：台灣孕期 CIN 文獻直接對應。Not human-reviewed."
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "id": "b01p01-home-bp-hypertension",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "診間血壓正常家裡卻高",
+  "chiefComplaint": "門診量都正常，但家裡早晚量常常一百四十幾。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "居家血壓",
+    "隱匿性高血壓",
+    "心血管風險"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      68
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "診間血壓正常，但居家早晚量測反覆偏高。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        118,
+        136
+      ],
+      "dbp": [
+        72,
+        86
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "偶有頭脹，無胸痛喘。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "居家量測兩週早晚偏高。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "血脂偏高，父親中風。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "咖啡與熬夜多，鹽分攝取高。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "打鼾、晨起頭痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "診間血壓正常，心率正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，腰圍偏大。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無水腫，脈搏規則。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b01p01-home-bp-hypertension-d1",
+      "name": "白袍高血壓",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b01p01-home-bp-hypertension-d2",
+      "name": "隱匿性高血壓",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-home-bp-hypertension-d3",
+      "name": "甲狀腺亢進",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b01p01-home-bp-hypertension-d4",
+      "name": "睡眠呼吸中止症",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b01p01-masked-hypertension-home-bp-confirmation",
+    "name": "居家血壓監測確認高血壓治療決策",
+    "englishName": "Home blood pressure confirmation of masked hypertension",
+    "keyClues": [
+      "診間血壓正常但居家平均偏高",
+      "正確量測技巧與紀錄天數重要",
+      "需評估靶器官與心血管風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "居家血壓紀錄",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "正確袖帶與姿勢下平均偏高。",
+      "interpretation": "支持隱匿性高血壓。"
+    },
+    {
+      "id": "test-2",
+      "name": "24小時動態血壓",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "日間與夜間平均皆高，夜間下降不足。",
+      "interpretation": "確認診斷與風險。"
+    },
+    {
+      "id": "test-3",
+      "name": "尿液白蛋白與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白蛋白尿輕度上升。",
+      "interpretation": "靶器官受影響。"
+    },
+    {
+      "id": "test-4",
+      "name": "血糖與血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "空腹血糖與LDL偏高。",
+      "interpretation": "整體心血管風險評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "心電圖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "左心室肥厚電壓表現。",
+      "interpretation": "慢性血壓負荷線索。"
+    },
+    {
+      "id": "test-6",
+      "name": "睡眠呼吸評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "打鼾與白天嗜睡。",
+      "interpretation": "可能加重夜間高血壓。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "教導正確居家量測並以平均值決策",
+      "依風險與靶器官評估開始生活型態與藥物治療討論",
+      "篩檢糖尿病、腎病與睡眠呼吸中止"
+    ],
+    "disposition": "門診追蹤；血壓極高合併胸痛、喘或神經症狀需急診。",
+    "avoid": [
+      "避免只看單次診間血壓排除高血壓",
+      "避免袖帶大小或姿勢錯誤就調整藥物"
+    ],
+    "consultation": [
+      "家庭醫學科",
+      "心臟科（依風險）"
+    ],
+    "followUp": [
+      "居家血壓日誌與回診調整",
+      "減鹽、運動、體重與戒菸計畫"
+    ],
+    "redFlags": [
+      "胸痛、喘或言語不清",
+      "血壓極高合併頭痛嘔吐",
+      "視力突然改變"
+    ]
+  },
+  "explanation": "隱匿性高血壓在診間容易漏診；標準化居家或動態血壓與靶器官評估能避免延誤治療。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Key Points of the 2019 Japanese Society of Hypertension Guidelines for the Management of Hypertension",
+      "publisher": "Korean Circulation Journal / Japanese Society of Hypertension",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6875598/",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (家醫／心臟 perspective; not human review): pass. 無重大問題。診間正常居家高為隱匿性高血壓，標準化量測與靶器官評估正確。Difficulty L2 / family-medicine appropriate."
+  }
+}

@@ -2,7 +2,7 @@
   "id": "emergency-dka-001",
   "version": 1,
   "setting": "emergency",
-  "title": "糖尿病酮酸中毒",
+  "title": "口渴多尿、嘔吐與深快呼吸",
   "chiefComplaint": "「醫生，我這兩天一直覺得好渴、一直跑廁所，今天開始肚子痛又一直吐，呼吸覺得很喘…」",
   "difficulty": "intermediate",
   "targetRoles": [
@@ -19,8 +19,12 @@
       42
     ],
     "sex": "any",
-    "background": [],
-    "medications": [],
+    "background": [
+      "第一型糖尿病"
+    ],
+    "medications": [
+      "胰島素（自行停用兩天）"
+    ],
     "allergies": []
   },
   "presentation": {
@@ -115,7 +119,7 @@
     {
       "id": "pancreatitis",
       "name": "急性胰臟炎",
-      "mustNotMiss": false
+      "mustNotMiss": true
     },
     {
       "id": "appendicitis",
@@ -123,14 +127,14 @@
       "mustNotMiss": false
     },
     {
-      "id": "thyroid_storm",
-      "name": "甲狀腺風暴",
-      "mustNotMiss": false
+      "id": "sepsis",
+      "name": "敗血症",
+      "mustNotMiss": true
     },
     {
       "id": "pyelonephritis",
       "name": "急性腎盂腎炎",
-      "mustNotMiss": false
+      "mustNotMiss": true
     }
   ],
   "diagnosis": {
@@ -151,7 +155,7 @@
       "priority": "essential",
       "cost": 15,
       "result": "WBC 13,500 /μL (輕微反應性上升)，Hb 15.8 g/dL (血液濃縮)。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "interpretation": "白血球輕升可為壓力反應，血紅素偏高提示血液濃縮；仍需排除感染誘因。"
     },
     {
       "id": "biochem",
@@ -160,7 +164,7 @@
       "priority": "essential",
       "cost": 20,
       "result": "【危險值】隨機血糖 485 mg/dL (↑↑↑)，動脈血 pH 7.16 (↓↓)，HCO3- 10 mEq/L (↓↓)，血酮體陽性，鉀離子 5.3 mEq/L。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "interpretation": "高血糖、pH 7.16、HCO3- 10 與酮體陽性符合糖尿病酮酸中毒；血鉀 5.3 需在胰島素與矯正酸中毒時密切監測全身鉀不足。"
     },
     {
       "id": "urine",
@@ -169,7 +173,7 @@
       "priority": "essential",
       "cost": 15,
       "result": "【異常】尿糖 (4+)，尿酮體 (Ketones 3+)。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "interpretation": "尿糖與尿酮體強陽性支持酮酸中毒。"
     },
     {
       "id": "ecg",
@@ -178,7 +182,7 @@
       "priority": "optional",
       "cost": 15,
       "result": "竇性心搏過速，T 波略微高尖。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "竇性心搏過速、T 波略高尖，需監測鉀離子變化。"
     },
     {
       "id": "cxr",
@@ -187,7 +191,7 @@
       "priority": "optional",
       "cost": 20,
       "result": "肺部清澈，無肺炎浸潤。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "無肺炎浸潤，較不支持肺部感染誘因。"
     },
     {
       "id": "imaging",
@@ -196,38 +200,70 @@
       "priority": "optional",
       "cost": 25,
       "result": "腹部超音波未見膽結石或胰臟腫脹。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "未見膽結石或胰臟腫脹，降低膽道與胰臟來源。"
     }
   ],
   "management": {
     "immediate": [
-      "立即大量等張生理食鹽水輸液復甦、持續靜脈滴注短效胰島素，並密切監測與適時補充鉀離子。"
+      "先評估血鉀與心電圖，再以等張輸液復甦並持續靜脈胰島素，密切監測血糖、血氣、陰離子間隙與鉀離子並適時補鉀。",
+      "尋找誘因（停用胰島素、感染），監測意識與呼吸。"
     ],
-    "avoid": [],
+    "avoid": [
+      "血鉀過低時勿先給胰島素",
+      "避免常規碳酸氫鈉與過快降低滲透壓",
+      "勿只降血糖而未追蹤陰離子間隙閉合"
+    ],
     "consultation": [
       "新陳代謝科"
     ],
-    "disposition": "待依新版玩法與臨床 review 補齊",
-    "followUp": [],
+    "disposition": "住院高依賴／加護監測，待酸中毒與陰離子間隙改善後轉皮下胰島素",
+    "followUp": [
+      "糖尿病衛教與生病期間胰島素原則",
+      "血糖、電解質與腎功能追蹤"
+    ],
     "redFlags": [
-      "糖尿病史且停用胰島素，出現多尿、口渴、嘔吐",
-      "深快呼吸 (Kussmaul) 與呼氣水果味",
-      "高血糖、高陰離子間隙代謝性酸中毒及尿酮體強陽性"
+      "意識惡化或呼吸衰竭",
+      "血鉀異常或心律不整",
+      "腹痛加劇或高燒"
     ]
   },
   "explanation": "DKA 是胰島素嚴重缺乏導致的急症，身體無法利用葡萄糖而大量分解脂肪產生酮體，引發嚴重脫水與代謝性酸中毒。",
   "scoring": {
     "actionPoints": 100
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes—2026",
+      "publisher": "American Diabetes Association",
+      "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S339/163925/16-Diabetes-Care-in-the-Hospital-Standards-of-Care",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
   "provenance": {
     "origin": "migrated-prototype",
-    "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
+    "transformationNotes": "由單檔 HTML 原型遷移；2026-12-31 經 AI 專家審核修正判讀與處置，非真人醫師人工審核。",
     "deidentified": true
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill) — not a human physician"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：revise 後複審 pass。非真人醫師人工審核。"
+  },
+  "difficultyLevel": "L2",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

@@ -120,12 +120,12 @@
     {
       "id": "ppu",
       "name": "消化性潰瘍穿孔",
-      "mustNotMiss": false
+      "mustNotMiss": true
     },
     {
       "id": "ami",
       "name": "急性心肌梗塞",
-      "mustNotMiss": false
+      "mustNotMiss": true
     },
     {
       "id": "appendicitis",
@@ -151,7 +151,7 @@
       "priority": "essential",
       "cost": 15,
       "result": "WBC 15,800 /μL (↑)，Hct 47% (血液濃縮)，CRP 11.2 mg/dL (↑↑)。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "interpretation": "白血球與 CRP 上升、血液濃縮，提示發炎與容量流失，需追蹤器官功能。"
     },
     {
       "id": "biochem",
@@ -160,7 +160,7 @@
       "priority": "essential",
       "cost": 20,
       "result": "【危險值】血清脂肪酶 Lipase 1,840 U/L (↑↑↑ 超過正常上限3倍)，澱粉酶 Amylase 1,120 U/L (↑↑↑)，三酸甘油酯 620 mg/dL (↑)。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "interpretation": "Lipase 超過正常上限 3 倍符合診斷標準之一；TG 620 mg/dL 升高但未達典型致病門檻，飲酒為主要誘因線索。"
     },
     {
       "id": "urine",
@@ -169,7 +169,7 @@
       "priority": "optional",
       "cost": 15,
       "result": "尿液濃縮，無血尿或膿尿。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "尿液濃縮符合容量不足，無血尿膿尿降低泌尿來源。"
     },
     {
       "id": "ecg",
@@ -178,7 +178,7 @@
       "priority": "optional",
       "cost": 15,
       "result": "竇性心搏過速，無 ST 節段上升。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "竇性心搏過速、無 ST 上升，降低 STEMI 可能但胸腹痛仍需臨床整合。"
     },
     {
       "id": "cxr",
@@ -187,47 +187,77 @@
       "priority": "optional",
       "cost": 20,
       "result": "左側肋膜腔見極微量積液，無橫膈下自由氣體。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "微量肋膜積液可見於胰臟炎；無橫膈下自由氣體降低穿孔可能。"
     },
     {
       "id": "imaging",
       "name": "進階影像 (超音波/CT/穿刺)",
       "category": "imaging",
-      "priority": "essential",
+      "priority": "useful",
       "cost": 25,
       "result": "【腹部電腦斷層】胰臟實質瀰漫性腫大水腫，並見胰臟周圍脂肪浸潤與少量積液。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "interpretation": "胰臟腫脹與周圍積液支持胰臟炎；典型腹痛加 lipase 已足夠診斷時，早期 CT 非常規必需。"
     }
   ],
   "management": {
     "immediate": [
-      "積極靜脈輸液復甦（乳酸林格氏液為佳）、早期禁食讓胰臟休息、給予適當靜脈止痛藥，並密切監測器官功能。"
+      "目標導向輸液（乳酸林格氏液為佳，依心腎狀態調整）、止痛止吐並監測器官功能與尿量。",
+      "疼痛與噁心緩解後儘早經口低脂進食，不需長期禁食；評估膽結石與酒精誘因。"
     ],
-    "avoid": [],
+    "avoid": [
+      "避免預防性抗生素（無感染證據時）",
+      "避免過量輸液造成肺水腫或腹腔壓力上升",
+      "不要以 lipase 數值高低判斷嚴重度"
+    ],
     "consultation": [
       "肝膽腸胃科"
     ],
-    "disposition": "待依新版玩法與臨床 review 補齊",
-    "followUp": [],
+    "disposition": "住院監測；器官衰竭、呼吸困難或休克徵象轉加護病房。",
+    "followUp": [
+      "追蹤疼痛、進食耐受、腎功能與發炎趨勢",
+      "戒酒衛教與 TG、膽結石後續處理"
+    ],
     "redFlags": [
-      "大量飲酒後突發上腹劇痛放射至背部，前傾可緩解",
-      "反覆嘔吐但吐後疼痛不減",
-      "Lipase 與 Amylase 顯著升高 (>3 倍正常上限)，CT 見胰臟腫脹"
+      "呼吸困難或血氧下降",
+      "尿量減少、意識改變",
+      "腹痛加劇、高燒或血壓下降"
     ]
   },
-  "explanation": "急性胰臟炎最常見兩大主因為膽結石與酗酒。診斷需符合以下三項中之兩項：典型腹痛、血中 Lipase/Amylase >3 倍正常上限、影像學證實胰臟發炎。",
+  "explanation": "上腹劇痛放射背部、嘔吐不緩解與 lipase 超過 3 倍上限已符合急性胰臟炎診斷標準；消化性潰瘍穿孔與心肌梗塞為 must-not-miss。處置為目標導向輸液、止痛、早期經口進食與誘因處理，無感染證據不給預防性抗生素。",
   "scoring": {
     "actionPoints": 100
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "ACG Guideline Highlights: Acute Pancreatitis",
+      "publisher": "American College of Gastroenterology",
+      "url": "https://webfiles.gi.org/links/journals/AJG-Clinical-Guidelines-Highlights-Acute-Pancreatitis-2024-FINAL.pdf",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創敘述，未複製原文。"
+    }
+  ],
   "provenance": {
     "origin": "migrated-prototype",
     "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
     "deidentified": true
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核 pass（非真人醫師審核）：急診／腸胃視角：典型胰臟炎一致；修正佔位判讀、CT 非例行、早期進食與避免預防性抗生素後通過。"
+  },
+  "difficultyLevel": "L1",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

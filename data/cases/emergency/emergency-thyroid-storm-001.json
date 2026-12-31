@@ -2,7 +2,7 @@
   "id": "emergency-thyroid-storm-001",
   "version": 1,
   "setting": "emergency",
-  "title": "甲狀腺風暴",
+  "title": "停藥後高燒心跳極快合併腹瀉焦躁",
   "chiefComplaint": "「醫生！我心跳快到好像要跳出來了，全身發燙狂流汗，一直拉肚子，整個人焦躁到停不下來！」",
   "difficulty": "intermediate",
   "targetRoles": [
@@ -115,22 +115,46 @@
     {
       "id": "dka",
       "name": "糖尿病酮酸中毒",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "發燒、心跳快或焦躁可重疊"
+      ],
+      "opposingFeatures": [
+        "甲狀腺腫大、眼突、手抖、腹瀉、停藥史與甲狀腺功能顯著異常較支持甲狀腺風暴，仍需排除感染誘因"
+      ]
     },
     {
       "id": "meningitis",
       "name": "細菌性腦膜炎",
-      "mustNotMiss": false
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒、心跳快或焦躁可重疊"
+      ],
+      "opposingFeatures": [
+        "甲狀腺腫大、眼突、手抖、腹瀉、停藥史與甲狀腺功能顯著異常較支持甲狀腺風暴，仍需排除感染誘因"
+      ]
     },
     {
       "id": "pe",
       "name": "肺栓塞",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "發燒、心跳快或焦躁可重疊"
+      ],
+      "opposingFeatures": [
+        "甲狀腺腫大、眼突、手抖、腹瀉、停藥史與甲狀腺功能顯著異常較支持甲狀腺風暴，仍需排除感染誘因"
+      ]
     },
     {
       "id": "ami",
       "name": "急性心肌梗塞",
-      "mustNotMiss": false
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒、心跳快或焦躁可重疊"
+      ],
+      "opposingFeatures": [
+        "甲狀腺腫大、眼突、手抖、腹瀉、停藥史與甲狀腺功能顯著異常較支持甲狀腺風暴，仍需排除感染誘因"
+      ]
     }
   ],
   "diagnosis": {
@@ -151,7 +175,7 @@
       "priority": "optional",
       "cost": 15,
       "result": "WBC 10,200 /μL，Hb 12.6 g/dL，大致正常。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "白血球未明顯上升，但仍需尋找感染誘因。"
     },
     {
       "id": "biochem",
@@ -160,7 +184,7 @@
       "priority": "essential",
       "cost": 20,
       "result": "【危險值】TSH < 0.005 mIU/L (↓↓↓)，Free T4 5.8 ng/dL (↑↑↑)，AST/ALT 輕微上升，血糖 142 mg/dL。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "interpretation": "TSH 極低、free T4 顯著上升支持嚴重甲狀腺毒症；臨床風暴不等待檢驗才治療。"
     },
     {
       "id": "urine",
@@ -169,7 +193,7 @@
       "priority": "optional",
       "cost": 15,
       "result": "尿液常規檢查正常。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "正常，較不支持泌尿感染為誘因。"
     },
     {
       "id": "ecg",
@@ -178,7 +202,7 @@
       "priority": "essential",
       "cost": 15,
       "result": "【異常】極快速竇性心搏過速合併陣發性心房顫動 (Atrial fibrillation with RVR, HR 152 bpm)。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "interpretation": "心房顫動合併快速心室反應，需速率控制與心衰竭評估。"
     },
     {
       "id": "cxr",
@@ -187,7 +211,7 @@
       "priority": "optional",
       "cost": 20,
       "result": "心肺無明顯浸潤。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "無明顯浸潤或肺水腫。"
     },
     {
       "id": "imaging",
@@ -196,38 +220,70 @@
       "priority": "optional",
       "cost": 25,
       "result": "腹部超音波無明顯異常。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "腹部超音波無急性腹症證據。"
     }
   ],
   "management": {
     "immediate": [
-      "依序給予：1. 抗甲狀腺藥物 (PTU/MMI) 抑制合成；2. 乙型阻斷劑 (Propranolol) 控制心率；3. 碘劑 (Lugol's solution，需在抗甲狀腺藥後 1 小時給)；4. 類固醇 (Hydrocortisone) 抑制 T4 轉 T3 與支持降溫。"
+      "加護監測、給氧、輸液、降溫（acetaminophen 與物理降溫）並尋找感染等誘因",
+      "依專科指示給予 beta 阻斷劑控制心率（心衰竭／氣喘時謹慎選藥）與抗甲狀腺藥物抑制合成",
+      "碘劑須在抗甲狀腺藥後至少 1 小時再給；合併 hydrocortisone 抑制 T4 轉 T3"
     ],
-    "avoid": [],
+    "avoid": [
+      "避免在抗甲狀腺藥前先給碘劑，以免提供合成原料",
+      "避免 aspirin 降溫（可能增加游離甲狀腺素）",
+      "不要等待甲狀腺功能結果才啟動臨床治療"
+    ],
     "consultation": [
-      "內分泌科"
+      "內分泌科",
+      "重症醫學科",
+      "心臟科（心房顫動／心衰竭時）"
     ],
-    "disposition": "待依新版玩法與臨床 review 補齊",
-    "followUp": [],
+    "disposition": "加護病房住院監測",
+    "followUp": [
+      "甲狀腺功能、心率與肝功能／血球追蹤",
+      "停藥衛教與誘因處理，安排內分泌長期治療"
+    ],
     "redFlags": [
-      "甲狀腺亢進病史且自行停藥，合併感染誘發",
-      "極度心搏過速 (>140)、高燒、焦躁、手抖與甲狀腺腫大",
-      "TSH 極低與 Free T4 顯著飆升"
+      "意識惡化、高燒不退",
+      "心律不整、心衰竭或血壓下降"
     ]
   },
-  "explanation": "甲狀腺風暴是甲狀腺亢進最致命的併發症，常因停藥、感染或手術誘發，導致全身代謝與交感神經活性失控。",
+  "explanation": "葛瑞夫茲氏病停藥後感染誘發，高燒、心跳 >140、心房顫動、焦躁、手抖、腹瀉、甲狀腺腫大與眼突，TSH 極低且 free T4 顯著上升，符合甲狀腺風暴的臨床失代償。治療須同步降溫輸液、beta 阻斷、抗甲狀腺藥、延後碘劑與類固醇，並處理誘因。",
   "scoring": {
     "actionPoints": 100
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "Hyperthyroidism",
+      "publisher": "American Thyroid Association",
+      "url": "http://www.thyroid.org/hyperthyroidism/",
+      "sourceRegion": "us",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
   "provenance": {
     "origin": "migrated-prototype",
     "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
     "deidentified": true
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "clinical_expert_reviewer (AI expert, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "獨立 AI 專家逐案審核（非真人人工醫學審核）：初審 revise 項目已修正並複審通過，詳見 docs/reviews/existing-part-10.md。"
+  },
+  "difficultyLevel": "L2",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

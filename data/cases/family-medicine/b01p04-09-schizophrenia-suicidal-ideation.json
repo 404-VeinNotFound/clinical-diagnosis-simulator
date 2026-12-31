@@ -1,0 +1,299 @@
+{
+  "id": "b01p04-09-schizophrenia-suicidal-ideation",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "情緒低落與自傷念頭門診",
+  "chiefComplaint": "最近覺得活著沒意義，腦中聲音更吵，也睡不好。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "psychiatry",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "思覺失調症",
+    "自殺風險"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      50
+    ],
+    "sex": "female",
+    "background": [
+      "思覺失調症"
+    ],
+    "medications": [
+      "抗精神病藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "最近覺得活著沒意義，腦中聲音更吵，也睡不好。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        105,
+        130
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "情緒低落、興趣減少，幻聽批評自己，自殺念頭反覆但表示不想傷害家人。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "近一個月惡化，睡眠差、食慾下降。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "思覺失調症多年，近期自行減藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "獨居，工作壓力大，支持系統薄弱。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無躁症、物質使用或新身體症狀。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定，心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無異常。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，情緒低落，幻聽存在，無命令性內容自述。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無新自傷痕跡。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "major-depression-psychotic",
+      "name": "重鬱症合併精神病症狀",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低落與幻聽可見"
+      ],
+      "opposingFeatures": [
+        "精神病症狀長期存在於情緒外"
+      ]
+    },
+    {
+      "id": "schizoaffective",
+      "name": "情感性思覺失調症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "情緒與精神病症狀共存"
+      ],
+      "opposingFeatures": [
+        "需縱貫病史區分"
+      ]
+    },
+    {
+      "id": "substance-induced-psychosis",
+      "name": "物質誘發精神病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "幻聽失眠可見"
+      ],
+      "opposingFeatures": [
+        "無物質使用證據"
+      ]
+    },
+    {
+      "id": "hypothyroidism",
+      "name": "甲狀腺低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "倦怠低落可見"
+      ],
+      "opposingFeatures": [
+        "不能解釋幻聽與自殺意念"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "schizophrenia-depressive-suicidal",
+    "name": "思覺失調症合併憂鬱症狀與自殺意念",
+    "englishName": "Schizophrenia with depressive symptoms and suicidal ideation",
+    "keyClues": [
+      "既有思覺失調症與幻聽加重",
+      "情緒低落、失眠與自殺意念",
+      "需完整風險與保護因子評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "自殺風險評估",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "意念存在，需評估計畫、意圖、手段可近性與保護因子",
+      "interpretation": "決定安全處置層級"
+    },
+    {
+      "id": "test-2",
+      "name": "精神狀態檢查",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "幻聽與被害感加重，病識感部分存在",
+      "interpretation": "評估復發與憂鬱"
+    },
+    {
+      "id": "test-3",
+      "name": "藥物與依從性檢視",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "自行減藥且副作用困擾",
+      "interpretation": "復發誘因"
+    },
+    {
+      "id": "test-4",
+      "name": "甲狀腺與基本檢驗",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "大致正常",
+      "interpretation": "排除身體因素"
+    },
+    {
+      "id": "test-5",
+      "name": "物質使用篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "陰性",
+      "interpretation": "降低物質誘發可能"
+    },
+    {
+      "id": "test-6",
+      "name": "支持系統評估",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "家人可聯繫但關係緊張",
+      "interpretation": "安全計畫需納入"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "當下不讓病人獨處，移除或隔離危險手段並聯繫可信任家人。",
+      "立即精神科緊急評估，依風險決定住院或密切門診安全計畫。",
+      "共同制定危機聯絡、就醫與藥物依從計畫。"
+    ],
+    "avoid": [
+      "不要只開安眠藥讓病人回家。",
+      "不要承諾保密而忽略立即安全風險。"
+    ],
+    "consultation": [
+      "精神科",
+      "社工"
+    ],
+    "disposition": "同日精神科評估，風險高時住院。",
+    "followUp": [
+      "短期內回診與電話追蹤",
+      "藥物副作用與復發預防"
+    ],
+    "redFlags": [
+      "意圖增強或出現具體計畫",
+      "命令性幻聽或衝動行為",
+      "失眠惡化與支持中斷"
+    ]
+  },
+  "explanation": "思覺失調症合併憂鬱與自殺意念需同時評估精神病復發、情緒、手段可近性與保護因子，安全處置優先於單純調整藥物。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Pharmacological and Somatic Treatments for First-Episode Psychosis and Schizophrenia: Synopsis of the US Department of Veterans Affairs and US Department of Defense Clinical Practice Guidelines",
+      "publisher": "US Department of Veterans Affairs / US Department of Defense / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40580548/",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (精神科 perspective; not human review): revise→pass. 來源為 2010 韓國住院病人自殺意念相關因素研究；換 VA/DoD 思覺失調症指引摘要。不獨處、移除手段、計畫/意圖/保護因子評估與同日精神科處置正確。Difficulty L3 / psychiatry appropriate."
+  }
+}

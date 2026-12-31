@@ -1,0 +1,299 @@
+{
+  "id": "b01p06-018-hyperthyroidism",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "吃很多卻變瘦、心跳很快",
+  "chiefComplaint": "手抖、怕熱、體重下降與心悸",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "cardiology",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "endocrinology",
+    "hyperthyroidism",
+    "thyrotoxicosis"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      42
+    ],
+    "sex": "female",
+    "background": [
+      "無慢性病"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "38歲女性近三個月食慾增加卻變瘦，脖子腫大，眼球突出感。",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.4
+      ],
+      "hr": [
+        108,
+        126
+      ],
+      "sbp": [
+        128,
+        146
+      ],
+      "dbp": [
+        62,
+        76
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "手抖、心悸、怕熱多汗"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "三個月體重下降，月經量減少"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "家族有甲狀腺疾病"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒或頸部疼痛"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "腹瀉、失眠、眼乾突出"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快且規則，肺部清澈"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，腸音增加"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "手部細震顫，腱反射亢進"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "甲狀腺瀰漫腫大，眼球突出"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "hyperthyroidism",
+      "name": "甲狀腺功能亢進",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "體重下降、手抖、甲狀腺腫、眼病變"
+      ],
+      "opposingFeatures": [
+        "需確認病因"
+      ]
+    },
+    {
+      "id": "anxiety-disorder",
+      "name": "焦慮症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "心悸失眠"
+      ],
+      "opposingFeatures": [
+        "體重下降與甲狀腺腫"
+      ]
+    },
+    {
+      "id": "pheochromocytoma",
+      "name": "嗜鉻細胞瘤",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "心悸多汗"
+      ],
+      "opposingFeatures": [
+        "無陣發高血壓頭痛"
+      ]
+    },
+    {
+      "id": "malignancy",
+      "name": "惡性腫瘤",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "體重下降"
+      ],
+      "opposingFeatures": [
+        "甲狀腺與眼部徵象明顯"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hyperthyroidism",
+    "name": "甲狀腺功能亢進",
+    "englishName": "Hyperthyroidism",
+    "keyClues": [
+      "怕熱手抖",
+      "體重下降",
+      "甲狀腺腫與眼病變"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "甲狀腺刺激素與游離甲狀腺素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "甲狀腺刺激素低下，游離甲狀腺素上升",
+      "interpretation": "確認甲狀腺毒症"
+    },
+    {
+      "id": "test-2",
+      "name": "甲狀腺受體抗體",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "陽性",
+      "interpretation": "支持葛瑞夫茲氏病"
+    },
+    {
+      "id": "test-3",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "竇性心搏過速",
+      "interpretation": "評估心律不整"
+    },
+    {
+      "id": "test-4",
+      "name": "全血球與肝功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "治療前基線",
+      "interpretation": "抗甲狀腺藥物安全"
+    },
+    {
+      "id": "test-5",
+      "name": "甲狀腺超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "瀰漫腫大血流增加",
+      "interpretation": "病因輔助"
+    },
+    {
+      "id": "test-6",
+      "name": "眼科評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "輕度甲狀腺眼病變",
+      "interpretation": "追蹤視力與眼壓"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估心律與甲狀腺風暴警訊",
+      "轉介內分泌科討論抗甲狀腺治療選項",
+      "症狀控制需依心臟與氣喘病史個別化"
+    ],
+    "disposition": "門診專科追蹤；心律不整或風暴徵象急診",
+    "consultation": [
+      "內分泌科",
+      "眼科",
+      "心臟科（必要時）"
+    ],
+    "followUp": [
+      "甲狀腺功能、血球肝功能與症狀追蹤"
+    ],
+    "avoid": [
+      "只治療焦慮忽略甲狀腺",
+      "未衛教藥物警訊症狀"
+    ],
+    "redFlags": [
+      "高燒、意識混亂、嚴重心悸",
+      "胸痛、呼吸困難或視力下降"
+    ]
+  },
+  "explanation": "體重下降、怕熱手抖、甲狀腺腫與眼病變指向甲狀腺功能亢進，需確認病因並監測心臟併發症。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Hyperthyroidism",
+      "publisher": "American Thyroid Association",
+      "url": "http://www.thyroid.org/hyperthyroidism/",
+      "sourceRegion": "us",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: pass. 怕熱手抖體重下降甲狀腺腫眼病變+TRAb；心律/風暴警訊、藥物衛教。修正/問題：無。來源：ATA 甲亢頁直接對應。Not human-reviewed."
+  }
+}

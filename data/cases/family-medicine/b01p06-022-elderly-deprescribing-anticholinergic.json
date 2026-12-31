@@ -1,0 +1,306 @@
+{
+  "id": "b01p06-022-elderly-deprescribing-anticholinergic",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "藥越吃越多、記性越來越差",
+  "chiefComplaint": "口乾便秘、夜尿、跌倒與記憶變差",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "geriatrics",
+    "psychiatry"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "medication-related",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "medication-safety",
+    "deprescribing",
+    "anticholinergic"
+  ],
+  "patient": {
+    "ageRange": [
+      78,
+      85
+    ],
+    "sex": "female",
+    "background": [
+      "膀胱過動",
+      "失眠",
+      "慢性疼痛"
+    ],
+    "medications": [
+      "抗膽鹼膀胱藥",
+      "安眠藥",
+      "抗組織胺",
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "81歲女性服用膀胱、睡眠、過敏與止痛等多種藥物，家人擔心失智。",
+    "vitals": {
+      "temp": [
+        36.4,
+        36.8
+      ],
+      "hr": [
+        72,
+        88
+      ],
+      "sbp": [
+        118,
+        136
+      ],
+      "dbp": [
+        64,
+        80
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "口乾便秘、尿滯留感、嗜睡跌倒"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "一年藥物逐漸增加後認知變差"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "腎功能下降，獨居"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒或頭部外傷"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "注意力波動，無局灶神經症狀"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常，姿勢血壓下降"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "下腹脹，腸音減少"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "注意力與短期記憶受損"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚乾燥，無皮疹"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "anticholinergic-burden",
+      "name": "抗膽鹼負荷相關不良事件",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "口乾便秘尿滯留與認知下降"
+      ],
+      "opposingFeatures": [
+        "需排除失智與譫妄"
+      ]
+    },
+    {
+      "id": "dementia",
+      "name": "失智症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "記憶變差"
+      ],
+      "opposingFeatures": [
+        "與藥物增加時間相關"
+      ]
+    },
+    {
+      "id": "delirium",
+      "name": "譫妄",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "注意力波動"
+      ],
+      "opposingFeatures": [
+        "病程較慢性"
+      ]
+    },
+    {
+      "id": "hypothyroidism",
+      "name": "甲狀腺功能低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "便秘嗜睡"
+      ],
+      "opposingFeatures": [
+        "抗膽鹼症狀群明顯"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "anticholinergic-burden",
+    "name": "抗膽鹼負荷相關不良事件",
+    "englishName": "Anticholinergic burden-related adverse event",
+    "keyClues": [
+      "多種抗膽鹼藥物",
+      "口乾便秘尿滯留",
+      "認知與跌倒"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "完整用藥與抗膽鹼負荷評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "多種藥物累積負荷高",
+      "interpretation": "減藥優先順序依據"
+    },
+    {
+      "id": "test-2",
+      "name": "認知與譫妄篩檢",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "注意力與記憶受損",
+      "interpretation": "減藥後重評"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "腎功能下降",
+      "interpretation": "藥物清除與劑量調整"
+    },
+    {
+      "id": "test-4",
+      "name": "甲狀腺功能與維生素B12",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無明顯異常",
+      "interpretation": "排除可逆認知原因"
+    },
+    {
+      "id": "test-5",
+      "name": "尿液檢查與膀胱殘尿",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "殘尿增加，無感染",
+      "interpretation": "尿滯留評估"
+    },
+    {
+      "id": "test-6",
+      "name": "跌倒與居家功能評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "步態不穩",
+      "interpretation": "復健與支持需求"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "與病患家人共同制定逐步減藥計畫",
+      "優先處理高風險藥物並監測戒斷或症狀反彈",
+      "非藥物睡眠、膀胱與疼痛策略"
+    ],
+    "disposition": "家醫與藥師密切門診追蹤",
+    "consultation": [
+      "藥師",
+      "老年醫學",
+      "泌尿科（必要時）"
+    ],
+    "followUp": [
+      "認知、跌倒、排尿與睡眠重評"
+    ],
+    "avoid": [
+      "一次停用所有藥物",
+      "再加藥治療藥物副作用"
+    ],
+    "redFlags": [
+      "無法排尿、意識混亂加重",
+      "跌倒外傷或自傷意念"
+    ]
+  },
+  "explanation": "老年抗膽鹼負荷可模仿失智並造成跌倒，處置需逐步減藥、監測反彈與非藥物替代策略。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Guidance on Appropriate Medication for Elderly Patients (general)",
+      "publisher": "Ministry of Health, Labour and Welfare / Pharmaceuticals and Medical Devices Agency",
+      "url": "https://www.pmda.go.jp/files/000232249.pdf",
+      "sourceRegion": "japan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: pass. 抗膽鹼症狀群模仿失智；逐步減藥、非藥物替代、監測反彈。修正/問題：無。來源：日本老年用藥指引直接對應。Not human-reviewed."
+  }
+}

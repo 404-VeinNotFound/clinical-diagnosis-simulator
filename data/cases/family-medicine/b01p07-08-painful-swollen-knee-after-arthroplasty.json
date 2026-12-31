@@ -1,0 +1,305 @@
+{
+  "id": "b01p07-08-painful-swollen-knee-after-arthroplasty",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "人工膝關節術後疼痛腫脹",
+  "chiefComplaint": "膝關節置換後六週，疼痛腫脹加劇、傷口滲液",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "orthopedics",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "surgery"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "orthopedics",
+    "family-medicine",
+    "L3",
+    "complication"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      75
+    ],
+    "sex": "female",
+    "background": [
+      "退化性膝關節炎接受人工關節置換",
+      "糖尿病"
+    ],
+    "medications": [
+      "糖尿病藥物",
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "65至75歲病患，膝關節置換後六週，疼痛腫脹加劇、傷口滲液。",
+    "vitals": {
+      "temp": [
+        37.6,
+        38
+      ],
+      "hr": [
+        90,
+        102
+      ],
+      "sbp": [
+        124,
+        140
+      ],
+      "dbp": [
+        73,
+        83
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "膝部疼痛腫脹，活動範圍變差，傷口滲液"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "術後初期改善，近一週惡化，低燒"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病、退化性關節炎"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "近期無外傷，曾自行熱敷"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無小腿明顯腫脹，無胸痛或喘"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓正常，心肺無異常"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "膝關節腫脹溫熱，傷口滲液，屈伸受限"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "術後正常腫脹與血腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "術後腫脹疼痛"
+      ],
+      "opposingFeatures": [
+        "六週後惡化與滲液不尋常"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "深部靜脈栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "下肢腫脹疼痛"
+      ],
+      "opposingFeatures": [
+        "疼痛集中關節且傷口滲液"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "人工關節鬆動",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "負重疼痛"
+      ],
+      "opposingFeatures": [
+        "發作較急且伴發炎徵象"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "痛風性關節炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "關節紅腫熱痛"
+      ],
+      "opposingFeatures": [
+        "人工關節與傷口滲液需先排除感染"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "painful-swollen-knee-after-arthroplasty",
+    "name": "人工關節周圍感染",
+    "englishName": "Periprosthetic joint infection",
+    "keyClues": [
+      "人工關節術後疼痛腫脹加劇",
+      "傷口持續滲液",
+      "糖尿病增加感染風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "發炎指標與全血球",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "發炎指標明顯上升",
+      "interpretation": "支持感染但不能單獨確診"
+    },
+    {
+      "id": "test-2",
+      "name": "膝關節穿刺液分析",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "白血球比例高，革蘭氏染色見細菌",
+      "interpretation": "人工關節感染的關鍵檢查，應在抗生素前取得"
+    },
+    {
+      "id": "test-3",
+      "name": "關節液培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "培養送驗中",
+      "interpretation": "指導抗生素與手術策略"
+    },
+    {
+      "id": "test-4",
+      "name": "膝部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "人工關節位置大致正常，無明顯鬆動",
+      "interpretation": "排除骨折與明顯機械問題"
+    },
+    {
+      "id": "test-5",
+      "name": "血液培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 90,
+      "result": "追蹤中",
+      "interpretation": "評估菌血症"
+    },
+    {
+      "id": "test-6",
+      "name": "下肢靜脈超音波",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無深部靜脈栓塞",
+      "interpretation": "區分腫脹原因"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "儘速轉介骨科與感染科；穩定者先取得關節液培養再抗生素，若敗血症或血流不穩則抽培養後立即抗生素、不延誤",
+      "保護傷口、限制負重並監測發燒與疼痛",
+      "安排關節穿刺與影像評估",
+      "討論清創、保留或更換人工關節的手術選項"
+    ],
+    "disposition": "門診當日轉急診或住院評估",
+    "consultation": [
+      "骨科",
+      "感染科"
+    ],
+    "followUp": [
+      "培養結果、發炎指標與傷口癒合追蹤",
+      "糖尿病控制與復健計畫"
+    ],
+    "redFlags": [
+      "高燒、寒顫或傷口大量滲液",
+      "疼痛快速加劇或無法活動",
+      "小腿腫脹、胸痛或呼吸喘"
+    ],
+    "avoid": [
+      "只開止痛藥觀察數週",
+      "未取得培養就長期使用抗生素"
+    ]
+  },
+  "explanation": "人工關節術後先改善再惡化、傷口滲液與發炎指標上升，必須優先排除人工關節周圍感染。決策點是及早穿刺培養與骨科感染科共同決定手術策略，而非單純止痛觀察。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Diagnosis and Prevention of Periprosthetic Joint Infections: Impactful Statements",
+      "publisher": "American Academy of Orthopaedic Surgeons",
+      "url": "http://aaos.org/globalassets/quality-and-practice-resources/pji/pji-impactful-statement.pdf",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31 (batch 1 part 07): pass after re-review. 來源換 AAOS PJI 指引（原 EFORT 共識書過泛）；補敗血症時抗生素不延誤但書 Not human-reviewed."
+  }
+}

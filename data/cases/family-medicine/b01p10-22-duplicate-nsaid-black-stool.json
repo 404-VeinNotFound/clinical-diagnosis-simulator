@@ -1,0 +1,307 @@
+{
+  "id": "b01p10-22-duplicate-nsaid-black-stool",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "藥袋重複止痛藥與黑便",
+  "chiefComplaint": "「藥師幫我看藥袋，發現兩種止痛藥好像重複，我最近大便變黑、頭會暈。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "gastroenterology",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "黑便",
+    "頭暈",
+    "藥物重整"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "退化性關節炎",
+      "憂鬱症治療中"
+    ],
+    "medications": [
+      "兩種非類固醇消炎止痛藥（不同來源）",
+      "SSRI類抗憂鬱藥",
+      "胃藥不規律"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「藥師幫我看藥袋，發現兩種止痛藥好像重複，我最近大便變黑、頭會暈。」",
+    "vitals": {
+      "temp": [
+        36.3,
+        37
+      ],
+      "hr": [
+        96,
+        118
+      ],
+      "sbp": [
+        104,
+        130
+      ],
+      "dbp": [
+        62,
+        84
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        15,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "黑便、頭暈、胃部不適，膝痛自行多處拿藥。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "藥師核對藥袋發現同類止痛藥重複，症狀近一週加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "退化性關節炎與憂鬱症；無已知潰瘍。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "家人協助整理藥袋，無酒精過量。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無吐血、胸痛或腹劇痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳偏快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "上腹輕壓痛，無反彈痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，站立頭暈。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚蒼白，無瘀青。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "peptic-ulcer-bleeding",
+      "name": "消化性潰瘍出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "黑便與頭暈可由潰瘍出血造成"
+      ],
+      "opposingFeatures": [
+        "重複止痛藥是重要誘因，兩者可並存"
+      ]
+    },
+    {
+      "id": "iron-supplement-black-stool",
+      "name": "鐵劑造成黑便",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "鐵劑可使糞便變黑"
+      ],
+      "opposingFeatures": [
+        "頭暈與血紅素下降不能只用鐵劑解釋"
+      ]
+    },
+    {
+      "id": "colorectal-cancer",
+      "name": "大腸癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "黑便與貧血需考慮"
+      ],
+      "opposingFeatures": [
+        "急性藥物重複與上消化道症狀較支持藥物相關出血，仍需追蹤"
+      ]
+    },
+    {
+      "id": "hemorrhoids",
+      "name": "痔瘡出血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "可造成血便"
+      ],
+      "opposingFeatures": [
+        "通常鮮血且不造成黑便與頭暈"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "duplicate-nsaid-gi-bleeding-risk",
+    "name": "重複非類固醇消炎藥造成腸胃出血風險",
+    "englishName": "Duplicate NSAID use with gastrointestinal bleeding",
+    "keyClues": [
+      "不同來源重複使用同類止痛藥",
+      "黑便與頭暈",
+      "合併增加出血風險的藥物"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "用藥重整",
+      "category": "medication-safety",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "確認兩種同類止痛藥重複使用。",
+      "interpretation": "找出可預防的藥物傷害來源。"
+    },
+    {
+      "id": "test-2",
+      "name": "血液常規",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素下降。",
+      "interpretation": "評估出血與貧血嚴重度。"
+    },
+    {
+      "id": "test-3",
+      "name": "糞便潛血與外觀評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "黑便，潛血陽性。",
+      "interpretation": "支持消化道出血，但需定位來源。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腎功能輕微惡化。",
+      "interpretation": "止痛藥與脫水都可能影響腎臟。"
+    },
+    {
+      "id": "test-5",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "大致正常。",
+      "interpretation": "評估其他出血風險。"
+    },
+    {
+      "id": "test-6",
+      "name": "上消化道內視鏡評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "依血流動力學與腸胃科判斷安排。",
+      "interpretation": "尋找潰瘍或其他出血來源。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用重複止痛藥，當日轉急診評估出血嚴重度、血流動力學與胃保護治療；SSRI是否調整由醫師與精神科共同評估，勿自行停藥。",
+      "建立完整藥物清單，藥師協助標示同類藥物與就醫時出示藥袋。",
+      "安排關節痛替代策略，如復健、體重與局部治療評估。"
+    ],
+    "avoid": [
+      "不要自行再買止痛藥或合併多種同類藥物。",
+      "不要因黑便改善就忽略貧血追蹤。"
+    ],
+    "consultation": [
+      "臨床藥學",
+      "腸胃科",
+      "家醫科"
+    ],
+    "disposition": "當日轉急診評估與監測，依出血量與血紅素決定住院或內視鏡時機。",
+    "followUp": [
+      "追蹤血紅素、腎功能與糞便顏色。",
+      "定期藥物清單檢視與疼痛管理計畫。"
+    ],
+    "redFlags": [
+      "吐血、大量黑便或暈厥",
+      "腹劇痛",
+      "胸痛或呼吸困難"
+    ]
+  },
+  "explanation": "不同來源重複使用非類固醇消炎止痛藥，合併黑便、頭暈與血紅素下降，符合藥物重整發現的腸胃出血風險。處置是停用重複藥物、評估出血、胃保護與替代止痛策略，並建立單一藥物清單。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Upper Gastrointestinal Bleeding in Adults: Evaluation and Management",
+      "publisher": "American Academy of Family Physicians",
+      "url": "https://www.aafp.org/afp/2020/0301/p294.pdf",
+      "sourceRegion": "us",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「重複非類固醇消炎藥造成腸胃出血風險」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（medication-safety/gastroenterology視角，L2）：初審revise，修正後重審pass。抗憂鬱藥未明示類別→標明SSRI以成立交互作用線索；黑便頭暈心跳快血紅素下降，disposition改當日轉急診；來源換上消化道出血評估文獻（NSAID+SSRI風險）。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

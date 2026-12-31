@@ -1,0 +1,305 @@
+{
+  "id": "b01p05-003",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "口渴、多尿與體重下降",
+  "chiefComplaint": "「最近一直口渴、上廁所，體重也掉了。」",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "family-medicine",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "多尿",
+    "口渴",
+    "高血糖",
+    "代謝風險"
+  ],
+  "patient": {
+    "ageRange": [
+      42,
+      60
+    ],
+    "sex": "any",
+    "background": [
+      "體重過重",
+      "家族糖尿病史"
+    ],
+    "medications": [
+      "無規律用藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「最近一直口渴、上廁所，體重也掉了。」",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.1
+      ],
+      "hr": [
+        78,
+        96
+      ],
+      "sbp": [
+        128,
+        146
+      ],
+      "dbp": [
+        76,
+        90
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "兩個月來口渴、多尿、夜尿增加，體重下降。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "症狀逐漸出現，無急性腹痛、嘔吐或呼吸急促。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "過去血壓與血脂偏高，未規律追蹤；父親有糖尿病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無類固醇使用、感染或新藥暴露。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "視力偶爾模糊，足部無傷口，無發燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓略高，心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，腰圍增加。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，肌力與感覺大致正常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無感染，足部脈搏可觸及且無潰瘍。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "hyperthyroidism",
+      "name": "甲狀腺功能亢進",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "體重下降與疲倦可相符"
+      ],
+      "opposingFeatures": [
+        "多尿口渴及高血糖證據更突出，無顫抖或怕熱"
+      ]
+    },
+    {
+      "id": "diabetes-insipidus",
+      "name": "尿崩症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "多尿與口渴相符"
+      ],
+      "opposingFeatures": [
+        "血糖與糖化血色素明顯升高，尿糖陽性"
+      ]
+    },
+    {
+      "id": "urinary-tract-infection",
+      "name": "泌尿道感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "頻尿可相符"
+      ],
+      "opposingFeatures": [
+        "無排尿痛、發燒或膿尿，且有全身高血糖症狀"
+      ]
+    },
+    {
+      "id": "type-1-diabetes",
+      "name": "第一型糖尿病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "體重下降與多尿需考慮胰島素缺乏"
+      ],
+      "opposingFeatures": [
+        "年齡、體型與病程較符合第二型，仍需評估酮酸中毒風險"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "new-type-2-diabetes",
+    "name": "新診斷第二型糖尿病",
+    "englishName": "Newly diagnosed type 2 diabetes mellitus",
+    "keyClues": [
+      "口渴、多尿、夜尿與體重下降",
+      "糖化血色素與空腹血糖達糖尿病診斷範圍",
+      "合併高血壓、血脂異常與家族史"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "糖化血色素與空腹血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "兩者皆達糖尿病診斷範圍。",
+      "interpretation": "若無典型症狀需重複確認；本案症狀與檢驗一致。"
+    },
+    {
+      "id": "test-2",
+      "name": "尿液常規與尿酮",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "尿糖陽性，酮體陰性，無明顯膿尿。",
+      "interpretation": "排除酮酸中毒與泌尿道感染線索。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能、電解質與尿白蛋白／肌酸酐比",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "腎功能大致正常，尿白蛋白需建立基線。",
+      "interpretation": "評估糖尿病腎病變與用藥安全。"
+    },
+    {
+      "id": "test-4",
+      "name": "血脂與肝功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "三酸甘油酯偏高，高密度脂蛋白偏低。",
+      "interpretation": "評估心血管與脂肪肝風險。"
+    },
+    {
+      "id": "test-5",
+      "name": "眼底與足部風險評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "安排視網膜檢查；足部無潰瘍、保護性感覺存在。",
+      "interpretation": "新診斷時即建立併發症基線。"
+    },
+    {
+      "id": "test-6",
+      "name": "血壓、腰圍與心血管風險評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "血壓與腰圍偏高。",
+      "interpretation": "糖尿病照護需同時處理血壓、血脂與生活型態。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "確認無酮酸中毒或嚴重脫水，說明診斷與自我監測原則。",
+      "依腎功能、共病與低血糖風險，由醫師選擇降血糖治療並安排營養與運動衛教。",
+      "同步處理血壓、血脂、戒菸與疫苗接種。"
+    ],
+    "avoid": [
+      "避免只給藥而未安排追蹤、眼底、腎臟與足部檢查。",
+      "避免未評估腎功能與低血糖風險就使用不適合的藥物。"
+    ],
+    "consultation": [
+      "家庭醫學科",
+      "糖尿病衛教師",
+      "營養師"
+    ],
+    "disposition": "門診追蹤，症狀惡化時儘速回診。",
+    "followUp": [
+      "短期回診檢視血糖紀錄、藥物耐受性與血壓。",
+      "定期追蹤糖化血色素、腎功能、尿白蛋白、眼底與足部。"
+    ],
+    "redFlags": [
+      "噁心嘔吐、腹痛或呼吸急促",
+      "意識混亂、嚴重口渴或尿量驟減",
+      "足部傷口、發燒或視力驟變"
+    ]
+  },
+  "explanation": "典型高血糖症狀合併糖化血色素與空腹血糖達診斷範圍，支持新診斷第二型糖尿病。初期照護不只降血糖，也要建立腎臟、眼底、足部與心血管風險基線。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "糖尿病衛教傳單（參考2024中華民國糖尿病照護指引）",
+      "publisher": "國立臺灣大學醫學院附設醫院新竹臺大分院",
+      "url": "https://www.hch.gov.tw/public/hygiene/17605869944989.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 典型症狀+HbA1c/空腹血糖達標；排酮酸與 T1DM，建立併發症基線。修正/問題：來源為一般衛教頁，換引 2024 台灣糖尿病照護指引之衛教文件。來源：換後直接對應。Not human-reviewed."
+  }
+}

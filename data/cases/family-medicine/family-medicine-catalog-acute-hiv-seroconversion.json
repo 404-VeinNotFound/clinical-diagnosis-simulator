@@ -19,7 +19,7 @@
     "initial": "一位成年病患在高風險性暴露後約三週出現發燒、咽痛、全身紅疹與淋巴結腫大，伴肌肉痠痛與口腔潰瘍。症狀類似流感或單核球增多症，但暴露史令人警覺。",
     "vitals": {
       "temp": [
-        38.0,
+        38,
         39.2
       ],
       "hr": [
@@ -107,7 +107,7 @@
     {
       "id": "family-medicine-catalog-acute-hiv-seroconversion-diff-1",
       "name": "EBV感染",
-      "mustNotMiss": true,
+      "mustNotMiss": false,
       "supportingFeatures": [
         "部分症狀與本案重疊，需在鑑別時考慮。"
       ],
@@ -226,7 +226,8 @@
     "immediate": [
       "以同理、不批判態度說明初步結果與急性感染的可能性，安排快速轉介感染科。",
       "衛教在確認與治療前避免無保護性行為，不捐血、不共用針具。",
-      "協助伴侶通知與篩檢安排，保護病患隱私。"
+      "協助伴侶通知與篩檢安排，保護病患隱私。",
+      "依檢驗演算法完成抗體分型/確認檢驗，感染科評估基準病毒量、CD4、抗藥性與依法通報流程"
     ],
     "disposition": "門診快速轉介感染科進行確認檢測與抗病毒治療評估；全身狀況穩定者不需住院。",
     "avoid": [
@@ -250,13 +251,14 @@
   "explanation": "高風險暴露後 2–4 週出現類單核球增多症表現——發燒、咽痛、紅疹、淋巴結腫與黏膜潰瘍，是急性 HIV 感染的典型時機與表現。此時抗體可能仍弱，需第四代抗原抗體合併 HIV RNA 確認。EBV 感染、二期梅毒與藥物疹為重要鑑別。早期診斷、快速轉介與伴侶通知是處置核心。",
   "sources": [
     {
-      "title": "Sexually transmitted infections (STIs)",
-      "publisher": "World Health Organization",
-      "url": "https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis)/",
-      "sourceRegion": "global",
+      "title": "HIV Testing",
+      "publisher": "U.S. Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/hivpartners/php/hiv-testing/index.html",
+      "sourceRegion": "us",
+      "country": "United States",
       "evidenceType": "government",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與處置原則，病例內容為合成原創敘述。"
+      "accessedAt": "2026-12-31",
+      "notes": "AI expert review 2026-12-31：來源與本案診斷、關鍵檢查及初始處置原則直接對應；病例為合成原創。"
     }
   ],
   "provenance": {
@@ -265,9 +267,12 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與檢查結果均為虛構合成，未複製來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容與處置建議。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "notes": "AI expert review 2026-12-31（clinical_expert_reviewer skill，AI 專家角色、非真人醫師）：初審 revise——過泛 WHO STI 來源換 CDC HIV 檢驗，次專科誤標移除，EBV 非 must-not-miss，補確認檢驗演算法與通報，複審通過。。修正後複審 pass。",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31"
   },
   "tags": [
     "性傳染病",
@@ -280,5 +285,14 @@
     "nurse",
     "other-clinical-staff"
   ],
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

@@ -3,7 +3,7 @@
   "version": 1,
   "setting": "family-medicine",
   "title": "健檢血壓血糖血脂偏高",
-  "chiefComplaint": "沒不舒服報告紅字要吃藥嗎",
+  "chiefComplaint": "「我沒什麼不舒服，但健檢報告一堆紅字，是不是要開始吃藥了？」",
   "difficulty": "foundation",
   "targetRoles": [
     "physician",
@@ -25,7 +25,7 @@
     "allergies": []
   },
   "presentation": {
-    "initial": "三十八歲預防保健血壓血糖血脂偏高無症狀，久坐外食少運動擔心三高終身藥。",
+    "initial": "三十八歲成人預防保健發現血壓、血糖與血脂偏高，無症狀；久坐、外食、少運動，擔心三高需終身服藥。",
     "vitals": {
       "temp": [
         36.4,
@@ -116,7 +116,7 @@
     {
       "id": "family-medicine-catalog-adult-health-check-metabolic-diff-1",
       "name": "白袍高血壓",
-      "mustNotMiss": true,
+      "mustNotMiss": false,
       "supportingFeatures": [],
       "opposingFeatures": []
     },
@@ -258,9 +258,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，敘述與數值虛構，不含真實個人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill) — not a human physician"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：revise 後複審 pass。非真人醫師人工審核。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L1",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "endocrinology",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

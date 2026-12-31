@@ -1,0 +1,304 @@
+{
+  "id": "b01p09-10-fragility-vertebral-fracture",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "輕微跌倒後背痛與身高變矮",
+  "chiefComplaint": "只是彎腰搬東西就背痛好幾週，最近家人說我好像變矮、背也駝了。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "orthopedics",
+  "secondarySpecialties": [
+    "endocrinology",
+    "rheumatology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "early",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "骨質疏鬆",
+    "脆性骨折",
+    "背痛"
+  ],
+  "patient": {
+    "ageRange": [
+      68,
+      86
+    ],
+    "sex": "female",
+    "background": [
+      "停經後",
+      "低體重"
+    ],
+    "medications": [
+      "鈣與維生素D補充品"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "只是彎腰搬東西就背痛好幾週，最近家人說我好像變矮、背也駝了。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "中背部鈍痛，站立與彎腰加重，躺下稍緩；無放射痛。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "輕微搬物後開始，持續數週，身高較年輕時明顯變矮。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "停經多年，過去腕部曾因跌倒骨折；無長期類固醇。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無癌症史、發燒或靜脈注射暴露。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾正常，無大小便失禁或下肢無力。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺聽診正常，血壓穩定。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "下肢肌力與感覺正常，括約肌功能正常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "胸椎後凸增加，局部棘突壓痛，步態緩慢。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "metastatic-disease",
+      "name": "轉移性骨病變",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "背痛與體重下降可能"
+      ],
+      "opposingFeatures": [
+        "低能量機制與身高變矮較支持脆性骨折"
+      ]
+    },
+    {
+      "id": "multiple-myeloma",
+      "name": "多發性骨髓瘤",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "年長背痛"
+      ],
+      "opposingFeatures": [
+        "需血液檢查排除"
+      ]
+    },
+    {
+      "id": "spinal-infection",
+      "name": "脊椎感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "持續背痛"
+      ],
+      "opposingFeatures": [
+        "無發燒或靜脈藥物暴露"
+      ]
+    },
+    {
+      "id": "muscle-strain",
+      "name": "肌肉拉傷",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "彎腰後背痛"
+      ],
+      "opposingFeatures": [
+        "持續數週且身高變矮不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "osteoporotic-vertebral-fracture",
+    "name": "骨質疏鬆性脊椎壓迫性骨折",
+    "englishName": "Osteoporotic vertebral compression fracture",
+    "keyClues": [
+      "低能量機制後持續背痛",
+      "身高變矮與駝背提示脊椎壓迫",
+      "停經後女性骨質疏鬆風險高"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "脊椎X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "胸腰椎楔形壓迫變形。",
+      "interpretation": "確認壓迫性骨折與節段。"
+    },
+    {
+      "id": "test-2",
+      "name": "骨密度檢查",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "骨密度符合骨質疏鬆範圍。",
+      "interpretation": "評估骨折風險與治療。"
+    },
+    {
+      "id": "test-3",
+      "name": "鈣、磷、維生素D與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "維生素D偏低，腎功能尚可。",
+      "interpretation": "治療前評估代謝因素。"
+    },
+    {
+      "id": "test-4",
+      "name": "血液常規與蛋白電泳",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無明顯貧血或單株蛋白線索。",
+      "interpretation": "排除骨髓瘤等次發原因。"
+    },
+    {
+      "id": "test-5",
+      "name": "甲狀腺與副甲狀腺評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "未見明顯異常。",
+      "interpretation": "排除內分泌次發原因。"
+    },
+    {
+      "id": "test-6",
+      "name": "跌倒與肌力評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "平衡與下肢肌力下降。",
+      "interpretation": "規劃復健與防跌。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估神經警訊與疼痛控制，安排脊椎影像。",
+      "轉介骨折聯絡服務或骨質疏鬆門診，完成次發原因評估。",
+      "安排物理治療、防跌與居家安全評估。"
+    ],
+    "disposition": "門診追蹤，出現神經缺損或無法控制疼痛時急診。",
+    "consultation": [
+      "骨科",
+      "內分泌科",
+      "復健科"
+    ],
+    "followUp": [
+      "依評估開始抗骨質疏鬆治療並追蹤骨密度。",
+      "追蹤身高、背痛與新骨折症狀。"
+    ],
+    "redFlags": [
+      "下肢無力、大小便失禁或鞍部麻木",
+      "發燒合併劇烈背痛"
+    ],
+    "avoid": [
+      "只給止痛藥而不評估骨質疏鬆",
+      "長期臥床造成肌力流失",
+      "等待骨密度結果才啟動骨折後照護與治療評估"
+    ]
+  },
+  "explanation": "低能量背痛合併身高變矮與後凸，是骨質疏鬆性脊椎壓迫骨折的典型線索；門診除止痛外，必須評估骨密度、次發原因、跌倒風險並啟動骨折後照護。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The development of Taiwan Fracture Liaison Service network",
+      "publisher": "Taiwanese Osteoporosis Association / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6362955/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（orthopedics視角，L3）：初審revise（不等待DXA），修正後重審pass。診斷由線索支持、鑑別含must-not-miss、處置與disposition安全、來源與診斷對應。非真人醫學審核。詳見docs/reviews/batch-01-part-09.md。"
+  }
+}

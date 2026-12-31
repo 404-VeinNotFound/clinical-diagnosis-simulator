@@ -1,0 +1,305 @@
+{
+  "id": "b01p10-07-groin-pain-after-fall",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "跌倒後鼠蹊部疼痛無法負重",
+  "chiefComplaint": "「我昨天跌倒後右邊鼠蹊部很痛，站起來腳就不敢踩地。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "orthopedics",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "跌倒",
+    "無法負重",
+    "骨折"
+  ],
+  "patient": {
+    "ageRange": [
+      68,
+      86
+    ],
+    "sex": "female",
+    "background": [
+      "骨質疏鬆風險",
+      "高血壓"
+    ],
+    "medications": [
+      "降血壓藥",
+      "鈣與維生素 D 補充（依醫囑）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我昨天跌倒後右邊鼠蹊部很痛，站起來腳就不敢踩地。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.1
+      ],
+      "hr": [
+        82,
+        104
+      ],
+      "sbp": [
+        126,
+        152
+      ],
+      "dbp": [
+        70,
+        90
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        15,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右鼠蹊部深部疼痛，嘗試站立時加劇，無法負重。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "昨日家中跌倒，起初以為扭傷，今日仍不能走。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "停經多年，未規律評估骨密度；有高血壓。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無車禍或高處墜落，家中地面濕滑。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無頭部外傷、胸痛或神經症狀；右腳可活動。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺無明顯異常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，骨盆壓痛不明顯。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，下肢感覺與足背脈搏正常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "右下肢略外旋，髖部活動因痛受限，無開放傷口。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "hip-contusion",
+      "name": "髖部挫傷",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "跌倒後疼痛常見"
+      ],
+      "opposingFeatures": [
+        "無法負重與鼠蹊痛不能只以挫傷解釋"
+      ]
+    },
+    {
+      "id": "hip-osteoarthritis-flare",
+      "name": "髖關節退化急性疼痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "鼠蹊痛與活動受限可相似"
+      ],
+      "opposingFeatures": [
+        "急性跌倒後無法負重需先排除骨折"
+      ]
+    },
+    {
+      "id": "lumbar-radiculopathy",
+      "name": "腰椎神經根病變",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "可造成下肢疼痛無力"
+      ],
+      "opposingFeatures": [
+        "疼痛集中鼠蹊且髖部旋轉誘發，較不支持"
+      ]
+    },
+    {
+      "id": "pelvic-fracture",
+      "name": "骨盆骨折",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "跌倒後骨盆與鼠蹊痛可重疊"
+      ],
+      "opposingFeatures": [
+        "需影像區分骨折位置與穩定度"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "fragility-hip-fracture",
+    "name": "脆弱性髖部骨折",
+    "englishName": "Fragility hip fracture",
+    "keyClues": [
+      "高齡跌倒後鼠蹊部疼痛",
+      "無法負重且髖部活動受限",
+      "影像顯示股骨頸或轉子間骨折"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "骨盆與髖部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右股骨頸骨折，無明顯移位。",
+      "interpretation": "確認骨折型態並供骨科手術評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "血液常規與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素穩定，凝血可接受。",
+      "interpretation": "手術前與出血風險評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輕微脫水跡象。",
+      "interpretation": "麻醉與用藥安全評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖",
+      "category": "cardiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "竇性心律，無急性缺血變化。",
+      "interpretation": "高齡手術前心臟風險評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "骨密度與維生素 D 評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "安排於急性處置後。",
+      "interpretation": "脆弱性骨折需啟動骨質疏鬆治療評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "跌倒與用藥評估",
+      "category": "clinical",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "家中照明不足，降血壓藥後曾頭暈。",
+      "interpretation": "預防再次跌倒與骨折。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即避免負重並安排急診／骨科評估，給予適當止痛與防跌措施。",
+      "評估手術時機、麻醉風險、血栓預防與復健計畫。",
+      "啟動骨折聯絡服務概念：骨密度、營養、跌倒與骨質疏鬆治療評估。"
+    ],
+    "avoid": [
+      "不要讓病人自行走路測試是否骨折。",
+      "不要只開止痛藥回家而未影像確認。"
+    ],
+    "consultation": [
+      "骨科",
+      "家醫科",
+      "復健科"
+    ],
+    "disposition": "由門診轉急診，住院接受骨科處置。",
+    "followUp": [
+      "術後早期復健與負重指示依骨科。",
+      "追蹤骨質疏鬆治療、維生素 D、居家安全與跌倒風險。"
+    ],
+    "redFlags": [
+      "疼痛突然加劇或下肢變形",
+      "胸痛、呼吸困難或小腿腫痛",
+      "意識混亂或尿量減少"
+    ]
+  },
+  "explanation": "高齡跌倒後鼠蹊部疼痛與無法負重，必須先排除髖部骨折；影像證實脆弱性骨折。治療不只手術與復健，也要同步評估骨質疏鬆、營養、用藥與居家跌倒風險，避免下一次骨折。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The development of Taiwan Fracture Liaison Service network",
+      "publisher": "Taiwanese Osteoporosis Association / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6362955/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「脆弱性髖部骨折」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（orthopedics/family-medicine視角，L2）：初審revise，修正後重審pass。難度L3→L2：跌倒後鼠蹊痛無法負重為典型髖骨折決策，無L3複雜交互作用。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

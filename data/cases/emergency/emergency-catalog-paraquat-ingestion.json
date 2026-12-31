@@ -210,14 +210,15 @@
   ],
   "management": {
     "immediate": [
-      "立即毒物中心諮詢，勿催吐，早期活性碳僅在時機與氣道安全下評估",
-      "支持治療：監測呼吸腎功能，氧氣給予依專家建議謹慎調整",
-      "評估自傷風險與安全，安排加護病房與家屬溝通預後"
+      "立即聯絡毒物中心/臨床毒物科，確認成分、濃度、攝入量與時間；已逾兩天勿催吐、勿給活性碳",
+      "支持治療：監測呼吸與腎功能；僅在低血氧時給氧並以最低有效濃度維持可接受血氧，避免常規高濃度氧氣",
+      "評估自傷風險與安全，安排加護病房、家屬預後溝通與安寧照護選項討論"
     ],
     "disposition": "住院至加護病房監測肺腎功能",
     "avoid": [
       "勿催吐加重口腔食道損傷",
-      "勿在未諮詢毒物中心前給予高濃度氧氣常規處置"
+      "勿在未諮詢毒物中心前給予高濃度氧氣常規處置",
+      "避免未經毒物專家評估就給免疫抑制療法或血液灌流（證據有限且時機已逾早期）"
     ],
     "consultation": [
       "毒物科/毒物中心",
@@ -252,9 +253,25 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（medication-safety視角，L3）：初審revise，修正後複審pass。專科改 medication-safety；依兩天時程移除活性碳、氧氣最低有效濃度、預後溝通。來源判斷：長庚臨床毒物科對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "critical-care",
+    "pulmonology",
+    "nephrology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

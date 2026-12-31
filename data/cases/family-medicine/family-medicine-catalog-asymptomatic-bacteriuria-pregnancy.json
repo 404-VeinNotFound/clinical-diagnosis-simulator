@@ -4,7 +4,7 @@
   "setting": "family-medicine",
   "title": "產檢尿培養陽性但完全沒有排尿症狀",
   "chiefComplaint": "「產檢說尿裡有細菌，可是我尿尿一點都不痛，也沒有頻尿。」",
-  "difficulty": "intermediate",
+  "difficulty": "foundation",
   "targetRoles": [
     "physician",
     "nurse",
@@ -238,7 +238,8 @@
     "immediate": [
       "依藥敏與孕期安全性給予抗生素原則治療，即使無症狀也不宜忽略",
       "衛教適量補水、勿憋尿與正確留尿方式",
-      "與產科協調，治療後安排追蹤培養"
+      "與產科協調，治療後安排追蹤培養",
+      "選藥須核對孕週、G6PD 與過敏史，避免孕期不建議或近足月風險藥物"
     ],
     "avoid": [
       "避免自行購買抗生素或使用孕期不建議藥物",
@@ -267,7 +268,7 @@
       "url": "https://wd.vghtpe.gov.tw/gu/files/%E6%B3%8C%E5%B0%BF%E9%81%93%E6%84%9F%E6%9F%93%E4%BF%9D%E5%81%A5%E6%89%8B%E5%86%8A.pdf",
       "sourceRegion": "taiwan",
       "evidenceType": "guideline",
-      "accessedAt": "2026-12-20",
+      "accessedAt": "2026-12-31",
       "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
     }
   ],
@@ -277,9 +278,24 @@
     "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "notes": "AI expert review 2026-12-31（clinical_expert_reviewer skill，AI 專家角色、非真人醫師）：初審 revise——難度 L2→L1，補依孕週選藥（避免近足月 nitrofurantoin 等）原則，複審通過。。修正後複審 pass。",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L1",
+  "primarySpecialty": "obstetrics-gynecology",
+  "secondarySpecialties": [
+    "urology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

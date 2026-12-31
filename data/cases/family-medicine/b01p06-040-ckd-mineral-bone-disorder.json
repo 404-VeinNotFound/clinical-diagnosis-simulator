@@ -1,0 +1,302 @@
+{
+  "id": "b01p06-040-ckd-mineral-bone-disorder",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "腎病多年、骨頭痠痛搔癢",
+  "chiefComplaint": "骨痛、皮膚搔癢，健檢磷偏高",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "endocrinology",
+    "orthopedics"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "nephrology",
+    "ckd-mineral-bone-disorder",
+    "hyperparathyroidism"
+  ],
+  "patient": {
+    "ageRange": [
+      62,
+      70
+    ],
+    "sex": "female",
+    "background": [
+      "慢性腎臟病",
+      "糖尿病"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "66歲女性慢性腎病，鈣磷與副甲狀腺素異常，擔心骨折。",
+    "vitals": {
+      "temp": [
+        36.4,
+        36.8
+      ],
+      "hr": [
+        72,
+        88
+      ],
+      "sbp": [
+        132,
+        150
+      ],
+      "dbp": [
+        72,
+        86
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "骨痛、搔癢、疲倦"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "腎病多年逐漸進展"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "飲食磷攝取高"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒或外傷"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "身高略變矮，無明顯水腫"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，肌力略弱"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚乾燥抓痕，無骨折變形"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "ckd-mineral-bone-disorder",
+      "name": "慢性腎臟病礦物質骨病變",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腎病、磷與副甲狀腺素上升"
+      ],
+      "opposingFeatures": [
+        "需評估維生素D與鈣"
+      ]
+    },
+    {
+      "id": "osteoporosis",
+      "name": "骨質疏鬆症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "骨痛身高變矮"
+      ],
+      "opposingFeatures": [
+        "礦物質異常指向腎性骨病變"
+      ]
+    },
+    {
+      "id": "primary-hyperparathyroidism",
+      "name": "原發性副甲狀腺機能亢進",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "副甲狀腺素上升骨痛"
+      ],
+      "opposingFeatures": [
+        "慢性腎病與磷上升"
+      ]
+    },
+    {
+      "id": "multiple-myeloma",
+      "name": "多發性骨髓瘤",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "骨痛腎功能異常"
+      ],
+      "opposingFeatures": [
+        "無貧血或高血鈣明顯證據"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "ckd-mineral-bone-disorder",
+    "name": "慢性腎臟病礦物質骨病變",
+    "englishName": "CKD-mineral and bone disorder",
+    "keyClues": [
+      "慢性腎病",
+      "磷與副甲狀腺素上升",
+      "骨痛搔癢"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "鈣、磷、副甲狀腺素與維生素D",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "磷與副甲狀腺素上升，維生素D不足",
+      "interpretation": "礦物質骨病變評估"
+    },
+    {
+      "id": "test-2",
+      "name": "腎功能與尿蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "晚期慢性腎病",
+      "interpretation": "分期與追蹤"
+    },
+    {
+      "id": "test-3",
+      "name": "骨密度檢查",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "骨密度下降",
+      "interpretation": "骨折風險需結合腎性因素"
+    },
+    {
+      "id": "test-4",
+      "name": "鹼性磷酸酶與血紅素",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "骨轉換指標上升",
+      "interpretation": "骨病變活動"
+    },
+    {
+      "id": "test-5",
+      "name": "飲食磷與藥物評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "加工食品攝取高",
+      "interpretation": "營養介入"
+    },
+    {
+      "id": "test-6",
+      "name": "心血管風險評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "血壓與血脂需控制",
+      "interpretation": "礦物質異常與血管鈣化風險"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "腎臟科與營養師共同調整磷攝取與治療",
+      "依鈣磷副甲狀腺素趨勢個別化藥物",
+      "跌倒與骨折預防"
+    ],
+    "disposition": "家醫與腎臟科門診追蹤",
+    "consultation": [
+      "腎臟科",
+      "營養師",
+      "內分泌科（必要時）"
+    ],
+    "followUp": [
+      "鈣磷副甲狀腺素與腎功能趨勢"
+    ],
+    "avoid": [
+      "自行補鈣或維生素D不監測",
+      "只看單次副甲狀腺素"
+    ],
+    "redFlags": [
+      "骨折、劇烈骨痛",
+      "意識改變或嚴重搔癢影響睡眠"
+    ]
+  },
+  "explanation": "慢性腎病礦物質骨病變需以鈣、磷、副甲狀腺素與維生素D趨勢共同管理，並重視骨折與心血管風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "KDIGO 2017 Clinical Practice Guideline Update for the Diagnosis, Evaluation, Prevention, and Treatment of CKD-Mineral and Bone Disorder (summary)",
+      "publisher": "KDIGO",
+      "url": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO_CKD_MBD_Guideline_r6.pdf",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 磷/PTH 上升骨痛搔癢；以趨勢共同判讀、勿自行補鈣/D。修正/問題：2015 韓國工作組文獻換 KDIGO 2017 CKD-MBD 指引。來源：換後直接對應。Not human-reviewed."
+  }
+}

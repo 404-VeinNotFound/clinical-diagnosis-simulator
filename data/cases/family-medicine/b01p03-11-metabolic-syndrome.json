@@ -1,0 +1,275 @@
+{
+  "id": "b01p03-11-metabolic-syndrome",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "代謝症候群與三高篩檢",
+  "chiefComplaint": "健檢說腰圍、血壓、血糖和血脂都偏高",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "preventive-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "代謝症候群",
+    "預防醫學"
+  ],
+  "patient": {
+    "ageRange": [
+      38,
+      64
+    ],
+    "sex": "any",
+    "background": [
+      "家族糖尿病"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "健檢說腰圍、血壓、血糖和血脂都偏高",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        130,
+        148
+      ],
+      "dbp": [
+        82,
+        94
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "久坐、含糖飲料多，體重逐年增加"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "健檢發現多項異常，無明顯症狀"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "父母有糖尿病與高血壓"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "工作壓力大、睡眠不足"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "打鼾、疲倦，無胸痛或多尿"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺聽診正常，血壓偏高"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腰圍增加，腹部無壓痛"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "頸部與腋下輕微黑棘皮，無其他皮膚異常"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "hypothyroidism",
+      "name": "甲狀腺低下",
+      "mustNotMiss": false
+    },
+    {
+      "id": "cushing",
+      "name": "庫欣氏症",
+      "mustNotMiss": false
+    },
+    {
+      "id": "medication-induced",
+      "name": "藥物引起代謝異常",
+      "mustNotMiss": false
+    },
+    {
+      "id": "secondary-htn",
+      "name": "次發性高血壓",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "metabolic-syndrome",
+    "name": "代謝症候群",
+    "englishName": "Metabolic Syndrome",
+    "keyClues": [
+      "腹型肥胖",
+      "血壓、血糖與三酸甘油酯偏高",
+      "高密度脂蛋白偏低"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血壓與腰圍",
+      "category": "other",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "兩者均高於建議範圍",
+      "interpretation": "代謝症候群組成"
+    },
+    {
+      "id": "test-2",
+      "name": "空腹血糖與糖化血色素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血糖偏高但未達糖尿病或接近門檻",
+      "interpretation": "評估糖尿病風險"
+    },
+    {
+      "id": "test-3",
+      "name": "血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "三酸甘油酯高、高密度脂蛋白低",
+      "interpretation": "心血管風險評估"
+    },
+    {
+      "id": "test-4",
+      "name": "肝功能與腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "脂肪肝徵象",
+      "interpretation": "常見共病"
+    },
+    {
+      "id": "test-5",
+      "name": "尿液白蛋白與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "需追蹤腎臟風險",
+      "interpretation": "三高器官評估"
+    },
+    {
+      "id": "test-6",
+      "name": "睡眠呼吸中止篩檢",
+      "category": "other",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "打鼾與日間嗜睡",
+      "interpretation": "共病評估"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "設定飲食、活動、減重與戒含糖飲料目標",
+      "依血壓血糖血脂結果評估藥物與追蹤間隔",
+      "安排定期健檢與心血管風險管理"
+    ],
+    "avoid": [
+      "勿只靠保健品取代生活型態與必要藥物",
+      "勿短期極端節食"
+    ],
+    "consultation": [
+      "家庭醫學科",
+      "營養師"
+    ],
+    "disposition": "門診長期追蹤",
+    "followUp": [
+      "三個月後複查體重血壓與代謝指標",
+      "疫苗與癌症篩檢更新"
+    ],
+    "redFlags": [
+      "胸痛或喘",
+      "多尿口渴",
+      "血壓明顯升高"
+    ]
+  },
+  "explanation": "代謝症候群是多項心血管危險因子聚集，早期生活型態介入與三高控制可降低糖尿病與心血管疾病風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "代謝症候群",
+      "publisher": "衛生福利部國民健康署",
+      "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=221",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（AI專家審核，非真人人工醫學審核）。專科視角：家醫／預防醫學。初審：revise→pass（修正後複審通過）。修正：血壓與理學不一致修正；PCOS鑑別與sex any衝突改藥物性；來源換國健署代謝症候群。理由：腹型肥胖合併血壓血糖三酸甘油酯高、HDL低符合台灣判定；生活型態與三高管理正確。"
+  }
+}

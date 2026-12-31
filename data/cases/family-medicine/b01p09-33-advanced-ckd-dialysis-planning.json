@@ -1,0 +1,305 @@
+{
+  "id": "b01p09-33-advanced-ckd-dialysis-planning",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "腎功能嚴重下降與是否透析抉擇",
+  "chiefComplaint": "醫師說腎功能很差，我最近疲倦、食慾差、腳腫，擔心是不是馬上要洗腎。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "family-medicine",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "慢性腎臟病",
+    "透析決策",
+    "共享決策"
+  ],
+  "patient": {
+    "ageRange": [
+      70,
+      90
+    ],
+    "sex": "female",
+    "background": [
+      "糖尿病",
+      "高血壓",
+      "慢性腎臟病"
+    ],
+    "medications": [
+      "降血壓藥",
+      "降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "醫師說腎功能很差，我最近疲倦、食慾差、腳腫，擔心是不是馬上要洗腎。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        82,
+        104
+      ],
+      "sbp": [
+        146,
+        176
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "疲倦、食慾差、噁心、腳腫與夜間呼吸不適。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "腎功能數年下降，近月症狀加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病與高血壓多年，無近期顯影劑。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "飲食鹽分高，藥物偶漏服。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "尿量減少，無胸痛、意識改變或嘔吐不止。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，呼吸略快。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，略嗜睡但可對答。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "下肢水腫，肺底少許濕囉音，皮膚乾燥搔癢。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "aki-on-ckd",
+      "name": "慢性腎病合併急性腎損傷",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腎功能下降與疲倦"
+      ],
+      "opposingFeatures": [
+        "需趨勢與誘因評估"
+      ]
+    },
+    {
+      "id": "heart-failure",
+      "name": "心臟衰竭",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "水腫與疲倦"
+      ],
+      "opposingFeatures": [
+        "腎功能與尿毒症狀並存"
+      ]
+    },
+    {
+      "id": "anemia-ckd",
+      "name": "腎性貧血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "疲倦"
+      ],
+      "opposingFeatures": [
+        "為晚期腎病併發症之一"
+      ]
+    },
+    {
+      "id": "hypothyroidism",
+      "name": "甲狀腺低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "疲倦與水腫"
+      ],
+      "opposingFeatures": [
+        "腎功能異常明確"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "advanced-ckd",
+    "name": "晚期慢性腎臟病",
+    "englishName": "Advanced chronic kidney disease",
+    "keyClues": [
+      "腎功能嚴重下降合併疲倦、食慾差與水腫",
+      "需評估尿毒症狀、鉀、酸中毒與容量狀態",
+      "透析時機需共享決策而非只看單一數值"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "腎功能與電解質趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐高、鉀與磷上升、碳酸氫根下降。",
+      "interpretation": "評估透析急迫性與併發症。"
+    },
+    {
+      "id": "test-2",
+      "name": "血液常規與鐵質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "貧血。",
+      "interpretation": "腎性貧血評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "尿液白蛋白與沉渣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "蛋白尿明顯。",
+      "interpretation": "腎病進展與病因追蹤。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腎臟縮小，無阻塞。",
+      "interpretation": "支持慢性病程。"
+    },
+    {
+      "id": "test-5",
+      "name": "心電圖",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "高鉀變化需監測。",
+      "interpretation": "安全評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "營養與功能評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "食慾差、肌力下降。",
+      "interpretation": "共享決策與照護規劃。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估透析緊急適應症：難治高鉀、酸中毒、肺水腫、尿毒併發症。",
+      "轉介腎臟科討論透析方式、保守治療與預立照護計畫。",
+      "調整藥物、飲食與水鹽攝取，監測鉀與容量。"
+    ],
+    "disposition": "門診密切追蹤，出現緊急適應症立即急診住院。",
+    "consultation": [
+      "腎臟科",
+      "營養師",
+      "社工"
+    ],
+    "followUp": [
+      "定期檢驗腎功能、鉀、貧血與骨礦物質。",
+      "依偏好完成血管通路或腹膜透析評估。"
+    ],
+    "redFlags": [
+      "呼吸困難、胸痛、意識改變或無尿",
+      "嚴重高鉀、嘔吐不止或心包炎症狀"
+    ],
+    "avoid": [
+      "只依單一腎功能數值決定透析",
+      "未討論病人價值與生活目標"
+    ]
+  },
+  "explanation": "晚期慢性腎臟病透析時機不能只看數字，必須整合尿毒症狀、鉀、酸中毒、容量與病人偏好；家庭醫學角色是早期轉介與共享決策。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Dialysis timing may be deferred toward very late initiation: An observational study",
+      "publisher": "China Medical University Hospital / PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0233124&type=printable",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（nephrology視角，L4）：初審pass。診斷由線索支持、鑑別含must-not-miss、處置與disposition安全、來源與診斷對應。非真人醫學審核。詳見docs/reviews/batch-01-part-09.md。"
+  }
+}

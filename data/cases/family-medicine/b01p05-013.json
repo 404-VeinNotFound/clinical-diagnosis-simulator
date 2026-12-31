@@ -1,0 +1,305 @@
+{
+  "id": "b01p05-013",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "抗生素後水瀉、腹痛與脫水",
+  "chiefComplaint": "「吃完抗生素後一直拉肚子，肚子絞痛。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "gastroenterology",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腹瀉",
+    "抗生素相關",
+    "脫水",
+    "感染控制"
+  ],
+  "patient": {
+    "ageRange": [
+      62,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "近期肺炎使用廣效抗生素",
+      "慢性腎臟病"
+    ],
+    "medications": [
+      "近期抗生素",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「吃完抗生素後一直拉肚子，肚子絞痛。」",
+    "vitals": {
+      "temp": [
+        37.6,
+        38.6
+      ],
+      "hr": [
+        98,
+        118
+      ],
+      "sbp": [
+        96,
+        118
+      ],
+      "dbp": [
+        58,
+        76
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "抗生素療程後五天開始頻繁水瀉，夜間也會腹瀉。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "腹部絞痛、食慾差，站起頭暈。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "近期住院治療肺炎，無發炎性腸道疾病史。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "同住家人無腹瀉，無旅遊或可疑食物。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無血便，但糞便有黏液與特殊氣味。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快、黏膜乾燥，肺部大致清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部瀰漫輕壓痛，無腹膜徵象。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，反應稍慢。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚彈性下降，無皮疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "antibiotic-associated-diarrhea-nonspecific",
+      "name": "非特異性抗生素相關腹瀉",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "抗生素後腹瀉可相符"
+      ],
+      "opposingFeatures": [
+        "腹瀉頻繁、腹痛、發燒與脫水程度較重，需檢測特定病原"
+      ]
+    },
+    {
+      "id": "inflammatory-bowel-disease-flare",
+      "name": "發炎性腸道疾病發作",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腹痛腹瀉與發燒可相符"
+      ],
+      "opposingFeatures": [
+        "過去無血便或慢性腸道症狀，發作緊接抗生素"
+      ]
+    },
+    {
+      "id": "viral-gastroenteritis",
+      "name": "病毒性腸胃炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "水瀉與腹痛可相符"
+      ],
+      "opposingFeatures": [
+        "無接觸者症狀且年齡、抗生素暴露與嚴重度指向困難梭菌"
+      ]
+    },
+    {
+      "id": "ischemic-colitis",
+      "name": "缺血性結腸炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "年長者腹痛腹瀉需考慮"
+      ],
+      "opposingFeatures": [
+        "無血便或劇烈疼痛，糞便檢測支持感染性原因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "clostridioides-difficile-infection",
+    "name": "困難梭菌感染",
+    "englishName": "Clostridioides difficile infection",
+    "keyClues": [
+      "廣效抗生素後出現頻繁水瀉與腹痛",
+      "發燒、脫水與白血球上升",
+      "糞便毒素檢測陽性且症狀相符"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "糞便困難梭菌毒素與核酸檢測",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "毒素檢測陽性。",
+      "interpretation": "只檢測有症狀的未成形糞便，並結合臨床判讀。"
+    },
+    {
+      "id": "test-2",
+      "name": "血球計數、C 反應蛋白與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球明顯上升，乳酸略高。",
+      "interpretation": "評估嚴重度與敗血症風險。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能、電解質與白蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升、電解質異常、白蛋白下降。",
+      "interpretation": "脫水與腎損傷是嚴重度指標。"
+    },
+    {
+      "id": "test-4",
+      "name": "糞便培養或其他病原檢測",
+      "category": "microbiology",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "未見其他主要病原。",
+      "interpretation": "血便、旅遊或群聚時再擴大檢測。"
+    },
+    {
+      "id": "test-5",
+      "name": "腹部影像",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "若腹脹或腹膜徵象出現再評估結腸擴張。",
+      "interpretation": "排除中毒性巨結腸或穿孔。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥與抗生素暴露檢視",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "近期廣效抗生素為主要風險。",
+      "interpretation": "評估能否停用或縮窄誘發抗生素。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "補充水分與電解質，評估是否需要住院，實施接觸隔離與手部衛生。",
+      "依指引由醫師選擇口服治療，並盡可能停用或調整誘發抗生素。",
+      "監測腹痛、腹脹、尿量與血壓，警惕巨結腸或敗血症。"
+    ],
+    "avoid": [
+      "避免止瀉藥掩蓋嚴重感染。",
+      "避免不必要抗生素與質子幫浦抑制劑延續使用。"
+    ],
+    "consultation": [
+      "感染科",
+      "腸胃科"
+    ],
+    "disposition": "脫水或腎功能惡化者住院，其餘門診密切追蹤。",
+    "followUp": [
+      "衛教復發警訊與清潔方式，避免自行再用抗生素。",
+      "追蹤腎功能與電解質。"
+    ],
+    "redFlags": [
+      "腹脹加劇、劇烈腹痛或血便",
+      "尿量減少、頭暈或意識改變",
+      "高燒持續或腹瀉快速增加"
+    ]
+  },
+  "explanation": "廣效抗生素後出現頻繁水瀉、腹痛、發燒與脫水，糞便毒素陽性支持困難梭菌感染。處置包括補液、感染控制、專科治療與停用不必要誘發藥物。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "European Society of Clinical Microbiology and Infectious Diseases: 2021 update on the treatment guidance document for Clostridioides difficile infection in adults",
+      "publisher": "European Society of Clinical Microbiology and Infectious Diseases",
+      "url": "https://www.clinicalmicrobiologyandinfection.org/article/S1198-743X(21)00568-1/fulltext",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 廣效抗生素後水瀉+毒素陽性+AKI；補液、接觸隔離、停誘發抗生素、避止瀉藥。修正/問題：ESCMID 指引列表頁過泛，換 ESCMID 2021 CDI 治療指引。來源：換後直接對應。Not human-reviewed."
+  }
+}

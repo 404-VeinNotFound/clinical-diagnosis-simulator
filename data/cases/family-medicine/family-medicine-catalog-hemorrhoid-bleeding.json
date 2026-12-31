@@ -19,8 +19,8 @@
   ],
   "patient": {
     "ageRange": [
-      25,
-      75
+      45,
+      65
     ],
     "sex": "any",
     "background": [
@@ -200,11 +200,11 @@
       "id": "investigation-3",
       "name": "糞便潛血檢查",
       "category": "laboratory",
-      "priority": "useful",
+      "priority": "not-recommended",
       "cost": 10,
       "timeMinutes": 60,
       "result": "免疫法糞便潛血陽性。",
-      "interpretation": "與已知鮮血相符，特異性有限，需結合年齡與風險安排大腸檢查。"
+      "interpretation": "已有肉眼鮮血時糞便潛血特異性有限，不應取代肛門檢查與依風險安排大腸評估。"
     },
     {
       "id": "investigation-4",
@@ -223,7 +223,7 @@
       "priority": "essential",
       "cost": 40,
       "timeMinutes": 60,
-      "result": "安排於門診追蹤時程，檢查當日腸道黏膜未見腫瘤或活動性發炎。",
+      "result": "依年齡與風險安排於門診追蹤時程，結果待回。",
       "interpretation": "排除大腸腫瘤與發炎性腸病等重要鑑別。"
     },
     {
@@ -241,7 +241,7 @@
     "immediate": [
       "衛教增加膳食纖維與水分、避免久蹲用力，必要時短期使用軟便措施",
       "局部溫水坐浴與外用製劑緩解腫脹搔癢，並說明出血量增加時的就醫時機",
-      "依年齡與家族史安排大腸癌篩檢或大腸鏡，不因局部發現而省略"
+      "本案年齡已達大腸癌篩檢年齡：安排大腸鏡評估，不因局部痔核發現而省略或以糞便潛血取代"
     ],
     "avoid": [
       "避免自行長期使用含類固醇外用藥",
@@ -265,13 +265,13 @@
   "explanation": "無痛鮮血附於糞便表面、便秘用力後肛門柔軟腫塊脫出，符合痔瘡出血的典型表現。肛裂多伴劇痛，憩室出血量通常較大，發炎性腸病常有腹瀉腹痛。即使局部檢查支持痔瘡，仍須依年齡與風險排除大腸癌，這是本案不可漏掉的鑑別。",
   "sources": [
     {
-      "title": "胃腸肝膽科常見疾病與症狀",
-      "publisher": "馬偕紀念醫院胃腸肝膽科",
-      "url": "https://www.mmh.org.tw/gi/patient_corner/health/gi_ds.htm",
-      "sourceRegion": "taiwan",
-      "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+      "title": "The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Hemorrhoids",
+      "publisher": "American Society of Colon and Rectal Surgeons (Dis Colon Rectum 2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38294832/",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "直接支持無痛排便鮮血與組織脫出之評估、肛門檢查／肛門鏡、纖維水分與排便習慣為一線，以及選擇性完整大腸內視鏡評估以免漏診大腸癌。 病例為合成原創，未複製來源原文。"
     }
   ],
   "provenance": {
@@ -280,9 +280,24 @@
     "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill) — not a human physician"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：reject-fix-3 修正後複審 pass（L2／gastroenterology）。已換直接允許地區來源並修正臨床細節，詳見 docs/reviews/reject-fix-3.md。非真人醫師人工審核，不得宣稱人工 reviewed。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "surgery",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

@@ -4,7 +4,7 @@
   "setting": "family-medicine",
   "title": "高燒退燒後腹痛嘔吐與出血傾向",
   "chiefComplaint": "「醫生，我高燒三天退燒了，可是開始肚子痛、一直吐，牙齦也有點出血。」",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "patient": {
     "ageRange": [
       5,
@@ -19,28 +19,28 @@
     "initial": "一位病患居住於登革熱流行地區，高燒、後眼窩痛與全身骨痛三天，退燒後出現腹痛、持續嘔吐、倦怠與牙齦出血。家屬擔心病情惡化。",
     "vitals": {
       "temp": [
-        37.5,
-        38.3
+        36.8,
+        37.8
       ],
       "hr": [
-        85,
-        105
+        105,
+        125
       ],
       "sbp": [
-        110,
-        135
+        95,
+        115
       ],
       "dbp": [
         65,
-        88
+        85
       ],
       "spo2": [
-        97,
-        100
+        96,
+        99
       ],
       "rr": [
-        16,
-        20
+        18,
+        24
       ]
     },
     "history": [
@@ -168,8 +168,8 @@
       "priority": "essential",
       "cost": 30,
       "timeMinutes": 240,
-      "result": "NS1 陽性，支持急性感染。",
-      "interpretation": "發病早期敏感，依病程選擇檢測方式。"
+      "result": "NS1 陽性（發病第 4 天），支持急性感染；病程較晚或陰性時依時機加做 PCR／血清學。",
+      "interpretation": "檢測選擇依發病天數；陰性不能排除登革熱，警訊處置不等待檢驗。"
     },
     {
       "id": "family-medicine-catalog-dengue-warning-signs-inv-2",
@@ -231,7 +231,9 @@
     "disposition": "住院監測警訊期，出現休克、嚴重出血或器官受累轉加護病房。",
     "avoid": [
       "避免使用 NSAID 與阿斯匹靈，增加出血風險。",
-      "避免自行大量飲水或輸液而未監測。"
+      "避免自行大量飲水或輸液而未監測。",
+      "避免肌肉注射與不必要侵入性處置",
+      "不要只依血小板數字預防性輸血小板（無嚴重出血時）"
     ],
     "consultation": [
       "感染科；重症徵象時加護病房團隊"
@@ -249,13 +251,13 @@
   "explanation": "流行區蚊咬、高燒、後眼窩痛、骨痛與紅疹，白血球血小板下降，退燒期出現腹痛嘔吐與出血傾向，符合登革熱警訊期，此時血漿滲漏風險最高。流感與 COVID-19 以呼吸道症狀為主；恙蟲病有焦痂與野外暴露；鉤端螺旋體病有黃疸與結膜充血。補液監測、避免 NSAID 與通報是處置核心。",
   "sources": [
     {
-      "title": "Dengue",
-      "publisher": "World Health Organization",
-      "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue/",
-      "sourceRegion": "global",
+      "title": "登革熱/屈公病防治工作指引（2026 年 2 月版）",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://w3fs.tainan.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNjQvcmVsZmlsZS8yNjkwMS84Nzk3ODM1LzQ5OTYyODg5LTdkYzctNGU3My04YTdiLTFmOTNiMjVjZjU2Yy5wZGY%3d&n=55m76Z2p54ax5bGI5YWs55eF6Ziy5rK75bel5L2c5oyH5byVKDIwMjYpLnBkZg%3d%3d",
+      "sourceRegion": "taiwan",
       "evidenceType": "government",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與處置原則，病例內容為合成原創敘述。"
+      "accessedAt": "2026-12-31",
+      "notes": "台灣疾管署指引定義警示徵象（腹痛、持續嘔吐、黏膜出血、嗜睡、肝腫大、血比容上升伴血小板急降）與通報原則。"
     }
   ],
   "provenance": {
@@ -264,9 +266,12 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與檢查結果均為虛構合成，未複製來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容與處置建議。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核 pass（非真人醫師審核）：感染／家醫視角：警訊期生命徵象與台灣指引修正後通過。"
   },
   "tags": [
     "發燒",
@@ -279,5 +284,16 @@
     "nurse",
     "other-clinical-staff"
   ],
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "gastroenterology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

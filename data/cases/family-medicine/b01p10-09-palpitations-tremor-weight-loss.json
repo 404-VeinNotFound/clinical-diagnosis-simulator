@@ -1,0 +1,302 @@
+{
+  "id": "b01p10-09-palpitations-tremor-weight-loss",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "心悸、手抖與體重下降",
+  "chiefComplaint": "「我最近心跳很快、手會抖，吃很多體重卻一直掉。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心悸",
+    "手抖",
+    "體重下降"
+  ],
+  "patient": {
+    "ageRange": [
+      28,
+      48
+    ],
+    "sex": "female",
+    "background": [
+      "無已知慢性病"
+    ],
+    "medications": [
+      "偶爾使用含咖啡因飲品"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我最近心跳很快、手會抖，吃很多體重卻一直掉。」",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.5
+      ],
+      "hr": [
+        104,
+        128
+      ],
+      "sbp": [
+        124,
+        148
+      ],
+      "dbp": [
+        68,
+        88
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "心悸、細微手抖、怕熱多汗、食慾增加但體重下降。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "症狀數月逐漸明顯，月經量變少。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無甲狀腺手術；家族有自體免疫疾病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "咖啡因會加重心悸，無減肥藥使用。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "輕微眼球突出感，無胸痛或呼吸困難。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快且規律，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟；頸部瀰漫性甲狀腺腫大，無明顯壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，雙手細震顫，反射偏快。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚溫暖潮濕，無下肢水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "anxiety-disorder",
+      "name": "焦慮症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "心悸手抖可相似"
+      ],
+      "opposingFeatures": [
+        "體重下降、甲狀腺腫與實驗室異常不支持單純焦慮"
+      ]
+    },
+    {
+      "id": "pheochromocytoma",
+      "name": "嗜鉻細胞瘤",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "陣發心悸與高血壓需考慮"
+      ],
+      "opposingFeatures": [
+        "持續怕熱、手抖與甲狀腺功能異常較支持甲亢"
+      ]
+    },
+    {
+      "id": "anemia",
+      "name": "貧血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "可造成心悸疲倦"
+      ],
+      "opposingFeatures": [
+        "不能解釋甲狀腺腫與怕熱"
+      ]
+    },
+    {
+      "id": "thyroiditis",
+      "name": "甲狀腺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "可造成短暫甲狀腺素釋放"
+      ],
+      "opposingFeatures": [
+        "瀰漫腫大與自體免疫抗體較支持葛瑞夫茲病"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "graves-hyperthyroidism",
+    "name": "葛瑞夫茲病甲狀腺機能亢進",
+    "englishName": "Graves hyperthyroidism",
+    "keyClues": [
+      "心悸、手抖、怕熱與體重下降",
+      "瀰漫性甲狀腺腫大",
+      "甲狀腺刺激素低下且甲狀腺素上升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "甲狀腺刺激素與游離甲狀腺素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "甲狀腺刺激素低下，游離甲狀腺素上升。",
+      "interpretation": "證實甲狀腺機能亢進。"
+    },
+    {
+      "id": "test-2",
+      "name": "甲狀腺受體抗體",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "抗體陽性。",
+      "interpretation": "支持葛瑞夫茲病。"
+    },
+    {
+      "id": "test-3",
+      "name": "心電圖",
+      "category": "cardiology",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "竇性心搏過速，無缺血變化。",
+      "interpretation": "評估心律與症狀嚴重度。"
+    },
+    {
+      "id": "test-4",
+      "name": "血液常規與肝功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "作為治療前基準。",
+      "interpretation": "抗甲狀腺藥需監測血球與肝功能。"
+    },
+    {
+      "id": "test-5",
+      "name": "骨健康與維生素 D 評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "依病程與風險安排。",
+      "interpretation": "長期甲亢可影響骨質。"
+    },
+    {
+      "id": "test-6",
+      "name": "眼科評估",
+      "category": "ophthalmology",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "有眼部不適時安排。",
+      "interpretation": "評估甲狀腺眼病變。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "轉介內分泌科討論抗甲狀腺藥、放射碘或手術等選項與追蹤。",
+      "在醫師評估下處理心悸症狀，並檢視咖啡因與刺激物。",
+      "衛教發燒、喉嚨痛或黃疸時立即回診，因治療期間需監測不良反應。"
+    ],
+    "avoid": [
+      "不要自行購買甲狀腺或減肥藥物。",
+      "不要忽略胸痛、呼吸困難或心律不整。"
+    ],
+    "consultation": [
+      "內分泌科",
+      "眼科"
+    ],
+    "disposition": "門診追蹤；若高燒、意識改變或嚴重心律不整，立即急診。",
+    "followUp": [
+      "定期甲狀腺功能、血球與肝功能追蹤。",
+      "追蹤體重、骨健康與眼部症狀。"
+    ],
+    "redFlags": [
+      "高燒、躁動或意識改變",
+      "胸痛或呼吸困難",
+      "治療後發燒喉嚨痛或黃疸"
+    ]
+  },
+  "explanation": "心悸、手抖、怕熱、體重下降與瀰漫性甲狀腺腫，加上甲狀腺功能異常與抗體陽性，符合葛瑞夫茲病甲狀腺機能亢進。處置需內分泌科選擇長期治療並監測心臟、骨質、眼睛與藥物不良反應。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The Current Status of Hyperthyroidism in Korea",
+      "publisher": "Korean Endocrine Society",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10475960/",
+      "sourceRegion": "korea",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「葛瑞夫茲病甲狀腺機能亢進」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（endocrinology/cardiology視角，L2）：初審pass。甲亢症狀、瀰漫腫大、TRAb陽性一致；治療前血球肝功能與不良反應衛教完整。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "id": "b01p09-28-new-t2dm-polyuria",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "口渴多尿與體重下降",
+  "chiefComplaint": "最近一直口渴、尿很多，晚上也要起來尿，體重還下降。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "typical",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "糖尿病",
+    "多尿",
+    "初診"
+  ],
+  "patient": {
+    "ageRange": [
+      42,
+      64
+    ],
+    "sex": "male",
+    "background": [
+      "肥胖",
+      "糖尿病家族史"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "最近一直口渴、尿很多，晚上也要起來尿，體重還下降。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        132,
+        156
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "口渴、多尿、夜尿與疲倦，食慾正常但體重下降。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數月漸進，近期視力偶模糊。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "肥胖與糖尿病家族史，無類固醇使用。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "飲食含糖飲料多，活動量少。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無排尿灼痛、腹痛、嘔吐或呼吸困難。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，腰圍增加。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，足部感覺正常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無傷口，足背脈搏可觸及。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diabetes-insipidus",
+      "name": "尿崩症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "口渴與多尿"
+      ],
+      "opposingFeatures": [
+        "血糖升高支持糖尿病"
+      ]
+    },
+    {
+      "id": "uti",
+      "name": "泌尿道感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "頻尿"
+      ],
+      "opposingFeatures": [
+        "無灼痛且有口渴體重下降"
+      ]
+    },
+    {
+      "id": "hyperthyroidism",
+      "name": "甲狀腺亢進",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "體重下降與心悸"
+      ],
+      "opposingFeatures": [
+        "多尿口渴與高血糖較支持糖尿病"
+      ]
+    },
+    {
+      "id": "ckd",
+      "name": "慢性腎臟病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "夜尿"
+      ],
+      "opposingFeatures": [
+        "需腎功能評估共病"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "type-2-diabetes-mellitus",
+    "name": "第2型糖尿病",
+    "englishName": "Type 2 diabetes mellitus",
+    "keyClues": [
+      "口渴、多尿與體重下降",
+      "血糖與糖化血色素符合糖尿病",
+      "肥胖與家族史為風險因子"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "空腹血糖與糖化血色素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "兩者均達糖尿病診斷範圍。",
+      "interpretation": "確認診斷並評估控制。"
+    },
+    {
+      "id": "test-2",
+      "name": "腎功能與尿液白蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腎功能正常，尿白蛋白輕度上升。",
+      "interpretation": "早期腎病變篩檢。"
+    },
+    {
+      "id": "test-3",
+      "name": "血脂與肝功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "三酸甘油酯上升。",
+      "interpretation": "心血管風險評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "眼底檢查",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "安排轉介。",
+      "interpretation": "視網膜病變篩檢。"
+    },
+    {
+      "id": "test-5",
+      "name": "足部檢查",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "感覺與脈搏正常。",
+      "interpretation": "糖尿病足風險分層。"
+    },
+    {
+      "id": "test-6",
+      "name": "血壓與體重趨勢",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "血壓與體重偏高。",
+      "interpretation": "生活型態與共病管理。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "確認診斷並評估酮體、脫水與併發症警訊。",
+      "開始生活型態衛教與依共病選擇降糖治療。",
+      "安排眼、腎、足與心血管風險篩檢。"
+    ],
+    "disposition": "門診治療與定期追蹤。",
+    "consultation": [
+      "內分泌科",
+      "營養師",
+      "眼科"
+    ],
+    "followUp": [
+      "追蹤糖化血色素、血壓、血脂與尿白蛋白。",
+      "教育低血糖與生病日照護。"
+    ],
+    "redFlags": [
+      "腹痛、嘔吐、深快呼吸或意識改變",
+      "足部傷口感染或視力驟變"
+    ],
+    "avoid": [
+      "只看單次血糖不做併發症篩檢",
+      "忽略血壓與血脂管理"
+    ]
+  },
+  "explanation": "口渴、多尿與體重下降合併血糖及糖化血色素升高，符合第2型糖尿病；初診同時要評估腎、眼、足與心血管風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2023 Clinical Practice Guidelines for Diabetes Mellitus of the Korean Diabetes Association",
+      "publisher": "Korean Diabetes Association",
+      "url": "https://diabetes.or.kr/bbs/?code=dmj&mode=view&number=2615&page=3&code=dmj&page=3",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（endocrinology視角，L1）：初審pass。診斷由線索支持、鑑別含must-not-miss、處置與disposition安全、來源與診斷對應。非真人醫學審核。詳見docs/reviews/batch-01-part-09.md。"
+  }
+}

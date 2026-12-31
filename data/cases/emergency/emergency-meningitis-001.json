@@ -2,7 +2,7 @@
   "id": "emergency-meningitis-001",
   "version": 1,
   "setting": "emergency",
-  "title": "細菌性腦膜炎",
+  "title": "高燒劇烈頭痛、頸僵硬與紫斑",
   "chiefComplaint": "「醫生…我頭好痛好像快炸開了，一直發高燒，眼睛看燈光好刺眼，脖子也僵硬到低不下去…」",
   "difficulty": "intermediate",
   "targetRoles": [
@@ -113,9 +113,14 @@
   },
   "differentials": [
     {
-      "id": "stroke",
-      "name": "缺血性腦中風",
-      "mustNotMiss": false
+      "id": "viral-encephalitis",
+      "name": "病毒性腦炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "subarachnoid-hemorrhage",
+      "name": "蜘蛛膜下腔出血",
+      "mustNotMiss": true
     },
     {
       "id": "dengue",
@@ -123,14 +128,9 @@
       "mustNotMiss": false
     },
     {
-      "id": "cap",
-      "name": "社區型肺炎",
-      "mustNotMiss": false
-    },
-    {
-      "id": "thyroid_storm",
-      "name": "甲狀腺風暴",
-      "mustNotMiss": false
+      "id": "sepsis-dic",
+      "name": "敗血症合併 DIC",
+      "mustNotMiss": true
     }
   ],
   "diagnosis": {
@@ -151,7 +151,7 @@
       "priority": "essential",
       "cost": 15,
       "result": "WBC 19,400 /μL (↑↑ 嗜中性球 91%)，CRP 21.5 mg/dL (↑↑↑)。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "interpretation": "白血球與 CRP 顯著上升支持細菌感染，但正常值不能排除腦膜炎。"
     },
     {
       "id": "biochem",
@@ -160,7 +160,7 @@
       "priority": "essential",
       "cost": 20,
       "result": "血糖 110 mg/dL，乳酸 3.4 mmol/L (↑)，肝腎功能正常。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "interpretation": "乳酸上升提示灌流不足；血糖供腦脊髓液糖比值判讀。"
     },
     {
       "id": "urine",
@@ -169,7 +169,7 @@
       "priority": "optional",
       "cost": 15,
       "result": "尿液常規檢查正常。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "正常結果不支持泌尿道感染為發燒來源。"
     },
     {
       "id": "ecg",
@@ -178,7 +178,7 @@
       "priority": "optional",
       "cost": 15,
       "result": "竇性心搏過速。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "竇性心搏過速與發燒、敗血症反應相符。"
     },
     {
       "id": "cxr",
@@ -187,47 +187,82 @@
       "priority": "optional",
       "cost": 20,
       "result": "肺部無明顯浸潤。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "無浸潤降低肺炎為感染源的可能。"
     },
     {
       "id": "imaging",
-      "name": "進階影像 (超音波/CT/穿刺)",
+      "name": "血液培養、腦部 CT 與腰椎穿刺",
       "category": "imaging",
       "priority": "essential",
       "cost": 25,
-      "result": "【腦部 CT + 腰椎穿刺】腦部 CT 無顱內出血或佔位病變；腦脊髓液 (CSF) 呈混濁狀、白血球 2,400/μL (多形核為主)、葡萄糖極低、蛋白質顯著升高。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "result": "血液培養已抽取；腦部 CT 無顱內出血或佔位，腰椎穿刺腦脊髓液混濁、白血球 2,400/μL（多形核為主）、葡萄糖極低、蛋白質顯著升高。",
+      "interpretation": "典型細菌性腦膜炎腦脊髓液；若 CT／腰椎穿刺會延誤治療，必須先抽血培養並給抗生素，不可等待檢查。"
     }
   ],
   "management": {
     "immediate": [
-      "抽血培養後【切勿延誤】，立即靜脈給予經驗性廣效抗生素（如 Ceftriaxone + Vancomycin）並合併類固醇 (Dexamethasone) 減少神經後遺症。"
+      "立即飛沫隔離、監測 ABC 與意識；抽血液培養後切勿延誤，儘速靜脈經驗性廣效抗生素（如 ceftriaxone 加 vancomycin，依年齡、免疫與院內抗藥性調整）。",
+      "類固醇 dexamethasone 依指引在首劑抗生素前或同時評估給予（尤其疑似肺炎鏈球菌時），不可為等類固醇延誤抗生素。",
+      "評估休克與 DIC、依法通報；若為腦膜炎雙球菌，評估密切接觸者預防性抗生素。"
     ],
-    "avoid": [],
+    "avoid": [
+      "不要因等待 CT 或腰椎穿刺延誤抗生素",
+      "意識差、局灶徵象或抽搐時未評估禁忌即腰椎穿刺",
+      "不要只以退燒藥觀察紫斑與頸僵硬"
+    ],
     "consultation": [
       "神經內科 / 感染科"
     ],
-    "disposition": "待依新版玩法與臨床 review 補齊",
-    "followUp": [],
+    "disposition": "加護病房監測意識、灌流與併發症，感染科與神經內科共同照護。",
+    "followUp": [
+      "培養與藥敏回報後調整抗生素",
+      "聽力與神經後遺症評估、疫苗狀態檢視"
+    ],
     "redFlags": [
-      "典型三聯徵：高燒、劇烈頭痛/頸部僵硬、意識改變",
-      "畏光、Kernig/Brudzinski 徵象陽性與皮膚紫斑",
-      "腦脊髓液混濁、高白血球與低糖"
+      "意識惡化、抽搐或瞳孔不等",
+      "紫斑快速擴大、血壓下降",
+      "呼吸困難或尿量減少"
     ]
   },
-  "explanation": "細菌性腦膜炎為致命性中樞神經感染急症，常見致病菌為腦膜炎雙球菌或肺炎鏈球菌，病程進展極快。",
+  "explanation": "高燒、劇烈頭痛、頸僵硬、畏光、意識改變與不褪色紫斑，合併腦脊髓液多形核白血球顯著上升與低糖，符合細菌性腦膜炎（紫斑提示腦膜炎雙球菌可能）。病毒性腦炎、蜘蛛膜下腔出血與敗血症 DIC 為 must-not-miss。核心是隔離、血培養後立即抗生素、類固醇時機評估與加護監測，檢查不可延誤治療。",
   "scoring": {
     "actionPoints": 100
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "About Bacterial Meningitis",
+      "publisher": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/meningitis/about/bacterial-meningitis.html",
+      "sourceRegion": "us",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31",
+      "license": "see source",
+      "notes": "美國 CDC 細菌性腦膜炎資料支持症狀、傳播隔離與緊急治療原則；病例為合成原創敘述。"
+    }
+  ],
   "provenance": {
     "origin": "migrated-prototype",
     "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
     "deidentified": true
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核 pass（非真人醫師審核）：感染／神經視角：隔離、立即抗生素與鑑別修正後通過。"
+  },
+  "difficultyLevel": "L2",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "neurology",
+    "ophthalmology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

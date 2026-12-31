@@ -18,9 +18,9 @@
   "patient": {
     "ageRange": [
       0,
-      0
+      1
     ],
-    "sex": "any",
+    "sex": "male",
     "background": [],
     "medications": [],
     "allergies": []
@@ -235,7 +235,8 @@
     "immediate": [
       "先禁食、靜脈補液並矯正電解質與鹼中毒。",
       "小兒外科評估幽門切開手術時機，矯正後再手術。",
-      "監測尿量、體重與電解質變化。"
+      "監測尿量、體重與電解質變化。",
+      "補液以等張含氯液體矯正低氯低鉀鹼中毒，尿量恢復後再補鉀；電解質矯正前勿麻醉手術"
     ],
     "avoid": [
       "不要未矯正電解質就直接手術",
@@ -275,9 +276,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未使用真實病患資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（pediatrics視角，L2）：初審revise，修正後複審pass。性別/年齡一致化；補含氯補液與尿量後補鉀、矯正前勿手術。來源判斷：台大兒童外科服務頁，註明處置原則。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "pediatrics",
+  "secondarySpecialties": [
+    "surgery"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

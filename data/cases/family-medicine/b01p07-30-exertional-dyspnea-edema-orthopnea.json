@@ -1,0 +1,305 @@
+{
+  "id": "b01p07-30-exertional-dyspnea-edema-orthopnea",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "活動喘、夜間端坐呼吸與下肢水腫",
+  "chiefComplaint": "爬樓梯喘，夜間需墊高枕頭，腳腫",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "family-medicine",
+    "nephrology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "typical",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "cardiology",
+    "family-medicine",
+    "L1",
+    "typical"
+  ],
+  "patient": {
+    "ageRange": [
+      68,
+      80
+    ],
+    "sex": "male",
+    "background": [
+      "高血壓",
+      "冠心症"
+    ],
+    "medications": [
+      "降壓藥",
+      "抗血小板藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "68至80歲病患，爬樓梯喘，夜間需墊高枕頭，腳腫。",
+    "vitals": {
+      "temp": [
+        36.5,
+        36.9
+      ],
+      "hr": [
+        90,
+        102
+      ],
+      "sbp": [
+        140,
+        156
+      ],
+      "dbp": [
+        83,
+        93
+      ],
+      "spo2": [
+        92,
+        95
+      ],
+      "rr": [
+        20,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "爬一層樓喘，夜間平躺更喘，需坐起"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩週體重增加、腳腫，鹽分攝取增加"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、冠心症，曾心肌梗塞"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "近期自行停用部分藥物"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛、無發燒，夜尿增加"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓高、心跳快、血氧略低，肺底囉音"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部肝臟輕微腫大"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "頸靜脈怒張，下肢凹陷性水腫"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "慢性阻塞性肺病惡化",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘與咳嗽"
+      ],
+      "opposingFeatures": [
+        "端坐呼吸、水腫與影像充血支持心衰竭"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘與咳嗽"
+      ],
+      "opposingFeatures": [
+        "無發燒，雙側充血與水腫"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "貧血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "疲倦活動喘"
+      ],
+      "opposingFeatures": [
+        "水腫與肺充血無法單獨解釋"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "腎病症候群",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "水腫"
+      ],
+      "opposingFeatures": [
+        "呼吸症狀與心臟影像支持心衰竭"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "exertional-dyspnea-edema-orthopnea",
+    "name": "慢性心臟衰竭急性惡化",
+    "englishName": "Acute decompensation of chronic heart failure",
+    "keyClues": [
+      "活動喘與端坐呼吸",
+      "下肢水腫與體重增加",
+      "利鈉胜肽上升與肺充血"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "利鈉胜肽",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "明顯上升",
+      "interpretation": "支持心衰竭但需結合臨床與腎功能"
+    },
+    {
+      "id": "test-2",
+      "name": "心電圖",
+      "category": "electrocardiography",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "舊心肌梗塞變化，無急性ST上升",
+      "interpretation": "尋找誘因與缺血"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "心臟擴大與肺充血",
+      "interpretation": "支持體液過載"
+    },
+    {
+      "id": "test-4",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "左心室收縮功能下降",
+      "interpretation": "分型與長期治療依據"
+    },
+    {
+      "id": "test-5",
+      "name": "腎功能、電解質與血紅素",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 90,
+      "result": "腎功能輕度異常",
+      "interpretation": "治療安全與共病評估"
+    },
+    {
+      "id": "test-6",
+      "name": "體重與體液狀態紀錄",
+      "category": "monitoring",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "短期體重明顯增加",
+      "interpretation": "追蹤利尿反應"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估氧氣需求與呼吸窘迫，監測血壓尿量",
+      "討論利尿治療與鹽分體液管理",
+      "尋找感染、缺血、心律不整與停藥等誘因",
+      "出院前優化長期心衰竭治療與自我監測教育"
+    ],
+    "disposition": "門診當日急診評估，呼吸不穩或低血氧住院",
+    "consultation": [
+      "心臟內科",
+      "營養師"
+    ],
+    "followUp": [
+      "體重、血壓、腎功能與電解質追蹤",
+      "藥物依從性與低鹽飲食"
+    ],
+    "redFlags": [
+      "平躺無法呼吸或血氧下降",
+      "胸痛、心悸或昏厥",
+      "尿量減少或體重快速增加"
+    ],
+    "avoid": [
+      "只給止咳藥而忽略體液過載",
+      "利尿後不追蹤腎功能與電解質"
+    ]
+  },
+  "explanation": "活動喘、端坐呼吸、水腫與體重增加是心衰竭惡化典型組合。決策包括體液移除、誘因尋找與長期治療優化，而非只處理咳嗽。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "JCS/JHFS 2021 Guideline Focused Update on Diagnosis and Treatment of Acute and Chronic Heart Failure",
+      "publisher": "Japanese Circulation Society / Japanese Heart Failure Society",
+      "url": "https://www.jstage.jst.go.jp/article/circj/85/12/85_CJ-21-0431/_html/-char/en",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31 (batch 1 part 07): pass after re-review. 逐案審核通過：病史/理學/生命徵象一致，鑑別含 must-not-miss，處置與 disposition 安全，來源與診斷對應。 Not human-reviewed."
+  }
+}

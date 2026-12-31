@@ -1,0 +1,302 @@
+{
+  "id": "b01p06-033-childhood-asthma",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "半夜咳喘的小朋友",
+  "chiefComplaint": "反覆夜咳、運動後喘鳴",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "pediatrics",
+  "secondarySpecialties": [
+    "pulmonology",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "pediatrics",
+    "childhood-asthma",
+    "wheeze"
+  ],
+  "patient": {
+    "ageRange": [
+      6,
+      9
+    ],
+    "sex": "male",
+    "background": [
+      "異位性皮膚炎"
+    ],
+    "medications": [
+      "緩解吸入劑"
+    ],
+    "allergies": [
+      "塵蟎"
+    ]
+  },
+  "presentation": {
+    "initial": "7歲男童感冒後咳喘，過去多次夜間醒來，父母有過敏史。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.2
+      ],
+      "hr": [
+        96,
+        114
+      ],
+      "sbp": [
+        96,
+        112
+      ],
+      "dbp": [
+        56,
+        70
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "夜咳、喘鳴、運動後胸悶"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "反覆數月，感冒與塵蟎誘發"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "異位性皮膚炎與家族過敏"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "幼兒園感冒接觸"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒或生長遲緩"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "輕度喘鳴，無明顯呼吸窘迫"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚活潑"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚濕疹，無杵狀指"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "childhood-asthma",
+      "name": "兒童氣喘",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "反覆喘鳴夜咳與過敏背景"
+      ],
+      "opposingFeatures": [
+        "需評估控制程度"
+      ]
+    },
+    {
+      "id": "viral-respiratory-infection",
+      "name": "病毒呼吸道感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "感冒後咳嗽"
+      ],
+      "opposingFeatures": [
+        "反覆夜咳與運動誘發"
+      ]
+    },
+    {
+      "id": "foreign-body",
+      "name": "呼吸道異物",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "兒童喘鳴"
+      ],
+      "opposingFeatures": [
+        "雙側喘鳴且病程反覆"
+      ]
+    },
+    {
+      "id": "gastroesophageal-reflux",
+      "name": "胃食道逆流",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "夜咳"
+      ],
+      "opposingFeatures": [
+        "喘鳴與過敏背景"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "childhood-asthma",
+    "name": "兒童氣喘",
+    "englishName": "Childhood asthma",
+    "keyClues": [
+      "反覆喘鳴",
+      "夜咳",
+      "過敏背景"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "症狀控制評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "夜間症狀與緩解劑使用頻繁",
+      "interpretation": "控制不佳"
+    },
+    {
+      "id": "test-2",
+      "name": "肺量計（可配合時）",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "阻塞型且支氣管擴張後改善",
+      "interpretation": "支持氣喘"
+    },
+    {
+      "id": "test-3",
+      "name": "血氧與呼吸評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輕度下降，無窘迫",
+      "interpretation": "急性嚴重度"
+    },
+    {
+      "id": "test-4",
+      "name": "過敏評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "塵蟎敏感",
+      "interpretation": "環境控制"
+    },
+    {
+      "id": "test-5",
+      "name": "吸入技巧與間隔器檢查",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "技巧需修正",
+      "interpretation": "治療效果關鍵"
+    },
+    {
+      "id": "test-6",
+      "name": "生長與疫苗狀態",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "生長正常，疫苗大致完整",
+      "interpretation": "整體兒童照護"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依嚴重度緩解症狀並評估控制藥物",
+      "教導間隔器技巧與氣喘行動計畫",
+      "減少塵蟎與菸煙暴露"
+    ],
+    "disposition": "門診追蹤；呼吸窘迫轉急診",
+    "consultation": [
+      "小兒科",
+      "小兒過敏氣喘科"
+    ],
+    "followUp": [
+      "症狀、夜醒、緩解劑使用與生長追蹤"
+    ],
+    "avoid": [
+      "只在發作時用緩解劑",
+      "忽略吸入技巧"
+    ],
+    "redFlags": [
+      "說話困難、嘴唇發紫或嗜睡",
+      "緩解劑效果短暫"
+    ]
+  },
+  "explanation": "兒童反覆喘鳴、夜咳與過敏背景指向氣喘，需控制治療、吸入技巧與行動計畫。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Asthma Care Quick Reference: Diagnosing and Managing Asthma (NAEPP Expert Panel Report 3)",
+      "publisher": "National Heart, Lung, and Blood Institute",
+      "url": "https://www.nhlbi.nih.gov/files/docs/guidelines/asthma_qrg.pdf",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 反覆夜咳喘鳴過敏背景；間隔器技巧、行動計畫、控制藥物評估。修正/問題：來源為學會出版品列表頁，換 NHLBI 氣喘診治指引。來源：換後直接對應。Not human-reviewed."
+  }
+}

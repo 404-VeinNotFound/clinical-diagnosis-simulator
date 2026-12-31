@@ -1,0 +1,301 @@
+{
+  "id": "b01p10-15-symmetric-small-joint-swelling",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "雙手小關節腫痛與晨僵",
+  "chiefComplaint": "「我早上手指僵硬很久，雙手小關節腫，扣鈕扣變困難。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "rheumatology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "晨僵",
+    "小關節腫痛"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      58
+    ],
+    "sex": "female",
+    "background": [
+      "無已知慢性病"
+    ],
+    "medications": [
+      "偶爾使用止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我早上手指僵硬很久，雙手小關節腫，扣鈕扣變困難。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.1
+      ],
+      "hr": [
+        72,
+        90
+      ],
+      "sbp": [
+        112,
+        136
+      ],
+      "dbp": [
+        66,
+        86
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        13,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "雙手近端指間與掌指關節腫痛，晨僵明顯，握力下降。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "症狀持續數月，逐漸影響工作與扣鈕扣。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無肝炎、結核或懷孕計畫已詢問，待檢測確認。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新感染、旅遊或外傷。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "疲倦，無皮疹、眼乾或口腔潰瘍。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺無異常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無淋巴結腫大。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，握力下降。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "雙手小關節滑膜腫脹，無明顯變形或皮疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "osteoarthritis",
+      "name": "退化性關節炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "手指疼痛常見"
+      ],
+      "opposingFeatures": [
+        "晨僵久、關節腫與對稱性較支持發炎性關節炎"
+      ]
+    },
+    {
+      "id": "systemic-lupus-erythematosus",
+      "name": "全身性紅斑狼瘡",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "可有關節痛與自體抗體"
+      ],
+      "opposingFeatures": [
+        "無皮疹、口腔潰瘍或腎炎症狀，仍需檢測區分"
+      ]
+    },
+    {
+      "id": "viral-arthritis",
+      "name": "病毒性關節炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "可造成多關節痛"
+      ],
+      "opposingFeatures": [
+        "症狀持續數月且有滑膜腫脹"
+      ]
+    },
+    {
+      "id": "gout",
+      "name": "痛風",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "急性關節痛可相似"
+      ],
+      "opposingFeatures": [
+        "多為單一關節劇痛，非對稱小關節晨僵"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "early-rheumatoid-arthritis",
+    "name": "早期類風濕性關節炎",
+    "englishName": "Early rheumatoid arthritis",
+    "keyClues": [
+      "對稱性小關節腫痛",
+      "晨僵時間長",
+      "自體抗體與發炎指標支持"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "發炎指標",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "發炎指標上升。",
+      "interpretation": "支持全身發炎並供追蹤。"
+    },
+    {
+      "id": "test-2",
+      "name": "類風濕因子與抗環瓜氨酸抗體",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "抗環瓜氨酸抗體陽性。",
+      "interpretation": "提高類風濕性關節炎可能性，需結合臨床。"
+    },
+    {
+      "id": "test-3",
+      "name": "手部 X 光或超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "滑膜增厚，未見明顯侵蝕。",
+      "interpretation": "早期影像可協助確認滑膜炎與基準損傷。"
+    },
+    {
+      "id": "test-4",
+      "name": "血液常規、肝腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "治療前基準大致正常。",
+      "interpretation": "免疫調節藥物需監測血球與肝腎。"
+    },
+    {
+      "id": "test-5",
+      "name": "肝炎與結核篩檢評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "依計畫藥物由專科安排。",
+      "interpretation": "降低免疫抑制後再活化風險。"
+    },
+    {
+      "id": "test-6",
+      "name": "懷孕與疫苗狀態評估",
+      "category": "clinical",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "已詢問懷孕計畫與疫苗史。",
+      "interpretation": "部分藥物對懷孕與疫苗有重要限制。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "儘早轉介風濕免疫科，討論疾病修飾治療與達標追蹤。",
+      "治療前完成感染篩檢、血球肝腎基準、懷孕與疫苗評估。",
+      "衛教關節保護、運動、戒菸與心血管風險管理。"
+    ],
+    "avoid": [
+      "不要只用止痛藥拖延而錯過早期治療。",
+      "不要自行購買免疫抑制藥物。"
+    ],
+    "consultation": [
+      "風濕免疫科",
+      "家醫科"
+    ],
+    "disposition": "門診追蹤；若單一關節劇痛發燒，立即評估感染。",
+    "followUp": [
+      "追蹤關節腫痛、發炎指標、藥物不良反應與功能。",
+      "定期心血管、骨質與感染風險評估。"
+    ],
+    "redFlags": [
+      "單一關節紅腫劇痛合併發燒",
+      "咳嗽、呼吸困難或黃疸",
+      "懷孕或計畫懷孕"
+    ]
+  },
+  "explanation": "對稱性小關節滑膜腫痛、長時間晨僵與抗環瓜氨酸抗體陽性，符合早期類風濕性關節炎。重點是儘早風濕免疫科治療、治療前感染與懷孕安全篩檢，並以達標策略追蹤關節與全身風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2024 Update of the Japan College of Rheumatology Clinical Practice Guidelines for the Management of Rheumatoid Arthritis",
+      "publisher": "Japan College of Rheumatology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39820350/",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「早期類風濕性關節炎」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（rheumatology/family-medicine視角，L2）：初審revise，修正後重審pass。難度L3→L2：對稱小關節滑膜炎、長晨僵、anti-CCP陽性為標準早期RA判讀。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

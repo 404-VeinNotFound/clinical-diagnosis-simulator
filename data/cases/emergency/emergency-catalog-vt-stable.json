@@ -2,7 +2,7 @@
   "id": "emergency-catalog-vt-stable",
   "version": 1,
   "setting": "emergency",
-  "title": "心悸胸痛、血壓邊緣，心跳寬而快",
+  "title": "心悸胸痛低血壓、心跳寬而快",
   "chiefComplaint": "「心跳很快又胸痛，頭暈站不穩。」",
   "difficulty": "advanced",
   "targetRoles": [
@@ -241,13 +241,14 @@
   ],
   "management": {
     "immediate": [
-      "立即監測、貼上電擊貼片並建立靜脈通路，緊急會診心臟內科。",
-      "血壓邊緣或惡化時準備同步電擊；穩定時依專科指示評估抗心律不整藥物。",
-      "矯正鉀、鎂等電解質，評估急性缺血誘因與後續裝置治療需求。"
+      "立即監測、貼上電擊貼片並建立靜脈通路，緊急會診心臟內科",
+      "本案合併胸痛、血壓邊緣偏低與皮膚濕冷，屬不穩定寬 QRS 心搏過速：立即同步電擊（可行時先鎮靜），勿以藥物試驗延誤",
+      "電擊後矯正鉀、鎂等電解質，評估急性缺血誘因、抗心律不整藥與後續裝置治療需求"
     ],
     "avoid": [
       "不要把寬 QRS 心搏過速預設為上心室來源而給予鈣離子通道阻斷劑",
-      "不穩定時不要延誤電擊"
+      "不穩定時不要延誤電擊",
+      "避免 verapamil/diltiazem 或 adenosine 延誤不穩定心室頻脈的同步電擊"
     ],
     "consultation": [
       "心臟內科（電生理）",
@@ -264,21 +265,18 @@
       "心律轉為更不規則或停止"
     ]
   },
-  "explanation": "既往梗塞與心衰竭背景下，規則寬 QRS 快速心律合併房室分離，應視為心室頻脈處理。上心室頻脈伴差異傳導、高血鉀與預激合併心房顫動皆為鑑別，但誤判並給錯藥物可能致命。核心是監測、備妥電擊、專科會診與矯正誘因。",
+  "explanation": "既往梗塞與心衰竭背景下，規則寬 QRS 快速心律合併房室分離，應視為心室頻脈處理；合併胸痛與低血壓屬不穩定，須立即同步電擊。上心室頻脈伴差異傳導、高血鉀與預激合併心房顫動皆為鑑別，但誤判並給錯藥物可能致命。核心是監測、立即電擊、專科會診與矯正誘因。",
   "scoring": {
     "actionPoints": 100
   },
   "sources": [
     {
-      "title": "2019 台灣急診醫學會可信賴專業活動(EPAs)第一版",
-      "publisher": "台灣急診醫學會",
-      "url": "https://tsem.blob.core.windows.net/newscontainer/%E5%8F%B0%E7%81%A3%E6%80%A5%E8%A8%BA%E9%86%AB%E5%AD%B8%E6%9C%83EPAs(%E5%85%AC%E5%91%8A).pdf",
-      "sourceRegion": "taiwan",
-      "country": "Taiwan",
-      "evidenceType": "medical-society",
-      "accessedAt": "2026-12-20",
-      "license": "待查核",
-      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+      "title": "JCS/JHRS 2024 Guideline Focused Update on Management of Cardiac Arrhythmias",
+      "publisher": "Japanese Circulation Society / Japanese Heart Rhythm Society",
+      "url": "https://www.jstage.jst.go.jp/article/circj/advpub/0/advpub_CJ-24-0073/_html/-char/en",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
     }
   ],
   "provenance": {
@@ -287,8 +285,22 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（cardiology視角，L4）：初審revise，修正後複審pass。標題與處置修正為不穩定 VT 立即同步電擊；來源 EPA 泛用改日本心律指引。來源判斷：日本心律指引對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
+  },
+  "difficultyLevel": "L4",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

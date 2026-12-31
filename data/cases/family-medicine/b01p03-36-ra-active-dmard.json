@@ -1,0 +1,278 @@
+{
+  "id": "b01p03-36-ra-active-dmard",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "類風濕關節炎活動需調整 DMARD",
+  "chiefComplaint": "手腕手指對稱腫痛晨僵，治療後仍腫痛、發炎指數高",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "rheumatology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "類風濕關節炎",
+    "DMARD"
+  ],
+  "patient": {
+    "ageRange": [
+      38,
+      68
+    ],
+    "sex": "female",
+    "background": [
+      "類風濕關節炎"
+    ],
+    "medications": [
+      "methotrexate"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "手腕手指對稱腫痛晨僵，治療後仍腫痛、發炎指數高",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "雙手腕與手指腫痛，晨僵超過一小時"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數月活動，疲倦與握力下降"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "類風濕關節炎使用MTX"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊，近期無感染"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無皮疹、口腔潰瘍或單關節高熱"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "近端指間與掌指關節對稱腫脹壓痛"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "osteoarthritis",
+      "name": "退化性關節炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "sle",
+      "name": "全身性紅斑狼瘡",
+      "mustNotMiss": false
+    },
+    {
+      "id": "psoriatic-arthritis",
+      "name": "乾癬性關節炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "septic-arthritis",
+      "name": "化膿性關節炎",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "ra-active",
+    "name": "活動性類風濕關節炎",
+    "englishName": "Active Rheumatoid Arthritis",
+    "keyClues": [
+      "對稱小關節腫痛與晨僵",
+      "發炎指標與自體抗體陽性",
+      "DMARD治療後仍達不到目標"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "關節評估",
+      "category": "other",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "多關節腫痛，活動度評分高",
+      "interpretation": "治療目標未達"
+    },
+    {
+      "id": "test-2",
+      "name": "發炎指標",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "CRP與ESR上升",
+      "interpretation": "疾病活動"
+    },
+    {
+      "id": "test-3",
+      "name": "類風濕因子與抗CCP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "陽性",
+      "interpretation": "診斷支持"
+    },
+    {
+      "id": "test-4",
+      "name": "手部X光或超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "滑膜炎與早期侵蝕",
+      "interpretation": "結構損傷"
+    },
+    {
+      "id": "test-5",
+      "name": "血球肝腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "DMARD安全監測",
+      "interpretation": "調整治療前"
+    },
+    {
+      "id": "test-6",
+      "name": "感染與疫苗評估",
+      "category": "other",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "進階免疫治療前篩檢",
+      "interpretation": "安全性"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "風濕科依達標治療原則調整DMARD或生物製劑",
+      "短期症狀控制並安排職能治療與運動",
+      "監測感染、血球與肝腎功能，更新疫苗"
+    ],
+    "avoid": [
+      "單一關節高熱腫痛勿只當RA活動",
+      "勿自行停用DMARD或長期類固醇",
+      "考慮JAK抑制劑前需評估心血管與惡性腫瘤風險"
+    ],
+    "consultation": [
+      "風濕免疫科",
+      "復健科"
+    ],
+    "disposition": "門診密切追蹤",
+    "followUp": [
+      "疾病活動度定期評估",
+      "心血管與骨鬆共病篩檢"
+    ],
+    "redFlags": [
+      "發燒關節劇痛",
+      "咳嗽喘",
+      "黃疸"
+    ]
+  },
+  "explanation": "類風濕關節炎治療採達標策略，持續滑膜炎會造成侵蝕與失能。調整免疫治療前需排除感染並完成安全篩檢。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "EULAR Recommendations for the Management of Rheumatoid Arthritis with Synthetic and Biological DMARDs: 2022 Update",
+      "publisher": "EULAR / Annals of the Rheumatic Diseases",
+      "url": "https://ard.eular.org/article/S0003-4967(24)08619-9/fulltext",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（AI專家審核，非真人人工醫學審核）。專科視角：風濕免疫科。初審：pass（僅微調）。修正：僅微調：補JAK抑制劑心血管/惡性腫瘤風險評估。理由：對稱小關節腫痛晨僵、發炎指標高與MTX未達標符合活動性RA；達標治療與感染篩檢正確。"
+  }
+}

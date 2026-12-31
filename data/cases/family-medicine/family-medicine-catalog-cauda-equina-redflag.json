@@ -4,7 +4,7 @@
   "setting": "family-medicine",
   "title": "下背痛合併尿滯留與鞍部麻木",
   "chiefComplaint": "「下背痛好幾天，現在尿不出來，屁股周圍麻麻的，雙腿也無力。」",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "targetRoles": [
     "physician",
     "nurse",
@@ -36,7 +36,7 @@
     "vitals": {
       "temp": [
         36.4,
-        37.0
+        37
       ],
       "hr": [
         88,
@@ -202,11 +202,11 @@
       "id": "family-medicine-catalog-cauda-equina-redflag-inv-3",
       "name": "肛門張力評估",
       "category": "clinical",
-      "priority": "essential",
+      "priority": "useful",
       "cost": 10,
       "timeMinutes": 10,
       "result": "張力減弱。",
-      "interpretation": "支持骶神經受累。"
+      "interpretation": "張力減弱支持診斷，但正常不能排除馬尾症候群，不得延誤MRI與轉診。"
     },
     {
       "id": "family-medicine-catalog-cauda-equina-redflag-inv-4",
@@ -268,14 +268,14 @@
   "explanation": "下背痛合併尿滯留、鞍部麻木、雙腿無力是馬尾症候群紅旗，需立即急診 MRI 與外科評估。膀胱功能障礙與鞍部感覺缺損是關鍵，延誤可能造成永久神經損傷。",
   "sources": [
     {
-      "title": "Low back pain and sciatica: management (NICE NG59 scope)",
-      "publisher": "National Institute for Health and Care Excellence",
-      "url": "https://www.nice.org.uk/guidance/NG59/documents/low-back-pain-and-sciatica-final-scope2",
-      "sourceRegion": "global",
-      "evidenceType": "guideline",
-      "accessedAt": "2026-12-20",
-      "country": "Global",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+      "title": "Cauda Equina and Conus Medullaris Syndromes",
+      "publisher": "StatPearls / NCBI Bookshelf (National Library of Medicine)",
+      "url": "https://preview.ncbi.nlm.nih.gov/books/NBK537200/",
+      "sourceRegion": "us",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-31",
+      "notes": "直接支持馬尾症候群：背痛、雙腿無力、膀胱功能障礙、鞍部麻木與肛門張力減弱；緊急MRI、膀胱殘尿測量、立即神經外科／骨科會診與手術減壓評估。病例為合成原創。",
+      "country": "United States"
     }
   ],
   "provenance": {
@@ -284,9 +284,24 @@
     "transformationNotes": "由查證目錄主題與來源事實合成原創病例，未使用真實病患資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、藥物原則與來源適切性。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill) — not a human physician"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：原 reject（來源錯置／不可信）→ 換上允許地區直接來源並完成臨床修正後複審 pass。骨科脊椎／神經外科視角：紅旗組合完整，立即急診、MRI與外科評估正確，未以門診觀察延誤。 難度 L2 / orthopedics 適當。非真人醫師人工審核。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "orthopedics",
+  "secondarySpecialties": [
+    "urology",
+    "neurology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

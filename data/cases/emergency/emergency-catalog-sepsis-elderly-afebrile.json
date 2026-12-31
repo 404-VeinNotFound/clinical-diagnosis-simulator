@@ -4,7 +4,7 @@
   "setting": "emergency",
   "title": "高齡譫妄跌倒尿少",
   "chiefComplaint": "家屬：「她今天整個人糊塗了，還跌倒，尿也很少，可是沒有發燒。」",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "targetRoles": [
     "physician",
     "nurse",
@@ -35,7 +35,7 @@
     "initial": "八十多歲長者自昨日起嗜睡譫妄、食慾差並跌倒一次，尿量明顯減少；體溫不高但心跳呼吸偏快，家屬擔心是否中風。",
     "vitals": {
       "temp": [
-        36.0,
+        36,
         37.2
       ],
       "hr": [
@@ -123,22 +123,46 @@
     {
       "id": "emergency-catalog-sepsis-elderly-afebrile-diff-1",
       "name": "中風",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "中風可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "emergency-catalog-sepsis-elderly-afebrile-diff-2",
       "name": "低血糖",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低血糖可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "emergency-catalog-sepsis-elderly-afebrile-diff-3",
       "name": "脫水",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "脫水可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "emergency-catalog-sepsis-elderly-afebrile-diff-4",
       "name": "藥物副作用",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "藥物副作用可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     }
   ],
   "diagnosis": {
@@ -257,9 +281,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（非真人醫師）2026-12-31：以 infectious-disease 視角逐案審核，revise 修正後複審 pass。臨床一致性、鑑別、檢查、處置與來源對應通過。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "neurology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

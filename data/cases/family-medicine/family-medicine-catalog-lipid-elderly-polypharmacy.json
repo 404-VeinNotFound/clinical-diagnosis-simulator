@@ -192,12 +192,12 @@
     },
     {
       "id": "investigation-2",
-      "name": "肝腎功能",
+      "name": "肝腎功能與 CK",
       "category": "laboratory",
       "priority": "essential",
       "cost": 15,
       "timeMinutes": 60,
-      "result": "腎功能輕度下降，肝功能正常。",
+      "result": "腎功能輕度下降，肝功能正常，CK 未明顯上升（無橫紋肌溶解證據）。",
       "interpretation": "評估用藥安全性。"
     },
     {
@@ -244,11 +244,13 @@
   "management": {
     "immediate": [
       "以共享決策區分初級/次級預防，評估續用、減量或停用statin的利弊",
-      "全面藥物檢視與減藥評估，介入營養、肌力訓練與防跌"
+      "全面藥物檢視與減藥評估，介入營養、肌力訓練與防跌",
+      "肌肉痠痛先查 CK、甲狀腺與交互作用藥物；若決定停用，約定停藥試驗期間與功能／症狀再評估，而非無限期自行停藥"
     ],
     "avoid": [
       "避免自行突然停所有慢性病藥物",
-      "避免鎮靜藥與多重交互作用疊加"
+      "避免鎮靜藥與多重交互作用疊加",
+      "避免僅因年齡或單一 LDL 數值決定續用／停用（76 歲以上初級預防證據不足，須共享決策）"
     ],
     "consultation": [
       "老年醫學科",
@@ -270,14 +272,13 @@
   },
   "sources": [
     {
-      "title": "Hypertension, Cardiovascular, Diabetes and Obesity Prevention and Management Guidelines",
-      "publisher": "World Health Organization",
-      "url": "https://extranet.who.int/ncdccs/Data/COK_D1_NCD%20guidelines%20Green%20book%202013%20final%20no%20cover.pdf",
-      "sourceRegion": "global",
-      "country": "International",
+      "title": "Statin Use for the Primary Prevention of Cardiovascular Disease in Adults: USPSTF Recommendation (August 2022)",
+      "publisher": "U.S. Preventive Services Task Force",
+      "url": "https://www.uspreventiveservicestaskforce.org/home/getfilebytoken/6dqHx6xQGq9GUv92rZUf2q",
+      "sourceRegion": "us",
       "evidenceType": "guideline",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、必要檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+      "accessedAt": "2026-12-31",
+      "notes": "直接支持 76 歲以上初級預防 statin 證據不足（I statement）、須個別化共享決策；本案為初級預防脈絡，不得套用次級預防續用邏輯。 病例為合成原創，未複製來源原文。"
     }
   ],
   "provenance": {
@@ -286,8 +287,23 @@
     "transformationNotes": "由查證目錄（catalog）主題合成原創病例，病患敘述、檢查結果與數值皆為教學用虛構，未使用真實病患資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置建議。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill) — not a human physician"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：reject-fix-3 修正後複審 pass（L4／family-medicine）。已換直接允許地區來源並修正臨床細節，詳見 docs/reviews/reject-fix-3.md。非真人醫師人工審核，不得宣稱人工 reviewed。"
+  },
+  "difficultyLevel": "L4",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "endocrinology",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

@@ -7,8 +7,8 @@
   "difficulty": "intermediate",
   "patient": {
     "ageRange": [
-      5,
-      85
+      18,
+      65
     ],
     "sex": "any",
     "background": [],
@@ -106,14 +106,8 @@
   "differentials": [
     {
       "id": "family-medicine-catalog-acute-urticaria-diff-1",
-      "name": "血管性水腫",
-      "mustNotMiss": true,
-      "supportingFeatures": [
-        "部分症狀與本案重疊，需在鑑別時考慮。"
-      ],
-      "opposingFeatures": [
-        "關鍵病史、分布或檢查結果與本案較不符合，詳見解說。"
-      ]
+      "name": "過敏性休克/血管性水腫",
+      "mustNotMiss": true
     },
     {
       "id": "family-medicine-catalog-acute-urticaria-diff-2",
@@ -226,12 +220,14 @@
     "immediate": [
       "給予第二代抗組織胺緩解搔癢，衛教避免抓抓與熱水刺激。",
       "觀察氣道與血壓，衛教過敏性休克警訊與緊急就醫時機。",
-      "記錄發作前食物、藥物與感染狀況，暫時避免可疑止痛藥並與醫師討論替代方案。"
+      "記錄發作前食物、藥物與感染狀況，暫時避免可疑止痛藥並與醫師討論替代方案。",
+      "若出現呼吸困難、喘鳴、舌喉腫脹或低血壓，立即肌肉注射 epinephrine 並送急診，勿以抗組織胺取代"
     ],
     "disposition": "症狀緩解且無氣道或血壓異常者可返家門診追蹤；出現血管性水腫或呼吸症狀需急診觀察。",
     "avoid": [
       "避免自行服用類固醇或多種抗組織胺疊加。",
-      "避免在未確認前嚴格忌口多種食物。"
+      "避免在未確認前嚴格忌口多種食物。",
+      "避免常規口服類固醇作為急性蕁麻疹首選；避免第一代抗組織胺造成嗜睡（尤其駕駛/高齡）"
     ],
     "consultation": [
       "反覆發作超過六週或合併血管性水腫時轉過敏免疫科／皮膚科"
@@ -249,14 +245,12 @@
   "explanation": "游走性膨疹、單一病灶小於 24 小時消退且不留痕跡，符合急性蕁麻疹，誘因可為食物、藥物或感染，也常找不到原因。血管性水腫為深層腫脹且較不癢，需警戒氣道；接觸性皮膚炎與接觸部位相關；蜂窩性組織炎為固定紅腫熱痛。處置先排除過敏性休克，再以抗組織胺與誘因衛教為主。",
   "sources": [
     {
-      "title": "衛教單張",
-      "publisher": "社團法人臺灣皮膚科醫學會",
-      "url": "https://www.derma.org.tw/member/download.php?t=2",
+      "title": "Taiwanese dermatological association consensus for the definition, classification, diagnosis, and management of urticaria: A 2021 update",
+      "publisher": "Journal of the Formosan Medical Association / DOAJ",
+      "url": "https://doaj.org/article/5e0a75524d95450881c4fb4df17f70c2",
       "sourceRegion": "taiwan",
-      "evidenceType": "medical-society",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與處置原則，病例內容為合成原創敘述。",
-      "country": "Taiwan"
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
     }
   ],
   "provenance": {
@@ -265,9 +259,12 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與檢查結果均為虛構合成，未複製來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容與處置建議。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（dermatology視角，L1）：初審revise，修正後複審pass。難度 L3 改 L1、年齡一致化；來源改台灣蕁麻疹共識；補 epinephrine 警訊。來源判斷：台灣皮膚科共識對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
   },
   "tags": [
     "皮膚",
@@ -279,5 +276,16 @@
     "nurse",
     "other-clinical-staff"
   ],
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L1",
+  "primarySpecialty": "dermatology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

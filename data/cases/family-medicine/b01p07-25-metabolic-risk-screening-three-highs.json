@@ -1,0 +1,302 @@
+{
+  "id": "b01p07-25-metabolic-risk-screening-three-highs",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "健檢血壓血糖血脂同時偏高",
+  "chiefComplaint": "健檢發現血壓、血糖、血脂偏高，腰圍增加",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "cardiology",
+    "endocrinology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "screening",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "family-medicine",
+    "L2",
+    "screening"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      58
+    ],
+    "sex": "male",
+    "background": [
+      "家族心血管疾病",
+      "久坐工作"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "45至58歲病患，健檢發現血壓、血糖、血脂偏高，腰圍增加。",
+    "vitals": {
+      "temp": [
+        36.4,
+        36.8
+      ],
+      "hr": [
+        78,
+        90
+      ],
+      "sbp": [
+        134,
+        150
+      ],
+      "dbp": [
+        85,
+        95
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "無明顯症狀，腰圍與體重逐年增加"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "健檢連續兩年異常"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "父親早發心血管疾病"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "外食、含糖飲料、活動量低、睡眠打鼾"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛、無口渴多尿"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，心肺正常"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部中央肥胖"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無黑棘皮明顯變化，下肢無水腫"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "甲狀腺功能低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "體重增加疲倦"
+      ],
+      "opposingFeatures": [
+        "三高組合與腰圍更指向代謝症候群"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "庫欣氏症候群",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "中央肥胖與高血壓"
+      ],
+      "opposingFeatures": [
+        "無典型皮膚與肌肉徵象"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "單一實驗室誤差",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "健檢異常"
+      ],
+      "opposingFeatures": [
+        "重測與趨勢仍異常"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "藥物誘發代謝異常",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "血糖血脂上升"
+      ],
+      "opposingFeatures": [
+        "無相關藥物史"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "metabolic-risk-screening-three-highs",
+    "name": "代謝症候群合併三高風險",
+    "englishName": "Metabolic syndrome with hypertension, hyperglycemia and dyslipidemia",
+    "keyClues": [
+      "腰圍增加",
+      "血壓血糖血脂同時異常",
+      "心血管風險累積"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血壓重測與居家紀錄",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "多次偏高",
+      "interpretation": "確認高血壓診斷與趨勢"
+    },
+    {
+      "id": "test-2",
+      "name": "空腹血糖與糖化血色素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "糖尿病前期範圍",
+      "interpretation": "決定生活型態與藥物門檻"
+    },
+    {
+      "id": "test-3",
+      "name": "血脂與肝功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "三酸甘油酯高、好膽固醇低",
+      "interpretation": "心血管與脂肪肝風險"
+    },
+    {
+      "id": "test-4",
+      "name": "腎功能與尿白蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "目前正常",
+      "interpretation": "建立器官損傷基準"
+    },
+    {
+      "id": "test-5",
+      "name": "心血管風險評估",
+      "category": "functional",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 90,
+      "result": "整體風險上升",
+      "interpretation": "整合年齡、吸菸、血壓與血脂"
+    },
+    {
+      "id": "test-6",
+      "name": "睡眠呼吸中止篩檢",
+      "category": "functional",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "打鼾與日間嗜睡",
+      "interpretation": "共病會惡化血壓與代謝"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "制定飲食、活動、體重與睡眠的具體目標",
+      "依整體風險討論降壓、降脂與血糖藥物需求",
+      "戒菸與減少含糖飲料、酒精",
+      "安排短期追蹤而非只給衛教單張"
+    ],
+    "disposition": "門診長期追蹤與風險管理",
+    "consultation": [
+      "家醫科",
+      "營養師",
+      "運動或戒菸資源"
+    ],
+    "followUp": [
+      "血壓、血糖、血脂、腰圍與腎功能追蹤",
+      "心血管事件警訊教育"
+    ],
+    "redFlags": [
+      "胸痛、呼吸喘或神經症狀",
+      "血糖症狀明顯或血壓急升",
+      "嚴重頭痛或視力改變"
+    ],
+    "avoid": [
+      "只治療單一數值忽略整體風險",
+      "設定不切實際的極端節食計畫"
+    ]
+  },
+  "explanation": "三高與中央肥胖同時出現代表心血管風險累積。家醫決策是整合風險評估、生活型態與藥物門檻，並以可追蹤目標長期管理。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "預防「三高」有3個技巧",
+      "publisher": "Health Promotion Administration, Ministry of Health and Welfare, Taiwan",
+      "url": "https://www.hpa.gov.tw/4576/15654/n",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31 (batch 1 part 07): pass after re-review. 逐案審核通過：病史/理學/生命徵象一致，鑑別含 must-not-miss，處置與 disposition 安全，來源與診斷對應。 Not human-reviewed."
+  }
+}

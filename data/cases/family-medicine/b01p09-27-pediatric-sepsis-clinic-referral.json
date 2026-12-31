@@ -1,0 +1,299 @@
+{
+  "id": "b01p09-27-pediatric-sepsis-clinic-referral",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "門診兒童發燒心跳快與反應變差",
+  "chiefComplaint": "孩子發燒兩天，今天很想睡、手腳冰冷，尿也變少，我很擔心。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "pediatrics",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "兒童敗血症",
+    "早期辨識",
+    "轉診"
+  ],
+  "patient": {
+    "ageRange": [
+      2,
+      6
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [
+      "退燒藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "孩子發燒兩天，今天很想睡、手腳冰冷，尿也變少，我很擔心。",
+    "vitals": {
+      "temp": [
+        38.8,
+        40
+      ],
+      "hr": [
+        150,
+        185
+      ],
+      "sbp": [
+        82,
+        108
+      ],
+      "dbp": [
+        48,
+        68
+      ],
+      "spo2": [
+        92,
+        96
+      ],
+      "rr": [
+        32,
+        48
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "發燒、咳嗽、食慾差，今日嗜睡與尿量減少。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩天漸進，數小時內反應變差。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "健康兒童，疫苗接種完整。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "幼兒園同學感冒。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無腹瀉、嘔吐、皮疹或抽搐。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "體溫上升、心跳與呼吸偏快，血壓尚可。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒，反應較慢。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "手腳冰冷、微血管回填延遲，肺部濕囉音。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "viral-illness",
+      "name": "病毒感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "發燒與疲倦"
+      ],
+      "opposingFeatures": [
+        "嗜睡、冰冷四肢與少尿為警訊"
+      ]
+    },
+    {
+      "id": "dehydration",
+      "name": "脫水",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "尿少與疲倦"
+      ],
+      "opposingFeatures": [
+        "可與敗血症並存"
+      ]
+    },
+    {
+      "id": "pneumonia",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒與呼吸快"
+      ],
+      "opposingFeatures": [
+        "需影像與聽診評估來源"
+      ]
+    },
+    {
+      "id": "meningitis",
+      "name": "腦膜炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒與嗜睡"
+      ],
+      "opposingFeatures": [
+        "無頸部僵硬仍不能排除"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "pediatric-sepsis-early",
+    "name": "兒童早期敗血症",
+    "englishName": "Early pediatric sepsis",
+    "keyClues": [
+      "發燒合併嗜睡、末梢冰冷與尿量減少",
+      "心跳與呼吸偏快提示灌流異常",
+      "門診需立即轉急診而非等待檢驗"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血氧與生命徵象監測",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血氧略低，心跳快。",
+      "interpretation": "立即轉急診監測。"
+    },
+    {
+      "id": "test-2",
+      "name": "血液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "轉診前不延誤，急診留取。",
+      "interpretation": "抗生素前培養。"
+    },
+    {
+      "id": "test-3",
+      "name": "乳酸與血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "急診評估灌流與低血糖。",
+      "interpretation": "敗血症嚴重度指標。"
+    },
+    {
+      "id": "test-4",
+      "name": "血液常規與發炎指標",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "急診送檢。",
+      "interpretation": "輔助判斷但不延誤治療。"
+    },
+    {
+      "id": "test-5",
+      "name": "降鈣素原",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "可作為輔助，不能單獨排除敗血症。",
+      "interpretation": "需結合臨床灌流徵象。"
+    },
+    {
+      "id": "test-6",
+      "name": "胸部X光與尿液分析",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "尋找感染來源。",
+      "interpretation": "肺炎與泌尿道感染評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "門診立即啟動轉診急診，保持保暖與監測。",
+      "通知急診兒科，途中監測意識與呼吸。",
+      "不因等待降鈣素原或其他檢驗延誤抗生素與補液。"
+    ],
+    "disposition": "立即轉急診，必要時兒科加護病房。",
+    "consultation": [
+      "小兒科",
+      "小兒重症"
+    ],
+    "followUp": [
+      "追蹤感染來源與器官功能。",
+      "康復後檢視疫苗與就醫警訊教育。"
+    ],
+    "redFlags": [
+      "意識惡化、呼吸困難或抽搐",
+      "無尿、皮膚斑駁或血壓下降"
+    ],
+    "avoid": [
+      "開立口服藥讓家長回家觀察",
+      "以單一檢驗正常排除敗血症"
+    ]
+  },
+  "explanation": "兒童發燒合併嗜睡、末梢冰冷與少尿是早期敗血症警訊，家庭醫學門診的關鍵是辨識灌流異常並立即轉急診，檢驗只能輔助不能延誤復甦。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Surviving Sepsis Campaign International Guidelines for the Management of Septic Shock and Sepsis-Associated Organ Dysfunction in Children",
+      "publisher": "Society of Critical Care Medicine / European Society of Intensive Care Medicine",
+      "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（critical-care視角，L3）：初審revise（來源換兒童SSC指引），修正後重審pass。診斷由線索支持、鑑別含must-not-miss、處置與disposition安全、來源與診斷對應。非真人醫學審核。詳見docs/reviews/batch-01-part-09.md。"
+  }
+}

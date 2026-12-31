@@ -1,0 +1,305 @@
+{
+  "id": "b01p05-004",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "上腹悶痛、早飽與缺鐵性貧血",
+  "chiefComplaint": "「胃口變差，吃一點就飽，體重也下降。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "gastroenterology",
+    "hematology-oncology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "上腹痛",
+    "體重下降",
+    "貧血",
+    "警訊症狀"
+  ],
+  "patient": {
+    "ageRange": [
+      58,
+      72
+    ],
+    "sex": "any",
+    "background": [
+      "幽門螺旋桿菌感染史未完整治療",
+      "長期吸菸史"
+    ],
+    "medications": [
+      "間歇使用制酸劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「胃口變差，吃一點就飽，體重也下降。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        82,
+        102
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "三個月上腹悶痛、早飽、食慾下降與體重減輕。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "制酸劑只能短暫緩解，近期疲倦加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "曾檢出幽門螺旋桿菌但未完成治療；無腹部手術史。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "吸菸多年，飲酒少量；家人無類似急性症狀。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無嘔血、黑便、吞嚥困難或黃疸，但大便顏色偶爾偏深。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常，無呼吸窘迫。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "上腹輕壓痛，無明顯腫塊或腹水。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無局灶神經缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "結膜蒼白，無黃疸，左鎖骨上未觸及淋巴結。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "peptic-ulcer-disease",
+      "name": "消化性潰瘍",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "上腹痛、幽門螺旋桿菌史與貧血可相符"
+      ],
+      "opposingFeatures": [
+        "早飽、體重下降與持續症狀需排除惡性病灶"
+      ]
+    },
+    {
+      "id": "gastroesophageal-reflux",
+      "name": "胃食道逆流",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "上腹不適可相符"
+      ],
+      "opposingFeatures": [
+        "缺鐵性貧血與體重下降不是單純逆流可解釋"
+      ]
+    },
+    {
+      "id": "pancreatic-cancer",
+      "name": "胰臟癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "體重下降、食慾差與上腹痛需考慮"
+      ],
+      "opposingFeatures": [
+        "無黃疸或背痛，胃鏡病灶更直接指向胃部"
+      ]
+    },
+    {
+      "id": "functional-dyspepsia",
+      "name": "功能性消化不良",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "早飽與上腹悶痛可相符"
+      ],
+      "opposingFeatures": [
+        "年齡、貧血與體重下降屬警訊，不能直接歸因功能性"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "gastric-adenocarcinoma",
+    "name": "胃腺癌",
+    "englishName": "Gastric adenocarcinoma",
+    "keyClues": [
+      "持續上腹痛、早飽與體重下降",
+      "缺鐵性貧血提示慢性胃腸道失血或惡性病灶",
+      "胃鏡見不規則潰瘍性病灶且切片證實腺癌"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血球計數、鐵蛋白與糞便潛血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "小球性貧血、鐵蛋白下降，糞便潛血陽性。",
+      "interpretation": "警訊症狀合併貧血需安排上消化道評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "上消化道內視鏡與切片",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "胃竇不規則潰瘍性腫塊，切片為腺癌。",
+      "interpretation": "組織診斷是後續分期與治療規劃基礎。"
+    },
+    {
+      "id": "test-3",
+      "name": "肝腎功能、白蛋白與凝血功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白蛋白略低，肝腎功能大致可接受。",
+      "interpretation": "評估營養、手術與全身治療風險。"
+    },
+    {
+      "id": "test-4",
+      "name": "胸腹骨盆電腦斷層",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "胃壁增厚，未見明確遠處轉移。",
+      "interpretation": "協助臨床分期與多專科討論。"
+    },
+    {
+      "id": "test-5",
+      "name": "幽門螺旋桿菌檢測",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "檢測陽性。",
+      "interpretation": "治療計畫需與癌症處置及胃切除範圍一併討論。"
+    },
+    {
+      "id": "test-6",
+      "name": "營養與體能狀態評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "體重下降且蛋白質攝取不足。",
+      "interpretation": "治療前營養介入可降低併發症風險。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "儘速轉介腸胃科與外科，安排分期檢查與多專科團隊討論。",
+      "處理貧血與營養不足，衛教戒菸並確認幽門螺旋桿菌治療時機。",
+      "討論手術、內視鏡治療或全身治療需依分期與病人狀況決定。"
+    ],
+    "avoid": [
+      "避免長期只用制酸劑掩蓋警訊症狀。",
+      "避免在未分期前承諾單一治療方式。"
+    ],
+    "consultation": [
+      "腸胃科",
+      "一般外科",
+      "腫瘤科"
+    ],
+    "disposition": "門診快速通道追蹤；若出血或阻塞則住院。",
+    "followUp": [
+      "追蹤病理、分期與多專科治療計畫。",
+      "安排營養、貧血與心理支持。"
+    ],
+    "redFlags": [
+      "嘔血、黑便或暈厥",
+      "持續嘔吐、無法進食或腹痛加劇",
+      "發燒、黃疸或體重快速下降"
+    ]
+  },
+  "explanation": "年長病人有持續上腹痛、早飽、體重下降與缺鐵性貧血，屬需排除胃癌的警訊組合。胃鏡切片確認後，重點是完整分期、多專科討論與營養支持。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Korean Practice Guideline for Gastric Cancer 2018: an Evidence-based, Multi-disciplinary Approach",
+      "publisher": "Korean Gastric Cancer Association",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6441770/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: pass. 警訊症狀+缺鐵性貧血，胃鏡切片確認後分期與多專科討論。修正/問題：無。來源：韓國胃癌指引直接對應。Not human-reviewed."
+  }
+}
