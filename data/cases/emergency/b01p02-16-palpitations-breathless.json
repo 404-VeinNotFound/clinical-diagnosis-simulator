@@ -1,0 +1,272 @@
+{
+  "id": "b01p02-16-palpitations-breathless",
+  "version": 1,
+  "setting": "emergency",
+  "title": "心跳很快又喘、腳也腫",
+  "chiefComplaint": "「心臟亂跳，躺下更喘。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心悸",
+    "呼吸困難"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      85
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「心臟亂跳，躺下更喘。」",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.1
+      ],
+      "hr": [
+        126,
+        138
+      ],
+      "sbp": [
+        110,
+        126
+      ],
+      "dbp": [
+        67,
+        77
+      ],
+      "spo2": [
+        91,
+        94
+      ],
+      "rr": [
+        24,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "心悸、呼吸困難，活動耐受下降。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩天逐漸加重，夜間喘醒。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓與心臟衰竭病史。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒，近期漏服藥物。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "雙腳腫，尿量減少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心律不規則且快，雙肺囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部輕微脹。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "雙下肢水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "pneumonia",
+      "name": "肺炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "pe",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "thyrotoxicosis",
+      "name": "甲狀腺毒症",
+      "mustNotMiss": false
+    },
+    {
+      "id": "sepsis",
+      "name": "敗血症",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "hf-af-rapid",
+    "name": "心臟衰竭合併心房顫動快速心室反應",
+    "englishName": "Heart failure with atrial fibrillation and rapid ventricular response",
+    "keyClues": [
+      "不規則快速脈搏",
+      "肺水腫與水腫",
+      "心電圖無規則 P 波且 QRS 不規則"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "心電圖",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心房顫動，心室速率快。",
+      "interpretation": "確認心律與速率。"
+    },
+    {
+      "id": "test-2",
+      "name": "BNP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "明顯升高。",
+      "interpretation": "支持心衰竭惡化。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肺血管充血與積液。",
+      "interpretation": "符合容量負荷。"
+    },
+    {
+      "id": "test-4",
+      "name": "甲狀腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "大致正常。",
+      "interpretation": "排除甲狀腺誘因。"
+    },
+    {
+      "id": "test-5",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "鉀與鎂偏低，肌酸酐上升。",
+      "interpretation": "心律治療前需矯正。"
+    },
+    {
+      "id": "test-6",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "心房擴大，射出分率降低。",
+      "interpretation": "評估結構與功能。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "監測血壓與呼吸，評估不穩定徵象",
+      "依流程控制速率與容量，矯正電解質",
+      "評估抗凝與誘因"
+    ],
+    "disposition": "急診觀察後住院",
+    "avoid": [
+      "勿在低血壓時盲目加強速率控制",
+      "勿忽略電解質與甲狀腺誘因",
+      "急性失代償時勿未評估灌流就使用可能抑制心肌或造成低血壓的速率控制藥物",
+      "血流不穩時勿延誤同步電擊評估"
+    ],
+    "consultation": [
+      "心臟內科"
+    ],
+    "followUp": [
+      "心律、抗凝與心衰竭追蹤",
+      "服藥順從性衛教"
+    ],
+    "redFlags": [
+      "胸痛或昏厥",
+      "呼吸困難加劇"
+    ]
+  },
+  "explanation": "不規則快速脈搏、肺水腫與心電圖心房顫動共同指向心衰竭被快速心室反應惡化。處置需同時看血流動力學、容量、電解質與血栓風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Korean Society of Heart Failure Guidelines for the Management of Heart Failure: Management of the Underlying Etiologies and Comorbidities of Heart Failure",
+      "publisher": "Korean Society of Heart Failure",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10406530/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（非真人人工醫學審核）。專科視角：心臟內科（高風險）。初審：revise→pass（修正後複審通過）。修正：補急性失代償速率控制與不穩時同步電擊 caution。 理由：不規則快速脈搏、肺水腫與 ECG 心房顫動快速反應一致；電解質與誘因評估完整。"
+  }
+}

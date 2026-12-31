@@ -1,0 +1,301 @@
+{
+  "id": "b01p09-30-schizophrenia-relapse-psychosis",
+  "version": 1,
+  "setting": "emergency",
+  "title": "幻聽與被害妄想加重",
+  "chiefComplaint": "家人說他最近幾天睡不著，一直說有人要害他，還對空氣說話、很激動。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "psychiatry",
+  "secondarySpecialties": [
+    "emergency",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "typical",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "思覺失調症",
+    "精神病症狀",
+    "安全評估"
+  ],
+  "patient": {
+    "ageRange": [
+      24,
+      48
+    ],
+    "sex": "male",
+    "background": [
+      "思覺失調症"
+    ],
+    "medications": [
+      "抗精神病藥物曾自行停用"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家人說他最近幾天睡不著，一直說有人要害他，還對空氣說話、很激動。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        96,
+        122
+      ],
+      "sbp": [
+        132,
+        158
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "幻聽、被害妄想、激動與失眠，拒絕進食。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "停藥數週後逐漸惡化，近幾天明顯。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "思覺失調症多年，曾穩定就醫。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "否認酒精或藥物使用，需家人協助確認。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒、頭痛、抽搐或外傷；家人擔心安全。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳偏快，血壓略高，呼吸平穩。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但警戒、被害妄想明顯，無局部神經缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無傷口，四肢無僵硬或震顫明顯。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "substance-induced-psychosis",
+      "name": "物質誘發精神病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "激動與妄想"
+      ],
+      "opposingFeatures": [
+        "需毒物與酒精評估"
+      ]
+    },
+    {
+      "id": "delirium",
+      "name": "譫妄",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "激動與睡眠障礙"
+      ],
+      "opposingFeatures": [
+        "意識清楚且注意力大致可維持"
+      ]
+    },
+    {
+      "id": "mania-psychosis",
+      "name": "躁症合併精神病症狀",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "睡眠減少與激動"
+      ],
+      "opposingFeatures": [
+        "被害妄想與幻聽為主，無明顯欣快"
+      ]
+    },
+    {
+      "id": "medical-cause",
+      "name": "內科原因精神症狀",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "急性行為改變"
+      ],
+      "opposingFeatures": [
+        "需基本檢驗排除"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "schizophrenia-relapse",
+    "name": "思覺失調症復發",
+    "englishName": "Schizophrenia relapse",
+    "keyClues": [
+      "幻聽、被害妄想與激動行為",
+      "睡眠障礙與功能下降",
+      "自行停藥後症狀惡化"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "生命徵象與血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血糖正常，生命徵象穩定。",
+      "interpretation": "排除低血糖與生理不穩。"
+    },
+    {
+      "id": "test-2",
+      "name": "血液常規與生化",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "大致正常。",
+      "interpretation": "排除感染與電解質異常。"
+    },
+    {
+      "id": "test-3",
+      "name": "毒物與酒精篩檢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "陰性。",
+      "interpretation": "排除物質誘發。"
+    },
+    {
+      "id": "test-4",
+      "name": "甲狀腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "正常。",
+      "interpretation": "內科原因評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "心電圖",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "竇性心搏過速。",
+      "interpretation": "藥物治療前基線。"
+    },
+    {
+      "id": "test-6",
+      "name": "安全與自傷他傷評估",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "有被害妄想與激動，需保護性環境。",
+      "interpretation": "決定住院與觀察層級。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "提供安靜安全環境，降低刺激並評估自傷他傷風險。",
+      "精神科急會診，核對停藥原因與副作用。",
+      "完成內科排除檢查，必要時依流程保護性住院。"
+    ],
+    "disposition": "急診觀察後精神科住院或危機處置。",
+    "consultation": [
+      "精神科",
+      "社工"
+    ],
+    "followUp": [
+      "建立服藥支持與復發警訊計畫。",
+      "安排家屬衛教與社區資源。"
+    ],
+    "redFlags": [
+      "攻擊行為、自傷意圖或拒食脫水",
+      "高燒、僵硬、意識改變提示藥物不良反應"
+    ],
+    "avoid": [
+      "以爭辯方式否定妄想造成衝突",
+      "未評估安全即讓病人獨自離院"
+    ]
+  },
+  "explanation": "已知思覺失調症病人停藥後出現幻聽、被害妄想與激動，符合復發；急診重點是安全評估、排除內科與物質原因，並由精神科安排治療。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "APA Releases New Practice Guideline on Treatment of Patients with Schizophrenia",
+      "publisher": "American Psychiatric Association",
+      "url": "https://www.psychiatry.org/news-room/news-releases/apa-releases-new-practice-guideline-on-treatment-o",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（psychiatry視角，L1）：初審revise（安全評估升essential＋來源換APA指引），修正後重審pass。診斷由線索支持、鑑別含must-not-miss、處置與disposition安全、來源與診斷對應。非真人醫學審核。詳見docs/reviews/batch-01-part-09.md。"
+  }
+}

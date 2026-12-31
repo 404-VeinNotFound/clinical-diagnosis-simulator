@@ -1,0 +1,302 @@
+{
+  "id": "b01p09-41-diabetic-vitreous-hemorrhage",
+  "version": 1,
+  "setting": "emergency",
+  "title": "糖尿病病人突然飛蚊與視力下降",
+  "chiefComplaint": "我有糖尿病，今天右眼突然很多黑影飄，視力變模糊，像有霧。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "ophthalmology",
+  "secondarySpecialties": [
+    "endocrinology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "糖尿病視網膜病變",
+    "玻璃體出血",
+    "視力下降"
+  ],
+  "patient": {
+    "ageRange": [
+      48,
+      76
+    ],
+    "sex": "male",
+    "background": [
+      "第2型糖尿病",
+      "高血壓"
+    ],
+    "medications": [
+      "降血糖藥",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "我有糖尿病，今天右眼突然很多黑影飄，視力變模糊，像有霧。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        140,
+        168
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右眼突發飛蚊、黑影與視力模糊。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "今日早上突然發生，無眼外傷。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病多年控制不佳，高血壓。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無隱形眼鏡使用或眼手術史。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "左眼視力尚可，無眼痛或閃光持續。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "右眼視力下降，眼球外觀正常，無紅痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "retinal-detachment",
+      "name": "視網膜剝離",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "飛蚊與視力下降"
+      ],
+      "opposingFeatures": [
+        "糖尿病出血可掩蓋剝離，需超音波"
+      ]
+    },
+    {
+      "id": "retinal-vein-occlusion",
+      "name": "視網膜靜脈阻塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "突發視力模糊"
+      ],
+      "opposingFeatures": [
+        "眼底表現與糖尿病病史需區分"
+      ]
+    },
+    {
+      "id": "posterior-vitreous-detachment",
+      "name": "後玻璃體剝離",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "飛蚊增加"
+      ],
+      "opposingFeatures": [
+        "出血與新生血管支持糖尿病病變"
+      ]
+    },
+    {
+      "id": "cataract",
+      "name": "白內障",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "視力模糊"
+      ],
+      "opposingFeatures": [
+        "突發黑影不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "proliferative-diabetic-retinopathy-vitreous-hemorrhage",
+    "name": "增殖性糖尿病視網膜病變合併玻璃體出血",
+    "englishName": "Proliferative diabetic retinopathy with vitreous hemorrhage",
+    "keyClues": [
+      "長期糖尿病突然飛蚊與視力下降",
+      "眼底新生血管與玻璃體出血",
+      "需緊急眼科評估視網膜剝離"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "視力與眼壓",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右眼視力下降，眼壓正常。",
+      "interpretation": "基線與青光眼評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "散瞳眼底檢查",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "玻璃體出血遮蔽視網膜，左眼增殖性變化。",
+      "interpretation": "確認糖尿病視網膜病變。"
+    },
+    {
+      "id": "test-3",
+      "name": "眼部超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "玻璃體混濁，無明顯視網膜剝離。",
+      "interpretation": "出血遮蔽時排除剝離。"
+    },
+    {
+      "id": "test-4",
+      "name": "光學同調斷層掃描",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "左眼黃斑部評估，右眼受出血限制。",
+      "interpretation": "治療規劃。"
+    },
+    {
+      "id": "test-5",
+      "name": "血糖與糖化血色素",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "控制不佳。",
+      "interpretation": "全身風險管理。"
+    },
+    {
+      "id": "test-6",
+      "name": "腎功能與血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "糖尿病併發症評估。",
+      "interpretation": "整體照護。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即眼科急會診，避免劇烈活動與用力。",
+      "評估雷射、眼內注射或手術需求與追蹤間隔。",
+      "同步強化血糖、血壓與血脂管理。"
+    ],
+    "disposition": "急診眼科評估後密切門診追蹤或住院處置。",
+    "consultation": [
+      "眼科",
+      "內分泌科"
+    ],
+    "followUp": [
+      "追蹤出血吸收與視網膜狀態。",
+      "雙眼定期眼底篩檢。"
+    ],
+    "redFlags": [
+      "視野缺損擴大、閃光或黑幕感",
+      "眼痛、紅眼或視力驟降"
+    ],
+    "avoid": [
+      "自行使用眼藥水等待出血吸收",
+      "忽略另一眼篩檢"
+    ]
+  },
+  "explanation": "長期糖尿病病人突發飛蚊與視力下降，需考慮增殖性視網膜病變玻璃體出血；緊急眼科評估可排除視網膜剝離並規劃治療。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Diabetic Retinopathy Practice Guideline, 1st edition (Japanese PDF)",
+      "publisher": "Japanese Ophthalmological Society",
+      "url": "https://www.nichigan.or.jp/Portals/0/resources/member/guideline/diabetic_retinopathy.pdf",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（ophthalmology視角，L2）：初審pass。診斷由線索支持、鑑別含must-not-miss、處置與disposition安全、來源與診斷對應。非真人醫學審核。詳見docs/reviews/batch-01-part-09.md。"
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "id": "b01p01-early-appendicitis",
+  "version": 1,
+  "setting": "emergency",
+  "title": "肚臍周圍痛慢慢往右下移",
+  "chiefComplaint": "早上肚臍周圍悶痛，現在右下腹比較痛，吃不下。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "radiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "右下腹痛",
+    "闌尾炎",
+    "疼痛轉移"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      40
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "臍周痛逐漸轉至右下腹，伴噁心與食慾下降。",
+    "vitals": {
+      "temp": [
+        37.6,
+        38.4
+      ],
+      "hr": [
+        92,
+        110
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "臍周悶痛後轉至右下腹，走路震動更痛。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "約十小時逐漸加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無重大病史，女性需確認月經與懷孕可能。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊或食物中毒。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "噁心、食慾差，輕微發燒，無腹瀉。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "輕微發燒，心率稍快。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右下腹壓痛，咳嗽時疼痛，腹膜徵象輕微。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚溫暖，無皮疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b01p01-early-appendicitis-d1",
+      "name": "子宮外孕",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-early-appendicitis-d2",
+      "name": "輸尿管結石",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-early-appendicitis-d3",
+      "name": "腸胃炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b01p01-early-appendicitis-d4",
+      "name": "卵巢囊腫破裂",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b01p01-early-appendicitis-migration",
+    "name": "早期闌尾炎疼痛轉移的評估",
+    "englishName": "Early appendicitis with pain migration",
+    "keyClues": [
+      "疼痛由臍周轉移至右下腹",
+      "食慾下降與噁心",
+      "右下腹局部壓痛"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "CBC與CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球與CRP上升。",
+      "interpretation": "支持發炎，但早期可正常。"
+    },
+    {
+      "id": "test-2",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "少量白血球，無明顯血尿。",
+      "interpretation": "闌尾靠近輸尿管也可有尿液異常。"
+    },
+    {
+      "id": "test-3",
+      "name": "懷孕檢測",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "若為育齡女性，尿液hCG陰性；男性不適用。",
+      "interpretation": "女性右下腹痛必查。"
+    },
+    {
+      "id": "test-4",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "闌尾腫大、不可壓縮，周圍脂肪發炎。",
+      "interpretation": "支持闌尾炎。"
+    },
+    {
+      "id": "test-5",
+      "name": "腹部電腦斷層",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "若超音波不確定再安排；目前未做。",
+      "interpretation": "依輻射與診斷不確定性選擇。"
+    },
+    {
+      "id": "test-6",
+      "name": "疼痛評分與連續檢查",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "數小時後局部壓痛更明顯。",
+      "interpretation": "連續檢查有助早期病例。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "禁食、輸液與止痛，儘速會診一般外科",
+      "依影像與臨床風險決定手術或抗生素治療路徑",
+      "女性病人先排除懷孕相關急症"
+    ],
+    "disposition": "急診觀察後住院手術或抗生素治療；腹膜炎或敗血症需緊急手術。",
+    "avoid": [
+      "避免只因白血球正常就排除",
+      "避免出院未給返診警訊"
+    ],
+    "consultation": [
+      "一般外科",
+      "放射科"
+    ],
+    "followUp": [
+      "術後傷口與發燒追蹤",
+      "若採抗生素治療，安排復發衛教"
+    ],
+    "redFlags": [
+      "腹痛擴散、持續嘔吐或高燒",
+      "頭暈、陰道出血",
+      "無法排氣與腹脹加重"
+    ]
+  },
+  "explanation": "早期闌尾炎疼痛轉移與食慾下降常早於明顯腹膜徵象；連續檢查、懷孕排除與適當影像可降低延誤。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Guideline for the Diagnosis and Treatment of Appendicitis",
+      "publisher": "Society of American Gastrointestinal and Endoscopic Surgeons",
+      "url": "https://www.sages.org/publications/guidelines/guideline-for-the-diagnosis-and-treatment-of-appendicitis/",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (一般外科 perspective; not human review): revise→pass. 來源僅抗生素統合分析、sex=any 卻 hCG 陰性定版；換 SAGES 指引，hCG 改育齡女性條件式。疼痛轉移、食慾差、局部壓痛一致，must-not-miss 含子宮外孕。Difficulty L1 / surgery appropriate."
+  }
+}

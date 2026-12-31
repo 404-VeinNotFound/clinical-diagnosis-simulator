@@ -1,0 +1,274 @@
+{
+  "id": "b01p01-hbv-flare-jaundice",
+  "version": 1,
+  "setting": "emergency",
+  "title": "B肝帶原者眼睛變黃",
+  "chiefComplaint": "知道有B肝，最近很累、眼睛黃、尿變深。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "hepatology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "B型肝炎",
+    "黃疸",
+    "肝衰竭警訊"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      65
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "B肝帶原者疲倦黃疸、茶色尿，肝指數上升。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "疲倦、食慾差、黃疸與茶色尿。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩週逐漸加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "B肝帶原多年，未規律追蹤，飲酒少。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無生食，家人也有B肝。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "輕微右上腹悶痛，無發燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右上腹輕壓痛，無腹水明顯。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無撲翼震顫。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "鞏膜黃染，無蜘蛛痣明顯。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b01p01-hbv-flare-jaundice-d1",
+      "name": "藥物性肝損傷",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-hbv-flare-jaundice-d2",
+      "name": "膽道阻塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-hbv-flare-jaundice-d3",
+      "name": "A型或E型肝炎重疊感染",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b01p01-hbv-flare-jaundice-d4",
+      "name": "酒精性肝炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b01p01-chronic-hepatitis-b-flare-liver-failure-warning",
+    "name": "B型肝炎帶原者黃疸與肝衰竭警訊評估",
+    "englishName": "Chronic hepatitis B flare with liver failure warning signs",
+    "keyClues": [
+      "慢性B肝出現黃疸與轉胺酶上升",
+      "凝血與意識是肝衰竭警訊",
+      "需評估病毒量與抗病毒治療時機"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "肝功能與膽紅素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "ALT明顯上升，膽紅素高。",
+      "interpretation": "肝炎發作。"
+    },
+    {
+      "id": "test-2",
+      "name": "凝血與白蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "INR輕度延長。",
+      "interpretation": "肝衰竭風險需追蹤。"
+    },
+    {
+      "id": "test-3",
+      "name": "HBV DNA與e抗原",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "病毒量高。",
+      "interpretation": "支持B肝活化。"
+    },
+    {
+      "id": "test-4",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肝實質粗糙，膽管未擴張，無腫瘤。",
+      "interpretation": "排除阻塞與腫瘤。"
+    },
+    {
+      "id": "test-5",
+      "name": "其他肝炎與HIV篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "初步陰性。",
+      "interpretation": "重疊感染評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥與保健食品核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "近期使用來路不明保健食品。",
+      "interpretation": "藥物性損傷仍需排除。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即評估凝血、意識與出血，安排肝膽專科就診",
+      "依病毒量與嚴重度討論抗病毒治療，避免自行停藥",
+      "停用可疑保健食品與酒精，衛教家人篩檢疫苗"
+    ],
+    "disposition": "急診評估後住院或快速門診；凝血惡化、意識改變需住院。",
+    "avoid": [
+      "避免只吃保肝保健食品延誤",
+      "避免未追蹤就中斷抗病毒藥"
+    ],
+    "consultation": [
+      "肝膽胃腸科",
+      "感染科"
+    ],
+    "followUp": [
+      "追蹤肝功能、病毒量與肝癌篩檢",
+      "家人B肝篩檢與疫苗"
+    ],
+    "redFlags": [
+      "嗜睡、混亂或出血",
+      "嘔吐無法進食",
+      "腹水、喘或尿量減少"
+    ]
+  },
+  "explanation": "慢性B肝黃疸發作需同時判斷病毒活化與肝衰竭風險；凝血、意識與膽紅素趨勢比單一轉胺酶更重要。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Taiwan consensus statement on the management of chronic hepatitis B",
+      "publisher": "Taiwan Association for the Study of the Liver / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30527436/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (肝膽科 perspective; not human review): pass. 無重大問題。黃疸+INR 延長警訊、病毒量與阻塞排除，台灣共識來源對應。Difficulty L1 / gastroenterology appropriate."
+  }
+}

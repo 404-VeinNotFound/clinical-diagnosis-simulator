@@ -27,7 +27,7 @@
     "allergies": []
   },
   "presentation": {
-    "initial": "成人數日漸進四肢無力、吞嚥困難與呼吸困難送醫，咳嗽無力，血氧尚可但二氧化碳上升。",
+    "initial": "成人數日漸進四肢無力、吞嚥困難與呼吸困難送醫，咳嗽無力，血氧尚可。",
     "vitals": {
       "temp": [
         36.4,
@@ -117,46 +117,46 @@
   "differentials": [
     {
       "id": "emergency-catalog-acute-respiratory-failure-nmd-diff-1",
-      "name": "COPD",
-      "mustNotMiss": false,
+      "name": "重症肌無力危象",
+      "mustNotMiss": true,
       "supportingFeatures": [
-        "部分表現可與COPD重疊，需主動鑑別"
+        "球部症狀、咳嗽無力與呼吸衰竭可見"
       ],
       "opposingFeatures": [
-        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+        "反射消失、對稱上升無力與腹瀉前驅較指向 Guillain-Barré 型態"
       ]
     },
     {
       "id": "emergency-catalog-acute-respiratory-failure-nmd-diff-2",
-      "name": "氣喘",
-      "mustNotMiss": false,
+      "name": "脊髓壓迫／橫貫性脊髓炎",
+      "mustNotMiss": true,
       "supportingFeatures": [
-        "部分表現可與氣喘重疊，需主動鑑別"
+        "四肢無力與呼吸肌受累需排除"
       ],
       "opposingFeatures": [
-        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+        "無感覺平面與括約肌症狀、反射消失而非亢進較不支持"
       ]
     },
     {
       "id": "emergency-catalog-acute-respiratory-failure-nmd-diff-3",
-      "name": "心衰竭",
-      "mustNotMiss": false,
+      "name": "吸入性肺炎",
+      "mustNotMiss": true,
       "supportingFeatures": [
-        "部分表現可與心衰竭重疊，需主動鑑別"
+        "吞嚥困難、肺底囉音與呼吸困難"
       ],
       "opposingFeatures": [
-        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+        "無發燒且影像無大片肺炎，通氣衰竭主因為呼吸肌無力"
       ]
     },
     {
       "id": "emergency-catalog-acute-respiratory-failure-nmd-diff-4",
-      "name": "肺炎",
-      "mustNotMiss": true,
+      "name": "電解質異常致無力",
+      "mustNotMiss": false,
       "supportingFeatures": [
-        "部分表現可與肺炎重疊，需主動鑑別"
+        "低鉀／低磷可造成無力與呼吸衰竭"
       ],
       "opposingFeatures": [
-        "整體病程與關鍵檢查較不支持此診斷，詳見解說"
+        "電解質大致正常且有反射消失與球部症狀"
       ]
     }
   ],
@@ -223,24 +223,25 @@
     },
     {
       "id": "inv-6",
-      "name": "腰椎穿刺（安排）",
+      "name": "腰椎穿刺（穩定後安排）",
       "category": "procedure",
       "priority": "useful",
       "cost": 25,
       "timeMinutes": 60,
-      "result": "安排檢查，初步蛋白上升、細胞數正常。",
+      "result": "蛋白上升、細胞數正常（蛋白細胞分離）。",
       "interpretation": "支持發炎性神經病變，需專科判讀。"
     }
   ],
   "management": {
     "immediate": [
-      "持續監測呼吸肌功能與血氣，不要等血氧下降才處理通氣。",
-      "評估非侵襲通氣或插管時機，保護氣道防嗆咳。",
-      "加護病房與神經科會診，尋找並治療病因。"
+      "連續監測 FVC／吸氣負壓、咳嗽與吞嚥能力及血氣，不要等血氧下降才處理通氣。",
+      "球部功能差、高碳酸或分泌物無法清除時及早評估插管；非侵襲通氣僅限清醒、能保護氣道者並密切監測。",
+      "加護病房與神經科會診，評估 Guillain-Barré 免疫治療（IVIG 或血漿置換）與自主神經不穩監測。"
     ],
     "avoid": [
       "不要只看血氧忽略二氧化碳滯留",
-      "吞嚥困難時避免口服進食"
+      "吞嚥困難時避免口服進食",
+      "避免鎮靜藥抑制呼吸驅動；插管麻醉藥物選擇需告知團隊疑似去神經化風險。"
     ],
     "consultation": [
       "神經內科",
@@ -264,14 +265,14 @@
   },
   "sources": [
     {
-      "title": "2019 台灣急診醫學會可信賴專業活動(EPAs)第一版",
-      "publisher": "台灣急診醫學會",
-      "url": "https://tsem.blob.core.windows.net/newscontainer/%E5%8F%B0%E7%81%A3%E6%80%A5%E8%A8%BA%E9%86%AB%E5%AD%B8%E6%9C%83EPAs(%E5%85%AC%E5%91%8A).pdf",
+      "title": "認識格林-巴利症候群（Guillain-Barré syndrome）",
+      "publisher": "臺大醫院健康電子報",
+      "url": "https://epaper.ntuh.gov.tw/health/202411/health_2.html",
       "sourceRegion": "taiwan",
-      "evidenceType": "medical-society",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
-      "country": "Taiwan"
+      "country": "Taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-31",
+      "notes": "直接對應腹瀉後上升無力、反射減弱、球部症狀、呼吸衰竭、腰穿蛋白細胞分離與免疫治療；病例為合成原創。"
     }
   ],
   "provenance": {
@@ -280,8 +281,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：原 reject 修正後獨立複審 pass。鑑別改為重症肌無力危象、脊髓病變等 must-not-miss，修正球部功能差時 NIV 限制與免疫治療會診；台灣來源直接對應 Guillain-Barré 型神經肌肉呼吸衰竭。 本標記為 ai-expert-reviewed，非真人醫師人工審核，不得宣稱人工醫學審核完成。"
+  },
+  "difficultyLevel": "L3",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "pulmonology",
+    "neurology",
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

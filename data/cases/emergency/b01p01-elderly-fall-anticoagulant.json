@@ -1,0 +1,276 @@
+{
+  "id": "b01p01-elderly-fall-anticoagulant",
+  "version": 1,
+  "setting": "emergency",
+  "title": "老人跌倒後頭痛嘔吐",
+  "chiefComplaint": "八十歲跌倒撞到頭，正在吃抗凝血藥，現在頭痛想吐。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "neurology",
+    "medication-safety",
+    "geriatrics"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "跌倒",
+    "頭部外傷",
+    "抗凝血"
+  ],
+  "patient": {
+    "ageRange": [
+      76,
+      90
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡病人跌倒撞頭後頭痛嘔吐，正在使用抗凝血藥。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        86,
+        112
+      ],
+      "sbp": [
+        142,
+        168
+      ],
+      "dbp": [
+        78,
+        96
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "跌倒後頭痛、噁心，記不清撞擊經過。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩小時前在家中浴室跌倒。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "心房顫動使用抗凝血藥，另有高血壓。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無酒精使用，地面濕滑。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無肢體無力，但走路較不穩。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，心率不規則。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但反應慢，瞳孔等大，無局部無力。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "頭皮血腫，髖部無明顯變形。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b01p01-elderly-fall-anticoagulant-d1",
+      "name": "急性硬腦膜下血腫",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-elderly-fall-anticoagulant-d2",
+      "name": "腦震盪",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b01p01-elderly-fall-anticoagulant-d3",
+      "name": "姿勢性低血壓",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b01p01-elderly-fall-anticoagulant-d4",
+      "name": "心律不整暈厥",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b01p01-elderly-head-injury-anticoagulant",
+    "name": "高齡跌倒頭部外傷合併抗凝血藥風險評估",
+    "englishName": "Head injury in older adult on anticoagulation",
+    "keyClues": [
+      "高齡與抗凝血藥增加顱內出血風險",
+      "頭痛、嘔吐為警訊",
+      "跌倒原因也需評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "頭部電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無大出血，但有小量硬腦膜下血腫。",
+      "interpretation": "需神經外科評估與觀察。"
+    },
+    {
+      "id": "test-2",
+      "name": "凝血與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腎功能輕度下降，凝血依藥物判讀。",
+      "interpretation": "影響抗凝血藥清除與逆轉決策。"
+    },
+    {
+      "id": "test-3",
+      "name": "心電圖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "心房顫動，心率約105。",
+      "interpretation": "跌倒可能與心律或血壓有關。"
+    },
+    {
+      "id": "test-4",
+      "name": "姿勢性血壓與血糖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "站立收縮壓下降，血糖正常。",
+      "interpretation": "藥物與脫水可能促成跌倒。"
+    },
+    {
+      "id": "test-5",
+      "name": "頸椎與髖部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無骨折。",
+      "interpretation": "高齡跌倒需排除合併傷害。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "近期新增鎮靜藥與降壓藥調整。",
+      "interpretation": "跌倒風險疊加。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即神經學監測、頭部影像並會診神經外科",
+      "依出血與藥物種類討論暫停或逆轉抗凝血治療",
+      "同時評估跌倒原因、骨骼傷害與居家安全"
+    ],
+    "disposition": "住院觀察神經變化；出血擴大或意識下降時加護與手術評估。",
+    "avoid": [
+      "避免未影像檢查就出院",
+      "避免自行停用抗凝血藥而不評估栓塞風險"
+    ],
+    "consultation": [
+      "神經外科",
+      "老年醫學科",
+      "藥師"
+    ],
+    "followUp": [
+      "安排重複影像與抗凝血重啟時機討論",
+      "物理治療與居家防跌評估"
+    ],
+    "redFlags": [
+      "意識變差、反覆嘔吐或抽搐",
+      "肢體無力、言語不清",
+      "頭痛急劇加重"
+    ]
+  },
+  "explanation": "高齡頭部外傷即使初期清醒，也可能延遲出血；抗凝血藥、症狀與跌倒原因必須一起處理。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The Scandinavian Neurotrauma Committee 2026 guidelines for initial management of minimal, mild and moderate head injuries in adults",
+      "publisher": "Scandinavian Neurotrauma Committee / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43034829/",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (神經外科／老年醫學 perspective; not human review): revise→pass. 來源為預防保健服務與頭傷無關；換 2026 頭傷指引。高齡+抗凝+頭痛嘔吐，CT 見小量硬腦膜下血腫，逆轉與跌倒原因並評。Difficulty L3 / family-medicine appropriate."
+  }
+}

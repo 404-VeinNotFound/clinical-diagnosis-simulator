@@ -1,0 +1,302 @@
+{
+  "id": "b01p07-42-sudden-pleuritic-pain-absent-breath-sounds",
+  "version": 1,
+  "setting": "emergency",
+  "title": "突然單側胸痛與呼吸喘",
+  "chiefComplaint": "休息時突然右胸刺痛、呼吸喘",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "emergency",
+    "surgery"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "typical",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "pulmonology",
+    "emergency",
+    "L1",
+    "typical"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      32
+    ],
+    "sex": "male",
+    "background": [
+      "身材高瘦",
+      "吸菸"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "20至32歲病患，休息時突然右胸刺痛、呼吸喘。",
+    "vitals": {
+      "temp": [
+        36.5,
+        36.9
+      ],
+      "hr": [
+        106,
+        118
+      ],
+      "sbp": [
+        114,
+        130
+      ],
+      "dbp": [
+        71,
+        81
+      ],
+      "spo2": [
+        91,
+        94
+      ],
+      "rr": [
+        24,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右胸突然刺痛，深呼吸更痛，呼吸喘"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "症狀一小時，休息時發生"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "身材高瘦、吸菸，無已知肺病"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無外傷、無劇烈咳嗽"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "輕微乾咳，無發燒、無咳血"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快、血氧略低，右肺呼吸音明顯減弱"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無發紺，氣管居中"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "突然胸痛喘"
+      ],
+      "opposingFeatures": [
+        "呼吸音單側減弱與影像氣胸支持氣胸"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "急性冠心症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "胸痛冒汗"
+      ],
+      "opposingFeatures": [
+        "疼痛為刺痛呼吸相關，心電圖無缺血"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "肺炎合併肋膜炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "胸痛咳嗽"
+      ],
+      "opposingFeatures": [
+        "無發燒痰液，影像無浸潤"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "肌肉骨骼疼痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "胸痛"
+      ],
+      "opposingFeatures": [
+        "合併喘與血氧下降不符合"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "sudden-pleuritic-pain-absent-breath-sounds",
+    "name": "原發性自發性氣胸",
+    "englishName": "Primary spontaneous pneumothorax",
+    "keyClues": [
+      "年輕高瘦吸菸者",
+      "突然單側胸痛與喘",
+      "患側呼吸音減弱與影像氣胸"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右側氣胸，肺組織部分塌陷",
+      "interpretation": "確診與大小評估"
+    },
+    {
+      "id": "test-2",
+      "name": "血氧與生命徵象監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "血氧略低但血壓穩定",
+      "interpretation": "判斷張力性氣胸風險"
+    },
+    {
+      "id": "test-3",
+      "name": "心電圖",
+      "category": "electrocardiography",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "竇性頻脈，無缺血變化",
+      "interpretation": "排除心臟原因"
+    },
+    {
+      "id": "test-4",
+      "name": "胸部超音波評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "肺滑動消失",
+      "interpretation": "快速輔助診斷"
+    },
+    {
+      "id": "test-5",
+      "name": "全血球與血液氣體評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 90,
+      "result": "無明顯酸中毒",
+      "interpretation": "呼吸功能評估"
+    },
+    {
+      "id": "test-6",
+      "name": "復發風險與吸菸史回顧",
+      "category": "medication-review",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "吸菸為重要風險",
+      "interpretation": "戒菸與復發衛教"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "氧氣與監測，評估張力性氣胸徵象",
+      "依大小、症狀與血氧討論觀察、抽氣或胸管引流",
+      "避免飛行與潛水依專科建議",
+      "戒菸與復發警訊教育"
+    ],
+    "disposition": "急診觀察或住院，呼吸不穩立即處置",
+    "consultation": [
+      "胸腔內科",
+      "胸腔外科"
+    ],
+    "followUp": [
+      "影像吸收、復發與肺功能追蹤",
+      "戒菸支持"
+    ],
+    "redFlags": [
+      "呼吸困難加劇、血壓下降或意識改變",
+      "胸痛擴散或嘴唇發紫",
+      "皮下氣腫快速擴大"
+    ],
+    "avoid": [
+      "血氧下降仍只給止痛藥回家",
+      "未評估張力性氣胸就延誤減壓"
+    ]
+  },
+  "explanation": "年輕高瘦者突然單側肋膜性胸痛、喘與呼吸音減弱是自發性氣胸典型表現。決策依症狀、血氧與氣胸大小，並警覺張力性氣胸。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Pleurisy, Pleural Effusion, and Pneumothorax",
+      "publisher": "National Heart, Lung, and Blood Institute",
+      "url": "https://www.nhlbi.nih.gov/health/pleural-disorders/types",
+      "sourceRegion": "us",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31 (batch 1 part 07): pass after re-review. 逐案審核通過：病史/理學/生命徵象一致，鑑別含 must-not-miss，處置與 disposition 安全，來源與診斷對應。 Not human-reviewed."
+  }
+}

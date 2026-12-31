@@ -1,0 +1,298 @@
+{
+  "id": "b01p07-04-sudden-palpitations-narrow-complex",
+  "version": 1,
+  "setting": "emergency",
+  "title": "突然心悸與胸口緊悶",
+  "chiefComplaint": "休息時突然心跳很快，胸口緊悶",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "typical",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "emergency",
+    "L2",
+    "typical"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      40
+    ],
+    "sex": "female",
+    "background": [
+      "過去偶有短暫心悸"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "30至40歲病患，休息時突然心跳很快，胸口緊悶。",
+    "vitals": {
+      "temp": [
+        36.5,
+        36.9
+      ],
+      "hr": [
+        176,
+        188
+      ],
+      "sbp": [
+        110,
+        126
+      ],
+      "dbp": [
+        67,
+        77
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        18,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "心悸突然開始，像開關打開，伴胸口緊悶"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "約二十分鐘未緩解，過去曾短暫發作自行停止"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無已知心臟病、甲狀腺疾病"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "咖啡因攝取增加，睡眠不足"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "輕微頭暈，無昏厥、無呼吸困難"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳極快且規則，血壓穩定，肺部清晰"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無局灶缺損"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚溫暖，無水腫，脈搏規則"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "心房顫動合併快速心室反應",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "心跳快與胸悶"
+      ],
+      "opposingFeatures": [
+        "節律規則且為窄波"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "竇性頻脈",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "心跳快"
+      ],
+      "opposingFeatures": [
+        "發作突然且心率遠高於誘因程度"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "心室頻脈",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "胸悶與頻脈"
+      ],
+      "opposingFeatures": [
+        "心電圖為窄波且血壓穩定"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "恐慌發作",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "心悸與緊張感"
+      ],
+      "opposingFeatures": [
+        "心電圖證實持續性頻脈"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "sudden-palpitations-narrow-complex",
+    "name": "陣發性上心室性頻脈",
+    "englishName": "Paroxysmal supraventricular tachycardia",
+    "keyClues": [
+      "突然發作與突然停止的心悸",
+      "規則窄波頻脈",
+      "血壓尚穩定"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "十二導程心電圖",
+      "category": "electrocardiography",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "規則窄波頻脈，逆行性P波不易辨識",
+      "interpretation": "支持上心室性頻脈，需與其他窄波頻脈區分"
+    },
+    {
+      "id": "test-2",
+      "name": "持續心電與血壓監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "頻脈持續，血壓穩定",
+      "interpretation": "判斷穩定性決定處置速度"
+    },
+    {
+      "id": "test-3",
+      "name": "電解質與鎂磷",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "大致正常",
+      "interpretation": "排除誘發或加重心律不整的因素"
+    },
+    {
+      "id": "test-4",
+      "name": "甲狀腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "正常",
+      "interpretation": "評估甲狀腺亢進誘因"
+    },
+    {
+      "id": "test-5",
+      "name": "心肌酵素",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 90,
+      "result": "輕度上升趨勢追蹤中",
+      "interpretation": "頻脈本身可造成上升，需結合胸痛與心電圖"
+    },
+    {
+      "id": "test-6",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "結構大致正常",
+      "interpretation": "發作控制後評估結構性心臟病"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "建立監測與靜脈通路，持續評估血壓與意識",
+      "血壓穩定時先嘗試迷走神經手法",
+      "無效時依院內流程給予適當藥物並備妥同步電擊設備",
+      "若出現低血壓、胸痛加劇或意識改變，立即升級處置"
+    ],
+    "disposition": "急診觀察至節律恢復並完成誘因評估，必要時住院",
+    "consultation": [
+      "心臟內科"
+    ],
+    "followUp": [
+      "安排心律評估與是否需電生理檢查討論",
+      "記錄發作誘因與自我處置教育"
+    ],
+    "redFlags": [
+      "昏厥、血壓下降或意識改變",
+      "胸痛持續或呼吸困難",
+      "心悸反覆發作且時間延長"
+    ],
+    "avoid": [
+      "未監測血壓就延遲處理不穩定頻脈",
+      "把心肌酵素輕升直接等同心肌梗塞"
+    ]
+  },
+  "explanation": "突然發作、規則窄波頻脈且血壓穩定是陣發性上心室性頻脈的典型決策情境。先判斷穩定性，再依序迷走手法與藥物；一旦不穩定，處置必須立即升級。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia",
+      "publisher": "American Heart Association",
+      "url": "https://professional.heart.org/en/science-news/-/media/028ddd505f514ea2b3a4e74bb72e3557.ashx",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31 (batch 1 part 07): pass after re-review. 來源換為 ACC/AHA/HRS SVT 指引（原 2013 台灣 PDF 出版者標示不符） Not human-reviewed."
+  }
+}

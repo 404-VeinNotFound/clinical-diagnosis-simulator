@@ -1,0 +1,278 @@
+{
+  "id": "b01p08-32-surgical-site-infection",
+  "version": 1,
+  "setting": "emergency",
+  "title": "手術傷口紅腫滲液發燒",
+  "chiefComplaint": "腹部手術後一週傷口痛、滲液發燒",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "surgery",
+    "surgical-site-infection"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      65
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "40–65歲病人因「腹部手術後一週傷口痛、滲液發燒」就醫。",
+    "vitals": {
+      "temp": [
+        38,
+        39
+      ],
+      "hr": [
+        96,
+        122
+      ],
+      "sbp": [
+        110,
+        134
+      ],
+      "dbp": [
+        64,
+        84
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        17,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "傷口痛、滲液、發燒"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "術後第七天加重"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "腹部手術史"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾下降"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "發燒心搏過速"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "傷口周圍紅腫壓痛、膿性滲液"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚溫熱"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "傷口血腫",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "diff-2",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "diff-3",
+      "name": "腹腔膿瘍",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "diff-4",
+      "name": "藥物熱",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "surgical-site-infection",
+    "name": "手術部位感染",
+    "englishName": "Surgical Site Infection",
+    "keyClues": [
+      "術後傷口紅腫熱痛",
+      "膿性滲液",
+      "發燒"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "傷口培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "細菌生長",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-2",
+      "name": "CBC與CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "上升",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-3",
+      "name": "血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "偏高",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-4",
+      "name": "腹部CT",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "皮下積液、無深部膿瘍",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-5",
+      "name": "血液培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "陰性",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-6",
+      "name": "乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "正常",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "外科評估打開傷口引流與清創、培養後抗菌治療並控制血糖，判斷表淺或深部感染"
+    ],
+    "avoid": [
+      "避免只給抗菌藥而不引流膿液",
+      "避免未評估深部筋膜完整性"
+    ],
+    "consultation": [
+      "一般外科",
+      "感染科"
+    ],
+    "disposition": "急診評估後住院或門診密切追蹤依深度決定",
+    "followUp": [
+      "追蹤傷口癒合、血糖與培養藥敏，評估換藥與營養"
+    ],
+    "redFlags": [
+      "傷口裂開或腸內容物滲出",
+      "高燒、低血壓",
+      "紅腫快速擴散"
+    ]
+  },
+  "explanation": "手術部位感染需判斷表淺或深部，膿液引流與來源控制比單用抗菌藥更關鍵。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The Japan Society for Surgical Infection: guidelines for the prevention, detection, and management of gastroenterological surgical site infection, 2018",
+      "publisher": "Japan Society for Surgical Infection",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33320283/",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31: initial revise -> fixed and re-reviewed -> pass. 補打開引流、筋膜完整性與深部感染判斷. Systemic fixes: redFlags replaced key-clue copies, mustNotMiss corrected, avoid/consultation/followUp made case-specific. Not human-reviewed."
+  }
+}

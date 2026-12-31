@@ -1,0 +1,305 @@
+{
+  "id": "b01p10-17-fever-hypotension-confusion",
+  "version": 1,
+  "setting": "emergency",
+  "title": "發燒、低血壓與意識混亂",
+  "chiefComplaint": "家屬：「他發燒兩天，今天叫他反應很慢，手腳冰冷、尿也變少。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "發燒",
+    "低血壓",
+    "意識混亂"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      82
+    ],
+    "sex": "any",
+    "background": [
+      "糖尿病",
+      "慢性腎臟病"
+    ],
+    "medications": [
+      "降血糖藥",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家屬：「他發燒兩天，今天叫他反應很慢，手腳冰冷、尿也變少。」",
+    "vitals": {
+      "temp": [
+        38.6,
+        39.6
+      ],
+      "hr": [
+        118,
+        142
+      ],
+      "sbp": [
+        78,
+        98
+      ],
+      "dbp": [
+        42,
+        60
+      ],
+      "spo2": [
+        92,
+        96
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "發燒、寒顫、意識混亂，手腳冰冷，尿量減少。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩天尿痛與腰痛後快速惡化。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病與慢性腎臟病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊；近期曾使用抗生素但未完成療程。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "呼吸急促、噁心，無胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸急促，肺底輕囉音，心跳快。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右肋脊角敲痛，下腹輕壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡、定向感差，無局灶缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "四肢冰冷、皮膚斑駁，無新皮疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "cardiogenic-shock",
+      "name": "心因性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低血壓、冰冷四肢與尿少可相似"
+      ],
+      "opposingFeatures": [
+        "發燒與感染源、乳酸上升較支持敗血性休克，仍需心臟評估"
+      ]
+    },
+    {
+      "id": "hypovolemic-shock",
+      "name": "低血容量休克",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "脫水可造成低血壓與尿少"
+      ],
+      "opposingFeatures": [
+        "發燒、感染徵象與血管擴張表現較支持敗血症"
+      ]
+    },
+    {
+      "id": "adrenal-crisis",
+      "name": "腎上腺危象",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低血壓、噁心與意識改變可相似"
+      ],
+      "opposingFeatures": [
+        "需詢問類固醇停藥與電解質，不能延誤敗血症處置"
+      ]
+    },
+    {
+      "id": "pulmonary-embolism",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低血壓與呼吸急促可重疊"
+      ],
+      "opposingFeatures": [
+        "發燒、感染源與乳酸上升較支持敗血性休克"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "septic-shock",
+    "name": "敗血性休克",
+    "englishName": "Septic shock",
+    "keyClues": [
+      "感染徵象合併低血壓",
+      "意識混亂、尿量減少等器官灌流不足",
+      "乳酸上升且需血管升壓支持評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "乳酸與血液氣體",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸明顯上升，有代謝性酸中毒。",
+      "interpretation": "顯示組織灌流不足，需反覆追蹤。"
+    },
+    {
+      "id": "test-2",
+      "name": "血液與尿液培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "抗菌治療前已採檢，初步待回。",
+      "interpretation": "尋找病原與感染源，不應延誤治療。"
+    },
+    {
+      "id": "test-3",
+      "name": "血液常規、腎肝功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球上升，腎功能惡化。",
+      "interpretation": "評估器官受損與藥物調整。"
+    },
+    {
+      "id": "test-4",
+      "name": "尿液常規",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "膿尿與細菌尿。",
+      "interpretation": "支持泌尿道感染源。"
+    },
+    {
+      "id": "test-5",
+      "name": "心電圖與心臟超音波評估",
+      "category": "cardiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "心跳快，左心功能未明顯下降。",
+      "interpretation": "排除心因性休克。"
+    },
+    {
+      "id": "test-6",
+      "name": "影像檢查感染源",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "依尿路阻塞風險安排腎臟超音波或電腦斷層。",
+      "interpretation": "阻塞性感染需引流評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即監測並建立靜脈通路，採檢後儘早給予廣效抗菌治療。",
+      "依重症團隊評估輸液、血管升壓藥與加護病房需求。",
+      "尋找並控制感染源，評估尿路阻塞與引流。"
+    ],
+    "avoid": [
+      "不要等待培養結果才開始抗菌治療。",
+      "不要只退燒而忽略灌流與器官功能。"
+    ],
+    "consultation": [
+      "重症醫學科",
+      "感染科",
+      "泌尿科"
+    ],
+    "disposition": "急診穩定後入加護病房。",
+    "followUp": [
+      "追蹤乳酸、尿量、腎功能與培養結果。",
+      "依病原與感染源調整抗菌治療與引流計畫。"
+    ],
+    "redFlags": [
+      "意識惡化或呼吸困難",
+      "尿量持續減少",
+      "血壓下降或皮膚斑駁加重"
+    ]
+  },
+  "explanation": "感染徵象合併低血壓、意識混亂、尿少與乳酸上升，符合敗血性休克。處置核心是儘早培養、抗菌治療、灌流支持與感染源控制，同時排除心因性休克與阻塞性尿路感染。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The 2026 Surviving Sepsis Campaign Guidelines",
+      "publisher": "European Society of Intensive Care Medicine",
+      "url": "https://www.esicm.org/2026-surviving-sepsis-campaing-guidelines/",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「敗血性休克」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（critical-care/infectious-disease視角，L3）：初審pass。感染源、低血壓、器官灌流不足與乳酸上升符合敗血性休克；培養後儘早抗菌、灌流支持與感染源控制正確；2026 SSC來源經查證存在。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

@@ -122,48 +122,24 @@
   },
   "differentials": [
     {
-      "id": "emergency-catalog-nstemi-atypical-diabetic-diff-1",
+      "id": "gerd",
       "name": "胃食道逆流",
-      "mustNotMiss": false,
-      "supportingFeatures": [
-        "與本案部分症狀重疊，需主動排除"
-      ],
-      "opposingFeatures": [
-        "關鍵病史、理學檢查或檢查結果不支持此方向"
-      ]
+      "mustNotMiss": false
     },
     {
-      "id": "emergency-catalog-nstemi-atypical-diabetic-diff-2",
+      "id": "cholecystitis",
       "name": "膽囊炎",
-      "mustNotMiss": false,
-      "supportingFeatures": [
-        "與本案部分症狀重疊，需主動排除"
-      ],
-      "opposingFeatures": [
-        "關鍵病史、理學檢查或檢查結果不支持此方向"
-      ]
+      "mustNotMiss": false
     },
     {
-      "id": "emergency-catalog-nstemi-atypical-diabetic-diff-3",
+      "id": "pulmonary-embolism",
       "name": "肺栓塞",
-      "mustNotMiss": true,
-      "supportingFeatures": [
-        "與本案部分症狀重疊，需主動排除"
-      ],
-      "opposingFeatures": [
-        "關鍵病史、理學檢查或檢查結果不支持此方向"
-      ]
+      "mustNotMiss": true
     },
     {
-      "id": "emergency-catalog-nstemi-atypical-diabetic-diff-4",
-      "name": "貧血",
-      "mustNotMiss": true,
-      "supportingFeatures": [
-        "與本案部分症狀重疊，需主動排除"
-      ],
-      "opposingFeatures": [
-        "關鍵病史、理學檢查或檢查結果不支持此方向"
-      ]
+      "id": "aortic-dissection",
+      "name": "主動脈剝離",
+      "mustNotMiss": true
     }
   ],
   "diagnosis": {
@@ -242,9 +218,9 @@
   ],
   "management": {
     "immediate": [
-      "立即心電監測與靜脈通路，依急性冠心症流程評估抗血小板與抗凝治療。",
-      "進行風險分層並與心臟內科討論心導管檢查時機。",
-      "控制血糖與血壓，避免劇烈活動，持續監測症狀與心電圖變化。"
+      "立即心電監測與靜脈通路，依急性冠心症流程評估阿斯匹靈、抗凝與 P2Y12 治療（先評估出血風險與心導管時機，NSTEMI 不常規預先負荷 P2Y12）。",
+      "風險分層並與心臟內科討論心導管檢查時機；血氧正常時不常規給氧。",
+      "控制血糖與血壓，避免劇烈活動，持續監測症狀、心電圖與肌鈣蛋白趨勢。"
     ],
     "avoid": [
       "不要僅以胃食道逆流或消化不良解釋而延誤心電圖與肌鈣蛋白檢查",
@@ -264,21 +240,19 @@
       "意識改變"
     ]
   },
-  "explanation": "糖尿病與年長女性常以消化不良、疲倦、噁心等非典型方式表現心肌缺血，缺乏胸痛不能排除。心電圖缺血變化合併肌鈣蛋白動態上升，指向急性心肌損傷。胃食道逆流與膽囊炎無法解釋檢查結果，貧血亦被排除。重點是及早辨識非典型表現、風險分層並決定侵入性評估時機。",
+  "explanation": "糖尿病與年長女性常以消化不良、疲倦、噁心等非典型方式表現心肌缺血，缺乏胸痛不能排除。心電圖缺血變化合併肌鈣蛋白動態上升，指向 NSTEMI。胃食道逆流與膽囊炎無法解釋檢查結果；肺栓塞與主動脈剝離為 must-not-miss，需以症狀、血壓差與影像指徵區分。重點是及早辨識、風險分層並決定侵入性評估時機。",
   "scoring": {
     "actionPoints": 100
   },
   "sources": [
     {
-      "title": "響應世界心臟日 善用護心4法 三高無所遁形",
-      "publisher": "衛生福利部國民健康署",
-      "url": "https://www.mohw.gov.tw/cp-16-88064-1.html",
-      "sourceRegion": "taiwan",
-      "country": "Taiwan",
-      "evidenceType": "government",
-      "accessedAt": "2026-12-20",
-      "license": "待查核",
-      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+      "title": "2023 ESC Guidelines for the management of acute coronary syndromes",
+      "publisher": "European Society of Cardiology",
+      "url": "http://Www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/acute-coronary-syndromes/",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持 NSTE-ACS 心電圖與高敏感度肌鈣蛋白序列檢測、抗血栓治療與侵入性評估時機。"
     }
   ],
   "provenance": {
@@ -287,8 +261,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核 pass（非真人醫師審核）：心臟視角：非典型 NSTEMI 辨識、專科與來源修正後通過。"
+  },
+  "difficultyLevel": "L2",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "endocrinology",
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

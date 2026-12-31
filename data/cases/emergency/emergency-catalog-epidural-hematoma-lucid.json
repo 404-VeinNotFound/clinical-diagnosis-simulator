@@ -4,7 +4,7 @@
   "setting": "emergency",
   "title": "撞頭清醒後又嗜睡",
   "chiefComplaint": "家屬：「他車禍撞到頭本來還清醒聊天，幾小時後頭痛吐了，現在叫不太醒。」",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "targetRoles": [
     "physician",
     "nurse",
@@ -213,7 +213,8 @@
     "immediate": [
       "保護氣道、維持氧合與血壓，避免低氧低血壓造成二次腦傷",
       "頭部抬高、頸部中線，緊急神經外科會診與手術評估",
-      "持續監測GCS與瞳孔，禁食並準備手術室"
+      "持續監測GCS與瞳孔，禁食並準備手術室",
+      "瞳孔不等大提示疝脫風險：依神經外科指示以高滲透壓治療作為手術前橋接，避免低張輸液與低血壓"
     ],
     "disposition": "緊急住院，手術後加護病房監測",
     "avoid": [
@@ -234,17 +235,16 @@
       "嘔吐加劇、抽搐或呼吸不規則"
     ]
   },
-  "explanation": "顳部撞擊、短暫昏迷後清醒間隔、再惡化與同側瞳孔放大是典型病程，CT雙凸透鏡血腫確認方向。硬腦膜下血腫多為新月形且常無清醒間隔；腦挫傷為腦實質出血；蜘蛛膜下出血以劇烈頭痛為主；瀰漫性軸索損傷意識障礙通常自始嚴重。關鍵是防二次腦傷與緊急神外手術評估。",
+  "explanation": "顳部撞擊、短暫昏迷後清醒間隔、再惡化與同側瞳孔放大是典型病程，CT雙凸透鏡血腫確認方向。硬腦膜下血腫多為新月形且常無清醒間隔；腦挫傷為腦實質出血；蜘蛛膜下出血以劇烈頭痛為主；瀰漫性軸索損傷意識障礙通常自始嚴重。關鍵是防二次腦傷與緊急神外手術評估。清醒間隔並非每例都有，缺席不能排除；本案已有瞳孔不等大與意識下降，屬須儘速手術評估而非觀察。",
   "sources": [
     {
-      "title": "頭部外傷之護理指導",
-      "publisher": "衛生福利部澎湖醫院",
-      "url": "https://www.pngh.mohw.gov.tw/?aid=524&pid=82&page_name=detail&iid=416",
-      "sourceRegion": "taiwan",
-      "country": "Taiwan",
-      "evidenceType": "government",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+      "title": "Surgical management of acute epidural hematomas",
+      "publisher": "Neurosurgery (Surgical Management of Traumatic Brain Injury Author Group)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16710967/",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "直接支持硬腦膜上血腫手術適應症與昏迷合併瞳孔不等大時儘速清除血腫；清醒間隔非必備，本案以顳部撞擊、再惡化與同側瞳孔放大呈現典型但非唯一病程。 病例為合成原創，未複製來源原文。"
     }
   ],
   "provenance": {
@@ -253,9 +253,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill) — not a human physician"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：reject-fix-3 修正後複審 pass（L2／neurology）。已換直接允許地區來源並修正臨床細節，詳見 docs/reviews/reject-fix-3.md。非真人醫師人工審核，不得宣稱人工 reviewed。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "neurology",
+  "secondarySpecialties": [
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

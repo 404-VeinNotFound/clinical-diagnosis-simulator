@@ -14,15 +14,15 @@
 - 決定初步處置、會診、追蹤與去向
 - 依新資訊修正判斷，並從錯題複習弱點
 
-短期目標是建立三種情境各 200 案、總計 600 案的病例庫；每次開始與接診下一位病患時，都從所選情境中隨機出題，不能挑病患：
+目前本地擴充 branch 已建立急診 341 案、家醫／門診 342 案、住院併發症 342 案，總計 1025 案，擴充目標為各 1050 案、總計 3150 案；每次開始與接診下一位病患時，都從所選情境中隨機出題，不能挑病患：
 
 | 情境 | 目前 | 目標 |
 | --- | ---: | ---: |
-| 急診 | 200 | 200 |
-| 家醫／門診 | 200 | 200 |
-| 住院併發症 | 200 | 200 |
+| 急診 | 341 | 1050 |
+| 家醫／門診 | 342 | 1050 |
+| 住院併發症 | 342 | 1050 |
 
-完整目標、里程碑與完成標準見 [`docs/implementation-plan.md`](docs/implementation-plan.md)。
+完整目標、里程碑與完成標準見 [`docs/implementation-plan.md`](docs/implementation-plan.md)。下一階段目標為三情境各 1050 案、共 3150 案，並加入 L1–L4 難度分級與專科分流，見 [`docs/expansion-3000-plan.md`](docs/expansion-3000-plan.md)。
 
 ## 技術架構
 
@@ -61,10 +61,13 @@ npm run preview
 
 正式病例必須來自可信、可追溯的來源，主要來源比例為：
 
-- 台灣：80%
-- 世界各地：20%
+- 台灣：60%
+- 歐盟：10%
+- 日本：10%
+- 韓國：10%
+- 美國：10%
 
-來源優先採用政府、專科學會、國際指引與同儕審查文獻。爬蟲只蒐集 metadata 與臨床事實，不整段複製受版權保護內容；病例需去識別化、重新合成，並在正式發布前完成人工醫學 review。
+來源優先採用政府、專科學會、國際指引與同儕審查文獻。爬蟲只蒐集 metadata 與臨床事實，不整段複製受版權保護內容；病例需去識別化、重新合成，並在進入最終病例池前完成 Chiazhen 指定的 AI expert review（`clinical_expert_reviewer` skill；非真人人工審核）。
 
 詳細原則見 [`docs/source-and-crawler-policy.md`](docs/source-and-crawler-policy.md)。
 
@@ -88,8 +91,8 @@ npm run preview
 ## 目前狀態
 
 - 已完成 Vite + TypeScript + JSON 框架遷移。
-- 原型 18 案已遷移為 JSON；SWARM 另將 582 個查證目錄主題病例化，目前三情境各 200 案、總計 600 案可玩。
-- 全部病例狀態皆為 `needs-review`，正式發布前仍需人工醫學 review 與來源補強。
+- 原型 18 案已遷移為 JSON；SWARM 另將 582 個查證目錄主題病例化，第一批 425 案已加入，本地 branch 目前 1025 案可玩。
+- 目前 1025 案皆已逐案通過獨立 AI expert reviewer 審核並標記 `ai-expert-reviewed`；此為 AI 專家審核，不宣稱真人人工審核。
 - 查證目錄保存在 `data/case-catalog/`，可玩病例保存在 `data/cases/`。
 - 隨機出題採 shuffle-bag：同一情境的病例抽完一輪前不重複。
 - GitHub Pages 已啟用，公開網址為 <https://404-veinnotfound.github.io/clinical-diagnosis-simulator/>。目前先以 `gh-pages` branch 發布已 build 的靜態版本；不要直接以 Jekyll 發布 `main` 根目錄的原始 `index.html`。後續可再改為 GitHub Actions 自動 build Vite `dist/`。

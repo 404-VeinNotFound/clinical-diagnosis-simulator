@@ -1,0 +1,276 @@
+{
+  "id": "b01p01-stroke-large-vessel-transfer",
+  "version": 1,
+  "setting": "emergency",
+  "title": "手腳無力講話不清越來越重",
+  "chiefComplaint": "突然右手腳無力、講話不清，症狀還在加重。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "neurology",
+    "radiology",
+    "neurosurgery"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "急性中風",
+    "大血管阻塞",
+    "轉院"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      82
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "突然右側無力失語，症狀持續加重。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        82,
+        112
+      ],
+      "sbp": [
+        148,
+        178
+      ],
+      "dbp": [
+        84,
+        104
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右側無力、言語不清、臉歪。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "一小時前突然發作，逐漸加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "心房顫動、高血壓，未規律抗凝。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無外傷，家人目擊發病時間。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無頭痛嘔吐。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，心率不規則。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但失語，右側肌力差。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚溫暖，無外傷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b01p01-stroke-large-vessel-transfer-d1",
+      "name": "腦出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-stroke-large-vessel-transfer-d2",
+      "name": "低血糖",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-stroke-large-vessel-transfer-d3",
+      "name": "癲癇後麻痺",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b01p01-stroke-large-vessel-transfer-d4",
+      "name": "偏頭痛預兆",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b01p01-acute-ischemic-stroke-large-vessel-transfer",
+    "name": "中風症狀波動與大血管阻塞轉院決策",
+    "englishName": "Acute ischemic stroke with suspected large vessel occlusion",
+    "keyClues": [
+      "急性局灶神經缺損",
+      "症狀波動或加重提示大血管阻塞",
+      "溶栓與取栓時間窗需快速評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血糖與生命徵象",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血糖正常，血氧正常。",
+      "interpretation": "排除低血糖模仿。"
+    },
+    {
+      "id": "test-2",
+      "name": "神經功能評分",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "中重度缺損。",
+      "interpretation": "治療決策基準。"
+    },
+    {
+      "id": "test-3",
+      "name": "頭部電腦斷層",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無出血，早期缺血變化。",
+      "interpretation": "溶栓前必查。"
+    },
+    {
+      "id": "test-4",
+      "name": "腦血管影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "左中大腦動脈阻塞。",
+      "interpretation": "取栓評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "凝血與血小板",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "大致正常。",
+      "interpretation": "溶栓安全評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "心電圖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "心房顫動。",
+      "interpretation": "栓塞來源。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即啟動中風流程，確認最後正常時間與用藥史",
+      "影像排除出血後評估靜脈溶栓與取栓轉院",
+      "監測血壓、血糖、氧合與吞嚥，避免延誤轉送"
+    ],
+    "disposition": "急診快速處置後轉中風中心或加護病房。",
+    "avoid": [
+      "避免等待症狀自行改善",
+      "避免未影像就給抗血栓藥"
+    ],
+    "consultation": [
+      "神經科",
+      "神經介入科",
+      "放射科"
+    ],
+    "followUp": [
+      "復健、吞嚥與二級預防",
+      "心房顫動抗凝時機討論"
+    ],
+    "redFlags": [
+      "意識下降或抽搐",
+      "頭痛嘔吐",
+      "無力或言語快速惡化"
+    ]
+  },
+  "explanation": "大血管阻塞中風的預後與時間密切相關；快速影像、溶栓與取栓轉院決策需同步進行。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2020台灣腦中風學會與台灣急診醫學會急性缺血中風病人的院前緊急處置與急診診斷治療指引",
+      "publisher": "Taiwan Stroke Society and Taiwan Society of Emergency Medicine",
+      "url": "https://www.stroke.org.tw/files/guideline/2020_485447586-2-V2-4-257-275.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (神經／神經介入 perspective; not human review): pass. 高風險複審通過。最後正常時間、影像排除出血、溶栓取栓轉院同步。Difficulty L3 / emergency appropriate."
+  }
+}

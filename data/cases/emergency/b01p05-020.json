@@ -1,0 +1,308 @@
+{
+  "id": "b01p05-020",
+  "version": 1,
+  "setting": "emergency",
+  "title": "急性喘、心跳不規則與血壓偏低",
+  "chiefComplaint": "「突然喘到躺不平，心跳又亂又快。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "critical-care",
+    "nephrology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "急性心衰竭",
+    "心房顫動",
+    "低血壓",
+    "高風險決策"
+  ],
+  "patient": {
+    "ageRange": [
+      70,
+      88
+    ],
+    "sex": "any",
+    "background": [
+      "心臟衰竭",
+      "心房顫動",
+      "慢性腎臟病"
+    ],
+    "medications": [
+      "抗凝藥",
+      "利尿劑",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「突然喘到躺不平，心跳又亂又快。」",
+    "vitals": {
+      "temp": [
+        36.2,
+        37
+      ],
+      "hr": [
+        138,
+        168
+      ],
+      "sbp": [
+        82,
+        104
+      ],
+      "dbp": [
+        48,
+        68
+      ],
+      "spo2": [
+        86,
+        92
+      ],
+      "rr": [
+        26,
+        36
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "數小時喘、端坐呼吸與心悸，尿量減少。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "心房顫動與心臟衰竭多年，近期感染後食慾差。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "慢性腎臟病，藥物曾因頭暈自行停用。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無胸痛或咳血。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "雙腳水腫增加，意識焦躁。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心律不規則快速、頸靜脈怒張、雙肺囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部脹，肝臟邊緣可觸及。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "焦躁但可配合，無局灶神經缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "四肢偏冷，雙下肢水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "septic-shock",
+      "name": "敗血性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低血壓、喘與意識焦躁需排除"
+      ],
+      "opposingFeatures": [
+        "無發燒或明確感染來源，心律與肺水腫證據突出"
+      ]
+    },
+    {
+      "id": "pulmonary-embolism",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "急性喘、低血氧與低血壓必須排除"
+      ],
+      "opposingFeatures": [
+        "雙側肺水腫、頸靜脈怒張與快速心房顫動更支持心衰竭"
+      ]
+    },
+    {
+      "id": "acute-coronary-syndrome",
+      "name": "急性冠狀動脈症候群",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘與低血壓可能是心肌缺血表現"
+      ],
+      "opposingFeatures": [
+        "心電圖無明確 ST 段上升，仍需酵素與連續監測"
+      ]
+    },
+    {
+      "id": "pneumonia",
+      "name": "肺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "喘與低血氧可相符"
+      ],
+      "opposingFeatures": [
+        "無發燒或局灶浸潤，容量過多與心律異常更明顯"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "acute-hf-af-rvr-hypotension",
+    "name": "心房顫動快速心室反應誘發急性心臟衰竭合併低血壓",
+    "englishName": "Acute heart failure precipitated by atrial fibrillation with rapid ventricular response and hypotension",
+    "keyClues": [
+      "快速不規則心跳合併肺水腫",
+      "低血壓、尿量減少與末梢灌流差",
+      "心臟超音波顯示充盈壓上升且無單一感染解釋"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "心電圖與連續監測",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心房顫動合併快速心室反應，無明確 ST 段上升。",
+      "interpretation": "先判斷節律、缺血與血流動力學穩定度。"
+    },
+    {
+      "id": "test-2",
+      "name": "血壓、血氧、尿量與乳酸",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血壓、乳酸上升、尿量減少。",
+      "interpretation": "量化灌流並追蹤治療反應。"
+    },
+    {
+      "id": "test-3",
+      "name": "電解質、腎功能、血氣與血球",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "腎功能惡化，鉀與酸鹼需密切追蹤。",
+      "interpretation": "影響心律、利尿與抗凝治療安全。"
+    },
+    {
+      "id": "test-4",
+      "name": "肌鈣蛋白與利鈉肽",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "利鈉肽上升，肌鈣蛋白輕度上升。",
+      "interpretation": "區分心臟負荷與急性冠狀動脈事件需結合心電圖。"
+    },
+    {
+      "id": "test-5",
+      "name": "胸部影像與肺部超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "雙側肺水腫與肋膜積液。",
+      "interpretation": "確認鬱血並排除肺炎。"
+    },
+    {
+      "id": "test-6",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "左心室功能下降、左心房擴大、充盈壓上升。",
+      "interpretation": "評估心衰竭型態、瓣膜與血栓風險。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即監測、給氧並會診心臟與重症團隊，評估同步電擊的急迫性。",
+      "在專科監測下平衡去鬱血、灌流支持與心率／節律控制，避免加重低血壓。",
+      "檢視抗凝、電解質、腎功能與誘因，必要時加護病房照護。"
+    ],
+    "avoid": [
+      "避免在低血壓與急性心衰竭時貿然使用抑制心肌或血管擴張的心率控制藥物。",
+      "避免只追求心率數字而忽略灌流與肺水腫。"
+    ],
+    "consultation": [
+      "心臟科",
+      "重症醫學科",
+      "腎臟科"
+    ],
+    "disposition": "急診穩定後入加護或心臟監測單位。",
+    "followUp": [
+      "穩定後優化心衰竭與心房顫動長期治療。",
+      "安排抗凝、腎功能與藥物順從性追蹤。"
+    ],
+    "redFlags": [
+      "意識下降、胸痛或血壓更低",
+      "血氧下降、尿量持續減少",
+      "心律轉為更危險型態"
+    ]
+  },
+  "explanation": "快速心房顫動可縮短舒張充盈並誘發急性心衰竭，當合併低血壓與器官灌流不足時，處置衝突高。需由心臟與重症團隊同時處理節律、鬱血與灌流。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "JCS/JHFS 2021 Guideline Focused Update on Diagnosis and Treatment of Acute and Chronic Heart Failure",
+      "publisher": "Japanese Circulation Society / Japanese Heart Failure Society",
+      "url": "https://www.jstage.jst.go.jp/article/circj/85/12/85_CJ-21-0431/_html/-char/en",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: pass. AF RVR 誘發急性心衰+低血壓+CKD；避免抑制心肌藥物、專科平衡灌流與鬱血。修正/問題：無（L4：低血壓下心率/節律控制與去鬱血衝突，心臟/重症視角複審）。來源：日本心衰竭指引直接對應。Not human-reviewed."
+  }
+}

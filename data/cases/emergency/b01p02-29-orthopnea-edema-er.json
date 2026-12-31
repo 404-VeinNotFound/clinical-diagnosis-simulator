@@ -1,0 +1,270 @@
+{
+  "id": "b01p02-29-orthopnea-edema-er",
+  "version": 1,
+  "setting": "emergency",
+  "title": "急診血壓高、喘到不能躺",
+  "chiefComplaint": "「我喘到只能坐著，腳腫得穿不下鞋。」",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "typical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "端坐呼吸",
+    "水腫"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      85
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我喘到只能坐著，腳腫得穿不下鞋。」",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.1
+      ],
+      "hr": [
+        104,
+        116
+      ],
+      "sbp": [
+        144,
+        160
+      ],
+      "dbp": [
+        83,
+        93
+      ],
+      "spo2": [
+        89,
+        92
+      ],
+      "rr": [
+        26,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "活動喘、端坐呼吸，夜間醒來。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數小時至兩天快速加重，體重僅輕微增加。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓與心臟衰竭病史，近期血壓明顯失控。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "近期飲食偏鹹。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "雙腳腫，尿量少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "雙肺囉音，頸靜脈怒張。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "肝臟輕壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "雙下肢水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "pneumonia",
+      "name": "肺炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "asthma",
+      "name": "氣喘",
+      "mustNotMiss": false
+    },
+    {
+      "id": "pe",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "anemia",
+      "name": "貧血",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "acute-hf-er",
+    "name": "急性心臟衰竭",
+    "englishName": "Acute heart failure",
+    "keyClues": [
+      "端坐呼吸與水腫",
+      "肺囉音與頸靜脈怒張",
+      "影像肺水腫"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "BNP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "明顯升高。",
+      "interpretation": "支持心衰竭。"
+    },
+    {
+      "id": "test-2",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肺水腫與肋膜積液。",
+      "interpretation": "容量負荷證據。"
+    },
+    {
+      "id": "test-3",
+      "name": "心電圖",
+      "category": "monitoring",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "竇性心搏過速。",
+      "interpretation": "評估缺血與心律。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎功能電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐輕升，鉀正常。",
+      "interpretation": "治療監測。"
+    },
+    {
+      "id": "test-5",
+      "name": "肌鈣蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "輕度升高。",
+      "interpretation": "排除急性冠心症誘因。"
+    },
+    {
+      "id": "test-6",
+      "name": "血氧與血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "低血氧。",
+      "interpretation": "呼吸支持需求。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "坐起、氧氣與監測",
+      "依血壓與灌流評估血管擴張、利尿與非侵襲性呼吸支持需求",
+      "尋找誘發因子"
+    ],
+    "disposition": "急診穩定後住院",
+    "avoid": [
+      "勿平躺檢查加重喘",
+      "勿大量輸液"
+    ],
+    "consultation": [
+      "心臟內科"
+    ],
+    "followUp": [
+      "體重與飲食衛教",
+      "心衰竭門診"
+    ],
+    "redFlags": [
+      "胸痛或血氧下降",
+      "尿量驟減"
+    ]
+  },
+  "explanation": "血壓偏高下快速肺水腫、端坐呼吸與頸靜脈怒張指向急性心衰竭的肺水腫型態；與住院逐漸容量累積型不同，急診決策重在呼吸支持、降壓與血管擴張評估及誘因搜尋。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2021 ESC Guidelines for the Diagnosis and Treatment of Acute and Chronic Heart Failure: Key Points",
+      "publisher": "European Society of Cardiology via American College of Cardiology",
+      "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2021/08/29/18/05/2021-esc-guidelines-for-hf-esc-2021",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（非真人人工醫學審核）。專科視角：心臟內科／急診（高風險）。初審：revise→pass（修正後複審通過）。修正：與 11 區分快速高血壓型；來源換 ESC 心衰竭指引；補 NIV/血管擴張評估。 理由：血壓偏高下快速肺水腫、端坐呼吸與頸靜脈怒張，符合急性心衰竭肺水腫型態。"
+  }
+}

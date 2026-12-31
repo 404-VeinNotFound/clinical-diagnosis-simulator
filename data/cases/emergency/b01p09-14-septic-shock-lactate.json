@@ -1,0 +1,303 @@
+{
+  "id": "b01p09-14-septic-shock-lactate",
+  "version": 1,
+  "setting": "emergency",
+  "title": "發燒畏寒合併低血壓與意識混亂",
+  "chiefComplaint": "他發燒打冷顫、呼吸很喘，叫他反應變慢，手腳冰冷。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "nephrology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "敗血性休克",
+    "乳酸",
+    "感染源控制"
+  ],
+  "patient": {
+    "ageRange": [
+      66,
+      88
+    ],
+    "sex": "female",
+    "background": [
+      "糖尿病",
+      "慢性腎臟病"
+    ],
+    "medications": [
+      "降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "他發燒打冷顫、呼吸很喘，叫他反應變慢，手腳冰冷。",
+    "vitals": {
+      "temp": [
+        38.6,
+        40
+      ],
+      "hr": [
+        118,
+        142
+      ],
+      "sbp": [
+        76,
+        98
+      ],
+      "dbp": [
+        42,
+        60
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        26,
+        36
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "發燒畏寒、排尿灼痛與腰痛，之後呼吸喘、反應變慢。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩天泌尿症狀，數小時內快速惡化。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病與慢性腎臟病，近期曾使用抗生素。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊或新藥暴露；家人有感冒。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾差、尿量減少，無胸痛或出血。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "體溫上升、心跳快、血壓低、呼吸快，血氧略低。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "下腹與腰部壓痛，膀胱未脹大。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒，定向感差。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚濕冷、微血管回填延遲。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "cardiogenic-shock",
+      "name": "心因性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低血壓與呼吸困難"
+      ],
+      "opposingFeatures": [
+        "發燒畏寒與感染線索明顯"
+      ]
+    },
+    {
+      "id": "hypovolemic-shock",
+      "name": "低血容休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低血壓與意識改變"
+      ],
+      "opposingFeatures": [
+        "無明顯出血或大量體液流失"
+      ]
+    },
+    {
+      "id": "pe-shock",
+      "name": "肺栓塞休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "呼吸困難與低血壓"
+      ],
+      "opposingFeatures": [
+        "發燒與泌尿症狀提示感染"
+      ]
+    },
+    {
+      "id": "adrenal-crisis",
+      "name": "腎上腺危象",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低血壓與疲倦"
+      ],
+      "opposingFeatures": [
+        "感染徵象與乳酸上升較支持敗血症"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "septic-shock",
+    "name": "敗血性休克",
+    "englishName": "Septic shock",
+    "keyClues": [
+      "疑似感染合併低血壓與意識改變",
+      "乳酸上升提示組織灌流不足",
+      "需立即抗生素、補液與升壓評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "明顯上升。",
+      "interpretation": "評估灌流不足與復甦反應。"
+    },
+    {
+      "id": "test-2",
+      "name": "血液培養與尿液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "抗生素前已留取。",
+      "interpretation": "確認病原與藥敏。"
+    },
+    {
+      "id": "test-3",
+      "name": "血液常規與C反應蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球與發炎指標上升。",
+      "interpretation": "支持急性感染。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升、鉀偏高。",
+      "interpretation": "急性腎損傷與藥物調整。"
+    },
+    {
+      "id": "test-5",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "膿尿與細菌尿。",
+      "interpretation": "支持泌尿道來源。"
+    },
+    {
+      "id": "test-6",
+      "name": "泌尿道影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "安排超音波排除阻塞。",
+      "interpretation": "阻塞需緊急引流。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即啟動敗血症流程：培養、乳酸、廣效抗生素與補液。",
+      "補液後仍低血壓時儘速升壓藥與加護病房轉介。",
+      "尋找並控制感染源，排除泌尿道阻塞。"
+    ],
+    "disposition": "急診復甦後轉加護病房。",
+    "consultation": [
+      "重症醫學科",
+      "感染科",
+      "泌尿科"
+    ],
+    "followUp": [
+      "依培養調整抗生素並追蹤器官功能。",
+      "康復後評估疫苗與糖尿病控制。"
+    ],
+    "redFlags": [
+      "意識惡化、無尿或乳酸持續上升",
+      "呼吸衰竭或血壓無法維持"
+    ],
+    "avoid": [
+      "等待培養結果才給抗生素",
+      "補液後不重新評估灌流與肺鬱血"
+    ]
+  },
+  "explanation": "疑似感染合併低血壓、意識改變與乳酸上升為敗血性休克，時間敏感；必須平行完成培養、抗生素、補液、升壓與感染源控制。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+      "publisher": "Society of Critical Care Medicine / European Society of Intensive Care Medicine",
+      "url": "https://journals.lww.com/ccmjournal/fulltext/10.1097/ccm.0000000000005337~surviving-sepsis-campaign-international-guidelines-for",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（critical-care視角，L3）：初審revise（來源換SSC 2021），修正後重審pass。診斷由線索支持、鑑別含must-not-miss、處置與disposition安全、來源與診斷對應。非真人醫學審核。詳見docs/reviews/batch-01-part-09.md。"
+  }
+}

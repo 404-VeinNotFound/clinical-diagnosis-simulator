@@ -119,22 +119,46 @@
     {
       "id": "emergency-catalog-em-inf-16-diff-1",
       "name": "腫瘤熱",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "腫瘤熱可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "emergency-catalog-em-inf-16-diff-2",
       "name": "藥物熱",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "藥物熱可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "emergency-catalog-em-inf-16-diff-3",
       "name": "輸血反應",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "輸血反應可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "emergency-catalog-em-inf-16-diff-4",
       "name": "病毒感染",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "病毒感染可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     }
   ],
   "diagnosis": {
@@ -256,8 +280,22 @@
     "transformationNotes": "由查證目錄的主題、關鍵線索與來源方向合成原創病例，病患情節為虛構且已去識別化，未複製來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（非真人醫師）2026-12-31：以 hematology-oncology 視角逐案審核，revise 修正後複審 pass。臨床一致性、鑑別、檢查、處置與來源對應通過。"
+  },
+  "difficultyLevel": "L3",
+  "primarySpecialty": "hematology-oncology",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

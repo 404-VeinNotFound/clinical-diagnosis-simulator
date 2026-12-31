@@ -1,0 +1,303 @@
+{
+  "id": "b01p04-27-cardiorenal-hyperkalemia",
+  "version": 1,
+  "setting": "emergency",
+  "title": "喘水腫與高血鉀急診",
+  "chiefComplaint": "躺不平、腳腫，檢查說鉀太高，心跳怪怪的。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "cardiology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心腎症候群",
+    "高血鉀"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      85
+    ],
+    "sex": "male",
+    "background": [
+      "心臟衰竭",
+      "慢性腎臟病",
+      "糖尿病"
+    ],
+    "medications": [
+      "心衰與糖尿病藥物",
+      "NSAID"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "躺不平、腳腫，檢查說鉀太高，心跳怪怪的。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        90,
+        120
+      ],
+      "sbp": [
+        150,
+        185
+      ],
+      "dbp": [
+        85,
+        110
+      ],
+      "spo2": [
+        88,
+        94
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "端坐呼吸、夜間喘醒、腳腫、尿少。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "一週惡化，鹽分與止痛藥使用增加。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "心衰、CKD、糖尿病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒胸痛。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "倦怠、噁心。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓高、呼吸快，肺濕囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "肝腫大、下肢水腫。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚倦怠。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚蒼白微涼。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "pure-aki",
+      "name": "單純急性腎損傷",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "高鉀尿少可見"
+      ],
+      "opposingFeatures": [
+        "肺水腫與心衰證據明顯"
+      ]
+    },
+    {
+      "id": "hyperkalemia-lab-error",
+      "name": "檢體溶血假性高鉀",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "高鉀可為假象"
+      ],
+      "opposingFeatures": [
+        "心電圖變化與重測支持真高鉀"
+      ]
+    },
+    {
+      "id": "pneumonia",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘可見"
+      ],
+      "opposingFeatures": [
+        "水腫與端坐呼吸較支持心衰"
+      ]
+    },
+    {
+      "id": "pulmonary-embolism",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘心悸可見"
+      ],
+      "opposingFeatures": [
+        "雙側水腫肺囉音較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "cardiorenal-syndrome-hyperkalemia",
+    "name": "心腎症候群合併高血鉀與肺水腫",
+    "englishName": "Cardiorenal syndrome with hyperkalemia and pulmonary edema",
+    "keyClues": [
+      "心衰與 CKD 並存",
+      "肺水腫、水腫與尿量減少",
+      "高血鉀與心電圖變化"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "高鉀相關 T 波變化",
+      "interpretation": "立即處理依據"
+    },
+    {
+      "id": "test-2",
+      "name": "電解質腎功能酸鹼",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鉀高、肌酸酐上升、酸中毒",
+      "interpretation": "心腎惡化"
+    },
+    {
+      "id": "test-3",
+      "name": "BNP 與胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "BNP 上升，肺水腫",
+      "interpretation": "心衰證據"
+    },
+    {
+      "id": "test-4",
+      "name": "血球血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "貧血與血糖上升",
+      "interpretation": "共病評估"
+    },
+    {
+      "id": "test-5",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "心室功能下降",
+      "interpretation": "病因與治療"
+    },
+    {
+      "id": "test-6",
+      "name": "藥物檢視",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "NSAID 與鉀相關藥物",
+      "interpretation": "可逆因素"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "心電監測並立即處理高鉀與肺水腫。",
+      "照會心臟與腎臟科，平衡利尿、降鉀與腎灌流。",
+      "停用 NSAID 與高鉀誘因，監測尿量。"
+    ],
+    "avoid": [
+      "不要只補鈣或降鉀而不處理肺水腫。",
+      "不要給含鉀輸液或繼續腎毒性藥物。"
+    ],
+    "consultation": [
+      "心臟內科",
+      "腎臟科"
+    ],
+    "disposition": "急診穩定後住院監測，難治時透析評估。",
+    "followUp": [
+      "心腎藥物整合與飲食衛教",
+      "鉀與腎功能密切追蹤"
+    ],
+    "redFlags": [
+      "心律異常或胸痛",
+      "血氧下降",
+      "尿量持續減少"
+    ]
+  },
+  "explanation": "心腎症候群合併高鉀肺水腫是雙重急症，需同時穩定心臟膜電位、去充血並保護腎灌流。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2026 Expert Consensus on the Clinical Diagnosis and Management of Cardiorenal Syndrome: TSOC and TSN Part II",
+      "publisher": "Acta Cardiologica Sinica / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13809836/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (心臟／腎臟 perspective; not human review): pass. 肺水腫+高鉀雙急症同時處理、停 NSAID，台灣心腎共識對應。Difficulty L2 / nephrology appropriate."
+  }
+}

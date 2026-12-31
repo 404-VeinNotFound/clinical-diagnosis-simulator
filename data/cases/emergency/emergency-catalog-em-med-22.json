@@ -34,7 +34,7 @@
     "initial": "一名類風濕性關節炎病患把每週一次的藥物放進每日藥盒，連續服用數日後出現口腔潰瘍、腹瀉、發燒與瘀青，家屬發現剩藥數量異常而送醫。",
     "vitals": {
       "temp": [
-        38.0,
+        38,
         39.2
       ],
       "hr": [
@@ -240,12 +240,15 @@
     "immediate": [
       "立即停藥並保留藥袋供核對，通報用藥錯誤事件。",
       "聯絡臨床毒物科、風濕免疫科與血液科，評估救援治療與支持照護。",
-      "改用防錯包裝與衛教：每週藥物須與每日藥分開標示。"
+      "改用防錯包裝與衛教：每週藥物須與每日藥分開標示。",
+      "儘速評估 leucovorin（folinic acid）救援治療（勿以一般葉酸取代），並依血球低下與發燒評估廣效抗生素與隔離照護",
+      "停用可能加重毒性的藥物（如 NSAID、trimethoprim-sulfamethoxazole 等葉酸拮抗/腎清除干擾藥），補液並監測腎功能"
     ],
     "avoid": [
       "不要再服用該藥物或自行補服葉酸了事",
       "不要讓病患回家觀察發燒與血球低下",
-      "不要責備家屬而忽略系統性防錯改善"
+      "不要責備家屬而忽略系統性防錯改善",
+      "避免 NSAID 止痛加重 methotrexate 毒性與腎損傷"
     ],
     "consultation": [
       "臨床毒物科",
@@ -272,12 +275,20 @@
       "title": "Methotrexate Sodium Safety-related Labeling Changes",
       "publisher": "U.S. Food and Drug Administration",
       "url": "https://www.accessdata.fda.gov/scripts/cder/safetylabelingchanges/index.cfm?event=searchdetail.page&DrugNameID=1479",
-      "sourceRegion": "global",
+      "sourceRegion": "us",
       "country": "Global",
       "evidenceType": "government",
       "accessedAt": "2026-12-20",
       "license": "待查核",
-      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。 Source region reclassified 2026-12-31; verify publisher region during source strengthening."
+    },
+    {
+      "title": "Japan College of Rheumatology guidance for the use of methotrexate in patients with rheumatoid arthritis",
+      "publisher": "Japan College of Rheumatology / Modern Rheumatology",
+      "url": "https://academic.oup.com/mr/article/34/1/1/7306778",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
     }
   ],
   "provenance": {
@@ -286,8 +297,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（medication-safety視角，L3）：初審revise，修正後複審pass。補 leucovorin 救援、抗生素評估、停加重毒性藥；加日本 MTX 指引。來源判斷：FDA 標籤變更+日本 MTX 指引對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
+  },
+  "difficultyLevel": "L3",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "gastroenterology",
+    "hematology-oncology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

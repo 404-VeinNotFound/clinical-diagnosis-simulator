@@ -2,7 +2,7 @@
   "id": "emergency-asthma-001",
   "version": 1,
   "setting": "emergency",
-  "title": "氣喘急性發作",
+  "title": "胸口緊、喘鳴、講話斷斷續續",
   "chiefComplaint": "「醫生…我胸口好緊、一直咳嗽，吸氣跟吐氣都有咻咻的聲音，講話都快沒辦法講完一整句了！」",
   "difficulty": "intermediate",
   "targetRoles": [
@@ -115,22 +115,22 @@
     {
       "id": "pneumothorax",
       "name": "自發性氣胸",
-      "mustNotMiss": false
+      "mustNotMiss": true
     },
     {
-      "id": "pe",
+      "id": "pulmonary-embolism",
       "name": "肺栓塞",
-      "mustNotMiss": false
+      "mustNotMiss": true
     },
     {
-      "id": "cap",
+      "id": "pneumonia",
       "name": "社區型肺炎",
       "mustNotMiss": false
     },
     {
-      "id": "ami",
+      "id": "myocardial-infarction",
       "name": "急性心肌梗塞",
-      "mustNotMiss": false
+      "mustNotMiss": true
     }
   ],
   "diagnosis": {
@@ -148,10 +148,10 @@
       "id": "cbc",
       "name": "血液常規 (CBC / CRP)",
       "category": "laboratory",
-      "priority": "essential",
+      "priority": "useful",
       "cost": 15,
       "result": "WBC 9,200 /μL，嗜酸性球 (Eosinophils) 7% (略高)，CRP 正常。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "interpretation": "嗜酸性球略高可見於過敏性氣喘；白血球與 CRP 不支持細菌感染，但不能單獨排除肺炎。"
     },
     {
       "id": "biochem",
@@ -160,74 +160,104 @@
       "priority": "optional",
       "cost": 20,
       "result": "肝腎功能、電解質與心肌酵素皆正常。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "正常結果降低心肌損傷與代謝異常可能；重度惡化仍須監測鉀離子與血糖（支氣管擴張劑與類固醇影響）。"
     },
     {
       "id": "urine",
       "name": "尿液常規檢查 (U/A)",
       "category": "laboratory",
-      "priority": "optional",
+      "priority": "not-recommended",
       "cost": 15,
-      "result": "正常。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "result": "未常規安排。",
+      "interpretation": "無泌尿症狀時不改變氣喘處置，避免不必要檢查延誤治療。"
     },
     {
       "id": "ecg",
       "name": "12 導程心電圖 (ECG)",
       "category": "imaging",
-      "priority": "optional",
+      "priority": "useful",
       "cost": 15,
       "result": "竇性心搏過速，無缺血變化。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "竇性心搏過速常見於低氧與支氣管擴張劑；無缺血變化降低急性冠心症可能。"
     },
     {
       "id": "cxr",
       "name": "胸部 X 光 (CXR)",
       "category": "imaging",
-      "priority": "essential",
+      "priority": "useful",
       "cost": 20,
       "result": "雙側肺野過度充氣 (Hyperinflation)，橫膈膜略呈扁平，無肺炎浸潤或氣胸。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "interpretation": "過度充氣支持氣道阻塞；主要用於排除氣胸與肺炎，不應延誤支氣管擴張治療。"
     },
     {
       "id": "imaging",
-      "name": "進階影像 (超音波/CT/穿刺)",
+      "name": "尖峰呼氣流速 (PEFR)",
       "category": "imaging",
-      "priority": "optional",
+      "priority": "useful",
       "cost": 25,
       "result": "尖峰呼氣流速 (PEFR) 降至個人最佳值的 45%。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "降至個人最佳值 45% 屬重度阻塞；若病人太喘無法配合，不可為量測延誤治療。"
     }
   ],
   "management": {
     "immediate": [
-      "給予氧氣維持血氧 >94%、重複吸入短效乙型支氣管擴張劑 (SABA, 如 Salbutamol) 合併抗膽鹼藥物，並儘早給予全身性類固醇抑制氣道發炎。"
+      "給氧維持 SpO2 約 93–95%，立即重複吸入短效乙型支氣管擴張劑，合併吸入抗膽鹼藥，並儘早給予全身性類固醇。",
+      "連續監測呼吸功、意識與血氧；反應不佳、嗜睡或二氧化碳上升時，依院內流程評估靜脈硫酸鎂與進階呼吸支持並通知重症團隊。"
     ],
-    "avoid": [],
+    "avoid": [
+      "不要因等待 X 光或 PEFR 延誤支氣管擴張治療",
+      "避免鎮靜藥物掩蓋呼吸衰竭",
+      "不要只靠居家 SABA 反覆使用而延誤就醫"
+    ],
     "consultation": [
       "胸腔內科"
     ],
-    "disposition": "待依新版玩法與臨床 review 補齊",
-    "followUp": [],
+    "disposition": "急診留觀至呼吸功、血氧與說話能力明顯改善；持續低氧或治療反應差者住院，通氣衰竭徵象轉加護病房。",
+    "followUp": [
+      "出院前檢視吸入技巧、保養型吸入劑與氣喘行動計畫",
+      "1 週內門診追蹤控制狀況與誘因"
+    ],
     "redFlags": [
-      "過敏與氣喘病史，接觸塵蟎/冷空氣後急性誘發",
-      "雙側瀰漫性吐氣期哮鳴音 (Wheezing) 與吐氣期延長",
-      "低血氧、使用輔助呼吸肌，X 光呈肺部過度充氣而無浸潤"
+      "說話更困難、嗜睡或呼吸變淺",
+      "血氧下降、嘴唇發紺",
+      "急救吸入劑效果越來越差"
     ]
   },
   "explanation": "氣喘急性發作是因過敏原或刺激物引發支氣管平滑肌痙攣、黏膜水腫與黏液分泌增加，導致可逆性氣道阻塞。",
   "scoring": {
     "actionPoints": 100
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "台灣成人氣喘診療指引",
+      "publisher": "台灣胸腔暨重症加護醫學會",
+      "url": "https://asthma-copd.tw/med-asthma/content/2-%E5%8F%B0%E7%81%A3%E6%88%90%E4%BA%BA%E6%B0%A3%E5%96%98%E8%A8%BA%E7%99%82%E6%8C%87%E5%BC%95.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持氣喘急性惡化嚴重度評估、支氣管擴張劑與全身性類固醇及升級處置原則；病例為合成原創敘述。"
+    }
+  ],
   "provenance": {
     "origin": "migrated-prototype",
     "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
     "deidentified": true
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核 pass（非真人醫師審核）：急診／胸腔視角：重度氣喘表現一致，修正佔位處置與 must-not-miss 鑑別後通過。"
+  },
+  "difficultyLevel": "L1",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

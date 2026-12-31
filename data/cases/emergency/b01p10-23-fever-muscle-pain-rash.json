@@ -1,0 +1,302 @@
+{
+  "id": "b01p10-23-fever-muscle-pain-rash",
+  "version": 1,
+  "setting": "emergency",
+  "title": "發燒、肌肉痠痛與皮疹",
+  "chiefComplaint": "「我發燒三天，全身痠痛，眼睛後面痛，皮膚有點紅疹。」",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "發燒",
+    "肌肉痠痛",
+    "皮疹"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      45
+    ],
+    "sex": "any",
+    "background": [
+      "無已知慢性病"
+    ],
+    "medications": [
+      "退燒藥（依指示）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我發燒三天，全身痠痛，眼睛後面痛，皮膚有點紅疹。」",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.4
+      ],
+      "hr": [
+        96,
+        120
+      ],
+      "sbp": [
+        104,
+        128
+      ],
+      "dbp": [
+        64,
+        84
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        17,
+        23
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "高燒、頭痛、眼窩痛、全身肌肉痠痛與紅疹。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "發燒三天，退燒後又上升。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無慢性病，未使用抗凝血藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "住家附近有登革熱病例，蚊蟲叮咬多。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "輕微噁心，無腹劇痛、吐血或黑便。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳偏快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部輕壓痛，無反彈痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無頸僵硬。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "軀幹紅疹，無焦痂或出血點。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "influenza",
+      "name": "流感",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "發燒肌肉痠痛常見"
+      ],
+      "opposingFeatures": [
+        "眼窩痛、皮疹與血小板下降較支持登革熱"
+      ]
+    },
+    {
+      "id": "covid-19",
+      "name": "新冠病毒感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "發燒疲倦可相似"
+      ],
+      "opposingFeatures": [
+        "呼吸道症狀少且血小板下降需考慮登革熱"
+      ]
+    },
+    {
+      "id": "scrub-typhus",
+      "name": "恙蟲病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒皮疹與戶外暴露可相似"
+      ],
+      "opposingFeatures": [
+        "需檢查焦痂與暴露史"
+      ]
+    },
+    {
+      "id": "leptospirosis",
+      "name": "鉤端螺旋體病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒肌肉痛與水暴露可相似"
+      ],
+      "opposingFeatures": [
+        "無黃疸、結膜充血或腎功能惡化"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "dengue-fever",
+    "name": "登革熱",
+    "englishName": "Dengue fever",
+    "keyClues": [
+      "流行地區或蚊蟲暴露",
+      "發燒、肌肉痛、眼窩痛與皮疹",
+      "白血球與血小板下降"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血液常規",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球與血小板下降，血比容上升。",
+      "interpretation": "支持登革熱並監測血漿滲漏。"
+    },
+    {
+      "id": "test-2",
+      "name": "登革熱抗原或抗體檢測",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "登革熱檢測陽性。",
+      "interpretation": "結合病程判讀並依規定通報。"
+    },
+    {
+      "id": "test-3",
+      "name": "肝腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肝酵素輕升，腎功能穩定。",
+      "interpretation": "評估器官受影響與補液安全。"
+    },
+    {
+      "id": "test-4",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "輕微異常。",
+      "interpretation": "出血風險評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "腹部超音波評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "依腹痛、血比容與警訊決定。",
+      "interpretation": "尋找腹水或膽囊壁增厚等滲漏徵象。"
+    },
+    {
+      "id": "test-6",
+      "name": "其他感染檢測評估",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "依暴露史考慮流感或恙蟲病。",
+      "interpretation": "流行病學重疊時避免漏診。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估警訊、補充水分並安排密切追蹤血球與血比容。",
+      "依規定通報並衛教防蚊、清除積水與避免蚊蟲叮咬傳播。",
+      "使用醫師建議的退燒方式，避免增加出血風險的止痛藥。"
+    ],
+    "avoid": [
+      "不要自行使用可能增加出血風險的消炎止痛藥。",
+      "不要因退燒就忽略腹痛、嘔吐或出血警訊。"
+    ],
+    "consultation": [
+      "感染科",
+      "家醫科"
+    ],
+    "disposition": "門診密切追蹤；出現警訊或血漿滲漏徵象時住院。",
+    "followUp": [
+      "追蹤體溫、尿量、血小板與血比容。",
+      "家人同步防蚊與症狀觀察。"
+    ],
+    "redFlags": [
+      "腹劇痛或持續嘔吐",
+      "吐血、黑便或牙齦出血",
+      "嗜睡、呼吸困難或尿量減少"
+    ]
+  },
+  "explanation": "蚊蟲暴露後發燒、眼窩痛、肌肉痠痛、皮疹與血小板下降，檢測陽性符合登革熱。處置重點是警訊監測、補液、血球追蹤、通報與防蚊，並避免增加出血風險的藥物。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "登革熱（Dengue Fever）病例定義",
+      "publisher": "Taiwan Centers for Disease Control",
+      "url": "https://www.cdc.gov.tw/Uploads/5b7ed2eb-2567-412c-b578-2af70db52cb8.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「登革熱」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（infectious-disease/family-medicine視角，L1）：初審revise，修正後重審pass。來源為傳染病手冊目錄頁→換台灣CDC登革熱病例定義（臨床條件與警示徵象直接對應）。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

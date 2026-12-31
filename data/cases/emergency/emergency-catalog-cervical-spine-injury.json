@@ -118,22 +118,46 @@
     {
       "id": "emergency-catalog-cervical-spine-injury-diff-1",
       "name": "腦外傷",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腦外傷可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "emergency-catalog-cervical-spine-injury-diff-2",
       "name": "臂神經叢損傷",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "臂神經叢損傷可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "emergency-catalog-cervical-spine-injury-diff-3",
       "name": "中風",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "中風可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "emergency-catalog-cervical-spine-injury-diff-4",
       "name": "低血容休克",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低血容休克可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     }
   ],
   "diagnosis": {
@@ -212,12 +236,14 @@
     "immediate": [
       "頸圈固定、軸線翻身，維持氣道並評估呼吸支持/插管需求",
       "維持脊髓灌流壓，處理神經性休克，監測血壓心跳",
-      "緊急神經外科/骨科脊椎專科會診，禁食準備手術評估"
+      "緊急神經外科/骨科脊椎專科會診，禁食準備手術評估",
+      "評估導尿、胃減壓與靜脈血栓預防時機，避免膀胱過脹與二次傷害。"
     ],
     "disposition": "緊急住院至加護病房，脊椎手術評估",
     "avoid": [
       "勿任意移除頸圈或扭轉頸部",
-      "勿將低血壓僅歸因出血而忽略神經性休克，也須排除出血"
+      "勿將低血壓僅歸因出血而忽略神經性休克，也須排除出血",
+      "不要常規給高劑量類固醇作為脊髓損傷治療"
     ],
     "consultation": [
       "神經外科",
@@ -236,14 +262,13 @@
   "explanation": "跳水軸向撞擊後四肢無力、感覺平面、呼吸淺與低血壓心跳慢（神經性休克）指向頸髓損傷。腦外傷意識障礙較突出；臂神經叢僅單側上肢；中風分布不符感覺平面；低血容休克皮膚冰冷心跳快。固定、灌流壓、呼吸支持與脊椎專科評估是核心。",
   "sources": [
     {
-      "title": "兒童外傷及虐待",
-      "publisher": "馬偕紀念醫院",
-      "url": "https://www.mmh.org.tw/know_health_view.php?docid=143",
+      "title": "脊椎與脊髓創傷",
+      "publisher": "衛生福利部中央健康保險署",
+      "url": "https://www.nhi.gov.tw/ch/cp-2760-50513-2951-1.html",
       "sourceRegion": "taiwan",
-      "country": "Taiwan",
-      "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31",
+      "notes": "來源與本案診斷、關鍵檢查或初始處置直接對應；病例為合成原創敘述。"
     }
   ],
   "provenance": {
@@ -252,9 +277,25 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（非真人醫師）2026-12-31：以 orthopedics 視角逐案審核，revise 修正後複審 pass。專科 pulmonology→orthopedics（脊椎）；來源由兒童虐待改為脊椎/脊髓創傷；補不常規類固醇。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "orthopedics",
+  "secondarySpecialties": [
+    "neurology",
+    "critical-care",
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

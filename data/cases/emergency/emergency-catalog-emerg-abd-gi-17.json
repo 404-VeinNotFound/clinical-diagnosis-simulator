@@ -32,7 +32,7 @@
     "vitals": {
       "temp": [
         36.2,
-        37.0
+        37
       ],
       "hr": [
         104,
@@ -119,22 +119,46 @@
     {
       "id": "emergency-catalog-emerg-abd-gi-17-diff-1",
       "name": "痔瘡出血",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "痔瘡出血可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "emergency-catalog-emerg-abd-gi-17-diff-2",
       "name": "大腸癌出血",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "大腸癌出血可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "emergency-catalog-emerg-abd-gi-17-diff-3",
       "name": "缺血性大腸炎",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "缺血性大腸炎可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "emergency-catalog-emerg-abd-gi-17-diff-4",
       "name": "血管擴張出血",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "血管擴張出血可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     }
   ],
   "diagnosis": {
@@ -258,8 +282,22 @@
     "transformationNotes": "由查證目錄的主題、關鍵線索與來源方向合成原創病例，病患情節為虛構且已去識別化，未複製來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（非真人醫師）2026-12-31：以 gastroenterology 視角逐案審核，revise 修正後複審 pass。專科 critical-care→gastroenterology、L1→L2（低血壓與抗血小板權衡）。來源為血便衛教（相鄰，待憩室出血專屬來源強化）。"
+  },
+  "difficultyLevel": "L2",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

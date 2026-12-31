@@ -32,8 +32,8 @@
     "initial": "成人農藥暴露後流涎流淚、瞳孔縮小、支氣管分泌物多與肌束顫動，呼吸困難送醫。",
     "vitals": {
       "temp": [
-        36.0,
-        37.0
+        36,
+        37
       ],
       "hr": [
         52,
@@ -130,7 +130,7 @@
     {
       "id": "emergency-catalog-organophosphate-poisoning-diff-3",
       "name": "腦幹中風",
-      "mustNotMiss": false
+      "mustNotMiss": true
     },
     {
       "id": "emergency-catalog-organophosphate-poisoning-diff-4",
@@ -243,8 +243,8 @@
       "sourceRegion": "taiwan",
       "country": "Taiwan",
       "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+      "accessedAt": "2026-12-31",
+      "notes": "AI expert review 2026-12-31：來源與本案診斷方向、關鍵檢查及初始處置原則對應；病例為合成原創。"
     }
   ],
   "provenance": {
@@ -253,9 +253,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "notes": "AI expert review 2026-12-31（clinical_expert_reviewer skill，AI 專家角色、非真人醫師）：初審 revise——專科誤標（胸腔/眼科）改急診為主、重症與用藥安全為輔；除汙、atropine 以分泌物為滴定目標、oxime 與毒物中心評估正確。修正後複審 pass。",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "critical-care",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

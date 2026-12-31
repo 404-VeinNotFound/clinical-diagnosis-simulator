@@ -1,0 +1,304 @@
+{
+  "id": "b01p07-07-prolonged-fever-miliary-pattern",
+  "version": 1,
+  "setting": "emergency",
+  "title": "長期發燒、夜間盜汗與呼吸喘",
+  "chiefComplaint": "發燒三週、夜間盜汗、體重下降、逐漸喘",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "pulmonology",
+    "hematology-oncology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "atypical",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "infectious-disease",
+    "emergency",
+    "L3",
+    "atypical"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      58
+    ],
+    "sex": "male",
+    "background": [
+      "糖尿病",
+      "長期飲酒"
+    ],
+    "medications": [
+      "糖尿病藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "45至58歲病患，發燒三週、夜間盜汗、體重下降、逐漸喘。",
+    "vitals": {
+      "temp": [
+        38.2,
+        38.6
+      ],
+      "hr": [
+        106,
+        118
+      ],
+      "sbp": [
+        96,
+        112
+      ],
+      "dbp": [
+        59,
+        69
+      ],
+      "spo2": [
+        90,
+        93
+      ],
+      "rr": [
+        24,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "乾咳與活動喘逐漸加重，夜間盜汗"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "發燒三週，體重明顯下降，抗生素效果不佳"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病控制不佳，長期飲酒"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "曾與長期咳嗽家人同住，未完成評估"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾差、疲倦，無咳血、無皮疹"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "發燒、心跳快、血氧偏低，雙肺細囉音"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部輕微肝腫大，無明顯壓痛"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無腦膜徵象"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "消瘦，無淋巴結明顯腫大，下肢無水腫"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "轉移性肺癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "體重下降與多發肺結節"
+      ],
+      "opposingFeatures": [
+        "發燒盜汗與結節型態需先排除結核"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "細菌性肺炎合併敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒與喘"
+      ],
+      "opposingFeatures": [
+        "病程三週且影像瀰漫小結節"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "真菌感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "免疫功能較差與肺結節"
+      ],
+      "opposingFeatures": [
+        "結核流行病學與全身症狀更突出"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "自體免疫間質性肺病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "喘與瀰漫影像"
+      ],
+      "opposingFeatures": [
+        "發燒盜汗與體重下降較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "prolonged-fever-miliary-pattern",
+    "name": "粟粒性結核病",
+    "englishName": "Miliary tuberculosis",
+    "keyClues": [
+      "長期發燒、盜汗與體重下降",
+      "胸部影像瀰漫小結節",
+      "糖尿病為風險背景"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "胸部電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "雙肺瀰漫均勻小結節",
+      "interpretation": "粟粒型態需緊急評估結核與其他瀰漫疾病"
+    },
+    {
+      "id": "test-2",
+      "name": "痰液結核核酸與抗酸菌檢查",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "結核核酸檢測陽性",
+      "interpretation": "支持結核診斷並協助感染控制"
+    },
+    {
+      "id": "test-3",
+      "name": "血液檢查與肝功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "貧血、低鈉、肝酵素輕升",
+      "interpretation": "全身播散與治療前基準評估"
+    },
+    {
+      "id": "test-4",
+      "name": "愛滋病毒篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "陰性",
+      "interpretation": "免疫狀態影響結核表現與共病管理"
+    },
+    {
+      "id": "test-5",
+      "name": "眼底與神經評估",
+      "category": "examination",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 90,
+      "result": "無明顯脈絡膜結節或腦膜徵象",
+      "interpretation": "播散性結核需評估肺外侵犯"
+    },
+    {
+      "id": "test-6",
+      "name": "痰液培養與藥物敏感性",
+      "category": "microbiology",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "培養送驗追蹤中",
+      "interpretation": "指導後續治療與抗藥性判斷"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即呼吸道隔離並通知感染科與公共衛生流程",
+      "評估低血氧與敗血症風險，提供氧氣與監測",
+      "儘速討論抗結核治療，不等待培養結果",
+      "評估腦膜、眼、肝與骨髓等肺外侵犯"
+    ],
+    "disposition": "住院隔離治療，呼吸不穩時加護病房",
+    "consultation": [
+      "感染科",
+      "胸腔內科"
+    ],
+    "followUp": [
+      "藥物敏感性、肝功能、視力與治療反應追蹤",
+      "接觸者評估與服藥支持"
+    ],
+    "redFlags": [
+      "血氧下降或意識改變",
+      "頭痛、頸部僵硬或視力改變",
+      "黃疸加劇或持續嘔吐"
+    ],
+    "avoid": [
+      "只用一般抗生素反覆治療而延誤結核檢查",
+      "未隔離就進行產生氣霧的檢查"
+    ]
+  },
+  "explanation": "長期發燒、盜汗、體重下降加上瀰漫粟粒型肺結節，是播散性結核的重要警訊。急診決策包括隔離、核酸檢測、肺外侵犯評估與及早抗結核治療討論。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Taiwan Guidelines for TB Diagnosis & Treatment",
+      "publisher": "Taiwan Centers for Disease Control",
+      "url": "https://www.cdc.gov.tw/En/InfectionReport/Info/9YUAXbFsmorP5T10V8qvMA?infoId=9qq_6LqI1gU4k7Ih0D-ipQ",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31 (batch 1 part 07): pass after re-review. 逐案審核通過：病史/理學/生命徵象一致，鑑別含 must-not-miss，處置與 disposition 安全，來源與診斷對應。 Not human-reviewed."
+  }
+}

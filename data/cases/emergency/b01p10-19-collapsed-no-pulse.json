@@ -1,0 +1,303 @@
+{
+  "id": "b01p10-19-collapsed-no-pulse",
+  "version": 1,
+  "setting": "emergency",
+  "title": "突然倒地無脈搏",
+  "chiefComplaint": "路人：「他剛剛突然倒下去，叫不醒，好像沒有呼吸，我們已經開始壓胸。」",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "倒地",
+    "無脈搏",
+    "急救"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      70
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "路人：「他剛剛突然倒下去，叫不醒，好像沒有呼吸，我們已經開始壓胸。」",
+    "vitals": {
+      "temp": [
+        35.8,
+        36.6
+      ],
+      "hr": [
+        0,
+        20
+      ],
+      "sbp": [
+        0,
+        50
+      ],
+      "dbp": [
+        0,
+        30
+      ],
+      "spo2": [
+        70,
+        90
+      ],
+      "rr": [
+        0,
+        8
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "突然倒地、無反應、無正常呼吸。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "運動後不久倒下，旁人立即呼救並壓胸。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓；無已知癲癇。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "公共場所有人取得自動體外去顫器。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "倒地前曾說胸悶，無明顯外傷。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "無自主呼吸，壓胸進行中。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無明顯外傷。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "無反應，瞳孔對光反應弱。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚蒼白冰冷，無大量出血。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "syncope",
+      "name": "暈厥",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "可突然倒地"
+      ],
+      "opposingFeatures": [
+        "無脈搏與無正常呼吸不符合單純暈厥"
+      ]
+    },
+    {
+      "id": "seizure",
+      "name": "癲癇發作",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "倒地與抽動可相似"
+      ],
+      "opposingFeatures": [
+        "無脈搏時必須先以心搏停止處理"
+      ]
+    },
+    {
+      "id": "hypoglycemia",
+      "name": "低血糖",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "可造成意識喪失"
+      ],
+      "opposingFeatures": [
+        "不能延誤壓胸與去顫評估"
+      ]
+    },
+    {
+      "id": "stroke",
+      "name": "腦中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "可突然倒地與意識改變"
+      ],
+      "opposingFeatures": [
+        "無脈搏與呼吸異常優先處理循環"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "out-of-hospital-cardiac-arrest",
+    "name": "到院前心搏停止",
+    "englishName": "Out-of-hospital cardiac arrest",
+    "keyClues": [
+      "突然倒地無反應",
+      "無正常呼吸與脈搏",
+      "需要立即心肺復甦與去顫評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "心律監測與去顫器分析",
+      "category": "cardiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "顯示可電擊心律。",
+      "interpretation": "立即依急救流程去顫並持續壓胸。"
+    },
+    {
+      "id": "test-2",
+      "name": "氣道與氧合評估",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無自主呼吸，需輔助通氣。",
+      "interpretation": "維持氧合但不中斷壓胸。"
+    },
+    {
+      "id": "test-3",
+      "name": "血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血糖正常。",
+      "interpretation": "排除低血糖，但不可延誤急救。"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖（恢復循環後）",
+      "category": "cardiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "待恢復自發循環後立即檢查。",
+      "interpretation": "尋找心肌梗塞等原因。"
+    },
+    {
+      "id": "test-5",
+      "name": "電解質與血液氣體",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "待循環穩定後採檢。",
+      "interpretation": "評估可逆原因。"
+    },
+    {
+      "id": "test-6",
+      "name": "影像與病因評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "依恢復循環後狀態安排。",
+      "interpretation": "尋找心臟、肺栓塞或腦部原因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即持續高品質心肺復甦，儘早使用自動體外去顫器並呼叫急救系統。",
+      "依急救團隊流程處理氣道、氧合與可逆原因。",
+      "恢復循環後轉急診／加護病房並評估心臟病因與體溫管理。"
+    ],
+    "avoid": [
+      "不要因檢查脈搏或血糖而長時間中斷壓胸。",
+      "不要在無反應無呼吸時只觀察等待。"
+    ],
+    "consultation": [
+      "急診醫學科",
+      "心臟內科",
+      "重症醫學科"
+    ],
+    "disposition": "現場急救後送急診，恢復循環後入加護病房。",
+    "followUp": [
+      "追蹤神經狀態、心臟病因與復健需求。",
+      "家屬學習心肺復甦與去顫器位置。"
+    ],
+    "redFlags": [
+      "再次無脈搏或心律不整",
+      "意識未恢復或抽搐",
+      "胸痛或呼吸困難"
+    ]
+  },
+  "explanation": "突然倒地、無反應、無正常呼吸與無脈搏就是心搏停止，必須立即壓胸、呼救與去顫評估。旁人早期心肺復甦與自動體外去顫器使用是存活與神經預後的關鍵。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "European Resuscitation Council Guidelines 2021: Basic Life Support",
+      "publisher": "European Resuscitation Council",
+      "url": "https://www.resuscitationjournal.com/article/S0300-9572(21)00062-9/fulltext",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「到院前心搏停止」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（emergency/cardiology視角，L1）：初審revise，修正後重審pass。來源僅談AED設置、未支持CPR流程→換ERC 2021成人基本救命術指引；臨床處置本身正確。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

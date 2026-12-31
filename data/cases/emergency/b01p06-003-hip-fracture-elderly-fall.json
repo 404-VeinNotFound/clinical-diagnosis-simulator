@@ -1,0 +1,302 @@
+{
+  "id": "b01p06-003-hip-fracture-elderly-fall",
+  "version": 1,
+  "setting": "emergency",
+  "title": "跌倒後站不起來的長者",
+  "chiefComplaint": "在家跌倒後右髖部劇痛，無法站立",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "orthopedics",
+  "secondarySpecialties": [
+    "emergency",
+    "geriatrics"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "orthopedics",
+    "hip-fracture",
+    "fall"
+  ],
+  "patient": {
+    "ageRange": [
+      80,
+      85
+    ],
+    "sex": "female",
+    "background": [
+      "骨質疏鬆",
+      "高血壓"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "82歲女性跌倒後由救護車送達，右下肢看起來較短且向外旋轉。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        92,
+        108
+      ],
+      "sbp": [
+        138,
+        158
+      ],
+      "dbp": [
+        72,
+        88
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右髖與鼠蹊部疼痛，任何移動都加劇"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "站立時滑倒，無頭部撞擊或失去意識"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "曾有脆弱性骨折，未規律骨鬆治療；未使用抗凝血藥"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒或近期感染"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛、呼吸困難，腳趾可活動"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺聽診無明顯異常"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟無壓痛"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，右下肢感覺存在"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "右下肢縮短外旋，髖部壓痛，遠端脈搏可觸及"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "hip-fracture",
+      "name": "髖部骨折",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "跌倒後無法負重、肢體縮短外旋"
+      ],
+      "opposingFeatures": [
+        "需影像確認骨折型態"
+      ]
+    },
+    {
+      "id": "hip-dislocation",
+      "name": "髖關節脫臼",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "跌倒後髖痛與活動受限"
+      ],
+      "opposingFeatures": [
+        "低能量跌倒較不支持"
+      ]
+    },
+    {
+      "id": "pelvic-fracture",
+      "name": "骨盆骨折",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "髖部疼痛"
+      ],
+      "opposingFeatures": [
+        "疼痛定位與肢體變形較指向髖部"
+      ]
+    },
+    {
+      "id": "muscle-contusion",
+      "name": "肌肉挫傷",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "跌倒病史"
+      ],
+      "opposingFeatures": [
+        "完全無法負重且肢體變形"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hip-fracture",
+    "name": "老年髖部骨折",
+    "englishName": "Hip fracture in an older adult",
+    "keyClues": [
+      "低能量跌倒",
+      "無法負重",
+      "下肢縮短外旋"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "骨盆與右髖X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右股骨頸骨折",
+      "interpretation": "確認骨折位置與移位"
+    },
+    {
+      "id": "test-2",
+      "name": "全血球計數與血型",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素略低，血型已備",
+      "interpretation": "手術前基線"
+    },
+    {
+      "id": "test-3",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輕度脫水表現",
+      "interpretation": "術前風險評估"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "竇性心律，無急性缺血",
+      "interpretation": "麻醉前評估"
+    },
+    {
+      "id": "test-5",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無肺炎或肺水腫",
+      "interpretation": "術前肺部基線"
+    },
+    {
+      "id": "test-6",
+      "name": "跌倒與骨質疏鬆評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "肌力弱、維生素D不足風險高",
+      "interpretation": "安排骨折後續照護"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "止痛、固定患肢並避免負重",
+      "評估出血、神經血管狀態與其他外傷",
+      "儘早會診骨科與麻醉科，評估手術時機"
+    ],
+    "disposition": "住院接受手術與老年共病照護",
+    "consultation": [
+      "骨科",
+      "麻醉科",
+      "老年醫學／復健"
+    ],
+    "followUp": [
+      "術後早期活動、復健與骨質疏鬆治療評估"
+    ],
+    "avoid": [
+      "反覆嘗試站立測試",
+      "延誤止痛與手術評估"
+    ],
+    "redFlags": [
+      "意識改變或血壓下降",
+      "患肢蒼白、無脈搏或劇痛加重"
+    ]
+  },
+  "explanation": "高齡低能量跌倒後無法負重並出現縮短外旋，是髖部骨折典型表現，需止痛、影像確認與早期手術評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Management of Hip Fractures in the Elderly: Evidence-Based Clinical Practice Guideline",
+      "publisher": "American Academy of Orthopaedic Surgeons",
+      "url": "https://www.aaos.org/globalassets/quality-and-practice-resources/hip-fractures-in-the-elderly/management_of_hip_fractures_in_the_elderly-7-24-19.pdf",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 低能量跌倒、縮短外旋、無法負重典型；止痛固定早期手術評估。修正/問題：病史補未用抗凝血藥（手術時機相關）。來源：AAOS 指引直接對應。Not human-reviewed."
+  }
+}

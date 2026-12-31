@@ -1,0 +1,305 @@
+{
+  "id": "b01p05-017",
+  "version": 1,
+  "setting": "emergency",
+  "title": "發燒、喘與血壓下降",
+  "chiefComplaint": "「他發燒兩天，現在喘又叫不太醒。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "敗血性休克",
+    "肺炎",
+    "乳酸",
+    "急救"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      82
+    ],
+    "sex": "any",
+    "background": [
+      "糖尿病",
+      "慢性腎臟病"
+    ],
+    "medications": [
+      "降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「他發燒兩天，現在喘又叫不太醒。」",
+    "vitals": {
+      "temp": [
+        38.6,
+        40
+      ],
+      "hr": [
+        118,
+        140
+      ],
+      "sbp": [
+        72,
+        92
+      ],
+      "dbp": [
+        40,
+        58
+      ],
+      "spo2": [
+        88,
+        93
+      ],
+      "rr": [
+        26,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "兩天咳嗽、發燒與痰量增加，今日喘與意識變差。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "食慾差、尿量減少，家人發現反應遲鈍。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病與慢性腎臟病，無近期住院。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "同住家人有呼吸道症狀。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛、血尿或腹痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓低、心跳快、呼吸急促，右肺囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒，無局灶神經缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚溫熱潮紅，四肢末梢灌流差。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "cardiogenic-shock",
+      "name": "心因性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低血壓、喘與意識改變可相符"
+      ],
+      "opposingFeatures": [
+        "發燒、肺炎徵象與乳酸上升更支持感染性休克"
+      ]
+    },
+    {
+      "id": "pulmonary-embolism",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘、低血氧與低血壓必須排除"
+      ],
+      "opposingFeatures": [
+        "發燒、咳嗽與局灶肺浸潤指向肺炎來源"
+      ]
+    },
+    {
+      "id": "hypovolemic-shock",
+      "name": "低血容性休克",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "尿量減少與低血壓可相符"
+      ],
+      "opposingFeatures": [
+        "感染徵象與血管擴張表現更突出"
+      ]
+    },
+    {
+      "id": "adrenal-crisis",
+      "name": "腎上腺危象",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低血壓、疲倦與意識改變需考慮"
+      ],
+      "opposingFeatures": [
+        "明確肺炎與發燒病程較符合敗血性休克"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "septic-shock-pneumonia",
+    "name": "肺炎引起的敗血性休克",
+    "englishName": "Septic shock secondary to pneumonia",
+    "keyClues": [
+      "感染證據合併低血壓與器官灌流不足",
+      "乳酸上升、尿量減少與意識改變",
+      "肺炎影像與呼吸症狀指向感染來源"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "乳酸、血氣與血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸明顯上升，代謝性酸中毒。",
+      "interpretation": "量化組織灌流並追蹤復甦反應。"
+    },
+    {
+      "id": "test-2",
+      "name": "血液與痰培養、呼吸道病原檢測",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "抗生素前已採檢。",
+      "interpretation": "不要因等待檢驗延誤抗生素與復甦。"
+    },
+    {
+      "id": "test-3",
+      "name": "血球、腎肝功能、電解質與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球上升、腎功能惡化、血小板下降。",
+      "interpretation": "評估器官功能與敗血症嚴重度。"
+    },
+    {
+      "id": "test-4",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右下肺葉浸潤。",
+      "interpretation": "確認感染來源並排除肺水腫。"
+    },
+    {
+      "id": "test-5",
+      "name": "心電圖與心臟超音波",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "竇性心搏過速，無明顯左心衰竭。",
+      "interpretation": "區分感染性與心因性休克。"
+    },
+    {
+      "id": "test-6",
+      "name": "尿液檢查與其他感染來源評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無明顯膿尿。",
+      "interpretation": "避免漏掉泌尿或腹部來源。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即監測、給氧、建立靜脈通路，採檢後儘速給予廣效抗生素。",
+      "依灌流反應給予輸液，低血壓持續時儘速使用升壓藥並轉加護病房。",
+      "持續追蹤乳酸、尿量、意識與呼吸，必要時升級呼吸支持。"
+    ],
+    "avoid": [
+      "避免等待所有檢查結果才開始抗生素與復甦。",
+      "避免過量輸液而未重新評估肺水腫與灌流。"
+    ],
+    "consultation": [
+      "重症醫學科",
+      "感染科",
+      "胸腔內科"
+    ],
+    "disposition": "急診復甦後入加護病房。",
+    "followUp": [
+      "每日檢視抗生素、感染來源控制與器官支持。",
+      "出院後安排疫苗與慢性病追蹤。"
+    ],
+    "redFlags": [
+      "血壓持續下降或意識惡化",
+      "血氧下降、尿量減少",
+      "出血、紫斑或四肢冰冷"
+    ]
+  },
+  "explanation": "肺炎合併低血壓、乳酸上升、尿量減少與意識改變，符合敗血性休克。治療關鍵是及早辨認、採檢後迅速抗生素、輸液與升壓支持，並控制感染來源。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Surviving Sepsis Campaign International Guidelines 2021",
+      "publisher": "Critical Care Medicine / SCCM-ESICM",
+      "url": "https://journals.lww.com/ccmjournal/fulltext/10.1097/ccm.0000000000005337~surviving-sepsis-campaign-international-guidelines-for?year=2021&issue=11000&article=00021&type=Fulltext",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 肺炎+低血壓+乳酸上升+器官灌流不足；採檢後迅速抗生素/輸液/升壓。修正/問題：2008 SSC 教材過舊，換 Surviving Sepsis 2021（高風險複審）。來源：換後直接對應。Not human-reviewed."
+  }
+}

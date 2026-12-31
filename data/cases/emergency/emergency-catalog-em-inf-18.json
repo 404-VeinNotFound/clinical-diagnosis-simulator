@@ -20,7 +20,7 @@
   "patient": {
     "ageRange": [
       0,
-      0
+      1
     ],
     "sex": "any",
     "background": [],
@@ -31,7 +31,7 @@
     "initial": "出生數日新生兒嗜睡、活動力下降、發紺與呼吸困難，心搏偏慢，母親表示餵食量驟減。",
     "vitals": {
       "temp": [
-        36.0,
+        36,
         37.8
       ],
       "hr": [
@@ -213,7 +213,8 @@
     "immediate": [
       "立即新生兒加護照護：保溫、氧氣與呼吸支持、監測心律血壓。",
       "不延誤細菌敗血症經驗性抗生素，同時送病毒檢測並依法通報隔離。",
-      "支持心臟功能、校正血糖電解質與凝血，評估免疫球蛋白等專科治療。"
+      "支持心臟功能、校正血糖電解質與凝血，評估免疫球蛋白等專科治療。",
+      "HSV 無法排除時，依新生兒科評估同步給予 acyclovir，不等待病毒結果。"
     ],
     "avoid": [
       "避免只等待病毒結果而延遲細菌感染治療。",
@@ -245,8 +246,8 @@
       "url": "https://www.cdc.gov.tw/Bulletin/Detail/OI5NhkID2CtOk21iLW2u7g?typeId=9",
       "sourceRegion": "taiwan",
       "evidenceType": "government",
-      "accessedAt": "2026-12-20",
-      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例情節為合成原創，未複製原文。",
+      "accessedAt": "2026-12-31",
+      "notes": "AI expert review 2026-12-31：來源與本案診斷方向、關鍵檢查及初始處置原則對應；病例為合成原創。",
       "country": "Taiwan"
     }
   ],
@@ -256,8 +257,23 @@
     "transformationNotes": "由查證目錄的主題、關鍵線索與來源方向合成原創病例，病患情節為虛構且已去識別化，未複製來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
-  }
+    "status": "ai-expert-reviewed",
+    "notes": "AI expert review 2026-12-31（clinical_expert_reviewer skill，AI 專家角色、非真人醫師）：初審 revise——專科改兒科為主（移除胸腔）；年齡範圍修正為新生兒；補 HSV 未排除時 acyclovir 評估。修正後複審 pass。",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31"
+  },
+  "difficultyLevel": "L3",
+  "primarySpecialty": "pediatrics",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

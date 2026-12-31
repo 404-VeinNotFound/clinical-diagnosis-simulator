@@ -1,0 +1,274 @@
+{
+  "id": "b01p01-postcoital-bleeding-cervical-lesion",
+  "version": 1,
+  "setting": "emergency",
+  "title": "性交後出血分泌物變多",
+  "chiefComplaint": "最近性交後出血，分泌物有味道，抹片多年沒做。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "obstetrics-gynecology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "gynecologic-oncology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "接觸性出血",
+    "子宮頸病灶",
+    "性傳染感染"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      55
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "性交後反覆出血、異常分泌物，子宮頸病灶脆弱。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "性交後出血，分泌物增多有異味。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩個月反覆發生。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "抹片多年未做，HPV疫苗未完成。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "新性伴侶，保險套使用不規律。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "輕微下腹痛，無發燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "下腹輕壓痛，無腹膜徵象。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "窺器見子宮頸糜爛樣脆弱病灶，分泌物黃。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b01p01-postcoital-bleeding-cervical-lesion-d1",
+      "name": "子宮頸癌",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-postcoital-bleeding-cervical-lesion-d2",
+      "name": "骨盆腔炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-postcoital-bleeding-cervical-lesion-d3",
+      "name": "子宮頸息肉",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b01p01-postcoital-bleeding-cervical-lesion-d4",
+      "name": "披衣菌感染",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b01p01-postcoital-bleeding-cervical-lesion-referral",
+    "name": "性交後出血合併子宮頸病灶轉診決策",
+    "englishName": "Postcoital bleeding with cervical lesion: referral decisions",
+    "keyClues": [
+      "接觸性出血與異常分泌物",
+      "子宮頸可見病灶或脆弱出血",
+      "需排除感染與子宮頸癌"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "懷孕檢測",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "尿液hCG陰性。",
+      "interpretation": "出血先排除懷孕。"
+    },
+    {
+      "id": "test-2",
+      "name": "披衣菌與淋病檢測",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "結果待回。",
+      "interpretation": "感染可造成接觸性出血。"
+    },
+    {
+      "id": "test-3",
+      "name": "抹片與HPV",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "高度病變，高風險HPV陽性。",
+      "interpretation": "需陰道鏡。"
+    },
+    {
+      "id": "test-4",
+      "name": "陰道鏡與切片安排",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "已轉介婦科。",
+      "interpretation": "可見病灶需組織診斷。"
+    },
+    {
+      "id": "test-5",
+      "name": "HIV與梅毒篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "陰性。",
+      "interpretation": "性傳染感染完整評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "骨盆超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "子宮內膜正常，無腫塊。",
+      "interpretation": "排除其他出血源。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估出血量與感染徵象，安排婦科快速轉診",
+      "完成性傳染感染檢測與伴侶治療衛教",
+      "可見病灶安排陰道鏡切片，不只做抹片觀察"
+    ],
+    "disposition": "門診快速追蹤；大量出血、發燒或骨盆劇痛需急診。",
+    "avoid": [
+      "避免只給抗生素而不追蹤病灶",
+      "避免因年輕就排除子宮頸癌"
+    ],
+    "consultation": [
+      "婦產科",
+      "婦癌科（依病理）"
+    ],
+    "followUp": [
+      "追蹤病理與HPV疫苗諮詢",
+      "伴侶篩檢與安全性行為衛教"
+    ],
+    "redFlags": [
+      "出血量暴增或頭暈",
+      "發燒與骨盆劇痛",
+      "分泌物惡臭加重"
+    ]
+  },
+  "explanation": "性交後出血可由感染或子宮頸病變造成；可見脆弱病灶需組織診斷，感染檢測與伴侶處理同時進行。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2019 ASCCP Risk-Based Management Consensus Guidelines for Abnormal Cervical Cancer Screening Tests and Cancer Precursors",
+      "publisher": "American Society for Colposcopy and Cervical Pathology / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov:443/32243307/?dopt=Abstract",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (婦科／婦癌 perspective; not human review): revise→pass. 來源為子宮頸癌生育保存與本案無關；換 ASCCP 2019。接觸性出血+可見病灶需組織診斷，STI 與伴侶處理並行。Difficulty L2 / obstetrics-gynecology appropriate."
+  }
+}

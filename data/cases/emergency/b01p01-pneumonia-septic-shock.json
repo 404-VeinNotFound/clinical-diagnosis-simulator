@@ -1,0 +1,276 @@
+{
+  "id": "b01p01-pneumonia-septic-shock",
+  "version": 1,
+  "setting": "emergency",
+  "title": "肺炎後血壓持續下降",
+  "chiefComplaint": "發燒咳嗽兩天，現在喘、意識變慢，血壓量不到。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "敗血性休克",
+    "肺炎",
+    "乳酸"
+  ],
+  "patient": {
+    "ageRange": [
+      68,
+      84
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡病人肺炎兩天後喘、嗜睡且血壓低，四肢冰冷。",
+    "vitals": {
+      "temp": [
+        38.6,
+        39.8
+      ],
+      "hr": [
+        118,
+        142
+      ],
+      "sbp": [
+        72,
+        92
+      ],
+      "dbp": [
+        40,
+        58
+      ],
+      "spo2": [
+        88,
+        93
+      ],
+      "rr": [
+        26,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "高燒、黃痰與右胸痛，呼吸越來越喘。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩天內快速惡化，今晨叫不太醒。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓與糖尿病，無已知心衰竭。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "同住家人近期感冒，無旅遊史。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "尿量明顯減少，四肢冰冷。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸急促、血氧低，右下肺囉音與支氣管呼吸音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無腹膜徵象。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒，反應遲緩。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚花斑、微血管回填延遲。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b01p01-pneumonia-septic-shock-d1",
+      "name": "心因性休克",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-pneumonia-septic-shock-d2",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-pneumonia-septic-shock-d3",
+      "name": "低血容休克",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b01p01-pneumonia-septic-shock-d4",
+      "name": "腎上腺危象",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b01p01-septic-shock-pneumonia-resuscitation",
+    "name": "肺炎合併敗血性休克的早期復甦決策",
+    "englishName": "Septic shock due to pneumonia: early resuscitation decisions",
+    "keyClues": [
+      "疑似感染合併低血壓與乳酸上升",
+      "輸液後仍需升壓藥維持灌流",
+      "意識改變與少尿顯示器官功能障礙"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "乳酸與靜脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸4.2 mmol/L，代謝性酸中毒。",
+      "interpretation": "組織灌流不足，需復甦後追蹤清除。"
+    },
+    {
+      "id": "test-2",
+      "name": "血液培養與痰培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "已在抗生素前抽取，結果待回。",
+      "interpretation": "不可因等待培養延誤抗生素。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "右下肺葉緻密浸潤，無大量肋膜積液。",
+      "interpretation": "支持肺炎為感染源。"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖與床邊心臟超音波",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "竇性頻脈，無明顯右心擴大或嚴重左心衰竭。",
+      "interpretation": "降低心因性休克與大肺栓塞可能性。"
+    },
+    {
+      "id": "test-5",
+      "name": "腎功能、電解質與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升，血小板下降。",
+      "interpretation": "顯示多器官受影響與凝血風險。"
+    },
+    {
+      "id": "test-6",
+      "name": "尿液分析與培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "膿尿不明顯，亞硝酸鹽陰性。",
+      "interpretation": "泌尿道較不像主要感染源。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即監測、給氧並建立靜脈通路，抽培養後儘速給予經驗性抗生素",
+      "依灌流反應給予平衡輸液，持續低血壓時及早使用升壓藥並評估中心靜脈通路",
+      "尋找並控制感染源，評估肋膜積液是否需引流",
+      "升壓藥不因等待中心靜脈通路延誤，可先經周邊大血管給予並監測外滲"
+    ],
+    "disposition": "急診復甦後轉加護病房；若呼吸衰竭進展，準備進階呼吸支持。",
+    "avoid": [
+      "避免大量輸液後不重新評估肺水腫與灌流",
+      "避免等待培養結果才給抗生素"
+    ],
+    "consultation": [
+      "重症醫學科",
+      "感染科",
+      "胸腔科"
+    ],
+    "followUp": [
+      "追蹤乳酸、尿量與器官功能",
+      "依培養結果縮小抗生素範圍"
+    ],
+    "redFlags": [
+      "血壓持續下降或乳酸上升",
+      "血氧惡化、意識更差",
+      "無尿、出血或皮膚紫斑"
+    ]
+  },
+  "explanation": "敗血性休克的關鍵是及早辨識器官灌流不足，同時進行抗生素、輸液反應評估、升壓藥與感染源控制；單一血壓數字不能取代整體灌流評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Surviving Sepsis Campaign Guidelines 2021",
+      "publisher": "Society of Critical Care Medicine",
+      "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (重症／感染 perspective; not human review): revise→pass. L4 來源僅 ICU 抗生素教材；換 SSC 2021，補周邊升壓藥不延誤。乳酸、器官障礙、輸液反應與升壓並行，L4 複雜決策成立。Difficulty L4 / critical-care appropriate."
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "id": "b01p03-22-thyroid-storm",
+  "version": 1,
+  "setting": "emergency",
+  "title": "甲狀腺風暴",
+  "chiefComplaint": "高燒、心跳很快、躁動不安，脖子腫大",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "critical-care",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "甲狀腺風暴",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      28,
+      66
+    ],
+    "sex": "female",
+    "background": [
+      "葛瑞夫茲病"
+    ],
+    "medications": [
+      "抗甲狀腺藥（不規律）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高燒、心跳很快、躁動不安，脖子腫大",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.4
+      ],
+      "hr": [
+        138,
+        168
+      ],
+      "sbp": [
+        112,
+        150
+      ],
+      "dbp": [
+        64,
+        90
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "發燒、心悸、腹瀉、躁動"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "感染後兩天急劇惡化"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "葛瑞夫茲病未規律服藥"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊，家人感冒"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "怕熱、體重下降、眼突"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快速不規則，肺底囉音"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，腸鳴音增加"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "躁動、定向感差"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "甲狀腺腫大，皮膚溫濕，手抖"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "sepsis",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "pheo",
+      "name": "嗜鉻細胞瘤",
+      "mustNotMiss": false
+    },
+    {
+      "id": "heat-stroke",
+      "name": "熱中暑",
+      "mustNotMiss": true
+    },
+    {
+      "id": "sympathomimetic",
+      "name": "交感神經藥物中毒",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "thyroid-storm",
+    "name": "甲狀腺風暴",
+    "englishName": "Thyroid Storm",
+    "keyClues": [
+      "甲狀腺毒症合併高燒",
+      "心搏過速或心房顫動",
+      "意識躁動與多器官失代償"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "甲狀腺功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "甲狀腺素明顯升高、TSH抑制",
+      "interpretation": "支持甲狀腺毒症"
+    },
+    {
+      "id": "test-2",
+      "name": "心電圖",
+      "category": "other",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心房顫動快速心室反應",
+      "interpretation": "心臟失代償"
+    },
+    {
+      "id": "test-3",
+      "name": "血球肝功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肝酵素上升、電解質異常",
+      "interpretation": "多器官評估與用藥安全"
+    },
+    {
+      "id": "test-4",
+      "name": "感染篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "尋找誘發感染",
+      "interpretation": "常見誘因"
+    },
+    {
+      "id": "test-5",
+      "name": "血糖與血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "代謝壓力表現",
+      "interpretation": "重症監測"
+    },
+    {
+      "id": "test-6",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "高輸出與心功能評估",
+      "interpretation": "心衰竭評估"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "加護監測並依流程阻斷甲狀腺素生成釋放與周邊作用",
+      "控制心率、退燒、補液並治療誘因",
+      "內分泌與重症團隊共同照護"
+    ],
+    "avoid": [
+      "勿在未給抗甲狀腺藥前任意給碘劑",
+      "勿只退燒而忽略甲狀腺與心臟失代償",
+      "心衰竭徵象下心率控制藥物需重症與心臟科共同評估，勿自行加量"
+    ],
+    "consultation": [
+      "內分泌科",
+      "重症醫學科",
+      "心臟內科"
+    ],
+    "disposition": "加護病房治療",
+    "followUp": [
+      "甲狀腺長期治療與服藥衛教",
+      "心房顫動追蹤"
+    ],
+    "redFlags": [
+      "意識惡化",
+      "心衰竭",
+      "高燒不退"
+    ]
+  },
+  "explanation": "甲狀腺風暴是甲狀腺毒症危及生命的失代償，常由感染或停藥誘發，需多面向阻斷荷爾蒙作用並支持器官功能。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis",
+      "publisher": "American Thyroid Association",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27521067",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（AI專家審核，非真人人工醫學審核）。專科視角：內分泌／重症（高風險）。初審：revise→pass（修正後複審通過）。修正：甲狀腺風暴L2→L3；心率模板上修；來源由流行病學換ATA指引；補心衰竭下心率控制caution。理由：葛瑞夫茲病停藥、感染誘發、高燒躁動與AF快速反應符合風暴；碘劑時序正確。"
+  }
+}

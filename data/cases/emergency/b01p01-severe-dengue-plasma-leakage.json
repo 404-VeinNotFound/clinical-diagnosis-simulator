@@ -1,0 +1,275 @@
+{
+  "id": "b01p01-severe-dengue-plasma-leakage",
+  "version": 1,
+  "setting": "emergency",
+  "title": "退燒後腹痛冒冷汗",
+  "chiefComplaint": "發燒四天剛退燒，反而腹痛、嘔吐、手腳冰冷。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "critical-care",
+    "hematology-oncology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "登革熱",
+    "血漿滲漏",
+    "警訊症狀"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      55
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "登革熱退燒後腹痛嘔吐、四肢冰冷與尿量減少。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.4
+      ],
+      "hr": [
+        112,
+        138
+      ],
+      "sbp": [
+        84,
+        104
+      ],
+      "dbp": [
+        58,
+        76
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "劇烈腹痛、反覆嘔吐與冒冷汗。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "高燒四天，退燒後反而惡化。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無慢性病，近期蚊蟲叮咬多。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "住家附近有登革熱病例。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "牙齦出血、尿量減少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心率快，血壓偏低，脈壓窄。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部壓痛，無明顯腹膜徵象，肝腫大。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "焦躁但意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚濕冷，有點狀出血。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b01p01-severe-dengue-plasma-leakage-d1",
+      "name": "敗血性休克",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-severe-dengue-plasma-leakage-d2",
+      "name": "急性膽囊炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b01p01-severe-dengue-plasma-leakage-d3",
+      "name": "消化性潰瘍出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-severe-dengue-plasma-leakage-d4",
+      "name": "恙蟲病",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b01p01-severe-dengue-plasma-leakage-shock",
+    "name": "重症登革熱血漿滲漏休克早期辨識",
+    "englishName": "Severe dengue with plasma leakage and shock",
+    "keyClues": [
+      "退燒期出現警訊症狀",
+      "血小板下降與血比容上升",
+      "腹痛、嘔吐、黏膜出血與灌流變差"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "CBC與血比容趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血小板明顯下降，血比容上升。",
+      "interpretation": "血漿滲漏證據。"
+    },
+    {
+      "id": "test-2",
+      "name": "登革熱檢測",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "NS1或抗體依病程陽性。",
+      "interpretation": "確認診斷但不延誤復甦。"
+    },
+    {
+      "id": "test-3",
+      "name": "肝腎功能與乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "轉胺酶上升，乳酸高。",
+      "interpretation": "器官灌流受影響。"
+    },
+    {
+      "id": "test-4",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "膽囊壁增厚、少量腹水與肋膜積液。",
+      "interpretation": "支持血漿滲漏。"
+    },
+    {
+      "id": "test-5",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "輕度異常。",
+      "interpretation": "出血風險評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "尿量與灌流監測",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "尿量減少，微血管回填延遲。",
+      "interpretation": "休克進展指標。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即監測、建立靜脈通路，依灌流與血比容謹慎輸液",
+      "避免肌肉注射與傷胃止痛藥，處理出血與器官功能",
+      "會診感染科與重症科，密切追蹤退燒期變化"
+    ],
+    "disposition": "急診復甦後住院或加護觀察至滲漏期結束。",
+    "avoid": [
+      "避免大量輸液不重評肺水腫",
+      "避免使用NSAID或阿斯匹靈退燒止痛",
+      "避免無活動性出血時僅因血小板低預防性輸注血小板"
+    ],
+    "consultation": [
+      "感染科",
+      "重症醫學科"
+    ],
+    "followUp": [
+      "追蹤血小板、血比容與尿量",
+      "社區蚊蟲防治衛教"
+    ],
+    "redFlags": [
+      "血壓下降、意識改變",
+      "嘔血、黑便或大量出血",
+      "喘與血氧下降"
+    ]
+  },
+  "explanation": "登革熱危險期常在退燒時出現；血比容上升、血小板下降與警訊症狀提示血漿滲漏，需謹慎輸液與密切監測。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Clinical Care of Dengue",
+      "publisher": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/dengue/hcp/clinical-care/index.html",
+      "sourceRegion": "us",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (感染／重症 perspective; not human review): revise→pass. L4 來源為疾管署書籍清單頁；換 CDC 登革熱臨床照護，補避免預防性血小板輸注。退燒期滲漏、血比容上升與謹慎輸液，L4 成立。Difficulty L4 / infectious-disease appropriate."
+  }
+}

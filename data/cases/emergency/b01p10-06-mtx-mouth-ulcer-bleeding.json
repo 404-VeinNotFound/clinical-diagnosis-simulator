@@ -1,0 +1,306 @@
+{
+  "id": "b01p10-06-mtx-mouth-ulcer-bleeding",
+  "version": 1,
+  "setting": "emergency",
+  "title": "口腔潰瘍、腹瀉與瘀青",
+  "chiefComplaint": "「我嘴巴破得很厲害，一直拉肚子，身上還出現瘀青。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "rheumatology",
+  "secondarySpecialties": [
+    "medication-safety",
+    "hematology-oncology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "口腔潰瘍",
+    "血球低下",
+    "藥物安全"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      78
+    ],
+    "sex": "any",
+    "background": [
+      "類風濕性關節炎",
+      "腎功能不佳"
+    ],
+    "medications": [
+      "methotrexate（服用方式待核對）",
+      "葉酸補充不規律"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我嘴巴破得很厲害，一直拉肚子，身上還出現瘀青。」",
+    "vitals": {
+      "temp": [
+        37.6,
+        38.4
+      ],
+      "hr": [
+        100,
+        120
+      ],
+      "sbp": [
+        102,
+        126
+      ],
+      "dbp": [
+        60,
+        80
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "口腔疼痛潰瘍、腹瀉、噁心，皮膚多處瘀青。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "症狀在近期連續服用原本應間歇使用的藥物後加重，家人帶來藥袋核對。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "類風濕性關節炎與腎功能不佳；葉酸補充不規律。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊或生食暴露，家人無腹瀉。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "疲倦、低燒，無大量血便。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳偏快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部輕壓痛，無反彈痛；口腔多處潰瘍。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但虛弱。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚瘀青與點狀出血，無大片壞死。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "sepsis",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒、腹瀉與血球低下可由感染造成"
+      ],
+      "opposingFeatures": [
+        "黏膜潰瘍與用藥時間軸提示藥物毒性，仍須同步排除感染"
+      ]
+    },
+    {
+      "id": "aplastic-anemia",
+      "name": "再生不良性貧血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "可有血球低下與瘀青"
+      ],
+      "opposingFeatures": [
+        "急性黏膜與腸胃症狀較符合藥物毒性"
+      ]
+    },
+    {
+      "id": "inflammatory-bowel-disease",
+      "name": "發炎性腸道疾病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "腹瀉與口腔潰瘍可重疊"
+      ],
+      "opposingFeatures": [
+        "瘀青與全血球低下不能只用腸道疾病解釋"
+      ]
+    },
+    {
+      "id": "vitamin-deficiency",
+      "name": "維生素缺乏",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "可造成口腔炎與血球異常"
+      ],
+      "opposingFeatures": [
+        "症狀急性且與 methotrexate 暴露相關"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "methotrexate-toxicity",
+    "name": "Methotrexate 毒性",
+    "englishName": "Methotrexate toxicity",
+    "keyClues": [
+      "黏膜潰瘍與腹瀉",
+      "血球低下與瘀青",
+      "腎功能不佳或服用方式錯誤增加毒性"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血液常規",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球、血紅素與血小板皆低下。",
+      "interpretation": "證實骨髓抑制與感染、出血風險。"
+    },
+    {
+      "id": "test-2",
+      "name": "腎與肝功能、電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腎功能惡化，肝酵素上升。",
+      "interpretation": "腎清除下降會延長藥物毒性。"
+    },
+    {
+      "id": "test-3",
+      "name": "血液培養與感染評估",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "已採檢，初步結果待回。",
+      "interpretation": "嗜中性球低下合併發燒需依敗血症風險處理。"
+    },
+    {
+      "id": "test-4",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "凝血時間輕微延長。",
+      "interpretation": "評估出血風險與是否需血液科協助。"
+    },
+    {
+      "id": "test-5",
+      "name": "藥袋與用藥重整",
+      "category": "medication-safety",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "發現服用頻率與處方指示不一致。",
+      "interpretation": "確認暴露來源並避免再次發生。"
+    },
+    {
+      "id": "test-6",
+      "name": "糞便感染檢測評估",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "依腹瀉嚴重度與暴露史決定。",
+      "interpretation": "排除同時存在的腸道感染。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用 methotrexate，通知風濕免疫科、血液科與藥師。",
+      "依專科評估給予亞葉酸（leucovorin）救援治療、輸液與感染／出血防護。",
+      "監測血球、腎功能與黏膜修復，核對所有可能交互作用藥物。"
+    ],
+    "avoid": [
+      "不要再次服用可疑藥物或自行補服。",
+      "不要使用可能惡化腎功能或出血風險的止痛藥，除非醫師評估。"
+    ],
+    "consultation": [
+      "風濕免疫科",
+      "血液科",
+      "臨床藥學"
+    ],
+    "disposition": "急診處置後住院監測；若感染或出血惡化，轉加護病房。",
+    "followUp": [
+      "出院前完成用藥教育、藥袋標示與照顧者確認。",
+      "追蹤血球、腎肝功能並重新規劃關節炎治療。"
+    ],
+    "redFlags": [
+      "高燒、寒顫或血壓下降",
+      "血便、吐血或瘀青快速增加",
+      "尿量明顯減少或意識改變"
+    ]
+  },
+  "explanation": "黏膜潰瘍、腹瀉、全血球低下與腎功能惡化，合併 methotrexate 服用方式錯誤，符合藥物毒性。處置是立即停藥、專科救援治療、感染與出血防護，以及出院前徹底用藥重整。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Japan College of Rheumatology guidance for the use of methotrexate in patients with rheumatoid arthritis",
+      "publisher": "Japan College of Rheumatology / Modern Rheumatology",
+      "url": "https://academic.oup.com/mr/article/34/1/1/7306778",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「Methotrexate 毒性」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（rheumatology/medication-safety視角，L3）：初審revise，修正後重審pass。救援治療用詞不精確→明示亞葉酸（leucovorin）救援而非一般葉酸；停藥、感染/出血防護與用藥重整安全。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

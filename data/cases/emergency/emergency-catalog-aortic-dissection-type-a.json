@@ -242,11 +242,13 @@
     "immediate": [
       "立即監測、建立大口徑靜脈通路，緊急會診心臟外科與心臟內科。",
       "依專科指示先控制心率與血壓、降低主動脈壁剪力，同時止痛與避免用力。",
-      "禁食並備血，快速完成影像確認後送手術評估。"
+      "禁食並備血，快速完成影像確認後送手術評估。",
+      "若血壓驟降或休克，勿給降壓/負性肌力藥物，立即大量輸血準備並送手術室評估"
     ],
     "avoid": [
       "切勿給予抗凝、抗血小板負荷或溶栓治療",
-      "避免單用血管擴張劑而未先控制心率與收縮力"
+      "避免單用血管擴張劑而未先控制心率與收縮力",
+      "避免心包穿刺引流作為常規處置（填塞合併剝離時可能加重出血），除非專科判斷為手術前橋接"
     ],
     "consultation": [
       "心臟外科",
@@ -287,8 +289,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（cardiology視角，L3）：初審revise，修正後複審pass。補休克時勿降壓、避免常規心包穿刺；次專科補外科。來源判斷：台灣醫院主動脈剝離衛教，直接對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
+  },
+  "difficultyLevel": "L3",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "surgery",
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

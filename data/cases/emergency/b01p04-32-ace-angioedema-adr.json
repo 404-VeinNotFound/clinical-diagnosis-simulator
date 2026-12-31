@@ -1,0 +1,305 @@
+{
+  "id": "b01p04-32-ace-angioedema-adr",
+  "version": 1,
+  "setting": "emergency",
+  "title": "嘴唇舌頭腫呼吸困難急診",
+  "chiefComplaint": "吃血壓藥多年，今天嘴唇舌頭突然腫起來，講話含糊。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "emergency",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "藥物不良反應",
+    "血管性水腫"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      75
+    ],
+    "sex": "female",
+    "background": [
+      "高血壓",
+      "糖尿病"
+    ],
+    "medications": [
+      "ACE 抑制劑",
+      "糖尿病藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "吃血壓藥多年，今天嘴唇舌頭突然腫起來，講話含糊。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        85,
+        110
+      ],
+      "sbp": [
+        130,
+        160
+      ],
+      "dbp": [
+        80,
+        100
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "舌頭嘴唇腫、聲音改變、吞嚥困難。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數小時漸進，無新食物藥物。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、糖尿病，ACE 抑制劑多年。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無昆蟲叮咬。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無癢疹、腹痛或喘鳴。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓穩定，呼吸稍快，無喘鳴。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無異常。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識焦慮但清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "舌唇水腫，無蕁麻疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "anaphylaxis",
+      "name": "過敏性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "血管水腫喘可見"
+      ],
+      "opposingFeatures": [
+        "無蕁麻疹低血壓與新暴露"
+      ]
+    },
+    {
+      "id": "hereditary-angioedema",
+      "name": "遺傳性血管水腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "反覆水腫可見"
+      ],
+      "opposingFeatures": [
+        "無家族史且藥物暴露明確"
+      ]
+    },
+    {
+      "id": "cellulitis-lip",
+      "name": "嘴唇蜂窩性組織炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "腫脹可見"
+      ],
+      "opposingFeatures": [
+        "無紅熱痛與發燒"
+      ]
+    },
+    {
+      "id": "urticaria-angioedema",
+      "name": "蕁麻疹血管水腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "水腫可見"
+      ],
+      "opposingFeatures": [
+        "無癢疹"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "ace-inhibitor-angioedema-adr",
+    "name": "ACE 抑制劑相關血管性水腫不良反應",
+    "englishName": "ACE inhibitor-associated angioedema adverse drug reaction",
+    "keyClues": [
+      "舌唇血管水腫無蕁麻疹",
+      "長期 ACE 抑制劑使用",
+      "氣道受威脅"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "氣道評估",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "舌腫與聲音改變",
+      "interpretation": "氣道風險分級"
+    },
+    {
+      "id": "test-2",
+      "name": "藥物史檢視",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "ACE 抑制劑長期使用",
+      "interpretation": "不良反應因果"
+    },
+    {
+      "id": "test-3",
+      "name": "血氧監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "目前穩定但需連續監測",
+      "interpretation": "惡化預警"
+    },
+    {
+      "id": "test-4",
+      "name": "血球電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "大致正常",
+      "interpretation": "支持治療"
+    },
+    {
+      "id": "test-5",
+      "name": "補體檢查",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "反覆發作時評估",
+      "interpretation": "排除遺傳性"
+    },
+    {
+      "id": "test-6",
+      "name": "不良反應通報評估",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "嚴重 ADR 需通報",
+      "interpretation": "藥物安全追蹤"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即氣道監測，備困難氣道與麻醉耳鼻喉支援。",
+      "停用 ACE 抑制劑並記錄不良反應；抗組織胺與類固醇對緩激肽介導水腫不可靠，不能排除過敏性休克時立即肌肉注射腎上腺素，舌腫或聲音改變進展時及早由最有經驗者建立氣道。",
+      "完成嚴重藥物不良反應通報與替代降壓計畫。"
+    ],
+    "avoid": [
+      "不要因用藥多年就排除 ACE 抑制劑水腫。",
+      "不要出院再挑戰同一藥物。",
+      "不要等待抗組織胺或類固醇生效而延誤氣道處置。"
+    ],
+    "consultation": [
+      "急診醫學",
+      "麻醉科",
+      "耳鼻喉科",
+      "藥師"
+    ],
+    "disposition": "急診觀察或加護氣道監測。",
+    "followUp": [
+      "替代降壓藥與血壓追蹤",
+      "藥物不良反應警示卡"
+    ],
+    "redFlags": [
+      "聲音沙啞、流口水或喘",
+      "舌腫快速擴大",
+      "血氧下降"
+    ]
+  },
+  "explanation": "ACE 抑制劑血管水腫可在使用多年後發生且無蕁麻疹，氣道保護、停藥與 ADR 通報是重點。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "ACE Inhibitor-Induced Angioedema: a Review",
+      "publisher": "Current Hypertension Reports / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29884969/",
+      "sourceRegion": "us",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (急診氣道／藥學 perspective; not human review): revise→pass. 來源僅 ADR 通報法規；換 ACE 水腫綜述，並補抗組織胺/類固醇對緩激肽水腫不可靠、不能排除過敏性休克時給腎上腺素、腫脹進展及早建立氣道。無蕁麻疹舌唇水腫、停藥不挑戰、氣道優先正確。Difficulty L3 / medication-safety appropriate."
+  }
+}

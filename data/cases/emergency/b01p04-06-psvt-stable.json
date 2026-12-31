@@ -1,0 +1,294 @@
+{
+  "id": "b01p04-06-psvt-stable",
+  "version": 1,
+  "setting": "emergency",
+  "title": "突然心跳很快與胸悶",
+  "chiefComplaint": "剛剛突然心跳變超快，胸口悶、頭有點暈。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "PSVT",
+    "心悸"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      50
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "剛剛突然心跳變超快，胸口悶、頭有點暈。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        165,
+        190
+      ],
+      "sbp": [
+        105,
+        130
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "心悸如敲鼓，伴胸悶與輕頭暈，無放射痛。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "二十分鐘前突然開始，過去有短暫類似發作自行停止。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無心臟病；咖啡因攝取較多。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒、腹瀉或新藥。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "輕喘，無昏厥。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快而規則，血壓穩定，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，輕焦慮。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚溫暖，無蒼白濕冷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "atrial-fibrillation",
+      "name": "心房顫動",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "心悸胸悶可見"
+      ],
+      "opposingFeatures": [
+        "節律規則而非絕對不規則"
+      ]
+    },
+    {
+      "id": "ventricular-tachycardia",
+      "name": "心室頻脈",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "頻脈胸悶必須排除"
+      ],
+      "opposingFeatures": [
+        "QRS 窄且血壓穩定"
+      ]
+    },
+    {
+      "id": "panic-attack",
+      "name": "恐慌發作",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "心悸頭暈可見"
+      ],
+      "opposingFeatures": [
+        "心電圖證實頻脈"
+      ]
+    },
+    {
+      "id": "hyperthyroidism",
+      "name": "甲狀腺亢進",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "心悸可見"
+      ],
+      "opposingFeatures": [
+        "發作 abrupt 且需後續排除誘因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "paroxysmal-svt",
+    "name": "陣發性上心室頻脈",
+    "englishName": "Paroxysmal supraventricular tachycardia",
+    "keyClues": [
+      "突然發作與突然停止的心悸",
+      "心電圖窄 QRS 規則頻脈",
+      "血壓尚穩定"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "12 導程心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "規則窄 QRS 頻脈，P 波不易辨認",
+      "interpretation": "支持 PSVT"
+    },
+    {
+      "id": "test-2",
+      "name": "連續心電監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "頻脈持續，血壓穩定",
+      "interpretation": "判斷穩定性與治療反應"
+    },
+    {
+      "id": "test-3",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "鉀鎂正常",
+      "interpretation": "排除誘因"
+    },
+    {
+      "id": "test-4",
+      "name": "甲狀腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "待結果",
+      "interpretation": "反覆發作時評估"
+    },
+    {
+      "id": "test-5",
+      "name": "心肌酵素",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "未明顯上升",
+      "interpretation": "胸悶時輔助排除心肌損傷"
+    },
+    {
+      "id": "test-6",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "門診安排",
+      "interpretation": "評估結構性心臟病"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先評估血流動力穩定，持續監測並建立靜脈通路。",
+      "穩定者先迷走神經操作，無效時依指引給予房室結阻斷治療並備急救設備。",
+      "若低血壓、胸痛加劇、意識改變或心衰，立即同步電擊。"
+    ],
+    "avoid": [
+      "不要在未監測下給藥或讓病人自行離院。",
+      "不要把規則頻脈誤當恐慌而未做心電圖。"
+    ],
+    "consultation": [
+      "心臟內科"
+    ],
+    "disposition": "急診治療至節律恢復並觀察，安排心臟科追蹤。",
+    "followUp": [
+      "誘因與甲狀腺評估",
+      "討論長期藥物或電燒選項"
+    ],
+    "redFlags": [
+      "昏厥、胸痛加劇或血壓下降",
+      "呼吸困難或肺水腫",
+      "頻脈反覆發作"
+    ]
+  },
+  "explanation": "突然發作的規則窄 QRS 頻脈是 PSVT 典型表現，處置先分穩定與不穩定，不穩定者不可延誤同步電擊。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Diagnosis and Management of Paroxysmal Supraventricular Tachycardia",
+      "publisher": "JAMA / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38497695/",
+      "sourceRegion": "us",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (心臟／急診 perspective; not human review): revise→pass. 來源為 2013 舊 http 指引 PDF；換 JAMA PSVT 綜述。穩定窄 QRS 先迷走、房室結阻斷，不穩定同步電擊正確。Difficulty L2 / emergency appropriate."
+  }
+}

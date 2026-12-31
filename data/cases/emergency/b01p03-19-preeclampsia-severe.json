@@ -1,0 +1,278 @@
+{
+  "id": "b01p03-19-preeclampsia-severe",
+  "version": 1,
+  "setting": "emergency",
+  "title": "子癇前症合併嚴重特徵",
+  "chiefComplaint": "懷孕34週頭痛、視力模糊、上腹痛，血壓很高",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "obstetrics-gynecology",
+  "secondarySpecialties": [
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "子癇前症",
+    "產科急診"
+  ],
+  "patient": {
+    "ageRange": [
+      24,
+      42
+    ],
+    "sex": "female",
+    "background": [
+      "妊娠34週"
+    ],
+    "medications": [
+      "產檢用藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "懷孕34週頭痛、視力模糊、上腹痛，血壓很高",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        76,
+        96
+      ],
+      "sbp": [
+        162,
+        196
+      ],
+      "dbp": [
+        98,
+        122
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "頭痛、看東西模糊、右上腹痛"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩天血壓上升，今日症狀加重"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "第一胎，產檢血壓原正常"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊或新藥"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "下肢與臉部水腫，胎動減少感"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺聽診大致正常，血壓明顯升高"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右上腹壓痛，子宮大小符合週數"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，膝反射亢進"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "水腫明顯，無疹"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "migraine",
+      "name": "偏頭痛",
+      "mustNotMiss": false
+    },
+    {
+      "id": "hellp",
+      "name": "HELLP症候群",
+      "mustNotMiss": true
+    },
+    {
+      "id": "eclampsia",
+      "name": "子癇症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "acute-fatty-liver",
+      "name": "妊娠急性脂肪肝",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "preeclampsia",
+    "name": "子癇前症合併嚴重特徵",
+    "englishName": "Preeclampsia with Severe Features",
+    "keyClues": [
+      "妊娠20週後高血壓",
+      "頭痛視力變化與上腹痛",
+      "蛋白尿或器官功能異常"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血壓重複量測",
+      "category": "other",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "持續重度升高",
+      "interpretation": "嚴重特徵"
+    },
+    {
+      "id": "test-2",
+      "name": "尿蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "蛋白尿明顯",
+      "interpretation": "支持子癇前症"
+    },
+    {
+      "id": "test-3",
+      "name": "血球肝腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血小板下降、肝酵素上升",
+      "interpretation": "評估HELLP與器官傷害"
+    },
+    {
+      "id": "test-4",
+      "name": "胎兒監測",
+      "category": "other",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "胎心監測需持續評估",
+      "interpretation": "胎兒安危"
+    },
+    {
+      "id": "test-5",
+      "name": "產科超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "胎兒生長與羊水評估",
+      "interpretation": "胎盤功能"
+    },
+    {
+      "id": "test-6",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "需追蹤",
+      "interpretation": "出血與手術風險"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即產科急診評估，依流程以硫酸鎂預防抽搐並控制重度高血壓，避免輸液過量",
+      "持續母胎監測；妊娠34週合併嚴重特徵，母體穩定後原則上規劃生產",
+      "避免延誤，必要時轉高危險妊娠中心"
+    ],
+    "avoid": [
+      "勿只以止痛藥處理頭痛而未量血壓",
+      "勿在家等待症狀自行緩解"
+    ],
+    "consultation": [
+      "婦產科",
+      "麻醉科",
+      "新生兒科"
+    ],
+    "disposition": "住院密切監測並規劃生產",
+    "followUp": [
+      "產後血壓追蹤",
+      "未來心血管風險衛教"
+    ],
+    "redFlags": [
+      "抽搐",
+      "視力喪失",
+      "胎動明顯減少"
+    ]
+  },
+  "explanation": "子癇前症是妊娠高血壓疾病，嚴重特徵代表母胎風險上升。治療包括血壓控制、抽搐預防、胎兒監測與適時生產。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222",
+      "publisher": "American College of Obstetricians and Gynecologists",
+      "url": "https://www.acog.org/clinical/guidance/practice-bulletin/2020/06/gestational-hypertension-and-preeclampsia/",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（AI專家審核，非真人人工醫學審核）。專科視角：婦產科（高風險產科）。初審：revise→pass（修正後複審通過）。修正：來源由產後腦血管研究換ACOG PB222；器官/胎兒監測列essential；硫酸鎂與34週生產原則明示。理由：34週重度高血壓、頭痛視力變化、右上腹痛與蛋白尿符合嚴重特徵；母胎監測完整。"
+  }
+}

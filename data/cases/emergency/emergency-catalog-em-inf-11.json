@@ -23,8 +23,13 @@
       80
     ],
     "sex": "any",
-    "background": [],
-    "medications": [],
+    "background": [
+      "肝硬化",
+      "糖尿病"
+    ],
+    "medications": [
+      "腹水控制藥物"
+    ],
     "allergies": []
   },
   "presentation": {
@@ -119,22 +124,46 @@
     {
       "id": "emergency-catalog-em-inf-11-diff-1",
       "name": "蜂窩性組織炎",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "下肢紅腫熱痛"
+      ],
+      "opposingFeatures": [
+        "出血性水泡、快速休克與肝病海鮮暴露不符單純蜂窩組織炎"
+      ]
     },
     {
       "id": "emergency-catalog-em-inf-11-diff-2",
       "name": "壞死性筋膜炎其他病原",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "劇痛、水泡與休克"
+      ],
+      "opposingFeatures": [
+        "需外科排除；海鮮／海水與肝硬化指向創傷弧菌"
+      ]
     },
     {
       "id": "emergency-catalog-em-inf-11-diff-3",
       "name": "類鼻疽",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "糖尿病與敗血症可重疊"
+      ],
+      "opposingFeatures": [
+        "出血性水泡與生海鮮暴露較指向弧菌，仍需培養鑑別"
+      ]
     },
     {
       "id": "emergency-catalog-em-inf-11-diff-4",
       "name": "過敏性休克",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "低血壓"
+      ],
+      "opposingFeatures": [
+        "高燒、出血水泡與感染徵象不支持過敏"
+      ]
     }
   ],
   "diagnosis": {
@@ -257,8 +286,23 @@
     "transformationNotes": "由查證目錄的主題、關鍵線索與來源方向合成原創病例，病患情節為虛構且已去識別化，未複製來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "clinical_expert_reviewer (AI expert, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "獨立 AI 專家逐案審核（非真人人工醫學審核）：初審 revise 項目已修正並複審通過，詳見 docs/reviews/existing-part-10.md。"
+  },
+  "difficultyLevel": "L3",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "dermatology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }
