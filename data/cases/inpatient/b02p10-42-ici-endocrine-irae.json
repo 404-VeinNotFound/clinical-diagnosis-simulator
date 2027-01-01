@@ -1,0 +1,303 @@
+{
+  "id": "b02p10-42-ici-endocrine-irae",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "免疫治療甲狀腺與腦下垂體副作用",
+  "chiefComplaint": "「我打免疫治療後很累、頭痛、怕冷，血壓也低。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "hematology-oncology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "medication-related",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "免疫治療",
+    "疲倦",
+    "內分泌副作用"
+  ],
+  "patient": {
+    "ageRange": [
+      52,
+      74
+    ],
+    "sex": "any",
+    "background": [
+      "癌症免疫檢查點抑制劑治療"
+    ],
+    "medications": [
+      "免疫檢查點抑制劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我打免疫治療後很累、頭痛、怕冷，血壓也低。」",
+    "vitals": {
+      "temp": [
+        36.2,
+        37
+      ],
+      "hr": [
+        58,
+        80
+      ],
+      "sbp": [
+        92,
+        116
+      ],
+      "dbp": [
+        54,
+        74
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "疲倦、頭痛、怕冷、噁心。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "免疫治療數週後漸進。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "癌症治療中。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無感染明顯。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾差，體重下降，無腹瀉明顯。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳偏慢，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但意識清楚，視野待評估。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚乾燥，無疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "cancer-progression",
+      "name": "癌症進展",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "疲倦體重下降"
+      ],
+      "opposingFeatures": [
+        "內分泌症狀與治療時程需評估"
+      ]
+    },
+    {
+      "id": "sepsis",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低血壓疲倦"
+      ],
+      "opposingFeatures": [
+        "無發燒但需排除"
+      ]
+    },
+    {
+      "id": "primary-hypothyroidism",
+      "name": "原發性甲狀腺低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "怕冷疲倦"
+      ],
+      "opposingFeatures": [
+        "頭痛低血壓提示垂體腎上腺軸"
+      ]
+    },
+    {
+      "id": "depression",
+      "name": "憂鬱症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "疲倦食慾差"
+      ],
+      "opposingFeatures": [
+        "身體徵象與檢驗需先排除"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "ici-endocrine-irae",
+    "name": "免疫檢查點抑制劑相關內分泌副作用",
+    "englishName": "Immune checkpoint inhibitor endocrine adverse event",
+    "keyClues": [
+      "免疫治療後疲倦頭痛",
+      "低血壓怕冷",
+      "甲狀腺與腦下垂體軸異常可能"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "甲狀腺功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "甲狀腺荷爾蒙低下，促甲狀腺素未適當上升。",
+      "interpretation": "中樞性甲狀腺低下可能。"
+    },
+    {
+      "id": "test-2",
+      "name": "皮質醇與促腎上腺皮質素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "晨間皮質醇低下。",
+      "interpretation": "腎上腺功能不足警訊。"
+    },
+    {
+      "id": "test-3",
+      "name": "電解質血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "鈉偏低，血糖偏低。",
+      "interpretation": "垂體腎上腺軸影響。"
+    },
+    {
+      "id": "test-4",
+      "name": "腦下垂體影像評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "依專科安排磁振造影。",
+      "interpretation": "垂體炎評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "其他垂體荷爾蒙",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "多軸荷爾蒙送檢。",
+      "interpretation": "完整內分泌評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "感染與癌症狀態",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "感染指標與影像依狀況。",
+      "interpretation": "鑑別疲倦原因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即通知腫瘤與內分泌科，評估腎上腺危象並依專科補充荷爾蒙順序。",
+      "監測血壓電解質血糖，衛教生病壓力劑量與警訊卡。",
+      "討論免疫治療暫停或續用與長期荷爾蒙追蹤。",
+      "若血流動力學不穩或疑腎上腺危象，先抽皮質醇/ACTH 後立即依專科給壓力劑量 hydrocortisone，不等待影像；甲狀腺荷爾蒙在腎上腺軸處理後才補充。"
+    ],
+    "avoid": [
+      "不要未評估腎上腺軸就只補甲狀腺荷爾蒙。",
+      "不要把疲倦只歸因癌症進展。"
+    ],
+    "consultation": [
+      "內分泌科",
+      "腫瘤科"
+    ],
+    "disposition": "住院監測血壓電解質與荷爾蒙補充反應。",
+    "followUp": [
+      "門診追蹤甲狀腺垂體功能。",
+      "攜帶免疫治療警訊卡。"
+    ],
+    "redFlags": [
+      "血壓下降嘔吐",
+      "意識改變",
+      "視力變化頭痛加劇"
+    ]
+  },
+  "explanation": "免疫治療後疲倦頭痛低血壓要想到甲狀腺與腦下垂體副作用；決策是先評估腎上腺軸與補充順序，再決定免疫治療續用。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Management of immune-related adverse events in endocrine organs induced by immune checkpoint inhibitors: clinical guidelines of the Japan Endocrine Society",
+      "publisher": "Japan Endocrine Society",
+      "url": "https://www.jstage.jst.go.jp/article/endocrj/66/7/66_EJ19-0163/_html/-char/en",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "支持本案「免疫檢查點抑制劑相關內分泌副作用」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。補疑腎上腺危象先壓力劑量類固醇、甲狀腺荷爾蒙順序與垂體軸評估，日本irAE指引直接對應，L2適當。 Not human-reviewed."
+  }
+}

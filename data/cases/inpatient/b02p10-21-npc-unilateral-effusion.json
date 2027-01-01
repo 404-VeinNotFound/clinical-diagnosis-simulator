@@ -1,0 +1,300 @@
+{
+  "id": "b02p10-21-npc-unilateral-effusion",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "成人單側中耳積液與鼻咽病灶",
+  "chiefComplaint": "「我一邊耳朵悶、聽不清楚，還流鼻血，脖子有腫塊。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "ent",
+  "secondarySpecialties": [
+    "hematology-oncology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "中耳積液",
+    "鼻血",
+    "頸腫塊"
+  ],
+  "patient": {
+    "ageRange": [
+      42,
+      62
+    ],
+    "sex": "male",
+    "background": [
+      "吸菸史"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我一邊耳朵悶、聽不清楚，還流鼻血，脖子有腫塊。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.1
+      ],
+      "hr": [
+        74,
+        94
+      ],
+      "sbp": [
+        118,
+        142
+      ],
+      "dbp": [
+        68,
+        88
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "單側耳悶聽力下降、血性鼻涕、頸部腫塊。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數週漸進。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無慢性耳病史。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無感冒明顯。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒，體重輕微下降。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，腦神經大致正常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "單側中耳積液，頸部淋巴結腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "otitis-media-effusion",
+      "name": "單純中耳積液",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "耳悶聽力下降"
+      ],
+      "opposingFeatures": [
+        "成人單側合併鼻血頸腫塊不可單純觀察"
+      ]
+    },
+    {
+      "id": "chronic-sinusitis",
+      "name": "慢性鼻竇炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "鼻涕耳悶"
+      ],
+      "opposingFeatures": [
+        "頸腫塊與血性分泌物需排除腫瘤"
+      ]
+    },
+    {
+      "id": "tb-lymphadenitis",
+      "name": "結核淋巴結炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "頸腫塊體重下降"
+      ],
+      "opposingFeatures": [
+        "需病理排除"
+      ]
+    },
+    {
+      "id": "lymphoma",
+      "name": "淋巴瘤",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "頸腫塊"
+      ],
+      "opposingFeatures": [
+        "鼻咽病灶與耳積液指向鼻咽來源"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "nasopharyngeal-carcinoma-suspect",
+    "name": "疑似鼻咽癌（單側中耳積液決策）",
+    "englishName": "Suspected nasopharyngeal carcinoma",
+    "keyClues": [
+      "成人單側中耳積液",
+      "血性鼻涕",
+      "頸部淋巴結腫大"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "鼻咽內視鏡",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鼻咽部腫塊樣病灶。",
+      "interpretation": "直接看病灶與切片。"
+    },
+    {
+      "id": "test-2",
+      "name": "聽力與耳鏡",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "單側傳導性聽力下降與積液。",
+      "interpretation": "耳咽管阻塞提示。"
+    },
+    {
+      "id": "test-3",
+      "name": "鼻咽與頸部磁振造影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "鼻咽病灶與淋巴結腫大，需評估顱底與咽旁侵犯。",
+      "interpretation": "分期與切片定位依據。"
+    },
+    {
+      "id": "test-4",
+      "name": "病理切片",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "安排鼻咽病灶切片送病理，含 EBV 相關染色評估。",
+      "interpretation": "病理是確診關鍵，EBV DNA 陰性不能排除。"
+    },
+    {
+      "id": "test-5",
+      "name": "EB 病毒相關評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "依專科安排相關檢測。",
+      "interpretation": "輔助但不取代病理。"
+    },
+    {
+      "id": "test-6",
+      "name": "出血風險評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "凝血與血球正常。",
+      "interpretation": "切片安全。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "住院安排鼻咽內視鏡切片與影像分期，耳鼻喉科主導。",
+      "避免只放耳管或抗生素拖延，衛教鼻血處理。",
+      "病理確認後轉介腫瘤團隊討論治療。"
+    ],
+    "avoid": [
+      "不要成人單側積液只觀察數月。",
+      "不要未看鼻咽就做耳部手術。"
+    ],
+    "consultation": [
+      "耳鼻喉科",
+      "放射腫瘤科"
+    ],
+    "disposition": "住院完成切片與分期評估後依病理安排治療。",
+    "followUp": [
+      "追蹤病理與聽力。",
+      "戒菸與營養評估。"
+    ],
+    "redFlags": [
+      "大量鼻血",
+      "呼吸困難",
+      "視力或腦神經症狀"
+    ]
+  },
+  "explanation": "成人單側中耳積液合併血性鼻涕與頸腫塊，決策是看鼻咽並切片排除鼻咽癌，而非只治耳朵。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Early Recognition of Nasopharyngeal Cancer in Adults with Only Otitis Media with Effusion",
+      "publisher": "Kaohsiung Medical University Hospital",
+      "url": "https://popline.org/node/12164.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "notes": "支持本案「疑似鼻咽癌（單側中耳積液決策）」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。鼻咽切片與MRI升essential，EBV DNA陰性不能排除，台灣成人單側積液來源直接對應，L2適當。 Not human-reviewed."
+  }
+}

@@ -117,15 +117,16 @@
 
 每批 425 案生成後必須由獨立 reviewer agent 使用 `clinical_expert_reviewer` skill 逐案審核；高風險與 L4 以對應專科視角複審。通過者標記 `ai-expert-reviewed`（非真人人工審核），revise 修正後重審，reject 不得為湊數放行，必須補替。
 
-### 目前進度（2026-12-31）
+### 目前進度（2027-01-01）
 
 - WP1：已完成架構地基（manifest/lazy loading、L1–L4、primary/secondary specialty、`ai-expert-reviewed` schema、validator 報告），本地 commit `dec6f95`、`205d1b2`、`9d0b8c9`。
 - WP2：既有 600 案已重新分級分科、補 18 案零來源、替換弱來源，並完成 AI 專家逐案審核（含 35 案 reject 換源複審）。
 - WP3：配額已鎖定（`data/expansion/quotas.json`）；五地區來源目錄查證進行中。
 - WP3：五地區來源目錄與六批配額已鎖定（後續批次依審核後實際分布重算補洞）。
 - WP4：第一批 425 案已生成並完成 AI 專家逐案審核；playable 1025（急診 341、家醫／門診 342、住院 342），全數 `ai-expert-reviewed`。
-- WP5–WP9：尚未開始；尚需 2125 案。
-- PR 時機（Chiazhen 2026-12-31）：WP1–WP3 與 WP4 第一批 425 案完成 AI 專家逐案審核、修正複審後才開始做 PR，累計約 1025 案；PR 前 validator/unit/e2e/build 通過、產生對應 sandbox、即時查 GitHub 狀態；PR 開好提醒 Chiazhen 測試與 review，不自行 merge、不部署。後續批次是否各自 PR 等她決定，不預設全部塞同一 PR 或自動連續開 PR。
+- WP5：第二批 425 案已生成並完成 AI 專家逐案審核（初審 pass 75、revise 340、reject 10 同 slot 替補，複審後 425 全 pass）；累計 playable 1450（急診 483、家醫／門診 484、住院 483），全數 `ai-expert-reviewed`。WP5 配額依缺口重算：L4 加速、家醫 L3 加重、台灣來源優先、美國來源壓低；審核校準後本批 L1 90/L2 139/L3 126/L4 70，來源台灣 282/EU 35/日本 47/韓國 48/美國 13。累計來源台灣 781/EU 164/日本 124/韓國 104/美國 277，後續批次須台灣約 65%、美國近乎零才能回到最終 60/10/10/10/10。
+- WP6–WP9：尚未開始；尚需 1700 案。
+- PR 時機（Chiazhen 2026-12-31）：WP1–WP3 與 WP4 第一批 425 案完成 AI 專家逐案審核、修正複審後才開始做 PR，累計約 1025 案；PR 前 validator/unit/e2e/build 通過、產生對應 sandbox、即時查 GitHub 狀態；PR 開好提醒 Chiazhen 測試與 review，不自行 merge、不部署。Chiazhen 2027-01-01 決定後續批次都加進 PR #4，不每批開新 PR；不自行 merge、不部署。
 - WP10：未開始最終整合；目前 build/unit/e2e 已在 WP1 階段通過。
 
 ## 時間估計

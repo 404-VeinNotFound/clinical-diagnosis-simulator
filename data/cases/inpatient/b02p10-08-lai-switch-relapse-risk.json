@@ -1,0 +1,307 @@
+{
+  "id": "b02p10-08-lai-switch-relapse-risk",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "思覺失調反覆停藥與長效針劑轉換風險",
+  "chiefComplaint": "「他出院就停藥，這次又聽到聲音說要傷害自己，家人很害怕。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "psychiatry",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "思覺失調",
+    "長效針劑",
+    "自傷風險"
+  ],
+  "patient": {
+    "ageRange": [
+      28,
+      45
+    ],
+    "sex": "any",
+    "background": [
+      "思覺失調症",
+      "反覆復發",
+      "既往靜坐不能"
+    ],
+    "medications": [
+      "口服抗精神病藥（服藥不規律）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「他出院就停藥，這次又聽到聲音說要傷害自己，家人很害怕。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.1
+      ],
+      "hr": [
+        88,
+        110
+      ],
+      "sbp": [
+        118,
+        142
+      ],
+      "dbp": [
+        70,
+        88
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "幻聽、被害意念與自傷想法，睡眠差。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "多次停藥後復發，本次激躁與拒藥。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "曾使用口服 aripiprazole 時症狀改善且可耐受；其他藥物曾有靜坐不能與體重增加。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "家人可協助回診，無物質使用明顯證據。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾差，無發燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳偏快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但警戒，幻聽與自傷意念需持續評估。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無明顯錐體外症狀，皮膚無傷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "mania",
+      "name": "躁症發作",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "激躁睡眠少"
+      ],
+      "opposingFeatures": [
+        "幻聽被害與病程較支持思覺失調復發"
+      ]
+    },
+    {
+      "id": "substance-psychosis",
+      "name": "物質誘發精神病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "激躁幻覺"
+      ],
+      "opposingFeatures": [
+        "需篩檢排除"
+      ]
+    },
+    {
+      "id": "delirium",
+      "name": "譫妄",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "激躁意識波動"
+      ],
+      "opposingFeatures": [
+        "意識清楚且無感染證據"
+      ]
+    },
+    {
+      "id": "depression-psychosis",
+      "name": "憂鬱合併精神病症狀",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "自傷意念"
+      ],
+      "opposingFeatures": [
+        "需評估情緒症狀與風險"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "schizophrenia-lai-decision",
+    "name": "思覺失調症復發（長效針劑轉換決策）",
+    "englishName": "Schizophrenia relapse and long-acting injectable decision",
+    "keyClues": [
+      "反覆停藥復發",
+      "幻聽與自傷意念",
+      "既往副作用影響服藥"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "自傷與暴力風險評估",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "有自傷想法，需移除危險物品與密切觀察。",
+      "interpretation": "安全優先於藥物轉換。"
+    },
+    {
+      "id": "test-2",
+      "name": "物質與身體檢查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "尿液藥物篩檢與基本檢驗排除誘因。",
+      "interpretation": "避免誤判復發原因。"
+    },
+    {
+      "id": "test-3",
+      "name": "代謝與心電圖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "體重、血糖血脂與心電圖基線評估。",
+      "interpretation": "抗精神病藥需監測。"
+    },
+    {
+      "id": "test-4",
+      "name": "錐體外症狀評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "靜坐不能與僵硬量表評估。",
+      "interpretation": "副作用是停藥主因之一。"
+    },
+    {
+      "id": "test-5",
+      "name": "服藥史與偏好",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "確認既往有效藥、副作用與對針劑接受度。",
+      "interpretation": "共享決策提高持續性。"
+    },
+    {
+      "id": "test-6",
+      "name": "家屬支持評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "家人可陪同每月回診。",
+      "interpretation": "長效針劑需追蹤系統。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先確保住院安全、移除危險物品、密切自傷風險評估與去激化。",
+      "精神科評估口服耐受與反應後，再討論轉換長效針劑的時程、重疊與副作用監測。",
+      "與病人家屬共同訂出復發警訊、回診與危機聯絡計畫。",
+      "若選 aripiprazole 長效針劑，未曾耐受者先以口服 aripiprazole 確認耐受性並依共識重疊口服藥；既往靜坐不能者仍須主動監測，不能假設此藥不會發生。",
+      "出院前完成自傷風險再評估、移除致命手段、危機聯絡與家屬安全計畫；風險未下降不因已安排針劑而出院。"
+    ],
+    "avoid": [
+      "不要在急性高風險未評估時只談針劑就出院。",
+      "不要忽略靜坐不能與代謝副作用而強迫同一藥物。"
+    ],
+    "consultation": [
+      "精神科",
+      "臨床心理師",
+      "社工"
+    ],
+    "disposition": "住院至自傷風險下降、症狀穩定且追蹤計畫可行後出院。",
+    "followUp": [
+      "出院後短期精神科回診與針劑日期提醒。",
+      "家屬記錄睡眠、幻聽與自傷意念。"
+    ],
+    "redFlags": [
+      "自傷計畫或行為",
+      "激躁攻擊",
+      "高燒僵硬意識改變"
+    ]
+  },
+  "explanation": "L4 高風險在於自傷意念、反覆停藥復發與副作用；長效針劑轉換必須在安全評估、口服耐受、代謝與錐體外監測及家屬追蹤系統下共享決策。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Taiwan Expert Consensus Recommendations for Switching to Aripiprazole Long-Acting Once-Monthly in Patients with Schizophrenia",
+      "publisher": "Journal of Personalized Medicine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8621108/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "支持本案「思覺失調症復發（長效針劑轉換決策）」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。L4精神科複審：自傷風險、反覆停藥、靜坐不能與代謝副作用衝突成立；明示既往口服aripiprazole耐受、口服重疊與安全計畫，台灣LAI共識直接對應。 Not human-reviewed."
+  }
+}

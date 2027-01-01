@@ -1,0 +1,300 @@
+{
+  "id": "b02p10-38-incarcerated-hernia-recognition",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "腹股溝疝氣嵌頓辨識與緊急手術",
+  "chiefComplaint": "「我鼠蹊部腫塊推不回去，很痛，還想吐。」",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "疝氣",
+    "鼠蹊腫塊",
+    "腹痛"
+  ],
+  "patient": {
+    "ageRange": [
+      58,
+      82
+    ],
+    "sex": "male",
+    "background": [
+      "腹股溝疝氣"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我鼠蹊部腫塊推不回去，很痛，還想吐。」",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.8
+      ],
+      "hr": [
+        96,
+        122
+      ],
+      "sbp": [
+        118,
+        146
+      ],
+      "dbp": [
+        68,
+        90
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "鼠蹊腫塊疼痛不可推回、噁心。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "今日突然加重，咳嗽更痛。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "疝氣多年。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無外傷。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "腹脹，無排氣減少明顯。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳偏快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部輕脹，鼠蹊腫塊壓痛不可推回。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "腫塊皮膚輕紅，無壞死。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "lymphadenitis",
+      "name": "淋巴結炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "鼠蹊腫痛"
+      ],
+      "opposingFeatures": [
+        "咳嗽衝動與疝氣史支持疝氣"
+      ]
+    },
+    {
+      "id": "hydrocele",
+      "name": "陰囊水腫",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "鼠蹊陰囊腫"
+      ],
+      "opposingFeatures": [
+        "疼痛不可推回較不支持"
+      ]
+    },
+    {
+      "id": "testicular-torsion",
+      "name": "睪丸扭轉",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "鼠蹊陰囊痛噁心"
+      ],
+      "opposingFeatures": [
+        "腫塊位置與疝氣史需並行排除"
+      ]
+    },
+    {
+      "id": "cellulitis",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "紅腫痛"
+      ],
+      "opposingFeatures": [
+        "腫塊不可推回指向嵌頓"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "incarcerated-inguinal-hernia",
+    "name": "嵌頓性腹股溝疝氣",
+    "englishName": "Incarcerated inguinal hernia",
+    "keyClues": [
+      "鼠蹊腫塊不可推回",
+      "疼痛噁心",
+      "皮膚紅提示絞窄風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "腹部與疝氣檢查",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "不可推回壓痛腫塊。",
+      "interpretation": "絞窄風險評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "血液常規乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球與乳酸輕升。",
+      "interpretation": "腸缺血警訊。"
+    },
+    {
+      "id": "test-3",
+      "name": "腹部影像評估",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "依外科評估腸阻塞與缺血。",
+      "interpretation": "不延誤手術諮詢。"
+    },
+    {
+      "id": "test-4",
+      "name": "電解質腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "嘔吐脫水評估。",
+      "interpretation": "手術準備。"
+    },
+    {
+      "id": "test-5",
+      "name": "睪丸檢查",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "睪丸位置血流評估。",
+      "interpretation": "排除扭轉。"
+    },
+    {
+      "id": "test-6",
+      "name": "禁食與輸液評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "禁食補液。",
+      "interpretation": "手術準備。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "禁食、輸液、止痛並立即外科評估緊急手術。",
+      "不強行推回疑似絞窄疝氣，監測腹痛嘔吐與皮膚變化。",
+      "抗生素依缺血感染風險由外科決定。",
+      "皮膚發紅、持續疼痛、嘔吐或乳酸上升提示絞窄風險，不嘗試徒手復位；穩定且診斷不確定時才以電腦斷層評估且不延誤外科會診。"
+    ],
+    "avoid": [
+      "不要在家熱敷用力推。",
+      "不要進食等待自行消退。"
+    ],
+    "consultation": [
+      "一般外科"
+    ],
+    "disposition": "住院手術治療與術後監測。",
+    "followUp": [
+      "傷口與腸功能追蹤。",
+      "衛教避免重物與便秘。"
+    ],
+    "redFlags": [
+      "腹痛加劇",
+      "嘔吐腹脹",
+      "腫塊皮膚變紫黑"
+    ]
+  },
+  "explanation": "鼠蹊腫塊不可推回疼痛噁心是嵌頓疝氣；決策是禁食外科緊急評估，不強行推回。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "台灣疝氣醫學會 Taiwanese Hernia Society",
+      "publisher": "Taiwanese Hernia Society / Taiwan Surgical Association",
+      "url": "https://www.surgery.org.tw/upload/ckeditor/2026-03-02-115506.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2027-01-01",
+      "notes": "支持本案「嵌頓性腹股溝疝氣」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。補絞窄警訊與疑絞窄不徒手復位，影像不延誤外科；台灣疝氣來源主題對應但較泛，已註明，L1適當。 Not human-reviewed."
+  }
+}

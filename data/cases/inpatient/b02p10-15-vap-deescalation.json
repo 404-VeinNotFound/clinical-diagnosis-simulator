@@ -1,0 +1,307 @@
+{
+  "id": "b02p10-15-vap-deescalation",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "呼吸器肺炎抗生素降階決策",
+  "chiefComplaint": "「插管第三天發燒痰變多，培養還沒長菌，抗生素要繼續廣效嗎？」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "呼吸器肺炎",
+    "抗生素降階",
+    "加護"
+  ],
+  "patient": {
+    "ageRange": [
+      58,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "呼吸衰竭使用呼吸器",
+      "糖尿病"
+    ],
+    "medications": [
+      "廣效抗生素",
+      "鎮靜藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「插管第三天發燒痰變多，培養還沒長菌，抗生素要繼續廣效嗎？」",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.2
+      ],
+      "hr": [
+        104,
+        130
+      ],
+      "sbp": [
+        102,
+        132
+      ],
+      "dbp": [
+        58,
+        80
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        22,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "發燒、膿痰增加、氧合變差。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "插管後數日出現。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病，住院中。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "加護病房環境。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "血壓尚穩定，尿量可。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸器輔助，肺部囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "鎮靜中，可喚醒程度有限。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無新疹，管路出口正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "ards",
+      "name": "急性呼吸窘迫症候群",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低氧呼吸衰竭"
+      ],
+      "opposingFeatures": [
+        "發燒膿痰支持感染"
+      ]
+    },
+    {
+      "id": "pulmonary-edema",
+      "name": "肺水腫",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "氧合變差囉音"
+      ],
+      "opposingFeatures": [
+        "發燒痰變化較不支持單純水腫"
+      ]
+    },
+    {
+      "id": "atelectasis",
+      "name": "肺塌陷",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "氧合變差"
+      ],
+      "opposingFeatures": [
+        "發燒膿痰需排除肺炎"
+      ]
+    },
+    {
+      "id": "pe",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低氧心跳快"
+      ],
+      "opposingFeatures": [
+        "痰與發燒指向感染"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "ventilator-associated-pneumonia",
+    "name": "呼吸器相關肺炎（抗生素降階決策）",
+    "englishName": "Ventilator-associated pneumonia",
+    "keyClues": [
+      "插管後發燒膿痰",
+      "氧合惡化",
+      "培養與臨床趨勢決定降階"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "痰液與血液培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "已送檢，初步未長菌。",
+      "interpretation": "降階需結合趨勢不可只看培養。"
+    },
+    {
+      "id": "test-2",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "新浸潤。",
+      "interpretation": "支持肺炎但需鑑別水腫。"
+    },
+    {
+      "id": "test-3",
+      "name": "氧合與呼吸器參數",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "氧需求上升。",
+      "interpretation": "嚴重度與升級評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "發炎指標趨勢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "發炎指標上升後趨緩。",
+      "interpretation": "協助抗生素時程。"
+    },
+    {
+      "id": "test-5",
+      "name": "腎功能與藥物濃度",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "腎功能波動，需調整劑量。",
+      "interpretation": "避免毒性。"
+    },
+    {
+      "id": "test-6",
+      "name": "感染管制評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "呼吸器照護組合執行確認。",
+      "interpretation": "預防再發。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先確保氧合與呼吸器設定，培養送檢後依嚴重度給適當抗生素。",
+      "四十八至七十二小時依培養、影像與臨床趨勢降階或縮短療程。",
+      "執行呼吸器照護組合、口腔照護與每日喚醒評估。",
+      "依先前抗生素、住院天數與院內抗藥性評估 MRSA 與綠膿桿菌覆蓋；臨床改善且培養陰性時降階，療程通常以約七天為評估基準而非無限延長。"
+    ],
+    "avoid": [
+      "不要培養陰性就立即停所有抗生素而不看臨床。",
+      "不要無限期廣效抗生素不降階。"
+    ],
+    "consultation": [
+      "重症醫學科",
+      "感染科",
+      "胸腔內科"
+    ],
+    "disposition": "加護病房持續監測氧合與感染趨勢。",
+    "followUp": [
+      "每日評估降階與拔管準備。",
+      "追蹤腎功能與培養。"
+    ],
+    "redFlags": [
+      "血壓下降",
+      "氧合持續惡化",
+      "尿量減少"
+    ]
+  },
+  "explanation": "呼吸器肺炎的決策是培養與氧合支持後，依四十八至七十二小時趨勢降階抗生素，平衡感染控制與抗藥性毒性。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Recommendations and guidelines for the treatment of pneumonia in Taiwan",
+      "publisher": "Infectious Diseases Society of Taiwan and Taiwan Society of Pulmonary and Critical Care Medicine",
+      "url": "http://www.idsroc.org.tw/DB/health/23.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "AI expert review 2027-01-01 換/增直接對應來源；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。泛用ICU教育來源換台灣肺炎指引；補抗藥風險、培養導向降階與約七天療程評估，L3適當。 Not human-reviewed."
+  }
+}

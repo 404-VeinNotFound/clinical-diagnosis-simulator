@@ -10,11 +10,11 @@
 4. 做出初步處置、會診、追蹤與去向判斷
 5. 依新資訊修正判斷，並從錯題中複習弱點
 
-本地擴充 branch 目前急診 341 案、家醫／門診 342 案、住院併發症 342 案，總計 1025 案；擴充目標各 1050 案、總計 3150 案；每次開始與接診下一位病患時，都從所選情境中隨機出題，不能挑病患：
+本地擴充 branch 目前急診 483 案、家醫／門診 484 案、住院併發症 483 案，總計 1450 案；擴充目標各 1050 案、總計 3150 案；每次開始與接診下一位病患時，都從所選情境中隨機出題，不能挑病患：
 
-- 急診：341 → 1050 案
-- 家醫／門診：342 → 1050 案
-- 住院併發症：342 → 1050 案
+- 急診：483 → 1050 案
+- 家醫／門診：484 → 1050 案
+- 住院併發症：483 → 1050 案
 
 病例來源限台灣、歐盟、日本、韓國、美國，主要來源比例 60/10/10/10/10。依 Chiazhen 指示不做真人人工審核，改由獨立 AI expert reviewer 使用 `clinical_expert_reviewer` skill 逐案審核。
 
@@ -22,8 +22,8 @@
 
 - 已採用 Vite + TypeScript + JSON，輸出純靜態網站。
 - 原型 18 案已由單檔 HTML 遷移為一案一 JSON。
-- 目前病例分布（本地 branch）：急診 341 案、家醫／門診 342 案、住院併發症 342 案，總計 1025 案可玩。
-- 目前 1025 案皆為 `ai-expert-reviewed`（AI 專家審核，非真人）。
+- 目前病例分布（本地 branch）：急診 483 案、家醫／門診 484 案、住院併發症 483 案，總計 1450 案可玩。
+- 目前 1450 案皆為 `ai-expert-reviewed`（AI 專家審核，非真人）。
 - GitHub repo 已完成首次上傳至公開 repo `404-VeinNotFound/clinical-diagnosis-simulator` 的 `main`。
 - GitHub Pages 已啟用：<https://404-veinnotfound.github.io/clinical-diagnosis-simulator/>。目前先以 `gh-pages` branch 發布已 build 的靜態版本，不能直接以 Jekyll 發布 `main` 根目錄原始碼；後續可再改為 GitHub Actions 自動 build。
 

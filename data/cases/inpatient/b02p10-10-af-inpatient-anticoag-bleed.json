@@ -1,0 +1,305 @@
+{
+  "id": "b02p10-10-af-inpatient-anticoag-bleed",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院新發心房顫動抗凝與出血平衡",
+  "chiefComplaint": "「住院時心跳突然不規則很快，我以前有胃潰瘍出血。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心房顫動",
+    "抗凝",
+    "出血風險"
+  ],
+  "patient": {
+    "ageRange": [
+      68,
+      86
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "糖尿病",
+      "既往胃潰瘍出血"
+    ],
+    "medications": [
+      "降血壓藥",
+      "降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「住院時心跳突然不規則很快，我以前有胃潰瘍出血。」",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.4
+      ],
+      "hr": [
+        118,
+        148
+      ],
+      "sbp": [
+        104,
+        132
+      ],
+      "dbp": [
+        62,
+        84
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "心悸喘，心跳不規則。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "肺炎住院治療中新發快速心房顫動。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "既往潰瘍出血，無近期黑便。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新外傷。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "輕微喘，無胸痛，無神經症狀。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心律不整快速，肺底囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無局灶缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚蒼白輕微，無紫斑。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "svt",
+      "name": "上心室頻脈",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "心悸快速"
+      ],
+      "opposingFeatures": [
+        "心律不規則較支持心房顫動"
+      ]
+    },
+    {
+      "id": "sepsis-tachycardia",
+      "name": "敗血症心搏過速",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "住院感染心跳快"
+      ],
+      "opposingFeatures": [
+        "不規則心律需心電圖確認"
+      ]
+    },
+    {
+      "id": "hyperthyroidism",
+      "name": "甲狀腺亢進",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "心悸心房顫動"
+      ],
+      "opposingFeatures": [
+        "需查甲狀腺"
+      ]
+    },
+    {
+      "id": "pe",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘心跳快"
+      ],
+      "opposingFeatures": [
+        "心律不整與感染背景需並行評估"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "atrial-fibrillation-inpatient",
+    "name": "心房顫動（住院抗凝決策）",
+    "englishName": "Atrial fibrillation",
+    "keyClues": [
+      "不規則快速心律",
+      "高齡高血壓糖尿病中風風險",
+      "既往潰瘍出血需平衡"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "心電圖",
+      "category": "electrocardiography",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心房顫動合併快速心室反應。",
+      "interpretation": "確認節律與缺血。"
+    },
+    {
+      "id": "test-2",
+      "name": "血壓氧合與心衰竭評估",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血壓可接受，輕微鬱血。",
+      "interpretation": "決定速率控制策略。"
+    },
+    {
+      "id": "test-3",
+      "name": "血紅素與出血評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血紅素穩定，無黑便。",
+      "interpretation": "抗凝前必查。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腎功能輕度異常，鉀鎂需矯正。",
+      "interpretation": "影響藥物選擇。"
+    },
+    {
+      "id": "test-5",
+      "name": "甲狀腺與感染評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "感染治療中，甲狀腺功能待查。",
+      "interpretation": "找誘因。"
+    },
+    {
+      "id": "test-6",
+      "name": "中風與出血風險盤點",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "中風風險高，出血風險可修正因子存在。",
+      "interpretation": "依 AF-CARE 整體評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先穩定速率、氧合與感染誘因，矯正電解質並監測血壓。",
+      "心臟科依中風與出血風險、腎功能與潰瘍史決定抗凝時機與胃保護。",
+      "處理共病與風險因子，安排節律追蹤與回診。"
+    ],
+    "avoid": [
+      "不要因曾潰瘍就永遠不評估抗凝。",
+      "不要在血紅素未確認時貿然抗凝。"
+    ],
+    "consultation": [
+      "心臟內科",
+      "腸胃科"
+    ],
+    "disposition": "住院監測心律、血壓與出血，穩定後門診追蹤。",
+    "followUp": [
+      "追蹤心律、腎功能與血紅素。",
+      "衛教黑便與神經症狀。"
+    ],
+    "redFlags": [
+      "胸痛或嚴重喘",
+      "黑便嘔血",
+      "單側無力言語不清"
+    ]
+  },
+  "explanation": "住院新發心房顫動的決策依 AF-CARE：先處理共病誘因與速率，再平衡中風與出血風險決定抗凝，並持續評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2024 ESC Guidelines for the Management of Atrial Fibrillation",
+      "publisher": "European Society of Cardiology",
+      "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/atrial-fibrillation/",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "支持本案「心房顫動（住院抗凝決策）」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: pass。住院肺炎誘發AF，速率、誘因與抗凝出血平衡一致，2024 ESC AF指引直接對應，L3適當。 Not human-reviewed."
+  }
+}

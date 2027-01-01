@@ -1,0 +1,309 @@
+{
+  "id": "b02p10-41-hip-fracture-fls-delirium",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "髖部骨折手術時機譫妄與骨折聯絡服務",
+  "chiefComplaint": "「媽媽跌倒髖部骨折，吃抗凝藥，又有點糊塗，手術要等嗎？」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "orthopedics",
+  "secondarySpecialties": [
+    "endocrinology",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "髖部骨折",
+    "譫妄",
+    "骨質疏鬆"
+  ],
+  "patient": {
+    "ageRange": [
+      78,
+      92
+    ],
+    "sex": "female",
+    "background": [
+      "骨質疏鬆",
+      "心房顫動抗凝治療",
+      "輕度認知障礙"
+    ],
+    "medications": [
+      "口服抗凝藥（需確認種類與最後服用時間）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「媽媽跌倒髖部骨折，吃抗凝藥，又有點糊塗，手術要等嗎？」",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.4
+      ],
+      "hr": [
+        88,
+        112
+      ],
+      "sbp": [
+        118,
+        148
+      ],
+      "dbp": [
+        64,
+        88
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "髖痛無法負重、意識波動。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "跌倒後送醫，疼痛明顯。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "骨鬆心房顫動認知障礙。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "家中跌倒。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾差，無發燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心律不規則，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，膀胱脹。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "注意力差，疼痛躁動。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "髖部腫痛，下肢縮短外旋。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "hip-dislocation",
+      "name": "髖關節脫臼",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "髖痛下肢姿勢異常"
+      ],
+      "opposingFeatures": [
+        "影像區分骨折脫臼"
+      ]
+    },
+    {
+      "id": "pelvic-fracture",
+      "name": "骨盆骨折",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "跌倒髖痛"
+      ],
+      "opposingFeatures": [
+        "影像評估"
+      ]
+    },
+    {
+      "id": "stroke-fall",
+      "name": "中風導致跌倒",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "意識波動跌倒"
+      ],
+      "opposingFeatures": [
+        "神經檢查排除"
+      ]
+    },
+    {
+      "id": "infection-delirium",
+      "name": "感染譫妄",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "糊塗躁動"
+      ],
+      "opposingFeatures": [
+        "發燒尿症狀評估"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "fragility-hip-fracture-fls",
+    "name": "脆弱性髖部骨折（手術與次級預防決策）",
+    "englishName": "Fragility hip fracture",
+    "keyClues": [
+      "低能量跌倒髖痛無法負重",
+      "抗凝治療",
+      "譫妄風險與骨鬆"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "髖部骨盆 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "股骨頸骨折。",
+      "interpretation": "手術型式決策。"
+    },
+    {
+      "id": "test-2",
+      "name": "血球凝血腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "貧血輕度，抗凝影響評估。",
+      "interpretation": "手術時機安全。"
+    },
+    {
+      "id": "test-3",
+      "name": "心電圖與心臟評估",
+      "category": "electrocardiography",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "心房顫動，速率可接受。",
+      "interpretation": "麻醉風險。"
+    },
+    {
+      "id": "test-4",
+      "name": "譫妄誘因評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "疼痛尿滯留脫水。",
+      "interpretation": "術前術後預防。"
+    },
+    {
+      "id": "test-5",
+      "name": "骨鬆與維生素 D",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "骨密度與維生素 D 待評估。",
+      "interpretation": "骨折聯絡服務。"
+    },
+    {
+      "id": "test-6",
+      "name": "跌倒與居家評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "居家障礙與肌力差。",
+      "interpretation": "次級預防。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "止痛、禁食、抗凝時機與麻醉骨科共同評估，儘早手術不無故延遲。",
+      "譫妄預防：定向、眼鏡助聽器、解除尿滯留疼痛與早期活動。",
+      "啟動骨折聯絡服務，骨鬆治療、復健與跌倒預防。",
+      "目標在醫療狀況許可下 24–48 小時內手術；依抗凝藥種類、最後劑量與腎功能決定麻醉方式，不常規等待或逆轉而無故延遲。",
+      "早期區域止痛、避免 benzodiazepine 與抗膽鹼藥，術後早期活動與靜脈血栓預防依出血風險安排。"
+    ],
+    "avoid": [
+      "不要因抗凝就無限期延遲手術不評估。",
+      "不要臥床多日不活動不止痛。"
+    ],
+    "consultation": [
+      "骨科",
+      "麻醉科",
+      "老年醫學科",
+      "復健科"
+    ],
+    "disposition": "住院手術後早期活動與譫妄監測。",
+    "followUp": [
+      "骨鬆門診與復健追蹤。",
+      "居家安全改造。"
+    ],
+    "redFlags": [
+      "意識惡化",
+      "胸痛喘",
+      "傷口紅腫發燒"
+    ]
+  },
+  "explanation": "髖部骨折決策是抗凝與麻醉評估下儘早手術、譫妄預防與骨折聯絡服務次級預防同步。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The development of Taiwan Fracture Liaison Service network",
+      "publisher": "Taiwanese Osteoporosis Association / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6362955/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "notes": "支持本案「脆弱性髖部骨折（手術與次級預防決策）」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。補24–48小時手術目標、抗凝種類/最後劑量、區域止痛與譫妄預防；FLS來源直接支持骨折聯絡服務，手術決策以多專科評估表述，L3適當。 Not human-reviewed."
+  }
+}

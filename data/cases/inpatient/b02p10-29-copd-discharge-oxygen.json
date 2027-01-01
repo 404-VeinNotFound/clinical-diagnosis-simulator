@@ -1,0 +1,303 @@
+{
+  "id": "b02p10-29-copd-discharge-oxygen",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "肺阻塞出院吸入技巧與氧氣評估",
+  "chiefComplaint": "「住院喘好多了，回家需要氧氣嗎？吸入器我也常忘記。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肺阻塞",
+    "出院",
+    "氧氣評估"
+  ],
+  "patient": {
+    "ageRange": [
+      64,
+      84
+    ],
+    "sex": "male",
+    "background": [
+      "慢性阻塞性肺病"
+    ],
+    "medications": [
+      "長效吸入藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「住院喘好多了，回家需要氧氣嗎？吸入器我也常忘記。」",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        80,
+        100
+      ],
+      "sbp": [
+        120,
+        146
+      ],
+      "dbp": [
+        68,
+        88
+      ],
+      "spo2": [
+        90,
+        94
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "喘改善，活動仍喘。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "惡化住院治療後穩定。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "肺阻塞吸菸史。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新感染。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "咳痰減少，無胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸平穩，輕喘鳴。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "下肢輕腫，嘴唇無發紺。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "heart-failure",
+      "name": "心臟衰竭",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘水腫"
+      ],
+      "opposingFeatures": [
+        "肺阻塞病程與痰變化"
+      ]
+    },
+    {
+      "id": "anemia",
+      "name": "貧血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "活動喘疲倦"
+      ],
+      "opposingFeatures": [
+        "需血球排除"
+      ]
+    },
+    {
+      "id": "deconditioning",
+      "name": "體能衰退",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "活動喘"
+      ],
+      "opposingFeatures": [
+        "血氧與肺功能需評估"
+      ]
+    },
+    {
+      "id": "pe",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘低氧"
+      ],
+      "opposingFeatures": [
+        "改善趨勢較不支持急性栓塞"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "copd-discharge-planning",
+    "name": "慢性阻塞性肺病出院計畫決策",
+    "englishName": "COPD discharge planning",
+    "keyClues": [
+      "惡化後改善",
+      "活動喘與血氧邊緣",
+      "吸入依從性差"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "靜息與活動血氧",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "靜息血氧 91–93%，活動下降；尚未達長期氧氣治療的靜息嚴重低氧標準。",
+      "interpretation": "出院後穩定時複評血氧/血氣，活動下降 alone 不自動等於長期氧氣適應症。"
+    },
+    {
+      "id": "test-2",
+      "name": "吸入技巧觀察",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "步驟錯誤且常忘記。",
+      "interpretation": "出院前回示教。"
+    },
+    {
+      "id": "test-3",
+      "name": "肺功能追蹤計畫",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "穩定後安排肺功能。",
+      "interpretation": "分級與治療調整。"
+    },
+    {
+      "id": "test-4",
+      "name": "血球與心衰竭評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素正常，心衰竭指標待判讀。",
+      "interpretation": "鑑別喘原因。"
+    },
+    {
+      "id": "test-5",
+      "name": "疫苗與戒菸評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "流感肺炎疫苗逾期，仍吸菸。",
+      "interpretation": "預防惡化。"
+    },
+    {
+      "id": "test-6",
+      "name": "行動計畫理解",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "能複述惡化就醫時機。",
+      "interpretation": "出院安全。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "出院前修正吸入技巧、設定提醒並提供行動計畫。",
+      "依靜息活動血氧與專科評估居家氧氣，不自行購買。",
+      "安排戒菸、疫苗、復健與門診追蹤。",
+      "長期氧氣治療以穩定狀態靜息 PaO2 ≤55 mmHg 或 SpO2 ≤88%，或 PaO2 56–59 mmHg 合併肺高壓、水腫心衰竭或紅血球過多等條件評估，並在 2–3 個月後複評。"
+    ],
+    "avoid": [
+      "不要只開氧氣不評估血氧與吸菸火災風險。",
+      "不要未確認技巧就出院。"
+    ],
+    "consultation": [
+      "胸腔內科",
+      "復健科"
+    ],
+    "disposition": "呼吸穩定、技巧正確與追蹤計畫明確後出院。",
+    "followUp": [
+      "門診複評喘與吸入。",
+      "記錄活動血氧與痰變化。"
+    ],
+    "redFlags": [
+      "喘加重",
+      "痰膿發燒",
+      "意識嗜睡"
+    ]
+  },
+  "explanation": "肺阻塞出院決策是吸入技巧、行動計畫、戒菸疫苗與正式氧氣評估，而非只看靜息血氧。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2019 台灣肺阻塞臨床照護指引（簡明版）",
+      "publisher": "Taiwan Society of Pulmonary and Critical Care Medicine",
+      "url": "http://asthma-copd.tw/images/files/%E5%A5%BD%E6%9B%B8%E6%90%B6%E5%85%88%E7%9C%8B/2019%E5%8F%B0%E7%81%A3%E8%82%BA%E9%98%BB%E5%A1%9E%E8%87%A8%E5%BA%8A%E7%85%A7%E8%AD%B7%E6%8C%87%E5%BC%95(%E7%B0%A1%E6%98%8E%E7%89%88).pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "AI expert review 2027-01-01 換/增直接對應來源；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。泛用課程來源換2019台灣肺阻塞指引，補長期氧氣標準與複評，活動下降不自動給氧，L2適當。 Not human-reviewed."
+  }
+}

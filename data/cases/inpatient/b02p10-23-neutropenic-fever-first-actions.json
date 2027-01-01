@@ -1,0 +1,313 @@
+{
+  "id": "b02p10-23-neutropenic-fever-first-actions",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "化療後發燒嗜中性球低下第一步",
+  "chiefComplaint": "「我化療後發燒 38.5 度，喉嚨痛，醫生說白血球很低。」",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "hematology-oncology",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "化療",
+    "發燒",
+    "嗜中性球低下"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      68
+    ],
+    "sex": "any",
+    "background": [
+      "血液腫瘤化療中"
+    ],
+    "medications": [
+      "化療藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我化療後發燒 38.5 度，喉嚨痛，醫生說白血球很低。」",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.4
+      ],
+      "hr": [
+        104,
+        130
+      ],
+      "sbp": [
+        100,
+        128
+      ],
+      "dbp": [
+        60,
+        82
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "發燒、喉嚨痛、疲倦。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "化療後數日發燒。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "血液腫瘤治療中。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "住院病房接觸。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "輕咳，無大量咳血，無腹瀉明顯。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快，肺部輕微囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，口腔潰瘍。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "導管出口無紅腫，皮膚無壞死。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "viral-infection",
+      "name": "病毒感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "發燒喉嚨痛"
+      ],
+      "opposingFeatures": [
+        "嗜中性球低下不可先假設良性"
+      ]
+    },
+    {
+      "id": "bacterial-sepsis",
+      "name": "細菌敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒心跳快"
+      ],
+      "opposingFeatures": [
+        "需培養與早期抗生素"
+      ]
+    },
+    {
+      "id": "invasive-fungal",
+      "name": "侵襲性黴菌感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "化療後發燒"
+      ],
+      "opposingFeatures": [
+        "持續發燒或肺部病灶需評估"
+      ]
+    },
+    {
+      "id": "drug-fever",
+      "name": "藥物熱",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "化療後發燒"
+      ],
+      "opposingFeatures": [
+        "排除感染前不可歸因藥物"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "febrile-neutropenia",
+    "name": "發熱性嗜中性球低下",
+    "englishName": "Febrile neutropenia",
+    "keyClues": [
+      "化療後發燒",
+      "嗜中性球低下",
+      "感染徵象不明顯也危險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血液常規與嗜中性球",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "絕對嗜中性球數 <500/µL。",
+      "interpretation": "符合發熱性嗜中性球低下高風險定義。"
+    },
+    {
+      "id": "test-2",
+      "name": "血液培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "抗生素前採檢。",
+      "interpretation": "找菌血症。"
+    },
+    {
+      "id": "test-3",
+      "name": "感染來源檢查",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "口腔、肺、導管、肛周與皮膚檢查。",
+      "interpretation": "來源常不明顯。"
+    },
+    {
+      "id": "test-4",
+      "name": "胸部影像評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "依呼吸症狀安排。",
+      "interpretation": "找肺炎或黴菌病灶。"
+    },
+    {
+      "id": "test-5",
+      "name": "腎肝功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "基線評估藥物劑量。",
+      "interpretation": "抗生素安全。"
+    },
+    {
+      "id": "test-6",
+      "name": "乳酸與血壓監測",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "乳酸輕度上升，血壓穩定。",
+      "interpretation": "敗血症警訊。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即通知血液腫瘤與感染科，培養後儘早廣效抗菌治療。",
+      "嗜中性球低下防護、口腔照護與體溫血壓監測。",
+      "持續發燒或肺部症狀時評估黴菌感染與影像。",
+      "培養後一小時內給抗綠膿桿菌乙內醯胺類抗生素；萬古黴素僅在導管/皮膚感染、肺炎、休克或 MRSA 風險等適應症加入。"
+    ],
+    "avoid": [
+      "不要只給退燒藥回家觀察。",
+      "不要等待培養結果才開始抗生素。",
+      "不要做肛門指診、肛門塞劑或量肛溫造成黏膜損傷。"
+    ],
+    "consultation": [
+      "血液腫瘤科",
+      "感染科"
+    ],
+    "disposition": "住院監測至退燒、血球恢復與感染控制。",
+    "followUp": [
+      "每日血球與體溫趨勢。",
+      "討論預防策略與化療時程。"
+    ],
+    "redFlags": [
+      "血壓下降",
+      "呼吸困難咳血",
+      "意識改變"
+    ]
+  },
+  "explanation": "化療後發燒合併嗜中性球低下是急症；決策是培養後儘早抗生素與來源評估，不可退燒觀察。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Guidelines for the use of antimicrobial agents in patients with febrile neutropenia in Taiwan",
+      "publisher": "Infectious Diseases Society of Taiwan and Hematology Society of Taiwan",
+      "url": "http://www.idsroc.org.tw/DB/health/9.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "AI expert review 2027-01-01 換/增直接對應來源；病例為原創合成，未複製來源內容。"
+    },
+    {
+      "title": "2016 guideline strategies for the use of antifungal agents in patients with hematological malignancies or hematopoietic stem cell transplantation recipients in Taiwan",
+      "publisher": "Infectious Diseases Society of Taiwan and Hematology Society of Taiwan",
+      "url": "http://www.idsroc.org.tw/DB/health/28.pdf?v=202481375815",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "支持本案「發熱性嗜中性球低下」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。增台灣發熱性嗜中性球低下指引，明示ANC<500、一小時內抗綠膿桿菌治療與萬古黴素適應症，L1適當。 Not human-reviewed."
+  }
+}

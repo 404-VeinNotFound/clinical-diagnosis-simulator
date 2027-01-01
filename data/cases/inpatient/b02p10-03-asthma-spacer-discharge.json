@@ -1,0 +1,302 @@
+{
+  "id": "b02p10-03-asthma-spacer-discharge",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "兒童氣喘住院後吸入器與行動計畫",
+  "chiefComplaint": "「孩子氣喘住院好多了，但回家吸藥常常吸不進去。」",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "pediatrics",
+  "secondarySpecialties": [
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "氣喘",
+    "吸入器",
+    "出院衛教"
+  ],
+  "patient": {
+    "ageRange": [
+      4,
+      8
+    ],
+    "sex": "any",
+    "background": [
+      "兒童氣喘"
+    ],
+    "medications": [
+      "吸入型類固醇",
+      "短效支氣管擴張劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「孩子氣喘住院好多了，但回家吸藥常常吸不進去。」",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        95,
+        115
+      ],
+      "sbp": [
+        95,
+        115
+      ],
+      "dbp": [
+        55,
+        72
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "咳嗽喘鳴改善，夜間仍偶咳。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "病毒感冒後氣喘惡化住院，治療後呼吸平穩。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "氣喘追蹤中，無藥物過敏。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "家中有人抽菸，塵蟎暴露可能。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒，無胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸平穩，輕微喘鳴。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，活動力佳。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無疹，四肢溫暖。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "bronchiolitis",
+      "name": "細支氣管炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "幼兒喘鳴咳嗽"
+      ],
+      "opposingFeatures": [
+        "年齡較大且反覆發作較支持氣喘"
+      ]
+    },
+    {
+      "id": "pneumonia",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "咳嗽呼吸急促"
+      ],
+      "opposingFeatures": [
+        "無發燒且改善中"
+      ]
+    },
+    {
+      "id": "foreign-body",
+      "name": "異物吸入",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘鳴呼吸困難"
+      ],
+      "opposingFeatures": [
+        "雙側喘鳴且有氣喘史"
+      ]
+    },
+    {
+      "id": "croup",
+      "name": "哮吼",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "夜咳呼吸聲異常"
+      ],
+      "opposingFeatures": [
+        "喘鳴為呼氣性且無犬吠咳"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "childhood-asthma",
+    "name": "兒童氣喘（出院吸入技巧決策）",
+    "englishName": "Childhood asthma",
+    "keyClues": [
+      "反覆咳嗽喘鳴",
+      "感冒誘發惡化",
+      "吸入技巧不佳影響控制"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血氧與呼吸評估",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血氧穩定，呼吸費力改善。",
+      "interpretation": "出院前確認無持續低氧。"
+    },
+    {
+      "id": "test-2",
+      "name": "吸入技巧觀察",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "使用定量吸入器未搭配吸入輔助器，協調不佳。",
+      "interpretation": "技巧錯誤會讓控制藥失效。"
+    },
+    {
+      "id": "test-3",
+      "name": "氣喘控制評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "近月夜咳與急救藥使用偏多。",
+      "interpretation": "需調整控制與追蹤。"
+    },
+    {
+      "id": "test-4",
+      "name": "胸部 X 光評估（條件式）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無局灶徵象與低氧時不常規照射；若已照射，無明顯肺炎浸潤。",
+      "interpretation": "避免常規影像與不必要抗生素。"
+    },
+    {
+      "id": "test-5",
+      "name": "過敏原與暴露史",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "二手菸與塵蟎暴露明顯。",
+      "interpretation": "環境控制是治療一部分。"
+    },
+    {
+      "id": "test-6",
+      "name": "行動計畫理解度",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "家長能複述黃區與紅區處置。",
+      "interpretation": "出院安全關鍵。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "出院前以吸入輔助器示範並回示教，確認控制藥每日使用。",
+      "提供書面氣喘行動計畫，說明急救藥與就醫時機。",
+      "安排門診追蹤控制、技巧與二手菸暴露改善。"
+    ],
+    "avoid": [
+      "不要只開藥不確認吸入技巧。",
+      "不要因症狀改善就自行停控制藥。"
+    ],
+    "consultation": [
+      "小兒科"
+    ],
+    "disposition": "呼吸穩定、技巧正確且家長理解行動計畫後出院。",
+    "followUp": [
+      "一至兩週門診複評控制。",
+      "記錄夜咳與急救藥次數。"
+    ],
+    "redFlags": [
+      "喘鳴加重或說話困難",
+      "嘴唇發紫或嗜睡",
+      "急救藥效果短暫"
+    ]
+  },
+  "explanation": "兒童氣喘住院改善後的決策點不是加藥，而是確認吸入輔助器技巧、每日控制藥與書面行動計畫，否則回家仍會控制不佳。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "台灣兒童氣喘診療指引（2023）",
+      "publisher": "Taiwan Academy of Pediatric Allergy, Asthma, Immunology & Rheumatology",
+      "url": "https://www.air.org.tw/photo/2023%20%e5%8f%b0%e7%81%a3%e5%85%92%e7%ab%a5%e6%b0%a3%e5%96%98%e8%a8%ba%e7%99%82%e6%8c%87%e5%bc%95_0616.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "AI expert review 2027-01-01 換/增直接對應來源；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。學會目錄頁換2023台灣兒童氣喘指引；胸部X光改條件式，spacer技巧與行動計畫正確，L1適當。 Not human-reviewed."
+  }
+}

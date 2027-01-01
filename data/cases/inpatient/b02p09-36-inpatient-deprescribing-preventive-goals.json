@@ -1,0 +1,276 @@
+{
+  "id": "b02p09-36-inpatient-deprescribing-preventive-goals",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院後藥很多站起來頭暈",
+  "chiefComplaint": "肺炎恢復中，站起頭暈、食慾差，家屬問預防藥是否都要繼續。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "medication-safety",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "多重用藥",
+    "減藥",
+    "預防保健"
+  ],
+  "patient": {
+    "ageRange": [
+      75,
+      95
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡住院病人多重共病，血壓偏低、跌倒風險高。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.4
+      ],
+      "hr": [
+        70,
+        105
+      ],
+      "sbp": [
+        95,
+        135
+      ],
+      "dbp": [
+        55,
+        85
+      ],
+      "spo2": [
+        94,
+        99
+      ],
+      "rr": [
+        14,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "站起頭暈、疲倦、食慾差。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "肺炎住院一週後出現。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、糖尿病、高血脂、輕度失智。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新感染接觸。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "夜間起床差點跌倒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "臥位血壓正常，站立下降，心跳上升。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "注意力輕度下降，無急性譫妄。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "肌力弱，步態不穩。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p09-36-inpatient-deprescribing-preventive-goals-d1",
+      "name": "敗血症復發",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-36-inpatient-deprescribing-preventive-goals-d2",
+      "name": "消化道出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-36-inpatient-deprescribing-preventive-goals-d3",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-36-inpatient-deprescribing-preventive-goals-d4",
+      "name": "脫水",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p09-36-inpatient-deprescribing-preventive-goals-diagnosis",
+    "name": "高齡多重共病住院後藥物與預防目標再評估",
+    "englishName": "Medication and preventive-goals reassessment in an older inpatient with multimorbidity",
+    "keyClues": [
+      "住院後血壓偏低與姿勢性頭暈",
+      "多重藥物與衰弱增加跌倒風險",
+      "預防治療需依預期效益、功能與病人目標調整"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "姿勢性血壓與心電圖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "站立收縮壓下降>20 mmHg。",
+      "interpretation": "藥物與脫水需評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "腎功能、電解質與血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腎功能下降，血糖偏低。",
+      "interpretation": "降壓與降糖藥需調整。"
+    },
+    {
+      "id": "test-3",
+      "name": "全血球與鐵質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輕度貧血。",
+      "interpretation": "排除出血與營養不足。"
+    },
+    {
+      "id": "test-4",
+      "name": "藥物核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "降壓、降糖、鎮靜與抗膽鹼藥物多。",
+      "interpretation": "減藥可降低跌倒。"
+    },
+    {
+      "id": "test-5",
+      "name": "功能與衰弱評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "日常生活需協助，步速慢。",
+      "interpretation": "預防目標需個人化。"
+    },
+    {
+      "id": "test-6",
+      "name": "疫苗與篩檢紀錄",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "流感疫苗逾期，癌症篩檢需依目標討論。",
+      "interpretation": "高價值預防優先。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "逐一檢視藥物，暫停或減量造成低血壓、低血糖與鎮靜的藥物",
+      "處理脫水、貧血與營養，安排復健與跌倒預防",
+      "與病人家屬討論預防治療目標、疫苗與篩檢優先順序"
+    ],
+    "disposition": "住院老年醫學共同照護，出院後家醫追蹤。",
+    "avoid": [
+      "避免出院照舊所有藥物未依住院狀態調整",
+      "避免只追求檢驗數字忽略功能與跌倒"
+    ],
+    "consultation": [
+      "老年醫學",
+      "藥師",
+      "復健科",
+      "營養師"
+    ],
+    "followUp": [
+      "出院一週血壓、血糖與腎功能",
+      "藥物清單與跌倒事件追蹤"
+    ],
+    "redFlags": [
+      "暈厥、胸痛或喘",
+      "黑便或血紅素下降",
+      "意識改變或發燒"
+    ]
+  },
+  "explanation": "高齡住院後預防與慢性病藥物需依功能、衰弱與病人目標再評估；減藥與跌倒預防常比加藥更重要。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The Impact of Polypharmacy and Potentially Inappropriate Medications on Intrinsic Capacity Decline in Community-Dwelling Older Adults",
+      "publisher": "National Taiwan University / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41399143/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review（not human review）: revise→pass。原國健署成人預防保健來源與減藥不直接且與28共用，換台灣多重用藥／潛在不適當藥物研究。依衰弱與目標減藥、跌倒預防正確，L3家醫適當。"
+  }
+}

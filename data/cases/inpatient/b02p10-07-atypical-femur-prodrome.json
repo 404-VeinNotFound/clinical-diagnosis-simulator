@@ -1,0 +1,304 @@
+{
+  "id": "b02p10-07-atypical-femur-prodrome",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "長期雙磷酸鹽大腿痛與非典型股骨骨折",
+  "chiefComplaint": "「我吃骨鬆藥很多年，最近大腿深處痛，走路更痛。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "orthopedics",
+  "secondarySpecialties": [
+    "endocrinology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "大腿痛",
+    "雙磷酸鹽",
+    "骨折"
+  ],
+  "patient": {
+    "ageRange": [
+      68,
+      84
+    ],
+    "sex": "female",
+    "background": [
+      "骨質疏鬆",
+      "長期雙磷酸鹽治療"
+    ],
+    "medications": [
+      "雙磷酸鹽",
+      "鈣與維生素 D"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我吃骨鬆藥很多年，最近大腿深處痛，走路更痛。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        72,
+        90
+      ],
+      "sbp": [
+        118,
+        140
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "大腿與鼠蹊深部鈍痛，負重加重。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數週漸進，無明顯外傷。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "骨質疏鬆長期用藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無跌倒。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒，無下肢腫脹。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "大腿壓痛，髖關節活動大致正常，足部脈搏正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "hip-osteoarthritis",
+      "name": "髖骨關節炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "鼠蹊痛負重痛"
+      ],
+      "opposingFeatures": [
+        "大腿深部痛與皮質變化需排除骨折"
+      ]
+    },
+    {
+      "id": "stress-fracture",
+      "name": "壓力性骨折",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "負重痛"
+      ],
+      "opposingFeatures": [
+        "位置與外側皮質表現不同"
+      ]
+    },
+    {
+      "id": "metastasis",
+      "name": "骨轉移",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "深部骨痛"
+      ],
+      "opposingFeatures": [
+        "需影像與病史排除"
+      ]
+    },
+    {
+      "id": "trochanteric-pain",
+      "name": "大轉子疼痛症候群",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "髖外側痛"
+      ],
+      "opposingFeatures": [
+        "深部大腿痛較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "atypical-femoral-fracture",
+    "name": "非典型股骨骨折（前驅痛決策）",
+    "englishName": "Atypical femoral fracture",
+    "keyClues": [
+      "長期雙磷酸鹽使用",
+      "大腿前驅鈍痛",
+      "股骨外側皮質增厚或黑線"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "雙側股骨 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "患側股骨外側皮質增厚伴黑線，對側亦需評估。",
+      "interpretation": "雙側病灶常見，必須看對側。"
+    },
+    {
+      "id": "test-2",
+      "name": "磁振造影評估",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "若 X 光不明顯，MRI 找骨髓水腫與不完全骨折。",
+      "interpretation": "前驅痛不可只靠 X 光排除。"
+    },
+    {
+      "id": "test-3",
+      "name": "鈣磷維生素 D",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "維生素 D 偏低，鈣大致正常。",
+      "interpretation": "補充與骨代謝評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "骨密度與用藥史",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "長期抗骨吸收治療，骨密度穩定。",
+      "interpretation": "評估藥物假期與替代治療。"
+    },
+    {
+      "id": "test-5",
+      "name": "跌倒與功能評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "步態因痛改變，需助行器。",
+      "interpretation": "預防完全骨折。"
+    },
+    {
+      "id": "test-6",
+      "name": "惡性病灶評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "影像無明顯溶骨腫塊。",
+      "interpretation": "排除轉移。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即保護負重、使用助行器並請骨科評估預防性固定或手術時機。",
+      "停用雙磷酸鹽並補充鈣與維生素 D，轉介骨代謝專科調整治療。",
+      "檢查對側股骨並衛教大腿痛警訊。"
+    ],
+    "avoid": [
+      "不要當肌肉拉傷繼續跑跳負重。",
+      "不要只拍髖部漏看股骨幹。"
+    ],
+    "consultation": [
+      "骨科",
+      "內分泌科"
+    ],
+    "disposition": "住院評估骨折完整性與手術需求，疼痛控制與防跌。",
+    "followUp": [
+      "骨科與骨鬆門診追蹤影像癒合。",
+      "復健與負重進程依專科。"
+    ],
+    "redFlags": [
+      "突然劇痛無法負重",
+      "跌倒",
+      "對側大腿痛"
+    ]
+  },
+  "explanation": "長期雙磷酸鹽者大腿前驅痛要想到非典型股骨骨折；決策是雙側股骨影像、保護負重、停藥補充與骨科評估預防性固定。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Position Statement: Atypical Femoral Fracture from the Korean Society for Bone and Mineral Research in 2023",
+      "publisher": "Korean Society for Bone and Mineral Research",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10509028/",
+      "sourceRegion": "korea",
+      "evidenceType": "medical-society",
+      "accessedAt": "2027-01-01",
+      "notes": "支持本案「非典型股骨骨折（前驅痛決策）」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: pass。長期雙磷酸鹽、大腿前驅痛與外側皮質增厚一致，雙側影像、保護負重與停藥評估正確，韓國AFF共識直接對應，L2適當。 Not human-reviewed."
+  }
+}
