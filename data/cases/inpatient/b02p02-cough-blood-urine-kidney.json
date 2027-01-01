@@ -1,0 +1,275 @@
+{
+  "id": "b02p02-cough-blood-urine-kidney",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "咳嗽血尿腎功能快速變差",
+  "chiefComplaint": "咳嗽帶血、尿色深，肌酸酐一週內上升。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "pulmonology",
+    "rheumatology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "ANCA血管炎",
+    "快速進行性腎炎",
+    "肺腎症候群"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      78
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "腎臟科住院請你決定切片與免疫治療時機。",
+    "vitals": {
+      "temp": [
+        36.8,
+        38.2
+      ],
+      "hr": [
+        104,
+        128
+      ],
+      "sbp": [
+        148,
+        176
+      ],
+      "dbp": [
+        88,
+        104
+      ],
+      "spo2": [
+        86,
+        93
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "兩週咳嗽、微燒、疲倦，近幾天咳血絲。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "尿量減少、尿色茶色，下肢水腫。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無新藥、皮疹或關節痛明顯。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "鼻竇不適與耳悶。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "血壓上升。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓高，肺部濕囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "下肢水腫。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "無皮膚紫斑。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "血氧略低。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p02-cough-blood-urine-kidney-d1",
+      "name": "抗GBM疾病",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-cough-blood-urine-kidney-d2",
+      "name": "肺炎合併敗血症AKI",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-cough-blood-urine-kidney-d3",
+      "name": "IgA腎病變",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p02-cough-blood-urine-kidney-d4",
+      "name": "心衰竭肺水腫",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p02-cough-blood-urine-kidney-dx",
+    "name": "ANCA相關快速進行性腎絲球腎炎",
+    "englishName": "ANCA-associated rapidly progressive glomerulonephritis",
+    "keyClues": [
+      "血尿、蛋白尿與肌酸酐快速上升",
+      "肺部浸潤／咳血提示肺腎症候群",
+      "活動性尿沉渣與MPO-ANCA陽性"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "尿液沉渣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "變形紅血球與紅血球圓柱，蛋白尿。",
+      "interpretation": "活動性腎絲球腎炎。"
+    },
+    {
+      "id": "test-2",
+      "name": "肌酸酐趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "一週內明顯上升。",
+      "interpretation": "快速進行性。"
+    },
+    {
+      "id": "test-3",
+      "name": "ANCA、抗GBM、補體",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "MPO-ANCA陽性，抗GBM陰性，補體正常。",
+      "interpretation": "支持ANCA血管炎。"
+    },
+    {
+      "id": "test-4",
+      "name": "胸部CT",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "雙肺浸潤與毛玻璃影。",
+      "interpretation": "肺泡出血或感染需分辨。"
+    },
+    {
+      "id": "test-5",
+      "name": "感染與結核評估",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "痰培養與結核檢驗送檢，HBV/HCV篩檢。",
+      "interpretation": "免疫抑制前感染風險評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "腎臟切片",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "安排緊急切片。",
+      "interpretation": "確認新月體與慢性化程度。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "緊急腎臟／風濕免疫評估並安排腎切片；高度疑似且器官受威脅時，依專科以糖皮質激素合併rituximab或cyclophosphamide誘導治療，不因等待切片延誤",
+      "免疫抑制前同步評估感染、結核與HBV/HCV風險，並評估肺孢子蟲預防與疫苗狀態",
+      "控制血壓、容量與血氧，必要時透析支持；血漿置換依抗GBM、肺出血嚴重度與專科判斷"
+    ],
+    "disposition": "住院腎臟科／加護病房，視呼吸與腎功能決定。",
+    "avoid": [
+      "避免只當肺炎抗生素觀察而錯過腎臟黃金期",
+      "避免未評估感染就長期高強度免疫抑制"
+    ],
+    "consultation": [
+      "腎臟科",
+      "風濕免疫科",
+      "胸腔科"
+    ],
+    "followUp": [
+      "追蹤肌酸酐、尿沉渣、ANCA與感染",
+      "免疫抑制期間結核與肝炎症狀監測"
+    ],
+    "redFlags": [
+      "咳血增加、血氧下降",
+      "尿量驟減",
+      "發燒或感染徵象"
+    ]
+  },
+  "explanation": "ANCA相關血管炎可同時侵犯肺與腎，咳血合併快速腎功能惡化須視為肺腎急症。台灣馬偕醫院病例文獻回顧提醒：高齡咳血與多器官快速惡化應想到AAV，早期診斷並在感染風險評估下謹慎及時免疫抑制是關鍵；血漿置換依抗GBM重疊、肺出血與腎衰竭嚴重度由專科決定。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "A fatal case of ANCA-associated vasculitis resulting in multiple organ failure: Case report and literature review",
+      "publisher": "MacKay Memorial Hospital, Taipei, Taiwan / Medicine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41560000/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (腎臟／風濕免疫 perspective; not human review): revise→pass. 敘事高血壓但vitals為低血壓模板；來源為結核風險世代與誘導治療切題弱。修正血壓、明定激素加rituximab/cyclophosphamide、換台灣馬偕AAV文獻。MPO-ANCA、活動性尿沉渣、快速腎惡化加肺出血，緊急切片不延誤免疫治療、感染篩檢與透析支持。Difficulty L3 / nephrology appropriate."
+  }
+}

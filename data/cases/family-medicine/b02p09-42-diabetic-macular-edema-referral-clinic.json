@@ -1,0 +1,275 @@
+{
+  "id": "b02p09-42-diabetic-macular-edema-referral-clinic",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "糖尿病看東西中央模糊",
+  "chiefComplaint": "閱讀時中央視力模糊、直線變彎，血糖血壓控制不佳。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "ophthalmology",
+  "secondarySpecialties": [
+    "endocrinology",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "typical",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "糖尿病黃斑部水腫",
+    "視力模糊",
+    "眼科轉診"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      80
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家醫門診糖尿病病人視力改變，眼底檢查異常。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        135,
+        165
+      ],
+      "dbp": [
+        80,
+        100
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "中央模糊、閱讀困難，直線變彎。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數月逐漸惡化。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病十年，血壓血脂控制不佳。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無眼外傷。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無眼痛或突然大量飛蚊。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無異常。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "視力下降，眼底微血管瘤與硬滲出物。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p09-42-diabetic-macular-edema-referral-clinic-d1",
+      "name": "白內障",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p09-42-diabetic-macular-edema-referral-clinic-d2",
+      "name": "視網膜靜脈阻塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-42-diabetic-macular-edema-referral-clinic-d3",
+      "name": "老年黃斑部病變",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p09-42-diabetic-macular-edema-referral-clinic-d4",
+      "name": "玻璃體出血",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p09-42-diabetic-macular-edema-referral-clinic-diagnosis",
+    "name": "糖尿病黃斑部水腫需眼科轉診與全身控制",
+    "englishName": "Diabetic macular edema requiring ophthalmology referral and systemic control",
+    "keyClues": [
+      "糖尿病合併中央視力模糊與變形",
+      "眼底微血管瘤與硬滲出物",
+      "OCT確認黃斑部水腫與抗VEGF需求"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "視力與眼底檢查",
+      "category": "ophthalmology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "中央視力下降，糖尿病視網膜病變。",
+      "interpretation": "需眼科專科評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "光學同調斷層掃描OCT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "黃斑部增厚與囊狀水腫。",
+      "interpretation": "確認糖尿病黃斑部水腫。"
+    },
+    {
+      "id": "test-3",
+      "name": "HbA1c、血壓與血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "控制不佳。",
+      "interpretation": "全身控制影響眼病進展。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎功能與尿白蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "尿白蛋白上升。",
+      "interpretation": "糖尿病微血管併發症並存。"
+    },
+    {
+      "id": "test-5",
+      "name": "眼壓與裂隙燈",
+      "category": "ophthalmology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "眼壓正常，無前房積膿。",
+      "interpretation": "排除青光眼與感染。"
+    },
+    {
+      "id": "test-6",
+      "name": "駕駛與功能評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "閱讀與夜間駕駛困難。",
+      "interpretation": "安全衛教與追蹤。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "轉介眼科評估抗VEGF或其他黃斑部治療",
+      "加強血糖、血壓、血脂與腎臟保護",
+      "衛教視力紅旗與定期眼底追蹤"
+    ],
+    "disposition": "門診眼科與家醫共同追蹤。",
+    "avoid": [
+      "避免只配眼鏡不檢查黃斑部",
+      "避免血糖快速大幅下降未與眼科協調追蹤"
+    ],
+    "consultation": [
+      "眼科",
+      "內分泌科",
+      "營養師"
+    ],
+    "followUp": [
+      "OCT與視力追蹤",
+      "HbA1c、血壓、血脂與腎功能"
+    ],
+    "redFlags": [
+      "突然視力喪失或大量飛蚊",
+      "眼痛紅眼",
+      "閃光或視野缺損"
+    ]
+  },
+  "explanation": "糖尿病中央視力模糊與變形提示黃斑部水腫；OCT與眼科轉診加上全身代謝控制可保護視力。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Management of diabetic macular edema: experts' consensus in Taiwan",
+      "publisher": "Japanese Journal of Ophthalmology / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32342244/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review（not human review）: revise→pass。原糖尿病眼病流行病學世代研究與處置不直接且共用，換台灣糖尿病黃斑部水腫專家共識。OCT、眼科轉診與全身代謝控制正確，L1眼科適當。"
+  }
+}

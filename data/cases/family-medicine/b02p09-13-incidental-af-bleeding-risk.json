@@ -1,0 +1,274 @@
+{
+  "id": "b02p09-13-incidental-af-bleeding-risk",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "健檢脈搏不規則但沒症狀",
+  "chiefComplaint": "健檢發現脈搏不規則，心電圖顯示心房顫動。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "family-medicine",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "screening",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心房顫動",
+    "抗凝",
+    "出血風險"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      85
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "門診病人無胸痛喘，心跳不規則且偏快。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        95,
+        120
+      ],
+      "sbp": [
+        135,
+        160
+      ],
+      "dbp": [
+        75,
+        95
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "偶爾心悸，無胸痛、喘或暈厥。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "健檢首次發現，持續時間不明。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、糖尿病，膝痛常吃NSAID。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "每週飲酒數次。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無黑便或異常出血。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，脈搏不規則。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無局灶缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無水腫，肺部清楚。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p09-13-incidental-af-bleeding-risk-d1",
+      "name": "心房撲動",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p09-13-incidental-af-bleeding-risk-d2",
+      "name": "多源性心房頻脈",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p09-13-incidental-af-bleeding-risk-d3",
+      "name": "甲狀腺毒症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-13-incidental-af-bleeding-risk-d4",
+      "name": "急性冠心症",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p09-13-incidental-af-bleeding-risk-diagnosis",
+    "name": "新發現心房顫動合併出血風險可修正因子",
+    "englishName": "Newly detected atrial fibrillation with modifiable bleeding risk",
+    "keyClues": [
+      "心電圖無P波、RR間隔不規則",
+      "年齡與高血壓使中風風險上升",
+      "NSAID、飲酒與血壓控制影響抗凝出血風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "12導程心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心房顫動，心室率105次/分。",
+      "interpretation": "確認節律與速率。"
+    },
+    {
+      "id": "test-2",
+      "name": "甲狀腺功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "正常。",
+      "interpretation": "排除可逆誘因。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能與血紅素",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "腎功能輕度下降，無貧血。",
+      "interpretation": "抗凝藥劑量與出血評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "左心房擴大，射出分率正常。",
+      "interpretation": "評估結構性心臟病。"
+    },
+    {
+      "id": "test-5",
+      "name": "血壓與出血風險核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "血壓未控，NSAID與飲酒存在。",
+      "interpretation": "修正因子可降低出血。"
+    },
+    {
+      "id": "test-6",
+      "name": "中風風險評分",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "CHA2DS2-VASc達抗凝門檻。",
+      "interpretation": "支持口服抗凝而非阿斯匹林。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依中風風險開始口服抗凝，依腎功能與年齡選劑量",
+      "控制血壓與心室率，停用NSAID並減少飲酒",
+      "衛教出血徵象與就醫時機"
+    ],
+    "disposition": "門診追蹤，安排心臟科與腎功能監測。",
+    "avoid": [
+      "避免用阿斯匹林取代抗凝預防中風",
+      "避免因跌倒風險直接拒絕抗凝而不修正出血因子"
+    ],
+    "consultation": [
+      "心臟科",
+      "藥師"
+    ],
+    "followUp": [
+      "1個月內血壓、心率與腎功能",
+      "出血與服藥順從性追蹤"
+    ],
+    "redFlags": [
+      "胸痛、喘或暈厥",
+      "黑便、血尿或異常瘀青",
+      "肢體無力或說話困難"
+    ]
+  },
+  "explanation": "無症狀心房顫動仍可造成中風；決策重點是抗凝、速率與血壓控制，並修正NSAID、飲酒等出血因子。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "JCS/JHRS 2024 Guideline Focused Update on Management of Cardiac Arrhythmias",
+      "publisher": "Japanese Circulation Society / Japanese Heart Rhythm Society",
+      "url": "https://www.jstage.jst.go.jp/article/circj/advpub/0/advpub_CJ-24-0073/_html/-char/en",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review（not human review）: revise→pass。日本JCS/JHRS 2024心律不整指引直接對應保留；中風風險評分升essential、甲狀腺／電解質降useful。抗凝、停NSAID與修正出血因子正確，L1心臟科適當。"
+  }
+}

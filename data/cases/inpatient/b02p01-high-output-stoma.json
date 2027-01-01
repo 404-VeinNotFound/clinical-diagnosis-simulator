@@ -1,0 +1,278 @@
+{
+  "id": "b02p01-high-output-stoma",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "造口排出量暴增與頭暈",
+  "chiefComplaint": "58歲男性迴腸造口術後兩週，每日排出水樣便超過1500毫升、頭暈。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "nephrology",
+    "nutrition",
+    "pharmacy"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "造口",
+    "脫水",
+    "急性腎損傷"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      75
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病房中他口渴、尿量減少，造口袋很快就滿。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        100,
+        125
+      ],
+      "sbp": [
+        90,
+        115
+      ],
+      "dbp": [
+        55,
+        75
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "造口水樣排出量大增，口渴頭暈、尿少。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "術後兩週逐漸增加，近兩天最明顯。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "大腸癌手術行迴腸造口，化療評估中。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "服用鎂劑與促腸蠕動藥。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒腹痛，造口周圍皮膚紅。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏低、心跳快，黏膜乾燥。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，造口粉紅、排出水樣便。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，略疲倦。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "造口周圍皮膚糜爛，下肢無水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p01-high-output-stoma-d1",
+      "name": "腸胃炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-high-output-stoma-d2",
+      "name": "腸阻塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-high-output-stoma-d3",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-high-output-stoma-d4",
+      "name": "腎上腺功能不足",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p01-high-output-stoma-dx",
+    "name": "高輸出量迴腸造口脫水與腎損傷",
+    "englishName": "High-output ileostomy with dehydration and kidney injury",
+    "keyClues": [
+      "造口每日排出量超過1公升水樣便",
+      "脫水、電解質流失與急性腎損傷",
+      "需檢視藥物、感染與腸道適應"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "排出量紀錄",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "24小時排出量約1800毫升。",
+      "interpretation": "符合高輸出量定義。"
+    },
+    {
+      "id": "test-2",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升，鈉鎂偏低。",
+      "interpretation": "脫水與電解質流失。"
+    },
+    {
+      "id": "test-3",
+      "name": "糞便/造口排出物檢測",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "感染檢測待結果。",
+      "interpretation": "排除腸道感染。"
+    },
+    {
+      "id": "test-4",
+      "name": "用藥核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "含鎂制酸劑與促蠕動藥可能加重排出。",
+      "interpretation": "可修正因素。"
+    },
+    {
+      "id": "test-5",
+      "name": "腹部影像評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無明顯阻塞徵象。",
+      "interpretation": "排除阻塞。"
+    },
+    {
+      "id": "test-6",
+      "name": "營養評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "體重下降，白蛋白偏低。",
+      "interpretation": "需營養支持計畫。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "補充水分與電解質，監測排出量、尿量與腎功能",
+      "檢視並停用加重排出的藥物，依專科建議使用止瀉或抑制分泌藥物",
+      "衛教口服補液鹽使用、少量多餐與造口皮膚護理"
+    ],
+    "disposition": "留在病房監測，腎功能與排出量改善後出院。",
+    "avoid": [
+      "避免只喝大量白開水加重鈉流失",
+      "避免未查感染與阻塞就只給止瀉藥",
+      "避免忽略造口皮膚損傷"
+    ],
+    "consultation": [
+      "大腸直腸外科",
+      "腎臟科",
+      "營養師",
+      "造口護理師"
+    ],
+    "followUp": [
+      "追蹤排出量、體重與電解質",
+      "化療前營養與腎功能評估"
+    ],
+    "redFlags": [
+      "尿量持續減少、意識改變",
+      "發燒、腹痛或造口顏色變暗",
+      "排出量再暴增"
+    ]
+  },
+  "explanation": "高輸出量造口的決策核心是量化排出、補水補電解質、找可修正原因並保護腎功能與皮膚，而非單純止瀉。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "對高排出量造口患者之生活指南",
+      "publisher": "國立臺灣大學醫學院附設醫院雲林分院",
+      "url": "https://www.ylh.gov.tw/public/b2/ufile/a040e3fdf49c17c6e5120e91cbaccf4a.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (大腸直腸外科／腎臟／營養 perspective; not human review): pass. 無重大問題。量化排出、葡萄糖鈉口服補液、限制低張液體、停鎂劑促蠕動藥與腎皮膚營養並評正確，台大雲林分院指南直接對應。Difficulty L2 / surgery appropriate."
+  }
+}

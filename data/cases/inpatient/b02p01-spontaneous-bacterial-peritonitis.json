@@ -1,0 +1,276 @@
+{
+  "id": "b02p01-spontaneous-bacterial-peritonitis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "肝硬化腹水合併發燒腹痛",
+  "chiefComplaint": "62歲男性肝硬化腹水住院，發燒、腹痛、意識略混亂。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "nephrology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "自發性細菌性腹膜炎",
+    "肝硬化",
+    "腹水"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      80
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病房中他腹部脹痛，團隊準備抽腹水檢查。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.2
+      ],
+      "hr": [
+        100,
+        125
+      ],
+      "sbp": [
+        90,
+        115
+      ],
+      "dbp": [
+        55,
+        75
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "發燒、廣泛腹痛、腹脹，意識略混亂。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩天漸進，尿量減少。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "B型肝炎肝硬化，服用利尿劑與乳果糖。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "近期未做腹水穿刺。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無嘔血黑便。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "發燒、心跳快、血壓偏低，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部膨隆、廣泛壓痛，腸音減弱。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒，撲翼震顫。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "黃疸、蜘蛛血管痣，下肢水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p01-spontaneous-bacterial-peritonitis-d1",
+      "name": "繼發性腹膜炎（腸穿孔）",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-spontaneous-bacterial-peritonitis-d2",
+      "name": "肝腎症候群",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-spontaneous-bacterial-peritonitis-d3",
+      "name": "肝性腦病變",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-spontaneous-bacterial-peritonitis-d4",
+      "name": "腹水單純增加",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p01-spontaneous-bacterial-peritonitis-dx",
+    "name": "自發性細菌性腹膜炎",
+    "englishName": "Spontaneous bacterial peritonitis",
+    "keyClues": [
+      "肝硬化腹水合併發燒腹痛或腦病變",
+      "腹水嗜中性球≥250 cells/mm3",
+      "抽腹水後立即經驗性抗生素與白蛋白評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "診斷性腹水穿刺",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腹水嗜中性球>250 cells/mm3。",
+      "interpretation": "符合SBP治療門檻，不等培養。"
+    },
+    {
+      "id": "test-2",
+      "name": "腹水培養與血液培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "已送檢，結果待回。",
+      "interpretation": "導向抗生素調整。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升，血鈉偏低。",
+      "interpretation": "肝腎症候群風險。"
+    },
+    {
+      "id": "test-4",
+      "name": "肝功能與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "膽紅素上升，白蛋白低，凝血延長。",
+      "interpretation": "肝功能失代償。"
+    },
+    {
+      "id": "test-5",
+      "name": "腹部影像評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無腸穿孔徵象。",
+      "interpretation": "排除繼發性腹膜炎。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "利尿劑與腎毒性藥物檢視。",
+      "interpretation": "避免加重腎損傷。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即抽腹水送檢後給經驗性抗生素，不等待培養結果",
+      "依專科建議給予白蛋白並停用腎毒性藥物、調整利尿劑",
+      "監測腎功能、腦病變與休克，評估肝移植轉介"
+    ],
+    "disposition": "住院監測，必要時加護病房。",
+    "avoid": [
+      "避免未抽腹水就只給抗生素延誤診斷",
+      "避免使用NSAID或腎毒性藥物",
+      "避免大量放腹水未評估循環狀況"
+    ],
+    "consultation": [
+      "肝膽腸胃科",
+      "感染科",
+      "腎臟科"
+    ],
+    "followUp": [
+      "康復後次級預防抗生素評估",
+      "肝硬化併發症與移植追蹤"
+    ],
+    "redFlags": [
+      "意識惡化、尿量減少",
+      "血壓下降、腹痛加劇",
+      "嘔血黑便"
+    ]
+  },
+  "explanation": "肝硬化腹水病人發燒腹痛或腦病變要立即抽腹水；嗜中性球達門檻即治療SBP，白蛋白與腎保護同等重要。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "肝硬化與併發症：靜脈瘤出血、腹水與腹膜炎",
+      "publisher": "義大醫院胃腸肝膽科",
+      "url": "https://dept.edah.org.tw/gi/commond19.php",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (肝膽腸胃／感染 perspective; not human review): pass. 無重大問題（高風險複審）。立即診斷性穿刺、抽後抗生素不等培養、白蛋白與停腎毒藥調利尿劑、次級預防與移植評估正確，義大醫院肝硬化併發症衛教直接對應。Difficulty L3 / gastroenterology appropriate."
+  }
+}

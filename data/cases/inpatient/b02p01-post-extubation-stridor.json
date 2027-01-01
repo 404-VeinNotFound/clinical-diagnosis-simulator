@@ -1,0 +1,277 @@
+{
+  "id": "b02p01-post-extubation-stridor",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "拔管後喘鳴呼吸困難",
+  "chiefComplaint": "70歲女性拔管後一小時出現喘鳴、呼吸急促、血氧下降。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "anesthesiology",
+    "otolaryngology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "拔管後喘鳴",
+    "喉頭水腫",
+    "氣道"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      90
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "加護病房中她坐起用力呼吸，聲音沙啞，團隊評估再插管。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        100,
+        130
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        88,
+        94
+      ],
+      "rr": [
+        28,
+        38
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "拔管後喘鳴、呼吸困難、聲音沙啞。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "拔管一小時內發生，逐漸加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "肺炎插管七天，曾困難插管。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "使用類固醇治療中。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛，咳嗽弱。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸快、血氧下降，肺部喘鳴傳導。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但焦慮。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "頸部無腫脹，皮膚無疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p01-post-extubation-stridor-d1",
+      "name": "喉痙攣",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-post-extubation-stridor-d2",
+      "name": "氣喘發作",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-post-extubation-stridor-d3",
+      "name": "肺水腫",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-post-extubation-stridor-d4",
+      "name": "聲帶麻痺",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p01-post-extubation-stridor-dx",
+    "name": "拔管後喉頭水腫喘鳴",
+    "englishName": "Post-extubation laryngeal edema with stridor",
+    "keyClues": [
+      "拔管後喘鳴與呼吸窘迫",
+      "長時間插管或困難插管為風險因子",
+      "需立即氣道評估與再插管準備"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "氣道評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "喘鳴明顯，呼吸輔助肌使用。",
+      "interpretation": "上呼吸道阻塞。"
+    },
+    {
+      "id": "test-2",
+      "name": "血氧與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血氧下降，二氧化碳上升。",
+      "interpretation": "呼吸衰竭進展。"
+    },
+    {
+      "id": "test-3",
+      "name": "插管史回顧",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "插管七天、管徑較大、曾多次嘗試。",
+      "interpretation": "喉頭水腫風險高。"
+    },
+    {
+      "id": "test-4",
+      "name": "氣囊漏氣測試紀錄",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "拔管前漏氣量偏少。",
+      "interpretation": "事後檢視拔管風險評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "肺部浸潤改善，無肺水腫。",
+      "interpretation": "不支持心衰竭為主因。"
+    },
+    {
+      "id": "test-6",
+      "name": "再插管準備評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "困難氣道設備與人員已備。",
+      "interpretation": "避免緊急時無計畫。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即給氧、坐起，呼叫麻醉科/氣道專家並備妥再插管",
+      "依醫囑使用霧化腎上腺素或類固醇等輔助治療，不延誤再插管決策",
+      "若呼吸窘迫持續或血氧下降，果斷再插管並評估氣管切開時機"
+    ],
+    "disposition": "加護病房密切監測，必要時再插管。",
+    "avoid": [
+      "避免只觀察喘鳴等待自行緩解",
+      "避免鎮靜掩蓋呼吸窘迫",
+      "避免無困難氣道計畫就拔管高風險病人",
+      "避免以非侵襲通氣或氦氧混合氣延誤進展性上呼吸道阻塞的再插管"
+    ],
+    "consultation": [
+      "麻醉科",
+      "耳鼻喉科",
+      "重症醫學科"
+    ],
+    "followUp": [
+      "評估喉部損傷與吞嚥功能",
+      "檢討拔管前漏氣測試流程"
+    ],
+    "redFlags": [
+      "血氧持續下降或意識改變",
+      "喘鳴加劇、無法說話",
+      "二氧化碳上升嗜睡"
+    ]
+  },
+  "explanation": "拔管後喘鳴是上呼吸道阻塞警訊，喉頭水腫需立即氣道處置；輔助藥物不能取代及時再插管決策。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Comparative efficacies of various corticosteroids for preventing postextubation stridor and reintubation: a systematic review and network meta-analysis",
+      "publisher": "Frontiers in Medicine（奇美醫院等台灣作者）",
+      "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2023.1135570/pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (重症／麻醉氣道 perspective; not human review): revise→pass. 來源為病人安全通報提醒；換台灣拔管後喘鳴類固醇統合分析，補NIV/氦氧不可延誤確定性氣道。給氧坐起、氣道專家、困難氣道再插管準備，霧化腎上腺素/類固醇僅輔助正確。Difficulty L1 / critical-care appropriate."
+  }
+}

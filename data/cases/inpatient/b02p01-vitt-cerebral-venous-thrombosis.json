@@ -1,0 +1,276 @@
+{
+  "id": "b02p01-vitt-cerebral-venous-thrombosis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "疫苗後頭痛合併血小板低下",
+  "chiefComplaint": "34歲女性接種腺病毒載體疫苗十天後劇烈頭痛、視力模糊，血小板低下。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "neurology",
+  "secondarySpecialties": [
+    "hematology-oncology",
+    "radiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "VITT",
+    "腦靜脈竇血栓",
+    "血小板低下"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      55
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院中影像顯示腦靜脈竇血栓，團隊討論抗凝與肝素使用。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        140,
+        165
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "劇烈頭痛、視力模糊、噁心。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "疫苗後第十天開始，逐漸加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無血栓病史，未服用避孕藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "腺病毒載體疫苗接種。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒，輕微瘀青。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，視乳頭水腫，無肢體無力。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚瘀點。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p01-vitt-cerebral-venous-thrombosis-d1",
+      "name": "偏頭痛",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-vitt-cerebral-venous-thrombosis-d2",
+      "name": "蜘蛛膜下腔出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-vitt-cerebral-venous-thrombosis-d3",
+      "name": "細菌性腦膜炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-vitt-cerebral-venous-thrombosis-d4",
+      "name": "一般腦靜脈竇血栓",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p01-vitt-cerebral-venous-thrombosis-dx",
+    "name": "疫苗誘發免疫血栓性血小板低下合併腦靜脈竇血栓",
+    "englishName": "Vaccine-induced immune thrombotic thrombocytopenia with cerebral venous sinus thrombosis",
+    "keyClues": [
+      "疫苗後5–30天血栓合併血小板低下",
+      "腦靜脈竇血栓造成頭痛視力症狀",
+      "抗PF4抗體陽性，避免肝素與血小板輸注"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血小板與D-dimer",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血小板明顯低下，D-dimer極高。",
+      "interpretation": "血栓合併血小板消耗。"
+    },
+    {
+      "id": "test-2",
+      "name": "腦部MRI/MRV",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "上矢狀竇血栓，合併靜脈梗塞。",
+      "interpretation": "確認腦靜脈竇血栓。"
+    },
+    {
+      "id": "test-3",
+      "name": "抗PF4抗體",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "陽性。",
+      "interpretation": "支持VITT機轉。"
+    },
+    {
+      "id": "test-4",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "纖維蛋白原偏低。",
+      "interpretation": "消耗性凝血異常。"
+    },
+    {
+      "id": "test-5",
+      "name": "眼底檢查",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "視乳頭水腫。",
+      "interpretation": "顱內壓上升。"
+    },
+    {
+      "id": "test-6",
+      "name": "其他血栓篩檢",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "評估內臟靜脈血栓。",
+      "interpretation": "VITT常多部位血栓。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即會診血液科與神經科，使用非肝素抗凝藥物（依專科建議）",
+      "給予靜脈免疫球蛋白等免疫調節治療評估",
+      "避免肝素與預防性血小板輸注，監測顱內壓與出血"
+    ],
+    "disposition": "住院加護監測，神經症狀與血小板追蹤。",
+    "avoid": [
+      "避免使用肝素抗凝",
+      "避免無出血時輸血小板",
+      "避免只當偏頭痛止痛出院"
+    ],
+    "consultation": [
+      "血液科",
+      "神經科",
+      "神經外科"
+    ],
+    "followUp": [
+      "追蹤血小板、影像與視力",
+      "疫苗不良反應通報與諮詢"
+    ],
+    "redFlags": [
+      "意識改變、抽搐",
+      "視力惡化",
+      "出血症狀"
+    ]
+  },
+  "explanation": "疫苗後血栓合併血小板低下是VITT警訊，腦靜脈竇血栓需非肝素抗凝與免疫治療，避免常規肝素與血小板輸注。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Cerebral Venous Sinus Thrombosis after Vaccination against COVID-19 in Korea",
+      "publisher": "Journal of Clinical Neurology（韓國）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8490911/",
+      "sourceRegion": "korea",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (神經／血液 perspective; not human review): pass. 無重大問題（高風險複審）。非肝素抗凝、IVIG評估、避免肝素與預防性血小板輸注、出血顱內壓監測與通報正確，韓國疫苗後腦靜脈竇血栓文獻直接對應。Difficulty L3 / neurology appropriate."
+  }
+}

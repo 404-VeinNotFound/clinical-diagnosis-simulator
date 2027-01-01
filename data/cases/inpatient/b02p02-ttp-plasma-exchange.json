@@ -1,0 +1,275 @@
+{
+  "id": "b02p02-ttp-plasma-exchange",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "瘀青意識波動血小板極低住院",
+  "chiefComplaint": "住院中瘀青、疲倦，意識時好時壞，血小板極低。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "hematology-oncology",
+  "secondarySpecialties": [
+    "transfusion-medicine",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "TTP",
+    "血漿置換",
+    "血小板低下"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      60
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "血液科尚未取得ADAMTS13結果，你必須決定是否先啟動血漿置換。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.8
+      ],
+      "hr": [
+        96,
+        118
+      ],
+      "sbp": [
+        118,
+        142
+      ],
+      "dbp": [
+        70,
+        88
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "數天疲倦、瘀青、牙齦滲血。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "意識波動，時而混亂、頭痛。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "尿量略減，無明顯腹瀉或血便。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新藥、懷孕或已知癌症。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無高燒或明確感染源。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "皮膚瘀點瘀青，臉色蒼白輕度黃疸。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "意識波動，無局部神經缺損。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "血壓未達惡性高血壓範圍。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無脾臟明顯腫大或淋巴結腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p02-ttp-plasma-exchange-d1",
+      "name": "敗血症合併DIC",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-ttp-plasma-exchange-d2",
+      "name": "免疫性血小板低下",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p02-ttp-plasma-exchange-d3",
+      "name": "溶血性尿毒症候群",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-ttp-plasma-exchange-d4",
+      "name": "惡性高血壓合併血栓性微血管病變",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p02-ttp-plasma-exchange-dx",
+    "name": "免疫性血栓性血小板低下紫斑症（TTP）疑似",
+    "englishName": "Suspected immune thrombotic thrombocytopenic purpura",
+    "keyClues": [
+      "微血管病變溶血性貧血合併血小板極低與裂紅血球",
+      "神經症狀波動、腎損傷輕微、凝血檢查相對正常",
+      "PLASMIC分數高時不可等待ADAMTS13才血漿置換"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血球與周邊血抹片",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "貧血、血小板極低，裂紅血球明顯。",
+      "interpretation": "微血管病變溶血性貧血合併血小板低下。"
+    },
+    {
+      "id": "test-2",
+      "name": "溶血與凝血檢查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "LDH高、結合球蛋白低、間接膽紅素上升；PT/APTT與纖維蛋白原大致正常。",
+      "interpretation": "支持TTP而非DIC。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能與尿液",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐輕度上升。",
+      "interpretation": "腎損傷較輕，仍需監測。"
+    },
+    {
+      "id": "test-4",
+      "name": "PLASMIC分數",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "6–7分（血小板極低、溶血、無癌症／移植、MCV與肌酸酐條件符合）。",
+      "interpretation": "嚴重ADAMTS13缺乏機率高，立即治療。"
+    },
+    {
+      "id": "test-5",
+      "name": "ADAMTS13活性與抑制物",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "血漿製品前已抽血送檢，結果未回。",
+      "interpretation": "確認診斷，但不可延誤血漿置換。"
+    },
+    {
+      "id": "test-6",
+      "name": "心電圖、肌鈣蛋白與神經監測",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "肌鈣蛋白輕升，意識波動。",
+      "interpretation": "心肌與腦部微血管血栓風險，需加護監測。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "處置衝突：等待ADAMTS13確認會增加死亡與器官血栓；PLASMIC高分即緊急會診血液科／輸血／重症並啟動血漿置換，抽血送ADAMTS13須在血漿製品前且不延誤治療",
+      "合併糖皮質激素；rituximab與／或caplacizumab由血液科依嚴重度、出血風險與藥物可近性決定",
+      "避免常規血小板輸注（可能加重血栓），僅危及生命出血或必要侵入處置經血液科評估時給予；監測神經、血球、LDH、腎功能與心臟指標"
+    ],
+    "disposition": "加護病房／血液科密切監測，血漿置換至血小板與溶血指標持續改善。",
+    "avoid": [
+      "避免因等待ADAMTS13延誤血漿置換",
+      "避免把血小板極低當ITP只給類固醇或常規輸血小板"
+    ],
+    "consultation": [
+      "血液科",
+      "輸血醫學",
+      "重症醫學"
+    ],
+    "followUp": [
+      "ADAMTS13結果與復發監測、免疫治療計畫",
+      "神經與腎功能追蹤，衛教復發警訊"
+    ],
+    "redFlags": [
+      "意識惡化、抽搐或局部神經缺損",
+      "胸痛、喘或心律不整",
+      "出血加劇或尿量驟減"
+    ]
+  },
+  "explanation": "台灣成功大學附設醫院PLASMIC分數研究顯示，6–7分與嚴重ADAMTS13缺乏高度相關，及早辨識並啟動治療至關重要。TTP以微血管病變溶血、血小板極低與器官缺血表現，凝血檢查相對正常可與DIC分辨；高疑似時血漿置換不可等待確認結果。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Application of PLASMIC Score in Risk Prediction of Thrombotic Thrombocytopenic Purpura: Real-World Experience From a Tertiary Medical Center in Taiwan",
+      "publisher": "National Cheng Kung University Hospital, Taiwan / Frontiers in Medicine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9124890/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (血液／輸血／重症 perspective; not human review): reject→rewrite→pass. 原APL案與b02p01-acute-promyelocytic-leukemia決策點實質重複（疑似即ATRA、輸血支持、避侵入、分化症候群）且來源切題弱，reject；同slot（inpatient/L4/血液腫瘤/台灣）改寫TTP再審通過。MAHA、血小板極低、裂紅血球、神經波動與PLASMIC高分，血漿置換不待ADAMTS13、避免常規血小板輸注，L4治療衝突成立；台灣成大PLASMIC研究對應。Difficulty L4 / hematology-oncology appropriate."
+  }
+}

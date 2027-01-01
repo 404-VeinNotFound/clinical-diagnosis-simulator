@@ -1,0 +1,277 @@
+{
+  "id": "b02p09-08-clinic-early-sepsis-transfer",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "診所發燒喘與血壓偏低",
+  "chiefComplaint": "咳嗽發燒三天，今天喘、頭暈、反應變慢。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "pulmonology",
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "敗血症",
+    "肺炎",
+    "早期轉診"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      85
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家醫門診病人呼吸急促、血氧偏低，家屬說他反應變慢。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.5
+      ],
+      "hr": [
+        110,
+        135
+      ],
+      "sbp": [
+        90,
+        115
+      ],
+      "dbp": [
+        50,
+        75
+      ],
+      "spo2": [
+        88,
+        94
+      ],
+      "rr": [
+        26,
+        36
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "咳嗽、黃痰、發燒，活動喘加劇。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "三天內快速惡化，今天頭暈。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病與慢性肺病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "家人近期呼吸道感染。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "尿量減少，食慾差。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "發燒、呼吸快、血氧低，血壓偏低。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "反應遲緩，定向感下降。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "右肺囉音，四肢末梢涼。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p09-08-clinic-early-sepsis-transfer-d1",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-08-clinic-early-sepsis-transfer-d2",
+      "name": "急性心衰竭",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-08-clinic-early-sepsis-transfer-d3",
+      "name": "敗血性休克",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-08-clinic-early-sepsis-transfer-d4",
+      "name": "單純支氣管炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p09-08-clinic-early-sepsis-transfer-diagnosis",
+    "name": "肺炎合併早期敗血症需立即轉診",
+    "englishName": "Pneumonia with early sepsis requiring immediate transfer",
+    "keyClues": [
+      "感染合併呼吸急促與低血氧",
+      "反應變慢與血壓偏低提示器官功能受影響",
+      "門診不應等待完整檢查才轉診"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血氧與生命徵象趨勢",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "SpO2 91%，呼吸30次/分，收縮壓98 mmHg。",
+      "interpretation": "已達需緊急轉診與氧氣治療。"
+    },
+    {
+      "id": "test-2",
+      "name": "血糖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血糖偏高。",
+      "interpretation": "感染壓力反應，需住院監測。"
+    },
+    {
+      "id": "test-3",
+      "name": "乳酸（若可得）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "乳酸上升。",
+      "interpretation": "支持組織灌流不足。"
+    },
+    {
+      "id": "test-4",
+      "name": "胸部X光（轉診後）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右下肺實變。",
+      "interpretation": "支持肺炎來源。"
+    },
+    {
+      "id": "test-5",
+      "name": "血液培養與痰培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "轉診途中或急診抽取，不延誤抗生素。",
+      "interpretation": "協助後續降階治療。"
+    },
+    {
+      "id": "test-6",
+      "name": "腎功能與全血球",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "白血球上升，肌酸酐上升。",
+      "interpretation": "器官功能受損需住院。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即給氧、建立靜脈通路並啟動緊急轉診",
+      "通知急診敗血症警示，傳遞生命徵象與疑似來源",
+      "若不延誤轉送，依流程給予第一劑抗生素與謹慎輸液"
+    ],
+    "disposition": "救護車轉急診，預期住院或加護病房評估。",
+    "avoid": [
+      "避免開口服抗生素回家等待",
+      "避免等待所有檢驗結果才轉診",
+      "避免大量輸液未監測肺水腫"
+    ],
+    "consultation": [
+      "急診醫學",
+      "重症醫學",
+      "感染科"
+    ],
+    "followUp": [
+      "出院後肺炎疫苗與慢性病追蹤",
+      "檢視抗生素療程與功能恢復"
+    ],
+    "redFlags": [
+      "血壓下降或意識惡化",
+      "血氧持續下降",
+      "尿量減少或乳酸上升"
+    ]
+  },
+  "explanation": "家醫門診辨識敗血症的價值在於早期轉診：感染加上呼吸、意識或灌流異常時，不應以一般呼吸道感染處理。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Recommendations and guidelines for the treatment of pneumonia in Taiwan",
+      "publisher": "Infectious Diseases Society of Taiwan / Taiwan Society of Pulmonary and Critical Care Medicine",
+      "url": "http://www.idsroc.org.tw/DB/health/23.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review（not human review）: revise→pass。原舊敗血症bundle爭議教材弱且共用，換台灣肺炎治療指引；乳酸升essential、血糖降useful且不延誤轉診。早期辨識轉診決策正確，L3重症適當。"
+  }
+}

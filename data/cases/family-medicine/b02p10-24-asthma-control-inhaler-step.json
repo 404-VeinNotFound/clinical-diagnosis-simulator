@@ -1,0 +1,302 @@
+{
+  "id": "b02p10-24-asthma-control-inhaler-step",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "氣喘控制不佳吸入治療升階決策",
+  "chiefComplaint": "「我每週夜咳好幾次，急救吸入器越用越多。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "chronic-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "氣喘",
+    "夜咳",
+    "吸入治療"
+  ],
+  "patient": {
+    "ageRange": [
+      28,
+      50
+    ],
+    "sex": "any",
+    "background": [
+      "氣喘"
+    ],
+    "medications": [
+      "短效急救吸入器（頻繁使用）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我每週夜咳好幾次，急救吸入器越用越多。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        76,
+        94
+      ],
+      "sbp": [
+        112,
+        134
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "夜咳、運動喘、急救藥頻繁。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數月控制不佳，感冒易惡化。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "氣喘多年，無吸菸。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "塵蟎與冷空氣誘發。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "輕微喘鳴，呼吸平穩。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚濕疹輕微。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "gerd",
+      "name": "胃食道逆流",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "夜咳"
+      ],
+      "opposingFeatures": [
+        "喘鳴與急救藥反應支持氣喘"
+      ]
+    },
+    {
+      "id": "chronic-sinusitis",
+      "name": "慢性鼻竇炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "咳嗽鼻涕"
+      ],
+      "opposingFeatures": [
+        "下呼吸道症狀明顯"
+      ]
+    },
+    {
+      "id": "copd",
+      "name": "慢性阻塞性肺病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "喘咳嗽"
+      ],
+      "opposingFeatures": [
+        "年齡與過敏背景較不支持"
+      ]
+    },
+    {
+      "id": "anxiety",
+      "name": "焦慮過度換氣",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "喘胸悶"
+      ],
+      "opposingFeatures": [
+        "夜咳喘鳴客觀存在"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "uncontrolled-asthma",
+    "name": "控制不佳氣喘（治療升階決策）",
+    "englishName": "Uncontrolled asthma",
+    "keyClues": [
+      "夜咳頻繁",
+      "急救藥使用增加",
+      "誘發因子明確"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "氣喘控制問卷",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "控制不佳。",
+      "interpretation": "升階依據。"
+    },
+    {
+      "id": "test-2",
+      "name": "肺功能與支氣管擴張試驗",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "阻塞型通氣障礙，可逆性存在。",
+      "interpretation": "確認診斷與嚴重度。"
+    },
+    {
+      "id": "test-3",
+      "name": "吸入技巧與依從性",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "控制藥未規律使用，技巧需修正。",
+      "interpretation": "升階前先確認。"
+    },
+    {
+      "id": "test-4",
+      "name": "過敏與鼻炎評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "過敏性鼻炎併存。",
+      "interpretation": "共病處理。"
+    },
+    {
+      "id": "test-5",
+      "name": "急救藥使用紀錄",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "每週多次。",
+      "interpretation": "未來惡化風險。"
+    },
+    {
+      "id": "test-6",
+      "name": "胸部影像評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無明顯肺炎。",
+      "interpretation": "避免誤用抗生素。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "修正吸入技巧與依從性，規律含吸入類固醇控制治療依指引升階。",
+      "處理鼻炎與誘發因子，提供行動計畫。",
+      "短期複評夜咳、急救藥與肺功能。"
+    ],
+    "avoid": [
+      "不要只增加急救藥不加控制藥。",
+      "不要未查技巧就判定藥物無效。"
+    ],
+    "consultation": [
+      "胸腔內科",
+      "家庭醫學科"
+    ],
+    "disposition": "門診追蹤控制與惡化風險。",
+    "followUp": [
+      "四週複評控制。",
+      "記錄夜咳與急救藥。"
+    ],
+    "redFlags": [
+      "喘到說話困難",
+      "急救藥無效",
+      "嘴唇發紫"
+    ]
+  },
+  "explanation": "氣喘夜咳與急救藥增加代表控制不佳；決策是查技巧依從性後升階含吸入類固醇治療並給行動計畫。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Summary of Korean Asthma Guideline",
+      "publisher": "Korean Academy of Tuberculosis and Respiratory Diseases",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10323208/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "支持本案「控制不佳氣喘（治療升階決策）」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: pass。夜咳與SABA頻繁、技巧依從性與ICS升階一致，韓國氣喘指引直接對應，L2適當。 Not human-reviewed."
+  }
+}

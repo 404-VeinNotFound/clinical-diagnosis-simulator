@@ -1,0 +1,275 @@
+{
+  "id": "b02p02-headache-standing-lying",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "站起來頭痛躺下就好",
+  "chiefComplaint": "搬重物後站立頭痛、躺下數分鐘緩解，住院評估。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "neurology",
+  "secondarySpecialties": [
+    "radiology",
+    "anesthesiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "顱內低壓",
+    "姿勢性頭痛",
+    "血液貼片"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      50
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "神經科請你分辨低腦壓與危險頭痛。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "搬重物後後腦至頸部疼痛。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "站立15分鐘內加重，躺下緩解。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "噁心、耳悶、畏光。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒、抽搐或肢體無力。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "止痛藥效果差。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "意識清楚，神經學正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "頸部輕僵，無發燒。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "眼底無明顯異常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "血壓正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p02-headache-standing-lying-d1",
+      "name": "蜘蛛膜下腔出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-headache-standing-lying-d2",
+      "name": "腦靜脈竇血栓",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-headache-standing-lying-d3",
+      "name": "偏頭痛",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p02-headache-standing-lying-d4",
+      "name": "腦膜炎",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p02-headache-standing-lying-dx",
+    "name": "自發性顱內低壓",
+    "englishName": "Spontaneous intracranial hypotension",
+    "keyClues": [
+      "姿勢性頭痛：直立加重、平躺緩解",
+      "頸痛、噁心、耳鳴或聽覺異常",
+      "腦影像硬膜強化、靜脈充血與脊髓液滲漏"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "腦部MRI",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "硬膜瀰漫強化、靜脈充血、腦下沉。",
+      "interpretation": "支持顱內低壓。"
+    },
+    {
+      "id": "test-2",
+      "name": "脊椎MR脊髓攝影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "硬膜外液體匯集，疑滲漏。",
+      "interpretation": "定位滲漏。"
+    },
+    {
+      "id": "test-3",
+      "name": "頭部CT",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無急性出血，輕微硬膜下積液。",
+      "interpretation": "排除出血並看併發症。"
+    },
+    {
+      "id": "test-4",
+      "name": "血球與發炎指標",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "正常。",
+      "interpretation": "不支持感染。"
+    },
+    {
+      "id": "test-5",
+      "name": "姿勢症狀紀錄",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "直立誘發、平躺緩解。",
+      "interpretation": "典型表現。"
+    },
+    {
+      "id": "test-6",
+      "name": "神經學檢查",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無局部缺損。",
+      "interpretation": "持續監測。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先排除出血、血栓與感染，保守治療包括平躺、補水與咖啡因依醫囑",
+      "保守無效或併發硬膜下血腫時，麻醉科評估硬膜外血液貼片",
+      "避免不必要腰椎穿刺加重滲漏，除非診斷需要且專科判斷"
+    ],
+    "disposition": "住院神經科觀察與影像，血液貼片後追蹤。",
+    "avoid": [
+      "避免只當偏頭痛長期止痛",
+      "避免劇烈用力、彎腰提重物"
+    ],
+    "consultation": [
+      "神經科",
+      "麻醉科",
+      "放射科"
+    ],
+    "followUp": [
+      "追蹤頭痛姿勢性與影像",
+      "復發時回神經科評估"
+    ],
+    "redFlags": [
+      "意識改變、肢體無力",
+      "頭痛變成持續劇烈或嘔吐",
+      "發燒頸僵"
+    ]
+  },
+  "explanation": "台灣頭痛學會文獻（北榮神經科）指出自發性低腦壓頭痛為脊椎硬膜滲漏造成姿勢性頭痛，顯影劑腦MRI與MR脊髓攝影有助診斷與定位；保守治療為臥床、補水與咖啡因，定位後針對性硬膜外血液貼片效果佳，早期治療可縮短病程並減少硬膜下血腫等併發症。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "自發性低腦壓頭痛",
+      "publisher": "台灣頭痛學會",
+      "url": "https://taiwanheadache.org.tw/wp-content/uploads/2021/06/epaper65.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (神經 perspective; not human review): revise→pass. 來源為新聞案例；換台灣頭痛學會自發性低腦壓頭痛文獻。姿勢性頭痛、硬膜強化與腦下沉，保守治療、血液貼片與避不必要腰穿正確。Difficulty L1 / neurology appropriate."
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "id": "b02p10-32-frailty-sarcopenia-plan",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "衰弱肌少症跌倒與營養運動計畫",
+  "chiefComplaint": "「我最近走路變慢、提東西沒力，還跌倒一次。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "orthopedics",
+    "endocrinology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "chronic-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "衰弱",
+    "肌少症",
+    "跌倒"
+  ],
+  "patient": {
+    "ageRange": [
+      72,
+      88
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "骨質疏鬆"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我最近走路變慢、提東西沒力，還跌倒一次。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        118,
+        142
+      ],
+      "dbp": [
+        64,
+        84
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "走路慢、握力差、體重下降。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數月漸進，跌倒一次無骨折。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓骨鬆。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "獨居，飲食蛋白不足。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "疲倦，無發燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，認知篩檢待評估。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "肌肉量少，步態慢，起身困難。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "hypothyroidism",
+      "name": "甲狀腺低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "疲倦體重變化"
+      ],
+      "opposingFeatures": [
+        "肌力步速下降需多因評估"
+      ]
+    },
+    {
+      "id": "depression",
+      "name": "憂鬱症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "疲倦活動少"
+      ],
+      "opposingFeatures": [
+        "需情緒篩檢"
+      ]
+    },
+    {
+      "id": "parkinson",
+      "name": "巴金森氏症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "步態慢跌倒"
+      ],
+      "opposingFeatures": [
+        "無震顫僵硬明顯"
+      ]
+    },
+    {
+      "id": "anemia",
+      "name": "貧血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "疲倦無力"
+      ],
+      "opposingFeatures": [
+        "需抽血排除"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "frailty-sarcopenia",
+    "name": "衰弱症候群合併肌少症",
+    "englishName": "Frailty with sarcopenia",
+    "keyClues": [
+      "步速慢握力差",
+      "體重下降跌倒",
+      "蛋白攝取不足"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "步速握力起身測試",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "步速慢，握力低，起身困難。",
+      "interpretation": "衰弱肌少客觀評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "營養評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "蛋白攝取不足，體重下降。",
+      "interpretation": "營養處方依據。"
+    },
+    {
+      "id": "test-3",
+      "name": "血球甲狀腺維生素 D",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輕度貧血與維生素 D 偏低待確認。",
+      "interpretation": "可逆因素。"
+    },
+    {
+      "id": "test-4",
+      "name": "用藥與跌倒評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "降壓藥與居家障礙需檢視。",
+      "interpretation": "跌倒預防。"
+    },
+    {
+      "id": "test-5",
+      "name": "認知情緒篩檢",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "輕微健忘，情緒低落。",
+      "interpretation": "整體老年評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "骨密度與骨折風險",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "骨質疏鬆追蹤。",
+      "interpretation": "跌倒骨折預防。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "訂抗阻運動、平衡訓練與蛋白營養計畫，轉介復健營養。",
+      "檢視用藥、視力、居家安全與輔具，降低跌倒。",
+      "追蹤步速握力體重與跌倒事件，處理貧血維生素 D 等可逆因素。"
+    ],
+    "avoid": [
+      "不要只開維他命不運動。",
+      "不要因怕跌倒就完全臥床不動。"
+    ],
+    "consultation": [
+      "家庭醫學科",
+      "復健科",
+      "營養師"
+    ],
+    "disposition": "門診追蹤功能與跌倒，必要時老年醫學轉介。",
+    "followUp": [
+      "三個月複測步速握力。",
+      "運動飲食紀錄。"
+    ],
+    "redFlags": [
+      "再次跌倒受傷",
+      "體重快速下降",
+      "意識改變"
+    ]
+  },
+  "explanation": "衰弱肌少決策是客觀功能評估後運動營養、用藥居家跌倒預防與可逆因素處理。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Clinical Practice Guidelines for Managing Frailty in Community-Dwelling Korean Elderly Adults in Primary Care Settings",
+      "publisher": "Korean Academy of Family Medicine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8648485/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "支持本案「衰弱症候群合併肌少症」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: pass。衰弱肌少客觀功能、營養與抗阻平衡訓練一致，韓國衰弱指引直接對應，L2適當。 Not human-reviewed."
+  }
+}

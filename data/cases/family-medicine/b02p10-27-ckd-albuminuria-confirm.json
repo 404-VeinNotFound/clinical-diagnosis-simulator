@@ -1,0 +1,303 @@
+{
+  "id": "b02p10-27-ckd-albuminuria-confirm",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "蛋白尿型慢性腎臟病確認與保護",
+  "chiefComplaint": "「健檢尿蛋白陽性，腎功能好像還正常，需要吃藥嗎？」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "screening-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "蛋白尿",
+    "慢性腎臟病",
+    "腎保護"
+  ],
+  "patient": {
+    "ageRange": [
+      48,
+      66
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "糖尿病前期"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「健檢尿蛋白陽性，腎功能好像還正常，需要吃藥嗎？」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        70,
+        88
+      ],
+      "sbp": [
+        126,
+        148
+      ],
+      "dbp": [
+        74,
+        92
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "無症狀，尿蛋白陽性。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "健檢發現，過去未追蹤。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓糖尿病前期。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無感染。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無水腫血尿。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "下肢無水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "transient-proteinuria",
+      "name": "暫時性蛋白尿",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "單次尿蛋白"
+      ],
+      "opposingFeatures": [
+        "需重複確認持續性"
+      ]
+    },
+    {
+      "id": "uti",
+      "name": "泌尿道感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "尿蛋白"
+      ],
+      "opposingFeatures": [
+        "無症狀且尿沉渣需確認"
+      ]
+    },
+    {
+      "id": "glomerulonephritis",
+      "name": "腎絲球腎炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "蛋白尿"
+      ],
+      "opposingFeatures": [
+        "血尿水腫不明顯但需追蹤"
+      ]
+    },
+    {
+      "id": "heart-failure",
+      "name": "心衰竭",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "蛋白尿水腫可能"
+      ],
+      "opposingFeatures": [
+        "無喘水腫"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "albuminuric-ckd",
+    "name": "白蛋白尿型慢性腎臟病",
+    "englishName": "Albuminuric chronic kidney disease",
+    "keyClues": [
+      "尿白蛋白持續陽性",
+      "高血壓糖尿病前期",
+      "腎絲球過濾率尚可"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "尿白蛋白肌酸酐比",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "三個月內重複尿白蛋白/肌酸酐比仍 ≥30 mg/g。",
+      "interpretation": "持續性白蛋白尿支持 CKD 分期，而非單次陽性。"
+    },
+    {
+      "id": "test-2",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "過濾率輕度下降，鉀正常。",
+      "interpretation": "分期與用藥安全。"
+    },
+    {
+      "id": "test-3",
+      "name": "尿沉渣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無明顯血尿圓柱體。",
+      "interpretation": "排除活動性腎炎。"
+    },
+    {
+      "id": "test-4",
+      "name": "血壓血糖血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血壓偏高，血糖前期。",
+      "interpretation": "腎保護需整體控制。"
+    },
+    {
+      "id": "test-5",
+      "name": "腎臟超音波評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "大小大致正常。",
+      "interpretation": "排除結構異常。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥與 NSAID 史",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "偶用止痛藥。",
+      "interpretation": "腎毒性衛教。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "重複確認白蛋白尿並分期，控制血壓血糖血脂與鹽分。",
+      "依指引評估腎保護藥物，監測鉀與肌酸酐。",
+      "衛教避免 NSAID、戒菸與定期追蹤尿蛋白。"
+    ],
+    "avoid": [
+      "不要單次尿蛋白就下終身診斷不確認。",
+      "不要因過濾率正常就忽略白蛋白尿。"
+    ],
+    "consultation": [
+      "腎臟科",
+      "家庭醫學科"
+    ],
+    "disposition": "門診追蹤腎功能尿蛋白與代謝控制。",
+    "followUp": [
+      "三個月複查尿白蛋白與腎功能。",
+      "居家血壓紀錄。"
+    ],
+    "redFlags": [
+      "血尿水腫",
+      "尿量減少",
+      "血壓極高"
+    ]
+  },
+  "explanation": "尿蛋白陽性但過濾率尚可，決策是重複確認白蛋白尿、分期並啟動腎保護與代謝控制。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Essential points from evidence-based clinical practice guideline for chronic kidney disease 2023",
+      "publisher": "Japanese Society of Nephrology / Clinical and Experimental Nephrology",
+      "url": "https://link.springer.com/article/10.1007/s10157-024-02497-4",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "AI expert review 2027-01-01 換/增直接對應來源；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。錯誤日本CKD URL換日本腎臟學會2023指引重點，補三個月持續性與ACR≥30確認，L2適當。 Not human-reviewed."
+  }
+}

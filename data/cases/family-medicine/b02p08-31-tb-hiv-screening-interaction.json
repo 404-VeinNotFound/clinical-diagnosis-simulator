@@ -1,0 +1,295 @@
+{
+  "id": "b02p08-31-tb-hiv-screening-interaction",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "咳三週盜汗體重下降",
+  "chiefComplaint": "咳嗽咳痰、夜汗、食慾差",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "infectious-disease",
+    "tb-hiv-screening-interaction"
+  ],
+  "patient": {
+    "ageRange": [
+      36,
+      52
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "36–52歲病人因「咳嗽咳痰、夜汗、食慾差」就醫。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.5
+      ],
+      "hr": [
+        104,
+        126
+      ],
+      "sbp": [
+        100,
+        124
+      ],
+      "dbp": [
+        58,
+        76
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        20,
+        27
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "咳嗽咳痰、夜間盜汗、體重下降"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "三週以上，抗生素效果差"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病，吸菸"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "家人曾結核，工作接觸人群"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "咳血絲、疲倦"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "發燒心搏過速，肺尖囉音"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無壓痛"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚消瘦，淋巴結輕腫"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "細菌性肺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "咳嗽發燒"
+      ],
+      "opposingFeatures": [
+        "病程三週且盜汗"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "肺癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "咳嗽體重下降"
+      ],
+      "opposingFeatures": [
+        "痰液結核陽性"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "支氣管擴張",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "慢性咳痰"
+      ],
+      "opposingFeatures": [
+        "空洞與全身症狀"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "黴菌感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "空洞咳嗽"
+      ],
+      "opposingFeatures": [
+        "結核檢測陽性"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "tb-hiv-screening-interaction",
+    "name": "肺結核合併HIV篩檢與治療交互作用評估",
+    "englishName": "Pulmonary Tuberculosis with HIV Screening and Treatment Interaction",
+    "keyClues": [
+      "咳嗽逾三週盜汗體重下降",
+      "肺尖空洞病灶",
+      "HIV狀態影響治療與交互作用"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "痰液結核核酸與培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "陽性",
+      "interpretation": "「痰液結核核酸與培養」結果為陽性，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-2",
+      "name": "胸部X光CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肺尖空洞浸潤",
+      "interpretation": "「胸部X光CT」結果為肺尖空洞浸潤，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-3",
+      "name": "HIV篩檢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "陽性待確認與連結照護",
+      "interpretation": "「HIV篩檢」結果為陽性待確認與連結照護，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-4",
+      "name": "肝腎功能視力色覺",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "治療前基準",
+      "interpretation": "「肝腎功能視力色覺」結果為治療前基準，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-5",
+      "name": "血糖HbA1c",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "糖尿病控制差",
+      "interpretation": "「血糖HbA1c」結果為糖尿病控制差，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-6",
+      "name": "接觸者調查",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "家人篩檢安排",
+      "interpretation": "「接觸者調查」結果為家人篩檢安排，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "呼吸道隔離與通報，依指引開始抗結核治療並連結HIV照護",
+      "評估藥物交互作用、肝毒性與服藥支持"
+    ],
+    "avoid": [
+      "避免只用一般抗生素反覆治療；HIV與結核治療不可各自為政忽略交互作用"
+    ],
+    "consultation": [
+      "infectious-disease",
+      "pulmonology"
+    ],
+    "disposition": "門診或住院隔離治療，公共衛生追蹤",
+    "followUp": [
+      "結核與HIV整合治療追蹤，藥物交互作用與肝毒性監測",
+      "接觸者篩檢、服藥支持與糖尿病控制"
+    ],
+    "redFlags": [
+      "咳血量增加、呼吸喘",
+      "黃疸噁心或視力色覺改變",
+      "發燒持續、體重再下降"
+    ]
+  },
+  "explanation": "肺結核診斷後須篩檢HIV與糖尿病；合併治療的交互作用與免疫重建風險需專科整合。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "accessedAt": "2026-12-31",
+      "evidenceType": "guideline",
+      "publisher": "Taiwan Centers for Disease Control",
+      "sourceRegion": "taiwan",
+      "title": "Taiwan Guidelines for TB Diagnosis & Treatment",
+      "url": "https://www.cdc.gov.tw/En/InfectionReport/Info/9YUAXbFsmorP5T10V8qvMA?infoId=9qq_6LqI1gU4k7Ih0D-ipQ",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "notes": "2027-01-01 AI expert review（非真人醫師，未做真人人工醫學審核）：初審 revise，修正後重審 pass。感染+胸腔：結核HIV交互作用；HIV篩檢改essential。全案修正redFlags（原複製keyClues）、followUp與檢查判讀模板化問題。"
+  }
+}
