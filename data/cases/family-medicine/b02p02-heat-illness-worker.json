@@ -1,0 +1,272 @@
+{
+  "id": "b02p02-heat-illness-worker",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "高溫工作後頭痛嘔吐",
+  "chiefComplaint": "戶外工作者高溫下頭痛、嘔吐、疲倦來診所。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "熱中症",
+    "積極冷卻",
+    "緊急轉送"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      60
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "請你分級並決定冷卻與轉送。",
+    "vitals": {
+      "temp": [
+        39.8,
+        41.2
+      ],
+      "hr": [
+        110,
+        132
+      ],
+      "sbp": [
+        88,
+        108
+      ],
+      "dbp": [
+        50,
+        68
+      ],
+      "spo2": [
+        92,
+        97
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "夏季戶外工作數小時，少喝水。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "頭痛、噁心嘔吐、全身無力。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "同事說反應變慢。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無胸痛或局部無力。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "皮膚熱、流汗減少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "體溫高，心跳快。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "意識遲鈍，回答慢。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "皮膚乾熱。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "血壓偏低。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p02-heat-illness-worker-d1",
+      "name": "腦中風",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-heat-illness-worker-d2",
+      "name": "低血糖",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-heat-illness-worker-d3",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-heat-illness-worker-d4",
+      "name": "脫水電解質異常",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p02-heat-illness-worker-dx",
+    "name": "熱傷害／熱中暑疑似",
+    "englishName": "Heat illness / suspected heatstroke",
+    "keyClues": [
+      "高溫暴露、頭痛嘔吐、判斷力下降",
+      "意識障礙或高核心體溫為重症",
+      "快速冷卻與緊急轉送不可延誤"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "核心體溫",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "明顯升高。",
+      "interpretation": "重症熱傷害可能。"
+    },
+    {
+      "id": "test-2",
+      "name": "血糖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "正常。",
+      "interpretation": "排除低血糖。"
+    },
+    {
+      "id": "test-3",
+      "name": "血壓血氧與意識",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "低血壓、意識障礙。",
+      "interpretation": "需緊急轉送。"
+    },
+    {
+      "id": "test-4",
+      "name": "電解質腎功能肌酸激酶",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "安排急診檢驗。",
+      "interpretation": "橫紋肌溶解與器官損傷。"
+    },
+    {
+      "id": "test-5",
+      "name": "心電圖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "心搏過速。",
+      "interpretation": "監測。"
+    },
+    {
+      "id": "test-6",
+      "name": "暴露史",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "高溫高濕、勞動強度高。",
+      "interpretation": "環境因素明確。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即移至陰涼處、鬆開衣物並開始積極全身冷卻（冷水浸泡優先，無設備時冰敷大血管處加搧風／濕毛巾全身擦拭），同步呼叫119轉送，不因冷卻延誤轉送協調",
+      "意識不清或嘔吐者不要強迫喝水；清醒可吞嚥才少量補水電解質",
+      "避免退燒藥當主要治療，冷卻與轉送優先"
+    ],
+    "disposition": "EMS緊急轉送急診，途中持續冷卻監測。",
+    "avoid": [
+      "避免等體溫自己降才轉送",
+      "避免意識不清時灌水"
+    ],
+    "consultation": [
+      "急診醫學科"
+    ],
+    "followUp": [
+      "康復後熱適應與工作防護",
+      "追蹤腎功能與肌肉損傷"
+    ],
+    "redFlags": [
+      "意識更差或抽搐",
+      "尿量減少、尿色深",
+      "胸痛呼吸喘"
+    ]
+  },
+  "explanation": "日本厚生勞動省熱中症頁面依2024診療指引分級，重症需積極冷卻與多學科治療。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "職場でおこる熱中症｜職場における熱中症予防情報",
+      "publisher": "日本厚生労働省",
+      "url": "https://neccyusho.mhlw.go.jp/heatstroke",
+      "sourceRegion": "japan",
+      "evidenceType": "government",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (急診 perspective; not human review): revise→pass. 冷卻方式未具體、體溫範圍偏低；補冷水浸泡優先之全身冷卻並修正體溫。意識遲鈍、乾熱皮膚、低血壓之熱中暑，冷卻加EMS、禁灌水、退燒藥非主治療，日本厚勞省對應。Difficulty L2 / emergency appropriate."
+  }
+}

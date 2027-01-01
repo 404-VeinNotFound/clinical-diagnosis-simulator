@@ -1,0 +1,273 @@
+{
+  "id": "b02p04-24-preventive-screening-prioritization",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "健檢項目不知道做哪些",
+  "chiefComplaint": "想做健檢，但項目很多怕漏做又怕過度檢查。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "screening",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "預防保健",
+    "篩檢",
+    "共享決策"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      72
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "基層門診成人預防保健篩檢優先順序與共享決策。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        76,
+        98
+      ],
+      "sbp": [
+        158,
+        186
+      ],
+      "dbp": [
+        92,
+        112
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "無明顯症狀，擔心癌症與心血管疾病。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "多年未規律健檢，父親大腸癌。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、抽菸史，血脂不明。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "工作久坐，運動少。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無血便、體重下降或咳嗽。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無異常腫塊。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p04-24-preventive-screening-prioritization-d1",
+      "name": "大腸癌篩檢需求",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p04-24-preventive-screening-prioritization-d2",
+      "name": "糖尿病前期",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p04-24-preventive-screening-prioritization-d3",
+      "name": "肺癌高風險",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-24-preventive-screening-prioritization-d4",
+      "name": "過度篩檢造成焦慮",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p04-24-preventive-screening-prioritization-diagnosis",
+    "name": "成人預防保健多重篩檢優先順序與過度篩檢衝突",
+    "englishName": "Adult preventive screening: prioritisation and over-screening conflict",
+    "keyClues": [
+      "年齡、家族史與三高風險決定優先項目",
+      "篩檢效益與偽陽性傷害需平衡",
+      "疫苗、癌症篩檢與慢性病評估需整合"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "成人預防保健評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "符合年齡資格，需查既往篩檢。",
+      "interpretation": "避免重複檢查。"
+    },
+    {
+      "id": "test-2",
+      "name": "血壓、血糖與血脂",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血壓與LDL偏高，血糖邊緣。",
+      "interpretation": "心血管風險優先處理。"
+    },
+    {
+      "id": "test-3",
+      "name": "大腸癌篩檢",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "糞便潛血安排。",
+      "interpretation": "家族史提高重要性。"
+    },
+    {
+      "id": "test-4",
+      "name": "肺癌風險評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "抽菸包年數需計算。",
+      "interpretation": "決定低劑量電腦斷層資格。"
+    },
+    {
+      "id": "test-5",
+      "name": "疫苗紀錄",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "流感與肺炎鏈球菌待補。",
+      "interpretation": "預防感染效益明確。"
+    },
+    {
+      "id": "test-6",
+      "name": "憂鬱與認知篩檢",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "睡眠差，情緒輕微低落。",
+      "interpretation": "整體健康評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依年齡、家族史與風險排序篩檢，說明效益與偽陽性可能",
+      "優先處理血壓、血脂、血糖、戒菸與疫苗",
+      "安排癌症篩檢並建立追蹤提醒，避免無適應症全身掃描"
+    ],
+    "disposition": "基層追蹤結果；異常篩檢依路徑轉介確認。",
+    "avoid": [
+      "避免把健檢當成項目越多越好",
+      "避免篩檢異常未安排後續確認"
+    ],
+    "consultation": [
+      "家庭醫學科",
+      "營養師"
+    ],
+    "followUp": [
+      "追蹤篩檢結果與三高控制",
+      "每年更新疫苗與癌症篩檢狀態"
+    ],
+    "redFlags": [
+      "血便、體重下降或持續咳嗽",
+      "胸痛、神經症狀",
+      "篩檢異常合併焦慮失眠"
+    ]
+  },
+  "explanation": "預防保健的價值在風險排序與後續追蹤；過度篩檢與漏篩檢同樣有害。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Adult Preventive Healthcare Services",
+      "publisher": "Health Promotion Administration, Ministry of Health and Welfare, Taiwan",
+      "url": "https://www.hpa.gov.tw/EngPages/Detail.aspx?nodeid=1076&pid=18516",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (家醫 perspective; not human medical review): pass. 依年齡家族史排序、偽陽性說明、戒菸疫苗與異常後續路徑正確，國健署成人預防保健對應"
+  }
+}

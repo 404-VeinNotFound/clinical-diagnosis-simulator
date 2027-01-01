@@ -1,0 +1,276 @@
+{
+  "id": "b02p03-05-morning-surge-hypertension",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "清晨血壓特別高",
+  "chiefComplaint": "居家血壓白天正常，清晨起床常偏高，擔心是否加藥。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "chronic-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "高血壓",
+    "居家血壓",
+    "清晨驟升"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      72
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "門診病人帶來兩週居家血壓紀錄，清晨數值明顯高於睡前。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        128,
+        144
+      ],
+      "dbp": [
+        78,
+        90
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "清晨起床頭脹，量血壓常高於白天。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "已服降壓藥多年，偶爾忘記晚間劑量。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "打鼾明顯，配偶注意到呼吸暫停。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "飲食偏鹹，近期工作壓力大。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛、呼吸困難或神經症狀。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "診間血壓輕度升高，心肺聽診正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無雜音，下肢無水腫。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "頸圍較粗，無甲狀腺腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p03-05-morning-surge-hypertension-d1",
+      "name": "白袍高血壓",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p03-05-morning-surge-hypertension-d2",
+      "name": "隱匿性高血壓",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-05-morning-surge-hypertension-d3",
+      "name": "睡眠呼吸中止相關夜間高血壓",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-05-morning-surge-hypertension-d4",
+      "name": "甲狀腺亢進",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p03-05-morning-surge-hypertension-diagnosis",
+    "name": "清晨血壓驟升型高血壓之居家監測與治療調整",
+    "englishName": "Morning surge hypertension assessed by home blood pressure monitoring",
+    "keyClues": [
+      "清晨血壓反覆升高而診間血壓接近正常",
+      "需確認量測技巧、服藥時間與睡眠呼吸中止",
+      "治療目標是全天控制而非單次診間數值"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "居家血壓紀錄複核",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "清晨平均高於睡前，量測姿勢需校正。",
+      "interpretation": "確認型態而非單次誤差。"
+    },
+    {
+      "id": "test-2",
+      "name": "24小時動態血壓",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "夜間下降不足，清晨驟升。",
+      "interpretation": "支持夜間與清晨控制不佳。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能與尿白蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "time": "即時",
+      "result": "腎功能正常，尿白蛋白輕度增加。",
+      "interpretation": "評估標的器官影響。"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖",
+      "category": "cardiology",
+      "priority": "useful",
+      "cost": 15,
+      "time": "即時",
+      "result": "左心室肥厚徵象。",
+      "interpretation": "長期血壓負荷證據。"
+    },
+    {
+      "id": "test-5",
+      "name": "睡眠呼吸中止篩檢",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 20,
+      "time": "即時",
+      "result": "問卷高風險。",
+      "interpretation": "可能驅動夜間高血壓。"
+    },
+    {
+      "id": "test-6",
+      "name": "血糖血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "time": "即時",
+      "result": "代謝症候群特徵。",
+      "interpretation": "整體心血管風險評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "校正居家量測技巧並確認服藥順從性與時間",
+      "依居家與動態血壓調整治療，不只看診間值",
+      "安排睡眠呼吸中止評估與減鹽衛教",
+      "確認清晨量測在服藥與早餐前、排尿後靜坐完成，並記錄睡眠與飲酒情形"
+    ],
+    "disposition": "門診追蹤居家血壓兩至四週後再評估。",
+    "avoid": [
+      "避免因單次清晨高值自行加倍服藥",
+      "避免忽略打鼾與夜間血壓型態"
+    ],
+    "consultation": [
+      "心臟科",
+      "睡眠醫學",
+      "營養師"
+    ],
+    "followUp": [
+      "持續清晨與睡前居家血壓紀錄",
+      "定期腎功能、尿白蛋白與心血管風險追蹤"
+    ],
+    "redFlags": [
+      "胸痛或呼吸困難",
+      "單側無力或言語不清",
+      "血壓極高合併頭痛視力改變"
+    ]
+  },
+  "explanation": "居家與動態血壓能揭露診間測量看不到的清晨與夜間型態，治療應依全天負荷與共病調整。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2022 Guidelines of the Taiwan Society of Cardiology and the Taiwan Hypertension Society for the Management of Hypertension",
+      "publisher": "Acta Cardiologica Sinica / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9121756/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01（AI專家審核，非真人人工醫學審核）。專科視角：心臟科／高血壓。初審：revise→pass（修正後複審通過）。修正：生命徵象嚴重高血壓與日間正常敘述矛盾；下修至128-144/78-90。來源：台灣高血壓指引直接對應。理由：清晨高血壓需居家與24小時血壓確認。"
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "id": "b02p04-26-polypharmacy-pharmacist-review",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "藥很多頭暈怕跌倒",
+  "chiefComplaint": "每天吃十幾種藥，站起來頭暈，差點跌倒。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "family-medicine",
+    "geriatrics"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "medication-related",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "多重用藥",
+    "藥師審查",
+    "跌倒預防"
+  ],
+  "patient": {
+    "ageRange": [
+      72,
+      88
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "基層門診高齡多重用藥藥師審查與減藥決策。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "站起頭暈、走路不穩，夜間頻尿。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "藥物逐年增加，近月差點跌倒兩次。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、糖尿病、失眠與關節痛。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "多位醫師開藥，保健品併用。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "口乾、便秘、嗜睡。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "姿勢性血壓下降，心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "認知輕度遲緩。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "步態慢，皮膚無瘀傷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p04-26-polypharmacy-pharmacist-review-d1",
+      "name": "姿勢性低血壓",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-26-polypharmacy-pharmacist-review-d2",
+      "name": "低血糖",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-26-polypharmacy-pharmacist-review-d3",
+      "name": "貧血",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p04-26-polypharmacy-pharmacist-review-d4",
+      "name": "帕金森氏症",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p04-26-polypharmacy-pharmacist-review-diagnosis",
+    "name": "高齡多重用藥藥師審查與跌倒風險減藥決策",
+    "englishName": "Older adult polypharmacy: pharmacist review and deprescribing for fall risk",
+    "keyClues": [
+      "多重用藥合併姿勢性頭暈",
+      "抗膽鹼與鎮靜藥負荷高",
+      "減藥需平衡疾病控制與跌倒傷害"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "完整用藥核對",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "發現重複鎮靜與抗膽鹼藥。",
+      "interpretation": "藥師審查找可減藥物。"
+    },
+    {
+      "id": "test-2",
+      "name": "姿勢性血壓與血糖",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "站立血壓下降，血糖偏低邊緣。",
+      "interpretation": "跌倒機轉明確。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "eGFR下降，鈉偏低。",
+      "interpretation": "藥物劑量需調整。"
+    },
+    {
+      "id": "test-4",
+      "name": "跌倒與居家評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "浴室無扶手，夜間照明差。",
+      "interpretation": "環境介入。"
+    },
+    {
+      "id": "test-5",
+      "name": "認知與情緒篩檢",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "輕度認知障礙，憂鬱篩檢陽性。",
+      "interpretation": "藥物與情緒共同影響。"
+    },
+    {
+      "id": "test-6",
+      "name": "骨健康評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "曾跌倒，維生素D不足。",
+      "interpretation": "骨折預防。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "藥師與醫師共同逐藥評估適應症、重複與抗膽鹼負荷，逐步減藥",
+      "調整降壓與降糖目標，避免姿勢性低血壓與低血糖",
+      "居家安全、復健與骨健康介入，衛教勿自行停藥"
+    ],
+    "disposition": "基層密切追蹤；跌倒受傷、暈厥或意識改變急診。",
+    "avoid": [
+      "避免一次停掉所有藥物造成反彈",
+      "避免只加頭暈藥掩蓋藥物副作用"
+    ],
+    "consultation": [
+      "藥師",
+      "家庭醫學科",
+      "復健科"
+    ],
+    "followUp": [
+      "2至4週追蹤血壓、血糖與頭暈",
+      "每次回診帶完整藥袋核對"
+    ],
+    "redFlags": [
+      "暈厥、跌倒受傷或頭部撞擊",
+      "意識混亂、尿量減少",
+      "胸痛或呼吸喘"
+    ]
+  },
+  "explanation": "多重用藥審查不是少吃藥而已，而是逐藥確認效益與傷害，讓跌倒風險下降同時維持疾病控制。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The effects of a pharmacist-led medication review in a nursing home: A randomized controlled trial",
+      "publisher": "Taichung Veterans General Hospital / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9191564/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (老年／藥學 perspective; not human medical review): pass. 逐藥審查抗膽鹼鎮靜負荷、姿勢性低血壓與低血糖目標調整、逐步減藥正確"
+  }
+}

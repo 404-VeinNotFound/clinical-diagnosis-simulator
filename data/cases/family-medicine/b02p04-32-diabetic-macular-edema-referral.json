@@ -1,0 +1,274 @@
+{
+  "id": "b02p04-32-diabetic-macular-edema-referral",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "看東西中心模糊變形",
+  "chiefComplaint": "糖尿病多年，最近看字中心模糊、直線變彎。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "ophthalmology",
+  "secondarySpecialties": [
+    "endocrinology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "糖尿病黃斑部水腫",
+    "視力",
+    "轉診"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      76
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "基層門診糖尿病視力改變，需判斷黃斑部水腫轉診急迫性。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        76,
+        98
+      ],
+      "sbp": [
+        158,
+        186
+      ],
+      "dbp": [
+        92,
+        112
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "看字中心模糊、直線變彎，雙眼程度不同。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩個月逐漸惡化，無眼痛。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病12年，高血壓，血糖控制不佳。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無眼外傷或手術。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無閃光、飛蚊突然增加。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "視力下降，眼外觀正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p04-32-diabetic-macular-edema-referral-d1",
+      "name": "視網膜剝離",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-32-diabetic-macular-edema-referral-d2",
+      "name": "玻璃體出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-32-diabetic-macular-edema-referral-d3",
+      "name": "白內障",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p04-32-diabetic-macular-edema-referral-d4",
+      "name": "老年黃斑部病變",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p04-32-diabetic-macular-edema-referral-diagnosis",
+    "name": "糖尿病黃斑部水腫視力模糊的轉診與全身控制決策",
+    "englishName": "Diabetic macular oedema: referral and systemic control decision",
+    "keyClues": [
+      "中心視力模糊與變形",
+      "糖尿病視網膜病變背景",
+      "血糖血壓血脂控制影響水腫進展"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "視力與眼底檢查",
+      "category": "ophthalmology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "黃斑部水腫與硬滲出物。",
+      "interpretation": "需眼科影像確認。"
+    },
+    {
+      "id": "test-2",
+      "name": "光學同調斷層掃描適應症",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "安排眼科OCT。",
+      "interpretation": "量化黃斑厚度。"
+    },
+    {
+      "id": "test-3",
+      "name": "HbA1c、血壓與血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "三者控制不佳。",
+      "interpretation": "全身控制是治療一部分。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎功能與尿白蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白蛋白尿上升。",
+      "interpretation": "微血管併發症共同評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "視網膜剝離警訊評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無簾幕遮蔽或閃光。",
+      "interpretation": "降低急症可能。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "降糖藥順從性差。",
+      "interpretation": "衛教與調整。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "儘速轉眼科評估抗血管內皮生長因子等治療適應症",
+      "同步優化血糖、血壓與血脂，避免快速血糖下降未監測眼睛",
+      "衛教視力警訊與定期眼底追蹤"
+    ],
+    "disposition": "基層追蹤全身控制，眼科決定眼內治療時程。",
+    "avoid": [
+      "避免只配眼鏡而忽略黃斑部水腫",
+      "避免視力變形拖延轉診"
+    ],
+    "consultation": [
+      "眼科",
+      "內分泌科",
+      "糖尿病衛教師"
+    ],
+    "followUp": [
+      "追蹤視力與OCT結果",
+      "每3個月評估三高控制"
+    ],
+    "redFlags": [
+      "視力突然下降或簾幕遮蔽",
+      "閃光飛蚊突然增加",
+      "眼痛紅眼或視野缺損"
+    ]
+  },
+  "explanation": "糖尿病黃斑部水腫以中心視力變形表現；眼科治療與全身微血管風險控制必須並行。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Management of diabetic macular edema: experts' consensus in Taiwan",
+      "publisher": "Japanese Journal of Ophthalmology / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32342244/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (眼科／內分泌 perspective; not human medical review): pass. 中心模糊變形+硬滲出，儘速眼科OCT/抗VEGF評估與三高並行正確，台灣黃斑水腫共識對應"
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "id": "b02p03-21-af-bleeding-laao",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "心房顫動但曾胃出血",
+  "chiefComplaint": "心房顫動需抗凝，過去胃出血且常跌倒，家屬擔心。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "gastroenterology",
+    "geriatrics"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complex-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心房顫動",
+    "抗凝決策",
+    "出血風險"
+  ],
+  "patient": {
+    "ageRange": [
+      72,
+      88
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "門診病人中風風險高、出血風險也高，詢問是否有替代方案。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37
+      ],
+      "hr": [
+        72,
+        92
+      ],
+      "sbp": [
+        124,
+        148
+      ],
+      "dbp": [
+        70,
+        88
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "心房顫動多年，未規則抗凝。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩年前胃潰瘍出血住院。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "近半年跌倒兩次，無頭部重傷。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "服用止痛藥緩解膝痛。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛或明顯呼吸困難。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "脈搏不規則，心率控制尚可。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無黑便。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "步態不穩，意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚瘀青，黏膜略蒼白。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p03-21-af-bleeding-laao-d1",
+      "name": "心房顫動合併快速心室反應",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-21-af-bleeding-laao-d2",
+      "name": "消化性潰瘍再出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-21-af-bleeding-laao-d3",
+      "name": "腦出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-21-af-bleeding-laao-d4",
+      "name": "貧血導致頭暈",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p03-21-af-bleeding-laao-diagnosis",
+    "name": "心房顫動高出血風險之抗凝與左心耳封堵轉介決策",
+    "englishName": "Anticoagulation versus left atrial appendage occlusion referral in AF with high bleeding risk",
+    "keyClues": [
+      "中風與出血風險同時高，需處理可修正出血因子",
+      "跌倒本身通常不是拒絕抗凝的唯一理由",
+      "左心耳封堵需專科評估適應症與程序風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "心電圖",
+      "category": "cardiology",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "心房顫動，心室率控制中。",
+      "interpretation": "確認心律。"
+    },
+    {
+      "id": "test-2",
+      "name": "血紅素與鐵質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "輕度貧血。",
+      "interpretation": "出血評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能與肝功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "time": "即時",
+      "result": "腎功能中度下降。",
+      "interpretation": "抗凝藥選擇依據。"
+    },
+    {
+      "id": "test-4",
+      "name": "胃鏡追蹤評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 15,
+      "time": "即時",
+      "result": "潰瘍已癒合，幽門螺旋桿菌已治療。",
+      "interpretation": "可修正出血因子。"
+    },
+    {
+      "id": "test-5",
+      "name": "跌倒與用藥評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 20,
+      "time": "即時",
+      "result": "NSAID與鎮靜藥增加風險。",
+      "interpretation": "降低出血與跌倒。"
+    },
+    {
+      "id": "test-6",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "time": "即時",
+      "result": "左心房擴大；經胸超音波不能排除左心耳血栓。",
+      "interpretation": "結構評估；封堵前需經食道超音波或電腦斷層評估左心耳解剖與血栓。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "量化中風與出血風險並處理NSAID、血壓與酒精等可修正因子",
+      "與病人討論抗凝效益、出血代價與封堵轉介選項",
+      "安排胃腸與心臟專科共同評估",
+      "先停用或替代NSAID、控制血壓、評估酒精與貧血原因，並討論胃腸保護",
+      "說明左心耳封堵後仍需一段期間抗血栓治療，且有心包積液、裝置血栓與殘餘滲漏等程序風險"
+    ],
+    "disposition": "門診加速決策；出血或神經症狀立即急診。",
+    "avoid": [
+      "避免只因跌倒就完全不預防中風",
+      "避免抗凝合併NSAID未加保護評估",
+      "避免把跌倒或單次已處理的潰瘍出血直接等同於終身抗凝禁忌"
+    ],
+    "consultation": [
+      "心臟科",
+      "胃腸科",
+      "老年醫學"
+    ],
+    "followUp": [
+      "血紅素、腎功能與出血症狀追蹤",
+      "跌倒預防與居家安全評估"
+    ],
+    "redFlags": [
+      "黑便嘔血或頭暈蒼白",
+      "單側無力言語不清",
+      "跌倒頭部撞擊後頭痛嘔吐"
+    ]
+  },
+  "explanation": "高出血風險不是簡單停抗凝；修正可逆因子、共享決策與專科轉介能同時降低中風與出血。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2023 Guideline for Diagnosis and Management of Atrial Fibrillation: Key Perspectives",
+      "publisher": "American College of Cardiology",
+      "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2023/11/27/19/46/2023-acc-guideline-for-af-gl-af",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01（AI專家審核，非真人人工醫學審核）。專科視角：心臟科＋腸胃科＋老年醫學。初審：revise→pass（修正後複審通過）。修正：L4複審：來源為舊AF指引、經胸超音波誤述可排除左心耳血栓；補可修正出血因子與封堵後抗血栓。來源：換ACC 2023 AF指引重點，美國來源直接支持左心耳封堵決策。理由：高卒中風險、消化道出血、跌倒與NSAID衝突構成L4。"
+  }
+}

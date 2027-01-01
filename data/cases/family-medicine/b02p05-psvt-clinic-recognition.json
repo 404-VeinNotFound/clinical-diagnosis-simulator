@@ -1,0 +1,275 @@
+{
+  "id": "b02p05-psvt-clinic-recognition",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "診所心跳突然一百八",
+  "chiefComplaint": "坐著突然心悸頭暈，心跳快到量不出來。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "PSVT",
+    "心悸",
+    "轉送"
+  ],
+  "patient": {
+    "ageRange": [
+      28,
+      50
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家醫診所候診時突發心悸，初步心電圖疑陣發性上心室頻脈。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.1
+      ],
+      "hr": [
+        168,
+        196
+      ],
+      "sbp": [
+        104,
+        132
+      ],
+      "dbp": [
+        62,
+        84
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "十分鐘前突發心悸頭暈，無胸痛。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "過去偶有短暫心悸自行停止。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "咖啡與睡眠不足，否認毒品。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無已知心臟病。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "輕微喘，無昏厥。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快規則，血壓尚可，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，焦慮。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚溫暖，無水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-psvt-clinic-recognition-d1",
+      "name": "心房顫動快速心室反應",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-psvt-clinic-recognition-d2",
+      "name": "心室頻脈",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-psvt-clinic-recognition-d3",
+      "name": "甲狀腺毒症",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-psvt-clinic-recognition-d4",
+      "name": "恐慌發作",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-psvt-clinic-recognition-dx",
+    "name": "診所突發陣發性上心室頻脈的辨識與轉送決策",
+    "englishName": "Recognition and transfer decision for paroxysmal supraventricular tachycardia in clinic",
+    "keyClues": [
+      "突發突止心悸與窄QRS規則頻脈",
+      "先評估血壓、胸痛、意識與心衰徵象",
+      "迷走神經刺激與儘速轉送監測並重"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "十二導程心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "窄QRS規則頻脈約180次/分，未見明顯P波。",
+      "interpretation": "支持PSVT，需與其他窄QRS頻脈區分。"
+    },
+    {
+      "id": "test-2",
+      "name": "血壓與灌流評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血壓穩定，無胸痛或意識改變。",
+      "interpretation": "決定是否立即電擊轉送或藥物前處置。"
+    },
+    {
+      "id": "test-3",
+      "name": "血糖與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血糖正常，鉀鎂待回。",
+      "interpretation": "排除誘發因子。"
+    },
+    {
+      "id": "test-4",
+      "name": "甲狀腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "安排抽血待回。",
+      "interpretation": "甲亢可誘發心律不整。"
+    },
+    {
+      "id": "test-5",
+      "name": "藥物與物質核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "大量咖啡與感冒藥含刺激成分。",
+      "interpretation": "可修正誘因。"
+    },
+    {
+      "id": "test-6",
+      "name": "心臟超音波安排",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "轉院後評估結構。",
+      "interpretation": "排除結構性心臟病。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即監測血壓血氧、建立靜脈通路並安排救護轉送",
+      "血壓穩定時在持續監測下嘗試改良式Valsalva並全程記錄心電圖；adenosine僅在有監測與急救能力、確認禁忌後於急診等適當場域使用",
+      "若低血壓胸痛意識改變，依急救流程同步電擊並儘速送醫"
+    ],
+    "disposition": "診所穩定後轉急診監測與治療；不可自行騎車離開。",
+    "avoid": [
+      "避免未記錄心電圖就只當恐慌安撫",
+      "避免血流不穩時延誤電擊與轉送",
+      "避免在診所無監測急救設備時延誤轉送只為給藥"
+    ],
+    "consultation": [
+      "急診醫學科",
+      "心臟科"
+    ],
+    "followUp": [
+      "急診後安排心律評估與誘因衛教",
+      "反覆發作討論電燒治療"
+    ],
+    "redFlags": [
+      "胸痛昏厥或血壓下降",
+      "喘加重或意識改變",
+      "心悸持續不止"
+    ]
+  },
+  "explanation": "診所遇突發規則窄QRS頻脈，先看灌流、記錄心電圖、迷走刺激並安排監測轉送。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "陣發性上心室性心律不整治療指引",
+      "publisher": "Taiwan Society of Emergency Medicine",
+      "url": "http://imohw.tmu.edu.tw/idohtmu/wp-content/uploads/2013/04/15%E9%99%A3%E7%99%BC%E6%80%A7%E4%B8%8A%E5%BF%83%E5%AE%A4%E6%80%A7%E5%BF%83%E5%BE%8B%E4%B8%8D%E6%95%B4%E8%87%A8%E5%BA%8A%E8%A8%BA%E7%99%82%E6%8C%87%E5%BC%95.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: revise→pass: modified Valsalva with monitoring/ECG recording, adenosine only in monitored setting, unstable synchronized cardioversion/transfer; Taiwan PSVT guideline direct though older, core sequence unchanged. Not human-reviewed."
+  }
+}

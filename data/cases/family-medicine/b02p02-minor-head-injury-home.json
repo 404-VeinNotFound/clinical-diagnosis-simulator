@@ -1,0 +1,273 @@
+{
+  "id": "b02p02-minor-head-injury-home",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "撞到頭後想回家",
+  "chiefComplaint": "跌倒撞頭短暫頭暈，現在清醒想回家。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "頭部外傷",
+    "腦震盪",
+    "返家衛教"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      60
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家醫／急診請你判斷影像與返家觀察條件。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "騎車跌倒撞到頭，戴安全帽。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "短暫頭暈噁心，無昏迷或抽搐。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無反覆嘔吐、耳鼻流液。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "未服用抗凝藥。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "頸部輕痠，無手腳麻無力。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "意識清楚，GCS 15。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "頭皮血腫，無耳後瘀青。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "瞳孔對稱，肢體力量正常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "頸部活動輕痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p02-minor-head-injury-home-d1",
+      "name": "顱內出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-minor-head-injury-home-d2",
+      "name": "顱骨骨折",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-minor-head-injury-home-d3",
+      "name": "頸椎損傷",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-minor-head-injury-home-d4",
+      "name": "腦震盪後症候群",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p02-minor-head-injury-home-dx",
+    "name": "輕度頭部外傷／腦震盪",
+    "englishName": "Minor head injury / concussion",
+    "keyClues": [
+      "撞擊後頭痛頭暈、短暫意識混亂",
+      "需評估嘔吐、抗凝藥、年齡與神經徵象",
+      "返家需有人觀察與明確回診警訊"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "神經學檢查",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無局部缺損。",
+      "interpretation": "低風險但需觀察。"
+    },
+    {
+      "id": "test-2",
+      "name": "頭部CT決策",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無高風險因子（年齡<65、無反覆嘔吐、無疑似顱骨骨折、非危險機轉），經風險評估未安排CT，留觀神經症狀。",
+      "interpretation": "低風險可觀察返家並給警訊衛教；出現紅旗立即CT。"
+    },
+    {
+      "id": "test-3",
+      "name": "頸椎評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無中線壓痛與神經症狀。",
+      "interpretation": "低風險。"
+    },
+    {
+      "id": "test-4",
+      "name": "用藥與酒精史",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無抗凝藥，未飲酒。",
+      "interpretation": "出血風險較低。"
+    },
+    {
+      "id": "test-5",
+      "name": "症狀評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "頭痛輕微，噁心改善。",
+      "interpretation": "可觀察。"
+    },
+    {
+      "id": "test-6",
+      "name": "返家支持",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "家人可陪伴24小時。",
+      "interpretation": "符合返家條件。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依紅旗與風險決定頭部CT，觀察意識、嘔吐與神經症狀",
+      "返家需成人陪伴、避免酒精鎮靜藥與駕駛／接觸性運動，逐步恢復活動",
+      "給予書面頭部外傷返家衛教與回診時機"
+    ],
+    "disposition": "觀察後返家或留院，視影像與症狀。",
+    "avoid": [
+      "避免無人陪伴就返家睡覺不觀察",
+      "避免症狀未清就回球場"
+    ],
+    "consultation": [
+      "急診醫學科",
+      "神經外科"
+    ],
+    "followUp": [
+      "24–72小時症狀追蹤",
+      "腦震盪症狀持續時回診"
+    ],
+    "redFlags": [
+      "反覆嘔吐、頭痛加劇",
+      "嗜睡叫不醒、抽搐",
+      "手腳無力、說話不清、耳鼻流液"
+    ]
+  },
+  "explanation": "衛福部基隆醫院頭部外傷返家衛教強調觀察與警訊。低風險可返家，但需陪伴與明確回診指示。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "頭部外傷患者急診返家衛教單",
+      "publisher": "衛生福利部基隆醫院",
+      "url": "https://www.kln.mohw.gov.tw/?aid=509&pid=0&page_name=detail&iid=1497&textStyle=f_large",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (急診／家醫 perspective; not human review): revise→pass. 年齡含≥65高風險卻稱低風險、CT結果含糊；年齡改20–60並定版未安排CT之風險評估。GCS 15、無抗凝、家人陪伴，返家觀察警訊與頸椎評估完整。Difficulty L1 / emergency appropriate."
+  }
+}

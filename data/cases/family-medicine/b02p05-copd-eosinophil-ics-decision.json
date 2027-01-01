@@ -1,0 +1,274 @@
+{
+  "id": "b02p05-copd-eosinophil-ics-decision",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "肺阻塞常惡化，加吸入類固醇會不會肺炎",
+  "chiefComplaint": "每年住院兩次，醫生說血球某項高，加藥怕肺炎。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "chronic-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "COPD",
+    "嗜酸性球",
+    "吸入類固醇"
+  ],
+  "patient": {
+    "ageRange": [
+      62,
+      80
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家醫門診COPD頻繁惡化，討論嗜酸性球導向吸入類固醇決策。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.1
+      ],
+      "hr": [
+        84,
+        106
+      ],
+      "sbp": [
+        122,
+        146
+      ],
+      "dbp": [
+        70,
+        90
+      ],
+      "spo2": [
+        92,
+        97
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "咳痰喘多年，去年兩次惡化住院。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "抽菸已戒，吸入藥常忘記。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "曾肺炎一次，怕類固醇。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無咳血，體重穩定。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "走路喘，夜間偶醒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸稍快，肺部喘鳴與痰音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無杵狀指，下肢輕腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-copd-eosinophil-ics-decision-d1",
+      "name": "氣喘COPD重疊",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-copd-eosinophil-ics-decision-d2",
+      "name": "支氣管擴張症",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-copd-eosinophil-ics-decision-d3",
+      "name": "心臟衰竭",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-copd-eosinophil-ics-decision-d4",
+      "name": "肺結核",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-copd-eosinophil-ics-decision-dx",
+    "name": "慢性阻塞性肺病頻繁惡化之嗜酸性球導向吸入類固醇決策",
+    "englishName": "Eosinophil-guided inhaled corticosteroid decision in frequently exacerbating COPD",
+    "keyClues": [
+      "頻繁惡化與嗜酸性球高者較可能受益於ICS",
+      "ICS增加肺炎風險需權衡",
+      "先優化長效支氣管擴張、疫苗與吸入技巧"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "肺量計",
+      "category": "pulmonary-function",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "阻塞型且支氣管擴張後仍低於正常。",
+      "interpretation": "確認COPD與嚴重度。"
+    },
+    {
+      "id": "test-2",
+      "name": "血嗜酸性球",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "嗜酸性球偏高且多次一致。",
+      "interpretation": "支持ICS可能減少惡化。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肺氣腫變化，無新浸潤或空洞。",
+      "interpretation": "排除肺炎與結核活動。"
+    },
+    {
+      "id": "test-4",
+      "name": "吸入技巧與順從性",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "吸入後未屏氣，領藥不規律。",
+      "interpretation": "先修正再判定治療失敗。"
+    },
+    {
+      "id": "test-5",
+      "name": "疫苗與暴露評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "流感與肺炎疫苗未完整。",
+      "interpretation": "預防惡化重要措施。"
+    },
+    {
+      "id": "test-6",
+      "name": "心臟評估",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "BNP輕升，心電圖右心負荷。",
+      "interpretation": "共病影響喘的判讀。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "優化長效支氣管擴張治療、技巧與肺復健並補疫苗",
+      "依惡化史與嗜酸性球共享決策加入ICS並告知肺炎警訊",
+      "戒菸維持、行動計畫與惡化早期治療教育"
+    ],
+    "disposition": "家醫門診追蹤，必要時轉胸腔科；惡化喘加重儘速就醫。",
+    "avoid": [
+      "避免只加ICS不處理技巧順從性與疫苗",
+      "避免嗜酸性球低且肺炎反覆者盲目長期ICS"
+    ],
+    "consultation": [
+      "胸腔科",
+      "藥師"
+    ],
+    "followUp": [
+      "三個月評估惡化、肺炎與吸入技巧",
+      "追蹤肺功能與運動耐力"
+    ],
+    "redFlags": [
+      "喘加重說話困難",
+      "發燒咳黃痰胸痛",
+      "咳血或血氧下降"
+    ]
+  },
+  "explanation": "COPD加ICS不是人人適合；惡化史、嗜酸性球與肺炎風險要一起權衡。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Update on guidelines for the treatment of COPD in Taiwan using evidence and GRADE system-based recommendations",
+      "publisher": "Journal of the Formosan Medical Association",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34210585/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: revise→pass: canonical Taiwan COPD guideline PubMed record replaces metadata page. Not human-reviewed."
+  }
+}

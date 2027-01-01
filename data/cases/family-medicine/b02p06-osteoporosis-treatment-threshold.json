@@ -1,0 +1,277 @@
+{
+  "id": "b02p06-osteoporosis-treatment-threshold",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "骨密度低，要吃藥還是補鈣就好",
+  "chiefComplaint": "停經後健檢DXA T值-2.6，無骨折，詢問治療必要性。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "screening",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "骨質疏鬆",
+    "FRAX",
+    "跌倒預防"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      75
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家醫門診病患帶來骨密度報告，擔心藥物副作用。",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.9
+      ],
+      "hr": [
+        62,
+        84
+      ],
+      "sbp": [
+        108,
+        132
+      ],
+      "dbp": [
+        62,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        12,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "無背痛或骨折，身高略縮短。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "停經八年，未用荷爾蒙。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "母親髖部骨折。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "少曬太陽，乳製品攝取少。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "偶爾跌倒無受傷。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "駝背輕微，無脊椎壓痛。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "步態穩定，肌力尚可。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "甲狀腺無腫大。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "血壓正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p06-osteoporosis-treatment-threshold-d1",
+      "name": "多發性骨髓瘤",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-osteoporosis-treatment-threshold-d2",
+      "name": "甲狀腺亢進",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p06-osteoporosis-treatment-threshold-d3",
+      "name": "維生素D缺乏骨軟化",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p06-osteoporosis-treatment-threshold-d4",
+      "name": "轉移性骨病變",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p06-osteoporosis-treatment-threshold-dx",
+    "name": "停經後骨質疏鬆治療門檻決策",
+    "englishName": "Treatment threshold decision in postmenopausal osteoporosis",
+    "keyClues": [
+      "DXA達骨質疏鬆且FRAX骨折風險高",
+      "需排除繼發性原因並評估跌倒",
+      "藥物治療合併鈣、維生素D、運動與跌倒預防"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "DXA與FRAX",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "股骨頸T值-2.6，十年髖骨折風險高。",
+      "interpretation": "達藥物治療門檻。"
+    },
+    {
+      "id": "test-2",
+      "name": "鈣、磷、維生素D、PTH",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "維生素D不足，鈣正常。",
+      "interpretation": "補充並排除骨軟化。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能與TSH",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "正常。",
+      "interpretation": "繼發性原因篩檢。"
+    },
+    {
+      "id": "test-4",
+      "name": "脊椎影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無明顯壓迫骨折。",
+      "interpretation": "基準評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "跌倒與用藥評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "安眠藥偶用，居家照明差。",
+      "interpretation": "跌倒預防重點。"
+    },
+    {
+      "id": "test-6",
+      "name": "牙科評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無近期拔牙計畫。",
+      "interpretation": "抗骨吸收藥前評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依骨折風險啟動骨鬆藥物並說明療程與藥物假期概念",
+      "補充鈣與維生素D，阻力與平衡運動",
+      "居家跌倒預防與視力用藥回顧",
+      "股骨頸T-score −2.6已達骨質疏鬆症診斷與治療評估門檻；FRAX用於整體風險溝通，不需等待其分類才轉介治療"
+    ],
+    "disposition": "門診追蹤；新背痛或跌倒骨折急診評估。",
+    "avoid": [
+      "避免只補鈣就忽略高骨折風險",
+      "避免未評估牙科腎功能就用藥"
+    ],
+    "consultation": [
+      "內分泌科",
+      "復健科",
+      "牙科"
+    ],
+    "followUp": [
+      "一年DXA與身高追蹤",
+      "維生素D與腎功能追蹤"
+    ],
+    "redFlags": [
+      "突發背痛",
+      "跌倒無法負重",
+      "大腿疼痛（長期用藥後）"
+    ]
+  },
+  "explanation": "治療決策看DXA加FRAX與跌倒風險，而非只看年齡；藥物與非藥物措施需同時進行。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2023 台灣成人骨質疏鬆症防治之共識及指引",
+      "publisher": "中華民國骨質疏鬆症學會",
+      "url": "https://www.toa1997.org.tw/download/files/2023%E5%8F%B0%E7%81%A3%E6%88%90%E4%BA%BA%E9%AA%A8%E8%B3%AA%E7%96%8F%E9%AC%86%E7%97%87%E9%98%B2%E6%B2%BB%E4%B9%8B%E5%85%B1%E8%AD%98%E5%8F%8A%E6%8C%87%E5%BC%95_20230726_%E7%A2%BA%E8%AA%8D%E7%89%88(%E5%90%AB%E5%B0%81%E9%9D%A2).pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source",
+      "notes": "AI expert review 2027-01-01：來源與本案診斷、關鍵檢查及處置原則直接對應；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI專家審核（非真人醫師、非人工醫學審核）2027-01-01。初審：revise→pass。專科視角：endocrinology。依逐案表修正來源、難度／專科、檢查或處置精確度後複審。一致性、must-not-miss、洩漏、檢查、處置、五地區來源、難度專科與重複決策點複審通過。"
+  }
+}

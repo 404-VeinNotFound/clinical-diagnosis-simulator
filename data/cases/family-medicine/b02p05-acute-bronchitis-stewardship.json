@@ -1,0 +1,274 @@
+{
+  "id": "b02p05-acute-bronchitis-stewardship",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "咳一週要求抗生素，怕變肺炎",
+  "chiefComplaint": "咳到睡不著，之前吃抗生素就好，這次也要開。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "pulmonology",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "急性支氣管炎",
+    "抗生素合理使用",
+    "咳嗽"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      55
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家醫門診急性咳嗽病人要求抗生素，評估是否為急性支氣管炎與警訊。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.4
+      ],
+      "hr": [
+        76,
+        98
+      ],
+      "sbp": [
+        112,
+        138
+      ],
+      "dbp": [
+        66,
+        86
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "感冒後咳一週，痰黃，夜咳明顯。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "無慢性肺病，體溫正常。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "堅信抗生素有效，要求開立。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "同事感冒，無結核接觸。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛喘或咳血。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸平穩，肺部散在痰音無囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "咽喉輕紅，無疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-acute-bronchitis-stewardship-d1",
+      "name": "社區型肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-acute-bronchitis-stewardship-d2",
+      "name": "氣喘惡化",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-acute-bronchitis-stewardship-d3",
+      "name": "百日咳",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-acute-bronchitis-stewardship-d4",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-acute-bronchitis-stewardship-dx",
+    "name": "急性支氣管炎抗生素合理使用與肺炎警訊評估",
+    "englishName": "Antimicrobial stewardship in acute bronchitis and pneumonia red-flag assessment",
+    "keyClues": [
+      "多數急性支氣管炎為病毒性，抗生素效益低",
+      "痰色不單獨決定細菌感染",
+      "需篩檢肺炎、氣喘與百日咳等警訊"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "生命徵象與血氧",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "體溫正常，血氧正常，呼吸不快。",
+      "interpretation": "不支持肺炎重症。"
+    },
+    {
+      "id": "test-2",
+      "name": "胸部聽診與影像決策",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無局灶囉音或叩診濁音。",
+      "interpretation": "低風險時不需常規X光。"
+    },
+    {
+      "id": "test-3",
+      "name": "咳嗽特徵評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無陣發性咳到嘔吐或 whoop。",
+      "interpretation": "百日咳可能性低但需追蹤。"
+    },
+    {
+      "id": "test-4",
+      "name": "流感與新冠快篩",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "陰性。",
+      "interpretation": "病毒原因仍常見。"
+    },
+    {
+      "id": "test-5",
+      "name": "藥物與過敏核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "過去抗生素曾腹瀉。",
+      "interpretation": "抗生素副作用與困難梭菌風險。"
+    },
+    {
+      "id": "test-6",
+      "name": "吸菸與暴露評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "不抽菸，工作粉塵少。",
+      "interpretation": "減少刺激因子。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "說明病毒性支氣管炎病程與抗生素效益風險，提供症狀治療",
+      "給予明確回診警訊與若惡化再評估計畫",
+      "衛教止咳藥、蜂蜜、補水與避免刺激物"
+    ],
+    "disposition": "家醫門診追蹤；發燒喘胸痛或咳血立即回診。",
+    "avoid": [
+      "避免只因痰黃就開抗生素",
+      "避免未篩檢肺炎警訊就安撫離開"
+    ],
+    "consultation": [
+      "家醫科"
+    ],
+    "followUp": [
+      "一週未改善或惡化回診",
+      "記錄體溫與呼吸症狀"
+    ],
+    "redFlags": [
+      "高燒寒顫或喘",
+      "胸痛咳血",
+      "咳超過三週或體重下降"
+    ]
+  },
+  "explanation": "急性支氣管炎多不需抗生素，重點是排除肺炎並給清楚的安全網。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Guidelines for the management of adult lower respiratory tract infections - Summary",
+      "publisher": "European Respiratory Society / European Society of Clinical Microbiology and Infectious Diseases",
+      "url": "https://doi.org/10.1111/j.1469-0691.2011.03602.x",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: revise→pass: generic ECDC document replaced with ERS/ESCMID adult LRTI guideline covering acute bronchitis. Not human-reviewed."
+  }
+}

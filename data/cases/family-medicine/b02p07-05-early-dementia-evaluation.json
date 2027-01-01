@@ -1,0 +1,274 @@
+{
+  "id": "b02p07-05-early-dementia-evaluation",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "忘記繳費單放在哪",
+  "chiefComplaint": "家屬發現長者重複提問、迷路一次，擔心失智。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "neurology",
+  "secondarySpecialties": [
+    "psychiatry"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "chronic-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "失智評估",
+    "認知障礙",
+    "可逆原因"
+  ],
+  "patient": {
+    "ageRange": [
+      68,
+      82
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家屬發現長者重複提問、迷路一次，擔心失智。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "半年來重複提問、忘記繳費，近日在熟悉市場迷路。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "症狀逐漸進展，無突然惡化。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓服藥中，近期新增安眠藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無頭部外傷，飲酒少量。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "睡眠差、興趣降低，無幻覺或步態異常。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定，心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，定向感部分缺損，無局灶缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚與四肢無異常，步態穩定。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p07-05-early-dementia-evaluation-d1",
+      "name": "譫妄",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-05-early-dementia-evaluation-d2",
+      "name": "憂鬱症假性失智",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p07-05-early-dementia-evaluation-d3",
+      "name": "甲狀腺低下",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p07-05-early-dementia-evaluation-d4",
+      "name": "正常老化",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p07-05-early-dementia-evaluation-dx",
+    "name": "早期認知障礙之失智評估與可逆原因排除",
+    "englishName": "Early cognitive impairment: dementia evaluation and reversible causes",
+    "keyClues": [
+      "記憶與執行功能逐漸下降影響日常",
+      "病程緩慢、無急性混亂",
+      "需排除憂鬱、藥物與代謝原因"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "認知測驗",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "MoCA 20/30，延遲回憶與執行功能較差。",
+      "interpretation": "符合輕度至中度認知障礙，需追蹤。"
+    },
+    {
+      "id": "test-2",
+      "name": "憂鬱與睡眠評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "憂鬱量表輕度，睡眠片段化。",
+      "interpretation": "憂鬱與失眠可加重認知表現。"
+    },
+    {
+      "id": "test-3",
+      "name": "甲狀腺與B12",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "TSH與維生素B12正常。",
+      "interpretation": "排除常見可逆原因。"
+    },
+    {
+      "id": "test-4",
+      "name": "用藥回顧",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "安眠藥具抗膽鹼作用。",
+      "interpretation": "可能加重記憶問題，考慮減藥。"
+    },
+    {
+      "id": "test-5",
+      "name": "腦部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "輕度海馬萎縮，無腫瘤或水腦。",
+      "interpretation": "不支持可手術病灶。"
+    },
+    {
+      "id": "test-6",
+      "name": "日常功能評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "需提醒繳費與服藥，基本自理尚可。",
+      "interpretation": "功能受影響，符合失智評估門檻。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "建立認知、功能、情緒與用藥完整評估，排除可逆原因",
+      "調整抗膽鹼與鎮靜藥物，衛教睡眠、運動與血管風險控制",
+      "安排神經科/失智門診追蹤與家屬照護計畫"
+    ],
+    "disposition": "家庭醫學門診追蹤，必要時轉介神經科與心理評估。",
+    "avoid": [
+      "避免單次測驗就下失智診斷",
+      "避免忽略憂鬱、睡眠與藥物因素"
+    ],
+    "consultation": [
+      "神經科",
+      "精神科",
+      "藥師"
+    ],
+    "followUp": [
+      "三至六個月重複認知與功能評估",
+      "家屬照護與安全計畫"
+    ],
+    "redFlags": [
+      "急性混亂或嗜睡",
+      "跌倒、走失或用藥錯誤",
+      "情緒惡化或自傷念頭"
+    ]
+  },
+  "explanation": "早期認知下降需同時評估功能、情緒、藥物與可逆代謝原因，避免過早標籤化並建立追蹤計畫。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Clinical Practice Guideline for Dementia (Diagnosis and Evaluation): 2021 Revised Edition",
+      "publisher": "Korean Dementia Association",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8811204/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer)"
+    ],
+    "notes": "AI expert review 2027-01-01: pass. See docs/reviews/batch-02-part-07.md. Not human-reviewed."
+  }
+}

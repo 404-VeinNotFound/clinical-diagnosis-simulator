@@ -1,0 +1,278 @@
+{
+  "id": "b02p03-13-transfusion-iron-overload",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "長期輸血後鐵質過高",
+  "chiefComplaint": "地中海貧血長期輸血，鐵蛋白很高，擔心心臟與肝臟。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "hematology-oncology",
+  "secondarySpecialties": [
+    "cardiology",
+    "gastroenterology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "chronic-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "鐵質沉積",
+    "螯合治療",
+    "地中海貧血"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      50
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "門診病人定期輸血，帶來鐵蛋白報告詢問螯合治療。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "重型地中海貧血定期輸血多年。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "近期疲倦，運動耐受下降。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "曾斷續使用鐵螯合藥物。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無胸痛或明顯呼吸困難。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無黃疸或腹水。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定，心肺聽診正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "肝脾腫大，腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚色素沉著，下肢無水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p03-13-transfusion-iron-overload-d1",
+      "name": "發炎導致鐵蛋白升高",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p03-13-transfusion-iron-overload-d2",
+      "name": "病毒性肝炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-13-transfusion-iron-overload-d3",
+      "name": "心臟衰竭",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-13-transfusion-iron-overload-d4",
+      "name": "內分泌功能低下",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p03-13-transfusion-iron-overload-diagnosis",
+    "name": "輸血相關鐵質沉積之螯合治療評估",
+    "englishName": "Chelation assessment for transfusion-induced iron overload",
+    "keyClues": [
+      "長期輸血累積鐵質，鐵蛋白持續升高",
+      "需評估肝臟與心臟鐵沉積而非只看鐵蛋白",
+      "螯合治療需監測腎功能、聽力視力與順從性"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "鐵蛋白趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "鐵蛋白持續明顯升高。",
+      "interpretation": "提示鐵負荷但受發炎影響。"
+    },
+    {
+      "id": "test-2",
+      "name": "肝臟鐵質磁振造影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "肝鐵濃度升高。",
+      "interpretation": "量化沉積程度。"
+    },
+    {
+      "id": "test-3",
+      "name": "心臟磁振造影T2星號",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "time": "即時",
+      "result": "心肌鐵沉積待評估。",
+      "interpretation": "心臟風險分層。"
+    },
+    {
+      "id": "test-4",
+      "name": "肝功能與病毒篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "time": "即時",
+      "result": "轉氨酶輕升，病毒篩檢陰性。",
+      "interpretation": "排除其他肝病。"
+    },
+    {
+      "id": "test-5",
+      "name": "內分泌評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "time": "即時",
+      "result": "血糖與甲狀腺功能追蹤中。",
+      "interpretation": "鐵沉積可影響內分泌。"
+    },
+    {
+      "id": "test-6",
+      "name": "腎功能與聽力視力",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 25,
+      "time": "即時",
+      "result": "作為螯合藥物安全基礎。",
+      "interpretation": "長期監測需求。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "量化肝心鐵沉積並檢視輸血總量與螯合順從性",
+      "依沉積程度調整螯合策略並衛教副作用",
+      "安排心臟、肝臟與內分泌追蹤",
+      "依螯合藥種類監測腎功能、血球、聽力視力與腸胃副作用，發燒時依藥物警訊提前就醫"
+    ],
+    "disposition": "血液科門診長期追蹤，心臟症狀時加速評估。",
+    "avoid": [
+      "避免只以單次鐵蛋白決定治療強度",
+      "避免自行停用螯合藥物",
+      "避免在鐵負荷仍高時因疲倦或不便自行中斷螯合治療"
+    ],
+    "consultation": [
+      "血液科",
+      "心臟科",
+      "肝膽科"
+    ],
+    "followUp": [
+      "定期鐵蛋白、肝心影像與器官功能",
+      "螯合藥物副作用監測"
+    ],
+    "redFlags": [
+      "胸痛呼吸困難或心悸",
+      "黃疸腹水或意識改變",
+      "尿量減少或聽力視力變化"
+    ]
+  },
+  "explanation": "輸血鐵沉積的風險在器官而非數字本身；影像量化與順從性支持決定螯合成效。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Korean Guideline for Iron Chelation Therapy in Transfusion-Induced Iron Overload",
+      "publisher": "Korean Society of Hematology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3835496/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01（AI專家審核，非真人人工醫學審核）。專科視角：血液腫瘤科。初審：revise→pass（修正後複審通過）。修正：螯合藥副作用監測不足；補腎、血球、聽力視力監測。來源：韓國鐵螯合指引直接對應，雖較舊仍為同地區直接來源。理由：輸血依賴型地中海貧血以器官MRI量化鐵負荷正確。"
+  }
+}

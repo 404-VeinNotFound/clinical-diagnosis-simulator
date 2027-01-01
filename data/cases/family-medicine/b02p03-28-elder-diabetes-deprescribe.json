@@ -1,0 +1,279 @@
+{
+  "id": "b02p03-28-elder-diabetes-deprescribe",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "高齡糖尿病常低血糖",
+  "chiefComplaint": "八十歲糖尿病服多種藥，半夜冒冷汗心悸。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "geriatrics",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "medication-related",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "高齡糖尿病",
+    "低血糖",
+    "去處方化"
+  ],
+  "patient": {
+    "ageRange": [
+      76,
+      90
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "門診高齡病人食慾不穩，家屬記錄多次低血糖。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37
+      ],
+      "hr": [
+        72,
+        92
+      ],
+      "sbp": [
+        124,
+        148
+      ],
+      "dbp": [
+        70,
+        88
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "半夜冒冷汗，進食後緩解。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "食慾差，晚餐常吃很少。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "服用多種降糖藥與胰島素。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "曾跌倒一次。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒或胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，認知輕度下降。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "足部感覺下降，無潰瘍。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p03-28-elder-diabetes-deprescribe-d1",
+      "name": "胰島素瘤",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-28-elder-diabetes-deprescribe-d2",
+      "name": "腎上腺功能不足",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-28-elder-diabetes-deprescribe-d3",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-28-elder-diabetes-deprescribe-d4",
+      "name": "心律不整",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p03-28-elder-diabetes-deprescribe-diagnosis",
+    "name": "高齡糖尿病低血糖風險與去處方化決策",
+    "englishName": "Hypoglycemia risk and deprescribing in older adults with diabetes",
+    "keyClues": [
+      "低血糖與衰弱、腎功能下降、進食不穩相關",
+      "HbA1c目標需依功能與共病放寬",
+      "磺醯尿素與胰島素複雜療程增加風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血糖紀錄",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "多次低血糖，尤其夜間。",
+      "interpretation": "治療過強證據。"
+    },
+    {
+      "id": "test-2",
+      "name": "HbA1c",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "time": "即時",
+      "result": "接近或低於嚴格目標。",
+      "interpretation": "目標需放寬評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "time": "即時",
+      "result": "中度下降。",
+      "interpretation": "藥物清除受影響。"
+    },
+    {
+      "id": "test-4",
+      "name": "用藥核對",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "低血糖風險藥物疊加。",
+      "interpretation": "去處方化機會。"
+    },
+    {
+      "id": "test-5",
+      "name": "營養與衰弱評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 20,
+      "time": "即時",
+      "result": "體重下降肌力不足。",
+      "interpretation": "整體風險。"
+    },
+    {
+      "id": "test-6",
+      "name": "心電圖",
+      "category": "cardiology",
+      "priority": "useful",
+      "cost": 25,
+      "time": "即時",
+      "result": "無明顯缺血。",
+      "interpretation": "心悸鑑別。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "簡化降糖療程並設定個別化血糖目標",
+      "衛教低血糖處理與家屬應變",
+      "檢視進食、腎功能與其他藥物",
+      "優先減停或簡化磺醯尿素與複雜胰島素療程，教導家屬低血糖處理與何時就醫",
+      "評估駕駛安全、認知、進食穩定度與腎功能，設定含下限的個別化HbA1c目標"
+    ],
+    "disposition": "門診短期追蹤血糖紀錄與跌倒狀況。",
+    "avoid": [
+      "避免高齡衰弱仍追求過嚴HbA1c",
+      "避免低血糖後不調整療程"
+    ],
+    "consultation": [
+      "內分泌科",
+      "老年醫學",
+      "藥師",
+      "營養師"
+    ],
+    "followUp": [
+      "血糖紀錄與低血糖次數",
+      "腎功能、營養與功能追蹤"
+    ],
+    "redFlags": [
+      "意識混亂無法吞嚥",
+      "反覆低血糖或跌倒",
+      "發燒無法進食"
+    ]
+  },
+  "explanation": "高齡糖尿病治療的首要安全目標是避免低血糖；簡化療程與放寬目標常比加藥更重要。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Committee Report: Glycemic targets for elderly patients with diabetes",
+      "publisher": "Japan Diabetes Society / Japan Geriatrics Society",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5217949/",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01（AI專家審核，非真人人工醫學審核）。專科視角：內分泌科／老年醫學。初審：revise→pass（修正後複審通過）。修正：來源過廣；補低血糖、駕駛、認知與簡化療程。來源：換日本糖尿病學會／老年醫學會高齡血糖目標報告。理由：衰弱高齡者去處方與含下限目標正確。"
+  }
+}

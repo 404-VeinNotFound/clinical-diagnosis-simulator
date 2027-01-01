@@ -1,0 +1,275 @@
+{
+  "id": "b02p05-home-bp-technique",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "家裡血壓忽高忽低，是機器壞還是量錯",
+  "chiefComplaint": "診間正常，回家量有時高有時低，袖帶好像太小。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "screening",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "高血壓",
+    "居家血壓",
+    "白袍效應"
+  ],
+  "patient": {
+    "ageRange": [
+      52,
+      70
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家醫門診檢視居家血壓測量技巧，並區分白袍、隱匿性高血壓與量測誤差。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "診間血壓正常，居家紀錄波動大。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "量測前常喝咖啡、講話，袖帶偏小。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無胸痛頭痛，睡眠打鼾。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "家族高血壓，鹽攝取高。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "未服降壓藥，怕吃一輩子。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "診間血壓邊緣，心肺無異常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，腰圍偏大。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無水腫，皮膚正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-home-bp-technique-d1",
+      "name": "隱匿性高血壓",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-home-bp-technique-d2",
+      "name": "繼發性高血壓",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-home-bp-technique-d3",
+      "name": "甲狀腺亢進",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-home-bp-technique-d4",
+      "name": "睡眠呼吸中止",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-home-bp-technique-dx",
+    "name": "居家血壓測量技巧與白袍/隱匿性高血壓評估",
+    "englishName": "Home blood pressure technique and white-coat/masked hypertension assessment",
+    "keyClues": [
+      "正確袖帶、姿勢與休息時間影響判讀",
+      "居家平均比單次診間更能反映風險",
+      "白袍與隱匿性高血壓需居家或24小時監測"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "居家血壓紀錄檢視",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "量測時間不固定，單次高值多在活動後。",
+      "interpretation": "需標準化七天平均。"
+    },
+    {
+      "id": "test-2",
+      "name": "袖帶與姿勢檢查",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "袖帶太小，手臂未支撐，背部懸空。",
+      "interpretation": "技巧錯誤造成假性高值。"
+    },
+    {
+      "id": "test-3",
+      "name": "24小時血壓監測安排",
+      "category": "monitoring",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "評估白袍或隱匿性高血壓。",
+      "interpretation": "決定是否藥物治療。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎功能尿白蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "輕度白蛋白尿。",
+      "interpretation": "標的器官影響評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "血糖血脂心電圖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "血脂偏高，心電圖正常。",
+      "interpretation": "整體心血管風險。"
+    },
+    {
+      "id": "test-6",
+      "name": "睡眠呼吸中止篩檢",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "打鼾白天嗜睡。",
+      "interpretation": "高血壓共因評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "教導標準居家量測：休息五分鐘、正確袖帶、連量兩次記錄平均",
+      "低鹽、運動、體重與酒精管理並安排24小時監測確認",
+      "依居家平均與器官影響決定藥物治療",
+      "診間正常但居家有時偏高尚不能診斷白袍高血壓；已有白蛋白尿不可輕忽風險，須以標準化居家平均或24小時監測確認"
+    ],
+    "disposition": "家醫門診追蹤；血壓極高合併胸痛神經症狀立即就醫。",
+    "avoid": [
+      "避免依單次錯誤量測就開藥或停藥",
+      "避免只看診間正常忽略居家高值"
+    ],
+    "consultation": [
+      "家醫科",
+      "心臟科"
+    ],
+    "followUp": [
+      "兩週帶回標準化紀錄",
+      "追蹤腎功能與尿白蛋白"
+    ],
+    "redFlags": [
+      "胸痛喘或神經症狀",
+      "血壓極高頭痛視力模糊",
+      "下肢水腫尿量減少"
+    ]
+  },
+  "explanation": "血壓判讀先看量測技巧與居家平均，白袍與隱匿性高血壓都不能只靠診間一次。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2022 Guidelines of the Taiwan Society of Cardiology and the Taiwan Hypertension Society for the Management of Hypertension",
+      "publisher": "Acta Cardiologica Sinica / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9121756/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: revise→pass: retitled/reframed white-coat vs masked hypertension vs measurement error; albuminuria risk retained; Taiwan hypertension guideline direct. Not human-reviewed."
+  }
+}

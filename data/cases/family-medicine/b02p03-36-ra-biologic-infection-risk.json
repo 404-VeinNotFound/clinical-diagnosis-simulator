@@ -1,0 +1,276 @@
+{
+  "id": "b02p03-36-ra-biologic-infection-risk",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "關節炎治療升級擔心感染",
+  "chiefComplaint": "類風濕關節炎控制不佳，醫師建議生物製劑，擔心感染。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "rheumatology",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complex-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "類風濕關節炎",
+    "生物製劑",
+    "感染風險"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      75
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "門診病人關節腫痛持續，過去曾肺炎與帶狀疱疹。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "多處小關節腫痛晨僵。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "傳統藥物效果不足。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "曾肺炎住院與帶狀疱疹。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "服用低劑量類固醇。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無目前發燒咳嗽。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "手腕與掌指關節腫痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無疹，肺部聽診正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p03-36-ra-biologic-infection-risk-d1",
+      "name": "敗血性關節炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-36-ra-biologic-infection-risk-d2",
+      "name": "潛伏結核",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-36-ra-biologic-infection-risk-d3",
+      "name": "B型肝炎再活化",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-36-ra-biologic-infection-risk-d4",
+      "name": "骨關節炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p03-36-ra-biologic-infection-risk-diagnosis",
+    "name": "類風濕關節炎生物製劑感染風險與治療目標平衡",
+    "englishName": "Biologic DMARD infection risk versus disease control in rheumatoid arthritis",
+    "keyClues": [
+      "疾病活動造成關節破壞與功能喪失",
+      "感染史、年齡、類固醇與共病影響生物製劑選擇",
+      "篩檢與疫苗可降低可預防感染"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "疾病活動量表與CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "中重度活動。",
+      "interpretation": "升級治療理由。"
+    },
+    {
+      "id": "test-2",
+      "name": "關節影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "time": "即時",
+      "result": "骨侵蝕徵象。",
+      "interpretation": "結構損傷風險。"
+    },
+    {
+      "id": "test-3",
+      "name": "結核與肝炎篩檢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "time": "即時",
+      "result": "治療前完成。",
+      "interpretation": "感染預防。"
+    },
+    {
+      "id": "test-4",
+      "name": "全血球肝腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "time": "即時",
+      "result": "正常。",
+      "interpretation": "藥物安全。"
+    },
+    {
+      "id": "test-5",
+      "name": "疫苗狀態",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 20,
+      "time": "即時",
+      "result": "流感肺炎帶狀疱疹疫苗待安排。",
+      "interpretation": "降低感染。"
+    },
+    {
+      "id": "test-6",
+      "name": "感染史與共病評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 25,
+      "time": "即時",
+      "result": "糖尿病與肺病需核對。",
+      "interpretation": "藥物選擇。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "完成感染篩檢與疫苗規劃後選擇生物製劑",
+      "設定達標治療與類固醇減量計畫",
+      "衛教發燒、咳嗽、疹子時暫停與就醫原則",
+      "依既往肺炎、帶狀疱疹、肺病、糖尿病與類固醇劑量比較不同機轉生物製劑的感染風險，並訂定減類固醇計畫"
+    ],
+    "disposition": "門診風濕科追蹤，感染徵象提前回診。",
+    "avoid": [
+      "避免未篩檢即啟動生物製劑",
+      "避免長期類固醇取代疾病控制",
+      "避免只以關節症狀決定升級，忽略潛伏結核、B肝與疫苗狀態"
+    ],
+    "consultation": [
+      "風濕免疫科",
+      "感染科"
+    ],
+    "followUp": [
+      "關節活動、功能與實驗室監測",
+      "感染與疫苗紀錄追蹤"
+    ],
+    "redFlags": [
+      "發燒寒顫咳嗽呼吸困難",
+      "單一關節劇痛紅腫發燒",
+      "帶狀疱疹疹子或黃疸"
+    ]
+  },
+  "explanation": "生物製劑決策需同時看疾病破壞與感染風險；篩檢、疫苗與減類固醇能改善平衡。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The use of biological disease-modifying antirheumatic drugs for inflammatory arthritis in Korea: results of a Korean Expert Consensus",
+      "publisher": "Korean Association of Internal Medicine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6960050/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01（AI專家審核，非真人人工醫學審核）。專科視角：風濕免疫科。初審：revise→pass（修正後複審通過）。修正：篩檢priority錯誤；補依感染史比較機轉與減類固醇計畫。來源：韓國生物製劑專家共識直接對應。理由：藥物機轉選擇，與22案疫苗時機不同。"
+  }
+}
