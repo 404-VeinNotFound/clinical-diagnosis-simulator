@@ -1,0 +1,276 @@
+{
+  "id": "b02p07-35-kidney-failure-urgent-dialysis-conflict",
+  "version": 1,
+  "setting": "emergency",
+  "title": "鉀高又喘，透析來得及嗎",
+  "chiefComplaint": "末期腎病未透析，鉀6.8、肺水腫，血管通路未建立。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "critical-care",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腎衰竭",
+    "高鉀",
+    "緊急透析"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      82
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "末期腎病未透析，鉀6.8、肺水腫，血管通路未建立。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.2
+      ],
+      "hr": [
+        48,
+        72
+      ],
+      "sbp": [
+        150,
+        185
+      ],
+      "dbp": [
+        80,
+        105
+      ],
+      "spo2": [
+        86,
+        93
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "喘、無法平躺，尿量極少三天。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "已知末期腎病拒絕透析，今晨胸悶。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病高血壓，服用ACE抑制劑。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新感染接觸。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "噁心、搔癢、意識遲鈍。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓高、心跳慢，雙肺囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部膨脹輕，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "下肢水腫，皮膚蒼白。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p07-35-kidney-failure-urgent-dialysis-conflict-d1",
+      "name": "急性冠心症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-35-kidney-failure-urgent-dialysis-conflict-d2",
+      "name": "心衰竭惡化",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-35-kidney-failure-urgent-dialysis-conflict-d3",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-35-kidney-failure-urgent-dialysis-conflict-d4",
+      "name": "藥物造成高鉀",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p07-35-kidney-failure-urgent-dialysis-conflict-dx",
+    "name": "腎衰竭高鉀肺水腫之緊急透析衝突",
+    "englishName": "Kidney failure with hyperkalemia and pulmonary edema: urgent dialysis conflict",
+    "keyClues": [
+      "高鉀心電圖變化與代謝酸中毒",
+      "肺水腫需快速移除液體",
+      "臨時導管感染與血流動力不穩風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "心電圖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "高尖T波、QRS變寬。",
+      "interpretation": "高鉀心臟毒性。"
+    },
+    {
+      "id": "test-2",
+      "name": "鉀與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鉀6.8，嚴重代謝酸中毒。",
+      "interpretation": "需緊急降鉀與透析評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肺水腫與肋膜積液。",
+      "interpretation": "液體過量。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎功能與尿毒指標",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐與尿素氮極高。",
+      "interpretation": "腎衰竭併發症。"
+    },
+    {
+      "id": "test-5",
+      "name": "血球與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "貧血，凝血可接受導管。",
+      "interpretation": "處置準備。"
+    },
+    {
+      "id": "test-6",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "左心肥厚，射出分率下降。",
+      "interpretation": "透析血流動力風險。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "衝突核心：緊急透析可救命但臨時導管與快速脫水有低血壓感染風險，且病人過去拒絕透析；先藥物穩定高鉀，同步評估決策能力、代理人與預立醫療決定並緊急共同決策",
+      "鈣劑保護心臟、胰島素葡萄糖與降鉀措施，給氧；利尿劑僅在仍有殘餘尿量且有反應時輔助，不取代透析評估",
+      "腎臟科評估臨時導管透析、緩慢脫水與長期照護目標"
+    ],
+    "disposition": "急診穩定後加護病房與緊急透析評估。",
+    "avoid": [
+      "避免只降鉀不處理液體與酸中毒",
+      "避免未討論照護目標就長期透析安排"
+    ],
+    "consultation": [
+      "腎臟科",
+      "重症醫學科",
+      "心臟科",
+      "安寧共同照護"
+    ],
+    "followUp": [
+      "透析通路與照護目標追蹤",
+      "鉀、液體與心臟功能監測"
+    ],
+    "redFlags": [
+      "心律不整或意識下降",
+      "血氧惡化",
+      "胸痛或血壓下降"
+    ]
+  },
+  "explanation": "腎衰竭合併高鉀肺水腫需藥物穩定與緊急透析評估，同時尊重病人照護目標並平衡導管與脫水風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Executive summary of the Korean Society of Nephrology 2021 clinical practice guideline for optimal hemodialysis treatment",
+      "publisher": "Korean Society of Nephrology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9271711/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer)"
+    ],
+    "notes": "AI expert review 2027-01-01: revise (capacity/goals, diuretic caveat) fixed and re-reviewed, pass. See docs/reviews/batch-02-part-07.md. Not human-reviewed."
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "id": "b02p10-36-missed-dialysis-hyperkalemia",
+  "version": 1,
+  "setting": "emergency",
+  "title": "漏洗腎高血鉀與肺水腫急診",
+  "chiefComplaint": "「我兩次沒去洗腎，現在喘、很累，心跳怪怪的。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "cardiology",
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "透析",
+    "高血鉀",
+    "喘"
+  ],
+  "patient": {
+    "ageRange": [
+      52,
+      78
+    ],
+    "sex": "any",
+    "background": [
+      "末期腎病血液透析"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我兩次沒去洗腎，現在喘、很累，心跳怪怪的。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        52,
+        78
+      ],
+      "sbp": [
+        150,
+        186
+      ],
+      "dbp": [
+        84,
+        108
+      ],
+      "spo2": [
+        88,
+        94
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "喘、疲倦、心跳慢不規則。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "漏透析數日，飲食鉀高。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "末期腎病透析中。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無感染。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "水腫、尿極少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "肺部囉音，心跳慢。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部輕脹。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "下肢水腫，透析通路震顫存在。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "heart-failure",
+      "name": "心臟衰竭",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘水腫"
+      ],
+      "opposingFeatures": [
+        "漏透析鬱血是主因之一"
+      ]
+    },
+    {
+      "id": "hyperkalemia",
+      "name": "高血鉀",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "心跳慢疲倦"
+      ],
+      "opposingFeatures": [
+        "需心電圖抽血確認"
+      ]
+    },
+    {
+      "id": "uremia",
+      "name": "尿毒症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "疲倦嗜睡"
+      ],
+      "opposingFeatures": [
+        "漏透析支持"
+      ]
+    },
+    {
+      "id": "acs",
+      "name": "急性冠心症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘心跳異常"
+      ],
+      "opposingFeatures": [
+        "需心電圖酵素排除"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "missed-dialysis-hyperkalemia",
+    "name": "漏透析合併高血鉀與鬱血",
+    "englishName": "Missed dialysis with hyperkalemia",
+    "keyClues": [
+      "漏透析",
+      "喘水腫尿少",
+      "心跳慢提示高血鉀"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "心電圖",
+      "category": "electrocardiography",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "高尖 T 波、QRS 變寬且心跳偏慢。",
+      "interpretation": "高血鉀心臟毒性警訊，需立即穩定心肌並緊急透析評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "鉀與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鉀明顯升高，尿毒指標上升。",
+      "interpretation": "緊急透析決策。"
+    },
+    {
+      "id": "test-3",
+      "name": "血氧與胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肺水腫。",
+      "interpretation": "鬱血嚴重度。"
+    },
+    {
+      "id": "test-4",
+      "name": "鈣鎂磷與酸鹼",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "代謝性酸中毒。",
+      "interpretation": "透析適應症。"
+    },
+    {
+      "id": "test-5",
+      "name": "透析通路評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "通路震顫存在，無感染紅腫。",
+      "interpretation": "緊急透析可行性。"
+    },
+    {
+      "id": "test-6",
+      "name": "血紅素",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "貧血輕度。",
+      "interpretation": "透析病人基線。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即心電監測、高血鉀急救處置並通知腎臟科緊急透析評估。",
+      "氧氣與坐起減輕肺水腫，限制鉀與水分攝取。",
+      "確認漏透析原因與後續交通支持，避免再漏。",
+      "有高血鉀心電圖變化時立即給靜脈鈣劑穩定心肌，並以胰島素加葡萄糖等移鉀治療橋接；透析是移除鉀與水分的確定治療，移鉀後仍監測低血糖與鉀反彈。"
+    ],
+    "avoid": [
+      "不要只給利尿劑等待尿量。",
+      "不要未監測心電圖就補鉀或給含鉀輸液。"
+    ],
+    "consultation": [
+      "腎臟科",
+      "急診醫學科"
+    ],
+    "disposition": "急診穩定後緊急透析並住院監測。",
+    "followUp": [
+      "透析後複查鉀與體重。",
+      "安排固定透析提醒。"
+    ],
+    "redFlags": [
+      "心跳更慢或昏厥",
+      "喘加重",
+      "意識惡化"
+    ]
+  },
+  "explanation": "漏透析喘水腫心跳慢，決策是高血鉀心電監測與緊急透析評估，不可只利尿觀察。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Executive summary of the Korean Society of Nephrology 2021 clinical practice guideline for optimal hemodialysis treatment",
+      "publisher": "Korean Society of Nephrology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9271711/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "支持本案「漏透析合併高血鉀與鬱血」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。難度L1→L2；明示高尖T/QRS變寬，鈣劑穩定心肌、移鉀橋接與緊急透析，韓國透析指引對應透析照護。 Not human-reviewed."
+  }
+}

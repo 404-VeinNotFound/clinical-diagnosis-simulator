@@ -1,0 +1,305 @@
+{
+  "id": "b02p10-31-sle-fever-flare-infection",
+  "version": 1,
+  "setting": "emergency",
+  "title": "紅斑狼瘡發燒關節痛皮疹急診評估",
+  "chiefComplaint": "「我有紅斑狼瘡，今天發燒、關節痛、臉上紅疹，尿有泡泡。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "rheumatology",
+  "secondarySpecialties": [
+    "nephrology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "紅斑狼瘡",
+    "發燒",
+    "泡泡尿"
+  ],
+  "patient": {
+    "ageRange": [
+      24,
+      42
+    ],
+    "sex": "female",
+    "background": [
+      "全身性紅斑狼瘡"
+    ],
+    "medications": [
+      "免疫抑制藥",
+      "類固醇"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我有紅斑狼瘡，今天發燒、關節痛、臉上紅疹，尿有泡泡。」",
+    "vitals": {
+      "temp": [
+        38,
+        39
+      ],
+      "hr": [
+        98,
+        124
+      ],
+      "sbp": [
+        118,
+        146
+      ],
+      "dbp": [
+        70,
+        92
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "發燒、關節痛、蝶形紅疹、泡泡尿。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數日加重，曬太陽後皮疹明顯。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "狼瘡追蹤中。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新旅遊。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "疲倦，輕微水腫，無咳嗽明顯。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺大致正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "蝶形紅疹，關節壓痛，下肢輕腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "infection",
+      "name": "感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒疲倦免疫抑制"
+      ],
+      "opposingFeatures": [
+        "狼瘡活動與感染可並存"
+      ]
+    },
+    {
+      "id": "lupus-nephritis",
+      "name": "狼瘡腎炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "泡泡尿水腫高血壓"
+      ],
+      "opposingFeatures": [
+        "需尿液腎功能確認"
+      ]
+    },
+    {
+      "id": "drug-rash",
+      "name": "藥物疹",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "皮疹發燒"
+      ],
+      "opposingFeatures": [
+        "蝶形分布與關節尿異常支持狼瘡"
+      ]
+    },
+    {
+      "id": "viral-illness",
+      "name": "病毒感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "發燒關節痛"
+      ],
+      "opposingFeatures": [
+        "器官徵象需排除狼瘡發作"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "sle-flare-suspect",
+    "name": "全身性紅斑狼瘡急性發作疑似",
+    "englishName": "Suspected systemic lupus erythematosus flare",
+    "keyClues": [
+      "發燒關節痛蝶形疹",
+      "泡泡尿水腫",
+      "免疫抑制治療中"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "尿液與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "尿蛋白血尿，肌酸酐上升。",
+      "interpretation": "腎侵犯警訊。"
+    },
+    {
+      "id": "test-2",
+      "name": "血球與發炎指標",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球血小板偏低。",
+      "interpretation": "狼瘡活動或感染需鑑別。"
+    },
+    {
+      "id": "test-3",
+      "name": "補體與抗體趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "補體下降，抗體上升趨勢。",
+      "interpretation": "活動度輔助。"
+    },
+    {
+      "id": "test-4",
+      "name": "感染培養與影像",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血液尿液培養送檢，胸部影像評估。",
+      "interpretation": "免疫抑制不可漏感染。"
+    },
+    {
+      "id": "test-5",
+      "name": "血壓與水腫監測",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "血壓偏高，水腫。",
+      "interpretation": "腎炎嚴重度。"
+    },
+    {
+      "id": "test-6",
+      "name": "皮膚關節檢查",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "蝶形疹與關節炎。",
+      "interpretation": "活動表現。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "急診先排除感染與腎損傷，通知風濕免疫與腎臟科。",
+      "培養送檢後依感染與狼瘡活動平衡治療，不自行加類固醇。",
+      "監測血壓尿量腎功能，安排住院評估。",
+      "尿沉渣、尿蛋白定量、補體與抗 dsDNA 趨勢並行；腎功能惡化或活動性沉渣時由腎臟科評估腎切片時機。"
+    ],
+    "avoid": [
+      "不要只當感冒退燒回家。",
+      "不要未排除感染就大幅加免疫抑制。"
+    ],
+    "consultation": [
+      "風濕免疫科",
+      "腎臟科"
+    ],
+    "disposition": "急診評估後住院監測腎功能與感染。",
+    "followUp": [
+      "追蹤尿蛋白腎功能補體。",
+      "防曬與服藥依從性衛教。"
+    ],
+    "redFlags": [
+      "尿量減少",
+      "喘水腫加重",
+      "高燒寒顫"
+    ]
+  },
+  "explanation": "狼瘡病人發燒皮疹關節痛加泡泡尿，決策是同時評估狼瘡發作、腎炎與感染，不可只退燒或只加類固醇。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The Taiwan College of Rheumatology Consensus for the Management of Systemic Lupus Erythematosus",
+      "publisher": "Taiwan College of Rheumatology / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41546150/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "支持本案「全身性紅斑狼瘡急性發作疑似」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。難度L1→L3：SLE感染與flare/腎炎並存及免疫抑制衝突；補尿沉渣、補體趨勢與腎切片評估，台灣來源對應。 Not human-reviewed."
+  }
+}

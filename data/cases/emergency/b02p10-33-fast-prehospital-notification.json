@@ -1,0 +1,305 @@
+{
+  "id": "b02p10-33-fast-prehospital-notification",
+  "version": 1,
+  "setting": "emergency",
+  "title": "臉歪手無力到院前通報與勿自行給藥決策",
+  "chiefComplaint": "「家人發現他臉歪、手舉不起來，講話怪怪的，剛剛還好好的。」",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "neurology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "FAST",
+    "臉歪",
+    "手無力"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      82
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "糖尿病"
+    ],
+    "medications": [
+      "降血壓藥",
+      "降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「家人發現他臉歪、手舉不起來，講話怪怪的，剛剛還好好的。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        78,
+        102
+      ],
+      "sbp": [
+        142,
+        176
+      ],
+      "dbp": [
+        80,
+        102
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "臉歪、手無力、言語不清。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "最後正常時間三十分鐘前。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓糖尿病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "在家中發作。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無抽搐，無頭痛嘔吐。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "臉歪右手無力，言語不清。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "hypoglycemia",
+      "name": "低血糖",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "言語不清無力"
+      ],
+      "opposingFeatures": [
+        "到院立即測血糖"
+      ]
+    },
+    {
+      "id": "bell-palsy",
+      "name": "貝爾氏麻痺",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "臉歪"
+      ],
+      "opposingFeatures": [
+        "手無力言語不清不支持"
+      ]
+    },
+    {
+      "id": "migraine",
+      "name": "偏頭痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "神經症狀"
+      ],
+      "opposingFeatures": [
+        "高齡血管風險不可假設"
+      ]
+    },
+    {
+      "id": "seizure",
+      "name": "癲癇後麻痺",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "無力"
+      ],
+      "opposingFeatures": [
+        "無抽搐目擊"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "acute-stroke-fast",
+    "name": "急性腦中風 FAST 辨識",
+    "englishName": "Acute stroke recognition",
+    "keyClues": [
+      "臉歪手無力言語不清",
+      "最後正常時間短",
+      "高血壓糖尿病風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "FAST 評估",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "臉手言語皆異常。",
+      "interpretation": "立即啟動中風流程。"
+    },
+    {
+      "id": "test-2",
+      "name": "最後正常時間",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "三十分鐘前正常。",
+      "interpretation": "治療時間窗關鍵。"
+    },
+    {
+      "id": "test-3",
+      "name": "血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "到院測血糖正常。",
+      "interpretation": "排除模仿。"
+    },
+    {
+      "id": "test-4",
+      "name": "頭部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "排除出血。",
+      "interpretation": "治療前必要。"
+    },
+    {
+      "id": "test-5",
+      "name": "血壓心電圖",
+      "category": "electrocardiography",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "血壓高，心律待評估。",
+      "interpretation": "原因與治療安全。"
+    },
+    {
+      "id": "test-6",
+      "name": "抗凝抗血小板史",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "確認用藥與出血史。",
+      "interpretation": "溶栓禁忌評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即呼叫救護、記錄最後正常時間並到院前通報中風。",
+      "到院快速血糖影像與神經評估，儘速治療決策。",
+      "禁食至吞嚥評估，監測血壓神經變化。",
+      "救護人員量測血糖並通報最後正常時間、症狀與抗凝史；家屬不自行駕車、不給阿斯匹靈或降壓藥。"
+    ],
+    "avoid": [
+      "不要在家觀察等待恢復。",
+      "不要自行給阿斯匹靈或降壓藥延誤送醫。"
+    ],
+    "consultation": [
+      "急診醫學科",
+      "神經科"
+    ],
+    "disposition": "急診中風流程後入專責病房或加護監測。",
+    "followUp": [
+      "追蹤神經功能。",
+      "二級預防評估。"
+    ],
+    "redFlags": [
+      "意識惡化",
+      "抽搐",
+      "頭痛嘔吐"
+    ]
+  },
+  "explanation": "FAST 陽性決策是記錄最後正常時間、立即送醫通報與快速影像治療評估，不在家觀察。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2020台灣腦中風學會與台灣急診醫學會急性缺血中風病人的院前緊急處置與急診診斷治療指引",
+      "publisher": "Taiwan Stroke Society and Taiwan Society of Emergency Medicine",
+      "url": "https://www.stroke.org.tw/files/guideline/2020_485447586-2-V2-4-257-275.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "AI expert review 2027-01-01 換/增直接對應來源；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。與22區隔為到院前辨識通報而非溶栓評估；來源換台灣中風指引，補不自行駕車/給藥，L1適當。 Not human-reviewed."
+  }
+}

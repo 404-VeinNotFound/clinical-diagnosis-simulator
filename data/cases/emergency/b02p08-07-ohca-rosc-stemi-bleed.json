@@ -1,0 +1,296 @@
+{
+  "id": "b02p08-07-ohca-rosc-stemi-bleed",
+  "version": 1,
+  "setting": "emergency",
+  "title": "心跳停止救回後心電圖異常",
+  "chiefComplaint": "到院前心跳停止復甦後昏迷，疑似心肌梗塞且口鼻出血",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "cardiology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "emergency",
+    "ohca-rosc-stemi-bleed"
+  ],
+  "patient": {
+    "ageRange": [
+      58,
+      72
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "58–72歲病人因「到院前心跳停止復甦後昏迷，疑似心肌梗塞且口鼻出血」就醫。",
+    "vitals": {
+      "temp": [
+        36,
+        37.8
+      ],
+      "hr": [
+        112,
+        138
+      ],
+      "sbp": [
+        78,
+        98
+      ],
+      "dbp": [
+        44,
+        62
+      ],
+      "spo2": [
+        92,
+        97
+      ],
+      "rr": [
+        22,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "胸悶後倒下，旁人CPR與AED電擊"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "救護車上恢復脈搏，到院仍昏迷低血壓"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓高血脂，疑似使用抗凝藥不明"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無外傷，口鼻有血跡"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "抽搐樣動作後無反應"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "低血壓、心搏過速、肺部囉音"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無明顯壓痛"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "昏迷，瞳孔對稱，對痛有反應"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚濕冷，胸壁CPR瘀傷"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "心跳停止低血氧"
+      ],
+      "opposingFeatures": [
+        "心電圖與病史較支持冠心症"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "主動脈剝離",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "胸痛後倒下"
+      ],
+      "opposingFeatures": [
+        "無撕裂痛與脈搏差異證據"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "顱內出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "昏迷"
+      ],
+      "opposingFeatures": [
+        "瞳孔對稱、頭部CT待排除"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "藥物中毒",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "昏迷低血壓"
+      ],
+      "opposingFeatures": [
+        "無暴露史且心電圖缺血"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "ohca-rosc-stemi-bleed",
+    "name": "到院前心跳停止復甦後合併疑似心肌梗塞與出血風險",
+    "englishName": "Post-ROSC Syndrome with Suspected Myocardial Infarction and Bleeding Risk",
+    "keyClues": [
+      "ROSC後昏迷與低血壓",
+      "心電圖ST變化疑似冠狀動脈阻塞",
+      "CPR後出血與抗血栓治療衝突"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "12導程心電圖",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "ST段變化疑似急性冠心症",
+      "interpretation": "「12導程心電圖」結果為ST段變化疑似急性冠心症，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-2",
+      "name": "動脈血氣與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "酸血症、乳酸高",
+      "interpretation": "「動脈血氣與乳酸」結果為酸血症、乳酸高，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-3",
+      "name": "頭部CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無大出血",
+      "interpretation": "「頭部CT」結果為無大出血，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-4",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肺水腫與肋骨骨折",
+      "interpretation": "「胸部影像」結果為肺水腫與肋骨骨折，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-5",
+      "name": "凝血與血色素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "血色素下降、凝血異常待查",
+      "interpretation": "「凝血與血色素」結果為血色素下降、凝血異常待查，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-6",
+      "name": "床邊心臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "左心室收縮差、無明顯心包積液",
+      "interpretation": "「床邊心臟超音波」結果為左心室收縮差、無明顯心包積液，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即穩定氣道呼吸循環、持續監測，啟動心臟科與重症團隊評估緊急冠狀動脈處置",
+      "同步查出血來源與用藥史，抗血栓治療須在心導管與出血風險間共同決策",
+      "ROSC後維持氧合與血壓目標、12導程心電圖後緊急心導管評估；昏迷者評估體溫管理與抽搐"
+    ],
+    "avoid": [
+      "避免ROSC後只做一般觀察而延誤冠狀動脈評估；也避免未查出血與顱內狀況就盲目強力抗凝"
+    ],
+    "consultation": [
+      "cardiology",
+      "critical-care"
+    ],
+    "disposition": "加護病房照護，視心導管與神經狀態決定後續",
+    "followUp": [
+      "加護病房復甦後照護，心臟科評估冠狀動脈處置與出血來源",
+      "神經預後評估與家屬溝通，抗血栓計畫每日再評估"
+    ],
+    "redFlags": [
+      "再次心跳停止或血壓持續下降",
+      "瞳孔不等大、抽搐",
+      "吐血、黑便或血色素持續下降"
+    ]
+  },
+  "explanation": "復甦後症候群合併疑似心肌梗塞時，時間敏感的冠狀動脈再灌流與出血、腦損傷風險必須並行評估，單一面向處置都可能致命。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "accessedAt": "2027-01-01",
+      "evidenceType": "guideline",
+      "publisher": "American Heart Association",
+      "sourceRegion": "us",
+      "title": "2020 American Heart Association Guidelines for CPR and ECC: Adult Basic and Advanced Life Support",
+      "url": "https://cpr.heart.org/-/media/cpr-files/resus-science/ecc-digital-digest/kj1457_2020_aha_guidelines_for_adult_aclsac.pdf",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "notes": "2027-01-01 AI expert review（非真人醫師，未做真人人工醫學審核）：初審 revise，修正後重審 pass。急診+心臟+重症L4複審：ROSC/STEMI/出血衝突；頭部CT與凝血改essential，來源改AHA 2020（原2015韓國指引過舊）。全案修正redFlags（原複製keyClues）、followUp與檢查判讀模板化問題。"
+  }
+}

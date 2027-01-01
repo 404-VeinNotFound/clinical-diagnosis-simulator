@@ -1,0 +1,276 @@
+{
+  "id": "b02p09-31-elderly-dengue-defervescence-fluid-conflict",
+  "version": 1,
+  "setting": "emergency",
+  "title": "退燒後腹痛嘔吐血小板下降",
+  "chiefComplaint": "發燒四天後退燒，卻腹痛、嘔吐、頭暈。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "family-medicine",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "atypical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "登革熱",
+    "警示徵象",
+    "血漿滲漏"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡病人登革熱流行期發燒後退燒，血壓偏低。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.8
+      ],
+      "hr": [
+        95,
+        125
+      ],
+      "sbp": [
+        85,
+        115
+      ],
+      "dbp": [
+        50,
+        75
+      ],
+      "spo2": [
+        93,
+        98
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "發燒、肌肉痛、眼窩痛，退燒後腹痛嘔吐。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "第四天退燒但更不舒服。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "心衰竭、慢性腎臟病，服用利尿劑。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "住家附近有登革熱病例，蚊蟲多。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "尿量減少，無黑便。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏低，心跳快，無高燒。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部壓痛，無腹膜炎。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但疲倦。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚潮紅，無紫斑，肺部輕微囉音。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p09-31-elderly-dengue-defervescence-fluid-conflict-d1",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-31-elderly-dengue-defervescence-fluid-conflict-d2",
+      "name": "急性膽囊炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-31-elderly-dengue-defervescence-fluid-conflict-d3",
+      "name": "消化道出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-31-elderly-dengue-defervescence-fluid-conflict-d4",
+      "name": "流感",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p09-31-elderly-dengue-defervescence-fluid-conflict-diagnosis",
+    "name": "登革熱退燒期警示徵象合併心腎共病輸液決策",
+    "englishName": "Dengue warning signs during defervescence with cardiorenal comorbidity fluid decision",
+    "keyClues": [
+      "退燒期腹痛嘔吐是血漿滲漏警示",
+      "血比容上升與血小板下降",
+      "心衰竭與腎病使輸液需精細監測"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "登革熱NS1／抗體",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "NS1陽性。",
+      "interpretation": "確認登革熱感染。；NS1敏感度隨病程下降，退燒期陰性不排除登革熱，依發病日考慮IgM／PCR。"
+    },
+    {
+      "id": "test-2",
+      "name": "全血球趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血比容上升，血小板下降。",
+      "interpretation": "血漿滲漏警示。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升，鈉偏低。",
+      "interpretation": "輸液與藥物需調整。"
+    },
+    {
+      "id": "test-4",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "膽囊壁增厚與少量腹水。",
+      "interpretation": "支持血漿滲漏。"
+    },
+    {
+      "id": "test-5",
+      "name": "胸部影像與血氧",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "輕度肺鬱血。",
+      "interpretation": "輸液過量風險。"
+    },
+    {
+      "id": "test-6",
+      "name": "肝功能與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "肝酵素上升，凝血輕度異常。",
+      "interpretation": "出血風險評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "住院密切監測血壓、血比容、尿量與肺部狀態",
+      "依灌流與鬱血平衡給予等張輸液，避免固定大量輸液",
+      "停用NSAID與肌肉注射，監測出血"
+    ],
+    "disposition": "住院監測至血漿滲漏期結束。",
+    "avoid": [
+      "避免退燒就認為病情好轉出院",
+      "避免NSAID止痛增加出血風險",
+      "避免未監測肺水腫大量輸液"
+    ],
+    "consultation": [
+      "感染科",
+      "心臟科",
+      "腎臟科"
+    ],
+    "followUp": [
+      "血小板與腎功能恢復",
+      "居家防蚊與通報衛教"
+    ],
+    "redFlags": [
+      "腹痛加劇、持續嘔吐",
+      "出血、黑便或血壓下降",
+      "喘或血氧下降"
+    ]
+  },
+  "explanation": "登革熱危險期常在退燒時出現；腹痛、嘔吐、血比容上升與血小板下降提示血漿滲漏，高齡心腎共病輸液需精細平衡。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "登革熱臨床症狀、診斷與治療",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/files/201608/674662bb-1b84-4214-bfbc-d5a76295cc84.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review（not human review）: revise→pass。原疾管署手冊索引頁過泛，換疾管署登革熱臨床症狀、診斷與治療；補NS1退燒期敏感度下降、陰性不排除。退燒期警示與心腎共病輸液平衡正確，L2感染科適當。"
+  }
+}

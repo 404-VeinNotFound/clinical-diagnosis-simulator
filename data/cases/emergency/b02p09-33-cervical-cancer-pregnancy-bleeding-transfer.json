@@ -1,0 +1,276 @@
+{
+  "id": "b02p09-33-cervical-cancer-pregnancy-bleeding-transfer",
+  "version": 1,
+  "setting": "emergency",
+  "title": "懷孕30週陰道出血合併子宮頸腫塊",
+  "chiefComplaint": "懷孕後期出血、腹緊，檢查發現子宮頸腫塊。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "obstetrics-gynecology",
+  "secondarySpecialties": [
+    "pediatrics",
+    "surgery"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "typical",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "懷孕",
+    "子宮頸癌",
+    "陰道出血"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      45
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "孕婦陰道出血到急診，胎心監測需立即評估。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.6
+      ],
+      "hr": [
+        95,
+        125
+      ],
+      "sbp": [
+        100,
+        135
+      ],
+      "dbp": [
+        60,
+        90
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "陰道出血、腹緊，無破水。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "今天出血增加，胎動減少。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "懷孕30週，產檢曾提及子宮頸抹片異常未追蹤。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無外傷或性行為後立即出血。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒或腹痛劇烈。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快，血壓穩定。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部子宮收縮，胎心監測進行中。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，焦慮。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "外陰出血，窺器檢查見子宮頸腫塊易出血。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p09-33-cervical-cancer-pregnancy-bleeding-transfer-d1",
+      "name": "前置胎盤",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-33-cervical-cancer-pregnancy-bleeding-transfer-d2",
+      "name": "胎盤早期剝離",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-33-cervical-cancer-pregnancy-bleeding-transfer-d3",
+      "name": "早產合併子宮頸病變出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-33-cervical-cancer-pregnancy-bleeding-transfer-d4",
+      "name": "子宮頸息肉",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p09-33-cervical-cancer-pregnancy-bleeding-transfer-diagnosis",
+    "name": "懷孕合併疑似子宮頸癌出血需轉送母胎醫學中心",
+    "englishName": "Pregnancy with suspected cervical cancer bleeding requiring maternal-fetal center transfer",
+    "keyClues": [
+      "懷孕後期出血合併可見子宮頸腫塊",
+      "需同時評估母體出血與胎兒狀態",
+      "避免在非專科環境反覆內診或切片"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "胎心監測與產科超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "胎心率需持續監測，胎盤位置正常。",
+      "interpretation": "排除前置胎盤並評估胎兒。"
+    },
+    {
+      "id": "test-2",
+      "name": "全血球、血型與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "貧血輕度，血型已備血。",
+      "interpretation": "出血處置準備。"
+    },
+    {
+      "id": "test-3",
+      "name": "骨盆MRI（穩定後）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "子宮頸腫塊大小與侵犯範圍待專科安排。",
+      "interpretation": "治療與分娩計畫依據。"
+    },
+    {
+      "id": "test-4",
+      "name": "子宮頸病理評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "由婦癌專科決定切片時機與止血。",
+      "interpretation": "避免急診盲目切片大出血。"
+    },
+    {
+      "id": "test-5",
+      "name": "感染與早產評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無明顯感染，宮縮存在。",
+      "interpretation": "類固醇與安胎決策需專科。"
+    },
+    {
+      "id": "test-6",
+      "name": "母胎轉送評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "需新生兒加護與婦癌團隊。",
+      "interpretation": "轉送至醫學中心。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即產科評估、胎心監測、建立靜脈通路與備血",
+      "避免反覆數位內診；先超音波確認胎盤位置排除前置胎盤，再由產科評估窺器檢查與壓迫止血",
+      "緊急轉送母胎醫學與婦癌中心，討論類固醇、安胎與分娩計畫"
+    ],
+    "disposition": "轉送醫學中心住院，母胎與婦癌共同照護。",
+    "avoid": [
+      "避免在急診直接切片腫塊造成大出血",
+      "避免只安胎不評估腫瘤與胎兒狀態"
+    ],
+    "consultation": [
+      "婦產科",
+      "婦癌科",
+      "新生兒科",
+      "麻醉科"
+    ],
+    "followUp": [
+      "分娩後腫瘤分期與治療",
+      "新生兒早產照護"
+    ],
+    "redFlags": [
+      "出血增加或血壓下降",
+      "胎動減少或胎心異常",
+      "規律宮縮或破水"
+    ]
+  },
+  "explanation": "懷孕合併子宮頸腫塊出血需同時保護母體與胎兒；急診重點是監測、止血準備與轉送專科中心。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "癌症與懷孕: Management of CIN lesions and cervical cancer in pregnancy",
+      "publisher": "Taipei Medical Association / MacKay Memorial Hospital",
+      "url": "https://www.taipei-cma.org/cma/webFiles/files/23_%E5%A9%A6%E5%A5%B3%E9%86%AB%E5%AD%B8%E9%83%A8-%E5%90%88-02.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review（not human review）: revise→pass。L1過低升L2（母胎評估、出血、疑似惡性腫瘤與轉送決策）；補窺器檢查前先超音波確認胎盤位置。2025台灣懷孕合併子宮頸癌來源直接且新近保留；避免急診盲目切片正確，婦產科適當。"
+  }
+}

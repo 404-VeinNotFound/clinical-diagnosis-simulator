@@ -1,0 +1,303 @@
+{
+  "id": "b02p10-01-aed-no-shock-advised",
+  "version": 1,
+  "setting": "emergency",
+  "title": "AED 不建議電擊時持續 CPR 決策",
+  "chiefComplaint": "「他在車站倒下叫不醒，AED 說不建議電擊，是不是不用壓了？」",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "cardiology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心跳停止",
+    "AED",
+    "不可電擊心律"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      72
+    ],
+    "sex": "male",
+    "background": [
+      "高血壓"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「他在車站倒下叫不醒，AED 說不建議電擊，是不是不用壓了？」",
+    "vitals": {
+      "temp": [
+        36.2,
+        36.8
+      ],
+      "hr": [
+        0,
+        0
+      ],
+      "sbp": [
+        0,
+        0
+      ],
+      "dbp": [
+        0,
+        0
+      ],
+      "spo2": [
+        70,
+        85
+      ],
+      "rr": [
+        0,
+        4
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "突然倒地，無反應，僅偶有喘息式呼吸。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "目擊者已呼救並開始胸外按壓，AED 貼片已貼上。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓多年，無已知藥物過敏。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "公共場所目擊倒下，無外傷、無大出血。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "AED 第一次分析提示不建議電擊，旁人想停手等救護車。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "無正常呼吸、無自主脈搏，胸外按壓進行中。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無明顯外傷。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "昏迷，對疼痛無反應。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "四肢冰冷，無大出血。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "syncope",
+      "name": "單純昏厥",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "突然倒下可相似"
+      ],
+      "opposingFeatures": [
+        "持續無反應無正常呼吸不支持"
+      ]
+    },
+    {
+      "id": "seizure",
+      "name": "癲癇發作",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "倒下時可有短暫抽動"
+      ],
+      "opposingFeatures": [
+        "無脈搏需先以心跳停止處理"
+      ]
+    },
+    {
+      "id": "hypoglycemia",
+      "name": "低血糖",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "可造成意識喪失"
+      ],
+      "opposingFeatures": [
+        "不可延誤 CPR 查血糖"
+      ]
+    },
+    {
+      "id": "stroke",
+      "name": "急性腦中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "可突然倒下"
+      ],
+      "opposingFeatures": [
+        "無脈搏優先復甦"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "ohca-nonshockable-rhythm",
+    "name": "到院前心跳停止（不可電擊心律）",
+    "englishName": "Out-of-hospital cardiac arrest with non-shockable rhythm",
+    "keyClues": [
+      "無反應且無正常呼吸",
+      "AED 不建議電擊不等於無心跳停止",
+      "需持續 CPR 並等待再分析"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "AED 心律分析",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "AED 提示不建議電擊。",
+      "interpretation": "不可電擊心律仍需立即恢復按壓，不可停手等待。"
+    },
+    {
+      "id": "test-2",
+      "name": "AED 再分析",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "持續按壓後依 AED 指示再次分析心律。",
+      "interpretation": "心律可能轉為可電擊，貼片與電源保持不移除。"
+    },
+    {
+      "id": "test-3",
+      "name": "到院心電圖",
+      "category": "electrocardiography",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "恢復自主循環後心電圖評估缺血變化。",
+      "interpretation": "ROSC 後需找心因性與可逆原因。"
+    },
+    {
+      "id": "test-4",
+      "name": "血液氣體與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸上升，鉀離子待確認。",
+      "interpretation": "協助找缺氧、電解質等可逆原因。"
+    },
+    {
+      "id": "test-5",
+      "name": "血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "血糖未明顯低下。",
+      "interpretation": "排除低血糖昏迷，但不可延誤按壓。"
+    },
+    {
+      "id": "test-6",
+      "name": "呼吸道與氧合評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "進階呼吸道與氧合由急救團隊評估。",
+      "interpretation": "通氣處置不可造成長時間按壓中斷。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "AED 不建議電擊時立即恢復高品質胸外按壓，保持貼片貼附與電源開啟，依指示再分析。",
+      "同步呼叫救護與急診團隊，準備進階呼吸道、靜脈通路與可逆原因評估。",
+      "ROSC 後監測血壓氧合，評估心電圖與可逆原因。"
+    ],
+    "avoid": [
+      "不要把不建議電擊誤解為不用 CPR 或已恢復。",
+      "不要移除 AED 貼片、關閉電源或長時間摸脈搏中斷按壓。"
+    ],
+    "consultation": [
+      "急診醫學科",
+      "心臟內科"
+    ],
+    "disposition": "急診復甦後入加護病房，依 ROSC 與心電圖決定心導管與神經預後評估。",
+    "followUp": [
+      "追蹤神經功能、血壓與心律。",
+      "與家屬討論後續檢查與復甦後照護。"
+    ],
+    "redFlags": [
+      "再次無脈搏",
+      "血氧或血壓下降",
+      "抽搐或瞳孔變化"
+    ]
+  },
+  "explanation": "AED 提示不建議電擊只代表當下非可電擊心律，不代表沒有心跳停止；決策是立即恢復高品質胸外按壓、保持貼片與電源，依 AED 每約兩分鐘再分析，並尋找可逆原因。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Guidelines for Optimal Placement and Accessibility of Public-Access AEDs",
+      "publisher": "Japan Foundation for Emergency Medicine / Ministry of Health, Labour and Welfare",
+      "url": "https://www.mhlw.go.jp/content/10800000/000755202.pdf",
+      "sourceRegion": "japan",
+      "evidenceType": "government",
+      "accessedAt": "2027-01-01",
+      "notes": "支持本案「到院前心跳停止」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: reject→同slot改寫→pass。原公共AED可電擊案與b02p07-21實質重複；改為AED不建議電擊仍持續CPR、再分析與ROSC評估，日本公共AED來源直接對應，L1適當。 Not human-reviewed."
+  }
+}

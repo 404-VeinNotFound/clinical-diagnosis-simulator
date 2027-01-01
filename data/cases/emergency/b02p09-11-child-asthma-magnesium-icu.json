@@ -1,0 +1,276 @@
+{
+  "id": "b02p09-11-child-asthma-magnesium-icu",
+  "version": 1,
+  "setting": "emergency",
+  "title": "兒童喘鳴吸藥後仍血氧低",
+  "chiefComplaint": "咳嗽喘鳴一天，吸入支氣管擴張劑後仍說話困難。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "pediatrics",
+  "secondarySpecialties": [
+    "pulmonology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "兒童氣喘",
+    "鎂劑",
+    "呼吸窘迫"
+  ],
+  "patient": {
+    "ageRange": [
+      5,
+      12
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "學齡兒童氣喘發作，肋間凹陷、血氧偏低到急診。",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.8
+      ],
+      "hr": [
+        130,
+        160
+      ],
+      "sbp": [
+        95,
+        125
+      ],
+      "dbp": [
+        55,
+        80
+      ],
+      "spo2": [
+        88,
+        94
+      ],
+      "rr": [
+        32,
+        48
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "咳嗽、喘鳴、胸悶，夜間無法平躺。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "感冒兩天後惡化，居家吸藥效果差。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "已知氣喘，控制藥使用不規律。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "班上多人感冒，無食物過敏暴露。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒高熱，無唇腫或蕁麻疹。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸急促、血氧低，心跳快。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部使用輔助肌，說話斷續。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但疲倦。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "雙肺喘鳴，呼氣延長，空氣進入減少。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p09-11-child-asthma-magnesium-icu-d1",
+      "name": "異物吸入",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-11-child-asthma-magnesium-icu-d2",
+      "name": "過敏性休克",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-11-child-asthma-magnesium-icu-d3",
+      "name": "肺炎合併敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-11-child-asthma-magnesium-icu-d4",
+      "name": "哮吼",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p09-11-child-asthma-magnesium-icu-diagnosis",
+    "name": "兒童氣喘急性重度發作",
+    "englishName": "Severe acute asthma exacerbation in a child",
+    "keyClues": [
+      "喘鳴、呼吸功增加與血氧下降",
+      "短效支氣管擴張劑反應不足",
+      "需全身類固醇、鎂劑與加護評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "連續血氧與呼吸評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "SpO2 90–92%，呼吸功高。",
+      "interpretation": "需氧氣與升級治療。"
+    },
+    {
+      "id": "test-2",
+      "name": "血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "二氧化碳上升，pH下降。",
+      "interpretation": "通氣不足提示重度發作。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "過度充氣，無大片實變或氣胸。",
+      "interpretation": "排除併發症與肺炎。"
+    },
+    {
+      "id": "test-4",
+      "name": "病毒檢測",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鼻病毒陽性。",
+      "interpretation": "常見誘發因子。"
+    },
+    {
+      "id": "test-5",
+      "name": "電解質與血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "鉀略低，血糖上升。",
+      "interpretation": "支氣管擴張劑與類固醇影響需監測。"
+    },
+    {
+      "id": "test-6",
+      "name": "吸入技巧與用藥核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "間隔器使用錯誤，控制藥常漏用。",
+      "interpretation": "出院前需重新衛教。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "給氧、重複吸入短效支氣管擴張劑與全身類固醇",
+      "反應不足時給予靜脈鎂劑並評估高流量或正壓支持",
+      "轉小兒加護病房監測血氣與疲倦程度"
+    ],
+    "disposition": "小兒加護或高依賴病房，穩定後制定氣喘行動計畫。",
+    "avoid": [
+      "避免鎮靜藥抑制呼吸",
+      "避免只給抗生素而延誤氣喘治療",
+      "避免血氧未穩就出院"
+    ],
+    "consultation": [
+      "小兒重症",
+      "小兒胸腔科",
+      "呼吸治療"
+    ],
+    "followUp": [
+      "控制藥與間隔器技巧複查",
+      "氣喘行動計畫與誘發因子管理"
+    ],
+    "redFlags": [
+      "說話更困難或意識變差",
+      "血氧下降、胸部變安靜",
+      "二氧化碳持續上升"
+    ]
+  },
+  "explanation": "兒童氣喘重度發作以呼吸功、血氧與治療反應分級；反應不足時需類固醇、鎂劑與加護監測。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "台灣兒童氣喘診療指引（2023更新）",
+      "publisher": "台灣兒童過敏氣喘免疫及風濕病醫學會",
+      "url": "https://www.air.org.tw/photo/2023%20%e5%8f%b0%e7%81%a3%e5%85%92%e7%b0%a5%e6%b0%a3%e5%96%98%e8%a8%ba%e7%99%82%e6%8c%87%e5%bc%95_0616.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review（not human review）: revise→pass。原學會出版清單頁弱且共用，換2023台灣兒童氣喘診療指引。SABA、類固醇、鎂劑與PICU升級正確，L2兒科適當。"
+  }
+}

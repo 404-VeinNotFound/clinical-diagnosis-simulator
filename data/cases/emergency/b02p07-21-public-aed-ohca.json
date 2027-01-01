@@ -1,0 +1,274 @@
+{
+  "id": "b02p07-21-public-aed-ohca",
+  "version": 1,
+  "setting": "emergency",
+  "title": "車站有人倒下，AED在旁邊",
+  "chiefComplaint": "目擊者倒地無反應、喘息式呼吸，AED已送到。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心跳停止",
+    "AED",
+    "CPR"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      70
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "目擊者倒地無反應、喘息式呼吸，AED已送到。",
+    "vitals": {
+      "temp": [
+        36,
+        37
+      ],
+      "hr": [
+        0,
+        60
+      ],
+      "sbp": [
+        60,
+        95
+      ],
+      "dbp": [
+        35,
+        60
+      ],
+      "spo2": [
+        85,
+        96
+      ],
+      "rr": [
+        0,
+        12
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "走路時突然倒地，叫不醒，偶有喘息。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "目擊者已開始壓胸，AED貼片貼上。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "病史不明。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "車站人多，AED位置標示清楚。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無外傷或出血。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "無脈搏，呼吸異常緩慢。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無膨脹。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "無意識。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚蒼白濕冷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p07-21-public-aed-ohca-d1",
+      "name": "暈厥",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p07-21-public-aed-ohca-d2",
+      "name": "癲癇發作",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p07-21-public-aed-ohca-d3",
+      "name": "低血糖",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-21-public-aed-ohca-d4",
+      "name": "急性冠心症未 arrest",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p07-21-public-aed-ohca-dx",
+    "name": "公共場所心跳停止之AED與CPR處置",
+    "englishName": "Public-access AED use in witnessed cardiac arrest",
+    "keyClues": [
+      "目擊倒地、無反應、異常呼吸",
+      "早期CPR與去顫提高存活",
+      "AED分析時不中斷壓胸過久"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "AED節律分析",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "建議電擊。",
+      "interpretation": "可電擊節律需立即去顫。"
+    },
+    {
+      "id": "test-2",
+      "name": "脈搏與呼吸評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無正常呼吸與脈搏。",
+      "interpretation": "符合心跳停止。"
+    },
+    {
+      "id": "test-3",
+      "name": "血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "正常。",
+      "interpretation": "排除低血糖。"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖監測",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "電擊後轉為有組織節律。",
+      "interpretation": "評估恢復自發循環。"
+    },
+    {
+      "id": "test-5",
+      "name": "血壓與血氧",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "恢復脈搏後血壓偏低。",
+      "interpretation": "復甦後照護。"
+    },
+    {
+      "id": "test-6",
+      "name": "12導程心電圖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "ST段上升。",
+      "interpretation": "疑急性冠心症需心導管評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即CPR、AED分析電擊，減少壓胸中斷",
+      "恢復循環後氣道、血壓、血氧與體溫管理，避免高氧",
+      "儘速送醫評估冠狀動脈介入與加護照護"
+    ],
+    "disposition": "急診復甦後轉心導管與加護病房。",
+    "avoid": [
+      "避免等待救護車才開始CPR/AED",
+      "避免喘息式呼吸誤判為正常呼吸"
+    ],
+    "consultation": [
+      "急診醫學科",
+      "心臟科",
+      "重症醫學科"
+    ],
+    "followUp": [
+      "神經學預後追蹤",
+      "AED維護與社區訓練回顧"
+    ],
+    "redFlags": [
+      "再次無脈搏",
+      "血壓下降或心律不整",
+      "意識未恢復或抽搐"
+    ]
+  },
+  "explanation": "目擊心跳停止的關鍵是立即CPR與公共AED去顫，恢復循環後再處理冠心症與復甦後照護。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The factors associated with the provision of public access defibrillation in Japan - A nationwide cohort study",
+      "publisher": "Resuscitation (All-Japan Utstein Registry)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39244143/",
+      "sourceRegion": "japan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer)"
+    ],
+    "notes": "AI expert review 2027-01-01: revise (source) fixed and re-reviewed, pass. See docs/reviews/batch-02-part-07.md. Not human-reviewed."
+  }
+}

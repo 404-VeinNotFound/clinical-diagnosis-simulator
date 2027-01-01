@@ -1,0 +1,276 @@
+{
+  "id": "b02p01-prostate-active-surveillance",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "攝護腺癌一定要馬上開刀嗎",
+  "chiefComplaint": "68歲男性健檢PSA偏高，切片為低風險攝護腺癌，要求立即手術根除。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "urology",
+  "secondarySpecialties": [
+    "oncology",
+    "geriatrics"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "攝護腺癌",
+    "主動監測",
+    "共同決策"
+  ],
+  "patient": {
+    "ageRange": [
+      62,
+      75
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "門診中病人與配偶意見不同：他怕癌症擴散想馬上開刀，配偶擔心尿失禁與性功能影響。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "無排尿困難、血尿或骨痛，主要困擾是得知癌症後的焦慮失眠。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "健檢PSA 6.2，切片12針中2針Gleason 6，肛門指診無硬塊。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、糖尿病與曾放支架，服用抗血小板藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無家族攝護腺癌早發史；不抽菸。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "性功能正常，重視生活品質。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定，心肺無異常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，肛門指診攝護腺平滑無硬結。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，焦慮明顯。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "下肢無水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p01-prostate-active-surveillance-d1",
+      "name": "中高風險攝護腺癌被低估",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-prostate-active-surveillance-d2",
+      "name": "攝護腺炎造成PSA上升",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-prostate-active-surveillance-d3",
+      "name": "良性攝護腺肥大",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-prostate-active-surveillance-d4",
+      "name": "轉移性攝護腺癌",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p01-prostate-active-surveillance-dx",
+    "name": "低風險攝護腺癌主動監測與共病決策",
+    "englishName": "Active surveillance decision-making in low-risk prostate cancer",
+    "keyClues": [
+      "PSA小於10、臨床分期T1–T2a、Gleason 6的低風險疾病",
+      "同時有心血管共病與焦慮，治療副作用影響生活品質",
+      "主動監測需規律PSA、肛門指診、MRI與重複切片"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "PSA趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "PSA 6.2 ng/mL，游離PSA比例偏低。",
+      "interpretation": "符合低風險範圍，但需趨勢追蹤而非單點判斷。"
+    },
+    {
+      "id": "test-2",
+      "name": "切片病理",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "Gleason 3+3=6，陽性針數少、腫瘤長度短。",
+      "interpretation": "支持低風險分類。"
+    },
+    {
+      "id": "test-3",
+      "name": "攝護腺MRI",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "未見明確包膜外侵犯，病灶侷限。",
+      "interpretation": "協助監測與日後標靶切片。"
+    },
+    {
+      "id": "test-4",
+      "name": "共病與手術風險評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心血管共病與抗血小板藥增加手術與麻醉風險。",
+      "interpretation": "立即根除手術的淨效益需個別權衡。"
+    },
+    {
+      "id": "test-5",
+      "name": "焦慮與價值觀評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "病人最怕擴散，配偶最怕副作用；兩人對監測理解不足。",
+      "interpretation": "需要共同決策而非單向說服。"
+    },
+    {
+      "id": "test-6",
+      "name": "骨骼症狀篩檢",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無骨痛、體重減輕。",
+      "interpretation": "低風險且無症狀者不需常規骨掃描。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "以共同決策說明主動監測、手術、放射治療的腫瘤控制與副作用（尿失禁、勃起功能、腸道症狀）差異",
+      "訂定主動監測計畫：定期PSA、肛門指診、MRI與必要時重複切片，並約定轉治療的觸發條件",
+      "處理焦慮與共病：睡眠與情緒支持、心血管風險控制，並邀配偶參與討論"
+    ],
+    "disposition": "在泌尿科追蹤下進行主動監測；若升級或病人偏好改變，再轉積極治療。",
+    "avoid": [
+      "避免以『癌症不能等』施壓立即手術",
+      "避免把主動監測說成放棄治療或不需追蹤",
+      "避免忽略抗血小板藥與共病對手術風險的影響"
+    ],
+    "consultation": [
+      "泌尿科",
+      "放射腫瘤科",
+      "心理師"
+    ],
+    "followUp": [
+      "每3–6個月PSA、定期肛門指診與MRI",
+      "1–3年內或影像變化時重複切片"
+    ],
+    "redFlags": [
+      "PSA快速上升或指診出現硬結",
+      "切片升級為較高Gleason分數",
+      "新出現骨痛、血尿或尿滯留"
+    ]
+  },
+  "explanation": "L4決策點在腫瘤風險、共病手術風險、副作用與焦慮之間的權衡。低風險攝護腺癌可主動監測，但必須有嚴謹追蹤與明確的轉治療門檻，並以共同決策處理家庭意見分歧。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "罹患攝護腺癌誰適合積極監控？需要追蹤什麼？",
+      "publisher": "臺北榮民總醫院",
+      "url": "https://wd.vghtpe.gov.tw/PROCARE/Fpage.action?muid=21243&fid=19086",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (泌尿／老年／共同決策 perspective; not human review): pass. 無重大問題（L4複審）。低風險分類正確，主動監測追蹤與轉治療觸發、共病抗血小板與家庭意見分歧並陳，L4成立；北榮衛教依NCCN/AUA/EAU與台灣泌尿科醫學會指引。Difficulty L4 / urology appropriate."
+  }
+}

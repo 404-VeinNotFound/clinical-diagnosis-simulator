@@ -1,0 +1,276 @@
+{
+  "id": "b02p07-38-trauma-primary-survey-japan",
+  "version": 1,
+  "setting": "emergency",
+  "title": "機車事故先處理哪一個",
+  "chiefComplaint": "機車事故到院，呼吸急促、骨盆痛、意識混亂。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "critical-care",
+    "surgery"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "重大外傷",
+    "ABCDE",
+    "止血"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      45
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "機車事故到院，呼吸急促、骨盆痛、意識混亂。",
+    "vitals": {
+      "temp": [
+        35.9,
+        36.7
+      ],
+      "hr": [
+        115,
+        140
+      ],
+      "sbp": [
+        85,
+        108
+      ],
+      "dbp": [
+        48,
+        68
+      ],
+      "spo2": [
+        88,
+        95
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "機車與汽車碰撞，安全帽破裂。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "到院喘、胸痛、骨盆痛，意識混亂。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "病史不明。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "高速事故，現場出血多。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "左腿變形，腹部壓痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸急促，左肺呼吸音減弱，血壓偏低。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部壓痛，骨盆不穩定。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "GCS 13，瞳孔等大。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "多處擦傷，左大腿腫脹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p07-38-trauma-primary-survey-japan-d1",
+      "name": "張力性氣胸",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-38-trauma-primary-survey-japan-d2",
+      "name": "腹腔出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-38-trauma-primary-survey-japan-d3",
+      "name": "腦傷",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-38-trauma-primary-survey-japan-d4",
+      "name": "脊髓損傷",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p07-38-trauma-primary-survey-japan-dx",
+    "name": "重大外傷初步評估ABCDE處置",
+    "englishName": "Major trauma primary survey ABCDE",
+    "keyClues": [
+      "氣道呼吸循環同時評估",
+      "血胸與骨盆出血可能",
+      "避免只處理明顯骨折"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "氣道與呼吸評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血氧90%，左胸起伏差。",
+      "interpretation": "需氧氣與胸部處置。"
+    },
+    {
+      "id": "test-2",
+      "name": "FAST",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腹腔游離液體。",
+      "interpretation": "腹內出血可能。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "左血胸。",
+      "interpretation": "胸管評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "骨盆X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "骨盆骨折。",
+      "interpretation": "綁帶與止血。"
+    },
+    {
+      "id": "test-5",
+      "name": "乳酸與血型",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "乳酸高，備血。",
+      "interpretation": "休克嚴重度。"
+    },
+    {
+      "id": "test-6",
+      "name": "頭部CT評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "意識混亂，穩定後影像。",
+      "interpretation": "腦傷排除。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依ABCDE同步復甦：氣道氧氣、胸管、骨盆綁帶、輸血與止血",
+      "FAST陽性與不穩定時手術/栓塞評估",
+      "保溫、TXA時機、止痛與骨折固定"
+    ],
+    "disposition": "急診復甦後手術室/加護病房。",
+    "avoid": [
+      "避免先做完整影像延誤止血",
+      "避免只固定骨折忽略胸腹出血"
+    ],
+    "consultation": [
+      "外傷外科",
+      "骨科",
+      "重症醫學科",
+      "介入放射科"
+    ],
+    "followUp": [
+      "加護追蹤乳酸凝血",
+      "復健與心理支持"
+    ],
+    "redFlags": [
+      "血氧或血壓下降",
+      "意識變差瞳孔改變",
+      "出血增加或腹脹"
+    ]
+  },
+  "explanation": "重大外傷以ABCDE與出血控制為核心，同步處理胸、腹、骨盆與腦傷風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "In-hospital trauma mortality has decreased in Japan possibly due to trauma education",
+      "publisher": "Journal of the American College of Surgeons (Japan Trauma Databank / JATEC)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23993144/",
+      "sourceRegion": "japan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer)"
+    ],
+    "notes": "AI expert review 2027-01-01: revise (source) fixed and re-reviewed, pass. See docs/reviews/batch-02-part-07.md. Not human-reviewed."
+  }
+}

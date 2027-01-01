@@ -1,0 +1,277 @@
+{
+  "id": "b02p09-17-acute-mesenteric-ischemia",
+  "version": 1,
+  "setting": "emergency",
+  "title": "心房顫動老人突發劇烈腹痛但腹部柔軟",
+  "chiefComplaint": "突發劇烈腹痛三小時，噁心、腹瀉一次。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "surgery",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腸繫膜缺血",
+    "腹痛",
+    "心房顫動"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "已知心房顫動未規律抗凝的老人突發劇烈腹痛，疼痛程度與腹部檢查不成比例。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.6
+      ],
+      "hr": [
+        105,
+        135
+      ],
+      "sbp": [
+        95,
+        130
+      ],
+      "dbp": [
+        55,
+        85
+      ],
+      "spo2": [
+        94,
+        99
+      ],
+      "rr": [
+        18,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "腹痛突然發作、持續劇烈，止痛藥效果差，合併噁心與一次腹瀉。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "三小時前開始，無外傷、無發燒，尚未出現血便。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "心房顫動多年，抗凝藥常自行停用；有高血壓與動脈硬化。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無近期手術、無腹瀉群聚、無新藥物。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "心悸、冒冷汗，無胸痛，無解尿困難。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心律不規則且快速，血壓偏低，呼吸急促。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟、壓痛輕微，無腹膜炎徵象，與劇烈疼痛不成比例。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但躁動不安。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚濕冷，無黃疸，四肢脈搏可觸及。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p09-17-acute-mesenteric-ischemia-d1",
+      "name": "腸阻塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-17-acute-mesenteric-ischemia-d2",
+      "name": "腹主動脈瘤破裂或主動脈剝離",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-17-acute-mesenteric-ischemia-d3",
+      "name": "急性胰臟炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-17-acute-mesenteric-ischemia-d4",
+      "name": "腸胃炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p09-17-acute-mesenteric-ischemia-diagnosis",
+    "name": "急性腸繫膜缺血（疑似上腸繫膜動脈栓塞）",
+    "englishName": "Acute mesenteric ischemia",
+    "keyClues": [
+      "心房顫動未規律抗凝的栓塞背景",
+      "劇烈腹痛與腹部檢查不成比例",
+      "乳酸上升提示腸道缺血進展"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "腹部CT血管攝影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "上腸繫膜動脈近端充盈缺損，腸壁增厚與灌流減少。",
+      "interpretation": "確認栓塞位置與腸道缺血範圍，決定血管內治療或手術。"
+    },
+    {
+      "id": "test-2",
+      "name": "乳酸與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 15,
+      "result": "乳酸明顯上升，代謝性酸中毒。",
+      "interpretation": "支持組織缺血；乳酸正常也不能排除早期腸繫膜缺血。"
+    },
+    {
+      "id": "test-3",
+      "name": "全血球、腎功能與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球上升，肌酸酐輕度上升。",
+      "interpretation": "評估感染、腎損傷與抗凝／手術風險。"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "心房顫動合併快速心室反應。",
+      "interpretation": "支持心源性栓塞來源並需速率控制評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "腹部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 20,
+      "result": "腸氣略增，無游離氣體。",
+      "interpretation": "不能排除腸繫膜缺血，不可延誤CT血管攝影。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥與抗凝核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "抗凝藥已自行停用數週。",
+      "interpretation": "解釋栓塞風險並規劃後續抗凝。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "禁食、輸液復甦、止痛並立即安排腹部CT血管攝影，不等待血便或腹膜炎出現",
+      "無出血禁忌時儘早抗凝，會診血管外科、介入放射與一般外科評估血管內取栓／溶栓或手術",
+      "廣效抗生素並監測乳酸、尿量與腹部變化，腸壞死或腹膜炎時緊急剖腹評估腸道存活"
+    ],
+    "disposition": "住院加護或高依賴病房，血管與外科共同照護，必要時二次探查。",
+    "avoid": [
+      "避免只當腸胃炎給止痛藥觀察",
+      "避免因腹部柔軟或乳酸未升就排除腸繫膜缺血",
+      "避免延誤影像與再灌流評估等待症狀演變"
+    ],
+    "consultation": [
+      "血管外科",
+      "介入放射科",
+      "一般外科",
+      "心臟科"
+    ],
+    "followUp": [
+      "抗凝與心房顫動長期管理",
+      "腸道功能、營養與短腸風險追蹤"
+    ],
+    "redFlags": [
+      "腹痛加劇或出現腹膜炎",
+      "血便、發燒或血壓下降",
+      "乳酸持續上升或無尿"
+    ]
+  },
+  "explanation": "急性腸繫膜缺血的關鍵線索是劇烈腹痛與檢查不成比例，加上心房顫動栓塞背景；早期CT血管攝影、抗凝與再灌流評估決定腸道存活。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Primary Endovascular Intervention for Acute Mesenteric Ischemia Performed by Interventional Cardiologists – A Single Center Experience",
+      "publisher": "Acta Cardiologica Sinica / Taiwan Society of Cardiology",
+      "url": "https://tsoc.org.tw/upload/journal/1/20170725/acs-33-439.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review（not human review）: reject→同slot改寫→複審pass。原案與b02p04-03幽門螺旋桿菌潰瘍出血實質重複（黑便、aspirin/NSAID、內視鏡止血、根除、停NSAID、心臟科討論重啟），支架背景不足以構成不同決策點，故reject並於同slot改寫為急性腸繫膜缺血（AF栓塞、痛與檢查不成比例、CT血管攝影、抗凝與再灌流），台灣來源，L3腸胃科適當。"
+  }
+}

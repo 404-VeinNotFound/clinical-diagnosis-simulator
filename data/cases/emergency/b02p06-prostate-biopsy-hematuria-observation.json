@@ -1,0 +1,275 @@
+{
+  "id": "b02p06-prostate-biopsy-hematuria-observation",
+  "version": 1,
+  "setting": "emergency",
+  "title": "切片後尿有血，要不要住院",
+  "chiefComplaint": "攝護腺切片後血尿來急診，無發燒，排尿順暢。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "urology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "procedure-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "攝護腺切片",
+    "血尿",
+    "出院決策"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      80
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診病患擔心出血不止，帶來切片後衛教單。",
+    "vitals": {
+      "temp": [
+        36.3,
+        37
+      ],
+      "hr": [
+        68,
+        90
+      ],
+      "sbp": [
+        118,
+        142
+      ],
+      "dbp": [
+        68,
+        88
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        12,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "昨日經直腸攝護腺切片，今日尿液粉紅。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "排尿順暢，無血塊阻塞或下腹脹。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無發燒、寒顫或會陰痛。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "服用阿斯匹靈，無抗凝血藥。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "飲水量少，擔心越尿越血。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓心率穩定，無蒼白。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "下腹無脹，膀胱未觸及。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "無肛門大量出血。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "體溫正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p06-prostate-biopsy-hematuria-observation-d1",
+      "name": "切片後敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-prostate-biopsy-hematuria-observation-d2",
+      "name": "血塊尿滯留",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-prostate-biopsy-hematuria-observation-d3",
+      "name": "膀胱癌出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-prostate-biopsy-hematuria-observation-d4",
+      "name": "急性攝護腺炎",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p06-prostate-biopsy-hematuria-observation-dx",
+    "name": "攝護腺切片後血尿的觀察與出院決策",
+    "englishName": "Observation and discharge decision for hematuria after prostate biopsy",
+    "keyClues": [
+      "切片後輕度血尿常見",
+      "無尿滯留、血塊阻塞或感染徵象",
+      "需評估血紅素、抗凝藥與返診警訊"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "生命徵象與血紅素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素穩定。",
+      "interpretation": "無大量出血。"
+    },
+    {
+      "id": "test-2",
+      "name": "尿液檢查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "紅血球多，白血球輕升。",
+      "interpretation": "符合切片後血尿。"
+    },
+    {
+      "id": "test-3",
+      "name": "膀胱超音波殘尿",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "殘尿少。",
+      "interpretation": "無尿滯留。"
+    },
+    {
+      "id": "test-4",
+      "name": "凝血與用藥核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "阿斯匹靈依醫囑使用。",
+      "interpretation": "評估出血風險。"
+    },
+    {
+      "id": "test-5",
+      "name": "體溫與感染評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無發燒或排尿灼熱。",
+      "interpretation": "暫不支持敗血症。"
+    },
+    {
+      "id": "test-6",
+      "name": "切片預防抗生素紀錄",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "已依規範預防。",
+      "interpretation": "仍需警訊衛教。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "補充水分、觀察排尿與血尿變化，確認無血塊阻塞",
+      "衛教數日內血尿精液帶血可能，訂定返診警訊",
+      "與泌尿科確認阿斯匹靈是否調整",
+      "確認可自解小便、無血塊滯留、血紅素與生命徵象穩定後才觀察出院，並明確交代大量血尿、尿滯留、發燒或寒顫立即返診"
+    ],
+    "disposition": "觀察穩定可出院；尿滯留或發燒立即回急診。",
+    "avoid": [
+      "避免無感染證據就延長廣效抗生素",
+      "避免用力排便或劇烈運動加重出血"
+    ],
+    "consultation": [
+      "泌尿科"
+    ],
+    "followUp": [
+      "切片病理回診",
+      "血尿超過一週或加重回診"
+    ],
+    "redFlags": [
+      "無法排尿或血塊阻塞",
+      "發燒寒顫",
+      "頭暈蒼白或大量血尿"
+    ]
+  },
+  "explanation": "切片後血尿多為自限，決策在排除尿滯留、感染與大量出血，並給清楚返診警訊。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Care after Prostate Biopsy through Rectum",
+      "publisher": "China Medical University Hospital",
+      "url": "https://cmuh.org.tw/HealthEdus/Detail_EN?no=7018",
+      "sourceRegion": "taiwan",
+      "evidenceType": "hospital",
+      "accessedAt": "2027-01-01",
+      "license": "see source",
+      "notes": "AI expert review 2027-01-01：來源與本案診斷、關鍵檢查及處置原則直接對應；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI專家審核（非真人醫師、非人工醫學審核）2027-01-01。初審：revise→pass。專科視角：urology。依逐案表修正來源、難度／專科、檢查或處置精確度後複審。一致性、must-not-miss、洩漏、檢查、處置、五地區來源、難度專科與重複決策點複審通過。"
+  }
+}
