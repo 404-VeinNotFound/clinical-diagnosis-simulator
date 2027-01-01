@@ -1,0 +1,302 @@
+{
+  "id": "b01p07-32-dengue-defervescence-warning-signs",
+  "version": 1,
+  "setting": "emergency",
+  "title": "退燒後腹痛嘔吐與血小板下降",
+  "chiefComplaint": "發燒數天後退燒，但腹痛、嘔吐、疲倦加重",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "family-medicine",
+    "hematology-oncology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "atypical",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "infectious-disease",
+    "emergency",
+    "L2",
+    "atypical"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      45
+    ],
+    "sex": "female",
+    "background": [
+      "無重大慢性病"
+    ],
+    "medications": [
+      "退燒藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "30至45歲病患，發燒數天後退燒，但腹痛、嘔吐、疲倦加重。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37
+      ],
+      "hr": [
+        102,
+        114
+      ],
+      "sbp": [
+        94,
+        110
+      ],
+      "dbp": [
+        59,
+        69
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "高燒、頭痛、眼窩痛、肌肉痠痛，退燒後腹痛嘔吐"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "病程第五天，疲倦加重、食慾差"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "住家附近有登革熱病例與蚊蟲暴露"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊腹瀉或新藥"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "輕微牙齦出血，無黑便、無呼吸喘"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "體溫正常、心跳快、血壓偏低，肺部清晰"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右上腹壓痛，腹部輕微脹"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但疲倦"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚紅疹，止血帶試驗陽性傾向"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "流感",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "發燒肌肉痛"
+      ],
+      "opposingFeatures": [
+        "退燒後腹痛與血小板下降指向登革熱警示"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "急性腸胃炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "腹痛嘔吐"
+      ],
+      "opposingFeatures": [
+        "發燒型態與血液變化不同"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "膽囊炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "右上腹痛嘔吐"
+      ],
+      "opposingFeatures": [
+        "影像無膽囊發炎且有登革熱證據"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "疲倦心跳快"
+      ],
+      "opposingFeatures": [
+        "登革熱血漿滲漏需同時監測灌流"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "dengue-defervescence-warning-signs",
+    "name": "登革熱合併警示徵象",
+    "englishName": "Dengue with warning signs",
+    "keyClues": [
+      "流行區發燒肌肉痛",
+      "退燒期腹痛嘔吐",
+      "血小板下降與血比容上升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "登革熱抗原或抗體檢查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "登革熱檢測陽性",
+      "interpretation": "依病程選擇檢驗並通報"
+    },
+    {
+      "id": "test-2",
+      "name": "全血球與血比容趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "血小板下降，血比容上升",
+      "interpretation": "血漿滲漏警訊需連續追蹤"
+    },
+    {
+      "id": "test-3",
+      "name": "肝功能與白蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "肝酵素上升，白蛋白下降",
+      "interpretation": "嚴重度評估"
+    },
+    {
+      "id": "test-4",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "膽囊壁增厚與少量腹水",
+      "interpretation": "支持血漿滲漏"
+    },
+    {
+      "id": "test-5",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 90,
+      "result": "輕度脫水",
+      "interpretation": "輸液與監測依據"
+    },
+    {
+      "id": "test-6",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輕度異常",
+      "interpretation": "出血風險評估"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "住院監測生命徵象、尿量、血比容與血小板趨勢",
+      "謹慎輸液並頻繁重評血漿滲漏與肺水腫",
+      "避免可能增加出血風險的止痛退燒藥物",
+      "依規定通報並衛教防蚊隔離"
+    ],
+    "disposition": "急診住院觀察警示期",
+    "consultation": [
+      "感染科"
+    ],
+    "followUp": [
+      "血球、肝功能與體液狀態追蹤",
+      "社區防蚊與家人症狀衛教"
+    ],
+    "redFlags": [
+      "腹痛加劇、持續嘔吐或出血",
+      "呼吸喘、意識改變或尿量減少",
+      "血壓下降或冒冷汗"
+    ],
+    "avoid": [
+      "退燒就判定痊癒而忽略警示期",
+      "自行使用非類固醇消炎藥止痛"
+    ]
+  },
+  "explanation": "登革熱危險期常在退燒前後，腹痛、嘔吐、血小板下降與血比容上升提示血漿滲漏。決策重點是住院監測與謹慎輸液，而非只看體溫。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "登革熱臨床症狀、診斷與治療",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/files/201608/674662bb-1b84-4214-bfbc-d5a76295cc84.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31 (batch 1 part 07): pass after re-review. 來源換疾管署登革熱臨床手冊（原為防治工作手冊分類頁，過泛） Not human-reviewed."
+  }
+}

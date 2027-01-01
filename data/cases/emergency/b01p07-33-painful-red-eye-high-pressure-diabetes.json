@@ -1,0 +1,304 @@
+{
+  "id": "b01p07-33-painful-red-eye-high-pressure-diabetes",
+  "version": 1,
+  "setting": "emergency",
+  "title": "糖尿病病患眼痛紅眼視力下降",
+  "chiefComplaint": "右眼劇痛、紅眼、頭痛噁心，視力模糊",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "ophthalmology",
+  "secondarySpecialties": [
+    "endocrinology",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "ophthalmology",
+    "emergency",
+    "L2",
+    "severe"
+  ],
+  "patient": {
+    "ageRange": [
+      58,
+      72
+    ],
+    "sex": "male",
+    "background": [
+      "第二型糖尿病",
+      "增殖性糖尿病視網膜病變"
+    ],
+    "medications": [
+      "糖尿病藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "58至72歲病患，右眼劇痛、紅眼、頭痛噁心，視力模糊。",
+    "vitals": {
+      "temp": [
+        36.5,
+        36.9
+      ],
+      "hr": [
+        90,
+        102
+      ],
+      "sbp": [
+        142,
+        158
+      ],
+      "dbp": [
+        83,
+        93
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右眼脹痛、紅眼、視力模糊，伴頭痛噁心"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "症狀一天內加重"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病多年，眼底治療不規律"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無眼外傷"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無分泌物、無發燒"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，心肺正常"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "右眼結膜充血、角膜水腫、瞳孔中度放大"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "急性隅角閉鎖型青光眼",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "眼痛頭痛噁心眼壓高"
+      ],
+      "opposingFeatures": [
+        "虹膜新生血管與糖尿病視網膜病變支持新生血管型"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "葡萄膜炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "紅眼疼痛視力模糊"
+      ],
+      "opposingFeatures": [
+        "眼壓極高與新生血管較突出"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "結膜炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "紅眼不適"
+      ],
+      "opposingFeatures": [
+        "劇痛、視力下降與眼壓高不符合"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "偏頭痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "頭痛噁心"
+      ],
+      "opposingFeatures": [
+        "眼部徵象明確"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "painful-red-eye-high-pressure-diabetes",
+    "name": "新生血管性青光眼",
+    "englishName": "Neovascular glaucoma",
+    "keyClues": [
+      "糖尿病視網膜病變背景",
+      "眼痛紅眼與眼壓極高",
+      "虹膜新生血管"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "眼壓量測",
+      "category": "examination",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右眼眼壓明顯升高",
+      "interpretation": "急性青光眼處置依據"
+    },
+    {
+      "id": "test-2",
+      "name": "裂隙燈檢查",
+      "category": "examination",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "虹膜新生血管",
+      "interpretation": "區分新生血管性青光眼"
+    },
+    {
+      "id": "test-3",
+      "name": "眼底檢查",
+      "category": "examination",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "增殖性糖尿病視網膜病變",
+      "interpretation": "尋找缺血驅動因子"
+    },
+    {
+      "id": "test-4",
+      "name": "光學同調斷層與視神經評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "視神經損傷評估中",
+      "interpretation": "視力預後判斷"
+    },
+    {
+      "id": "test-5",
+      "name": "血糖血壓與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 90,
+      "result": "控制不佳",
+      "interpretation": "全身共病管理"
+    },
+    {
+      "id": "test-6",
+      "name": "左眼評估",
+      "category": "examination",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "亦有視網膜病變",
+      "interpretation": "雙眼預防治療規劃"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即眼科急診，降低眼壓與疼痛",
+      "討論抗血管內皮生長因子、雷射或手術選項",
+      "避免延誤至視神經不可逆損傷",
+      "加強糖尿病與血壓控制及雙眼追蹤"
+    ],
+    "disposition": "急診眼科處置，必要時住院手術",
+    "consultation": [
+      "眼科",
+      "內分泌科"
+    ],
+    "followUp": [
+      "眼壓、視力、視網膜缺血治療追蹤",
+      "糖尿病眼病變定期檢查"
+    ],
+    "redFlags": [
+      "視力急降或眼痛加劇",
+      "噁心嘔吐、頭痛加重",
+      "另一眼紅痛或視力改變"
+    ],
+    "avoid": [
+      "只用一般眼藥水觀察",
+      "因頭痛噁心只做神經或腸胃評估而漏眼壓"
+    ]
+  },
+  "explanation": "糖尿病視網膜缺血可誘發虹膜新生血管，阻塞房水排出造成眼壓急升。眼痛紅眼合併視力下降必須立即量眼壓並眼科急診處置。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Pars Plana Ahmed Implantation Combined with 23-gauge Vitrectomy for Refractory Neovascular Glaucoma in Diabetic Retinopathy",
+      "publisher": "Korean Ophthalmological Society",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3325627/",
+      "sourceRegion": "korea",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31 (batch 1 part 07): pass after re-review. 逐案審核通過：病史/理學/生命徵象一致，鑑別含 must-not-miss，處置與 disposition 安全，來源與診斷對應。 Not human-reviewed."
+  }
+}

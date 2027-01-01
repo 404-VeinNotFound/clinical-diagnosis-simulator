@@ -35,7 +35,7 @@
     "initial": "年長病患約一小時前在家中突發右下肢劇痛，疼痛迅速加劇且腳掌冰冷蒼白，由家人緊急送醫；過去心律不整但未規律服藥。",
     "vitals": {
       "temp": [
-        36.0,
+        36,
         36.8
       ],
       "hr": [
@@ -217,12 +217,14 @@
     "immediate": [
       "立即建立靜脈通路、心電監測，評估ABC與肢體缺血時間，勿延誤血管專科會診",
       "依醫囑儘早給予抗凝血治療（無禁忌時），患肢保持水平、避免加壓與直接加熱",
-      "適當止痛，記錄感覺、運動、脈搏與疼痛變化，準備取栓/手術評估"
+      "適當止痛，記錄感覺、運動、脈搏與疼痛變化，準備取栓/手術評估",
+      "分級評估缺血嚴重度（感覺/運動缺損、都卜勒訊號）；運動缺損者勿因等待 CTA 延誤手術室/導管室再灌流評估"
     ],
     "disposition": "緊急住院並由血管外科/介入團隊處置，必要時手術室或導管室",
     "avoid": [
       "勿以抬高患肢或熱敷處理，勿因等待完整檢查延誤再灌流評估",
-      "避免在缺血肢體量測血壓或建立不必要侵入性處置"
+      "避免在缺血肢體量測血壓或建立不必要侵入性處置",
+      "避免在未評估出血禁忌與手術計畫前自行給予溶栓或雙重抗血小板負荷"
     ],
     "consultation": [
       "血管外科",
@@ -241,14 +243,13 @@
   "explanation": "突發單側下肢劇痛、蒼白、冰冷、無脈與感覺運動異常是急性肢體缺血的6P徵象；未抗凝的心房顫動提供栓子來源。深部靜脈栓塞通常腫脹溫暖、脈搏存在；蜂窩組織炎有紅腫熱與發燒；神經壓迫不會造成無脈冰冷；主動脈剝離需留意胸背痛與雙側血壓差。關鍵是記錄缺血時間、儘早抗凝並緊急血管專科再灌流評估。",
   "sources": [
     {
-      "title": "Atrial Fibrillation, Screening and Diagnosis: Global Guideline Comparison",
-      "publisher": "Medscape / ESC",
-      "url": "https://reference.medscape.com/cc2/p10/guideline-essentials-atrial-fibrillation-screening-diagnosis-2023a1000qkg",
-      "sourceRegion": "global",
-      "country": "International",
+      "title": "2024 ESC Guidelines for the Management of Atrial Fibrillation",
+      "publisher": "European Society of Cardiology",
+      "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/atrial-fibrillation/",
+      "sourceRegion": "eu",
       "evidenceType": "guideline",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+      "accessedAt": "2026-12-31",
+      "notes": "支持心房顫動栓塞風險與抗凝原則；急性肢體缺血處置依血管專科再灌流原則，病例為合成原創。"
     }
   ],
   "provenance": {
@@ -257,9 +258,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（surgery視角，L3）：初審revise，修正後複審pass。專科改 surgery；補缺血分級、勿等待 CTA 延誤再灌流；來源改 ESC AF 指引並註明抗凝原則。來源判斷：ESC AF 指引對應栓子來源。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "cardiology",
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

@@ -1,0 +1,305 @@
+{
+  "id": "b02p10-40-tb-massive-hemoptysis",
+  "version": 1,
+  "setting": "emergency",
+  "title": "肺結核大量咳血氣道與隔離決策",
+  "chiefComplaint": "「我咳出一大口血，喘不過氣，之前咳嗽兩個月體重下降。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "pulmonology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "咳血",
+    "結核",
+    "隔離"
+  ],
+  "patient": {
+    "ageRange": [
+      42,
+      68
+    ],
+    "sex": "male",
+    "background": [
+      "疑似肺結核",
+      "吸菸"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我咳出一大口血，喘不過氣，之前咳嗽兩個月體重下降。」",
+    "vitals": {
+      "temp": [
+        37.6,
+        38.6
+      ],
+      "hr": [
+        118,
+        146
+      ],
+      "sbp": [
+        96,
+        128
+      ],
+      "dbp": [
+        58,
+        84
+      ],
+      "spo2": [
+        86,
+        93
+      ],
+      "rr": [
+        28,
+        40
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "大量咳血、喘、胸悶。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "咳嗽夜汗體重下降兩月，今日大量咳血。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "未治療結核疑似。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "同住家人咳嗽。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "疲倦，無下肢腫。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸費力，肺部囉音，咳血持續。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "焦慮但意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚蒼白，無紫斑。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "bronchiectasis-bleed",
+      "name": "支氣管擴張出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "咳血慢性咳嗽"
+      ],
+      "opposingFeatures": [
+        "夜汗體重下降支持結核"
+      ]
+    },
+    {
+      "id": "lung-cancer",
+      "name": "肺癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "咳血體重下降吸菸"
+      ],
+      "opposingFeatures": [
+        "感染症狀與影像需鑑別"
+      ]
+    },
+    {
+      "id": "pe",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘咳血胸悶"
+      ],
+      "opposingFeatures": [
+        "大量咳血與慢性病程較指向肺部病灶"
+      ]
+    },
+    {
+      "id": "pneumonia",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒咳血喘"
+      ],
+      "opposingFeatures": [
+        "兩月病程不支持單純急性肺炎"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "tb-massive-hemoptysis",
+    "name": "疑似肺結核合併大量咳血",
+    "englishName": "Pulmonary tuberculosis with massive hemoptysis",
+    "keyClues": [
+      "慢性咳嗽夜汗體重下降",
+      "大量咳血低氧",
+      "接觸者症狀"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "氣道氧合監測",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血氧，咳血量多。",
+      "interpretation": "氣道保護優先。"
+    },
+    {
+      "id": "test-2",
+      "name": "血紅素凝血血型",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素下降，備血。",
+      "interpretation": "出血嚴重度。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "上肺空洞浸潤。",
+      "interpretation": "結核與出血部位評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "痰液結核檢驗",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "痰液塗片、核酸檢測與培養送檢，負壓隔離；同時評估 HIV 與糖尿病。",
+      "interpretation": "感染管制與確診並行，陰性初步檢驗不能解除隔離。"
+    },
+    {
+      "id": "test-5",
+      "name": "支氣管鏡評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "依穩定度由專科評估定位止血。",
+      "interpretation": "不可延誤復甦。"
+    },
+    {
+      "id": "test-6",
+      "name": "血管栓塞評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "介入放射評估支氣管動脈栓塞。",
+      "interpretation": "大量咳血止血選項。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即氣道氧合監測、側躺出血側評估、備血並通知胸腔重症與介入團隊。",
+      "負壓隔離、痰液檢驗與接觸者評估，依專科啟動抗結核治療計畫。",
+      "大量咳血不止時支氣管鏡或血管栓塞止血決策。",
+      "讓出血側朝下側躺以保護未出血肺，建立大口徑靜脈通路、備血並矯正凝血異常；氣道受威脅時由麻醉與胸腔團隊評估選擇性插管策略。"
+    ],
+    "avoid": [
+      "不要讓病人獨自等待或平躺嗆血。",
+      "不要未隔離就長時間近距離檢查。"
+    ],
+    "consultation": [
+      "胸腔內科",
+      "感染科",
+      "重症醫學科",
+      "介入放射科"
+    ],
+    "disposition": "急診復甦後加護負壓隔離監測。",
+    "followUp": [
+      "追蹤咳血血紅素與痰檢驗。",
+      "接觸者篩檢與治療依從性。"
+    ],
+    "redFlags": [
+      "咳血增加",
+      "血氧下降",
+      "意識改變"
+    ]
+  },
+  "explanation": "L4 高風險是大量咳血氣道窒息與結核傳播；決策是氣道備血、負壓隔離、痰檢驗與止血介入評估同步。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Taiwan Guidelines for TB Diagnosis & Treatment",
+      "publisher": "Taiwan Centers for Disease Control",
+      "url": "https://www.cdc.gov.tw/En/InfectionReport/Info/9YUAXbFsmorP5T10V8qvMA?infoId=9qq_6LqI1gU4k7Ih0D-ipQ",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "支持本案「肺結核合併大量咳血」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。L4感染/胸腔/重症複審：大量咳血氣道、隔離與栓塞決策；診斷改疑似肺結核，補出血側朝下、備血與痰檢驗。 Not human-reviewed."
+  }
+}

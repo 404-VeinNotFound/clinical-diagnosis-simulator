@@ -1,0 +1,303 @@
+{
+  "id": "b01p04-30-beers-anticholinergic-delirium",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院老人譫妄與口乾尿滯留",
+  "chiefComplaint": "住院後突然混亂、口乾、尿不出來，白天嗜睡晚上吵。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "psychiatry",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "多重用藥",
+    "譫妄",
+    "Beers"
+  ],
+  "patient": {
+    "ageRange": [
+      75,
+      95
+    ],
+    "sex": "female",
+    "background": [
+      "輕度失智",
+      "高血壓",
+      "失眠"
+    ],
+    "medications": [
+      "多種鎮靜與抗膽鹼藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院後突然混亂、口乾、尿不出來，白天嗜睡晚上吵。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.4
+      ],
+      "hr": [
+        80,
+        105
+      ],
+      "sbp": [
+        95,
+        125
+      ],
+      "dbp": [
+        55,
+        80
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "注意力差、日夜顛倒、口乾便秘尿滯留。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "住院加新藥後兩天惡化。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "失智輕度、高血壓、失眠、膀胱過動。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒外傷。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾差、跌倒風險高。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏低，心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "下腹膀胱脹，腸音減少。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "注意力不集中，意識波動。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "黏膜乾燥，皮膚溫暖。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "uti-delirium",
+      "name": "泌尿道感染譫妄",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "老人混亂可見"
+      ],
+      "opposingFeatures": [
+        "尿液無明顯感染且藥物負荷高"
+      ]
+    },
+    {
+      "id": "stroke",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "急性混亂需排除"
+      ],
+      "opposingFeatures": [
+        "無 focal 缺損"
+      ]
+    },
+    {
+      "id": "hyponatremia",
+      "name": "低血鈉",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "混亂可見"
+      ],
+      "opposingFeatures": [
+        "電解質大致正常"
+      ]
+    },
+    {
+      "id": "dementia-progression",
+      "name": "失智進展",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "認知下降可見"
+      ],
+      "opposingFeatures": [
+        "急性波動較符合譫妄"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "anticholinergic-delirium-polypharmacy",
+    "name": "多重用藥抗膽鹼負荷相關譫妄",
+    "englishName": "Anticholinergic burden-related delirium from polypharmacy",
+    "keyClues": [
+      "急性注意力混亂波動",
+      "口乾、便秘、尿滯留",
+      "多種抗膽鹼與鎮靜藥物"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "藥物檢視",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "多種抗膽鹼鎮靜藥物",
+      "interpretation": "可逆病因"
+    },
+    {
+      "id": "test-2",
+      "name": "電解質腎功能血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "大致正常",
+      "interpretation": "排除代謝因素"
+    },
+    {
+      "id": "test-3",
+      "name": "尿液檢查",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無明顯感染",
+      "interpretation": "避免誤診 UTI"
+    },
+    {
+      "id": "test-4",
+      "name": "膀胱殘尿",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "殘尿多",
+      "interpretation": "尿滯留處理"
+    },
+    {
+      "id": "test-5",
+      "name": "頭部影像",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無 focal 徵象暫緩",
+      "interpretation": "依神經檢查決定"
+    },
+    {
+      "id": "test-6",
+      "name": "譫妄評估量表",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "陽性",
+      "interpretation": "追蹤改善"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "停用或減量高風險藥物，藥師重整處方。",
+      "非藥物譫妄照護：定向、睡眠、眼鏡助聽、早期活動與補水。",
+      "處理尿滯留便秘並防跌倒。"
+    ],
+    "avoid": [
+      "不要再加鎮靜或抗精神病藥掩蓋譫妄。",
+      "不要未證實感染就抗生素治療混亂。"
+    ],
+    "consultation": [
+      "老年醫學科",
+      "藥師"
+    ],
+    "disposition": "住院監測至譫妄改善。",
+    "followUp": [
+      "出院藥物清單與家屬衛教",
+      "認知與跌倒追蹤"
+    ],
+    "redFlags": [
+      "意識惡化或高燒",
+      "完全尿不出或腹脹",
+      "跌倒受傷"
+    ]
+  },
+  "explanation": "高齡住院譫妄常由抗膽鹼與鎮靜藥物累積誘發，藥物重整與非藥物照護比再加鎮靜更安全。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Identification and management of in-hospital drug-induced delirium in older patients",
+      "publisher": "Drugs & Aging / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21913739/",
+      "sourceRegion": "us",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (老年／藥學 perspective; not human review): revise→pass. 來源為 Cleveland Clinic 病人頁；換住院藥物誘發譫妄文獻。抗膽鹼負荷辨識、減藥與非藥物譫妄照護正確。Difficulty L3 / medication-safety appropriate."
+  }
+}

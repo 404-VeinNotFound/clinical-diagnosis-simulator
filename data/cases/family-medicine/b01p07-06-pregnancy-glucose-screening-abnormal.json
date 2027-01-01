@@ -1,0 +1,305 @@
+{
+  "id": "b01p07-06-pregnancy-glucose-screening-abnormal",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "孕期血糖篩檢異常",
+  "chiefComplaint": "懷孕中期產檢血糖篩檢異常，無明顯症狀",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "obstetrics-gynecology",
+  "secondarySpecialties": [
+    "endocrinology",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "screening",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "obstetrics-gynecology",
+    "family-medicine",
+    "L1",
+    "screening"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      38
+    ],
+    "sex": "female",
+    "background": [
+      "懷孕中期",
+      "家族糖尿病史"
+    ],
+    "medications": [
+      "孕期維生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "30至38歲病患，懷孕中期產檢血糖篩檢異常，無明顯症狀。",
+    "vitals": {
+      "temp": [
+        36.4,
+        36.8
+      ],
+      "hr": [
+        78,
+        90
+      ],
+      "sbp": [
+        108,
+        124
+      ],
+      "dbp": [
+        65,
+        75
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "無口渴多尿，主要因產檢篩檢發現"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "懷孕 24–28 週正式口服葡萄糖耐受試驗異常"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "父親有第二型糖尿病，孕前體重偏高"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "飲食外食較多，活動量低"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "胎動正常，無頭痛、視力改變或陰道出血"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓正常，心肺無異常"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部子宮大小符合週數"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無神經症狀"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無感染，下肢輕微水腫"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "孕前已存在第二型糖尿病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "血糖異常"
+      ],
+      "opposingFeatures": [
+        "孕早期血糖未達糖尿病程度，仍需產後追蹤區分"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "實驗室或檢體誤差",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "無症狀"
+      ],
+      "opposingFeatures": [
+        "正式耐受試驗多個時間點異常"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "甲狀腺疾病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "疲倦與體重變化"
+      ],
+      "opposingFeatures": [
+        "血糖試驗異常無法由此解釋"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "正常孕期生理變化",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "孕期胰島素阻抗增加"
+      ],
+      "opposingFeatures": [
+        "數值已超過妊娠糖尿病診斷標準"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "pregnancy-glucose-screening-abnormal",
+    "name": "妊娠糖尿病",
+    "englishName": "Gestational diabetes mellitus",
+    "keyClues": [
+      "懷孕中期口服葡萄糖耐受試驗異常",
+      "家族史與孕前體重偏高",
+      "多數無明顯症狀"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "口服葡萄糖耐受試驗",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "空腹與餐後血糖達到妊娠糖尿病標準",
+      "interpretation": "依孕期專用標準判讀，不用一般成人門檻"
+    },
+    {
+      "id": "test-2",
+      "name": "糖化血色素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "輕度上升",
+      "interpretation": "協助判斷是否孕前已有高血糖"
+    },
+    {
+      "id": "test-3",
+      "name": "血壓與尿蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "正常",
+      "interpretation": "同時篩檢子癲前症風險"
+    },
+    {
+      "id": "test-4",
+      "name": "胎兒超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "生長約在正常範圍偏大",
+      "interpretation": "評估胎兒生長與羊水"
+    },
+    {
+      "id": "test-5",
+      "name": "腎功能與尿液檢查",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 90,
+      "result": "正常",
+      "interpretation": "建立孕期共病基準"
+    },
+    {
+      "id": "test-6",
+      "name": "產後血糖追蹤安排",
+      "category": "planning",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "已排定產後重新評估",
+      "interpretation": "妊娠糖尿病產後仍有糖尿病風險"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "轉介產科與糖尿病衛教，開始飲食與活動計畫",
+      "教導自我血糖監測與紀錄方式",
+      "依血糖趨勢討論是否需要藥物治療",
+      "安排胎兒生長追蹤與產檢頻率"
+    ],
+    "disposition": "門診產科追蹤，血糖控制不佳或胎兒異常時加強照護",
+    "consultation": [
+      "婦產科",
+      "內分泌科",
+      "營養師"
+    ],
+    "followUp": [
+      "產後重新做血糖評估",
+      "長期糖尿病與心血管風險追蹤"
+    ],
+    "redFlags": [
+      "胎動減少",
+      "頭痛、視力模糊或血壓上升",
+      "腹痛、出血或破水徵象"
+    ],
+    "avoid": [
+      "因無症狀就忽略篩檢異常",
+      "自行極端節食影響孕期營養"
+    ]
+  },
+  "explanation": "妊娠糖尿病常無症狀，決策點在孕期專用篩檢標準與後續胎兒及母體風險管理。飲食、活動、血糖監測與必要時藥物治療需與產科共同追蹤，產後也不能中斷血糖評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "New Diagnostic Criteria for Gestational Diabetes Mellitus and Pregnancy Outcomes in Korea",
+      "publisher": "Korean Diabetes Association",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6943274/",
+      "sourceRegion": "korea",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31 (batch 1 part 07): pass after re-review. 明示 OGTT 週數 24–28 週 Not human-reviewed."
+  }
+}

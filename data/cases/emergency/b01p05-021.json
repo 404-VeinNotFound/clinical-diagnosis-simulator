@@ -1,0 +1,306 @@
+{
+  "id": "b01p05-021",
+  "version": 1,
+  "setting": "emergency",
+  "title": "黑便、頭暈與上腹痛",
+  "chiefComplaint": "「大便是黑的，站起來頭很暈。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "surgery",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "上消化道出血",
+    "黑便",
+    "低血壓",
+    "內視鏡"
+  ],
+  "patient": {
+    "ageRange": [
+      66,
+      84
+    ],
+    "sex": "any",
+    "background": [
+      "膝關節炎",
+      "心房顫動"
+    ],
+    "medications": [
+      "非類固醇消炎止痛藥",
+      "抗凝藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「大便是黑的，站起來頭很暈。」",
+    "vitals": {
+      "temp": [
+        36.2,
+        37
+      ],
+      "hr": [
+        108,
+        132
+      ],
+      "sbp": [
+        84,
+        108
+      ],
+      "dbp": [
+        48,
+        68
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "兩天上腹悶痛，今日黑便三次並頭暈。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "長期使用止痛藥，近期食慾差。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "心房顫動使用抗凝藥，無肝硬化病史。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無飲酒過量或嘔血。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "疲倦、口渴，無胸痛或呼吸困難。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快、血壓偏低，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "上腹輕壓痛，無腹膜徵象。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但站立頭暈。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚蒼白偏冷，直腸檢查見黑便。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "esophageal-variceal-bleeding",
+      "name": "食道靜脈曲張出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "上消化道出血與低血壓必須考慮"
+      ],
+      "opposingFeatures": [
+        "無肝硬化、黃疸或脾腫大，止痛藥與潰瘍病史更突出"
+      ]
+    },
+    {
+      "id": "gastric-cancer-bleeding",
+      "name": "胃癌出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "年長者上腹痛與黑便需排除"
+      ],
+      "opposingFeatures": [
+        "內視鏡見良性潰瘍出血點，仍需切片與追蹤"
+      ]
+    },
+    {
+      "id": "mallory-weiss-tear",
+      "name": "Mallory-Weiss 撕裂",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "上消化道出血可相符"
+      ],
+      "opposingFeatures": [
+        "無反覆嘔吐後吐血，黑便與潰瘍證據更符合"
+      ]
+    },
+    {
+      "id": "lower-gi-bleeding",
+      "name": "下消化道出血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "黑便與頭暈可相符"
+      ],
+      "opposingFeatures": [
+        "上腹痛、止痛藥使用與內視鏡病灶指向胃潰瘍"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "bleeding-peptic-ulcer",
+    "name": "出血性消化性潰瘍",
+    "englishName": "Bleeding peptic ulcer",
+    "keyClues": [
+      "黑便、頭暈與低血壓提示上消化道出血",
+      "止痛藥與抗凝藥增加潰瘍出血風險",
+      "內視鏡見胃潰瘍合併出血徵象"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血球計數、血型與凝血功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素下降，凝血受抗凝藥影響。",
+      "interpretation": "評估出血量與輸血準備。"
+    },
+    {
+      "id": "test-2",
+      "name": "腎功能、電解質與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "尿素氮上升、乳酸略高。",
+      "interpretation": "評估灌流與上消化道出血線索。"
+    },
+    {
+      "id": "test-3",
+      "name": "心電圖與連續生命徵象",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "竇性心搏過速，無急性缺血。",
+      "interpretation": "年長與心房顫動病人需監測心臟負荷。"
+    },
+    {
+      "id": "test-4",
+      "name": "上消化道內視鏡",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "胃潰瘍合併可見血管與血塊，已止血處理。",
+      "interpretation": "診斷與治療同時進行，需先復甦。"
+    },
+    {
+      "id": "test-5",
+      "name": "幽門螺旋桿菌檢測與切片",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "安排檢測並排除惡性病灶。",
+      "interpretation": "影響後續根除與追蹤。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥與出血風險檢視",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "止痛藥與抗凝藥為重要風險。",
+      "interpretation": "需平衡血栓與再出血風險。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即監測、建立大口徑靜脈通路、禁食並依灌流與血紅素評估輸血。",
+      "給予靜脈質子幫浦抑制治療，復甦後儘速內視鏡止血。",
+      "與心臟科討論抗凝藥暫停與恢復時機，停用止痛藥。"
+    ],
+    "avoid": [
+      "避免在未復甦與未監測下延誤內視鏡或只給口服藥。",
+      "避免自行恢復止痛藥或抗凝藥。"
+    ],
+    "consultation": [
+      "腸胃科",
+      "心臟科",
+      "一般外科"
+    ],
+    "disposition": "住院監測，必要時加護病房。",
+    "followUp": [
+      "追蹤血紅素、再出血與幽門螺旋桿菌治療。",
+      "安排潰瘍癒合與胃癌排除追蹤。"
+    ],
+    "redFlags": [
+      "嘔血、黑便增加或暈厥",
+      "胸痛、喘或意識改變",
+      "腹痛加劇或腹膜徵象"
+    ]
+  },
+  "explanation": "黑便、頭暈與低血壓合併止痛藥及抗凝藥使用，指向出血性消化性潰瘍。處置順序是復甦、風險評估、內視鏡止血與後續預防再出血。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Evidence-based clinical practice guidelines for peptic ulcer disease 2026",
+      "publisher": "Japanese Society of Gastroenterology / Journal of Gastroenterology",
+      "url": "https://link.springer.com/article/10.1007/s00535-026-02504-3",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: pass. 黑便+低血壓+NSAID/抗凝藥；復甦、PPI、內視鏡止血與抗凝恢復時機。修正/問題：無（高風險，腸胃視角複審）。來源：日本消化性潰瘍指引直接對應。Not human-reviewed."
+  }
+}

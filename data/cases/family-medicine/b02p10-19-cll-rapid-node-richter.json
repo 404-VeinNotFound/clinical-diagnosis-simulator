@@ -1,0 +1,301 @@
+{
+  "id": "b02p10-19-cll-rapid-node-richter",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "慢性淋巴性白血病淋巴結快速長大警訊",
+  "chiefComplaint": "「我白血病追蹤中，這兩週脖子淋巴結突然變大，還夜間盜汗發燒。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "hematology-oncology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "淋巴結",
+    "夜汗",
+    "緊急轉診"
+  ],
+  "patient": {
+    "ageRange": [
+      62,
+      82
+    ],
+    "sex": "any",
+    "background": [
+      "慢性淋巴性白血病觀察中"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我白血病追蹤中，這兩週脖子淋巴結突然變大，還夜間盜汗發燒。」",
+    "vitals": {
+      "temp": [
+        37.8,
+        38.8
+      ],
+      "hr": [
+        96,
+        122
+      ],
+      "sbp": [
+        110,
+        136
+      ],
+      "dbp": [
+        64,
+        84
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "單側淋巴結快速長大、夜汗、發燒、體重下降。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩週內明顯變化，不同於過去緩慢病程。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "慢性淋巴性白血病未治療觀察。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新感染接觸。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "疲倦，無咳嗽，無出血。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺大致正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "脾臟輕大。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "頸部淋巴結硬且快速增大，無皮膚潰瘍。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "infection-node",
+      "name": "感染性淋巴結炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒淋巴結大"
+      ],
+      "opposingFeatures": [
+        "硬且快速長大與 B 症狀需排除轉化"
+      ]
+    },
+    {
+      "id": "cll-progression",
+      "name": "慢性淋巴性白血病進展",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "淋巴結脾大"
+      ],
+      "opposingFeatures": [
+        "速度與不對稱提示轉化"
+      ]
+    },
+    {
+      "id": "tb-lymphadenitis",
+      "name": "結核性淋巴結炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "夜汗發燒淋巴結"
+      ],
+      "opposingFeatures": [
+        "需病理與微生物排除"
+      ]
+    },
+    {
+      "id": "autoimmune-hemolysis",
+      "name": "自體免疫溶血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "疲倦"
+      ],
+      "opposingFeatures": [
+        "淋巴結快速長大較不支持單一解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "cll-transformation-suspect",
+    "name": "慢性淋巴性白血病疑似轉化（Richter 轉化警訊）",
+    "englishName": "Suspected Richter transformation of CLL",
+    "keyClues": [
+      "淋巴結快速不對稱長大",
+      "B 症狀發燒夜汗體重下降",
+      "病程突然改變"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血液常規與乳酸脫氫酶",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "淋巴球高，乳酸脫氫酶上升，血紅素下降。",
+      "interpretation": "轉化警訊需緊急評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "淋巴結影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "單側淋巴結明顯增大，壞死可能。",
+      "interpretation": "切片部位選擇。"
+    },
+    {
+      "id": "test-3",
+      "name": "淋巴結切片安排",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "需核心或切除切片病理。",
+      "interpretation": "確診不能只靠抽血。"
+    },
+    {
+      "id": "test-4",
+      "name": "感染評估",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血液培養與結核評估依風險。",
+      "interpretation": "排除感染模仿。"
+    },
+    {
+      "id": "test-5",
+      "name": "肝腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "肝腎功能待評估治療耐受。",
+      "interpretation": "轉診前基線。"
+    },
+    {
+      "id": "test-6",
+      "name": "症狀與體重紀錄",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "體重下降與夜汗明確。",
+      "interpretation": "B 症狀支持緊急轉診。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "同日緊急轉診血液腫瘤科，安排淋巴結切片與影像。",
+      "監測發燒、血球與全身症狀，避免只給抗生素觀察。",
+      "與病人說明轉化可能性與切片必要性，協調快速通道。",
+      "以 PET/CT 協助選擇代謝活性最高淋巴結切片；切片前避免類固醇掩蓋病理，除非危及器官且專科指示。"
+    ],
+    "avoid": [
+      "不要當一般感染拖延數週。",
+      "不要未切片就自行開始類固醇掩蓋病理。"
+    ],
+    "consultation": [
+      "血液腫瘤科",
+      "放射科"
+    ],
+    "disposition": "門診緊急轉診，依血球與症狀決定住院切片。",
+    "followUp": [
+      "追蹤病理結果與治療計畫。",
+      "記錄體重體溫。"
+    ],
+    "redFlags": [
+      "淋巴結壓迫呼吸",
+      "高燒寒顫",
+      "出血或嚴重疲倦"
+    ]
+  },
+  "explanation": "L4 高風險是慢性淋巴性白血病突然快速淋巴結長大與 B 症狀，疑似 Richter 轉化；家庭醫學決策是同日緊急轉診切片，而非觀察。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "iwCLL guidelines for diagnosis, indications for treatment, response assessment, and supportive management of CLL",
+      "publisher": "International Workshop on Chronic Lymphocytic Leukemia / Blood",
+      "url": "https://ashpublications.org/blood/article-split/131/25/2745/37141/iwCLL-guidelines-for-diagnosis-indications-for",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "AI expert review 2027-01-01 換/增直接對應來源；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。L4血液腫瘤複審：快速不對稱淋巴結、B症狀與LDH上升，Richter轉化不可延誤切片；來源換iwCLL/us，PET/CT選切片點。 Not human-reviewed."
+  }
+}

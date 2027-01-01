@@ -1,0 +1,281 @@
+{
+  "id": "b01p03-31-mtx-toxicity",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "Methotrexate 相關骨髓抑制與口腔潰瘍",
+  "chiefComplaint": "類風濕關節炎服藥後嘴破、發燒、瘀青，抽血白血球很低",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "rheumatology",
+  "secondarySpecialties": [
+    "hematology-oncology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "MTX毒性",
+    "類風濕關節炎"
+  ],
+  "patient": {
+    "ageRange": [
+      48,
+      78
+    ],
+    "sex": "female",
+    "background": [
+      "類風濕關節炎",
+      "腎功能不佳"
+    ],
+    "medications": [
+      "methotrexate",
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "類風濕關節炎服藥後嘴破、發燒、瘀青，抽血白血球很低",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.4
+      ],
+      "hr": [
+        104,
+        126
+      ],
+      "sbp": [
+        104,
+        126
+      ],
+      "dbp": [
+        62,
+        80
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "口腔潰瘍、疲倦、瘀青、發燒"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "每週服藥正確，但近期新加止痛藥、食慾差且未補葉酸"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "類風濕關節炎，腎功能輕度不佳"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊，新加非類固醇止痛藥後腎功能下降"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "腹瀉、食慾差、咳嗽"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心搏過速，肺部輕微囉音"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "口腔潰瘍、皮膚瘀斑、關節腫痛減輕"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "ra-flare",
+      "name": "類風濕關節炎活動",
+      "mustNotMiss": false
+    },
+    {
+      "id": "sepsis",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "aplastic-anemia",
+      "name": "再生不良性貧血",
+      "mustNotMiss": false
+    },
+    {
+      "id": "viral-infection",
+      "name": "病毒感染",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "mtx-toxicity",
+    "name": "Methotrexate 毒性",
+    "englishName": "Methotrexate Toxicity",
+    "keyClues": [
+      "使用MTX後口腔潰瘍",
+      "全血球低下與感染",
+      "腎功能下降或葉酸不足增加風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血球",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球、血小板與血紅素下降",
+      "interpretation": "骨髓抑制"
+    },
+    {
+      "id": "test-2",
+      "name": "腎肝功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐與肝酵素上升",
+      "interpretation": "藥物清除與毒性"
+    },
+    {
+      "id": "test-3",
+      "name": "感染篩檢與培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "發燒需排除敗血症",
+      "interpretation": "嗜中性低下風險"
+    },
+    {
+      "id": "test-4",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "評估肺炎或藥物肺毒性",
+      "interpretation": "咳嗽鑑別"
+    },
+    {
+      "id": "test-5",
+      "name": "用藥史核對",
+      "category": "other",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "每週頻率正確；新加止痛藥與腎功能下降、未補葉酸",
+      "interpretation": "交互作用與清除下降為關鍵誘因，仍須核對頻率錯誤"
+    },
+    {
+      "id": "test-6",
+      "name": "亞葉酸救援評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "需評估leucovorin救援",
+      "interpretation": "毒性處理依專科指示，勿只補一般葉酸延誤"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用MTX並緊急風濕與血液評估",
+      "依醫囑給予亞葉酸（leucovorin）救援、感染治療與輸血支持",
+      "衛教每週用藥、葉酸補充與止痛藥交互作用，建立防錯機制"
+    ],
+    "avoid": [
+      "勿繼續服用MTX等待回診",
+      "勿自行加用影響腎功能或葉酸代謝藥物"
+    ],
+    "consultation": [
+      "風濕免疫科",
+      "血液科",
+      "感染科"
+    ],
+    "disposition": "急診評估後住院",
+    "followUp": [
+      "血球與肝腎功能追蹤",
+      "用藥安全衛教"
+    ],
+    "redFlags": [
+      "高燒寒顫",
+      "出血",
+      "呼吸困難"
+    ]
+  },
+  "explanation": "MTX毒性可由服藥頻率錯誤、腎功能下降、葉酸不足或止痛藥交互作用誘發，造成骨髓抑制、黏膜潰瘍與感染。本案頻率正確，重點在交互作用與清除下降；及早停藥與亞葉酸救援是關鍵。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Japan College of Rheumatology guidance for the use of methotrexate in patients with rheumatoid arthritis",
+      "publisher": "Japan College of Rheumatology / Modern Rheumatology",
+      "url": "https://academic.oup.com/mr/article/34/1/1/7306778",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（AI專家審核，非真人人工醫學審核）。專科視角：風濕／血液（高風險藥物毒性）。初審：revise→pass（修正後複審通過）。修正：與b01p02-32每日誤服案區分：改正確每週服藥+NSAID交互作用+腎功能下降+未補葉酸；葉酸救援精確化leucovorin。理由：口腔潰瘍、全血球低下、發燒與MTX暴露一致；停藥、救援與感染處理正確。"
+  }
+}

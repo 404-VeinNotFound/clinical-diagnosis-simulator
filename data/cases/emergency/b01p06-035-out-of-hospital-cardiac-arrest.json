@@ -1,0 +1,303 @@
+{
+  "id": "b01p06-035-out-of-hospital-cardiac-arrest",
+  "version": 1,
+  "setting": "emergency",
+  "title": "倒地無脈搏送急診",
+  "chiefComplaint": "突然倒地、無反應無脈搏",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "cardiology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "emergency",
+    "cardiac-arrest",
+    "cpr",
+    "aed"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      65
+    ],
+    "sex": "male",
+    "background": [
+      "高血壓",
+      "抽菸"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "59歲男性公共場所倒地，旁人立即心肺復甦並使用自動體外除顫器，救護車送達仍需急救。",
+    "vitals": {
+      "temp": [
+        35.8,
+        36.6
+      ],
+      "hr": [
+        0,
+        40
+      ],
+      "sbp": [
+        0,
+        60
+      ],
+      "dbp": [
+        0,
+        40
+      ],
+      "spo2": [
+        70,
+        90
+      ],
+      "rr": [
+        0,
+        10
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "突然倒地，無胸痛前兆敘述"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "目擊倒地，立即心肺復甦"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "心血管風險因子"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無外傷或溺水"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無脈搏、無自主呼吸"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "無脈搏，急救中"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無外傷"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "昏迷無反應"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚蒼白冰冷"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "out-of-hospital-cardiac-arrest",
+      "name": "到院前心跳停止",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "無反應無脈搏"
+      ],
+      "opposingFeatures": [
+        "病因待查"
+      ]
+    },
+    {
+      "id": "acute-myocardial-infarction",
+      "name": "急性心肌梗塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "心血管風險與突然倒地"
+      ],
+      "opposingFeatures": [
+        "復甦後心電圖確認"
+      ]
+    },
+    {
+      "id": "pulmonary-embolism",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "突然倒地"
+      ],
+      "opposingFeatures": [
+        "無呼吸困難前兆"
+      ]
+    },
+    {
+      "id": "intracerebral-hemorrhage",
+      "name": "腦出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "突然昏迷"
+      ],
+      "opposingFeatures": [
+        "無脈搏指向心跳停止"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "out-of-hospital-cardiac-arrest",
+    "name": "到院前心跳停止",
+    "englishName": "Out-of-hospital cardiac arrest",
+    "keyClues": [
+      "目擊倒地",
+      "無脈搏",
+      "立即心肺復甦"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "心電監測與節律判讀",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "可電擊節律",
+      "interpretation": "除顫與急救流程"
+    },
+    {
+      "id": "test-2",
+      "name": "呼吸道與二氧化碳監測",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "氣管插管後波形存在",
+      "interpretation": "壓胸品質與復甦指標"
+    },
+    {
+      "id": "test-3",
+      "name": "復甦後心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "評估心肌梗塞",
+      "interpretation": "冠狀動脈介入決策"
+    },
+    {
+      "id": "test-4",
+      "name": "血液氣體與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "酸中毒與電解質評估",
+      "interpretation": "可逆原因"
+    },
+    {
+      "id": "test-5",
+      "name": "床邊超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "評估心臟活動與積液",
+      "interpretation": "不中斷壓胸下進行"
+    },
+    {
+      "id": "test-6",
+      "name": "腦部影像（復甦後）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "依神經狀態安排",
+      "interpretation": "排除腦出血"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "高品質心肺復甦與依節律除顫",
+      "呼吸道、氧氣與急救藥物依流程",
+      "復甦後血壓氧合與病因處理"
+    ],
+    "disposition": "加護病房",
+    "consultation": [
+      "急診",
+      "心臟科",
+      "重症醫學"
+    ],
+    "followUp": [
+      "神經預後評估與心臟病因治療"
+    ],
+    "avoid": [
+      "長時間中斷壓胸",
+      "復甦後過度氧合或低血壓"
+    ],
+    "redFlags": [
+      "再次心跳停止",
+      "嚴重酸中毒或心律不整"
+    ]
+  },
+  "explanation": "目擊心跳停止存活關鍵是立即心肺復甦、早期除顫與復甦後照護。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2020 American Heart Association Guidelines for CPR and ECC: Adult Basic and Advanced Life Support",
+      "publisher": "American Heart Association",
+      "url": "https://cpr.heart.org/-/media/cpr-files/resus-science/ecc-digital-digest/kj1457_2020_aha_guidelines_for_adult_aclsac.pdf",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 目擊倒地無脈搏；高品質 CPR、早期除顫、復甦後照護。修正/問題：來源為台灣 EMS 史（錯置），換 AHA CPR/ECC 指引；難度上修；與 039 場景決策不同。來源：換後直接對應。Not human-reviewed."
+  }
+}

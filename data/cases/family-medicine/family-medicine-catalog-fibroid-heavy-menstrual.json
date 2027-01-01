@@ -158,6 +158,11 @@
       "opposingFeatures": [
         "無怕冷體重增加等症狀，仍可檢測排除"
       ]
+    },
+    {
+      "id": "family-medicine-catalog-fibroid-heavy-menstrual-diff-5",
+      "name": "子宮腺肌症",
+      "mustNotMiss": false
     }
   ],
   "diagnosis": {
@@ -226,18 +231,19 @@
       "id": "investigation-6",
       "name": "子宮內膜評估（依風險）",
       "category": "procedure",
-      "priority": "useful",
+      "priority": "essential",
       "cost": 35,
       "timeMinutes": 30,
-      "result": "依年齡、內膜厚度與出血型態由婦產科決定是否取樣。",
-      "interpretation": "排除內膜增生或癌。"
+      "result": "年齡逾 45 歲合併異常子宮出血，安排子宮內膜取樣排除增生/癌。",
+      "interpretation": "45 歲以上異常子宮出血應做內膜評估，不可只歸因肌瘤。"
     }
   ],
   "management": {
     "immediate": [
       "評估出血量與貧血嚴重度，給予補鐵與止血／荷爾蒙選項原則討論",
       "衛教大量出血、頭暈胸痛時急診",
-      "轉介婦產科討論藥物、保留子宮處置或手術選項"
+      "轉介婦產科討論藥物、保留子宮處置或手術選項",
+      "討論止血選項（tranexamic acid、NSAID、荷爾蒙治療依禁忌與生育需求）與補鐵；貧血嚴重或血流動力不穩時急診輸血評估"
     ],
     "avoid": [
       "避免自行長期服用止血或荷爾蒙藥未評估",
@@ -275,9 +281,23 @@
     "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（obstetrics-gynecology視角，L2）：初審revise，修正後複審pass。45 歲以上內膜取樣改 essential；補腺肌症鑑別與止血選項。來源判斷：台大婦產部衛教對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "obstetrics-gynecology",
+  "secondarySpecialties": [
+    "hematology-oncology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

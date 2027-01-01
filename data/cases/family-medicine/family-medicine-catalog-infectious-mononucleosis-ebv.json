@@ -33,8 +33,8 @@
     "initial": "一位青少年至年輕成人一週多來發燒、嚴重咽痛、頸部淋巴結腫與明顯疲倦，扁桃腺有滲出物，左上腹悶脹。服用抗生素後軀幹出現紅疹。",
     "vitals": {
       "temp": [
-        38.0,
-        39.0
+        38,
+        39
       ],
       "hr": [
         92,
@@ -209,11 +209,11 @@
       "id": "family-medicine-catalog-infectious-mononucleosis-ebv-inv-4",
       "name": "脾臟超音波",
       "category": "imaging",
-      "priority": "useful",
+      "priority": "optional",
       "cost": 20,
       "timeMinutes": 60,
       "result": "脾臟腫大，無破裂徵象。",
-      "interpretation": "確認脾腫並指導避免接觸運動的期間。"
+      "interpretation": "脾腫已可觸及時超音波非例行必需；腹痛或疑破裂時緊急影像，活動限制以臨床恢復為準。"
     },
     {
       "id": "family-medicine-catalog-infectious-mononucleosis-ebv-inv-5",
@@ -239,7 +239,7 @@
   "management": {
     "immediate": [
       "支持治療：休息、補水、止痛退燒，咽痛照護",
-      "避免接觸性運動與腹部撞擊數週，預防脾破裂；說明抗生素皮疹現象",
+      "避免接觸性運動、劇烈運動與腹部撞擊至少數週至完全恢復，預防脾破裂；說明 ampicillin／amoxicillin 後皮疹不必然代表青黴素過敏，需記錄並衛教。",
       "衛教不共用餐具飲料，疲倦可能持續數週"
     ],
     "disposition": "門診追蹤；左上腹劇痛、暈厥或呼吸困難立即急診",
@@ -264,14 +264,24 @@
   "explanation": "青少年 發燒咽痛、後頸淋巴結腫、扁桃腺滲出、脾腫、非典型淋巴球與抗生素後皮疹，最符合傳染性單核球增多症。處置以支持治療與脾破裂預防為主，並依風險排除急性 HIV。",
   "sources": [
     {
-      "title": "耳鼻喉頭頸醫學部-服務範圍／衛教專欄",
-      "publisher": "臺北榮民總醫院",
-      "url": "https://wd.vghtpe.gov.tw/ent/Fpage.action?muid=93&fid=275",
+      "title": "相親相愛，請小於10秒鐘，接吻病不上身",
+      "publisher": "臺大醫院健康電子報",
+      "url": "https://epaper.ntuh.gov.tw/health/201510/health_5.html",
       "sourceRegion": "taiwan",
-      "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
       "country": "Taiwan",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+      "evidenceType": "hospital",
+      "accessedAt": "2026-12-31",
+      "notes": "台灣來源直接說明 EBV 傳染性單核球增多症與唾液傳播。"
+    },
+    {
+      "title": "About Infectious Mononucleosis (Mono)",
+      "publisher": "Centers for Disease Control and Prevention",
+      "url": "https://tools.cdc.gov/api/v2/resources/media/127309/content.html",
+      "sourceRegion": "us",
+      "country": "United States",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31",
+      "notes": "直接支持發燒咽痛、頸淋巴結腫、肝脾腫、非典型淋巴球、肝功能異常、避免 penicillin 類抗生素與接觸運動防脾破裂。"
     }
   ],
   "provenance": {
@@ -280,9 +290,24 @@
     "transformationNotes": "由查證目錄主題與來源事實合成原創病例，未使用真實病患資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、藥物原則與來源適切性。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：原 reject 修正後獨立複審 pass。脾臟超音波改 optional（非例行），補抗生素皮疹判讀與活動限制；保留台灣來源並加 CDC 直接來源。 本標記為 ai-expert-reviewed，非真人醫師人工審核，不得宣稱人工醫學審核完成。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "ent",
+    "pediatrics"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

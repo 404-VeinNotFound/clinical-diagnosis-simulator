@@ -4,7 +4,7 @@
   "setting": "family-medicine",
   "title": "倦怠噁心與茶色尿、眼睛變黃一週",
   "chiefComplaint": "「這一週累到不行、吃不下，尿像濃茶，家人說我眼睛黃黃的。」",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "targetRoles": [
     "physician",
     "nurse",
@@ -163,7 +163,7 @@
   ],
   "diagnosis": {
     "id": "acute-hepatitis-viral",
-    "name": "急性病毒性肝炎",
+    "name": "急性病毒性肝炎（A型）",
     "englishName": "Acute viral hepatitis",
     "keyClues": [
       "黃疸",
@@ -190,7 +190,7 @@
       "priority": "essential",
       "cost": 30,
       "timeMinutes": 1440,
-      "result": "急性期病毒標記呈陽性反應，其餘型別陰性，符合近期感染。",
+      "result": "anti-HAV IgM 陽性，HBsAg、anti-HCV 等其餘型別陰性，符合急性 A 型肝炎近期感染。",
       "interpretation": "支持病毒性來源並決定通報、接觸者衛教與追蹤。"
     },
     {
@@ -238,7 +238,8 @@
     "immediate": [
       "支持性治療、充分休息與補充水分營養，避免酒精與可能傷肝的藥物或草藥",
       "評估意識、凝血與黃疸變化，說明肝衰竭警訊並安排密切追蹤",
-      "依傳染病規範通報，衛教手部衛生、飲食衛生與密切接觸者疫苗評估"
+      "依傳染病規範通報，衛教手部衛生、飲食衛生與密切接觸者疫苗評估",
+      "黃疸後一週內加強手部與飲食衛生；食品處理、照護嬰幼兒者依疾管署規範暫停相關工作，密切接觸者評估疫苗或免疫球蛋白。"
     ],
     "avoid": [
       "避免飲酒與自行服用草藥、保健品或過量止痛藥",
@@ -262,13 +263,13 @@
   "explanation": "前驅倦怠噁心後出現茶色尿、黃疸與肝酵素大幅上升，加上食物暴露史與病毒血清陽性，符合急性病毒性肝炎。超音波無膽管擴張可排除阻塞；藥物與酒精史不支持其他肝損傷。處置重點是支持治療、避免肝毒性物質、通報與監測肝衰竭。",
   "sources": [
     {
-      "title": "胃腸肝膽科常見疾病與症狀",
-      "publisher": "馬偕紀念醫院胃腸肝膽科",
-      "url": "https://www.mmh.org.tw/gi/patient_corner/health/gi_ds.htm",
+      "title": "急性病毒性A型肝炎防治工作手冊（重要指引及教材）",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Category/MPage/916x_wAtBqs2xxi3vVEJ6w",
       "sourceRegion": "taiwan",
-      "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31",
+      "notes": "來源與本案診斷、關鍵檢查或初始處置直接對應；病例為合成原創敘述。"
     }
   ],
   "provenance": {
@@ -277,9 +278,24 @@
     "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（非真人醫師）2026-12-31：以 infectious-disease 視角逐案審核，revise 修正後複審 pass。L4→L2（典型表現）；移除次專科 ophthalmology；血清學明確為 anti-HAV IgM 與生食暴露一致，來源改疾管署 A 型肝炎手冊，補隔離/接觸者處置。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "gastroenterology",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

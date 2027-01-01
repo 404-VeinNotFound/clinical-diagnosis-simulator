@@ -1,0 +1,296 @@
+{
+  "id": "b02p08-35-inpatient-stroke-thrombolysis-contra",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "術後住院突然半邊無力",
+  "chiefComplaint": "手術後第二天臉歪手腳無力說話不清",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "neurology",
+    "surgery"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "emergency",
+    "inpatient-stroke-thrombolysis-contra"
+  ],
+  "patient": {
+    "ageRange": [
+      68,
+      82
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "68–82歲病人因「手術後第二天臉歪手腳無力說話不清」就醫。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        92,
+        118
+      ],
+      "sbp": [
+        178,
+        214
+      ],
+      "dbp": [
+        104,
+        128
+      ],
+      "spo2": [
+        93,
+        98
+      ],
+      "rr": [
+        18,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右臉歪、右手腳無力、說話不清"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "術後第二天突然發生，發現時間明確"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "心房顫動高血壓，抗凝藥術前停用"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "近期大手術暴露"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無頭痛嘔吐"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓高，心律不整"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "手術傷口無大量出血"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，失語與右側無力"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚溫暖"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "顱內出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "高血壓神經缺損"
+      ],
+      "opposingFeatures": [
+        "CT排除出血"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "術後譫妄",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "說話不清"
+      ],
+      "opposingFeatures": [
+        "局部無力臉歪"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "低血糖",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "無力說話不清"
+      ],
+      "opposingFeatures": [
+        "血糖正常"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "癲癇後 Todd 麻痺",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "無力"
+      ],
+      "opposingFeatures": [
+        "無抽搐且影像梗塞"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "inpatient-stroke-thrombolysis-contra",
+    "name": "術後住院急性缺血性中風溶栓禁忌與取栓評估",
+    "englishName": "Inpatient Postoperative Ischemic Stroke: Thrombolysis Contraindication and Thrombectomy Assessment",
+    "keyClues": [
+      "住院術後突發神經缺損",
+      "近期手術使溶栓出血風險高",
+      "大血管阻塞取栓可能仍可評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血糖與生命徵象",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血糖正常血壓高",
+      "interpretation": "「血糖與生命徵象」結果為血糖正常血壓高，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-2",
+      "name": "頭部CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無出血，早期缺血變化",
+      "interpretation": "「頭部CT」結果為無出血，早期缺血變化，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-3",
+      "name": "CT血管攝影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "大血管阻塞評估",
+      "interpretation": "「CT血管攝影」結果為大血管阻塞評估，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-4",
+      "name": "凝血與血小板",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "評估出血風險",
+      "interpretation": "「凝血與血小板」結果為評估出血風險，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-5",
+      "name": "心電圖",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "心房顫動",
+      "interpretation": "「心電圖」結果為心房顫動，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-6",
+      "name": "神經學量表",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "中重度缺損",
+      "interpretation": "「神經學量表」結果為中重度缺損，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即啟動中風團隊，確認最後正常時間、手術出血風險與影像",
+      "溶栓禁忌下評估取栓與血壓管理，不延誤轉介",
+      "CT排除出血後CTA評估大血管阻塞，取栓評估與手術出血風險同步進行"
+    ],
+    "avoid": [
+      "避免因住院術後就忽略中風警訊；也不可未評估手術出血就溶栓"
+    ],
+    "consultation": [
+      "neurology",
+      "surgery"
+    ],
+    "disposition": "中風加護或神經科住院，術科共同照護",
+    "followUp": [
+      "中風團隊追蹤取栓結果、血壓與抗凝重啟時機",
+      "復健與二級預防，術科傷口共同照護"
+    ],
+    "redFlags": [
+      "無力擴大、說話更不清",
+      "頭痛嘔吐或意識下降",
+      "手術傷口出血腫脹"
+    ]
+  },
+  "explanation": "住院中風常有溶栓禁忌，但取栓評估仍時間敏感；神經、影像、術科與出血風險須同步決策。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "accessedAt": "2026-12-31",
+      "evidenceType": "guideline",
+      "publisher": "Taiwan Stroke Society and Taiwan Society of Emergency Medicine",
+      "sourceRegion": "taiwan",
+      "title": "2020台灣腦中風學會與台灣急診醫學會急性缺血中風病人的院前緊急處置與急診診斷治療指引",
+      "url": "https://www.stroke.org.tw/files/guideline/2020_485447586-2-V2-4-257-275.pdf",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "notes": "2027-01-01 AI expert review（非真人醫師，未做真人人工醫學審核）：初審 revise，修正後重審 pass。神經中風+外科L4複審：術後中風溶栓禁忌與取栓；CTA與神經量表改essential。全案修正redFlags（原複製keyClues）、followUp與檢查判讀模板化問題。"
+  }
+}

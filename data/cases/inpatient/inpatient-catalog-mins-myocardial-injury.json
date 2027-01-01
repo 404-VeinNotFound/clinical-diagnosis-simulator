@@ -218,12 +218,14 @@
     "immediate": [
       "通知心臟科與原手術團隊，監測心律血壓血氧",
       "校正低血壓、貧血、缺氧、心跳快等供需誘因",
-      "評估抗血小板/statin等次級預防與出血風險"
+      "評估抗血小板/statin等次級預防與出血風險",
+      "區分第一型心肌梗塞與供需失衡型心肌損傷：連續 ECG、troponin 趨勢與症狀評估，STEMI 或不穩定者緊急心導管評估"
     ],
     "disposition": "病房心律監測，視趨勢升級",
     "avoid": [
       "勿因無胸痛就忽略troponin上升",
-      "勿未評估出血就給予強效抗血栓治療"
+      "勿未評估出血就給予強效抗血栓治療",
+      "避免常規給予強效抗血栓或乙型阻斷劑於低血壓/出血風險未明者"
     ],
     "consultation": [
       "心臟科",
@@ -248,7 +250,7 @@
       "country": "Taiwan",
       "evidenceType": "peer-reviewed",
       "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+      "notes": "支持圍手術期心血管風險評估原則；MINS 處置需心臟科與手術團隊共同決策，病例為合成原創。"
     }
   ],
   "provenance": {
@@ -257,9 +259,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（cardiology視角，L3）：初審revise，修正後複審pass。補第一型 MI 區分與抗血栓/乙型阻斷警告。來源判斷：台灣圍手術期心血管評估文獻。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "surgery"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

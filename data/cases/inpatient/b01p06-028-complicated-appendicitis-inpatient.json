@@ -1,0 +1,301 @@
+{
+  "id": "b01p06-028-complicated-appendicitis-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院等手術時腹痛擴大",
+  "chiefComplaint": "右下腹痛轉為全腹痛、發燒",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "radiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "surgery",
+    "complicated-appendicitis",
+    "peritonitis"
+  ],
+  "patient": {
+    "ageRange": [
+      48,
+      58
+    ],
+    "sex": "male",
+    "background": [
+      "糖尿病"
+    ],
+    "medications": [
+      "抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "52歲男性複雜性闌尾炎住院抗生素治療，今晨腹膜徵象擴大。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.2
+      ],
+      "hr": [
+        112,
+        130
+      ],
+      "sbp": [
+        98,
+        116
+      ],
+      "dbp": [
+        58,
+        72
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "腹痛由右下腹擴至全腹"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "住院第二天惡化"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊接觸"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "嘔吐、腹脹、尿量減少"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快，肺部清澈"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "全腹壓痛與反彈痛"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但倦怠"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚溫熱乾燥"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "complicated-appendicitis-peritonitis",
+      "name": "複雜性闌尾炎合併腹膜炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腹膜徵象擴大與發燒"
+      ],
+      "opposingFeatures": [
+        "需影像確認"
+      ]
+    },
+    {
+      "id": "appendiceal-abscess",
+      "name": "闌尾膿瘍",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "複雜性闌尾炎"
+      ],
+      "opposingFeatures": [
+        "瀰漫腹膜炎較不支持單純膿瘍"
+      ]
+    },
+    {
+      "id": "bowel-obstruction",
+      "name": "腸阻塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腹脹嘔吐"
+      ],
+      "opposingFeatures": [
+        "發燒與腹膜徵象"
+      ]
+    },
+    {
+      "id": "pyelonephritis",
+      "name": "腎盂腎炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "發燒腹痛"
+      ],
+      "opposingFeatures": [
+        "全腹腹膜徵象"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "complicated-appendicitis-peritonitis",
+    "name": "複雜性闌尾炎合併腹膜炎",
+    "englishName": "Complicated appendicitis with peritonitis",
+    "keyClues": [
+      "病情惡化",
+      "瀰漫腹膜徵象",
+      "影像穿孔證據"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "腹部電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "闌尾穿孔與腹腔積液",
+      "interpretation": "手術決策依據"
+    },
+    {
+      "id": "test-2",
+      "name": "全血球與發炎指標",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "明顯上升",
+      "interpretation": "感染嚴重度"
+    },
+    {
+      "id": "test-3",
+      "name": "乳酸與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "灌流不足徵象",
+      "interpretation": "敗血症評估"
+    },
+    {
+      "id": "test-4",
+      "name": "血液培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "已留取",
+      "interpretation": "抗生素調整"
+    },
+    {
+      "id": "test-5",
+      "name": "凝血與血型",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "手術前備妥",
+      "interpretation": "術前準備"
+    },
+    {
+      "id": "test-6",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "竇性心搏過速",
+      "interpretation": "麻醉評估"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "禁食、輸液、廣效抗生素與敗血症監測",
+      "緊急外科評估手術來源控制",
+      "止痛與尿量監測"
+    ],
+    "disposition": "手術室後住院或加護監測",
+    "consultation": [
+      "外科",
+      "麻醉科",
+      "感染科"
+    ],
+    "followUp": [
+      "術後感染、腸功能與血糖追蹤"
+    ],
+    "avoid": [
+      "病情惡化仍只觀察",
+      "延誤來源控制"
+    ],
+    "redFlags": [
+      "血壓下降、意識改變",
+      "腹痛與腹脹快速加重"
+    ]
+  },
+  "explanation": "複雜性闌尾炎出現瀰漫腹膜炎代表來源控制需求升高，需重新評估手術時機。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Early versus late surgical management for complicated appendicitis in adults: a multicenter propensity score matching study",
+      "publisher": "Korean Surgical Society",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6669132/",
+      "sourceRegion": "korea",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: pass. 瀰漫腹膜炎擴大即重新評估來源控制，不只觀察。修正/問題：無。來源：韓國複雜性闌尾炎手術時機研究直接對應。Not human-reviewed."
+  }
+}

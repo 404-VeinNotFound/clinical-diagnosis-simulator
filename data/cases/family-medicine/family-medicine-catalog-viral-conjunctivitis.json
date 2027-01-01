@@ -252,10 +252,10 @@
       "title": "Clinical Overview of Pink Eye (Conjunctivitis)",
       "publisher": "U.S. Centers for Disease Control and Prevention",
       "url": "https://tools.cdc.gov/api/v2/resources/media/128362/content.html",
-      "sourceRegion": "global",
+      "sourceRegion": "us",
       "evidenceType": "government",
       "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與處置原則，病例內容為合成原創敘述。"
+      "notes": "來源支持本案診斷方向、關鍵檢查與處置原則，病例內容為合成原創敘述。 Source region reclassified 2026-12-31; verify publisher region during source strengthening."
     }
   ],
   "provenance": {
@@ -264,9 +264,12 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與檢查結果均為虛構合成，未複製來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容與處置建議。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（非真人醫師）2026-12-31：以 ophthalmology 視角逐案審核，revise 修正後複審 pass。臨床一致性、鑑別、檢查、處置與來源對應通過。"
   },
   "tags": [
     "紅眼",
@@ -278,5 +281,17 @@
     "nurse",
     "other-clinical-staff"
   ],
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L1",
+  "primarySpecialty": "ophthalmology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "ent"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

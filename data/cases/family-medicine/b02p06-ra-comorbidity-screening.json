@@ -1,0 +1,276 @@
+{
+  "id": "b02p06-ra-comorbidity-screening",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "關節穩定，心臟骨頭也要顧嗎",
+  "chiefComplaint": "類風濕性關節炎控制穩定，門診討論心血管、骨鬆與疫苗共病篩檢。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "rheumatology",
+  "secondarySpecialties": [
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "chronic-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "類風濕性關節炎",
+    "共病篩檢",
+    "心血管風險"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      75
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家醫門診病患血壓血脂偏高，長期低劑量類固醇。",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.9
+      ],
+      "hr": [
+        66,
+        90
+      ],
+      "sbp": [
+        128,
+        150
+      ],
+      "dbp": [
+        74,
+        92
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        12,
+        19
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "RA五年，關節腫痛已控制。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "低劑量類固醇與methotrexate使用中。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "血壓血脂偏高，吸菸。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "咳嗽輕微，無喘。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "疫苗紀錄不完整。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "關節無明顯腫脹。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "血壓142/86，腰圍增加。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "肺部呼吸音清。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無皮疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p06-ra-comorbidity-screening-d1",
+      "name": "乾癬性關節炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p06-ra-comorbidity-screening-d2",
+      "name": "狼瘡",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p06-ra-comorbidity-screening-d3",
+      "name": "間質性肺病",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-ra-comorbidity-screening-d4",
+      "name": "感染",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p06-ra-comorbidity-screening-dx",
+    "name": "類風濕性關節炎共病整合篩檢決策",
+    "englishName": "Comorbidity screening integration in rheumatoid arthritis",
+    "keyClues": [
+      "RA增加心血管與骨鬆風險",
+      "類固醇與發炎加重共病",
+      "需整合血壓血脂、骨密度、疫苗與肺部篩檢"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "疾病活動度與CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低活動度。",
+      "interpretation": "共病預防時機。"
+    },
+    {
+      "id": "test-2",
+      "name": "血壓血脂血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "LDL高，血糖偏高。",
+      "interpretation": "心血管風險。"
+    },
+    {
+      "id": "test-3",
+      "name": "DXA與維生素D",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "骨量低下。",
+      "interpretation": "類固醇骨鬆評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "胸部影像與肺功能",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "輕微間質變化，需追蹤。",
+      "interpretation": "RA-ILD篩檢。"
+    },
+    {
+      "id": "test-5",
+      "name": "疫苗紀錄",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "缺流感肺炎鏈球菌帶狀疱疹疫苗。",
+      "interpretation": "免疫抑制前後規劃。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "類固醇劑量可再減。",
+      "interpretation": "降低共病風險。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "風濕科調整類固醇至最低劑量，家醫整合心血管風險治療",
+      "骨鬆預防、戒菸、運動與疫苗補齊",
+      "肺部症狀與影像追蹤，衛教感染警訊",
+      "輕度間質性肺變化需明訂胸腔科追蹤、肺功能與影像間隔；疫苗以不活化／重組疫苗為主並依免疫抑制治療時機安排"
+    ],
+    "disposition": "門診共同照護；喘或發燒提前回診。",
+    "avoid": [
+      "避免只看關節忽略心肺骨共病",
+      "避免免疫抑制期間未規劃疫苗"
+    ],
+    "consultation": [
+      "風濕免疫科",
+      "家庭醫學科",
+      "藥師"
+    ],
+    "followUp": [
+      "三個月血壓血脂回診",
+      "一年DXA與肺功能追蹤"
+    ],
+    "redFlags": [
+      "喘加重、咳嗽發燒",
+      "胸痛",
+      "關節腫痛復發"
+    ]
+  },
+  "explanation": "RA長期預後常由共病決定；穩定期的決策是整合心血管、骨骼、肺與疫苗預防。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Consensus recommendations on managing the selected comorbidities including cardiovascular disease, osteoporosis, and interstitial lung disease in rheumatoid arthritis",
+      "publisher": "Medicine / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8735742/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI專家審核（非真人醫師、非人工醫學審核）2027-01-01。初審：revise→pass。專科視角：rheumatology。依逐案表修正來源、難度／專科、檢查或處置精確度後複審。一致性、must-not-miss、洩漏、檢查、處置、五地區來源、難度專科與重複決策點複審通過。"
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "id": "b02p09-27-cardiorenal-diuresis-creatinine-rise",
+  "version": 1,
+  "setting": "emergency",
+  "title": "心衰竭利尿後肌酸酐上升但仍喘",
+  "chiefComplaint": "急性心衰竭治療中尿量增加，肌酸酐上升，仍端坐呼吸。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "cardiology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心腎症候群",
+    "急性心衰竭",
+    "去鬱血"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      90
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診病人肺水腫利尿後仍鬱血，腎功能惡化使團隊猶豫。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.4
+      ],
+      "hr": [
+        95,
+        125
+      ],
+      "sbp": [
+        140,
+        175
+      ],
+      "dbp": [
+        75,
+        100
+      ],
+      "spo2": [
+        88,
+        95
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "喘、端坐呼吸、下肢水腫，尿量先少後增。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "三天惡化，利尿後仍喘。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "心衰竭、慢性腎臟病、高血壓。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "近期高鹽飲食與NSAID使用。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒或胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，心跳快，血氧低。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "肝頸靜脈回流陽性。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "雙肺囉音，雙下肢水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p09-27-cardiorenal-diuresis-creatinine-rise-d1",
+      "name": "敗血症造成AKI",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-27-cardiorenal-diuresis-creatinine-rise-d2",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-27-cardiorenal-diuresis-creatinine-rise-d3",
+      "name": "藥物性間質性腎炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p09-27-cardiorenal-diuresis-creatinine-rise-d4",
+      "name": "尿路阻塞",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p09-27-cardiorenal-diuresis-creatinine-rise-diagnosis",
+    "name": "第一型心腎症候群去鬱血中肌酸酐上升",
+    "englishName": "Type 1 cardiorenal syndrome with creatinine rise during decongestion",
+    "keyClues": [
+      "急性心衰竭合併腎功能惡化",
+      "仍有肺鬱血與體重未降",
+      "肌酸酐上升需結合去鬱血與灌流判讀"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "腎功能與電解質趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升，鉀偏高。",
+      "interpretation": "需監測但不必然停止去鬱血。"
+    },
+    {
+      "id": "test-2",
+      "name": "BNP與胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "BNP高，肺水腫仍存在。",
+      "interpretation": "鬱血尚未解除。"
+    },
+    {
+      "id": "test-3",
+      "name": "尿量與體重紀錄",
+      "category": "monitoring",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "尿量增加，體重下降緩慢。",
+      "interpretation": "利尿反應存在但不足。"
+    },
+    {
+      "id": "test-4",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "射出分率低，右心壓力上升。",
+      "interpretation": "心腎交互作用評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "尿液分析與腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無阻塞，蛋白尿輕度。",
+      "interpretation": "排除阻塞性AKI。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "NSAID與RAAS藥物併用。",
+      "interpretation": "停用腎毒性藥物並調整。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "停用NSAID，監測血壓、尿量、鉀與腎功能",
+      "若灌流足夠且仍鬱血，持續或調整利尿去鬱血而非只因肌酸酐停藥",
+      "處理高血鉀並評估正壓通氣或加護病房"
+    ],
+    "disposition": "住院心臟與腎臟共同照護。",
+    "avoid": [
+      "避免肌酸酐一上升就完全停止利尿導致持續肺水腫",
+      "避免大量輸液治療AKI加重鬱血"
+    ],
+    "consultation": [
+      "心臟科",
+      "腎臟科",
+      "重症醫學"
+    ],
+    "followUp": [
+      "出院體重、腎功能與藥物重啟計畫",
+      "低鹽飲食與每日體重衛教"
+    ],
+    "redFlags": [
+      "血氧下降或意識改變",
+      "鉀上升或無尿",
+      "血壓下降灌流不足"
+    ]
+  },
+  "explanation": "心腎症候群中，腎靜脈鬱血本身會傷害腎功能；去鬱血時肌酸酐上升需結合尿量、體重、血壓與肺鬱血判讀。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2026 Expert Consensus on the Clinical Diagnosis and Management of Cardiorenal Syndrome: TSOC and TSN Part II",
+      "publisher": "Acta Cardiologica Sinica / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13809836/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review（not human review）: pass。2026 TSOC/TSN心腎症候群共識Part II經查證為真實台灣共識且直接對應去鬱血中肌酸酐上升。持續去鬱血判讀正確，L2腎臟科適當。"
+  }
+}

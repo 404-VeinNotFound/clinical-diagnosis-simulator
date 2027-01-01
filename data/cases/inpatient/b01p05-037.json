@@ -1,0 +1,305 @@
+{
+  "id": "b01p05-037",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院中血壓難控制與低血鉀",
+  "chiefComplaint": "「血壓藥吃好幾種，還是降不下來。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "endocrinology",
+    "nephrology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "頑固性高血壓",
+    "低血鉀",
+    "次發性高血壓",
+    "醛固酮"
+  ],
+  "patient": {
+    "ageRange": [
+      42,
+      64
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓多年",
+      "睡眠呼吸中止風險"
+    ],
+    "medications": [
+      "多種降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「血壓藥吃好幾種，還是降不下來。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        76,
+        98
+      ],
+      "sbp": [
+        158,
+        184
+      ],
+      "dbp": [
+        94,
+        112
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "血壓多年難控制，使用多種藥物仍偏高。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "肌肉無力、夜尿與口渴，抽血發現低血鉀。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無腎臟病或甲狀腺疾病，體重穩定。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無甘草、類固醇或興奮劑使用。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無陣發頭痛、心悸冒汗或水腫。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓高，心肺穩定，無肺囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無腫塊或血管雜音明顯。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，近端肌力略弱。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無紫紋、滿月臉或水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "essential-resistant-hypertension",
+      "name": "原發性頑固性高血壓",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "多藥仍血壓高可相符"
+      ],
+      "opposingFeatures": [
+        "自發低血鉀與醛固酮腎素比異常指向次發原因"
+      ]
+    },
+    {
+      "id": "renal-artery-stenosis",
+      "name": "腎動脈狹窄",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "頑固高血壓需考慮"
+      ],
+      "opposingFeatures": [
+        "低血鉀與荷爾蒙檢測更支持醛固酮過多"
+      ]
+    },
+    {
+      "id": "cushing-syndrome",
+      "name": "庫欣氏症候群",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "高血壓與低血鉀可相符"
+      ],
+      "opposingFeatures": [
+        "無典型外觀與皮質醇異常"
+      ]
+    },
+    {
+      "id": "primary-hyperparathyroidism",
+      "name": "原發性副甲狀腺亢進",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "高血壓與疲倦可相符"
+      ],
+      "opposingFeatures": [
+        "血鈣正常，低血鉀與醛固酮異常更突出"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "primary-aldosteronism",
+    "name": "原發性醛固酮增多症",
+    "englishName": "Primary aldosteronism",
+    "keyClues": [
+      "頑固性高血壓合併自發低血鉀",
+      "醛固酮上升且腎素受抑制",
+      "確認檢測支持自主醛固酮分泌"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "電解質、腎功能與酸鹼狀態",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血鉀、代謝性鹼中毒，腎功能大致正常。",
+      "interpretation": "低血鉀會影響荷爾蒙判讀，需先校正。"
+    },
+    {
+      "id": "test-2",
+      "name": "醛固酮與腎素比值",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "醛固酮高、腎素低，比值上升。",
+      "interpretation": "需考量藥物干擾並由專科安排。"
+    },
+    {
+      "id": "test-3",
+      "name": "確認檢測",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "專科確認自主醛固酮分泌。",
+      "interpretation": "避免只依篩檢比值下診斷。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎上腺電腦斷層",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "單側腎上腺結節。",
+      "interpretation": "影像不能單獨判定功能側別。"
+    },
+    {
+      "id": "test-5",
+      "name": "腎上腺靜脈採樣（手術候選者）",
+      "category": "procedure",
+      "priority": "optional",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "依專科評估是否需要。",
+      "interpretation": "決定單側手術或藥物治療。"
+    },
+    {
+      "id": "test-6",
+      "name": "心電圖、尿白蛋白與眼底評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "左心室肥厚線索。",
+      "interpretation": "評估長期高血壓器官損傷。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "校正低血鉀並監測血壓、心電圖與腎功能。",
+      "會診內分泌與高血壓專科，安排確認檢測與側別評估。",
+      "依單側或雙側病因討論手術或礦物皮質素受體阻斷治療。"
+    ],
+    "avoid": [
+      "避免在未校正低血鉀或未考量藥物干擾時判讀荷爾蒙。",
+      "避免只依影像結節決定手術側別。"
+    ],
+    "consultation": [
+      "內分泌科",
+      "心臟科",
+      "腎臟科"
+    ],
+    "disposition": "住院評估穩定後門診追蹤。",
+    "followUp": [
+      "追蹤血壓、鉀、腎功能與藥物副作用。",
+      "評估心血管與腎臟器官損傷。"
+    ],
+    "redFlags": [
+      "肌無力加重、心悸或昏厥",
+      "血壓驟升合併胸痛或神經症狀",
+      "尿量減少或嚴重低血鉀症狀"
+    ]
+  },
+  "explanation": "頑固性高血壓合併自發低血鉀，醛固酮高而腎素受抑制，指向原發性醛固酮增多症。診斷需校正鉀、考量藥物干擾並完成確認與側別評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2022 Guidelines of the Taiwan Society of Cardiology and the Taiwan Hypertension Society for the Management of Hypertension",
+      "publisher": "Acta Cardiologica Sinica / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9121756/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 頑固性高血壓+自發低血鉀+醛固酮高腎素低；校正鉀、確認檢測與側別評估。修正/問題：韓國高血壓指引對醛固酮增多症著墨有限，換台灣高血壓指引（次發性高血壓篩檢）。來源：換後直接對應。Not human-reviewed."
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "id": "b02p09-39-severe-asthma-biologic-exacerbation",
+  "version": 1,
+  "setting": "emergency",
+  "title": "重度氣喘用生物製劑仍急性喘",
+  "chiefComplaint": "喘鳴、胸悶、說話困難，急救吸入器效果差。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "critical-care",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "重度氣喘",
+    "生物製劑",
+    "急性惡化"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      70
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "重度氣喘病人感冒後急性惡化，血氧偏低。",
+    "vitals": {
+      "temp": [
+        36.8,
+        38.2
+      ],
+      "hr": [
+        110,
+        145
+      ],
+      "sbp": [
+        110,
+        150
+      ],
+      "dbp": [
+        65,
+        95
+      ],
+      "spo2": [
+        86,
+        94
+      ],
+      "rr": [
+        26,
+        38
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "喘鳴、咳嗽、胸悶，夜間無法平躺。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "感冒兩天後惡化。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "重度嗜酸性球氣喘，定期生物製劑，吸入控制藥不規律。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "接觸感冒家人，無新食物藥物。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無唇腫蕁麻疹，輕微發燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸急促、血氧低、心跳快。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "使用輔助呼吸肌，說話斷續。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但疲倦。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "雙肺喘鳴，呼氣延長。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p09-39-severe-asthma-biologic-exacerbation-d1",
+      "name": "肺炎合併敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-39-severe-asthma-biologic-exacerbation-d2",
+      "name": "氣胸",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-39-severe-asthma-biologic-exacerbation-d3",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-39-severe-asthma-biologic-exacerbation-d4",
+      "name": "過敏性休克",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p09-39-severe-asthma-biologic-exacerbation-diagnosis",
+    "name": "重度氣喘生物製劑治療中急性惡化",
+    "englishName": "Acute exacerbation of severe asthma during biologic therapy",
+    "keyClues": [
+      "重度氣喘背景與急救藥反應差",
+      "呼吸功增加與血氧下降",
+      "生物製劑不取代急性發作治療與誘因評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血氧與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血氧，二氧化碳上升。",
+      "interpretation": "重度發作需升級支持。"
+    },
+    {
+      "id": "test-2",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "過度充氣，無氣胸或大片實變。",
+      "interpretation": "排除併發症。"
+    },
+    {
+      "id": "test-3",
+      "name": "嗜酸性球與IgE",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "嗜酸性球偏高。",
+      "interpretation": "第二型發炎背景。"
+    },
+    {
+      "id": "test-4",
+      "name": "病毒檢測",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鼻病毒陽性。",
+      "interpretation": "常見誘發因子。"
+    },
+    {
+      "id": "test-5",
+      "name": "吸入技巧與用藥核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "控制藥常漏用，生物製劑按時。",
+      "interpretation": "急性惡化仍需基礎治療。"
+    },
+    {
+      "id": "test-6",
+      "name": "電解質與血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "鉀略低，血糖上升。",
+      "interpretation": "支氣管擴張劑與類固醇監測。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "給氧、重複吸入支氣管擴張劑與全身類固醇",
+      "反應不足時鎂劑與正壓通氣評估，轉加護病房",
+      "檢討吸入控制藥、誘發因子與生物製劑療效"
+    ],
+    "disposition": "住院或加護病房監測，穩定後胸腔科調整長期治療。",
+    "avoid": [
+      "避免認為生物製劑可取代急性治療",
+      "避免鎮靜抑制呼吸",
+      "避免未評估吸入技巧就判定藥物失敗"
+    ],
+    "consultation": [
+      "胸腔科",
+      "重症醫學",
+      "呼吸治療"
+    ],
+    "followUp": [
+      "氣喘控制、肺功能與生物製劑評估",
+      "行動計畫與疫苗"
+    ],
+    "redFlags": [
+      "說話困難加劇或意識變差",
+      "血氧下降、胸部變安靜",
+      "二氧化碳上升"
+    ]
+  },
+  "explanation": "重度氣喘即使使用生物製劑仍可急性惡化；急性處置依呼吸功與血氣升級，長期再檢討控制藥與誘因。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2018 台灣成人氣喘臨床照護指引",
+      "publisher": "台灣胸腔暨重症加護醫學會／國民健康署",
+      "url": "https://asthma-copd.tw/med-asthma/content/2018%20%E5%8F%B0%E7%81%A3%E6%88%90%E4%BA%BA%E6%B0%A3%E5%96%98%E8%87%A8%E5%BA%8A%E7%85%A7%E8%AD%B7%E6%8C%87%E5%BC%95.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review（not human review）: revise→pass。原生物製劑審查建議與急性惡化不直接且共用，換2018台灣成人氣喘臨床照護指引；無局部徵象時胸部X光降useful，血氣維持essential。急性升級與長期檢討正確，L2胸腔科適當。"
+  }
+}

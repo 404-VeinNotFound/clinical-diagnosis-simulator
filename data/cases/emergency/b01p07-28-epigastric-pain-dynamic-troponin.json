@@ -1,0 +1,304 @@
+{
+  "id": "b01p07-28-epigastric-pain-dynamic-troponin",
+  "version": 1,
+  "setting": "emergency",
+  "title": "上腹痛冒冷汗與心電圖變化",
+  "chiefComplaint": "上腹悶痛、噁心冒冷汗，活動後加重",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "cardiology",
+    "gastroenterology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "atypical",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "emergency",
+    "L3",
+    "atypical"
+  ],
+  "patient": {
+    "ageRange": [
+      58,
+      72
+    ],
+    "sex": "female",
+    "background": [
+      "糖尿病",
+      "高血壓",
+      "血脂異常"
+    ],
+    "medications": [
+      "糖尿病藥物",
+      "降壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "58至72歲病患，上腹悶痛、噁心冒冷汗，活動後加重。",
+    "vitals": {
+      "temp": [
+        36.5,
+        36.9
+      ],
+      "hr": [
+        98,
+        110
+      ],
+      "sbp": [
+        138,
+        154
+      ],
+      "dbp": [
+        81,
+        91
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "上腹悶痛放射背部，噁心冒冷汗"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "休息後稍緩，活動再加重，持續數小時"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病、高血壓、血脂異常"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無暴飲暴食或新藥"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "輕微喘，無發燒、無腹瀉"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高、心跳快，肺部清晰"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "上腹輕微壓痛，無腹膜徵象"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚濕冷，無下肢水腫"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "胃食道逆流或消化性潰瘍",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "上腹痛噁心"
+      ],
+      "opposingFeatures": [
+        "冒冷汗、活動加重與心電圖變化不支持單純腸胃"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "急性膽囊炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "上腹痛噁心"
+      ],
+      "opposingFeatures": [
+        "無發燒與右上腹壓痛，心臟檢查異常"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "胸悶冒冷汗"
+      ],
+      "opposingFeatures": [
+        "疼痛型態與心肌酵素動態較指向冠心症"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "主動脈剝離",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "胸腹痛冒冷汗"
+      ],
+      "opposingFeatures": [
+        "疼痛非撕裂性且無脈搏差異，仍需警覺"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "epigastric-pain-dynamic-troponin",
+    "name": "非ST上升型心肌梗塞",
+    "englishName": "Non-ST-elevation myocardial infarction",
+    "keyClues": [
+      "糖尿病病患非典型上腹痛",
+      "心電圖缺血變化",
+      "心肌酵素動態上升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "十二導程心電圖",
+      "category": "electrocardiography",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "ST段壓低與T波變化",
+      "interpretation": "缺血證據，需連續追蹤"
+    },
+    {
+      "id": "test-2",
+      "name": "高敏感心肌酵素趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "明顯動態上升",
+      "interpretation": "心肌壞死證據"
+    },
+    {
+      "id": "test-3",
+      "name": "全血球、腎功能與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "腎功能輕度異常",
+      "interpretation": "抗血栓與侵入治療前評估"
+    },
+    {
+      "id": "test-4",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "無肺水腫或縱膈擴大",
+      "interpretation": "排除其他胸痛原因"
+    },
+    {
+      "id": "test-5",
+      "name": "腹部超音波評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 90,
+      "result": "無膽囊炎徵象",
+      "interpretation": "區分上腹痛來源"
+    },
+    {
+      "id": "test-6",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "局部壁運動異常",
+      "interpretation": "支持缺血範圍評估"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即監測、靜脈通路與急性冠心症流程",
+      "依出血風險討論抗血小板與抗凝策略",
+      "儘速心臟科評估侵入性檢查時機",
+      "控制疼痛、血壓與心率，避免延誤再灌流評估"
+    ],
+    "disposition": "急診住院心臟監測，必要時心導管",
+    "consultation": [
+      "心臟內科"
+    ],
+    "followUp": [
+      "二級預防藥物、復健與風險因子控制",
+      "出血與腎功能追蹤"
+    ],
+    "redFlags": [
+      "胸痛持續、血壓下降或心律不整",
+      "呼吸困難或肺水腫",
+      "意識改變或冒冷汗加劇"
+    ],
+    "avoid": [
+      "因上腹痛就只做腸胃處置而延誤心電圖",
+      "未評估出血風險就給予抗血栓治療"
+    ]
+  },
+  "explanation": "糖尿病病患上腹痛可能是心肌梗塞非典型表現。心電圖缺血變化與心肌酵素動態上升使診斷成立，決策重點是抗血栓平衡與侵入評估時機。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "ACC, AHA Issue New Acute Coronary Syndromes Guideline",
+      "publisher": "American College of Cardiology",
+      "url": "https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2025/02/27/17/01/ACC-AHA-Issue-New-Acute-Coronary-Syndromes-Guideline",
+      "sourceRegion": "us",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31 (batch 1 part 07): pass after re-review. 逐案審核通過：病史/理學/生命徵象一致，鑑別含 must-not-miss，處置與 disposition 安全，來源與診斷對應。 Not human-reviewed."
+  }
+}

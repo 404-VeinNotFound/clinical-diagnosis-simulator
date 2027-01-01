@@ -270,7 +270,7 @@
       "sourceRegion": "taiwan",
       "evidenceType": "hospital",
       "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+      "notes": "支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創敘述，未複製原文。"
     }
   ],
   "provenance": {
@@ -279,9 +279,23 @@
     "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核 pass（非真人醫師審核）：藥物安全視角：速率相關潮紅、暫停後慢速重啟與正確記錄反應正確，通過。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L1",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "dermatology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

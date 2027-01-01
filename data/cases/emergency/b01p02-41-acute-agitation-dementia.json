@@ -1,0 +1,273 @@
+{
+  "id": "b01p02-41-acute-agitation-dementia",
+  "version": 1,
+  "setting": "emergency",
+  "title": "失智長輩突然躁動不認人",
+  "chiefComplaint": "「他昨天還好，今天一直吵著要回家。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "neurology",
+  "secondarySpecialties": [
+    "psychiatry",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "躁動",
+    "注意力波動"
+  ],
+  "patient": {
+    "ageRange": [
+      75,
+      90
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「他昨天還好，今天一直吵著要回家。」",
+    "vitals": {
+      "temp": [
+        37.5,
+        38.1
+      ],
+      "hr": [
+        102,
+        114
+      ],
+      "sbp": [
+        128,
+        144
+      ],
+      "dbp": [
+        73,
+        83
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        17,
+        21
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "躁動、注意力差，時好時壞。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "一天內急性變化，夜間更嚴重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "輕度失智，平日可自理部分生活。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "近期尿頻與食慾差。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "輕微發燒，喝水少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心搏偏快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "下腹輕脹，膀胱可觸及。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "注意力不集中，定向感波動，無局部無力。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚乾燥。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "dementia-progression",
+      "name": "失智惡化",
+      "mustNotMiss": false
+    },
+    {
+      "id": "stroke",
+      "name": "腦中風",
+      "mustNotMiss": true
+    },
+    {
+      "id": "psychosis",
+      "name": "原發性精神病",
+      "mustNotMiss": false
+    },
+    {
+      "id": "pain-retention",
+      "name": "疼痛或尿滯留",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "delirium-superimposed-dementia",
+    "name": "失智合併譫妄",
+    "englishName": "Delirium superimposed on dementia",
+    "keyClues": [
+      "急性注意力波動",
+      "感染與脫水誘因",
+      "與平日認知基線明顯不同"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血糖電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鈉偏低，腎功能上升。",
+      "interpretation": "代謝與脫水誘因。"
+    },
+    {
+      "id": "test-2",
+      "name": "尿液檢查與培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "膿尿與細菌陽性。",
+      "interpretation": "可能為感染誘因，但高齡者膿尿也可能為無症狀菌尿，需結合泌尿症狀、培養與其他來源判斷。"
+    },
+    {
+      "id": "test-3",
+      "name": "感染評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "發炎指標升高。",
+      "interpretation": "尋找來源。"
+    },
+    {
+      "id": "test-4",
+      "name": "藥物檢視",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "近期新增鎮靜藥。",
+      "interpretation": "譫妄加重因子。"
+    },
+    {
+      "id": "test-5",
+      "name": "腦部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "慢性萎縮，無新出血。",
+      "interpretation": "排除急性結構病灶。"
+    },
+    {
+      "id": "test-6",
+      "name": "膀胱超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "殘尿增加。",
+      "interpretation": "尿滯留可加重躁動。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "處理感染、脫水、疼痛與尿滯留",
+      "非藥物譫妄照護與家屬陪伴",
+      "檢視鎮靜與抗膽鹼藥物"
+    ],
+    "disposition": "急診評估後住院治療誘因",
+    "avoid": [
+      "勿只用鎮靜藥壓制躁動",
+      "勿把急性變化全歸因失智",
+      "勿只憑膿尿就停止尋找其他譫妄誘因"
+    ],
+    "consultation": [
+      "神經內科",
+      "精神科"
+    ],
+    "followUp": [
+      "認知基線與照顧計畫",
+      "藥物檢視"
+    ],
+    "redFlags": [
+      "意識下降或高燒",
+      "跌倒或拒食拒水"
+    ]
+  },
+  "explanation": "失智者一天內注意力波動與躁動，合併感染、脫水與新藥，符合譫妄疊加失智；單純失智惡化通常較緩慢。先找並處理誘因。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "accessedAt": "2026-12-31",
+      "evidenceType": "guideline",
+      "publisher": "Taiwan Dementia Society / International Journal of Gerontology",
+      "sourceRegion": "taiwan",
+      "title": "Taiwan Dementia Treatment Guideline",
+      "url": "http://www.sgecm.org.tw/DB/ijge/19/402.pdf"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（非真人人工醫學審核）。專科視角：神經內科／精神科。初審：revise→pass（修正後複審通過）。修正：膿尿判讀 caution（無症狀菌尿）；補勿停止尋找其他誘因。 理由：失智者急性注意力波動、感染脫水與新鎮靜藥，符合譫妄疊加失智。"
+  }
+}

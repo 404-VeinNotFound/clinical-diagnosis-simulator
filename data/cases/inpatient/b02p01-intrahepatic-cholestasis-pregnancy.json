@@ -1,0 +1,277 @@
+{
+  "id": "b02p01-intrahepatic-cholestasis-pregnancy",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "孕晚期全身癢無疹子",
+  "chiefComplaint": "32歲孕婦懷孕34週手掌腳掌癢、夜間加重，皮膚無疹子。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "obstetrics-gynecology",
+  "secondarySpecialties": [
+    "dermatology",
+    "hepatology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "妊娠膽汁淤積",
+    "孕期搔癢",
+    "胎兒監測"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      40
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院待產評估中，她抓到睡不著，胎動正常。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "手掌腳掌癢擴及全身，夜間最嚴重，無疹子只有抓痕。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "懷孕34週開始，一週漸進。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無肝病史，血壓正常。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "未服用新藥或草藥。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "尿色略深，糞便顏色正常，胎動正常。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定，血壓正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部孕肚，右上腹無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚抓痕，無黃疸或原發疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p01-intrahepatic-cholestasis-pregnancy-d1",
+      "name": "妊娠多形性疹",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-intrahepatic-cholestasis-pregnancy-d2",
+      "name": "病毒性肝炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-intrahepatic-cholestasis-pregnancy-d3",
+      "name": "子癇前症合併HELLP",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-intrahepatic-cholestasis-pregnancy-d4",
+      "name": "膽結石阻塞",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p01-intrahepatic-cholestasis-pregnancy-dx",
+    "name": "妊娠肝內膽汁淤積",
+    "englishName": "Intrahepatic cholestasis of pregnancy",
+    "keyClues": [
+      "孕晚期手掌腳掌癢、夜間加重、無原發疹子",
+      "總膽汁酸上升",
+      "膽汁酸高時胎兒風險上升，需監測與分娩時機規劃"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "總膽汁酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "總膽汁酸明顯上升。",
+      "interpretation": "診斷與風險分層核心。"
+    },
+    {
+      "id": "test-2",
+      "name": "肝功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "轉胺酶輕至中度上升，膽紅素正常。",
+      "interpretation": "支持膽汁淤積型態。"
+    },
+    {
+      "id": "test-3",
+      "name": "病毒肝炎與自體免疫篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "B/C肝陰性。",
+      "interpretation": "排除其他肝病。"
+    },
+    {
+      "id": "test-4",
+      "name": "血壓與尿蛋白",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血壓正常，尿蛋白陰性。",
+      "interpretation": "不支持子癇前症。"
+    },
+    {
+      "id": "test-5",
+      "name": "胎兒監測",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "胎心監測正常，超音波生長正常。",
+      "interpretation": "胎兒目前穩定，仍需持續監測。"
+    },
+    {
+      "id": "test-6",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "膽囊無結石阻塞。",
+      "interpretation": "排除膽道阻塞。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "會診婦產科依膽汁酸濃度與週數規劃胎兒監測與分娩時機",
+      "可使用熊去氧膽酸緩解癢感，但不能取代胎兒監測",
+      "衛教胎動計數與警訊，避免抓傷感染",
+      "以最高總膽汁酸分層：≥100 µmol/L死胎風險明顯上升，依母胎醫學建議提早規劃分娩（約36週）；熊去氧膽酸主要緩解癢感，不取代監測與分娩規劃"
+    ],
+    "disposition": "住院或密切門診監測至分娩，依風險決定引產時機。",
+    "avoid": [
+      "避免只給止癢藥就安心出院不追蹤膽汁酸",
+      "避免忽略胎動減少",
+      "避免使用未證實草藥保肝"
+    ],
+    "consultation": [
+      "婦產科",
+      "肝膽腸胃科",
+      "皮膚科"
+    ],
+    "followUp": [
+      "定期複查膽汁酸與肝功能",
+      "產後確認癢感與肝功能恢復"
+    ],
+    "redFlags": [
+      "胎動減少",
+      "黃疸、右上腹痛或血壓上升",
+      "陰道出血或規則宮縮"
+    ]
+  },
+  "explanation": "孕晚期無疹子的手掌腳掌癢要想到妊娠肝內膽汁淤積；膽汁酸濃度決定胎兒風險與分娩規劃，止癢不能取代監測。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Liver disease in pregnancy",
+      "publisher": "Taiwanese Journal of Obstetrics & Gynecology（台灣婦產科醫學會）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26522095/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (母胎醫學／肝膽 perspective; not human review): revise→pass. 來源為診所部落格；換台灣婦產科醫學會期刊妊娠肝病綜述，補膽汁酸≥100 µmol/L高死胎風險與分娩時機、UDCA不取代監測。無疹手掌腳掌癢、膽汁酸分層、HELLP與膽道阻塞鑑別完整。Difficulty L2 / obstetrics-gynecology appropriate."
+  }
+}

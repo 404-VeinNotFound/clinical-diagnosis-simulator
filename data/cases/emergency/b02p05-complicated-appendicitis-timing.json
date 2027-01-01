@@ -1,0 +1,276 @@
+{
+  "id": "b02p05-complicated-appendicitis-timing",
+  "version": 1,
+  "setting": "emergency",
+  "title": "右下腹痛三天發燒，馬上開還是先引流",
+  "chiefComplaint": "痛三天腫一包，發燒，醫生說闌尾可能破了。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "複雜性闌尾炎",
+    "膿瘍引流",
+    "手術時機"
+  ],
+  "patient": {
+    "ageRange": [
+      38,
+      62
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診複雜性闌尾炎合併膿瘍，早期手術與引流抗生素時機決策。",
+    "vitals": {
+      "temp": [
+        38.3,
+        39.3
+      ],
+      "hr": [
+        104,
+        128
+      ],
+      "sbp": [
+        104,
+        132
+      ],
+      "dbp": [
+        62,
+        84
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右下腹痛三天，發燒食慾差。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "糖尿病，體重下降輕微。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無血便，排便減少。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "過去腹痛反覆。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "噁心無大量嘔吐。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "體溫高心跳快血壓尚可，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右下腹壓痛腫塊，局部腹膜徵象。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚疲倦。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚溫熱，無疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-complicated-appendicitis-timing-d1",
+      "name": "盲腸癌穿孔",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-complicated-appendicitis-timing-d2",
+      "name": "克隆氏症膿瘍",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-complicated-appendicitis-timing-d3",
+      "name": "憩室炎膿瘍",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-complicated-appendicitis-timing-d4",
+      "name": "感染性輸尿管結石或腎盂腎炎",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-complicated-appendicitis-timing-dx",
+    "name": "複雜性闌尾炎合併膿瘍之早期手術與引流決策",
+    "englishName": "Complicated appendicitis with abscess: early surgery versus drainage",
+    "keyClues": [
+      "症狀多日、腫塊與發燒提示穿孔膿瘍",
+      "血流穩定與膿瘍大小影響引流或手術",
+      "抗生素、源頭控制與間隔闌尾切除規劃"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "腹部電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "闌尾穿孔周圍約4.5公分膿瘍，無瀰漫腹膜炎，血流動力穩定。",
+      "interpretation": "引流與手術決策依據。"
+    },
+    {
+      "id": "test-2",
+      "name": "血球CRP乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球CRP高，乳酸正常。",
+      "interpretation": "感染嚴重度。"
+    },
+    {
+      "id": "test-3",
+      "name": "血液培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "抗生素前抽取。",
+      "interpretation": "菌血症評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "血糖腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血糖高，腎功能輕降。",
+      "interpretation": "手術與抗生素劑量。"
+    },
+    {
+      "id": "test-5",
+      "name": "大腸腫瘤風險評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "年齡與體重下降需後續大腸鏡。",
+      "interpretation": "間隔評估排除腫瘤。"
+    },
+    {
+      "id": "test-6",
+      "name": "疼痛腹膜追蹤",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "局部壓痛未擴大。",
+      "interpretation": "保守引流可行性。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "禁食輸液、廣效抗生素並外科放射科共同評估引流",
+      "若瀰漫腹膜炎、休克或引流失敗立即手術",
+      "穩定後規劃間隔闌尾切除與大腸評估排除腫瘤"
+    ],
+    "disposition": "急診後外科住院監測；腹痛擴大或血壓下降立即手術評估。",
+    "avoid": [
+      "避免膿瘍未評估就只口服抗生素回家",
+      "避免忽略盲腸腫瘤可能性"
+    ],
+    "consultation": [
+      "一般外科",
+      "放射科",
+      "感染科"
+    ],
+    "followUp": [
+      "追蹤膿瘍大小發炎指標",
+      "安排大腸鏡與間隔手術討論"
+    ],
+    "redFlags": [
+      "腹痛擴大腹壁僵硬",
+      "高燒寒顫血壓下降",
+      "嘔吐無法進食"
+    ]
+  },
+  "explanation": "複雜性闌尾炎要依膿瘍、腹膜炎與穩定度選引流或早期手術。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Early versus late surgical management for complicated appendicitis in adults: a multicenter propensity score matching study",
+      "publisher": "Korean Surgical Society",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6669132/",
+      "sourceRegion": "korea",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: revise→pass: abscess size/stability specified, sex-specific differential replaced with sex-neutral must-not-miss; Korean complicated-appendicitis study direct. Not human-reviewed."
+  }
+}

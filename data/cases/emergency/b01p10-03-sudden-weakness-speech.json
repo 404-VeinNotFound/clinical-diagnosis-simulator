@@ -1,0 +1,305 @@
+{
+  "id": "b01p10-03-sudden-weakness-speech",
+  "version": 1,
+  "setting": "emergency",
+  "title": "突然單側無力與說話含糊",
+  "chiefComplaint": "家屬：「他剛剛吃飯時右手拿不住筷子，講話變含糊，嘴角也歪了。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "neurology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "單側無力",
+    "語言障礙",
+    "中風警訊"
+  ],
+  "patient": {
+    "ageRange": [
+      62,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "心房顫動病史"
+    ],
+    "medications": [
+      "降血壓藥",
+      "抗凝血藥物使用狀況待確認"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家屬：「他剛剛吃飯時右手拿不住筷子，講話變含糊，嘴角也歪了。」",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        86,
+        112
+      ],
+      "sbp": [
+        150,
+        178
+      ],
+      "dbp": [
+        84,
+        102
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右側手腳無力、嘴角歪斜、說話含糊，無劇烈頭痛。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "症狀在用餐時突然出現，家屬能指出最後正常時間。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓與心房顫動；近期是否規律抗凝血需核對。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無外傷、無發燒，無新藥或酒精使用。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛、呼吸困難或抽搐。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心律不規則，肺部無明顯囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟；吞嚥未評估前先禁食。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但語言表達困難，右側肌力下降，臉部不對稱。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無外傷，四肢溫度正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "intracerebral-hemorrhage",
+      "name": "腦出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "同樣可突然偏癱與語言障礙"
+      ],
+      "opposingFeatures": [
+        "必須先以影像排除，臨床無法可靠區分"
+      ]
+    },
+    {
+      "id": "hypoglycemia",
+      "name": "低血糖",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "可造成局灶神經症狀與說話含糊"
+      ],
+      "opposingFeatures": [
+        "血糖檢測可快速排除且需立即處理"
+      ]
+    },
+    {
+      "id": "seizure-with-todd-paresis",
+      "name": "癲癇後暫時性無力",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "發作後可有單側無力"
+      ],
+      "opposingFeatures": [
+        "本案無目擊抽搐，症狀持續且有臉歪"
+      ]
+    },
+    {
+      "id": "peripheral-facial-palsy",
+      "name": "周邊性顏面神經麻痺",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "可造成嘴角歪斜"
+      ],
+      "opposingFeatures": [
+        "不會同時造成同側肢體無力與語言障礙"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "acute-ischemic-stroke",
+    "name": "急性缺血性腦中風",
+    "englishName": "Acute ischemic stroke",
+    "keyClues": [
+      "症狀突然發生",
+      "單側肢體無力、臉歪與語言障礙",
+      "腦部影像排除出血並支持缺血病灶"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "即時血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血糖在正常範圍。",
+      "interpretation": "排除低血糖這個可逆模仿者。"
+    },
+    {
+      "id": "test-2",
+      "name": "頭部電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "未見腦出血，早期缺血變化不明顯。",
+      "interpretation": "用於快速排除出血並決定再灌流治療評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "神經學缺損評分",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "有語言與右側肢體缺損。",
+      "interpretation": "量化嚴重度並追蹤變化。"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖",
+      "category": "cardiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心房顫動。",
+      "interpretation": "支持心源性栓塞可能並影響後續預防。"
+    },
+    {
+      "id": "test-5",
+      "name": "血液常規、凝血與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "結果供治療安全評估，未見明顯凝血異常。",
+      "interpretation": "抗凝血使用史仍須與藥袋核對。"
+    },
+    {
+      "id": "test-6",
+      "name": "腦血管影像評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "由中風團隊依症狀與初步影像決定是否立即進行。",
+      "interpretation": "尋找大血管阻塞與可介入病灶。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即啟動中風流程，記錄最後正常時間並保持禁食直到吞嚥評估。",
+      "由中風團隊評估再灌流治療資格與風險，不自行給予抗血小板或抗凝血藥。",
+      "監測血壓、血糖、血氧與神經狀態，避免低血壓與低血氧。"
+    ],
+    "avoid": [
+      "不要給予食物、飲水或口服藥直到吞嚥安全確認。",
+      "不要在排除出血前給予抗凝血或溶栓相關治療。"
+    ],
+    "consultation": [
+      "神經內科",
+      "急診醫學科",
+      "放射科"
+    ],
+    "disposition": "急診穩定後入中風單位或加護病房監測。",
+    "followUp": [
+      "完成中風病因評估與二級預防計畫。",
+      "安排復健、語言與吞嚥評估。"
+    ],
+    "redFlags": [
+      "意識下降或抽搐",
+      "症狀快速惡化",
+      "呼吸困難或血壓劇烈波動"
+    ]
+  },
+  "explanation": "突然單側無力、臉歪與語言障礙是急性中風的典型警訊。第一步是確認最後正常時間、排除低血糖與腦出血，並由中風團隊迅速評估再灌流治療；心房顫動也提示後續需處理栓塞來源。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2020台灣腦中風學會與台灣急診醫學會急性缺血中風病人的院前緊急處置與急診診斷治療指引",
+      "publisher": "Taiwan Stroke Society and Taiwan Society of Emergency Medicine",
+      "url": "https://www.stroke.org.tw/files/guideline/2020_485447586-2-V2-4-257-275.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「急性缺血性腦中風」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（emergency/neurology視角，L2）：初審pass。突發偏癱臉歪語言障礙、最後正常時間、血糖與CT排除出血、再灌流評估完整；台灣指引對應。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

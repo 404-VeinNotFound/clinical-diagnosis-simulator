@@ -1,0 +1,276 @@
+{
+  "id": "b02p03-22-ra-vaccine-timing",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "免疫治療前疫苗安排",
+  "chiefComplaint": "類風濕關節炎將開始生物製劑，詢問疫苗能否先打。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "rheumatology",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "screening",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "疫苗",
+    "免疫抑制",
+    "類風濕關節炎"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      70
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "門診病人關節腫痛，計畫免疫抑制治療，疫苗紀錄不完整。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "類風濕關節炎活動，計畫生物製劑。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "疫苗紀錄不完整，未打帶狀疱疹疫苗。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無發燒或近期感染。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "曾得水痘，B肝帶原狀態不明。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "服用低劑量類固醇。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "多處小關節腫痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無疹，無淋巴結腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p03-22-ra-vaccine-timing-d1",
+      "name": "活動性感染需延後治療",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-22-ra-vaccine-timing-d2",
+      "name": "潛伏結核再活化",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-22-ra-vaccine-timing-d3",
+      "name": "B型肝炎再活化",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-22-ra-vaccine-timing-d4",
+      "name": "疫苗過敏",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p03-22-ra-vaccine-timing-diagnosis",
+    "name": "自體免疫疾病免疫抑制治療前疫苗接種時機",
+    "englishName": "Vaccination timing before immunosuppressive therapy in autoimmune disease",
+    "keyClues": [
+      "不活化疫苗最好在免疫抑制前完成",
+      "活疫苗在免疫抑制期間通常避免",
+      "需檢視流感、肺炎鏈球菌、帶狀疱疹與B肝狀態"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "疫苗紀錄核對",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "流感與肺炎鏈球菌疫苗到期。",
+      "interpretation": "補種計畫。"
+    },
+    {
+      "id": "test-2",
+      "name": "B肝血清學",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "評估帶原與免疫狀態。",
+      "interpretation": "免疫抑制前必要。"
+    },
+    {
+      "id": "test-3",
+      "name": "結核篩檢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "time": "即時",
+      "result": "干擾素釋放試驗待結果。",
+      "interpretation": "生物製劑前篩檢。"
+    },
+    {
+      "id": "test-4",
+      "name": "全血球肝腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "time": "即時",
+      "result": "正常。",
+      "interpretation": "治療安全。"
+    },
+    {
+      "id": "test-5",
+      "name": "感染症狀評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "time": "即時",
+      "result": "無活動性感染。",
+      "interpretation": "接種與治療時機。"
+    },
+    {
+      "id": "test-6",
+      "name": "類固醇劑量核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "time": "即時",
+      "result": "低劑量使用中。",
+      "interpretation": "活疫苗判斷。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "在免疫抑制前優先安排不活化疫苗",
+      "避免免疫抑制期間活疫苗並記錄時程",
+      "完成結核與B肝篩檢後啟動治療",
+      "優先安排流感、肺炎鏈球菌、重組帶狀疱疹與B肝免疫狀態相關疫苗；活疫苗須依免疫抑制程度與時機避免或提前完成"
+    ],
+    "disposition": "門診依疫苗與篩檢結果安排治療啟動。",
+    "avoid": [
+      "避免未篩檢即開始生物製劑",
+      "避免把疫苗延誤變成無限期延遲疾病治療",
+      "避免因等待疫苗而無限期延遲必要的生物製劑治療"
+    ],
+    "consultation": [
+      "風濕免疫科",
+      "感染科"
+    ],
+    "followUp": [
+      "疫苗完成紀錄與抗體評估需求",
+      "關節活動與感染警訊追蹤"
+    ],
+    "redFlags": [
+      "發燒咳嗽或呼吸困難",
+      "帶狀疱疹疹子疼痛",
+      "黃疸或尿色變深"
+    ]
+  },
+  "explanation": "免疫抑制前是疫苗保護的窗口；提早規劃可降低感染風險而不必犧牲疾病控制。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The Practice Guideline for Vaccinating Korean Patients with Autoimmune Inflammatory Rheumatic Disease",
+      "publisher": "Korean College of Rheumatology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7335656/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01（AI專家審核，非真人人工醫學審核）。專科視角：風濕免疫科。初審：revise→pass（修正後複審通過）。修正：結核篩檢應essential；補重組帶狀疱疹為非活疫苗與不可無限延遲治療。來源：韓國自體免疫風濕病疫苗指引直接對應。理由：免疫抑制前疫苗時機，與36案藥物選擇不同。"
+  }
+}

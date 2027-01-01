@@ -1,0 +1,308 @@
+{
+  "id": "b01p07-21-rising-creatinine-after-contrast-diuretic",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院後尿量減少與肌酸酐上升",
+  "chiefComplaint": "心臟檢查後兩天尿量減少、噁心、肌酸酐上升",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "cardiology",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "nephrology",
+    "inpatient",
+    "L3",
+    "complication"
+  ],
+  "patient": {
+    "ageRange": [
+      66,
+      78
+    ],
+    "sex": "male",
+    "background": [
+      "心臟衰竭",
+      "糖尿病",
+      "慢性腎臟病"
+    ],
+    "medications": [
+      "利尿劑",
+      "腎素血管張力素系統藥物",
+      "糖尿病藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "66至78歲病患，心臟檢查後兩天尿量減少、噁心、肌酸酐上升。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37
+      ],
+      "hr": [
+        90,
+        102
+      ],
+      "sbp": [
+        100,
+        116
+      ],
+      "dbp": [
+        59,
+        69
+      ],
+      "spo2": [
+        93,
+        96
+      ],
+      "rr": [
+        18,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "尿量明顯減少，噁心食慾差，活動喘"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "顯影劑檢查與利尿治療後兩天惡化"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "心衰竭、糖尿病、慢性腎臟病"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "近期進食少、血壓偏低"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無血尿、無皮疹、無發燒"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏低，心跳略快，肺底輕微囉音"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，膀胱不脹"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但疲倦"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "下肢水腫輕微，皮膚乾燥"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "慢性腎臟病進展",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "肌酸酐上升"
+      ],
+      "opposingFeatures": [
+        "數日內變化且有明確誘因"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "阻塞性腎病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "尿量減少"
+      ],
+      "opposingFeatures": [
+        "超音波無水腎，膀胱無脹"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "心腎症候群",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "心衰竭與腎功能惡化"
+      ],
+      "opposingFeatures": [
+        "同時有藥物與顯影劑誘因，需整合判斷"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "腎絲球疾病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "腎功能下降"
+      ],
+      "opposingFeatures": [
+        "無活動性尿沉渣或明顯蛋白尿增加"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "rising-creatinine-after-contrast-diuretic",
+    "name": "急性腎損傷",
+    "englishName": "Acute kidney injury",
+    "keyClues": [
+      "肌酸酐短期上升與尿量減少",
+      "顯影劑、利尿與血壓偏低多重誘因",
+      "高鉀與代謝酸中毒風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "肌酸酐趨勢與尿量紀錄",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐較基準明顯上升，尿量減少",
+      "interpretation": "以基準值與趨勢分期"
+    },
+    {
+      "id": "test-2",
+      "name": "電解質與血液氣體",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "高鉀傾向與代謝性酸中毒",
+      "interpretation": "決定緊急處置與透析評估"
+    },
+    {
+      "id": "test-3",
+      "name": "尿液檢查與沉渣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "無活動性沉渣",
+      "interpretation": "區分腎絲球或間質疾病"
+    },
+    {
+      "id": "test-4",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "無阻塞，腎臟大小大致正常",
+      "interpretation": "排除阻塞性原因"
+    },
+    {
+      "id": "test-5",
+      "name": "心電圖",
+      "category": "electrocardiography",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 90,
+      "result": "高鉀相關變化評估中",
+      "interpretation": "高鉀心臟風險監測"
+    },
+    {
+      "id": "test-6",
+      "name": "藥物與血流動力學檢視",
+      "category": "medication-review",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "多種影響腎灌流藥物重疊",
+      "interpretation": "找出可逆誘因"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "停用或調整腎毒性與影響灌流藥物，與心臟科共同平衡",
+      "謹慎評估體液狀態，避免盲目大量輸液或過度利尿",
+      "監測鉀、酸鹼、尿量與肺水腫",
+      "討論腎臟科會診與透析適應症警訊"
+    ],
+    "disposition": "住院監測，電解質或呼吸惡化時加護病房",
+    "consultation": [
+      "腎臟科",
+      "心臟內科",
+      "臨床藥師"
+    ],
+    "followUp": [
+      "腎功能恢復、藥物重啟時機與出院衛教",
+      "生病期間暫停特定藥物的個別化計畫"
+    ],
+    "redFlags": [
+      "呼吸喘加劇或血氧下降",
+      "意識混亂、肌肉無力或心律異常",
+      "尿量持續極少或噁心嘔吐"
+    ],
+    "avoid": [
+      "未評估體液狀態就大量輸液",
+      "腎功能未恢復就重啟所有腎毒性藥物"
+    ]
+  },
+  "explanation": "急性腎損傷常是多重誘因疊加：顯影劑、利尿、血壓偏低與腎灌流藥物。決策核心是趨勢判讀、電解質風險、體液平衡與可逆因素移除。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The Japanese Clinical Practice Guideline for acute kidney injury 2016",
+      "publisher": "Japanese Society of Nephrology and collaborating societies",
+      "url": "https://link.springer.com/article/10.1186/s41100-018-0177-4",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31 (batch 1 part 07): pass after re-review. 逐案審核通過：病史/理學/生命徵象一致，鑑別含 must-not-miss，處置與 disposition 安全，來源與診斷對應。 Not human-reviewed."
+  }
+}

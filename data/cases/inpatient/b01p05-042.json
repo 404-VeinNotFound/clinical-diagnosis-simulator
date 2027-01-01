@@ -1,0 +1,306 @@
+{
+  "id": "b01p05-042",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院失智病人反覆意識波動與凝視",
+  "chiefComplaint": "「他一下清醒一下呆住，叫他沒反應。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "neurology",
+  "secondarySpecialties": [
+    "psychiatry",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "意識波動",
+    "非抽搐性癲癇",
+    "失智症",
+    "腦電圖"
+  ],
+  "patient": {
+    "ageRange": [
+      72,
+      90
+    ],
+    "sex": "any",
+    "background": [
+      "失智症",
+      "高血壓"
+    ],
+    "medications": [
+      "失智症藥物",
+      "近期鎮靜藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「他一下清醒一下呆住，叫他沒反應。」",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        78,
+        100
+      ],
+      "sbp": [
+        128,
+        152
+      ],
+      "dbp": [
+        72,
+        90
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "住院三天反覆呆滯、凝視與反應遲鈍，每次數分鐘。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "發作間可短暫清醒，無明顯肢體抽搐。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "失智症多年，近期因失眠使用鎮靜藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒、頭部外傷或酒精戒斷。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "偶有嘴唇自動動作，事後不記得。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺穩定，無呼吸窘迫。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識波動、注意力差，發作時凝視且反應下降。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無皮疹，無明顯外傷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "delirium",
+      "name": "譫妄",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "住院失智病人意識波動最需考慮"
+      ],
+      "opposingFeatures": [
+        "發作呈陣發凝視與自動動作，腦電圖見癲癇樣放電"
+      ]
+    },
+    {
+      "id": "dementia-progression",
+      "name": "失智症進展",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "反應變差可相符"
+      ],
+      "opposingFeatures": [
+        "數分鐘陣發波動不符合單純緩慢進展"
+      ]
+    },
+    {
+      "id": "transient-ischemic-attack",
+      "name": "暫時性腦缺血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "陣發神經症狀需排除"
+      ],
+      "opposingFeatures": [
+        "無局灶無力，腦電圖與自動動作支持癲癇"
+      ]
+    },
+    {
+      "id": "medication-sedation",
+      "name": "藥物鎮靜",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "嗜睡與反應慢可相符"
+      ],
+      "opposingFeatures": [
+        "症狀陣發且腦電圖異常，不能只歸因鎮靜"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "nonconvulsive-seizures-dementia",
+    "name": "失智症合併非抽搐性癲癇發作",
+    "englishName": "Nonconvulsive seizures in dementia",
+    "keyClues": [
+      "陣發凝視、反應下降與自動動作",
+      "發作後記憶缺口",
+      "腦電圖顯示癲癇樣放電且與症狀同步"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "腦電圖",
+      "category": "neurophysiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "發作時癲癇樣放電與意識下降同步。",
+      "interpretation": "非抽搐性發作的關鍵檢查。"
+    },
+    {
+      "id": "test-2",
+      "name": "血糖、電解質、腎肝功能與鈣鎂",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "大致正常。",
+      "interpretation": "排除代謝誘因。"
+    },
+    {
+      "id": "test-3",
+      "name": "用藥檢視與毒物評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "近期鎮靜藥可能加重意識波動。",
+      "interpretation": "藥物可誘發或掩蓋發作。"
+    },
+    {
+      "id": "test-4",
+      "name": "腦部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "失智相關萎縮與小血管病變，無急性出血。",
+      "interpretation": "排除中風、腫瘤或硬膜下血腫。"
+    },
+    {
+      "id": "test-5",
+      "name": "感染評估與尿液檢查",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無發燒或明顯感染。",
+      "interpretation": "譫妄誘因仍需排除。"
+    },
+    {
+      "id": "test-6",
+      "name": "連續意識與發作紀錄",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "護理紀錄顯示陣發凝視。",
+      "interpretation": "協助腦電圖判讀與治療追蹤。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "保護呼吸道與跌倒安全，儘速會診神經科並安排腦電圖。",
+      "依專科評估抗癲癇治療，檢視誘發與鎮靜藥物。",
+      "同時處理感染、電解質、睡眠與譫妄誘因。"
+    ],
+    "avoid": [
+      "避免只用鎮靜或抗精神病藥掩蓋意識波動。",
+      "避免在未做腦電圖前排除非抽搐性發作。"
+    ],
+    "consultation": [
+      "神經內科",
+      "精神科",
+      "家庭醫學科"
+    ],
+    "disposition": "住院監測至發作控制。",
+    "followUp": [
+      "追蹤發作頻率、腦電圖、藥物副作用與認知功能。",
+      "家屬衛教發作紀錄與安全。"
+    ],
+    "redFlags": [
+      "意識持續下降或抽搐",
+      "呼吸異常、跌倒受傷",
+      "發燒或行為危險"
+    ]
+  },
+  "explanation": "失智病人出現陣發凝視、反應下降與自動動作，不能只歸因譫妄或失智進展。腦電圖同步癲癇樣放電支持非抽搐性癲癇發作。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Salzburg Consensus Criteria for Non-Convulsive Status Epilepticus--approach to clinical application",
+      "publisher": "Epilepsy & Behavior",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26092326/",
+      "sourceRegion": "eu",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 失智病人陣發凝視/自動動作+EEG 同步放電；與譫妄區分、避免鎮靜掩蓋。修正/問題：來源為雲端儲存個案報告 PDF，換 Salzburg 非抽搐性癲癇共識；難度 L2→L3。來源：換後直接對應。Not human-reviewed."
+  }
+}

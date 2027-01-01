@@ -1,0 +1,295 @@
+{
+  "id": "b02p08-41-urologic-surgery-sepsis-prophylaxis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "泌尿手術後發燒血壓低",
+  "chiefComplaint": "經尿道手術後寒顫、尿混濁、倦怠",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "urology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "urology",
+    "urologic-surgery-sepsis-prophylaxis"
+  ],
+  "patient": {
+    "ageRange": [
+      66,
+      80
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "66–80歲病人因「經尿道手術後寒顫、尿混濁、倦怠」就醫。",
+    "vitals": {
+      "temp": [
+        36,
+        37.8
+      ],
+      "hr": [
+        112,
+        138
+      ],
+      "sbp": [
+        78,
+        98
+      ],
+      "dbp": [
+        44,
+        62
+      ],
+      "spo2": [
+        92,
+        97
+      ],
+      "rr": [
+        22,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "發燒寒顫、腰痛、尿混濁、倦怠"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "經尿道攝護腺手術後第二天"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病、攝護腺肥大"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "近期泌尿手術與導尿管暴露"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "噁心、尿量減少"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "低血壓心搏過速呼吸快，肺部清楚"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "下腹壓痛，肋脊角壓痛"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚濕冷，導尿管尿混濁"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "肺炎敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒呼吸快"
+      ],
+      "opposingFeatures": [
+        "尿液與手術時間相關"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "呼吸快低血壓"
+      ],
+      "opposingFeatures": [
+        "發燒寒顫尿混濁"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "出血性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "術後低血壓"
+      ],
+      "opposingFeatures": [
+        "血尿輕且發燒"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "心肌梗塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "倦怠低血壓"
+      ],
+      "opposingFeatures": [
+        "心電圖無缺血"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "urologic-surgery-sepsis-prophylaxis",
+    "name": "泌尿手術後敗血症與抗菌預防失敗評估",
+    "englishName": "Sepsis After Urological Surgery and Antimicrobial Prophylaxis Failure",
+    "keyClues": [
+      "泌尿手術後發燒寒顫低血壓",
+      "尿液混濁與導尿管",
+      "預防性抗生素後仍侵襲感染"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血液尿液培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "革蘭氏陰性菌",
+      "interpretation": "「血液尿液培養」結果為革蘭氏陰性菌，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-2",
+      "name": "乳酸腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸高肌酸酐升",
+      "interpretation": "「乳酸腎功能」結果為乳酸高肌酸酐升，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-3",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "膿尿菌尿",
+      "interpretation": "「尿液分析」結果為膿尿菌尿，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "排除阻塞積水",
+      "interpretation": "「腎臟超音波」結果為排除阻塞積水，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-5",
+      "name": "CBC CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "發炎明顯",
+      "interpretation": "「CBC CRP」結果為發炎明顯，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-6",
+      "name": "抗生素與培養藥敏",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "抗藥性評估",
+      "interpretation": "「抗生素與培養藥敏」結果為抗藥性評估，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即敗血症流程、培養後廣效抗菌與補液升壓評估",
+      "泌尿科評估阻塞、導尿管與引流需求，檢視預防用藥"
+    ],
+    "avoid": [
+      "避免只當術後發燒觀察；低血壓尿量少不可延誤抗菌與來源控制"
+    ],
+    "consultation": [
+      "infectious-disease",
+      "critical-care"
+    ],
+    "disposition": "住院或加護病房，泌尿感染科共同照護",
+    "followUp": [
+      "泌尿與感染科追蹤培養藥敏、阻塞解除與腎功能",
+      "導尿管移除計畫與預防用藥檢討，發燒警訊衛教"
+    ],
+    "redFlags": [
+      "寒顫高燒、血壓下降",
+      "尿量減少或導尿管阻塞",
+      "腰痛加重、意識混亂"
+    ]
+  },
+  "explanation": "泌尿手術後敗血症常源於尿路菌血症或阻塞；預防用藥不能取代術後警覺、培養與來源控制。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "accessedAt": "2026-12-31",
+      "evidenceType": "guideline",
+      "publisher": "Taiwan Urological Association / ScienceDirect",
+      "sourceRegion": "taiwan",
+      "title": "Taiwanese Recommendations for Antimicrobial Prophylaxis in Urological Surgery",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1879522611600146",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "notes": "2027-01-01 AI expert review（非真人醫師，未做真人人工醫學審核）：初審 revise，修正後重審 pass。泌尿+感染+重症：術後敗血症來源控制；腎臟超音波改essential排除阻塞。全案修正redFlags（原複製keyClues）、followUp與檢查判讀模板化問題。"
+  }
+}

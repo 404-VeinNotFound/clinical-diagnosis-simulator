@@ -1,0 +1,303 @@
+{
+  "id": "b01p10-18-watery-diarrhea-after-antibiotics",
+  "version": 1,
+  "setting": "emergency",
+  "title": "抗生素後水瀉與腹痛",
+  "chiefComplaint": "「我吃抗生素後一直水瀉，肚子絞痛，站起來會頭暈。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "gastroenterology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "水瀉",
+    "腹痛",
+    "抗生素後"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "近期住院接受抗菌治療"
+    ],
+    "medications": [
+      "近期廣效抗菌藥物",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我吃抗生素後一直水瀉，肚子絞痛，站起來會頭暈。」",
+    "vitals": {
+      "temp": [
+        37.8,
+        38.6
+      ],
+      "hr": [
+        104,
+        126
+      ],
+      "sbp": [
+        96,
+        120
+      ],
+      "dbp": [
+        58,
+        78
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "水瀉多次、腹部絞痛，站立頭暈。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "抗菌治療後數日開始，逐漸加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "近期住院肺炎治療；腎功能曾偏低。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "同住家人無腹瀉；近期醫療機構暴露。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "低燒、口渴，無大量血便。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳偏快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部瀰漫壓痛，無反彈痛，腸鳴音增加。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但虛弱。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚乾燥，無皮疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "viral-gastroenteritis",
+      "name": "病毒性腸胃炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "水瀉腹痛常見"
+      ],
+      "opposingFeatures": [
+        "近期抗生素與檢測陽性較支持困難梭菌"
+      ]
+    },
+    {
+      "id": "inflammatory-bowel-disease",
+      "name": "發炎性腸道疾病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "腹瀉腹痛可相似"
+      ],
+      "opposingFeatures": [
+        "急性抗生素後發作與毒素陽性較支持感染"
+      ]
+    },
+    {
+      "id": "antibiotic-associated-diarrhea",
+      "name": "單純抗生素相關腹瀉",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "抗生素後腹瀉常見"
+      ],
+      "opposingFeatures": [
+        "發燒、腹痛、脫水與毒素陽性提示感染"
+      ]
+    },
+    {
+      "id": "ischemic-colitis",
+      "name": "缺血性結腸炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "高齡腹痛血便需考慮"
+      ],
+      "opposingFeatures": [
+        "水瀉為主且檢測陽性，仍需監測腹部惡化"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "clostridioides-difficile-infection",
+    "name": "困難梭菌感染",
+    "englishName": "Clostridioides difficile infection",
+    "keyClues": [
+      "近期抗菌藥物暴露",
+      "水瀉、腹痛與發燒",
+      "糞便毒素或核酸檢測陽性"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "糞便困難梭菌檢測",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "毒素／核酸檢測陽性。",
+      "interpretation": "結合症狀與抗生素暴露判讀，避免檢測無症狀者。"
+    },
+    {
+      "id": "test-2",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腎功能惡化，電解質異常。",
+      "interpretation": "評估脫水與嚴重度。"
+    },
+    {
+      "id": "test-3",
+      "name": "血液常規與發炎指標",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球上升。",
+      "interpretation": "嚴重感染可有明顯白血球增多。"
+    },
+    {
+      "id": "test-4",
+      "name": "腹部影像評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "依腹痛、腹脹與血流動力學決定。",
+      "interpretation": "排除腸阻塞、穿孔或中毒性巨結腸。"
+    },
+    {
+      "id": "test-5",
+      "name": "用藥核對",
+      "category": "medication-safety",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "近期使用廣效抗菌藥物。",
+      "interpretation": "評估停用或窄化不必要抗菌藥物。"
+    },
+    {
+      "id": "test-6",
+      "name": "糞便其他病原評估",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "依暴露與血便情況決定。",
+      "interpretation": "排除合併感染。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即補充體液與電解質，監測尿量與腹部變化。",
+      "採行接觸隔離與手部衛生，通知感染科評估針對性治療。",
+      "檢視並停用或調整誘發抗菌藥物與不必要的抑酸藥。"
+    ],
+    "avoid": [
+      "不要使用止瀉藥掩蓋嚴重感染。",
+      "不要與他人共用廁所用品而未清潔消毒。"
+    ],
+    "consultation": [
+      "感染科",
+      "腸胃科"
+    ],
+    "disposition": "急診評估後住院補液與監測，依嚴重度決定病房層級。",
+    "followUp": [
+      "追蹤腹瀉次數、腎功能與電解質。",
+      "衛教復發症狀與抗菌藥物合理使用。"
+    ],
+    "redFlags": [
+      "腹部劇痛、腹脹或血便",
+      "尿量減少或頭暈加重",
+      "高燒或意識改變"
+    ]
+  },
+  "explanation": "近期廣效抗菌藥物後水瀉、腹痛、脫水與糞便檢測陽性，符合困難梭菌感染。處置包括補液、隔離、針對性治療評估、停用不必要誘發藥物，並監測中毒性巨結腸等併發症。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "European Society of Clinical Microbiology and Infectious Diseases: 2021 update on the treatment guidance document for Clostridioides difficile infection in adults",
+      "publisher": "European Society of Clinical Microbiology and Infectious Diseases",
+      "url": "https://www.clinicalmicrobiologyandinfection.org/article/S1198-743X(21)00568-1/fulltext",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「困難梭菌感染」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（infectious-disease/gastroenterology視角，L2）：初審revise，修正後重審pass。secondarySpecialties與primary重複→去除重複；來源為ESCMID指引清單頁→換2021 ESCMID困難梭菌治療指引。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

@@ -241,7 +241,8 @@
     "immediate": [
       "立即給氧、連續監測血氧血壓與心律，建立靜脈通路",
       "出血風險評估後儘速啟動抗凝治療原則，評估再灌流治療需求",
-      "避免僅以鎮靜或紙袋呼吸處理，先排除危及生命病因"
+      "避免僅以鎮靜或紙袋呼吸處理，先排除危及生命病因",
+      "右心負荷合併 troponin/BNP 上升屬中高風險：高依賴監測，抗凝首選可調整方案，血流動力惡化時評估救援再灌注"
     ],
     "disposition": "轉加護或高依賴病房監測，血流動力穩定後回病房抗凝治療",
     "avoid": [
@@ -269,10 +270,10 @@
       "title": "2019 ESC Guidelines for the Diagnosis and Management of Acute PE",
       "publisher": "American College of Cardiology",
       "url": "https://www.ACC.org/latest-in-cardiology/articles/2020/07/10/08/44/2019-esc-guidelines-for-the-diagnosis-and-management-of-acute-pe",
-      "sourceRegion": "global",
+      "sourceRegion": "us",
       "evidenceType": "guideline",
       "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。 Source region reclassified 2026-12-31; verify publisher region during source strengthening."
     }
   ],
   "provenance": {
@@ -281,9 +282,24 @@
     "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（pulmonology視角，L2）：初審revise，修正後複審pass。次專科清理；補中高風險 PE 監測與救援再灌注。來源判斷：ESC PE 指引摘要對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "cardiology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

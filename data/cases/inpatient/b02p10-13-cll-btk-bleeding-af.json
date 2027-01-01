@@ -1,0 +1,304 @@
+{
+  "id": "b02p10-13-cll-btk-bleeding-af",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "慢性淋巴性白血病標靶藥出血與心律決策",
+  "chiefComplaint": "「我吃白血病標靶藥後瘀青變多，心跳也變不規則。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "hematology-oncology",
+  "secondarySpecialties": [
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "medication-related",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "慢性淋巴性白血病",
+    "出血",
+    "心房顫動"
+  ],
+  "patient": {
+    "ageRange": [
+      62,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "慢性淋巴性白血病"
+    ],
+    "medications": [
+      "BTK 抑制劑（ibrutinib）",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我吃白血病標靶藥後瘀青變多，心跳也變不規則。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.1
+      ],
+      "hr": [
+        96,
+        128
+      ],
+      "sbp": [
+        118,
+        144
+      ],
+      "dbp": [
+        66,
+        86
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "瘀青、牙齦出血與心悸。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "標靶治療數月後出現。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "慢性淋巴性白血病追蹤。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無外傷。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "疲倦，無黑便，無神經症狀。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心律不規則偏快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部脾臟輕大。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "多處瘀青，無紫斑壞死。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "thrombocytopenia",
+      "name": "血小板低下",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "瘀青出血"
+      ],
+      "opposingFeatures": [
+        "需血球確認"
+      ]
+    },
+    {
+      "id": "disease-progression",
+      "name": "疾病進展",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "疲倦脾大"
+      ],
+      "opposingFeatures": [
+        "出血心律更指向藥物相關"
+      ]
+    },
+    {
+      "id": "anticoag-bleed",
+      "name": "抗凝藥出血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "瘀青"
+      ],
+      "opposingFeatures": [
+        "尚未抗凝"
+      ]
+    },
+    {
+      "id": "infection",
+      "name": "感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "疲倦心跳快"
+      ],
+      "opposingFeatures": [
+        "無發燒"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "cll-btk-adverse",
+    "name": "慢性淋巴性白血病治療相關出血與心房顫動",
+    "englishName": "CLL therapy-related bleeding and atrial fibrillation",
+    "keyClues": [
+      "BTK 抑制劑治療中",
+      "瘀青牙齦出血",
+      "新發不規則心律"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血液常規與血小板",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "淋巴球仍高，血小板輕度低下。",
+      "interpretation": "出血風險評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "心電圖",
+      "category": "electrocardiography",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心房顫動。",
+      "interpretation": "需速率與抗凝評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "凝血與腎肝功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "凝血大致正常，腎功能穩定。",
+      "interpretation": "藥物調整依據。"
+    },
+    {
+      "id": "test-4",
+      "name": "出血來源評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "牙齦出血，無黑便血尿。",
+      "interpretation": "找嚴重出血。"
+    },
+    {
+      "id": "test-5",
+      "name": "用藥交互作用核對",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "確認抗血小板與保健品使用。",
+      "interpretation": "避免加乘出血。"
+    },
+    {
+      "id": "test-6",
+      "name": "疾病狀態評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "淋巴結與脾臟大小追蹤。",
+      "interpretation": "停藥需平衡疾病控制。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即通知血液腫瘤科，評估暫停或調整標靶藥與出血嚴重度。",
+      "心臟科協助速率控制與抗凝決策，兼顧出血風險。",
+      "衛教避免 NSAID 與跌倒，監測血紅素與心律。",
+      "核對 CYP3A 交互作用、抗血小板與保健品；抗凝藥選擇與 BTK 抑制劑續用/換藥須由血液與心臟科共同決定，並監測血壓。"
+    ],
+    "avoid": [
+      "不要自行停藥或自行加抗凝藥。",
+      "不要忽略心房顫動中風風險。"
+    ],
+    "consultation": [
+      "血液腫瘤科",
+      "心臟內科"
+    ],
+    "disposition": "住院監測出血與心律，依專科調整治療。",
+    "followUp": [
+      "追蹤血球、心律與瘀青。",
+      "門診討論替代治療。"
+    ],
+    "redFlags": [
+      "黑便嘔血",
+      "神經症狀",
+      "心悸喘加重"
+    ]
+  },
+  "explanation": "慢性淋巴性白血病標靶治療中瘀青與心房顫動，決策是血液與心臟科共同平衡停藥、出血與中風風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "iwCLL guidelines for diagnosis, indications for treatment, response assessment, and supportive management of CLL",
+      "publisher": "International Workshop on Chronic Lymphocytic Leukemia / Blood",
+      "url": "https://ashpublications.org/blood/article-split/131/25/2745/37141/iwCLL-guidelines-for-diagnosis-indications-for",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "AI expert review 2027-01-01 換/增直接對應來源；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。亞太共識誤標taiwan，換iwCLL並改us；明示ibrutinib、CYP3A與抗凝/抗血小板共同決策，L3適當。 Not human-reviewed."
+  }
+}

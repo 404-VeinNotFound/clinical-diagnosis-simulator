@@ -1,0 +1,299 @@
+{
+  "id": "b01p04-36-preeclampsia-severe-clinic",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "懷孕頭痛視力模糊與高血壓門診",
+  "chiefComplaint": "懷孕後期頭痛、看東西模糊，血壓量起來很高，腳也腫。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "obstetrics-gynecology",
+  "secondarySpecialties": [
+    "emergency",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "子癲前症",
+    "懷孕高血壓"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      40
+    ],
+    "sex": "female",
+    "background": [
+      "懷孕後期"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "懷孕後期頭痛、看東西模糊，血壓量起來很高，腳也腫。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        80,
+        105
+      ],
+      "sbp": [
+        160,
+        185
+      ],
+      "dbp": [
+        105,
+        120
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "頭痛、視力模糊、右上腹悶痛、水腫。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "懷孕後期數天惡化。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "第一胎，無慢性高血壓。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒外傷。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "胎動減少自覺。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓明顯高，心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右上腹壓痛，下肢水腫。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，視野模糊。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "migraine-pregnancy",
+      "name": "懷孕偏頭痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "頭痛視覺症狀可見"
+      ],
+      "opposingFeatures": [
+        "高血壓蛋白尿不支持單純偏頭痛"
+      ]
+    },
+    {
+      "id": "gestational-hypertension",
+      "name": "妊娠高血壓",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "懷孕高血壓可見"
+      ],
+      "opposingFeatures": [
+        "嚴重症狀與器官異常升級診斷"
+      ]
+    },
+    {
+      "id": "chronic-hypertension",
+      "name": "慢性高血壓",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "血壓高可見"
+      ],
+      "opposingFeatures": [
+        "懷孕後期新症狀與蛋白尿"
+      ]
+    },
+    {
+      "id": "hellp",
+      "name": "HELLP 症候群",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "上腹痛肝功能異常可評估"
+      ],
+      "opposingFeatures": [
+        "血小板與溶血未達完整表現"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "preeclampsia-severe-features",
+    "name": "子癲前症合併嚴重特徵",
+    "englishName": "Preeclampsia with severe features",
+    "keyClues": [
+      "懷孕後期高血壓",
+      "頭痛視力模糊",
+      "蛋白尿與肝腎異常"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "重複血壓測量",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "持續嚴重高血壓",
+      "interpretation": "嚴重特徵確認"
+    },
+    {
+      "id": "test-2",
+      "name": "尿蛋白評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "蛋白尿明顯",
+      "interpretation": "診斷支持"
+    },
+    {
+      "id": "test-3",
+      "name": "血球肝腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血小板下降趨勢，肝酵素上升",
+      "interpretation": "器官侵犯"
+    },
+    {
+      "id": "test-4",
+      "name": "胎兒評估",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "胎心與生長評估急需",
+      "interpretation": "胎兒安全"
+    },
+    {
+      "id": "test-5",
+      "name": "神經症狀評估",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "頭痛視覺症狀",
+      "interpretation": "嚴重特徵"
+    },
+    {
+      "id": "test-6",
+      "name": "凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "大致正常",
+      "interpretation": "生產準備"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即轉產科急診，不在門診觀察。",
+      "監測母胎、控制嚴重高血壓並評估癲癇預防與生產時機。",
+      "避免延誤因等待重複門診檢驗。"
+    ],
+    "avoid": [
+      "不要只給止痛藥回家休息。",
+      "不要自行服用降壓或利尿藥。"
+    ],
+    "consultation": [
+      "婦產科",
+      "麻醉科",
+      "新生兒科"
+    ],
+    "disposition": "立即產科住院評估生產。",
+    "followUp": [
+      "產後血壓追蹤",
+      "未來懷孕預防諮詢"
+    ],
+    "redFlags": [
+      "癲癇、意識改變",
+      "胎動明顯減少",
+      "上腹痛加劇或出血"
+    ]
+  },
+  "explanation": "懷孕後期嚴重高血壓合併頭痛視覺症狀是子癲前症嚴重特徵，需立即產科處置與生產評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Gestational Hypertension and Preeclampsia",
+      "publisher": "American College of Obstetricians and Gynecologists",
+      "url": "https://www.acog.org/clinical/guidance/practice-bulletin/2020/06/gestational-hypertension-and-preeclampsia/",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (產科 perspective; not human review): pass. 嚴重高血壓+頭痛視覺症狀立即產科、母胎監測與生產時機評估正確。Difficulty L3 / obstetrics-gynecology appropriate."
+  }
+}

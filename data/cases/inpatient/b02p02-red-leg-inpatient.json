@@ -1,0 +1,273 @@
+{
+  "id": "b02p02-red-leg-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "小腿紅腫住院第三天",
+  "chiefComplaint": "左小腿紅腫熱痛三天，住院抗生素後仍紅，家屬擔心沒效。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "dermatology",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "蜂窩性組織炎",
+    "抗生素管理",
+    "靜脈鬱積"
+  ],
+  "patient": {
+    "ageRange": [
+      58,
+      78
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病房團隊請你分辨感染未控制與靜脈鬱積造成的持續紅腫。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.6
+      ],
+      "hr": [
+        78,
+        96
+      ],
+      "sbp": [
+        108,
+        130
+      ],
+      "dbp": [
+        62,
+        80
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "三天前左小腿紅腫熱痛，伴發燒38.5°C。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "有足癬與趾縫破皮，糖尿病控制普通。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "雙小腿多年色素沉著、傍晚水腫。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "住院抗生素後退燒，疼痛減輕，但紅色仍在。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無劇痛、水泡、皮膚發黑或快速擴散。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "左小腿邊界不清紅斑、溫熱、壓痛，範圍較入院縮小。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "雙側踝部色素沉著與輕度凹陷性水腫。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "無捻髮音、水泡、壞死或波動感。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "足背脈搏可觸及，趾縫浸軟脫屑。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p02-red-leg-inpatient-d1",
+      "name": "壞死性筋膜炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-red-leg-inpatient-d2",
+      "name": "深部靜脈血栓",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-red-leg-inpatient-d3",
+      "name": "膿瘍",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-red-leg-inpatient-d4",
+      "name": "接觸性皮膚炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p02-red-leg-inpatient-dx",
+    "name": "下肢蜂窩性組織炎合併靜脈鬱積性皮膚炎",
+    "englishName": "Lower-leg cellulitis with stasis dermatitis",
+    "keyClues": [
+      "單側紅腫熱痛、發燒與白血球上升支持感染",
+      "雙側慢性色素沉著、脫屑與水腫提示靜脈鬱積",
+      "紅腫範圍未擴大且疼痛改善，不宜只因仍紅就升級抗生素"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血球與CRP趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球與CRP較入院下降。",
+      "interpretation": "感染正在改善。"
+    },
+    {
+      "id": "test-2",
+      "name": "血液培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無菌血症。",
+      "interpretation": "無證據需因菌血症延長廣效治療。"
+    },
+    {
+      "id": "test-3",
+      "name": "下肢超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "皮下水腫，無膿瘍；深部靜脈可壓迫。",
+      "interpretation": "排除膿瘍與近端血栓。"
+    },
+    {
+      "id": "test-4",
+      "name": "血糖與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血糖偏高，腎功能穩定。",
+      "interpretation": "需控制血糖並依腎功能選藥。"
+    },
+    {
+      "id": "test-5",
+      "name": "皮膚入口評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "足癬與趾縫裂傷。",
+      "interpretation": "是復發入口，需一併治療。"
+    },
+    {
+      "id": "test-6",
+      "name": "紅腫範圍標記",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "邊緣已退至標記內側。",
+      "interpretation": "客觀顯示未擴散。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "繼續針對鏈球菌／金黃葡萄球菌的適當抗生素，依臨床改善轉口服，不因殘留紅斑盲目升級",
+      "抬高患肢、處理水腫與足癬，保持皮膚屏障，控制血糖",
+      "每日標記範圍並檢查膿瘍、壞死與血栓徵象"
+    ],
+    "disposition": "一般病房觀察至退燒、疼痛與範圍持續改善後出院口服治療。",
+    "avoid": [
+      "避免長期臥床不抬腿、讓水腫持續",
+      "避免未排除膿瘍就只加抗生素"
+    ],
+    "consultation": [
+      "皮膚科",
+      "感染科"
+    ],
+    "followUp": [
+      "出院後完成療程並回診看紅腫與足癬",
+      "彈性襪與皮膚保濕、傷口照護衛教"
+    ],
+    "redFlags": [
+      "紅腫快速擴散、劇痛或皮膚發黑起水泡",
+      "再發燒寒顫",
+      "小腿腫脹加劇或胸痛喘"
+    ]
+  },
+  "explanation": "蜂窩性組織炎多由鏈球菌／金黃葡萄球菌引起，紅斑消退常慢於疼痛與發燒改善，合併靜脈鬱積時更明顯。判斷療效應看範圍、疼痛、全身症狀與發炎指標；紅腫擴大、疼痛加劇、再發燒、化膿或水泡為惡化警訊，並排除膿瘍、壞死性感染與血栓。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "蜂窩性組織炎–常見用藥介紹",
+      "publisher": "臺大醫院健康電子報",
+      "url": "https://epaper.ntuh.gov.tw/health/202207/PDF/%E8%9C%82%E7%AA%A9%E6%80%A7%E7%B5%84%E7%B9%94%E7%82%8E%E2%80%93%E5%B8%B8%E8%A6%8B%E7%94%A8%E8%97%A5%E4%BB%8B%E7%B4%B9.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (皮膚／感染 perspective; not human review): revise→pass. 住院第三天已退燒但vitals仍高燒心搏過速模板；來源為衛教單張。修正vitals，換臺大醫院蜂窩性組織炎用藥文章並補惡化警訊。感染改善但靜脈鬱積殘留紅斑，不盲目升級抗生素，膿瘍／壞死／血栓鑑別完整。Difficulty L1 / dermatology appropriate."
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "id": "b01p02-07-height-loss-back-pain",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "身高變矮與慢性背痛",
+  "chiefComplaint": "「這幾年好像矮了一截，背也越來越駝。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "orthopedics",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "chronic-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "背痛",
+    "身高下降"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      85
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「這幾年好像矮了一截，背也越來越駝。」",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.9
+      ],
+      "hr": [
+        70,
+        82
+      ],
+      "sbp": [
+        130,
+        146
+      ],
+      "dbp": [
+        75,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "慢性背痛，搬輕物後曾突然加劇。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數年身高逐漸下降，姿勢變駝。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "停經多年，過去腕部骨折。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "鈣質攝取少，少曬太陽與運動。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無體重驟降、發燒或下肢無力。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "下肢肌力與感覺正常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "胸腰椎後凸，局部棘突壓痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "degenerative-spine",
+      "name": "退化性脊椎疾病",
+      "mustNotMiss": false
+    },
+    {
+      "id": "multiple-myeloma",
+      "name": "多發性骨髓瘤",
+      "mustNotMiss": true
+    },
+    {
+      "id": "metastatic-cancer",
+      "name": "轉移性癌症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "muscle-strain",
+      "name": "肌肉拉傷",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "osteoporosis-vertebral-fracture",
+    "name": "骨質疏鬆合併脊椎壓迫性骨折",
+    "englishName": "Osteoporosis with vertebral compression fracture",
+    "keyClues": [
+      "停經後高齡女性身高下降與駝背",
+      "低能量脊椎壓迫性骨折",
+      "骨密度 T 值明顯降低"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "脊椎 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "胸腰椎楔形壓迫變形。",
+      "interpretation": "支持壓迫性骨折。"
+    },
+    {
+      "id": "test-2",
+      "name": "雙能量 X 光吸收儀",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "髖部骨密度 T 值明顯低於正常。",
+      "interpretation": "確認骨質疏鬆程度。"
+    },
+    {
+      "id": "test-3",
+      "name": "鈣磷與維生素 D",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "維生素 D 不足，鈣大致正常。",
+      "interpretation": "評估次發原因與補充需求。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎功能與甲狀腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無明顯異常。",
+      "interpretation": "排除部分次發原因。"
+    },
+    {
+      "id": "test-5",
+      "name": "血球與蛋白電泳",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無貧血或單株蛋白證據。",
+      "interpretation": "降低骨髓瘤可能性。"
+    },
+    {
+      "id": "test-6",
+      "name": "跌倒風險評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "步態慢，肌力下降。",
+      "interpretation": "骨折預防需同時處理跌倒。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "止痛與活動衛教，評估神經症狀",
+      "安排骨質疏鬆治療評估與營養運動計畫",
+      "跌倒風險介入"
+    ],
+    "disposition": "家醫門診追蹤，必要時骨科或內分泌轉介",
+    "avoid": [
+      "勿長期臥床不動",
+      "勿只補鈣而忽略骨折風險治療評估",
+      "止痛藥需評估腎功能、胃腸出血與跌倒風險"
+    ],
+    "consultation": [
+      "骨科",
+      "內分泌科"
+    ],
+    "followUp": [
+      "骨密度與身高追蹤",
+      "肌力與平衡訓練"
+    ],
+    "redFlags": [
+      "下肢無力或大小便失禁",
+      "背痛快速惡化"
+    ]
+  },
+  "explanation": "停經後女性身高下降、駝背、低能量脊椎骨折與低骨密度符合骨質疏鬆；無貧血、腎衰竭或單株蛋白使骨髓瘤較不像。治療重點包含再骨折與跌倒預防。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Revised osteoporosis diagnostic criteria and Japanese practice guideline on osteoporosis",
+      "publisher": "Japanese Society for Bone and Mineral Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24369275/",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（非真人人工醫學審核）。專科視角：骨科／家醫。初審：pass（僅微調）。修正：補止痛藥風險評估。 理由：停經後身高下降、駝背、低能量脊椎壓迫骨折與低骨密度一致；骨髓瘤與轉移鑑別適當。"
+  }
+}

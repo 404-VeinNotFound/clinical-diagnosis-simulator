@@ -1,0 +1,278 @@
+{
+  "id": "b01p08-23-new-hypertension",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "健檢血壓高無症狀",
+  "chiefComplaint": "多次量測血壓偏高、偶頭脹",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "family-medicine",
+    "nephrology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "cardiology",
+    "hypertension"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      60
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "45–60歲病人因「多次量測血壓偏高、偶頭脹」就醫。",
+    "vitals": {
+      "temp": [
+        36.3,
+        37
+      ],
+      "hr": [
+        72,
+        92
+      ],
+      "sbp": [
+        142,
+        164
+      ],
+      "dbp": [
+        88,
+        104
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        19
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "偶頭脹、多數無症狀"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "健檢發現三個月"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "家族高血壓、體重過重"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "抽菸少量"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛喘"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓多次偏高、心肺正常"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無雜音"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "神經學正常"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無水腫"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "白袍高血壓",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "diff-2",
+      "name": "甲狀腺亢進",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "diff-3",
+      "name": "腎臟疾病",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "diff-4",
+      "name": "嗜鉻細胞瘤",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "hypertension",
+    "name": "原發性高血壓新診斷評估",
+    "englishName": "Newly Diagnosed Hypertension",
+    "keyClues": [
+      "診間與居家血壓皆高",
+      "無急性器官症狀",
+      "心血管危險因子"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "居家血壓紀錄",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "平均偏高",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-2",
+      "name": "腎功能電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "正常",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-3",
+      "name": "尿液白蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輕微上升",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-4",
+      "name": "血糖血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "代謝風險高",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-5",
+      "name": "心電圖",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "左心室肥厚徵象",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-6",
+      "name": "眼底評估",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "待安排",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "確認量測技巧與居家紀錄，評估器官損傷與心血管風險；已有左心室肥厚與白蛋白尿，依指引與病人共同決策開始降壓藥與生活型態治療"
+    ],
+    "avoid": [
+      "避免單次診間血壓即診斷",
+      "避免未評估器官損傷與整體風險即只衛教不治療"
+    ],
+    "consultation": [
+      "心臟科",
+      "家庭醫學科"
+    ],
+    "disposition": "門診規律追蹤血壓與生活型態",
+    "followUp": [
+      "居家血壓紀錄追蹤，定期複查腎功能、尿白蛋白、血糖血脂與眼底"
+    ],
+    "redFlags": [
+      "胸痛、喘或神經症狀",
+      "血壓極高合併器官症狀",
+      "腎功能快速惡化"
+    ]
+  },
+  "explanation": "高血壓診斷需正確量測與重複確認，並評估腎臟、心臟與代謝共病。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2022 Guidelines of the Taiwan Society of Cardiology and the Taiwan Hypertension Society for the Management of Hypertension",
+      "publisher": "Acta Cardiologica Sinica / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9121756/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31: initial revise -> fixed and re-reviewed -> pass. 已有器官損傷，補開始降壓藥共同決策. Systemic fixes: redFlags replaced key-clue copies, mustNotMiss corrected, avoid/consultation/followUp made case-specific. Not human-reviewed."
+  }
+}

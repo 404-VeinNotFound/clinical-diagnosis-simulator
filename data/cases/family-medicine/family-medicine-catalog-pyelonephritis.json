@@ -19,9 +19,9 @@
   "patient": {
     "ageRange": [
       18,
-      85
+      65
     ],
-    "sex": "any",
+    "sex": "female",
     "background": [],
     "medications": [],
     "allergies": []
@@ -30,7 +30,7 @@
     "initial": "一位女性因一天高燒、寒顫、右腰痛與頻尿解尿灼熱就診，精神倦怠、食慾差，家人擔心感染擴散。",
     "vitals": {
       "temp": [
-        38.0,
+        38,
         39.2
       ],
       "hr": [
@@ -237,11 +237,14 @@
     "immediate": [
       "盡快開始經驗性抗生素原則治療，依嚴重度、培養與在地抗藥性調整",
       "補充水分、退燒止痛，監測血壓、尿量與意識",
-      "評估住院或轉急診需求，尤其嘔吐、脫水、懷孕或腎功能異常時"
+      "評估住院或轉急診需求，尤其嘔吐、脫水、懷孕或腎功能異常時",
+      "尿培養後儘速經驗性抗生素，依在地抗藥性與嚴重度選擇；避免 nitrofurantoin 與口服 fosfomycin 治療腎盂腎炎（腎組織濃度不足）",
+      "若合併阻塞性結石、敗血症或 48–72 小時未改善，緊急影像與泌尿科引流評估"
     ],
     "avoid": [
       "避免只用退燒藥延誤抗生素",
-      "避免自行服用止痛藥過量傷腎"
+      "避免自行服用止痛藥過量傷腎",
+      "腎功能異常或脫水時避免 NSAID 加重腎損傷"
     ],
     "consultation": [
       "泌尿科（阻塞、結石或膿瘍疑慮）",
@@ -261,13 +264,12 @@
   "explanation": "發燒寒顫、肋脊角壓痛合併下泌尿症狀與膿尿，符合急性腎盂腎炎，而非單純膀胱炎。結石多為絞痛，肺炎與骨盆腔發炎則缺乏典型泌尿發現。重點是及時抗生素、補液與評估阻塞或敗血症。",
   "sources": [
     {
-      "title": "Urinary tract infection (lower): antimicrobial prescribing - Recommendations",
-      "publisher": "National Institute for Health and Care Excellence (NICE)",
-      "url": "https://www.nice.org.uk/guidance/ng109/chapter/recommendations",
-      "sourceRegion": "global",
+      "title": "Clinical Practice Guidelines for the Antibiotic Treatment of Community-Acquired Urinary Tract Infections",
+      "publisher": "Korean Society of Infectious Diseases and Korean Society for Chemotherapy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5895837/",
+      "sourceRegion": "korea",
       "evidenceType": "guideline",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+      "accessedAt": "2026-12-31"
     }
   ],
   "provenance": {
@@ -276,9 +278,23 @@
     "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（infectious-disease視角，L2）：初審revise，修正後複審pass。性別/年齡一致化；來源下泌尿道指引改韓國 UTI 指引；補 nitrofurantoin 警告與阻塞引流。來源判斷：韓國 UTI 指引對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "urology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

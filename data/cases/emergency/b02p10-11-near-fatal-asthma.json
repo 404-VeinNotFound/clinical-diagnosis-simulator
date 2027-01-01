@@ -1,0 +1,306 @@
+{
+  "id": "b02p10-11-near-fatal-asthma",
+  "version": 1,
+  "setting": "emergency",
+  "title": "兒童近致命氣喘沉默胸與加護決策",
+  "chiefComplaint": "「孩子喘到講不出話，吸藥沒效，現在好像比較安靜了。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "pediatrics",
+  "secondarySpecialties": [
+    "critical-care",
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "氣喘",
+    "低血氧",
+    "沉默胸"
+  ],
+  "patient": {
+    "ageRange": [
+      6,
+      12
+    ],
+    "sex": "any",
+    "background": [
+      "兒童氣喘",
+      "既往住院"
+    ],
+    "medications": [
+      "控制吸入藥（使用不規律）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「孩子喘到講不出話，吸藥沒效，現在好像比較安靜了。」",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.6
+      ],
+      "hr": [
+        138,
+        165
+      ],
+      "sbp": [
+        96,
+        122
+      ],
+      "dbp": [
+        58,
+        78
+      ],
+      "spo2": [
+        86,
+        92
+      ],
+      "rr": [
+        32,
+        44
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "嚴重喘、說話困難、吸入急救藥效果差。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "感冒後快速惡化，喘鳴變小但更喘。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "氣喘控制不佳。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "家中二手菸。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "嗜睡、疲倦，無發燒明顯。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸費力、輔助肌使用，呼吸音減弱。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部隨呼吸起伏。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "嘴唇輕微發紺，四肢涼。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "anaphylaxis",
+      "name": "過敏性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘與低氧"
+      ],
+      "opposingFeatures": [
+        "無蕁麻疹血管水腫與暴露史"
+      ]
+    },
+    {
+      "id": "pneumonia",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘發燒低氧"
+      ],
+      "opposingFeatures": [
+        "氣喘史與喘鳴變化支持氣喘"
+      ]
+    },
+    {
+      "id": "foreign-body",
+      "name": "異物吸入",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "急性喘"
+      ],
+      "opposingFeatures": [
+        "雙側呼吸音減弱與氣喘病程"
+      ]
+    },
+    {
+      "id": "pneumothorax",
+      "name": "氣胸",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘胸痛低氧"
+      ],
+      "opposingFeatures": [
+        "雙側表現較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "near-fatal-asthma",
+    "name": "近致命性兒童氣喘發作",
+    "englishName": "Near-fatal asthma exacerbation",
+    "keyClues": [
+      "說話困難與低血氧",
+      "呼吸音減弱沉默胸",
+      "嗜睡疲倦與急救藥無效"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血氧與呼吸監測",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血氧，呼吸費力。",
+      "interpretation": "立即氧氣與連續監測。"
+    },
+    {
+      "id": "test-2",
+      "name": "血液氣體評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "二氧化碳上升趨勢需確認。",
+      "interpretation": "嗜睡提示通氣衰竭風險。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部 X 光（條件式）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "治療反應差或懷疑氣胸肺炎時照射；過度充氣，無明顯氣胸。",
+      "interpretation": "影像不可延誤氧氣、支氣管擴張與類固醇。"
+    },
+    {
+      "id": "test-4",
+      "name": "電解質與血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "治療中需監測鉀與血糖。",
+      "interpretation": "支氣管擴張治療影響。"
+    },
+    {
+      "id": "test-5",
+      "name": "吸入治療反應",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "反覆吸入治療後仍說話困難。",
+      "interpretation": "需升級治療與加護評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "意識與疲勞評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "嗜睡、呼吸肌疲勞。",
+      "interpretation": "插管決策需專科即時評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即氧氣、連續監測、反覆支氣管擴張與全身類固醇等急救治療，通知小兒加護與麻醉團隊。",
+      "依專科評估輔助治療與通氣支持，不因喘鳴變小誤判改善。",
+      "穩定後查控制藥使用、吸入技巧與行動計畫。",
+      "依小兒急重症專科加入 ipratropium、鎂劑等輔助治療評估；通氣支持與插管時機由加護與麻醉團隊即時決定。"
+    ],
+    "avoid": [
+      "不要把沉默胸當改善而延誤升級。",
+      "不要給鎮靜藥掩蓋呼吸衰竭。"
+    ],
+    "consultation": [
+      "小兒科",
+      "小兒加護",
+      "麻醉科"
+    ],
+    "disposition": "急診急救後入小兒加護病房密切監測。",
+    "followUp": [
+      "追蹤血氧、意識與呼吸費力。",
+      "出院前重建氣喘行動計畫。"
+    ],
+    "redFlags": [
+      "意識更差",
+      "血氧持續下降",
+      "呼吸變慢或停止"
+    ]
+  },
+  "explanation": "L4 高風險是沉默胸、嗜睡與低血氧代表近致命氣喘；決策是立即升級治療、加護與通氣團隊評估，而非觀察喘鳴大小。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "台灣兒童氣喘診療指引（2023）",
+      "publisher": "Taiwan Academy of Pediatric Allergy, Asthma, Immunology & Rheumatology",
+      "url": "https://www.air.org.tw/photo/2023%20%e5%8f%b0%e7%81%a3%e5%85%92%e7%ab%a5%e6%b0%a3%e5%96%98%e8%a8%ba%e7%99%82%e6%8c%87%e5%bc%95_0616.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "AI expert review 2027-01-01 換/增直接對應來源；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。L4小兒/重症複審：沉默胸、嗜睡、低氧成立；目錄頁換2023台灣兒童氣喘指引，X光改條件式並補輔助治療與通氣團隊。 Not human-reviewed."
+  }
+}

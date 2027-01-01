@@ -1,0 +1,276 @@
+{
+  "id": "b02p07-24-npc-ome-airway-hearing-conflict",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "單側耳積水查出鼻咽腫瘤",
+  "chiefComplaint": "住院單側耳悶積水，鼻咽腫瘤合併頸淋巴結，治療影響聽力與吞嚥。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "ent",
+  "secondarySpecialties": [
+    "oncology",
+    "radiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "鼻咽癌",
+    "耳積水",
+    "多專科"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      65
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院單側耳悶積水，鼻咽腫瘤合併頸淋巴結，治療影響聽力與吞嚥。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右耳悶、聽力下降三個月，鼻涕帶血。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "抗生素與鼻噴劑無效，頸部腫塊漸大。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "吸菸，家族鼻咽癌史。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無耳痛發燒。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "體重減輕，吞嚥尚可，無複視。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，顱神經正常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "右鼓膜積液，頸部淋巴結腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p07-24-npc-ome-airway-hearing-conflict-d1",
+      "name": "慢性中耳積液",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p07-24-npc-ome-airway-hearing-conflict-d2",
+      "name": "鼻咽淋巴瘤",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-24-npc-ome-airway-hearing-conflict-d3",
+      "name": "結核性淋巴結炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p07-24-npc-ome-airway-hearing-conflict-d4",
+      "name": "顱底感染",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p07-24-npc-ome-airway-hearing-conflict-dx",
+    "name": "鼻咽癌合併耳積水之治療衝突與多專科決策",
+    "englishName": "Nasopharyngeal carcinoma with otitis media with effusion: treatment conflict",
+    "keyClues": [
+      "成人單側耳積水需排除鼻咽癌",
+      "頸淋巴結與鼻咽腫塊",
+      "放化療療效與聽力吞嚥副作用衝突"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "鼻咽內視鏡與切片",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鼻咽腫塊，切片為鼻咽癌。",
+      "interpretation": "確診。"
+    },
+    {
+      "id": "test-2",
+      "name": "MRI頭頸部",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腫瘤侵犯咽旁間隙，淋巴結轉移。",
+      "interpretation": "分期與放療規劃。"
+    },
+    {
+      "id": "test-3",
+      "name": "聽力檢查",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "傳導性聽損。",
+      "interpretation": "治療前基準。"
+    },
+    {
+      "id": "test-4",
+      "name": "EBV DNA",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "上升。",
+      "interpretation": "疾病負荷與追蹤參考。"
+    },
+    {
+      "id": "test-5",
+      "name": "營養與吞嚥評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "體重下降，吞嚥尚可。",
+      "interpretation": "放化療前營養計畫。"
+    },
+    {
+      "id": "test-6",
+      "name": "牙科與甲狀腺評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "需放療前牙科處理。",
+      "interpretation": "降低放射併發症。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "衝突核心：積極放化療提高控制率但傷聽力、吞嚥與唾液；多專科依分期制定療程並預先保護器官功能",
+      "完成分期、牙科、營養、聽力基準與戒菸",
+      "耳積水不單獨反覆置管，先處理腫瘤並監測感染"
+    ],
+    "disposition": "住院完成分期後門診/住院放化療，多專科追蹤。",
+    "avoid": [
+      "避免成人單側耳積水只當中耳炎長期觀察",
+      "避免未做聽力營養基準就開始治療"
+    ],
+    "consultation": [
+      "耳鼻喉科",
+      "放射腫瘤科",
+      "腫瘤內科",
+      "營養師"
+    ],
+    "followUp": [
+      "EBV DNA與影像追蹤",
+      "聽力吞嚥與甲狀腺功能追蹤"
+    ],
+    "redFlags": [
+      "鼻出血大量或呼吸困難",
+      "複視、頭痛或顱神經症狀",
+      "吞嚥困難、體重快速下降"
+    ]
+  },
+  "explanation": "成人單側耳積水是鼻咽癌警訊；治療需在腫瘤控制與聽力吞嚥功能保護間多專科平衡。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Otological Complications of Nasopharyngeal Carcinoma Treatment",
+      "publisher": "Taiwan Head and Neck Society / International Journal of Head and Neck Science",
+      "url": "https://www.thns.org.tw/upload/Ijhns/megazine/79/article/1044.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer)"
+    ],
+    "notes": "AI expert review 2027-01-01: revise (source) fixed and re-reviewed, pass. See docs/reviews/batch-02-part-07.md. Not human-reviewed."
+  }
+}

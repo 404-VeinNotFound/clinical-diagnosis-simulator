@@ -1,15 +1,18 @@
-import type { ClinicalCase, Setting } from './types';
+import manifestJson from './case-manifest.json';
+import type { CaseManifestEntry, ClinicalCase, Setting } from './types';
 
-const modules = import.meta.glob<{ default: ClinicalCase }>('../data/cases/*/*.json', {
-  eager: true,
-});
+export const caseManifest = manifestJson as unknown as CaseManifestEntry[];
 
-export const cases: ClinicalCase[] = Object.values(modules)
-  .map((module) => module.default)
-  .sort((a, b) => a.id.localeCompare(b.id));
+const loaders = import.meta.glob<{ default: ClinicalCase }>('../data/cases/*/*.json');
 
-export function casesBySetting(setting: Setting | 'all'): ClinicalCase[] {
-  return setting === 'all' ? cases : cases.filter((clinicalCase) => clinicalCase.setting === setting);
+export async function loadCase(entry: CaseManifestEntry): Promise<ClinicalCase> {
+  const loader = loaders[entry.path];
+  if (!loader) throw new Error(`Missing case loader for ${entry.id}: ${entry.path}`);
+  return (await loader()).default;
+}
+
+export function casesBySetting(setting: Setting | 'all'): CaseManifestEntry[] {
+  return setting === 'all' ? caseManifest : caseManifest.filter((entry) => entry.setting === setting);
 }
 
 export function caseCounts(): Record<Setting, number> {

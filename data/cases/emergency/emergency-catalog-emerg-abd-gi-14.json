@@ -4,7 +4,7 @@
   "setting": "emergency",
   "title": "巨大腹脹腹痛無法排氣",
   "chiefComplaint": "「他肚子突然脹得很大，痛到不行，也放不出屁。」",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "targetRoles": [
     "physician",
     "nurse",
@@ -240,7 +240,7 @@
   "management": {
     "immediate": [
       "輸液、禁食、電解質矯正，連續腹部檢查",
-      "無腹膜炎時緊急內視鏡復位與肛管減壓評估",
+      "無腹膜炎或缺血時緊急內視鏡復位，復位後留置減壓管並評估腸壁存活",
       "腹膜炎或壞死時手術，復位後評估預防性切除"
     ],
     "avoid": [
@@ -253,7 +253,7 @@
     ],
     "disposition": "住院（一般外科/腸胃科監測）",
     "followUp": [
-      "復發預防與乙狀結腸切除評估",
+      "復位後同次住院評估預防性乙狀結腸切除與復發風險",
       "便秘與活動計畫"
     ],
     "redFlags": [
@@ -268,14 +268,14 @@
   },
   "sources": [
     {
-      "title": "內視鏡治療乙狀結腸扭轉造成大腸阻塞",
-      "publisher": "TNN數位台灣地方新聞／衛生福利部臺南醫院",
-      "url": "https://news.tnn.tw/news/2016/12/news-110584",
-      "sourceRegion": "taiwan",
-      "evidenceType": "government",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
-      "country": "Taiwan"
+      "title": "Management of Colonic Volvulus and Acute Colonic Pseudo-Obstruction (2021)",
+      "publisher": "American Society of Colon and Rectal Surgeons",
+      "url": "https://www.ascrsu.com/ascrs/view/ASCRS-Evidence-Based-Guidelines-and-Expert-Consensus/3982019/7/Management_of_Colonic_Volvulus_and_Acute_Colonic_Pseudo_Obstruction__2021_",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "直接支持乙狀結腸扭轉：高齡／慢性便秘、腹脹鼓音與空直腸、X光咖啡豆徵象、CT漩渦徵象；無腹膜炎／缺血時內視鏡復位減壓，失敗或壞死穿孔時緊急切除，復位後評估預防性切除。病例為合成原創，未複製原文。",
+      "country": "United States"
     }
   ],
   "provenance": {
@@ -284,8 +284,23 @@
     "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與情境均為虛構合成，未使用真實病患資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與用藥處置原則。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill) — not a human physician"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：原 reject（來源錯置／不可信）→ 換上允許地區直接來源並完成臨床修正後複審 pass。一般外科／大腸直腸外科視角：線索、影像與分流一致；無腹膜炎時內視鏡復位、壞死／腹膜炎時手術，復發預防已納入。 難度 L2 / surgery 適當。非真人醫師人工審核。"
+  },
+  "difficultyLevel": "L2",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "gastroenterology",
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

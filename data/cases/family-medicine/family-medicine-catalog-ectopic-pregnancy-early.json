@@ -2,9 +2,9 @@
   "id": "family-medicine-catalog-ectopic-pregnancy-early",
   "version": 1,
   "setting": "family-medicine",
-  "title": "月經遲來、單側下腹痛與少量出血頭暈",
+  "title": "月經遲來、單側下腹痛、出血與肩痛",
   "chiefComplaint": "「月經遲到十天，右下腹痛、有一點出血，站起來頭暈肩膀也痛。」",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "targetRoles": [
     "physician",
     "nurse",
@@ -163,7 +163,7 @@
   ],
   "diagnosis": {
     "id": "ectopic-pregnancy-early",
-    "name": "子宮外孕（早期）",
+    "name": "子宮外孕合併疑似破裂內出血",
     "englishName": "Ectopic pregnancy",
     "keyClues": [
       "懷孕陽性",
@@ -238,11 +238,13 @@
     "immediate": [
       "立即轉急診婦產科，禁食、建立靜脈通路並監測生命徵象",
       "不要等待門診追蹤，準備輸血與手術評估",
-      "衛教避免自行開車前往，請家人陪同或叫救護車"
+      "衛教避免自行開車前往，請家人陪同或叫救護車",
+      "確認血型與 Rh(D) 狀態並備血，依婦產科評估 Rh 免疫球蛋白需求。"
     ],
     "avoid": [
       "避免止痛後回家觀察",
-      "避免進食飲水以免延誤麻醉手術"
+      "避免進食飲水以免延誤麻醉手術",
+      "血流不穩或疑似破裂時不可使用 methotrexate 門診治療"
     ],
     "consultation": [
       "婦產科",
@@ -263,13 +265,13 @@
   "explanation": "月經遲來、hCG 陽性、單側下腹痛、少量出血、肩痛與血流不穩，超音波子宮內無妊娠囊而附件包塊與積液，符合子宮外孕合併內出血。這是急症，流產、囊腫破裂、骨盆發炎與闌尾炎都不能延誤緊急轉診。",
   "sources": [
     {
-      "title": "婦產部衛教資訊：多囊性卵巢、子宮異常出血等",
-      "publisher": "臺大醫院婦產部",
-      "url": "https://www.ntuh.gov.tw/obgy/Faq.action",
-      "sourceRegion": "taiwan",
-      "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+      "title": "Tubal Ectopic Pregnancy (Practice Bulletin No. 193)",
+      "publisher": "American College of Obstetricians and Gynecologists",
+      "url": "https://www.acog.org/clinical/guidance/practice-bulletin/2018/03/tubal-ectopic-pregnancy/",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持 hCG 與經陰道超音波定位妊娠，血流不穩者緊急手術、methotrexate 僅限穩定未破裂且符合條件者。"
     }
   ],
   "provenance": {
@@ -278,9 +280,23 @@
     "transformationNotes": "由查證目錄主題與來源方向合成原創病例，病患敘述、檢查結果與數值均為教學虛構且去識別化。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與在地指引。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核 pass（非真人醫師審核）：婦產／急診視角：疑似破裂命名、禁用 methotrexate 與 Rh 評估補齊後通過。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "obstetrics-gynecology",
+  "secondarySpecialties": [
+    "gastroenterology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

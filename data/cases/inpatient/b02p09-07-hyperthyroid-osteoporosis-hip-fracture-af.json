@@ -1,0 +1,279 @@
+{
+  "id": "b02p09-07-hyperthyroid-osteoporosis-hip-fracture-af",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "髖骨折住院後心跳快又喘",
+  "chiefComplaint": "髖部骨折術後心悸、喘、手抖與體重下降。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "cardiology",
+    "orthopedics",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "甲狀腺毒症",
+    "骨質疏鬆",
+    "髖骨折"
+  ],
+  "patient": {
+    "ageRange": [
+      70,
+      90
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高齡病人髖骨折手術後心房顫動快速反應，血壓波動。",
+    "vitals": {
+      "temp": [
+        37.2,
+        38.4
+      ],
+      "hr": [
+        130,
+        165
+      ],
+      "sbp": [
+        95,
+        140
+      ],
+      "dbp": [
+        55,
+        85
+      ],
+      "spo2": [
+        92,
+        97
+      ],
+      "rr": [
+        20,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "心悸、喘、手抖，近月體重下降。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "跌倒後髖骨折，術後第二天症狀加劇。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "已知骨質疏鬆，未規律治療；過去甲狀腺功能曾異常。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒或新感染接觸。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "怕熱、多汗、排便次數增加。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快且不規則，血壓波動，輕度發燒。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "焦躁但意識清楚，反射亢進。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "甲狀腺腫大，雙肺底囉音，手術傷口乾淨。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p09-07-hyperthyroid-osteoporosis-hip-fracture-af-d1",
+      "name": "敗血症造成心跳快",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-07-hyperthyroid-osteoporosis-hip-fracture-af-d2",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-07-hyperthyroid-osteoporosis-hip-fracture-af-d3",
+      "name": "術後出血與貧血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-07-hyperthyroid-osteoporosis-hip-fracture-af-d4",
+      "name": "甲狀腺風暴",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p09-07-hyperthyroid-osteoporosis-hip-fracture-af-diagnosis",
+    "name": "甲狀腺毒症合併骨質疏鬆髖骨折、心房顫動與心衰竭風險",
+    "englishName": "Thyrotoxicosis with osteoporotic hip fracture, atrial fibrillation and heart-failure risk",
+    "keyClues": [
+      "體重下降、手抖與怕熱提示甲狀腺毒症",
+      "骨質疏鬆與低能量髖骨折並存",
+      "心房顫動快速反應使β阻斷劑與抗凝決策衝突"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "甲狀腺功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "TSH抑制，free T4與T3上升。",
+      "interpretation": "確認甲狀腺毒症。"
+    },
+    {
+      "id": "test-2",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心房顫動，心室率150次/分。",
+      "interpretation": "需速率控制與中風預防評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "全血球、肝腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輕度貧血，肝酵素略升，腎功能下降。",
+      "interpretation": "影響抗甲狀腺藥與抗凝選擇。"
+    },
+    {
+      "id": "test-4",
+      "name": "胸部影像與BNP",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肺鬱血輕度，BNP上升。",
+      "interpretation": "β阻斷劑需依心衰竭狀態謹慎使用。"
+    },
+    {
+      "id": "test-5",
+      "name": "血鈣、維生素D與骨密度回顧",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "維生素D不足，骨密度T值低。",
+      "interpretation": "骨折後需骨質疏鬆治療計畫。"
+    },
+    {
+      "id": "test-6",
+      "name": "感染與出血評估",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "培養陰性，血紅素穩定。",
+      "interpretation": "降低敗血症與出血為主因的可能。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "監測並控制心室率，依心衰竭與血壓選擇β阻斷劑或替代藥物",
+      "開始抗甲狀腺治療前評估肝功能與血球，並會診內分泌科",
+      "平衡術後出血與心房顫動血栓風險，決定抗凝時機；先確認血鈣與維生素D再決定補充（甲狀腺毒症可合併高血鈣，避免盲目補鈣）",
+      "評估甲狀腺風暴（高燒、心跳過快、意識改變）並備加護病房，風暴時類固醇與碘劑等治療依內分泌科排序"
+    ],
+    "disposition": "住院監測，內分泌、心臟與骨科共同照護；不穩定時轉加護病房。",
+    "avoid": [
+      "避免在急性心衰竭低血壓時大劑量β阻斷劑",
+      "避免只治療骨折而忽略甲狀腺毒症",
+      "避免未評估腎功能與血鈣就給予抗骨鬆藥物"
+    ],
+    "consultation": [
+      "內分泌科",
+      "心臟科",
+      "骨科",
+      "復健科"
+    ],
+    "followUp": [
+      "甲狀腺功能與抗甲狀腺藥副作用追蹤",
+      "骨折聯絡服務、跌倒預防與骨質疏鬆治療"
+    ],
+    "redFlags": [
+      "高燒、意識改變或血壓不穩提示甲狀腺風暴",
+      "胸痛或血氧下降",
+      "傷口出血或血紅素驟降"
+    ]
+  },
+  "explanation": "甲狀腺毒症可同時造成骨質流失、骨折、心房顫動與心衰竭；L4處置需在速率控制、抗甲狀腺藥、抗凝出血與骨治療之間排序。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "甲狀腺風暴之照護",
+      "publisher": "臺北榮民總醫院護理部健康e點通",
+      "url": "https://ihealth.vghtpe.gov.tw/media/1073",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review（not human review）: revise→pass。L4複審（內分泌／心臟／骨科）：甲狀腺毒症、AF／心衰、髖骨折與抗凝衝突成立。原中醫藥來源不支撐急性處置，換臺北榮總甲狀腺風暴照護；補風暴評估與加護排序，移除未查血鈣即補鈣（毒症可高血鈣）。"
+  }
+}

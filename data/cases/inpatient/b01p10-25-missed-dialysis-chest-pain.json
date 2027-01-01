@@ -1,0 +1,303 @@
+{
+  "id": "b01p10-25-missed-dialysis-chest-pain",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "漏洗腎後胸痛與呼吸喘",
+  "chiefComplaint": "「我漏了幾次洗腎，現在胸口痛、躺平更喘，還一直噁心。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "胸痛",
+    "呼吸喘",
+    "漏透析"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      75
+    ],
+    "sex": "any",
+    "background": [
+      "末期腎臟病，近期開始血液透析"
+    ],
+    "medications": [
+      "透析相關藥物",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我漏了幾次洗腎，現在胸口痛、躺平更喘，還一直噁心。」",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.4
+      ],
+      "hr": [
+        104,
+        128
+      ],
+      "sbp": [
+        104,
+        132
+      ],
+      "dbp": [
+        62,
+        86
+      ],
+      "spo2": [
+        92,
+        96
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "胸口尖銳疼痛，躺平加重、坐起前傾緩解，呼吸喘。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "漏透析後數日噁心、疲倦與胸痛加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "末期腎臟病，近期開始血液透析，因交通因素漏診數次。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "交通因素漏診，無新感染接觸。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾差、搔癢，無發燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "肺底囉音，心前區可聞摩擦音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部輕脹，無反彈痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但疲倦。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "雙下肢水腫，透析通路震顫存在。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "acute-coronary-syndrome",
+      "name": "急性冠心症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "胸痛與呼吸喘必須排除"
+      ],
+      "opposingFeatures": [
+        "疼痛姿勢相關與摩擦音較支持心包膜炎，仍需心臟評估"
+      ]
+    },
+    {
+      "id": "volume-overload",
+      "name": "體液過負荷",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "漏透析可造成肺水腫"
+      ],
+      "opposingFeatures": [
+        "胸痛特徵與心包膜徵象提示合併心包膜炎"
+      ]
+    },
+    {
+      "id": "pneumonia",
+      "name": "肺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "呼吸喘與胸痛可相似"
+      ],
+      "opposingFeatures": [
+        "無發燒膿痰，疼痛與姿勢相關"
+      ]
+    },
+    {
+      "id": "pulmonary-embolism",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "胸痛呼吸喘需排除"
+      ],
+      "opposingFeatures": [
+        "心包膜摩擦音與漏透析病史較支持尿毒性原因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "uremic-pericarditis",
+    "name": "尿毒性心包膜炎",
+    "englishName": "Uremic pericarditis",
+    "keyClues": [
+      "末期腎臟病近期開始透析後漏診",
+      "胸痛躺平加重、坐起緩解",
+      "心包膜摩擦音與心電圖變化"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "心電圖",
+      "category": "cardiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "瀰漫性 ST 段與 PR 段變化。",
+      "interpretation": "支持心包膜炎，但需與冠心症區分。"
+    },
+    {
+      "id": "test-2",
+      "name": "心臟超音波",
+      "category": "cardiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心包膜積液，無明顯心室塌陷。",
+      "interpretation": "評估填塞風險與積液量。"
+    },
+    {
+      "id": "test-3",
+      "name": "血液常規、電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "尿毒指標上升，鉀偏高。",
+      "interpretation": "評估透析急迫性與心律風險。"
+    },
+    {
+      "id": "test-4",
+      "name": "心肌酵素",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "輕微上升。",
+      "interpretation": "腎衰竭與心包膜炎都可上升，需結合心電圖判讀。"
+    },
+    {
+      "id": "test-5",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "心臟輪廓擴大與肺鬱血。",
+      "interpretation": "評估積液與體液過負荷。"
+    },
+    {
+      "id": "test-6",
+      "name": "透析通路評估",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "通路可使用，無感染徵象。",
+      "interpretation": "確保緊急透析可行性。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即心電監測並通知腎臟科與心臟科，評估緊急透析。",
+      "監測血壓、呼吸與心包膜填塞徵象，準備必要時心包膜引流評估。",
+      "檢視抗凝血與止痛藥物，避免增加心包膜出血風險。"
+    ],
+    "avoid": [
+      "不要只當胃痛或肌肉痛回家。",
+      "不要在未評估填塞風險前大量輸液或使用抗凝血藥。"
+    ],
+    "consultation": [
+      "腎臟科",
+      "心臟內科"
+    ],
+    "disposition": "急診處置後住院，依填塞與呼吸狀態決定加護病房。",
+    "followUp": [
+      "追蹤積液、尿毒症狀、鉀與透析充分性。",
+      "安排交通與透析依從性支持。"
+    ],
+    "redFlags": [
+      "血壓下降、頸靜脈怒張或心音變弱",
+      "胸痛加劇或呼吸困難",
+      "意識改變或尿量變化"
+    ]
+  },
+  "explanation": "末期腎臟病漏透析後姿勢性胸痛、心包膜摩擦音、心電圖瀰漫變化與積液，符合尿毒性心包膜炎。處置核心是緊急腎臟科評估透析、監測填塞，並同步排除急性冠心症。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "When should pharmacologic therapies be used for uremic pericarditis?",
+      "publisher": "Cleveland Clinic Journal of Medicine",
+      "url": "https://www.ccjm.org/content/ccjom/90/9/549.full.pdf",
+      "sourceRegion": "us",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「尿毒性心包膜炎」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（nephrology/cardiology視角，L4）：初審revise，修正後重審pass。長期透析者應稱透析相關心包膜炎，尿毒性定義為透析前/開始後8週內→病史改近期開始透析並漏診，使診斷成立；來源換尿毒性心包膜炎直接文獻；L4保留（ACS/填塞/抗凝血與透析決策衝突）。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

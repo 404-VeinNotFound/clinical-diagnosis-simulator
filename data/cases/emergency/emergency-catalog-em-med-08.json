@@ -241,12 +241,15 @@
     "immediate": [
       "立即停用兩種可疑藥物並註記交互作用，改用替代治療前請藥師核對。",
       "連續心律監測、備妥急救設備，依流程矯正鉀鎂等電解質。",
-      "會診心臟科與藥師，通報藥物交互作用事件並衛教病患。"
+      "會診心臟科與藥師，通報藥物交互作用事件並衛教病患。",
+      "多型性心室心律不整處置：立即靜脈鎂劑、停 QT 延長藥、矯正血鉀至高正常範圍；不穩定或無脈搏時立即電擊/CPR",
+      "反覆 torsades 且心跳慢者，由心臟科評估 isoproterenol 或暫時超速起搏抑制 pause-dependent 發作"
     ],
     "avoid": [
       "不要繼續使用任一QT延長藥物",
       "不要在未監測下讓病患下床活動或出院",
-      "不要忽略其他處方與成藥中的QT延長成分"
+      "不要忽略其他處方與成藥中的QT延長成分",
+      "避免 amiodarone 等 QT 延長抗心律不整藥處理 torsades"
     ],
     "consultation": [
       "心臟科",
@@ -287,8 +290,22 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（medication-safety視角，L3）：初審revise，修正後複審pass。補 torsades 鎂劑、血鉀目標、電擊與超速起搏、避免 amiodarone。來源判斷：台灣食藥署 clarithromycin 安全資訊對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
+  },
+  "difficultyLevel": "L3",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

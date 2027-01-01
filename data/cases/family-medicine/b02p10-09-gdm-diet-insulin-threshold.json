@@ -1,0 +1,305 @@
+{
+  "id": "b02p10-09-gdm-diet-insulin-threshold",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "妊娠糖尿病飲食控制與轉診門檻",
+  "chiefComplaint": "「我懷孕血糖偏高，飲食控制後空腹還是高，需要打胰島素嗎？」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "obstetrics-gynecology",
+  "secondarySpecialties": [
+    "endocrinology",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "妊娠糖尿病",
+    "血糖",
+    "產檢"
+  ],
+  "patient": {
+    "ageRange": [
+      28,
+      38
+    ],
+    "sex": "female",
+    "background": [
+      "妊娠 28 週",
+      "妊娠糖尿病"
+    ],
+    "medications": [
+      "產前維生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我懷孕血糖偏高，飲食控制後空腹還是高，需要打胰島素嗎？」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        78,
+        96
+      ],
+      "sbp": [
+        108,
+        128
+      ],
+      "dbp": [
+        64,
+        82
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "無明顯症狀，自我血糖空腹偏高。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "24–28 週產檢篩檢診斷妊娠糖尿病，飲食與活動調整兩週。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無孕前糖尿病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無感染。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "胎動正常，無出血腹痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部孕肚，宮底高度大致符合週數。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "下肢輕微水腫，無皮疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "preexisting-diabetes",
+      "name": "孕前糖尿病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "血糖偏高"
+      ],
+      "opposingFeatures": [
+        "早期產檢血糖正常較不支持"
+      ]
+    },
+    {
+      "id": "preeclampsia",
+      "name": "子癇前症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "孕期水腫"
+      ],
+      "opposingFeatures": [
+        "血壓正常且無蛋白尿症狀"
+      ]
+    },
+    {
+      "id": "thyroid-disease",
+      "name": "甲狀腺疾病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "心跳偏快"
+      ],
+      "opposingFeatures": [
+        "血糖模式不支持"
+      ]
+    },
+    {
+      "id": "infection-hyperglycemia",
+      "name": "感染誘發高血糖",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "血糖上升"
+      ],
+      "opposingFeatures": [
+        "無發燒泌尿症狀"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "gestational-diabetes",
+    "name": "妊娠糖尿病（胰島素轉診決策）",
+    "englishName": "Gestational diabetes mellitus",
+    "keyClues": [
+      "孕期血糖篩檢異常",
+      "飲食後空腹仍偏高",
+      "需評估胎兒生長"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "自我血糖紀錄",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "一週內空腹多次 98–112 mg/dL（目標 <95），餐後大致達標。",
+      "interpretation": "飲食後空腹持續高於目標，支持轉診評估基礎胰島素。"
+    },
+    {
+      "id": "test-2",
+      "name": "糖化血色素與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "糖化血色素輕度上升，腎功能正常。",
+      "interpretation": "糖化血色素在孕期受紅血球更新影響，僅輔助排除孕前糖尿病，不取代自我血糖紀錄。"
+    },
+    {
+      "id": "test-3",
+      "name": "血壓與尿蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血壓正常，尿蛋白陰性。",
+      "interpretation": "監測子癇前症。"
+    },
+    {
+      "id": "test-4",
+      "name": "胎兒超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "胎兒腹圍偏大，需產科追蹤。",
+      "interpretation": "血糖控制與生長相關。"
+    },
+    {
+      "id": "test-5",
+      "name": "飲食與活動評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "碳水分配與餐後活動可再調整。",
+      "interpretation": "先確認執行正確。"
+    },
+    {
+      "id": "test-6",
+      "name": "產後追蹤計畫",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "產後需再做血糖篩檢。",
+      "interpretation": "妊娠糖尿病是未來糖尿病警訊。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "確認血糖量測與飲食紀錄正確，短期密切追蹤空腹與餐後值。",
+      "空腹持續高於目標或胎兒偏大時，轉診產科與內分泌評估胰島素。",
+      "衛教低血糖、胎動與產後血糖追蹤。"
+    ],
+    "avoid": [
+      "不要自行節食過度或停產檢。",
+      "不要只看單次血糖就決定長期治療。"
+    ],
+    "consultation": [
+      "婦產科",
+      "內分泌科",
+      "營養師"
+    ],
+    "disposition": "門診追蹤並轉診產科共同照護，依血糖與胎兒生長調整。",
+    "followUp": [
+      "每週回報血糖紀錄。",
+      "產後 4–12 週安排 75 克口服葡萄糖耐受追蹤，之後定期篩檢。"
+    ],
+    "redFlags": [
+      "胎動減少",
+      "出血或腹痛",
+      "血壓高頭痛視力模糊"
+    ]
+  },
+  "explanation": "妊娠糖尿病飲食後空腹仍高，決策是確認量測與飲食、看胎兒生長，並在持續高於目標時轉診評估胰島素，同時安排產後追蹤。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2025 Clinical Practice Guidelines for Diabetes Management in Korea: Recommendation of the Korean Diabetes Association",
+      "publisher": "Korean Diabetes Association",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12270580",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "AI expert review 2027-01-01 換/增直接對應來源；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。補28週、飲食兩週與空腹98–112mg/dL，來源換韓國糖尿病學會2025指引，產後OGTT完整，L3適當。 Not human-reviewed."
+  }
+}

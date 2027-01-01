@@ -1,0 +1,275 @@
+{
+  "id": "b01p01-tb-infection-control",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院咳嗽咳血痰很黃",
+  "chiefComplaint": "咳嗽三週、夜間盜汗，痰檢查好像有結核菌。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "pulmonology",
+    "public-health"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肺結核",
+    "空氣隔離",
+    "接觸者評估"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      70
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "咳嗽三週、盜汗咳血，痰液結核檢測陽性。",
+    "vitals": {
+      "temp": [
+        37.6,
+        38.6
+      ],
+      "hr": [
+        88,
+        108
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "咳嗽、少量咳血與胸悶。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "三週逐漸加重，夜間盜汗。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病，過去未治療結核。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "同住家人有幼兒，工作需接觸多人。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾差、體重下降。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "輕微發燒，血氧正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "消瘦，無淋巴腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b01p01-tb-infection-control-d1",
+      "name": "肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-tb-infection-control-d2",
+      "name": "肺癌",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-tb-infection-control-d3",
+      "name": "支氣管擴張症",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b01p01-tb-infection-control-d4",
+      "name": "肺膿瘍",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b01p01-active-pulmonary-tb-isolation-contacts",
+    "name": "活動性肺結核住院隔離與接觸者評估",
+    "englishName": "Active pulmonary tuberculosis: isolation and contact evaluation",
+    "keyClues": [
+      "咳嗽超過兩週、盜汗與體重下降",
+      "痰液抗酸菌或分子檢測陽性",
+      "需空氣隔離與通報、接觸者評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "痰液分子檢測與抗酸菌染色",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "結核菌分子檢測陽性。",
+      "interpretation": "具傳染性需隔離。"
+    },
+    {
+      "id": "test-2",
+      "name": "痰液培養與藥敏",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "培養進行中。",
+      "interpretation": "確認抗藥性。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "右上肺浸潤與空洞。",
+      "interpretation": "典型活動性肺結核表現。"
+    },
+    {
+      "id": "test-4",
+      "name": "HIV與血糖檢測",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "HIV陰性，血糖偏高。",
+      "interpretation": "共病影響治療。"
+    },
+    {
+      "id": "test-5",
+      "name": "肝腎功能與視力評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "治療前基準大致正常。",
+      "interpretation": "抗結核藥副作用監測。"
+    },
+    {
+      "id": "test-6",
+      "name": "接觸者清單",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "同住幼兒與密切同事需評估。",
+      "interpretation": "公共衛生追蹤核心。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即空氣隔離、配戴適當口罩並依規定通報",
+      "會診感染科與胸腔科，開始標準抗結核治療評估",
+      "安排密切接觸者篩檢與衛教"
+    ],
+    "disposition": "負壓隔離病房住院，依傳染性與臨床狀況決定出院時機。",
+    "avoid": [
+      "避免在一般病房開放空間長時間咳嗽",
+      "避免未評估抗藥性與共病就自行停藥"
+    ],
+    "consultation": [
+      "感染科",
+      "胸腔科",
+      "公共衛生護理"
+    ],
+    "followUp": [
+      "都治計畫與藥物副作用追蹤",
+      "接觸者潛伏結核評估"
+    ],
+    "redFlags": [
+      "咳血量增加或呼吸困難",
+      "黃疸、視力變化或嚴重皮疹",
+      "發燒持續與體重下降"
+    ]
+  },
+  "explanation": "活動性肺結核處置同時包含治療、空氣隔離、通報與接觸者評估；糖尿病等共病會影響療程與預後。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Updates on the Treatment of Drug-Susceptible and Drug-Resistant Tuberculosis: An Official ATS/CDC/ERS/IDSA Clinical Practice Guideline",
+      "publisher": "American Thoracic Society / CDC / European Respiratory Society / IDSA / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov:443/40693952/",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (感染／公衛 perspective; not human review): revise→pass. 來源為疾管署手冊索引頁過泛；換 ATS/CDC/ERS/IDSA 結核指引。空氣隔離、通報、接觸者與都治完整。Difficulty L2 / infectious-disease appropriate."
+  }
+}

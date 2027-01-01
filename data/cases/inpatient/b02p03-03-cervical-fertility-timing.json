@@ -1,0 +1,279 @@
+{
+  "id": "b02p03-03-cervical-fertility-timing",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "年輕病人詢問治療前生育保存",
+  "chiefComplaint": "早期子宮頸癌住院評估中，希望保留生育機會。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "obstetrics-gynecology",
+  "secondarySpecialties": [
+    "reproductive-medicine",
+    "oncology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "子宮頸癌",
+    "生育保存",
+    "多專科決策"
+  ],
+  "patient": {
+    "ageRange": [
+      28,
+      38
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院病人剛得知早期子宮頸癌，詢問能否先凍卵再治療。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "性交後出血就醫，切片證實早期子宮頸癌。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "未曾生育，強烈希望保留生育機會。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "月經規律，無不孕治療史。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無骨盆腔放射治療史。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無陰道大量出血或骨盆疼痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "骨盆檢查可見子宮頸病灶，無明顯陰道旁侵犯。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，情緒焦慮。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "下肢無水腫，淋巴結未明顯腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p03-03-cervical-fertility-timing-d1",
+      "name": "腫瘤已超出可保留生育範圍",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-03-cervical-fertility-timing-d2",
+      "name": "淋巴結轉移需同步放化療",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-03-cervical-fertility-timing-d3",
+      "name": "良性子宮頸病灶誤判",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p03-03-cervical-fertility-timing-d4",
+      "name": "妊娠合併子宮頸病灶",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p03-03-cervical-fertility-timing-diagnosis",
+    "name": "早期子宮頸癌治療前生育保存時機決策",
+    "englishName": "Fertility preservation timing before early cervical cancer treatment",
+    "keyClues": [
+      "腫瘤分期與大小決定能否保留子宮或需根除性治療",
+      "卵子或胚胎冷凍需時間，必須與癌症治療時程並行規劃",
+      "需同時討論卵巢功能、放療風險與未來懷孕安全"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "子宮頸切片病理",
+      "category": "pathology",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "鱗狀細胞癌，分化程度已報告。",
+      "interpretation": "決定治療範圍的基礎。"
+    },
+    {
+      "id": "test-2",
+      "name": "骨盆磁振造影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "腫瘤侷限子宮頸，評估大小與間質侵犯。",
+      "interpretation": "判斷保留生育手術可行性。"
+    },
+    {
+      "id": "test-3",
+      "name": "淋巴結影像評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "time": "即時",
+      "result": "無明顯腫大淋巴結。",
+      "interpretation": "影響是否需放化療。"
+    },
+    {
+      "id": "test-4",
+      "name": "卵巢儲備評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "time": "即時",
+      "result": "AMH與基礎卵泡數已評估。",
+      "interpretation": "估計冷凍卵子可行性。"
+    },
+    {
+      "id": "test-5",
+      "name": "懷孕試驗",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "time": "即時",
+      "result": "陰性。",
+      "interpretation": "治療前必要確認。"
+    },
+    {
+      "id": "test-6",
+      "name": "多專科會議",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 25,
+      "time": "即時",
+      "result": "婦癌、生殖醫學與放射腫瘤共同評估時程。",
+      "interpretation": "避免生育保存延誤癌症治療。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "加速分期與多專科討論，明確治療最晚啟動時點",
+      "同步轉介生殖醫學評估冷凍選項與所需時間",
+      "提供心理支持與書面選項說明",
+      "明確告知保留生育手術僅適用於嚴格選定之早期個案，淋巴結陽性或需放化療時計畫須改變"
+    ],
+    "disposition": "住院完成分期後，依多專科計畫進行生育保存或直接癌症治療。",
+    "avoid": [
+      "避免為冷凍卵子無限期延遲癌症治療",
+      "避免未完成分期即承諾可保留子宮",
+      "避免在未確認分期與淋巴結狀態前承諾保留子宮或延遲根除性治療"
+    ],
+    "consultation": [
+      "婦科腫瘤科",
+      "生殖醫學科",
+      "放射腫瘤科",
+      "心理支持"
+    ],
+    "followUp": [
+      "治療後定期婦癌追蹤與生育計畫再評估",
+      "卵巢功能與月經變化追蹤"
+    ],
+    "redFlags": [
+      "陰道大量出血",
+      "骨盆劇痛或發燒",
+      "排尿困難或下肢腫脹"
+    ]
+  },
+  "explanation": "生育保存必須與癌症分期和治療時程一起決策；並行轉介可保留選項，同時不犧牲腫瘤控制。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The Current Trend of Fertility Preservation in Patients with Cervical Cancer",
+      "publisher": "Taichung Veterans General Hospital / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10936714/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01（AI專家審核，非真人人工醫學審核）。專科視角：婦科腫瘤／生殖醫學。初審：revise→pass（修正後複審通過）。修正：多科評估應為essential；補保留生育適用條件。來源：台灣早期子宮頸癌保留生育來源直接對應。理由：早期侵襲癌保留生育與34案CIN懷孕時機決策不同。"
+  }
+}

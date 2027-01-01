@@ -1,0 +1,303 @@
+{
+  "id": "b02p10-06-interval-appendectomy-decision",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "闌尾膿瘍引流後間隔闌尾切除決策",
+  "chiefComplaint": "「引流後肚子不痛了，還需要再開刀切闌尾嗎？」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "pediatrics"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "闌尾炎",
+    "膿瘍引流",
+    "間隔手術"
+  ],
+  "patient": {
+    "ageRange": [
+      14,
+      18
+    ],
+    "sex": "any",
+    "background": [
+      "複雜性闌尾炎合併膿瘍"
+    ],
+    "medications": [
+      "抗生素治療中"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「引流後肚子不痛了，還需要再開刀切闌尾嗎？」",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.4
+      ],
+      "hr": [
+        82,
+        102
+      ],
+      "sbp": [
+        102,
+        122
+      ],
+      "dbp": [
+        60,
+        76
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右下腹痛已改善，引流液減少。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "先前發燒腹痛，影像見闌尾周圍膿瘍並引流。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無慢性病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊接觸。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾恢復，無嘔吐腹瀉。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右下腹輕壓痛，無反彈痛，引流管通暢。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無疹，傷口無紅腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "crohn",
+      "name": "克隆氏症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "右下腹痛與膿瘍"
+      ],
+      "opposingFeatures": [
+        "需追蹤腸道症狀與影像"
+      ]
+    },
+    {
+      "id": "ovarian-pathology",
+      "name": "卵巢病灶",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "下腹痛膿瘍樣影像"
+      ],
+      "opposingFeatures": [
+        "依性別與影像排除"
+      ]
+    },
+    {
+      "id": "infectious-ileitis",
+      "name": "感染性迴腸炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "腹痛發燒"
+      ],
+      "opposingFeatures": [
+        "膿瘍位置支持闌尾來源"
+      ]
+    },
+    {
+      "id": "appendiceal-neoplasm",
+      "name": "闌尾腫瘤",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "闌尾腫塊"
+      ],
+      "opposingFeatures": [
+        "年輕較少但手術病理需排除"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "complicated-appendicitis-abscess",
+    "name": "複雜性闌尾炎合併膿瘍（間隔手術決策）",
+    "englishName": "Complicated appendicitis with abscess",
+    "keyClues": [
+      "闌尾周圍膿瘍已引流",
+      "症狀與發炎改善",
+      "需決定間隔闌尾切除時機"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "發炎指標趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球與發炎指標下降。",
+      "interpretation": "支持感染控制。"
+    },
+    {
+      "id": "test-2",
+      "name": "引流液培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "培養結果可供抗生素調整。",
+      "interpretation": "引流是來源控制核心。"
+    },
+    {
+      "id": "test-3",
+      "name": "腹部影像追蹤",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "膿瘍縮小，無新積液。",
+      "interpretation": "決定拔管與手術時機。"
+    },
+    {
+      "id": "test-4",
+      "name": "營養與活動評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "可進食，活動恢復。",
+      "interpretation": "出院準備。"
+    },
+    {
+      "id": "test-5",
+      "name": "手術風險討論",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "沾黏與再發風險已與家屬討論。",
+      "interpretation": "間隔手術需共享決策。"
+    },
+    {
+      "id": "test-6",
+      "name": "病理追蹤計畫",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "若手術需送病理排除其他病灶。",
+      "interpretation": "不可只看症狀。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "繼續抗生素與引流照護，依影像與引流量決定拔管。",
+      "與外科討論間隔闌尾切除的再發、沾黏與麻醉風險，訂出時程或觀察條件。",
+      "衛教腹痛發燒再發時立即回診。"
+    ],
+    "avoid": [
+      "不要症狀改善就自行停抗生素或拔引流管。",
+      "不要在膿瘍未控制時急於手術。"
+    ],
+    "consultation": [
+      "一般外科",
+      "小兒外科"
+    ],
+    "disposition": "住院至感染控制、進食正常與引流計畫明確後出院，門診決定間隔手術。",
+    "followUp": [
+      "外科門診追蹤影像與症狀。",
+      "記錄體溫與腹痛。"
+    ],
+    "redFlags": [
+      "高燒寒顫",
+      "腹痛加劇或嘔吐",
+      "引流液突然增多或血性"
+    ]
+  },
+  "explanation": "闌尾膿瘍引流後改善，決策點是來源控制是否足夠與間隔闌尾切除的共享決策，平衡再發、沾黏與病理排除。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Therapeutic effectiveness of percutaneous drainage and factors for performing an interval appendectomy in pediatric appendiceal abscess",
+      "publisher": "Wan Fang Medical Center, Taipei Medical University / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5070137/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "notes": "支持本案「複雜性闌尾炎合併膿瘍（間隔手術決策）」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: pass。青少年闌尾膿瘍引流後間隔切除共享決策，鑑別含克隆氏症與卵巢病灶，台灣來源直接對應，L2適當。 Not human-reviewed."
+  }
+}

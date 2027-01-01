@@ -1,0 +1,276 @@
+{
+  "id": "b02p05-polycythemia-vera-thrombosis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "臉紅頭痛、血紅素太高",
+  "chiefComplaint": "洗澡後全身癢，頭痛，健檢血紅素一直高。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "hematology-oncology",
+  "secondarySpecialties": [
+    "cardiology",
+    "neurology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "真性紅血球增多症",
+    "JAK2",
+    "血栓"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      75
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院評估紅血球增多合併血栓症狀，疑真性紅血球增多症。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.1
+      ],
+      "hr": [
+        78,
+        100
+      ],
+      "sbp": [
+        134,
+        158
+      ],
+      "dbp": [
+        76,
+        96
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "頭痛臉紅半年，洗澡後搔癢，手指麻。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "高血壓，抽菸已戒，無肺病。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "曾短暫視力模糊。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無睪固酮或利尿劑濫用。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "脾臟脹感，夜汗輕微。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部脾臟可觸及。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無局灶無力。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "臉部潮紅，皮膚抓痕。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-polycythemia-vera-thrombosis-d1",
+      "name": "繼發性紅血球增多（抽菸肺病）",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-polycythemia-vera-thrombosis-d2",
+      "name": "脫水相對性增多",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-polycythemia-vera-thrombosis-d3",
+      "name": "原發性血小板增多症",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-polycythemia-vera-thrombosis-d4",
+      "name": "腦中風",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-polycythemia-vera-thrombosis-dx",
+    "name": "真性紅血球增多症合併血栓風險評估",
+    "englishName": "Polycythemia vera with thrombosis risk assessment",
+    "keyClues": [
+      "血紅素血比容上升合併白血球血小板增加",
+      "水源性搔癢、脾腫大與頭痛視力症狀",
+      "JAK2突變與低促紅血球生成素支持診斷"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血球計數",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素血比容、白血球與血小板皆上升。",
+      "interpretation": "骨髓增生性腫瘤型態。"
+    },
+    {
+      "id": "test-2",
+      "name": "JAK2突變與EPO",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "JAK2 V617F陽性，EPO低。",
+      "interpretation": "支持真性紅血球增多症。"
+    },
+    {
+      "id": "test-3",
+      "name": "鐵質與腎肝功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "鐵蛋白低，腎功能正常。",
+      "interpretation": "放血與治療監測基準。"
+    },
+    {
+      "id": "test-4",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "脾腫大，無門脈血栓徵象。",
+      "interpretation": "評估併發症。"
+    },
+    {
+      "id": "test-5",
+      "name": "心腦血管風險評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "高血壓血脂高，曾短暫視力症狀。",
+      "interpretation": "血栓風險分層。"
+    },
+    {
+      "id": "test-6",
+      "name": "骨髓檢查安排",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "血液科評估是否需要。",
+      "interpretation": "分型與纖維化評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估急性血栓症狀，控制血壓並安排血液科治療",
+      "依風險考慮放血目標血比容、低劑量阿斯匹靈與細胞減量治療",
+      "戒菸、血脂血糖控制並衛教血栓警訊",
+      "風險分層以年齡60歲以上與過去血栓為主；血比容目標一般低於45%，低劑量阿斯匹靈前評估出血與後天von Willebrand症候群（血小板極高時尤其重要），高風險或症狀進展由血液科評估細胞減量治療"
+    ],
+    "disposition": "住院評估後血液科門診追蹤；神經症狀或胸痛立即急診。",
+    "avoid": [
+      "避免只放血不評估血栓風險與JAK2",
+      "避免忽略脾腫大與轉化徵象"
+    ],
+    "consultation": [
+      "血液科",
+      "心臟科"
+    ],
+    "followUp": [
+      "追蹤血球、血比容與脾大小",
+      "監測鐵缺乏與治療副作用"
+    ],
+    "redFlags": [
+      "單側無力說話不清",
+      "胸痛喘或腿腫痛",
+      "腹痛加劇或脾臟劇痛"
+    ]
+  },
+  "explanation": "真性紅血球增多症的核心風險是血栓，診斷與風險分層決定放血與藥物。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The 2020 revision of the guidelines for the management of myeloproliferative neoplasms",
+      "publisher": "Korean Journal of Internal Medicine",
+      "url": "https://doi.org/10.3904/kjim.2020.319",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: revise→pass: updated to 2020 Korean MPN guideline revision; age/thrombosis risk, hematocrit target, aspirin bleeding/aVWS check specified. Not human-reviewed."
+  }
+}

@@ -4,7 +4,7 @@
   "setting": "emergency",
   "title": "清潔劑噴入眼睛劇痛流淚",
   "chiefComplaint": "強力清潔劑噴進雙眼，痛到睜不開、一直流淚。",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "targetRoles": [
     "physician",
     "nurse",
@@ -30,7 +30,7 @@
     "vitals": {
       "temp": [
         36.2,
-        37.0
+        37
       ],
       "hr": [
         92,
@@ -117,7 +117,7 @@
     {
       "id": "emergency-catalog-alkali-eye-burn-diff-1",
       "name": "酸性灼傷",
-      "mustNotMiss": true,
+      "mustNotMiss": false,
       "supportingFeatures": [
         "與主訴或初步表現部分重疊，需檢查區分"
       ],
@@ -264,7 +264,7 @@
       "url": "https://cgmhoph.org/wp-content/uploads/2022/11/%E7%9C%BC%E7%90%83%E5%8C%96%E5%AD%B8%E6%80%A7%E7%81%BC%E5%82%B7%E5%8F%8A%E7%86%B1%E7%81%BC%E5%82%B7%E7%97%85%E4%BA%BA%E9%A0%88%E7%9F%A5.pdf",
       "sourceRegion": "taiwan",
       "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
+      "accessedAt": "2026-12-31",
       "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則，病例內容為合成原創敘述。",
       "country": "Taiwan"
     }
@@ -275,9 +275,21 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未使用真實病患資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "notes": "AI expert review 2026-12-31（clinical_expert_reviewer skill，AI 專家角色、非真人醫師）：初審 revise——酸性灼傷非 must-not-miss 鑑別已更正；沖洗優先與 pH 確認正確，複審通過。。修正後複審 pass。",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "ophthalmology",
+  "secondarySpecialties": [],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

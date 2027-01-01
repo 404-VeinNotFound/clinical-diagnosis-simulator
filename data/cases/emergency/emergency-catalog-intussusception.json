@@ -4,7 +4,7 @@
   "setting": "emergency",
   "title": "嬰兒陣發哭鬧屈膝嘔吐果醬便",
   "chiefComplaint": "寶寶一陣一陣大哭、把腳縮起來，還吐了，大便像果醬。",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "targetRoles": [
     "physician",
     "nurse",
@@ -119,10 +119,10 @@
       "name": "腸胃炎",
       "mustNotMiss": false,
       "supportingFeatures": [
-        "與主訴或初步表現部分重疊，需檢查區分"
+        "嘔吐、哭鬧與低燒可見"
       ],
       "opposingFeatures": [
-        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+        "間歇劇痛屈膝、香腸狀腫塊與果醬便非典型腸胃炎"
       ]
     },
     {
@@ -130,10 +130,10 @@
       "name": "便秘",
       "mustNotMiss": false,
       "supportingFeatures": [
-        "與主訴或初步表現部分重疊，需檢查區分"
+        "哭鬧與排便異常可見"
       ],
       "opposingFeatures": [
-        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+        "急性嘔吐、血便與腹部腫塊不支持單純便秘"
       ]
     },
     {
@@ -141,21 +141,21 @@
       "name": "闌尾炎",
       "mustNotMiss": true,
       "supportingFeatures": [
-        "與主訴或初步表現部分重疊，需檢查區分"
+        "腹痛、嘔吐與低燒需鑑別"
       ],
       "opposingFeatures": [
-        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+        "9 個月嬰兒陣發哭鬧、右上腹腫塊與果醬便更指向腸套疊"
       ]
     },
     {
       "id": "emergency-catalog-intussusception-diff-4",
       "name": "梅克爾憩室出血",
-      "mustNotMiss": false,
+      "mustNotMiss": true,
       "supportingFeatures": [
-        "與主訴或初步表現部分重疊，需檢查區分"
+        "嬰幼兒血便需考慮"
       ],
       "opposingFeatures": [
-        "關鍵病程、理學檢查或檢查結果較不支持此診斷"
+        "梅克爾出血多為無痛大量血便，本案有間歇劇痛與腫塊"
       ]
     }
   ],
@@ -224,18 +224,19 @@
       "id": "emergency-catalog-intussusception-inv-6",
       "name": "大便檢查",
       "category": "laboratory",
-      "priority": "optional",
+      "priority": "not-recommended",
       "cost": 15,
       "timeMinutes": 45,
-      "result": "血便已臨床確認。",
-      "interpretation": "不延誤影像與處置。"
+      "result": "臨床已見果醬便，不需等待糞便檢查。",
+      "interpretation": "避免延誤超音波與復位評估。"
     }
   ],
   "management": {
     "immediate": [
       "禁食、靜脈輸液復甦，監測生命徵象。",
       "小兒外科與放射科評估空氣或水灌腸復位。",
-      "復位失敗、腹膜炎或穿孔徵象時緊急手術。"
+      "復位失敗、腹膜炎或穿孔徵象時緊急手術。",
+      "給予止痛與輸液復甦；疑缺血、穿孔或腹膜炎時給抗生素並緊急小兒外科手術評估，不做灌腸復位。"
     ],
     "avoid": [
       "不要餵食或給瀉藥",
@@ -260,14 +261,14 @@
   "explanation": "嬰兒間歇腹痛屈膝、嘔吐、香腸狀腫塊與果醬便，指向腸段套入造成阻塞與缺血。腸胃炎腹瀉為主， 便秘為慢性硬便，闌尾炎較大兒童持續右下腹痛，梅克爾憩室出血多無痛大量血便。超音波確認、復甦與灌腸復位評估需及時。",
   "sources": [
     {
-      "title": "臺大兒童醫院小兒外科醫療服務",
-      "publisher": "臺大兒童醫院",
-      "url": "https://www.ntuh.gov.tw/ntuch/Fpage.action?fid=3006",
+      "title": "陣發尖叫哭鬧的幼兒～小兒腸套疊",
+      "publisher": "長庚紀念醫院（長庚醫訊）",
+      "url": "https://www.cgmh.org.tw/cgmn/category.asp?id_seq=2306502",
       "sourceRegion": "taiwan",
+      "country": "Taiwan",
       "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則，病例內容為合成原創敘述。",
-      "country": "Taiwan"
+      "accessedAt": "2026-12-31",
+      "notes": "直接支持間歇哭鬧、嘔吐、腹部腫塊、果醬便、超音波標靶像、輸液與灌腸復位／手術決策。"
     }
   ],
   "provenance": {
@@ -276,9 +277,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未使用真實病患資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：原 reject 修正後獨立複審 pass。糞便檢查改 not-recommended，補灌腸復位禁忌與缺血／穿孔處置；台灣醫院來源直接對應。 本標記為 ai-expert-reviewed，非真人醫師人工審核，不得宣稱人工醫學審核完成。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "pediatrics",
+  "secondarySpecialties": [
+    "gastroenterology",
+    "surgery"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

@@ -19,12 +19,16 @@
       75
     ],
     "sex": "male",
-    "background": [],
-    "medications": [],
+    "background": [
+      "膝關節退化性關節炎"
+    ],
+    "medications": [
+      "NSAID 止痛藥（自行購買，近半年幾乎每日服用）"
+    ],
     "allergies": []
   },
   "presentation": {
-    "initial": "「醫生！我剛才肚子像被刀狠狠刺進去一樣突然劇痛，現在整個肚子硬梆梆的，連稍微動一下都痛到快昏倒！」",
+    "initial": "中年男性長期自行服用 NSAID，突發刀割般上腹劇痛並迅速擴散全腹，腹部僵硬如木板、不敢移動，冒冷汗、心跳快、血壓偏低。",
     "vitals": {
       "temp": [
         37.8,
@@ -68,7 +72,7 @@
         "id": "pmh",
         "label": "過去病史與用藥",
         "cost": 5,
-        "result": "【關鍵】有膝蓋退化性關節炎，過去半年幾乎每天自行購買消炎止痛藥 (NSAIDs) 服用，平常也常胃痛。"
+        "result": "有膝蓋退化性關節炎，過去半年幾乎每天自行購買消炎止痛藥 (NSAIDs) 服用，平常也常胃痛。"
       },
       {
         "id": "travel",
@@ -94,7 +98,7 @@
         "id": "abdomen",
         "label": "腹部視診與觸診",
         "cost": 10,
-        "result": "【危險體徵】整個腹部僵硬如木板 (Board-like rigidity)，全腹明顯壓痛與反彈痛 (Rebound tenderness)，腸音完全消失！"
+        "result": "整個腹部僵硬如木板 (Board-like rigidity)，全腹明顯壓痛與反彈痛 (Rebound tenderness)，腸音完全消失！"
       },
       {
         "id": "neuro",
@@ -130,7 +134,7 @@
     {
       "id": "ami",
       "name": "急性心肌梗塞",
-      "mustNotMiss": false
+      "mustNotMiss": true
     }
   ],
   "diagnosis": {
@@ -151,7 +155,7 @@
       "priority": "essential",
       "cost": 15,
       "result": "WBC 17,500 /μL (↑↑)，CRP 13.8 mg/dL (↑↑)，Hb 12.2 g/dL。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "interpretation": "白血球與 CRP 明顯上升，符合腹膜炎與全身發炎反應。"
     },
     {
       "id": "biochem",
@@ -160,7 +164,7 @@
       "priority": "essential",
       "cost": 20,
       "result": "乳酸 3.6 mmol/L (↑)，Amylase 略高 (180 U/L)，肝腎功能大致正常。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "interpretation": "乳酸上升提示組織灌流不足；澱粉酶輕升可見於穿孔，不足以診斷胰臟炎。"
     },
     {
       "id": "urine",
@@ -169,7 +173,7 @@
       "priority": "optional",
       "cost": 15,
       "result": "尿液常規檢查正常。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "無泌尿道感染或血尿證據。"
     },
     {
       "id": "ecg",
@@ -178,7 +182,7 @@
       "priority": "optional",
       "cost": 15,
       "result": "竇性心搏過速，無 ST 節段上升。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "竇性心搏過速、無 ST 上升，心肌梗塞較不支持。"
     },
     {
       "id": "cxr",
@@ -186,48 +190,84 @@
       "category": "imaging",
       "priority": "essential",
       "cost": 20,
-      "result": "【關鍵異常】站立胸部 X 光顯示右側橫膈膜下方出現明顯新月形游離氣體 (Subdiaphragmatic free air)！",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "result": "站立胸部 X 光顯示右側橫膈膜下方出現明顯新月形游離氣體 (Subdiaphragmatic free air)！",
+      "interpretation": "橫膈下游離氣體支持中空器官穿孔。"
     },
     {
       "id": "imaging",
-      "name": "進階影像 (超音波/CT/穿刺)",
+      "name": "腹部電腦斷層",
       "category": "imaging",
       "priority": "essential",
       "cost": 25,
-      "result": "【腹部電腦斷層】腹腔內見大量游離氣體 (Pneumoperitoneum) 與游離積液，十二指腸球部前壁見穿孔缺損。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "result": "腹部電腦斷層：腹腔內見大量游離氣體 (Pneumoperitoneum) 與游離積液，十二指腸球部前壁見穿孔缺損。",
+      "interpretation": "腹腔游離氣體與積液、十二指腸球部穿孔缺損，定位穿孔來源。"
     }
   ],
   "management": {
     "immediate": [
-      "立即禁食、放置鼻胃管減壓、積極靜脈輸液、給予靜脈質子幫浦抑制劑 (PPI) 與廣效抗生素，並緊急會診外科進行穿孔修補手術。"
+      "立即禁食、鼻胃管減壓、大口徑靜脈輸液復甦，給予靜脈 PPI 與廣效抗生素。",
+      "緊急會診一般外科進行穿孔修補手術評估，術前麻醉與加護團隊同步準備。",
+      "連續監測生命徵象、尿量與乳酸，處理敗血症與休克。"
     ],
-    "avoid": [],
+    "avoid": [
+      "不可給予口服止痛藥或進食掩蓋腹膜炎",
+      "不可因等待完整影像而延誤外科會診與復甦",
+      "避免繼續 NSAID"
+    ],
     "consultation": [
-      "一般外科"
+      "一般外科",
+      "麻醉科",
+      "加護醫學科"
     ],
-    "disposition": "待依新版玩法與臨床 review 補齊",
-    "followUp": [],
+    "disposition": "手術室緊急處置，術後加護或高依賴病房監測",
+    "followUp": [
+      "術後感染與修補處滲漏監測",
+      "幽門螺旋桿菌檢測與除菌評估",
+      "NSAID 替代止痛計畫與胃藥衛教"
+    ],
     "redFlags": [
-      "長期服用 NSAIDs 止痛藥史，突發刀割般劇烈腹痛",
-      "理學檢查呈現典型腹膜炎：木板狀腹肌僵硬與腸音消失",
-      "站立胸部 X 光見橫膈膜下游離氣體 (Free air)"
+      "腹痛加劇或腹部更僵硬",
+      "血壓下降、意識改變或尿量減少",
+      "發燒、嘔吐或引流液異常"
     ]
   },
-  "explanation": "消化性潰瘍穿孔使胃酸與消化液直接流入腹腔，引發急性化學性與細菌性腹膜炎，是極高風險的外科急症。",
+  "explanation": "長期 NSAID 使用者突發刀割般腹痛、木板狀腹肌僵硬、腸音消失與橫膈下游離氣體，符合消化性潰瘍穿孔合併腹膜炎。急性胰臟炎痛放射背部且澱粉酶上升較明顯；闌尾炎多由臍周移至右下腹；膽囊炎以右上腹痛與 Murphy 徵象為主；心肌梗塞須以 ECG 排除。處置為禁食減壓、輸液、PPI、抗生素與緊急外科修補。",
   "scoring": {
     "actionPoints": 100
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "Gastrointestinal perforation: MedlinePlus Medical Encyclopedia",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/ency/article/000235.htm",
+      "sourceRegion": "us",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31",
+      "notes": "AI expert review 2026-12-31：來源與本案診斷方向、關鍵檢查及初始處置原則對應；病例為合成原創。"
+    }
+  ],
   "provenance": {
     "origin": "migrated-prototype",
-    "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
+    "transformationNotes": "由早期原型病例改寫為合成原創病例，2026-12-31 AI 專家審核補齊處置與來源對應。",
     "deidentified": true
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
-  }
+    "status": "ai-expert-reviewed",
+    "notes": "AI expert review 2026-12-31（clinical_expert_reviewer skill，AI 專家角色、非真人醫師）：初審 revise——原型未補齊：處置去向/避免/追蹤/紅旗全面補齊，移除洩漏標記字樣，病史藥物登錄 NSAID，專科改外科為主，難度 L1→L2（腹膜炎＋休克的手術決策）。修正後複審 pass。",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31"
+  },
+  "difficultyLevel": "L2",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "gastroenterology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

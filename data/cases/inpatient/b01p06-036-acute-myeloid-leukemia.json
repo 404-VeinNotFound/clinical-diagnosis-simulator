@@ -1,0 +1,298 @@
+{
+  "id": "b01p06-036-acute-myeloid-leukemia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "發燒瘀青、牙齦出血",
+  "chiefComplaint": "疲倦發燒、容易瘀青與牙齦出血",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "hematology-oncology",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "hematology-oncology",
+    "acute-myeloid-leukemia",
+    "leukemia"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      60
+    ],
+    "sex": "female",
+    "background": [
+      "無慢性病"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "54歲女性住院檢查全血球異常，週邊血出現芽細胞。",
+    "vitals": {
+      "temp": [
+        38,
+        38.8
+      ],
+      "hr": [
+        98,
+        116
+      ],
+      "sbp": [
+        104,
+        124
+      ],
+      "dbp": [
+        62,
+        78
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "疲倦、發燒、瘀青出血"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數週逐漸加重"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無化療或放射暴露史"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊感染接觸"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "牙齦腫脹、骨痛"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快，肺部清澈"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "肝脾輕度腫大"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "瘀青、牙齦出血，無淋巴結明顯腫大"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "acute-myeloid-leukemia",
+      "name": "急性骨髓性白血病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "芽細胞、貧血、血小板低下、感染"
+      ],
+      "opposingFeatures": [
+        "需骨髓與基因確認"
+      ]
+    },
+    {
+      "id": "aplastic-anemia",
+      "name": "再生不良性貧血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "全血球低下"
+      ],
+      "opposingFeatures": [
+        "芽細胞存在"
+      ]
+    },
+    {
+      "id": "immune-thrombocytopenia",
+      "name": "免疫性血小板低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "瘀青出血"
+      ],
+      "opposingFeatures": [
+        "貧血發燒與芽細胞"
+      ]
+    },
+    {
+      "id": "severe-infection",
+      "name": "嚴重感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒疲倦"
+      ],
+      "opposingFeatures": [
+        "芽細胞與多系血球異常"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "acute-myeloid-leukemia",
+    "name": "急性骨髓性白血病",
+    "englishName": "Acute myeloid leukemia",
+    "keyClues": [
+      "週邊芽細胞",
+      "骨髓衰竭症狀",
+      "骨髓檢查確認"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "全血球與週邊血抹片",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "貧血、血小板低下與芽細胞",
+      "interpretation": "緊急血液科評估"
+    },
+    {
+      "id": "test-2",
+      "name": "骨髓穿刺與流式細胞分析",
+      "category": "pathology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "骨髓芽細胞增加",
+      "interpretation": "確立診斷與分型"
+    },
+    {
+      "id": "test-3",
+      "name": "細胞遺傳與分子檢測",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "風險分層送檢",
+      "interpretation": "治療選擇"
+    },
+    {
+      "id": "test-4",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "監測瀰漫性血管內凝血",
+      "interpretation": "出血風險"
+    },
+    {
+      "id": "test-5",
+      "name": "感染培養與影像",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "發燒來源評估",
+      "interpretation": "中性球低下處置"
+    },
+    {
+      "id": "test-6",
+      "name": "肝腎功能與尿酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "腫瘤溶解風險評估",
+      "interpretation": "治療前基線"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "緊急血液科會診",
+      "感染與出血防護，依需要輸血支持",
+      "評估白血球過高與腫瘤溶解風險"
+    ],
+    "disposition": "住院血液科治療",
+    "consultation": [
+      "血液腫瘤科",
+      "感染科"
+    ],
+    "followUp": [
+      "基因風險、化療反應與移植評估"
+    ],
+    "avoid": [
+      "延誤骨髓檢查",
+      "侵入性處置前忽略血小板與凝血",
+      "忽略急性前骨髓細胞白血病與瀰漫性血管內凝血警訊"
+    ],
+    "redFlags": [
+      "大量出血、呼吸困難或意識改變",
+      "高燒寒顫"
+    ]
+  },
+  "explanation": "芽細胞合併骨髓衰竭症狀指向急性白血病，需快速骨髓、基因與支持治療評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "JSH practical guidelines for hematological malignancies, 2023: I. Leukemia-1. Acute myeloid leukemia (AML)",
+      "publisher": "Japanese Society of Hematology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38483689/",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 芽細胞+骨髓衰竭；骨髓/流式/基因、感染出血防護、腫瘤溶解評估。修正/問題：難度上修；avoid 補 APL/DIC 警訊。來源：日本血液學會 AML 指引直接對應。Not human-reviewed."
+  }
+}

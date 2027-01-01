@@ -1,0 +1,305 @@
+{
+  "id": "b01p05-039",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院中噁心、腹痛與呼吸急促",
+  "chiefComplaint": "「一直吐、肚子痛，呼吸也變快。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "critical-care",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "糖尿病酮酸中毒",
+    "高血糖",
+    "腹痛",
+    "電解質"
+  ],
+  "patient": {
+    "ageRange": [
+      42,
+      68
+    ],
+    "sex": "any",
+    "background": [
+      "第二型糖尿病",
+      "近期泌尿道感染"
+    ],
+    "medications": [
+      "降血糖藥曾漏服"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「一直吐、肚子痛，呼吸也變快。」",
+    "vitals": {
+      "temp": [
+        37.2,
+        38.2
+      ],
+      "hr": [
+        112,
+        134
+      ],
+      "sbp": [
+        96,
+        122
+      ],
+      "dbp": [
+        58,
+        80
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        26,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "兩天口渴多尿、噁心嘔吐與腹痛。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "感染後食慾差，降血糖藥漏服。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "第二型糖尿病多年，無胰島素使用。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無酒精過量或新藥暴露。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "呼吸深快，呼氣有水果味，尿量先多後少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快、呼吸深快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部瀰漫壓痛，無腹膜徵象。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "黏膜乾燥，皮膚彈性下降。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "hyperosmolar-hyperglycemic-state",
+      "name": "高血糖高滲透壓狀態",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "嚴重高血糖、脫水與意識改變可相符"
+      ],
+      "opposingFeatures": [
+        "酮體與酸中毒明顯更支持酮酸中毒"
+      ]
+    },
+    {
+      "id": "acute-abdomen",
+      "name": "急性腹症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腹痛嘔吐必須排除外科急症"
+      ],
+      "opposingFeatures": [
+        "影像無穿孔或阻塞，代謝異常可解釋腹痛"
+      ]
+    },
+    {
+      "id": "sepsis",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "感染、發燒與心跳快需同時處理"
+      ],
+      "opposingFeatures": [
+        "高血糖、酮體與酸中毒顯示酮酸中毒為核心"
+      ]
+    },
+    {
+      "id": "alcoholic-ketoacidosis",
+      "name": "酒精性酮酸中毒",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "嘔吐、腹痛與酮體可相符"
+      ],
+      "opposingFeatures": [
+        "血糖明顯升高且有糖尿病與感染誘因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "diabetic-ketoacidosis-t2d",
+    "name": "第二型糖尿病合併糖尿病酮酸中毒",
+    "englishName": "Diabetic ketoacidosis in type 2 diabetes",
+    "keyClues": [
+      "高血糖、酮體上升與代謝性酸中毒",
+      "噁心腹痛、深快呼吸與脫水",
+      "感染與漏服藥物為誘因"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血糖、血酮與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血糖高、酮體上升、酸中毒。",
+      "interpretation": "三者共同確認酮酸中毒與嚴重度。"
+    },
+    {
+      "id": "test-2",
+      "name": "電解質、腎功能與滲透壓",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鉀與腎功能異常，脫水明顯。",
+      "interpretation": "胰島素與輸液治療前後需密切監測。"
+    },
+    {
+      "id": "test-3",
+      "name": "血球、尿液與感染評估",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "尿液感染證據，培養已採檢。",
+      "interpretation": "尋找並治療誘因。"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "評估鉀異常影響。",
+      "interpretation": "高低血鉀都可能危及心律。"
+    },
+    {
+      "id": "test-5",
+      "name": "腹部影像（腹痛不典型時）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無穿孔或阻塞。",
+      "interpretation": "避免漏掉外科急症。"
+    },
+    {
+      "id": "test-6",
+      "name": "藥物與誘因檢視",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "漏服降血糖藥且感染。",
+      "interpretation": "出院前建立生病日計畫。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "監測生命徵象、血糖、酮體、電解質與尿量，儘速輸液復甦。",
+      "依專科流程給予胰島素並密切補充與追蹤鉀。",
+      "治療感染誘因，評估加護病房需求。"
+    ],
+    "avoid": [
+      "避免在未確認鉀與容量狀態前貿然胰島素治療。",
+      "避免只降血糖而未追蹤酸中毒與電解質。"
+    ],
+    "consultation": [
+      "內分泌科",
+      "重症醫學科",
+      "感染科"
+    ],
+    "disposition": "住院密切監測，必要時加護病房。",
+    "followUp": [
+      "恢復進食與皮下胰島素或口服藥銜接。",
+      "衛教生病日監測與就醫警訊。"
+    ],
+    "redFlags": [
+      "意識惡化、呼吸更急促",
+      "腹痛加劇或嘔吐持續",
+      "尿量減少、心悸或肌無力"
+    ]
+  },
+  "explanation": "高血糖、酮體上升與酸中毒合併噁心腹痛和深快呼吸，符合糖尿病酮酸中毒。治療核心是輸液、胰島素、鉀監測與處理感染誘因。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes—2026",
+      "publisher": "American Diabetes Association",
+      "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S339/163925/16-Diabetes-Care-in-the-Hospital-Standards-of-Care",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 高血糖+酮體+酸中毒+深快呼吸；輸液、胰島素、鉀監測與感染誘因處理。修正/問題：來源為一般糖尿病衛教頁，換 ADA 住院糖尿病照護標準；難度 L2→L3。來源：換後直接對應。Not human-reviewed."
+  }
+}

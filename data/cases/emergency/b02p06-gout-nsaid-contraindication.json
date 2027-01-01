@@ -1,0 +1,277 @@
+{
+  "id": "b02p06-gout-nsaid-contraindication",
+  "version": 1,
+  "setting": "emergency",
+  "title": "腳趾腫痛，止痛藥卻不能亂吃",
+  "chiefComplaint": "急診第一趾劇痛紅腫，慢性腎臟病又服抗凝藥。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "rheumatology",
+  "secondarySpecialties": [
+    "nephrology",
+    "pharmacy"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "痛風",
+    "NSAID禁忌",
+    "慢性腎臟病"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      85
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診病患無法踩地，擔心蜂窩性組織炎。",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.8
+      ],
+      "hr": [
+        76,
+        102
+      ],
+      "sbp": [
+        125,
+        155
+      ],
+      "dbp": [
+        72,
+        95
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        13,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "昨夜第一趾劇痛紅腫，無法踩地。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "過去痛風兩次，尿酸高未規律治療。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "CKD與心房顫動服抗凝藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒外傷或皮膚傷口。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "近期飲酒與海鮮大餐。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "第一蹠趾關節紅腫熱痛。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "體溫37.4，無傷口。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "其他關節正常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "血壓偏高。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p06-gout-nsaid-contraindication-d1",
+      "name": "化膿性關節炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-gout-nsaid-contraindication-d2",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-gout-nsaid-contraindication-d3",
+      "name": "假性痛風",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p06-gout-nsaid-contraindication-d4",
+      "name": "骨折",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p06-gout-nsaid-contraindication-dx",
+    "name": "痛風急性發作合併NSAID禁忌的治療選擇",
+    "englishName": "Acute gout treatment choice with NSAID contraindications",
+    "keyClues": [
+      "單關節劇痛紅腫，過去痛風史",
+      "CKD與抗凝使NSAID風險高",
+      "需選colchicine或類固醇並排除感染"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "關節液分析（必要時）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "尿酸鹽結晶，無細菌。",
+      "interpretation": "支持痛風；晶體存在仍不能完全排除合併感染性關節炎，需依Gram stain、培養與臨床反應判讀。"
+    },
+    {
+      "id": "test-2",
+      "name": "尿酸與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "尿酸高，eGFR38。",
+      "interpretation": "用藥劑量調整。"
+    },
+    {
+      "id": "test-3",
+      "name": "CBC CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "發炎指標上升。",
+      "interpretation": "感染鑑別。"
+    },
+    {
+      "id": "test-4",
+      "name": "血糖血壓",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "偏高。",
+      "interpretation": "類固醇監測。"
+    },
+    {
+      "id": "test-5",
+      "name": "用藥核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "抗凝藥與腎功能使NSAID不適合。",
+      "interpretation": "治療選擇。"
+    },
+    {
+      "id": "test-6",
+      "name": "X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無骨折或骨髓炎。",
+      "interpretation": "排除外傷感染。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依腎功能與交互作用選低劑量colchicine或短期類固醇，冰敷休息",
+      "不因急性發作自行停既有降尿酸藥（若已服用）",
+      "安排門診降尿酸與共病管理，衛教誘因",
+      "依eGFR、抗凝藥與交互作用選擇低劑量秋水仙鹼或全身性類固醇，並監測血糖、血壓、腎功能與出血"
+    ],
+    "disposition": "急診治療後出院；發燒或關節惡化回診排除感染。",
+    "avoid": [
+      "避免CKD抗凝下使用NSAID",
+      "避免未排除化膿性關節炎就只給止痛"
+    ],
+    "consultation": [
+      "風濕免疫科",
+      "藥師"
+    ],
+    "followUp": [
+      "一至兩週門診尿酸與腎功能",
+      "降尿酸目標追蹤"
+    ],
+    "redFlags": [
+      "發燒、關節快速惡化",
+      "無法負重或皮膚破損",
+      "黑便或出血"
+    ]
+  },
+  "explanation": "急性痛風決策在排除感染後依共病選藥；NSAID禁忌時colchicine或類固醇需劑量調整。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Management of gout and hyperuricemia: Multidisciplinary consensus in Taiwan",
+      "publisher": "International Journal of Rheumatic Diseases / PubMed (Taiwan)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29363262/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source",
+      "notes": "AI expert review 2027-01-01：來源與本案診斷、關鍵檢查及處置原則直接對應；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI專家審核（非真人醫師、非人工醫學審核）2027-01-01。初審：revise→pass。專科視角：rheumatology。依逐案表修正來源、難度／專科、檢查或處置精確度後複審。一致性、must-not-miss、洩漏、檢查、處置、五地區來源、難度專科與重複決策點複審通過。"
+  }
+}

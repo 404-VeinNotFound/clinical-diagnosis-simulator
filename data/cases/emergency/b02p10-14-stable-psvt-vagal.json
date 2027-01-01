@@ -1,0 +1,299 @@
+{
+  "id": "b02p10-14-stable-psvt-vagal",
+  "version": 1,
+  "setting": "emergency",
+  "title": "穩定陣發性上心室頻脈處置順序",
+  "chiefComplaint": "「我心跳突然很快很整齊，胸口悶但還能講話。」",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心悸",
+    "PSVT",
+    "迷走刺激"
+  ],
+  "patient": {
+    "ageRange": [
+      24,
+      45
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我心跳突然很快很整齊，胸口悶但還能講話。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        168,
+        196
+      ],
+      "sbp": [
+        104,
+        128
+      ],
+      "dbp": [
+        64,
+        84
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "突然心悸、胸悶、頭暈。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "休息時突然發作，持續二十分鐘。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無心臟病史，咖啡因攝取多。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無感染。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無喘到無法說話，無昏厥。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快速規律，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚溫暖，無水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "af",
+      "name": "心房顫動",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "心悸快速"
+      ],
+      "opposingFeatures": [
+        "心律規律較不支持"
+      ]
+    },
+    {
+      "id": "panic",
+      "name": "恐慌發作",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "心悸胸悶"
+      ],
+      "opposingFeatures": [
+        "心電圖頻脈需先處理"
+      ]
+    },
+    {
+      "id": "hyperthyroidism",
+      "name": "甲狀腺亢進",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "心悸"
+      ],
+      "opposingFeatures": [
+        "急性規律頻脈需節律處置"
+      ]
+    },
+    {
+      "id": "vt",
+      "name": "心室頻脈",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "快速心悸胸悶"
+      ],
+      "opposingFeatures": [
+        "窄複合與穩定表現較不支持但需監測"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "psvt-stable",
+    "name": "陣發性上心室性心律不整（穩定型）",
+    "englishName": "Paroxysmal supraventricular tachycardia",
+    "keyClues": [
+      "突然快速規律心悸",
+      "血壓穩定意識清楚",
+      "心電圖窄複合頻脈"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "心電圖",
+      "category": "electrocardiography",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "窄複合規律頻脈。",
+      "interpretation": "確認節律型態。"
+    },
+    {
+      "id": "test-2",
+      "name": "血壓與監測",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血壓穩定，持續心電監測。",
+      "interpretation": "不穩定需同步電擊評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "電解質與甲狀腺",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "鉀鎂與甲狀腺功能送檢。",
+      "interpretation": "找誘因。"
+    },
+    {
+      "id": "test-4",
+      "name": "迷走神經刺激反應",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "改良式 Valsalva 後心律恢復。",
+      "interpretation": "穩定型先非藥物處置。"
+    },
+    {
+      "id": "test-5",
+      "name": "心肌酵素評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "依胸痛與心電圖決定。",
+      "interpretation": "避免過度檢查。"
+    },
+    {
+      "id": "test-6",
+      "name": "誘因史",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "咖啡因、睡眠不足與藥物史確認。",
+      "interpretation": "預防再發。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "持續監測，先做改良式迷走神經刺激。",
+      "無效且仍穩定時依急診流程給節律藥物並備電擊設備。",
+      "恢復後觀察、查誘因並安排心臟科追蹤。",
+      "迷走刺激無效且仍穩定時，依監測下流程給 adenosine 等節律藥物；先確認氣喘、咖啡因/茶鹼與傳導阻滯等禁忌與交互作用。"
+    ],
+    "avoid": [
+      "不要在不穩定時只做迷走刺激延誤電擊。",
+      "不要未監測就給藥。"
+    ],
+    "consultation": [
+      "急診醫學科",
+      "心臟內科"
+    ],
+    "disposition": "急診觀察至心律穩定、症狀消失後出院門診追蹤。",
+    "followUp": [
+      "記錄發作頻率與誘因。",
+      "再發頻繁討論電生理評估。"
+    ],
+    "redFlags": [
+      "昏厥或血壓下降",
+      "胸痛加重",
+      "喘或意識改變"
+    ]
+  },
+  "explanation": "穩定陣發性上心室頻脈的決策順序是監測、迷走刺激、藥物，隨時辨認不穩定需電擊。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "陣發性上心室性心律不整治療指引",
+      "publisher": "Taiwan Society of Emergency Medicine",
+      "url": "http://imohw.tmu.edu.tw/idohtmu/wp-content/uploads/2013/04/15%E9%99%A3%E7%99%BC%E6%80%A7%E4%B8%8A%E5%BF%83%E5%AE%A4%E6%80%A7%E5%BF%83%E5%BE%8B%E4%B8%8D%E6%95%B4%E8%87%A8%E5%BA%8A%E8%A8%BA%E7%99%82%E6%8C%87%E5%BC%95.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "支持本案「陣發性上心室性心律不整（穩定型）」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。穩定PSVT改良Valsalva順序正確，補adenosine條件、同步電擊備援與誘因評估，台灣來源對應，L1適當。 Not human-reviewed."
+  }
+}

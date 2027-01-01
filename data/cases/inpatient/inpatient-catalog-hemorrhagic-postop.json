@@ -37,7 +37,7 @@
     "initial": "腹部手術後住院病人引流液轉為鮮血且量快速增加，血壓下降、心跳快、臉色蒼白，腹部逐漸脹起，尿量減少。",
     "vitals": {
       "temp": [
-        36.0,
+        36,
         36.8
       ],
       "hr": [
@@ -210,13 +210,13 @@
     },
     {
       "id": "inv-4",
-      "name": "床邊超音波/CT（穩定度許可）",
+      "name": "床邊超音波／CT（僅血流動力可許可時）",
       "category": "imaging",
       "priority": "useful",
       "cost": 10,
       "timeMinutes": 45,
       "result": "腹腔積液增加，疑血腫。",
-      "interpretation": "找出血位置，但不延誤止血。"
+      "interpretation": "定位出血，但血流動力不穩時不延誤手術止血。"
     },
     {
       "id": "inv-5",
@@ -241,14 +241,15 @@
   ],
   "management": {
     "immediate": [
-      "大口徑靜脈通路，啟動輸血流程並監測鈣、體溫、凝血。",
-      "立即外科評估止血/再手術或介入栓塞，停抗凝評估。",
-      "連續監測血壓、尿量、引流與血紅素趨勢。"
+      "大口徑靜脈通路，啟動大量輸血流程，監測並矯正鈣、體溫、凝血、血小板與 fibrinogen。",
+      "立即外科評估止血／再手術或介入栓塞；停用並依藥物種類評估抗凝逆轉。",
+      "連續監測血壓、尿量、引流與血紅素趨勢，血流動力不穩時不等待 CT。"
     ],
     "avoid": [
       "不要只輸晶體液延誤輸血與止血",
       "避免低體溫與低鈣未處理",
-      "不要等待影像才通知外科"
+      "不要等待影像才通知外科",
+      "勿將創傷／產後出血的 tranexamic acid 時機直接外推為術後出血例行處置。"
     ],
     "consultation": [
       "外科",
@@ -270,14 +271,14 @@
   "explanation": "術後引流鮮血增加、心跳快、血壓降、蒼白、腹脹、少尿與血紅素下降，符合術後出血造成低血容休克。需與敗血、肺栓塞、心因性與藥物低血壓鑑別。處置核心是輸血復甦、凝血/鈣/體溫管理與儘速止血決策。",
   "sources": [
     {
-      "title": "腸胃道出血",
-      "publisher": "臺北榮民總醫院臺東分院",
-      "url": "https://org.vghtpe.gov.tw:443/vhtt/freePage/-1/44",
-      "sourceRegion": "taiwan",
-      "country": "Taiwan",
-      "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+      "title": "New version of the ESAIC guidelines on severe perioperative bleeding management",
+      "publisher": "European Society of Anaesthesiology and Intensive Care (ESAIC)",
+      "url": "https://esaic.org/new-version-of-the-esaic-guidelines-on-severe-perioperative-bleeding-management/",
+      "sourceRegion": "eu",
+      "country": "European Union",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "ESAIC 嚴重圍手術期出血指引（第二版更新）直接涵蓋術後出血處置、止血、輸血與凝血／體溫／灌流維持。原台灣來源為腸胃道出血頁面錯置，故改歐盟指引。"
     }
   ],
   "provenance": {
@@ -286,11 +287,25 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：原 reject 修正後獨立複審 pass。補凝血成分監測、抗凝逆轉與不穩時不等待影像，TXA 不外推；來源改 ESAIC 歐盟圍手術期出血指引（台灣無直接對應來源可保留）。 本標記為 ai-expert-reviewed，非真人醫師人工審核，不得宣稱人工醫學審核完成。"
   },
   "scoring": {
     "actionPoints": 100
-  }
+  },
+  "difficultyLevel": "L3",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "surgery"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

@@ -1,0 +1,277 @@
+{
+  "id": "b02p07-39-vap-aki-nephrotoxic-conflict",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "呼吸器肺炎又急性腎損傷",
+  "chiefComplaint": "加護病房呼吸器第五天發燒膿痰，肌酸酐上升，抗生素選擇衝突。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "pulmonology",
+    "nephrology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "呼吸器肺炎",
+    "急性腎損傷",
+    "抗生素"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      82
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "加護病房呼吸器第五天發燒膿痰，肌酸酐上升，抗生素選擇衝突。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.6
+      ],
+      "hr": [
+        110,
+        138
+      ],
+      "sbp": [
+        82,
+        104
+      ],
+      "dbp": [
+        45,
+        64
+      ],
+      "spo2": [
+        86,
+        93
+      ],
+      "rr": [
+        24,
+        36
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "肺炎插管第五天發燒、膿痰增加。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "血氧下降，升壓藥需求增加。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病慢性腎病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "加護病房多重管路。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "尿量減少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "發燒、低血壓，呼吸器氧濃度上升，肺部囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "鎮靜中，意識評估受限。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "下肢水腫，管路處無紅腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p07-39-vap-aki-nephrotoxic-conflict-d1",
+      "name": "肺水腫",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-39-vap-aki-nephrotoxic-conflict-d2",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-39-vap-aki-nephrotoxic-conflict-d3",
+      "name": "ARDS惡化",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-39-vap-aki-nephrotoxic-conflict-d4",
+      "name": "導管血流感染",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p07-39-vap-aki-nephrotoxic-conflict-dx",
+    "name": "呼吸器相關肺炎合併急性腎損傷之抗生素衝突",
+    "englishName": "Ventilator-associated pneumonia with AKI: antibiotic conflict",
+    "keyClues": [
+      "呼吸器後新浸潤膿痰與氧合惡化",
+      "腎損傷限制腎毒性藥物",
+      "需培養與降階"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "痰液培養與Gram stain",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "革蘭氏陰性桿菌多。",
+      "interpretation": "指導經驗治療。"
+    },
+    {
+      "id": "test-2",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "新浸潤。",
+      "interpretation": "支持VAP。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能與尿量",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升、少尿。",
+      "interpretation": "藥物劑量與腎毒性評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "血液培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "送檢。",
+      "interpretation": "排除菌血症。"
+    },
+    {
+      "id": "test-5",
+      "name": "乳酸與血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "乳酸上升，氧合差。",
+      "interpretation": "嚴重度。"
+    },
+    {
+      "id": "test-6",
+      "name": "藥物濃度/交互作用",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "腎毒性藥物多重。",
+      "interpretation": "藥師調整。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "衝突核心：廣效抗生素救命但腎毒性加重AKI；依培養風險選藥、腎功能劑量調整與藥物濃度監測，改善後降階",
+      "呼吸器照護、抬高床頭、口腔照護與分泌物清除，評估拔管準備",
+      "輸液與升壓平衡，必要時腎臟替代治療評估"
+    ],
+    "disposition": "加護病房持續器官支持與每日降階評估。",
+    "avoid": [
+      "避免無培養就無限期廣效抗生素",
+      "避免怕腎損傷而給不足劑量"
+    ],
+    "consultation": [
+      "重症醫學科",
+      "感染科",
+      "腎臟科",
+      "藥師"
+    ],
+    "followUp": [
+      "培養與腎功能追蹤",
+      "呼吸器脫離評估"
+    ],
+    "redFlags": [
+      "血氧或血壓惡化",
+      "無尿、鉀酸上升",
+      "新發皮疹或腹瀉"
+    ]
+  },
+  "explanation": "VAP合併AKI需在有效抗生素與腎毒性間平衡，以培養、劑量調整與降階降低傷害。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The necessity of a loading dose when prescribing intravenous colistin in critically ill patients with CRGNB-associated pneumonia: a multi-center observational study",
+      "publisher": "Critical Care (five Taiwan medical centers)",
+      "url": "https://link.springer.com/article/10.1186/s13054-022-03947-9",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer)"
+    ],
+    "notes": "AI expert review 2027-01-01: revise (source) fixed and re-reviewed, pass. See docs/reviews/batch-02-part-07.md. Not human-reviewed."
+  }
+}

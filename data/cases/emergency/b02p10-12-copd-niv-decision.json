@@ -1,0 +1,305 @@
+{
+  "id": "b02p10-12-copd-niv-decision",
+  "version": 1,
+  "setting": "emergency",
+  "title": "肺阻塞惡化高碳酸與非侵襲通氣決策",
+  "chiefComplaint": "「我肺阻塞這幾天更喘，現在很想睡，咳痰變黃。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "critical-care",
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肺阻塞",
+    "高碳酸",
+    "非侵襲通氣"
+  ],
+  "patient": {
+    "ageRange": [
+      62,
+      82
+    ],
+    "sex": "male",
+    "background": [
+      "慢性阻塞性肺病",
+      "吸菸史"
+    ],
+    "medications": [
+      "長效吸入藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我肺阻塞這幾天更喘，現在很想睡，咳痰變黃。」",
+    "vitals": {
+      "temp": [
+        37.2,
+        38.2
+      ],
+      "hr": [
+        102,
+        126
+      ],
+      "sbp": [
+        128,
+        152
+      ],
+      "dbp": [
+        70,
+        90
+      ],
+      "spo2": [
+        88,
+        93
+      ],
+      "rr": [
+        26,
+        36
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "喘加重、咳黃痰、嗜睡。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數日惡化，急救吸入藥效果差。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "肺阻塞追蹤，戒菸中。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "家人感冒接觸。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛，下肢輕腫。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸費力，喘鳴與囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "嘴唇輕微發紺，無紫斑。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "heart-failure",
+      "name": "心臟衰竭",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘水腫囉音"
+      ],
+      "opposingFeatures": [
+        "痰變化與肺阻塞史支持惡化"
+      ]
+    },
+    {
+      "id": "pneumonia",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒黃痰喘"
+      ],
+      "opposingFeatures": [
+        "可與惡化並存需影像"
+      ]
+    },
+    {
+      "id": "pe",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘低氧"
+      ],
+      "opposingFeatures": [
+        "嗜睡與高碳酸需並行排除"
+      ]
+    },
+    {
+      "id": "pneumothorax",
+      "name": "氣胸",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "急性喘"
+      ],
+      "opposingFeatures": [
+        "雙側喘鳴較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "copd-exacerbation-hypercapnia",
+    "name": "慢性阻塞性肺病急性惡化合併高碳酸血症",
+    "englishName": "COPD exacerbation with hypercapnia",
+    "keyClues": [
+      "肺阻塞喘與痰變化",
+      "嗜睡提示二氧化碳滯留",
+      "低血氧與呼吸費力"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "動脈血液氣體",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "二氧化碳上升伴酸血症。",
+      "interpretation": "非侵襲通氣決策核心。"
+    },
+    {
+      "id": "test-2",
+      "name": "血氧目標監測",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "氧氣治療下血氧需控制在目標範圍。",
+      "interpretation": "過高氧可能加重高碳酸。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "過度充氣，局部浸潤待判讀。",
+      "interpretation": "找肺炎或氣胸。"
+    },
+    {
+      "id": "test-4",
+      "name": "感染與發炎評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球上升，痰培養送檢。",
+      "interpretation": "抗生素決策。"
+    },
+    {
+      "id": "test-5",
+      "name": "心電圖與心衰竭評估",
+      "category": "electrocardiography",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "心跳快，無明顯缺血。",
+      "interpretation": "鑑別心因性喘。"
+    },
+    {
+      "id": "test-6",
+      "name": "意識與通氣耐受",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "嗜睡但可配合面罩。",
+      "interpretation": "NIV 需評估保護呼吸道能力。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "控制氧氣目標、支氣管擴張與全身類固醇，依感染證據評估抗生素。",
+      "酸血症高碳酸且可配合時儘早非侵襲通氣，密切監測意識與血氣。",
+      "通知胸腔與加護團隊，預備通氣升級計畫。",
+      "氧氣目標以血氧約 88–92% 為原則並在 30–60 分鐘內複查血氣；NIV 後意識或酸血症惡化須立即升級侵襲性通氣評估。"
+    ],
+    "avoid": [
+      "不要給過高流量氧氣不監測二氧化碳。",
+      "不要因嗜睡就直接鎮靜。"
+    ],
+    "consultation": [
+      "胸腔內科",
+      "重症醫學科"
+    ],
+    "disposition": "急診處置後入加護或高依賴病房監測通氣。",
+    "followUp": [
+      "追蹤血氣、意識與痰量。",
+      "出院前吸入技巧與戒菸。"
+    ],
+    "redFlags": [
+      "意識惡化",
+      "血氧下降",
+      "呼吸變慢"
+    ]
+  },
+  "explanation": "肺阻塞惡化合併嗜睡與酸血症高碳酸，決策是控制氧目標並儘早評估非侵襲通氣，同時找感染與心衰竭誘因。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2019 台灣肺阻塞臨床照護指引（簡明版）",
+      "publisher": "Taiwan Society of Pulmonary and Critical Care Medicine",
+      "url": "http://asthma-copd.tw/images/files/%E5%A5%BD%E6%9B%B8%E6%90%B6%E5%85%88%E7%9C%8B/2019%E5%8F%B0%E7%81%A3%E8%82%BA%E9%98%BB%E5%A1%9E%E8%87%A8%E5%BA%8A%E7%85%A7%E8%AD%B7%E6%8C%87%E5%BC%95(%E7%B0%A1%E6%98%8E%E7%89%88).pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "AI expert review 2027-01-01 換/增直接對應來源；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。難度L2→L3（高碳酸酸血症、NIV與升級通氣）；來源換2019台灣肺阻塞指引，補受控氧與血氣複查。 Not human-reviewed."
+  }
+}

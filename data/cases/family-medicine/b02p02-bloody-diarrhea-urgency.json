@@ -1,0 +1,273 @@
+{
+  "id": "b02p02-bloody-diarrhea-urgency",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "血便腹瀉急迫感",
+  "chiefComplaint": "數週血便、腹瀉、裡急後重，夜間也起床如廁。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "潰瘍性結腸炎",
+    "血便",
+    "感染排除"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      50
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家醫門診請你安排感染排除與腸胃轉診。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.6
+      ],
+      "hr": [
+        84,
+        104
+      ],
+      "sbp": [
+        108,
+        130
+      ],
+      "dbp": [
+        62,
+        80
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "六週腹瀉血便，一天多次。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "裡急後重，夜間腹瀉。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "下腹悶痛，體重下降。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊、抗生素或生食明顯暴露。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "關節痠痛、眼睛紅偶爾。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "臉色略蒼白，腹部輕壓痛。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "肛門周圍無瘻管。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "無發燒或腹膜徵象。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "口腔無潰瘍。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p02-bloody-diarrhea-urgency-d1",
+      "name": "感染性結腸炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-bloody-diarrhea-urgency-d2",
+      "name": "克隆氏症",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p02-bloody-diarrhea-urgency-d3",
+      "name": "大腸癌",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-bloody-diarrhea-urgency-d4",
+      "name": "痔瘡出血",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p02-bloody-diarrhea-urgency-dx",
+    "name": "潰瘍性結腸炎疑似",
+    "englishName": "Suspected ulcerative colitis",
+    "keyClues": [
+      "慢性血便、黏液、急迫感與夜間腹瀉",
+      "發炎指標與貧血",
+      "診斷需內視鏡切片並排除感染"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血球、CRP、鐵蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "貧血、CRP上升、鐵低。",
+      "interpretation": "慢性發炎與失血。"
+    },
+    {
+      "id": "test-2",
+      "name": "糞便培養、寄生蟲、C. difficile",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "送檢排除感染。",
+      "interpretation": "免疫治療前必查。"
+    },
+    {
+      "id": "test-3",
+      "name": "糞便鈣衛蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "明顯升高。",
+      "interpretation": "腸道發炎。"
+    },
+    {
+      "id": "test-4",
+      "name": "大腸鏡與切片安排",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腸胃科安排。",
+      "interpretation": "確認範圍與組織。"
+    },
+    {
+      "id": "test-5",
+      "name": "肝腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "大致正常。",
+      "interpretation": "治療前評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "結核與B肝篩檢規劃",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "免疫抑制前安排。",
+      "interpretation": "台灣共識提醒。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "儘速轉腸胃科大腸鏡切片，同時排除感染性結腸炎",
+      "評估嚴重度、貧血、脫水與中毒性巨結腸警訊，必要時急診",
+      "確診後依範圍嚴重度使用5-ASA、類固醇或進階治療，免疫抑制前篩檢結核與B肝"
+    ],
+    "disposition": "家醫轉腸胃科；大量血便、發燒腹脹急診住院。",
+    "avoid": [
+      "避免只當痔瘡或腸躁症",
+      "避免未排除感染就給免疫抑制"
+    ],
+    "consultation": [
+      "腸胃科",
+      "營養師"
+    ],
+    "followUp": [
+      "追蹤血便、貧血與發炎指標",
+      "疫苗與骨骼健康評估"
+    ],
+    "redFlags": [
+      "腹脹劇痛、發燒",
+      "大量血便頭暈",
+      "嘔吐無法進食"
+    ]
+  },
+  "explanation": "台灣發炎性腸病學會2023更新共識強調潰瘍性結腸炎診斷需臨床、內視鏡、組織與感染排除，治療依嚴重度與範圍。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Management of ulcerative colitis in Taiwan: consensus guideline of the Taiwan Society of Inflammatory Bowel Disease updated in 2023",
+      "publisher": "Taiwan Society of Inflammatory Bowel Disease",
+      "url": "https://www.irjournal.org/journal/view.php?number=1075",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (胃腸 perspective; not human review): revise→pass. 檢查稱無發燒但vitals高燒心搏過速；修正vitals。慢性血便、夜間腹瀉、貧血發炎，感染排除、內視鏡切片、免疫抑制前結核／B肝篩檢，台灣IBD共識對應。Difficulty L3 / gastroenterology appropriate."
+  }
+}

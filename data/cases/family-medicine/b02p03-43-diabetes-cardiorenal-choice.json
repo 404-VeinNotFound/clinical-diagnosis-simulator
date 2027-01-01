@@ -1,0 +1,278 @@
+{
+  "id": "b02p03-43-diabetes-cardiorenal-choice",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "糖尿病合併心腎風險選藥",
+  "chiefComplaint": "糖尿病多年，尿蛋白與心衰風險，詢問新藥選擇。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "cardiology",
+    "nephrology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "chronic-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "第二型糖尿病",
+    "心腎保護",
+    "選藥決策"
+  ],
+  "patient": {
+    "ageRange": [
+      58,
+      80
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "門診病人血糖控制中等，腎功能下降且曾心衰住院。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        72,
+        92
+      ],
+      "sbp": [
+        138,
+        158
+      ],
+      "dbp": [
+        80,
+        94
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "糖尿病多年，服口服藥。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "曾心衰住院，呼吸喘改善。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "尿蛋白與腎功能下降。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "體重過重，食慾正常。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無足部潰瘍或反覆生殖器感染。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，肺部無囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "下肢輕水腫。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "足部感覺下降，無潰瘍。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p03-43-diabetes-cardiorenal-choice-d1",
+      "name": "心臟衰竭急性惡化",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-43-diabetes-cardiorenal-choice-d2",
+      "name": "慢性腎臟病進展",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-43-diabetes-cardiorenal-choice-d3",
+      "name": "低血糖",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-43-diabetes-cardiorenal-choice-d4",
+      "name": "糖尿病足感染",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p03-43-diabetes-cardiorenal-choice-diagnosis",
+    "name": "第二型糖尿病合併心腎疾病之降糖藥選擇",
+    "englishName": "Glucose-lowering drug selection in type 2 diabetes with cardiorenal disease",
+    "keyClues": [
+      "治療目標包含心衰與腎臟保護不只HbA1c",
+      "SGLT2抑制劑與GLP-1受體促效劑效益與風險不同",
+      "需評估腎功能、體重、低血糖與生殖器感染風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "HbA1c",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "高於個別化目標。",
+      "interpretation": "血糖控制。"
+    },
+    {
+      "id": "test-2",
+      "name": "eGFR與尿白蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "腎功能下降合併白蛋白尿。",
+      "interpretation": "腎臟保護需求。"
+    },
+    {
+      "id": "test-3",
+      "name": "心衰評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 10,
+      "time": "即時",
+      "result": "曾住院，BNP偏高。",
+      "interpretation": "心臟保護需求。"
+    },
+    {
+      "id": "test-4",
+      "name": "體重與營養",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "time": "即時",
+      "result": "肥胖合併肌力下降。",
+      "interpretation": "藥物選擇。"
+    },
+    {
+      "id": "test-5",
+      "name": "低血糖風險核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "time": "即時",
+      "result": "目前藥物低血糖風險低。",
+      "interpretation": "安全評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "眼底足部篩檢",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "time": "即時",
+      "result": "需定期完成。",
+      "interpretation": "併發症管理。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依心腎狀態選擇具器官保護證據的降糖治療",
+      "監測腎功能、體液、體重與副作用",
+      "整合血壓血脂與生活型態治療",
+      "比較SGLT2抑制劑的生殖器感染與脫水風險，以及GLP-1受體促效劑的腸胃副作用、胃輕癱與胰臟炎警訊"
+    ],
+    "disposition": "門診追蹤血糖腎功能與心衰症狀。",
+    "avoid": [
+      "避免只追HbA1c忽略心腎結局",
+      "避免未評估感染與脫水風險即用藥",
+      "避免在心衰或白蛋白尿明顯時只選降糖效果而忽略器官保護證據"
+    ],
+    "consultation": [
+      "內分泌科",
+      "心臟科",
+      "腎臟科"
+    ],
+    "followUp": [
+      "HbA1c、eGFR、尿白蛋白追蹤",
+      "心衰症狀與體重紀錄"
+    ],
+    "redFlags": [
+      "呼吸喘水腫加重",
+      "尿量減少或發燒排尿痛",
+      "足部紅腫潰瘍"
+    ]
+  },
+  "explanation": "糖尿病選藥已從單純降糖轉向心腎保護；共病型態決定優先藥物。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2022第2型糖尿病臨床照護指引 DAROC Clinical Practice Guidelines for Type 2 Diabetes Care",
+      "publisher": "Diabetes Association of the Republic of China (Taiwan)",
+      "url": "http://www.endo-dm.org.tw/DB/book/88/2022%20DAROC%20T2DM%20guideline-core%20slide.pdf?v=1765480085541",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01（AI專家審核，非真人人工醫學審核）。專科視角：內分泌科＋心臟科＋腎臟科。初審：revise→pass（修正後複審通過）。修正：血壓過高與穩定門診不符；下修，補SGLT2與GLP-1副作用比較。來源：台灣糖尿病學會指引直接支持器官保護選藥。理由：門診心腎保護選藥，與18案住院啟動時機不同。"
+  }
+}

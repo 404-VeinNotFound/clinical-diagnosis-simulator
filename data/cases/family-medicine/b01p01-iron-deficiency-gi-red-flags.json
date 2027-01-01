@@ -1,0 +1,274 @@
+{
+  "id": "b01p01-iron-deficiency-gi-red-flags",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "疲倦貧血大便變黑",
+  "chiefComplaint": "最近很累、爬樓梯喘，大便顏色變深。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "gastroenterology",
+    "hematology-oncology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "缺鐵性貧血",
+    "黑便",
+    "病因追蹤"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      78
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "疲倦喘、黑便，檢驗顯示缺鐵性貧血。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        92,
+        112
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "疲倦、運動喘，偶有上腹悶痛。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩個月逐漸加重，近週黑便。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓，長期使用止痛藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊，飲食肉類少。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "體重下降，無明顯腹瀉。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心率稍快，血壓穩定。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "上腹輕壓痛，無腫塊。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "結膜與甲床蒼白。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b01p01-iron-deficiency-gi-red-flags-d1",
+      "name": "大腸癌出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-iron-deficiency-gi-red-flags-d2",
+      "name": "消化性潰瘍出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-iron-deficiency-gi-red-flags-d3",
+      "name": "慢性腎病貧血",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b01p01-iron-deficiency-gi-red-flags-d4",
+      "name": "地中海型貧血",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b01p01-iron-deficiency-anemia-gi-evaluation",
+    "name": "缺鐵性貧血合併胃腸道警訊的病因追蹤",
+    "englishName": "Iron deficiency anemia with gastrointestinal red flags",
+    "keyClues": [
+      "小球性貧血與鐵蛋白低",
+      "黑便或糞便潛血陽性",
+      "中老年需排除胃腸道出血與腫瘤"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "CBC與網狀紅血球",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "小球性貧血，網狀紅血球反應不足。",
+      "interpretation": "符合缺鐵。"
+    },
+    {
+      "id": "test-2",
+      "name": "鐵蛋白與轉鐵蛋白飽和度",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鐵蛋白低，飽和度低。",
+      "interpretation": "確認缺鐵。"
+    },
+    {
+      "id": "test-3",
+      "name": "糞便潛血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "陽性。",
+      "interpretation": "需胃腸道評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎功能與TSH",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "大致正常。",
+      "interpretation": "排除其他貧血原因。"
+    },
+    {
+      "id": "test-5",
+      "name": "胃鏡與大腸鏡安排",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "已轉介，檢查前評估抗血栓藥。",
+      "interpretation": "尋找出血來源。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "長期NSAID使用。",
+      "interpretation": "增加潰瘍出血風險。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估出血與血流動力，必要時急診轉介",
+      "補鐵並停用或調整傷胃藥物，安排胃腸鏡檢查",
+      "不要只補鐵而延後病因追蹤"
+    ],
+    "disposition": "門診快速轉介；黑便持續、頭暈或血壓低需急診。",
+    "avoid": [
+      "避免把缺鐵只歸因於飲食",
+      "避免未評估就長期使用NSAID"
+    ],
+    "consultation": [
+      "肝膽胃腸科",
+      "血液科"
+    ],
+    "followUp": [
+      "追蹤血紅素與鐵蛋白反應",
+      "大腸癌篩檢與飲食衛教"
+    ],
+    "redFlags": [
+      "嘔血、黑便量增加或昏厥",
+      "胸痛與呼吸困難",
+      "腹痛加劇"
+    ]
+  },
+  "explanation": "中老年缺鐵性貧血是警訊而非最終診斷；補鐵同時必須尋找胃腸道失血來源。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Iron Deficiency Anemia: Evaluation and Management",
+      "publisher": "American Academy of Family Physicians / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41252836/",
+      "sourceRegion": "us",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (家醫／胃腸 perspective; not human review): revise→pass. 來源為 2013 舊文；換 2025 AAFP 評估處置。中老年缺鐵+黑便需雙向內視鏡病因追蹤，不只補鐵。Difficulty L2 / family-medicine appropriate."
+  }
+}

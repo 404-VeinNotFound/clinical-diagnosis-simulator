@@ -122,22 +122,46 @@
     {
       "id": "inpatient-catalog-chest-drain-blockage-tension-diff-1",
       "name": "肺栓塞",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "胸管阻塞、皮下氣腫、氣管偏移與休克較支持張力性氣胸"
+      ]
     },
     {
       "id": "inpatient-catalog-chest-drain-blockage-tension-diff-2",
       "name": "心包填塞",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "胸管阻塞、皮下氣腫、氣管偏移與休克較支持張力性氣胸"
+      ]
     },
     {
       "id": "inpatient-catalog-chest-drain-blockage-tension-diff-3",
       "name": "心肌梗塞",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "胸管阻塞、皮下氣腫、氣管偏移與休克較支持張力性氣胸"
+      ]
     },
     {
       "id": "inpatient-catalog-chest-drain-blockage-tension-diff-4",
       "name": "胸管脫落",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "胸管阻塞、皮下氣腫、氣管偏移與休克較支持張力性氣胸"
+      ]
     }
   ],
   "diagnosis": {
@@ -223,7 +247,8 @@
     "disposition": "加護或高依賴單位監測",
     "avoid": [
       "勿夾閉胸管後離開觀察",
-      "勿等待影像才處理張力性休克"
+      "勿等待影像才處理張力性休克",
+      "避免擠壓／milking 胸管試圖通暢；張力生理時直接減壓並更換或新置胸管"
     ],
     "consultation": [
       "胸腔外科",
@@ -257,9 +282,21 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "clinical_expert_reviewer (AI expert, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "獨立 AI 專家逐案審核（非真人人工醫學審核）：初審 revise 項目已修正並複審通過，詳見 docs/reviews/existing-part-10.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

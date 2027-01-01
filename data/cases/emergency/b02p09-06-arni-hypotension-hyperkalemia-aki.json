@@ -1,0 +1,276 @@
+{
+  "id": "b02p09-06-arni-hypotension-hyperkalemia-aki",
+  "version": 1,
+  "setting": "emergency",
+  "title": "心衰竭加藥後頭暈喘與尿少",
+  "chiefComplaint": "調整心衰竭藥物後頭暈、活動喘、尿量減少。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "nephrology",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "medication-related",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "HFrEF",
+    "sacubitril/valsartan",
+    "高血鉀"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      80
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "HFrEF病人近期上調sacubitril/valsartan並自行服用NSAID後到急診。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.2
+      ],
+      "hr": [
+        95,
+        120
+      ],
+      "sbp": [
+        85,
+        110
+      ],
+      "dbp": [
+        50,
+        70
+      ],
+      "spo2": [
+        91,
+        96
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "站起頭暈，夜間需多墊枕頭，尿量減少。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "一週前ARNI加量，膝痛自行吃NSAID三天。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "射出分率降低心衰竭、慢性腎臟病、糖尿病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒或新接觸史。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "下肢水腫增加，體重上升2公斤。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏低、心跳快，血氧略低。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部輕微脹，肝頸靜脈回流陽性。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但疲倦。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "雙肺底囉音，雙下肢水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p09-06-arni-hypotension-hyperkalemia-aki-d1",
+      "name": "心因性休克",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-06-arni-hypotension-hyperkalemia-aki-d2",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-06-arni-hypotension-hyperkalemia-aki-d3",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-06-arni-hypotension-hyperkalemia-aki-d4",
+      "name": "單純脫水",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p09-06-arni-hypotension-hyperkalemia-aki-diagnosis",
+    "name": "ARNI與NSAID相關低血壓、高血鉀與急性腎損傷合併心衰竭惡化",
+    "englishName": "ARNI and NSAID-related hypotension, hyperkalemia and AKI with worsening heart failure",
+    "keyClues": [
+      "ARNI劑量上調後血壓下降",
+      "NSAID與腎功能惡化使鉀上升",
+      "仍有肺鬱血但灌流不足，利尿與停藥需平衡"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升，鉀6.0 mmol/L。",
+      "interpretation": "需停用促高血鉀藥物並處理鉀。"
+    },
+    {
+      "id": "test-2",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "高尖T波，無ST段上升。",
+      "interpretation": "高血鉀與缺血需同時監測。"
+    },
+    {
+      "id": "test-3",
+      "name": "BNP與胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "BNP上升，肺血管鬱血。",
+      "interpretation": "支持心衰竭惡化而非單純脫水。"
+    },
+    {
+      "id": "test-4",
+      "name": "乳酸與血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸輕升，無嚴重酸中毒。",
+      "interpretation": "灌流受損但尚未深度休克。"
+    },
+    {
+      "id": "test-5",
+      "name": "用藥核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "ARNI、礦物皮質素受體拮抗劑與NSAID併用。",
+      "interpretation": "多重藥物交互作用是可修正主因。"
+    },
+    {
+      "id": "test-6",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "左心室射出分率低，無心包填塞。",
+      "interpretation": "排除機械性休克原因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "停用NSAID，暫停或下調ARNI與保鉀藥物並處理高血鉀",
+      "在監測灌流下謹慎利尿，避免只因肌酸酐上升完全停止去鬱血",
+      "連續監測血壓、尿量、鉀與腎功能，必要時升壓或加護病房"
+    ],
+    "disposition": "住院心臟科監測，血壓與腎功能穩定後再重建GDMT。",
+    "avoid": [
+      "避免繼續NSAID止痛",
+      "避免快速大量輸液加重肺水腫",
+      "避免在低血壓高血鉀時照舊上調ARNI"
+    ],
+    "consultation": [
+      "心臟科",
+      "腎臟科",
+      "藥師"
+    ],
+    "followUp": [
+      "出院前逐一重啟心衰竭藥物並安排抽血",
+      "衛教避免NSAID與自行調整劑量"
+    ],
+    "redFlags": [
+      "血壓持續下降或意識改變",
+      "鉀上升或心電圖惡化",
+      "血氧下降、無尿"
+    ]
+  },
+  "explanation": "HFrEF治療上調時，低血壓、AKI與高血鉀常由ARNI、保鉀藥與NSAID共同造成；決策是暫停致因藥物、處理鉀，同時仍謹慎去鬱血。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2023 Consensus of Taiwan Society of Cardiology on the Pharmacological Treatment of Chronic Heart Failure",
+      "publisher": "Taiwan Society of Cardiology / Acta Cardiologica Sinica",
+      "url": "https://www.tsoc.org.tw/upload/files/acs-39-361%281%29.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review（not human review）: revise→pass。原Entresto HTA來源弱且共用，換台灣心臟學會慢性心衰竭共識。停NSAID、暫停ARNI／保鉀藥、處理高血鉀與謹慎去鬱血正確，L2心臟科適當。"
+  }
+}

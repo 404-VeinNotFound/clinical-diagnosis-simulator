@@ -1,0 +1,276 @@
+{
+  "id": "b02p01-ruptured-aaa",
+  "version": 1,
+  "setting": "emergency",
+  "title": "突發腹痛合併低血壓",
+  "chiefComplaint": "76歲男性突發劇烈腹痛延伸至背部，血壓下降、腹部摸到搏動腫塊。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "vascular-surgery",
+    "radiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腹主動脈瘤破裂",
+    "出血性休克",
+    "血管外科"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診中他臉色蒼白冒冷汗，超音波看到腹主動脈瘤與腹腔液體。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        110,
+        140
+      ],
+      "sbp": [
+        70,
+        100
+      ],
+      "dbp": [
+        40,
+        65
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "突發劇烈腹痛延伸背部，頭暈冒冷汗。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "一小時前突然發生，逐漸加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "已知腹主動脈瘤5公分，高血壓、抽菸多年。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "未按時追蹤瘤體大小。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒嘔吐。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓低、心跳快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部壓痛，可摸到搏動腫塊。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但焦慮。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚蒼白濕冷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p01-ruptured-aaa-d1",
+      "name": "急性心肌梗塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-ruptured-aaa-d2",
+      "name": "腸穿孔",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-ruptured-aaa-d3",
+      "name": "腎絞痛",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-ruptured-aaa-d4",
+      "name": "主動脈剝離",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p01-ruptured-aaa-dx",
+    "name": "破裂性腹主動脈瘤",
+    "englishName": "Ruptured abdominal aortic aneurysm",
+    "keyClues": [
+      "突發腹背痛合併低血壓",
+      "腹部搏動性腫塊",
+      "已知腹主動脈瘤病史"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "床邊超音波",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腹主動脈瘤擴大，腹腔游離液體。",
+      "interpretation": "高度支持破裂。"
+    },
+    {
+      "id": "test-2",
+      "name": "血壓與灌流評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血壓、乳酸上升。",
+      "interpretation": "出血性休克。"
+    },
+    {
+      "id": "test-3",
+      "name": "血液檢查與備血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血紅素下降，凝血待結果，已啟動大量輸血準備。",
+      "interpretation": "手術/介入前準備。"
+    },
+    {
+      "id": "test-4",
+      "name": "CT血管攝影",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血流動力學允許時快速完成，顯示瘤體破裂與解剖。",
+      "interpretation": "決定血管內修復或開放手術。"
+    },
+    {
+      "id": "test-5",
+      "name": "心電圖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "竇性心搏過速。",
+      "interpretation": "排除合併心肌缺血。"
+    },
+    {
+      "id": "test-6",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升。",
+      "interpretation": "灌流不足與造影劑風險評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即啟動血管外科與大量輸血流程，以容許性低血壓策略避免過量輸液沖開血塊",
+      "血流動力學允許時快速CTA評估血管內修復可行性，不延誤止血",
+      "止痛、監測、備血並通知手術室/介入團隊"
+    ],
+    "disposition": "直接手術室或介入治療，術後加護病房。",
+    "avoid": [
+      "避免血壓不穩時長時間影像等待",
+      "避免過量輸液追求正常血壓",
+      "避免只當腎絞痛給止痛出院"
+    ],
+    "consultation": [
+      "血管外科",
+      "介入放射科",
+      "麻醉科"
+    ],
+    "followUp": [
+      "術後追蹤腎功能與移植物",
+      "戒菸與心血管風險控制"
+    ],
+    "redFlags": [
+      "血壓持續下降或意識喪失",
+      "腹痛加劇",
+      "尿量減少"
+    ]
+  },
+  "explanation": "突發腹背痛、低血壓與搏動腫塊是破裂性腹主動脈瘤的警訊；決策是快速止血導向的團隊啟動與修復方式選擇，而非完整檢查後再行動。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Clinical Practice Guidelines of the Korean Society for Vascular Surgery for the Management of Abdominal Aortic Aneurysms",
+      "publisher": "PubMed Central（韓國血管外科學會）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12775968/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (血管外科／介入放射 perspective; not human review): pass. 無重大問題（休克高風險複審）。容許性低血壓、大量輸血、CTA僅在血流動力學允許且不延誤修復正確，韓國血管外科學會指引直接對應。Difficulty L3 / surgery appropriate."
+  }
+}

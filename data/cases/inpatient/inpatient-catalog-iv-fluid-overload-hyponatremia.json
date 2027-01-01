@@ -220,7 +220,8 @@
     "immediate": [
       "停用或大幅減少輸液，改用適當張力並每日重估需求",
       "氧療、坐起，依血壓腎功能評估利尿",
-      "每日電解質、體重、出入量，遵循輸液評估原則"
+      "每日電解質、體重、出入量，遵循輸液評估原則",
+      "肺水腫低血氧評估 CPAP/非侵襲通氣；低鈉矯正速度依慢性程度限制並頻繁複驗，避免滲透性脫髓鞘"
     ],
     "disposition": "住院監測，氧合惡化轉高依賴病房",
     "avoid": [
@@ -247,10 +248,11 @@
       "title": "Intravenous fluid therapy in adults in hospital: NICE Clinical Guidelines No. 174",
       "publisher": "National Institute for Health and Care Excellence",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK554180/",
-      "sourceRegion": "global",
+      "sourceRegion": "eu",
       "evidenceType": "guideline",
       "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。 Source region reclassified 2026-12-31; verify publisher region during source strengthening.",
+      "country": "United Kingdom"
     }
   ],
   "provenance": {
@@ -259,9 +261,25 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（nephrology視角，L2）：初審revise，修正後複審pass。專科改 nephrology；NICE 來源地區修正 eu；補 NIV 與低鈉矯正速度。來源判斷：NICE 輸液指引對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "critical-care",
+    "surgery",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

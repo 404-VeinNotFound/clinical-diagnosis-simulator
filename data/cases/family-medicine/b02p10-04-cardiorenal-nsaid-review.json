@@ -1,0 +1,308 @@
+{
+  "id": "b02p10-04-cardiorenal-nsaid-review",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "心腎症候群門診止痛藥與利尿劑調整",
+  "chiefComplaint": "「我心衰竭又腎不好，最近膝蓋痛自己買止痛藥，尿變少、腳更腫。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "cardiology",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "medication-related",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心腎症候群",
+    "止痛藥",
+    "尿量減少"
+  ],
+  "patient": {
+    "ageRange": [
+      68,
+      84
+    ],
+    "sex": "any",
+    "background": [
+      "心臟衰竭",
+      "慢性腎臟病",
+      "膝骨關節炎"
+    ],
+    "medications": [
+      "利尿劑",
+      "血管張力素受體阻斷劑",
+      "非類固醇消炎止痛藥（自行購買）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我心衰竭又腎不好，最近膝蓋痛自己買止痛藥，尿變少、腳更腫。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        78,
+        98
+      ],
+      "sbp": [
+        128,
+        152
+      ],
+      "dbp": [
+        70,
+        88
+      ],
+      "spo2": [
+        94,
+        97
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "尿量減少、下肢水腫與喘加重。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "自行服用止痛藥數日後症狀惡化。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "心衰竭與慢性腎臟病追蹤中。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新感染接觸。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "疲倦、食慾差，無胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "頸靜脈怒張，肺底囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部輕微脹，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "雙下肢凹陷性水腫，膝部退化表現。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "hf-progression",
+      "name": "心衰竭單純惡化",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "水腫喘與頸靜脈怒張"
+      ],
+      "opposingFeatures": [
+        "與止痛藥時間相關需找誘因"
+      ]
+    },
+    {
+      "id": "aki-other",
+      "name": "其他原因急性腎損傷",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "尿少疲倦"
+      ],
+      "opposingFeatures": [
+        "需排除阻塞與感染"
+      ]
+    },
+    {
+      "id": "anemia",
+      "name": "貧血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "疲倦喘"
+      ],
+      "opposingFeatures": [
+        "水腫與尿少較指向心腎問題"
+      ]
+    },
+    {
+      "id": "pneumonia",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘與囉音"
+      ],
+      "opposingFeatures": [
+        "無發燒咳嗽較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "cardiorenal-syndrome-nsaid",
+    "name": "心腎症候群合併止痛藥誘發腎功能惡化",
+    "englishName": "Cardiorenal syndrome with NSAID-related worsening",
+    "keyClues": [
+      "心衰竭與慢性腎臟病並存",
+      "NSAID 後尿少水腫加重",
+      "利尿劑與腎素血管張力素藥併用風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐較前上升，鉀離子偏高。",
+      "interpretation": "需立即調整腎毒性與高鉀風險藥物。"
+    },
+    {
+      "id": "test-2",
+      "name": "尿液與尿量紀錄",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "尿量減少，尿蛋白存在。",
+      "interpretation": "評估腎損傷與鬱血。"
+    },
+    {
+      "id": "test-3",
+      "name": "心衰竭鬱血評估",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "體重增加、水腫與肺囉音。",
+      "interpretation": "利尿策略需兼顧腎功能。"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖",
+      "category": "electrocardiography",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無明顯高鉀心電圖變化。",
+      "interpretation": "高鉀仍需追蹤。"
+    },
+    {
+      "id": "test-5",
+      "name": "腎臟超音波評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無明顯水腎。",
+      "interpretation": "排除阻塞。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥清單核對",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "確認自行購買 NSAID 與重複止痛藥。",
+      "interpretation": "門診藥物安全核心。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用自行購買的 NSAID，改以非藥物與較安全止痛策略並衛教。",
+      "同日聯繫心臟與腎臟科，依鬱血與腎功能調整利尿與心腎保護藥，不自行全停。",
+      "短期複查腎功能、鉀、體重、尿量與血壓，設定回診與急診門檻。",
+      "止痛改以局部治療、物理治療與依肝功能評估的 acetaminophen 等較安全策略，避免以另一種全身 NSAID 替代。"
+    ],
+    "avoid": [
+      "不要繼續 NSAID 只加利尿劑。",
+      "不要因肌酸酐上升就永久停掉所有心腎保護藥而不評估。"
+    ],
+    "consultation": [
+      "腎臟科",
+      "心臟內科"
+    ],
+    "disposition": "同日急診或心腎專科緊急評估（肺囉音、尿少與鉀偏高）；僅在氧合穩定、鉀與腎功能可接受且數日內能複查時才門診密切追蹤。",
+    "followUp": [
+      "數日內複查腎功能與電解質。",
+      "每日體重、尿量與水腫紀錄。"
+    ],
+    "redFlags": [
+      "喘到無法平躺",
+      "尿量極少或意識改變",
+      "胸痛或心悸"
+    ]
+  },
+  "explanation": "心衰竭合併慢性腎臟病者服用 NSAID 後尿少水腫，決策是停腎毒性藥、評估鬱血與高鉀，並在專科協同下調整而非全停心腎藥。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2026 Expert Consensus on the Clinical Diagnosis and Management of Cardiorenal Syndrome: TSOC and TSN Part II",
+      "publisher": "Acta Cardiologica Sinica / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13809836/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "支持本案「心腎症候群合併止痛藥誘發腎功能惡化」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。肺囉音、尿少、高鉀下disposition改同日急診/專科評估；停NSAID與替代止痛、不可自行全停心腎藥正確，L3適當。 Not human-reviewed."
+  }
+}

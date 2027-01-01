@@ -1,0 +1,298 @@
+{
+  "id": "b01p04-39-metabolic-syndrome-clinic",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "健檢三高與腰圍過大門診",
+  "chiefComplaint": "健檢說血壓血糖血脂都高，腰圍也大，想知道要不要吃藥。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "endocrinology",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "early-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "代謝症候群",
+    "糖尿病前期"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      60
+    ],
+    "sex": "male",
+    "background": [
+      "肥胖"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "健檢說血壓血糖血脂都高，腰圍也大，想知道要不要吃藥。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        135,
+        155
+      ],
+      "dbp": [
+        85,
+        100
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "無明顯症狀，腰圍大、打鼾、倦怠。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "健檢異常，近年體重增加。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "家族糖尿病心血管病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "久坐、含糖飲料多。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛喘。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹型肥胖，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "神經正常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "頸部黑棘皮症。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "hypothyroidism",
+      "name": "甲狀腺低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "體重增加倦怠可見"
+      ],
+      "opposingFeatures": [
+        "代謝指標組合更完整"
+      ]
+    },
+    {
+      "id": "cushing-syndrome",
+      "name": "庫欣症候群",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "腹型肥胖高血壓可見"
+      ],
+      "opposingFeatures": [
+        "無紫紋近端無力"
+      ]
+    },
+    {
+      "id": "familial-hypercholesterolemia",
+      "name": "家族性高膽固醇血症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "血脂高可見"
+      ],
+      "opposingFeatures": [
+        "三酸甘油與腹型肥胖為主"
+      ]
+    },
+    {
+      "id": "sleep-apnea",
+      "name": "睡眠呼吸中止",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "肥胖高血壓可共存"
+      ],
+      "opposingFeatures": [
+        "需篩檢但不取代代謝診斷"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "metabolic-syndrome-prediabetes",
+    "name": "代謝症候群合併糖尿病前期",
+    "englishName": "Metabolic syndrome with prediabetes",
+    "keyClues": [
+      "腹型肥胖",
+      "血壓血糖三酸甘油酯上升",
+      "HDL 偏低"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "空腹血糖 HbA1c",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "糖尿病前期範圍",
+      "interpretation": "糖尿病風險分層"
+    },
+    {
+      "id": "test-2",
+      "name": "血脂",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "三酸甘油酯高 HDL 低",
+      "interpretation": "心血管風險"
+    },
+    {
+      "id": "test-3",
+      "name": "肝腎功能尿蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "脂肪肝與腎風險評估",
+      "interpretation": "併發症篩檢"
+    },
+    {
+      "id": "test-4",
+      "name": "血壓居家監測",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "持續偏高",
+      "interpretation": "治療決策"
+    },
+    {
+      "id": "test-5",
+      "name": "睡眠呼吸中止篩檢",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "打鼾嗜睡",
+      "interpretation": "共病評估"
+    },
+    {
+      "id": "test-6",
+      "name": "心血管風險評估",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "整體風險上升",
+      "interpretation": "藥物共享決策"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "生活型態處方：飲食、活動、減重、戒菸限酒與睡眠。",
+      "依血壓血脂血糖整體風險決定藥物，不只看單一數值。",
+      "安排追蹤與糖尿病預防計畫。"
+    ],
+    "avoid": [
+      "不要只開降脂藥忽略生活型態。",
+      "不要用保健品取代風險管理。"
+    ],
+    "consultation": [
+      "家庭醫學科",
+      "營養師"
+    ],
+    "disposition": "門診追蹤與預防計畫。",
+    "followUp": [
+      "三高與腰圍定期追蹤",
+      "脂肪肝與睡眠呼吸中止評估"
+    ],
+    "redFlags": [
+      "胸痛喘或神經症狀",
+      "血糖症狀明顯",
+      "血壓嚴重上升"
+    ]
+  },
+  "explanation": "代謝症候群是心血管與糖尿病風險組合，家醫處置以整體風險、生活型態與共病篩檢為核心。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "3. Prevention or Delay of Diabetes and Associated Comorbidities: Standards of Care in Diabetes—2023",
+      "publisher": "American Diabetes Association",
+      "url": "https://diabetesjournals.org/care/article/46/Supplement_1/S41/148039/3-Prevention-or-Delay-of-Diabetes-and-Associated",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (家醫／內分泌 perspective; not human review): revise→pass. 來源為國健署三高技巧衛教頁過泛；換 ADA 糖尿病預防標準。代謝症候群+糖尿病前期以整體風險與生活型態處方為主正確。Difficulty L2 / family-medicine appropriate."
+  }
+}

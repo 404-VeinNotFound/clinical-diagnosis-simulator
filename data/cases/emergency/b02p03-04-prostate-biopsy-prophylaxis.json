@@ -1,0 +1,278 @@
+{
+  "id": "b02p03-04-prostate-biopsy-prophylaxis",
+  "version": 1,
+  "setting": "emergency",
+  "title": "切片前擔心感染風險",
+  "chiefComplaint": "預定攝護腺切片，詢問預防性抗生素是否足夠。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "urology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "screening",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "攝護腺切片",
+    "預防性抗生素",
+    "抗藥性"
+  ],
+  "patient": {
+    "ageRange": [
+      58,
+      76
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診轉介評估一位即將接受經直腸攝護腺切片的病人，過去曾有泌尿道感染與抗生素使用，先確認今日是否適合依計畫切片。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "PSA升高預定經直腸攝護腺切片。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "半年內曾因泌尿道感染使用抗生素。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病控制尚可，無尿管留置；曾服氟喹諾酮類抗生素後出現皮疹。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無近期旅遊或住院。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "目前無發燒、排尿疼痛或血尿。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定，無發燒。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "下腹無壓痛，肋脊角無敲痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "會陰部無紅腫疼痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p03-04-prostate-biopsy-prophylaxis-d1",
+      "name": "切片後急性細菌性攝護腺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-04-prostate-biopsy-prophylaxis-d2",
+      "name": "阻塞性尿路感染敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-04-prostate-biopsy-prophylaxis-d3",
+      "name": "單純下泌尿道症狀惡化",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p03-04-prostate-biopsy-prophylaxis-d4",
+      "name": "攝護腺癌進展",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p03-04-prostate-biopsy-prophylaxis-diagnosis",
+    "name": "經直腸攝護腺切片前預防性抗生素與抗藥性風險評估",
+    "englishName": "Antimicrobial prophylaxis and resistance risk before transrectal prostate biopsy",
+    "keyClues": [
+      "近期抗生素暴露與既往泌尿道感染增加抗藥菌風險",
+      "預防策略需依當地抗藥型態與病人風險調整",
+      "切片後發燒需視為泌尿道感染或敗血症警訊"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "尿液分析與培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "無膿尿，培養待結果。",
+      "interpretation": "切片前排除活動性感染。"
+    },
+    {
+      "id": "test-2",
+      "name": "既往培養與抗生素紀錄",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "過去尿培養曾分離抗藥性大腸桿菌。",
+      "interpretation": "影響預防用藥選擇。"
+    },
+    {
+      "id": "test-3",
+      "name": "血糖與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "time": "即時",
+      "result": "腎功能正常，血糖略高。",
+      "interpretation": "評估感染與藥物安全。"
+    },
+    {
+      "id": "test-4",
+      "name": "PSA與攝護腺影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "time": "即時",
+      "result": "PSA升高，影像顯示可疑病灶。",
+      "interpretation": "確認切片適應症。"
+    },
+    {
+      "id": "test-5",
+      "name": "過敏史核對",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 20,
+      "time": "即時",
+      "result": "曾服氟喹諾酮類抗生素後出現皮疹，未曾呼吸困難或黏膜侵犯。",
+      "interpretation": "避免預防用藥過敏。"
+    },
+    {
+      "id": "test-6",
+      "name": "直腸拭子抗藥篩檢評估",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 25,
+      "time": "即時",
+      "result": "依院內流程評估是否需要。",
+      "interpretation": "高風險者可導向預防策略。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "核對既往培養、抗生素暴露與過敏史後決定預防策略",
+      "確認無活動性泌尿道感染再進行切片",
+      "衛教切片後發燒、寒顫或排尿困難須立即就醫",
+      "若採經會陰路徑可降低直腸菌叢暴露，應與泌尿科討論路徑選擇與預防策略"
+    ],
+    "disposition": "無感染徵象可依計畫切片並門診追蹤；發燒者延後並治療感染。",
+    "avoid": [
+      "避免所有病人使用完全相同預防方案而不看抗藥風險",
+      "避免切片後發燒只在家觀察",
+      "避免在活動性泌尿道感染未治療時進行切片"
+    ],
+    "consultation": [
+      "泌尿科",
+      "感染科",
+      "藥師"
+    ],
+    "followUp": [
+      "切片後數日電話或門診確認發燒與排尿狀況",
+      "病理結果與後續治療討論"
+    ],
+    "redFlags": [
+      "切片後發燒寒顫",
+      "無法排尿或血尿加重",
+      "會陰劇痛或意識混亂"
+    ]
+  },
+  "explanation": "攝護腺切片感染預防需個人化：既往培養、抗生素暴露與當地抗藥型態會改變風險與用藥選擇。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Taiwanese Recommendations for Antimicrobial Prophylaxis in Urological Surgery",
+      "publisher": "Taiwan Urological Association / ScienceDirect",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1879522611600146",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01（AI專家審核，非真人人工醫學審核）。專科視角：泌尿科。初審：revise→pass（修正後複審通過）。修正：急診場景與切片前評估不協調；改轉介評估，補氟喹諾酮皮疹與經會陰路徑討論。來源：台灣泌尿科抗菌預防建議直接對應。理由：重點在切片前預防，與切片後敗血症案不同。"
+  }
+}

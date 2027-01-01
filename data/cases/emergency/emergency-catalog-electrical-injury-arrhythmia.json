@@ -120,22 +120,46 @@
     {
       "id": "emergency-catalog-electrical-injury-arrhythmia-diff-1",
       "name": "燒傷",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "燒傷可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "emergency-catalog-electrical-injury-arrhythmia-diff-2",
       "name": "心肌梗塞",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "心肌梗塞可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "emergency-catalog-electrical-injury-arrhythmia-diff-3",
       "name": "橫紋肌溶解",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "橫紋肌溶解可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "emergency-catalog-electrical-injury-arrhythmia-diff-4",
       "name": "骨折",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "骨折可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     }
   ],
   "diagnosis": {
@@ -214,7 +238,8 @@
     "immediate": [
       "確認電源已切斷後急救，連續心律監測並建立靜脈通路",
       "積極輸液保護腎臟，監測尿量、CK與電解質",
-      "燒傷/外科評估深部傷口與腔室，破傷風評估"
+      "燒傷/外科評估深部傷口與腔室，破傷風評估",
+      "記錄電壓、接觸時間與路徑；依心律、CK 與尿量決定監測長度與輸液目標。"
     ],
     "disposition": "住院監測心律與腎功能，必要時加護病房",
     "avoid": [
@@ -238,14 +263,13 @@
   "explanation": "觸電路徑經胸、手掌入口傷與心悸提示心律與深部肌肉損傷，CK上升與深色尿支持。單純燒傷無電流路徑；心肌梗塞ECG缺血變化與胸痛型態不同；橫紋肌溶解可為併發症；骨折需影像排除。心律監測、輸液與傷口評估並重。",
   "sources": [
     {
-      "title": "各種燒燙傷急救處理",
-      "publisher": "中國醫藥大學附設醫院",
-      "url": "https://cmuh.org.tw/HealthEdus/Detail_EN?no=5946",
+      "title": "淺談職業災害-電傷危害、處置與復工",
+      "publisher": "台灣職業健康護理學會",
+      "url": "https://www.taohn.org.tw/uploads/files/f1c0087b5960f3039cecafe9165bc8b3.pdf",
       "sourceRegion": "taiwan",
-      "country": "Taiwan",
-      "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+      "evidenceType": "education",
+      "accessedAt": "2026-12-31",
+      "notes": "來源與本案診斷、關鍵檢查或初始處置直接對應；病例為合成原創敘述。"
     }
   ],
   "provenance": {
@@ -254,9 +278,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（非真人醫師）2026-12-31：以 cardiology 視角逐案審核，revise 修正後複審 pass。來源改台灣電傷處置文章；補電壓/路徑紀錄與監測決策。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "surgery",
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

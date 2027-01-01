@@ -1,0 +1,301 @@
+{
+  "id": "b01p06-041-non-muscle-invasive-bladder-cancer",
+  "version": 1,
+  "setting": "emergency",
+  "title": "尿變紅色、沒有疼痛",
+  "chiefComplaint": "無痛性肉眼血尿，偶有血塊",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "urology",
+  "secondarySpecialties": [
+    "hematology-oncology",
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "urology",
+    "bladder-cancer",
+    "hematuria"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      74
+    ],
+    "sex": "male",
+    "background": [
+      "抽菸",
+      "高血壓"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "69歲男性抽菸多年，急診血尿但無排尿痛或發燒。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        78,
+        94
+      ],
+      "sbp": [
+        128,
+        146
+      ],
+      "dbp": [
+        72,
+        86
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "無痛血尿與小血塊"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩週反覆，今日較明顯"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "抽菸與染料職業暴露"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒或排尿痛"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無腰痛，尿量正常"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "下腹柔軟，無膀胱脹"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無水腫或皮疹"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "non-muscle-invasive-bladder-cancer",
+      "name": "非肌肉侵犯性膀胱癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "無痛血尿、抽菸、膀胱腫瘤"
+      ],
+      "opposingFeatures": [
+        "需病理確認侵犯深度"
+      ]
+    },
+    {
+      "id": "urinary-tract-infection",
+      "name": "泌尿道感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "血尿"
+      ],
+      "opposingFeatures": [
+        "無排尿痛發燒"
+      ]
+    },
+    {
+      "id": "urolithiasis",
+      "name": "泌尿道結石",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "血尿"
+      ],
+      "opposingFeatures": [
+        "無腰痛或絞痛"
+      ]
+    },
+    {
+      "id": "benign-prostatic-hyperplasia",
+      "name": "良性前列腺增生",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "高齡男性血尿"
+      ],
+      "opposingFeatures": [
+        "膀胱腫瘤影像"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "non-muscle-invasive-bladder-cancer",
+    "name": "非肌肉侵犯性膀胱癌",
+    "englishName": "Non-muscle-invasive bladder cancer",
+    "keyClues": [
+      "無痛血尿",
+      "抽菸",
+      "膀胱鏡腫瘤與病理"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "尿液檢查與培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血尿，無感染證據",
+      "interpretation": "排除感染但不能排除腫瘤"
+    },
+    {
+      "id": "test-2",
+      "name": "膀胱鏡檢查",
+      "category": "endoscopy",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "膀胱乳突狀腫瘤",
+      "interpretation": "直接視覺證據"
+    },
+    {
+      "id": "test-3",
+      "name": "經尿道膀胱腫瘤切除病理",
+      "category": "pathology",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "尿路上皮癌，未侵犯肌肉層",
+      "interpretation": "分期與治療依據"
+    },
+    {
+      "id": "test-4",
+      "name": "上泌尿道影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無上尿路腫瘤或阻塞",
+      "interpretation": "完整血尿評估"
+    },
+    {
+      "id": "test-5",
+      "name": "全血球與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無明顯貧血或腎衰竭",
+      "interpretation": "治療前基線"
+    },
+    {
+      "id": "test-6",
+      "name": "尿液細胞學",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "輔助風險評估",
+      "interpretation": "不能取代膀胱鏡"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估血塊滯留與貧血",
+      "緊急泌尿科轉介膀胱鏡與切除",
+      "戒菸衛教"
+    ],
+    "disposition": "急診穩定後泌尿科門診／住院手術",
+    "consultation": [
+      "泌尿科",
+      "腫瘤科（依風險）"
+    ],
+    "followUp": [
+      "依風險膀胱灌注治療與膀胱鏡追蹤"
+    ],
+    "avoid": [
+      "只給抗生素觀察無痛血尿",
+      "血尿消失即停止檢查"
+    ],
+    "redFlags": [
+      "無法排尿、血塊阻塞",
+      "頭暈蒼白或大量血尿"
+    ]
+  },
+  "explanation": "無痛肉眼血尿必須排除膀胱癌，膀胱鏡與病理侵犯深度決定後續灌注與追蹤。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "EAU Guidelines on Non-muscle-invasive Bladder Cancer",
+      "publisher": "European Association of Urology",
+      "url": "https://uroweb.org/guidelines/non-muscle-invasive-bladder-cancer/summary-of-changes/2021",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 無痛肉眼血尿抽菸；膀胱鏡+TURBT 病理侵犯深度、上尿路評估、戒菸。修正/問題：難度下修。來源：EAU NMIBC 指引直接對應。Not human-reviewed."
+  }
+}

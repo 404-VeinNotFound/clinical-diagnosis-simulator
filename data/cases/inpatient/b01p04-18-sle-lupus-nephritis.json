@@ -1,0 +1,296 @@
+{
+  "id": "b01p04-18-sle-lupus-nephritis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "臉部紅疹關節痛與泡沫尿住院",
+  "chiefComplaint": "臉上蝴蝶斑、關節痛，尿泡泡很多，腳也腫。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "rheumatology",
+  "secondarySpecialties": [
+    "nephrology",
+    "dermatology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "紅斑狼瘡",
+    "狼瘡腎炎"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      40
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "臉上蝴蝶斑、關節痛，尿泡泡很多，腳也腫。",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.8
+      ],
+      "hr": [
+        80,
+        105
+      ],
+      "sbp": [
+        135,
+        160
+      ],
+      "dbp": [
+        80,
+        100
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "臉部紅斑、手指關節痛、口腔潰瘍，泡沫尿。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數月漸進，近兩週水腫明顯。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無慢性病；家族自體免疫疾病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "日曬後紅斑加重，無新藥。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "倦怠、掉髮，無胸痛喘。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無壓痛，雙下肢水腫。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無局部缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "蝶形紅斑、口腔潰瘍。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "rheumatoid-arthritis",
+      "name": "類風濕關節炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "關節痛可見"
+      ],
+      "opposingFeatures": [
+        "紅斑蛋白尿與自體抗體指向 SLE"
+      ]
+    },
+    {
+      "id": "nephrotic-syndrome-other",
+      "name": "其他腎病症候群",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "水腫蛋白尿可見"
+      ],
+      "opposingFeatures": [
+        "全身自體免疫特徵明顯"
+      ]
+    },
+    {
+      "id": "cellulitis-edema",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "水腫紅疹可見"
+      ],
+      "opposingFeatures": [
+        "雙側水腫與尿異常不支持"
+      ]
+    },
+    {
+      "id": "viral-illness",
+      "name": "病毒感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "關節痛紅疹可見"
+      ],
+      "opposingFeatures": [
+        "病程與免疫檢驗不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "sle-lupus-nephritis-flare",
+    "name": "全身性紅斑狼瘡合併狼瘡腎炎",
+    "englishName": "Systemic lupus erythematosus with lupus nephritis",
+    "keyClues": [
+      "蝶形紅斑與關節炎",
+      "蛋白尿、水腫與腎功能異常",
+      "低補體與抗 dsDNA 上升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "尿液與蛋白定量",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "蛋白尿與血尿明顯",
+      "interpretation": "腎炎評估"
+    },
+    {
+      "id": "test-2",
+      "name": "腎功能電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升",
+      "interpretation": "嚴重度與治療安全"
+    },
+    {
+      "id": "test-3",
+      "name": "ANA 抗 dsDNA 補體",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "ANA 與 dsDNA 陽性，補體低",
+      "interpretation": "支持活動性 SLE"
+    },
+    {
+      "id": "test-4",
+      "name": "血球",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "貧血與白血球偏低",
+      "interpretation": "血液系統侵犯"
+    },
+    {
+      "id": "test-5",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "腎臟大小正常",
+      "interpretation": "切片前評估"
+    },
+    {
+      "id": "test-6",
+      "name": "感染篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "免疫抑制前篩檢中",
+      "interpretation": "治療安全"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "住院評估器官侵犯，照會風濕免疫與腎臟科。",
+      "安排腎臟切片決定免疫抑制策略，治療前感染篩檢。",
+      "血壓、蛋白尿與水腫管理，避免日曬與腎毒性藥物。"
+    ],
+    "avoid": [
+      "不要只給止痛藥忽略蛋白尿。",
+      "不要未篩感染就強力免疫抑制。"
+    ],
+    "consultation": [
+      "風濕免疫科",
+      "腎臟科"
+    ],
+    "disposition": "住院完成腎炎分級與治療計畫。",
+    "followUp": [
+      "treat-to-target 疾病活動監測",
+      "疫苗、骨骼與心血管風險管理"
+    ],
+    "redFlags": [
+      "喘、胸痛或尿量減少",
+      "發燒或感染徵象",
+      "意識改變或癲癇"
+    ]
+  },
+  "explanation": "紅斑、關節炎、血球低下與蛋白尿組合指向 SLE 腎炎，腎切片與免疫治療前感染篩檢決定長期預後。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The Taiwan College of Rheumatology Consensus for the Management of Systemic Lupus Erythematosus",
+      "publisher": "Taiwan College of Rheumatology / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41546150/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (風濕免疫／腎臟 perspective; not human review): pass. 蝶形紅斑、蛋白尿、低補體與 dsDNA，切片分級與免疫抑制前感染篩檢正確。Difficulty L1 / rheumatology appropriate."
+  }
+}

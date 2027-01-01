@@ -1,0 +1,295 @@
+{
+  "id": "b02p08-08-hpylori-ulcer-bleed-eradication",
+  "version": 1,
+  "setting": "emergency",
+  "title": "黑便後胃潰瘍與幽門菌",
+  "chiefComplaint": "上腹痛黑便，胃鏡潰瘍出血已止血",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "surgery",
+    "pharmacy"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "gastroenterology",
+    "hpylori-ulcer-bleed-eradication"
+  ],
+  "patient": {
+    "ageRange": [
+      52,
+      66
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "52–66歲病人因「上腹痛黑便，胃鏡潰瘍出血已止血」就醫。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37
+      ],
+      "hr": [
+        88,
+        112
+      ],
+      "sbp": [
+        92,
+        112
+      ],
+      "dbp": [
+        54,
+        70
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "上腹悶痛數週，今黑便頭暈"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "服用止痛藥後加重"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓，無肝病"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "近期NSAID使用為暴露"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無吐血，輕噁心"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心搏過速、血壓偏低，肺部清楚"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "上腹壓痛，腸鳴音增加"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但倦怠"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚蒼白"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "食道靜脈曲張出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "黑便低血壓"
+      ],
+      "opposingFeatures": [
+        "無肝硬化且胃鏡為潰瘍"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "胃癌出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "潰瘍與體重下降"
+      ],
+      "opposingFeatures": [
+        "切片待排除惡性"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "十二指腸潰瘍",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "上腹痛黑便"
+      ],
+      "opposingFeatures": [
+        "胃鏡病灶在胃"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "下消化道出血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "黑便"
+      ],
+      "opposingFeatures": [
+        "胃鏡已找到上消化道來源"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hpylori-ulcer-bleed-eradication",
+    "name": "幽門螺旋桿菌相關胃潰瘍出血後根除時機",
+    "englishName": "Helicobacter pylori Gastric Ulcer Bleeding and Eradication Timing",
+    "keyClues": [
+      "黑便與血色素下降",
+      "胃鏡見胃潰瘍出血",
+      "幽門螺旋桿菌陽性需根除以防復發"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血色素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "下降",
+      "interpretation": "「血色素」結果為下降，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-2",
+      "name": "胃鏡",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "胃潰瘍出血已止血並切片",
+      "interpretation": "「胃鏡」結果為胃潰瘍出血已止血並切片，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-3",
+      "name": "幽門螺旋桿菌檢測",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "陽性",
+      "interpretation": "「幽門螺旋桿菌檢測」結果為陽性，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-4",
+      "name": "尿素氮肌酸酐比",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "尿素氮相對升高",
+      "interpretation": "「尿素氮肌酸酐比」結果為尿素氮相對升高，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-5",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "正常",
+      "interpretation": "「凝血功能」結果為正常，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-6",
+      "name": "糞便潛血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "陽性",
+      "interpretation": "「糞便潛血」結果為陽性，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "穩定循環、輸血評估與抑酸治療，監測再出血",
+      "止血穩定後安排根除治療與停用或替代NSAID，並追蹤切片與根除確認"
+    ],
+    "avoid": [
+      "避免止血後忘記根除與追蹤潰瘍癒合；出血急性期檢測陰性也不能完全排除感染"
+    ],
+    "consultation": [
+      "surgery",
+      "pharmacy"
+    ],
+    "disposition": "急診處置後住院觀察，無再出血再出院門診追蹤",
+    "followUp": [
+      "追蹤切片病理與潰瘍癒合，根除治療後確認根除結果",
+      "停用或替代NSAID，胃腸科門診追蹤再出血警訊"
+    ],
+    "redFlags": [
+      "再吐血、黑便或頭暈昏厥",
+      "腹痛劇烈、腹部僵硬",
+      "發燒或心跳持續加快"
+    ]
+  },
+  "explanation": "潰瘍出血除止血外，根除幽門螺旋桿菌與移除NSAID可降低復發；胃潰瘍仍須追蹤排除惡性。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "accessedAt": "2026-12-31",
+      "evidenceType": "guideline",
+      "publisher": "National Taiwan University Scholars",
+      "sourceRegion": "taiwan",
+      "title": "Screening and eradication of Helicobacter pylori for gastric cancer prevention: Taipei Global Consensus II",
+      "url": "https://scholars.lib.ntu.edu.tw/entities/publication/d75305f6-c7da-4a16-809b-6c3ac4838cd3",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "notes": "2027-01-01 AI expert review（非真人醫師，未做真人人工醫學審核）：初審 revise，修正後重審 pass。胃腸：止血後根除與切片追蹤，H. pylori檢測改essential並註明急性期偽陰性。全案修正redFlags（原複製keyClues）、followUp與檢查判讀模板化問題。"
+  }
+}

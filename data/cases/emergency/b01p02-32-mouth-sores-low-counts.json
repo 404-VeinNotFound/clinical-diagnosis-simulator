@@ -1,0 +1,282 @@
+{
+  "id": "b01p02-32-mouth-sores-low-counts",
+  "version": 1,
+  "setting": "emergency",
+  "title": "嘴破腹瀉、血球掉得很低",
+  "chiefComplaint": "「吃藥後嘴巴全破，還一直拉肚子。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "hematology-oncology",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "medication-related",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "口腔潰瘍",
+    "血球低下"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      75
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「吃藥後嘴巴全破，還一直拉肚子。」",
+    "vitals": {
+      "temp": [
+        37.6,
+        38.2
+      ],
+      "hr": [
+        106,
+        118
+      ],
+      "sbp": [
+        110,
+        126
+      ],
+      "dbp": [
+        65,
+        75
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "口腔潰瘍、腹瀉、疲倦，容易瘀青。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "新藥服用一週後逐漸加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "類風濕性關節炎，藥袋標示每週一次。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "家屬協助分藥時誤排每日。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾差，尿量減少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常，心搏偏快。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部輕壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "口腔多處潰瘍，皮膚瘀斑。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "sepsis",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "chemotherapy-effect",
+      "name": "化療副作用",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b12-deficiency",
+      "name": "維生素 B12 缺乏",
+      "mustNotMiss": false
+    },
+    {
+      "id": "viral-infection",
+      "name": "病毒感染",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "methotrexate-toxicity",
+    "name": "甲氨蝶呤每日誤服毒性",
+    "englishName": "Methotrexate toxicity from daily dosing error",
+    "keyClues": [
+      "每週藥物誤為每日服用",
+      "口腔潰瘍、腹瀉與骨髓抑制",
+      "腎功能下降加重毒性"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "藥物核對",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "確認每週藥物被每日服用。",
+      "interpretation": "用藥錯誤核心證據。"
+    },
+    {
+      "id": "test-2",
+      "name": "全血球",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球、血小板與血紅素低下。",
+      "interpretation": "骨髓抑制。"
+    },
+    {
+      "id": "test-3",
+      "name": "肌酸酐與肝功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "腎功能下降，肝酵素上升。",
+      "interpretation": "毒性加重與器官影響。"
+    },
+    {
+      "id": "test-4",
+      "name": "甲氨蝶呤濃度",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "可測得且清除延遲。",
+      "interpretation": "協助專科處置。"
+    },
+    {
+      "id": "test-5",
+      "name": "感染評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "發炎指標升高，培養送驗。",
+      "interpretation": "骨髓抑制下感染風險。"
+    },
+    {
+      "id": "test-6",
+      "name": "血球與黏膜毒性評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "黏膜潰瘍合併多系血球低下。",
+      "interpretation": "符合葉酸拮抗毒性；救援藥物為亞葉酸而非一般葉酸。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用可疑藥物並聯絡毒物或專科",
+      "依毒物與專科流程儘速給亞葉酸（leucovorin）救援與支持治療；一般葉酸不能取代",
+      "通報用藥錯誤並檢視分藥系統"
+    ],
+    "disposition": "急診處置後住院監測",
+    "avoid": [
+      "勿繼續服用或只當腸胃炎",
+      "勿責備病人取代系統改善",
+      "勿併用可能加重毒性的非類固醇消炎止痛藥或甲氧苄啶類藥物未經專科評估"
+    ],
+    "consultation": [
+      "藥物安全",
+      "血液腫瘤科",
+      "腎臟科"
+    ],
+    "followUp": [
+      "血球腎功能追蹤",
+      "用藥教育與藥盒設計"
+    ],
+    "redFlags": [
+      "高燒寒顫",
+      "出血或尿量驟減"
+    ]
+  },
+  "explanation": "每週一次藥物誤服為每日，合併黏膜潰瘍、腹瀉、骨髓抑制與腎功能下降，典型指向甲氨蝶呤毒性。處置包含停藥、救援、支持與系統檢討。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Medication Errors",
+      "publisher": "European Medicines Agency",
+      "url": "https://www.ema.europa.eu/en/human-regulatory-overview/post-authorisation/pharmacovigilance-post-authorisation/medication-errors",
+      "sourceRegion": "eu",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "title": "Methotrexate tablets prescribing information (DailyMed)",
+      "publisher": "U.S. National Library of Medicine DailyMed",
+      "url": "https://FDA.report/DailyMed/a75437f6-65a6-44af-8a2b-47401bff7dc2",
+      "sourceRegion": "us",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（非真人人工醫學審核）。專科視角：藥物安全／血液腫瘤（L4 高風險）。初審：revise→pass（修正後複審通過）。修正：葉酸救援精確化為亞葉酸 leucovorin；補交互作用與 DailyMed 來源。 理由：每週甲氨蝶呤誤服每日、黏膜潰瘍、腹瀉、骨髓抑制與腎功能下降，典型毒性；L4 因救援與系統錯誤決策成立。"
+  }
+}

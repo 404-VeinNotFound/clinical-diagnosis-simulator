@@ -1,0 +1,306 @@
+{
+  "id": "b01p07-01-neutropenic-fever-nodular-lung",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "化療後持續發燒與咳嗽",
+  "chiefComplaint": "化療後發燒五天，乾咳且活動時喘",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "hematology-oncology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "hematology-oncology",
+    "inpatient",
+    "L3",
+    "complication"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      65
+    ],
+    "sex": "female",
+    "background": [
+      "急性骨髓性白血病接受化療",
+      "長期嗜中性白血球低下"
+    ],
+    "medications": [
+      "化療藥物",
+      "廣效抗生素治療中"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "55至65歲病患，化療後發燒五天，乾咳且活動時喘。",
+    "vitals": {
+      "temp": [
+        38.4,
+        38.8
+      ],
+      "hr": [
+        106,
+        118
+      ],
+      "sbp": [
+        100,
+        116
+      ],
+      "dbp": [
+        59,
+        69
+      ],
+      "spo2": [
+        91,
+        94
+      ],
+      "rr": [
+        22,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "乾咳逐漸增加，爬一層樓即喘，無大量膿痰"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "化療後約十天開始發燒，抗生素治療後仍反覆高燒"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "急性骨髓性白血病，近期化療，血球恢復緩慢"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "住院期間無明確旅遊或禽鳥接觸，病房整修區域曾短暫經過"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "輕微胸痛，無咳血、無皮疹、無腹瀉"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "體溫高、心跳快，血氧偏低，右上肺呼吸音減弱"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無明顯壓痛，肝脾未明顯腫大"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無局灶神經缺損"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無結節或潰瘍，口腔黏膜輕微潰瘍，四肢無水腫"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "細菌性肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒、咳嗽與低血氧"
+      ],
+      "opposingFeatures": [
+        "抗生素治療後仍持續且影像為結節型"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘與心跳快"
+      ],
+      "opposingFeatures": [
+        "同時有持續發燒與結節病灶"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "病毒性肺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "乾咳與發燒"
+      ],
+      "opposingFeatures": [
+        "長期嗜中性白血球低下更需考慮黴菌"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "藥物性肺損傷",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "化療後呼吸症狀"
+      ],
+      "opposingFeatures": [
+        "發燒型態與結節暈圈較不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "neutropenic-fever-nodular-lung",
+    "name": "侵襲性肺麴菌症",
+    "englishName": "Invasive pulmonary aspergillosis",
+    "keyClues": [
+      "血液惡性腫瘤化療後長期嗜中性白血球低下",
+      "廣效抗生素下仍持續發燒",
+      "肺部結節伴暈圈徵象"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "全血球計數與分類",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "嗜中性白血球仍明顯低下",
+      "interpretation": "免疫低下程度是黴菌感染的重要風險背景"
+    },
+    {
+      "id": "test-2",
+      "name": "胸部電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "右上肺多發結節，周邊毛玻璃暈圈",
+      "interpretation": "在嗜中性白血球低下者需高度懷疑侵襲性黴菌感染"
+    },
+    {
+      "id": "test-3",
+      "name": "血清麴菌抗原檢查",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "陽性",
+      "interpretation": "需結合影像與宿主因素判讀，不能單獨確診"
+    },
+    {
+      "id": "test-4",
+      "name": "血液與痰液培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "目前無細菌生長",
+      "interpretation": "陰性培養不能排除黴菌或已用抗生素的細菌感染"
+    },
+    {
+      "id": "test-5",
+      "name": "支氣管鏡肺泡灌洗",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 90,
+      "result": "灌洗液黴菌抗原陽性，細菌培養陰性",
+      "interpretation": "有助提高診斷把握，但需評估出血與低血氧風險"
+    },
+    {
+      "id": "test-6",
+      "name": "肝腎功能與電解質",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輕度肝酵素上升，腎功能大致穩定",
+      "interpretation": "抗黴菌治療前需建立器官功能基準"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "維持氧氣與生命徵象監測，評估呼吸衰竭風險",
+      "儘速與血液科及感染科討論經驗性抗黴菌治療，不等待所有檢查完成",
+      "檢視抗生素覆蓋與感染源，必要時調整抗菌策略",
+      "評估是否需加護病房與支氣管鏡檢查的安全性"
+    ],
+    "disposition": "住院持續治療，呼吸狀況不穩時轉加護病房",
+    "consultation": [
+      "血液腫瘤科",
+      "感染科",
+      "胸腔內科"
+    ],
+    "followUp": [
+      "追蹤體溫、血氧、血球恢復與影像變化",
+      "監測抗黴菌藥物肝腎毒性與藥物交互作用"
+    ],
+    "redFlags": [
+      "血氧持續下降或呼吸費力",
+      "咳血或胸痛加劇",
+      "意識改變或血壓下降"
+    ],
+    "avoid": [
+      "因細菌培養陰性就排除侵襲性黴菌感染",
+      "在未評估出血風險下貿然進行侵入性檢查"
+    ]
+  },
+  "explanation": "決策點在宿主風險：化療後長期嗜中性白血球低下、抗生素下仍發燒，加上結節暈圈影像與黴菌抗原陽性，指向侵襲性肺麴菌症。應及早跨科討論抗黴菌治療與呼吸支持，同時監測藥物毒性。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2016 guideline strategies for the use of antifungal agents in patients with hematological malignancies or hematopoietic stem cell transplantation recipients in Taiwan",
+      "publisher": "Infectious Diseases Society of Taiwan and Hematology Society of Taiwan",
+      "url": "http://www.idsroc.org.tw/DB/health/28.pdf?v=202481375815",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31 (batch 1 part 07): pass after re-review. 難度 L2→L3（嗜中性低下＋侵襲性黴菌高風險決策） Not human-reviewed."
+  }
+}

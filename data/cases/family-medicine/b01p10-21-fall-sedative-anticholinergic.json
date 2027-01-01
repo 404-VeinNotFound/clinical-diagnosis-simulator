@@ -1,0 +1,309 @@
+{
+  "id": "b01p10-21-fall-sedative-anticholinergic",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "服用安眠藥後跌倒與混亂",
+  "chiefComplaint": "家屬：「她最近吃安眠和過敏藥後白天很想睡，昨天跌倒，今天講話有點混亂。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "family-medicine",
+    "neurology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "跌倒",
+    "嗜睡",
+    "多重用藥"
+  ],
+  "patient": {
+    "ageRange": [
+      72,
+      90
+    ],
+    "sex": "female",
+    "background": [
+      "失眠",
+      "過敏性鼻炎",
+      "高血壓"
+    ],
+    "medications": [
+      "安眠藥",
+      "抗組織胺",
+      "降血壓藥",
+      "多種保健品待核對"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家屬：「她最近吃安眠和過敏藥後白天很想睡，昨天跌倒，今天講話有點混亂。」",
+    "vitals": {
+      "temp": [
+        36.2,
+        36.9
+      ],
+      "hr": [
+        72,
+        92
+      ],
+      "sbp": [
+        108,
+        134
+      ],
+      "dbp": [
+        62,
+        84
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        13,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "白天嗜睡、反應慢、口乾便秘，昨日跌倒。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "新增安眠與過敏藥後數日加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "失眠、過敏性鼻炎與高血壓，多處就醫拿藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "家人發現藥袋有重複鎮靜成分。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒、胸痛或局灶無力。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺無異常，站立血壓下降。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "下腹輕脹，排尿不順。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡、注意力差，無局灶缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "膝部瘀青，無開放傷口。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "delirium-from-infection",
+      "name": "感染造成譫妄",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "高齡混亂必須排除感染"
+      ],
+      "opposingFeatures": [
+        "無發燒與尿痛，症狀與新藥時間軸吻合"
+      ]
+    },
+    {
+      "id": "stroke",
+      "name": "腦中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "跌倒與混亂需排除"
+      ],
+      "opposingFeatures": [
+        "無局灶無力或語言障礙"
+      ]
+    },
+    {
+      "id": "dementia-progression",
+      "name": "失智症進展",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "記憶與定向感可逐漸變差"
+      ],
+      "opposingFeatures": [
+        "急性嗜睡與跌倒較符合藥物影響"
+      ]
+    },
+    {
+      "id": "hypoglycemia",
+      "name": "低血糖",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "混亂與跌倒可由低血糖造成"
+      ],
+      "opposingFeatures": [
+        "血糖檢測正常"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "medication-related-fall-anticholinergic-burden",
+    "name": "藥物相關跌倒與抗膽鹼負荷",
+    "englishName": "Medication-related fall with anticholinergic burden",
+    "keyClues": [
+      "高齡多重用藥",
+      "鎮靜與抗膽鹼藥物後嗜睡混亂",
+      "跌倒、口乾、便秘與尿滯留傾向"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "用藥重整",
+      "category": "medication-safety",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "發現多種鎮靜與抗膽鹼藥物並用。",
+      "interpretation": "確認藥物相關跌倒與譫妄風險。"
+    },
+    {
+      "id": "test-2",
+      "name": "血糖與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血糖正常，鈉略低。",
+      "interpretation": "排除常見代謝模仿者。"
+    },
+    {
+      "id": "test-3",
+      "name": "尿液與感染評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無明顯膿尿。",
+      "interpretation": "高齡混亂仍需評估感染。"
+    },
+    {
+      "id": "test-4",
+      "name": "跌倒傷害檢查",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "依疼痛部位安排 X 光，初步無骨折徵象。",
+      "interpretation": "排除骨折與頭部傷害。"
+    },
+    {
+      "id": "test-5",
+      "name": "站立血壓與步態評估",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "姿勢性低血壓，步態不穩。",
+      "interpretation": "藥物與脫水都可能參與。"
+    },
+    {
+      "id": "test-6",
+      "name": "認知與功能評估",
+      "category": "clinical",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "急性注意力下降，日常功能退步。",
+      "interpretation": "區分譫妄與失智並追蹤恢復。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "由醫師與藥師逐步減停不必要的鎮靜與抗膽鹼藥物，避免突然停藥風險。",
+      "處理跌倒傷害、姿勢性低血壓、便秘與尿滯留，安排居家安全評估。",
+      "建立單一藥物清單並教導家屬核對重複成分。"
+    ],
+    "avoid": [
+      "不要再增加安眠或抗焦慮藥物壓制混亂。",
+      "不要忽略頭部外傷、感染或中風警訊。"
+    ],
+    "consultation": [
+      "家醫科",
+      "臨床藥學",
+      "復健科"
+    ],
+    "disposition": "門診密切追蹤；若意識惡化、頭痛嘔吐或無法排尿，立即急診。",
+    "followUp": [
+      "追蹤睡眠、認知、步態與跌倒次數。",
+      "定期藥物清單與潛在不適當用藥檢視。"
+    ],
+    "redFlags": [
+      "意識惡化或叫不醒",
+      "頭痛、嘔吐或單側無力",
+      "完全尿不出來或發燒"
+    ]
+  },
+  "explanation": "高齡多重用藥後嗜睡、混亂、口乾便秘與跌倒，符合鎮靜與抗膽鹼負荷造成的藥物相關傷害。處置是藥師參與用藥重整、逐步減停不必要藥物，並同步排除感染、中風、低血糖與跌倒傷害。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Potentially inappropriate medication use, polypharmacy, and falls among hospitalized patients",
+      "publisher": "Geriatrics & Gerontology International / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36054744/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「藥物相關跌倒與抗膽鹼負荷」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（medication-safety/family-medicine視角，L3）：初審revise，修正後重審pass。consultation重複列家醫科→改家醫科/臨床藥學/復健科；減停藥與跌倒評估安全。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

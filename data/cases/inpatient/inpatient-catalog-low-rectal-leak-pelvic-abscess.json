@@ -124,43 +124,43 @@
       "name": "泌尿道感染",
       "mustNotMiss": false,
       "supportingFeatures": [
-        "與本案部分症狀重疊，需鑑別"
+        "尿頻與發燒可重疊"
       ],
       "opposingFeatures": [
-        "整體病程與檢查結果較不支持"
+        "尿培養無菌生長，且有肛門膿液與骨盆痛"
       ]
     },
     {
       "id": "inpatient-catalog-low-rectal-leak-pelvic-abscess-diff-2",
-      "name": "SSI",
+      "name": "手術部位感染",
       "mustNotMiss": true,
       "supportingFeatures": [
-        "與本案部分症狀重疊，需鑑別"
+        "術後發燒與膿性引流可見"
       ],
       "opposingFeatures": [
-        "整體病程與檢查結果較不支持"
+        "影像顯示吻合口周圍積液積氣與骨盆膿瘍，非表淺傷口感染"
       ]
     },
     {
       "id": "inpatient-catalog-low-rectal-leak-pelvic-abscess-diff-3",
       "name": "腸阻塞",
-      "mustNotMiss": false,
+      "mustNotMiss": true,
       "supportingFeatures": [
-        "與本案部分症狀重疊，需鑑別"
+        "術後腹脹與食慾差需鑑別"
       ],
       "opposingFeatures": [
-        "整體病程與檢查結果較不支持"
+        "造口輸出正常，主要表現為骨盆痛、裡急後重與膿液"
       ]
     },
     {
-      "id": "inpatient-catalog-low-rectal-leak-pelvic-abscess-diff-4",
-      "name": "前列腺炎",
-      "mustNotMiss": false,
+      "id": "pelvic-hematoma-infection",
+      "name": "骨盆血腫感染",
+      "mustNotMiss": true,
       "supportingFeatures": [
-        "與本案部分症狀重疊，需鑑別"
+        "骨盆積液與發燒可重疊"
       ],
       "opposingFeatures": [
-        "整體病程與檢查結果較不支持"
+        "肛門膿液與吻合口周圍積氣指向吻合漏"
       ]
     }
   ],
@@ -189,11 +189,11 @@
       "id": "inv2",
       "name": "骨盆磁振造影",
       "category": "imaging",
-      "priority": "useful",
+      "priority": "optional",
       "cost": 40,
       "timeMinutes": 90,
       "result": "膿瘍與吻合口關係清楚。",
-      "interpretation": "引流路徑規劃。"
+      "interpretation": "僅在引流路徑規劃需要時施作，不延誤抗生素與膿瘍引流。"
     },
     {
       "id": "inv3",
@@ -238,8 +238,8 @@
   ],
   "management": {
     "immediate": [
-      "給予抗生素並外科評估經皮或經肛引流膿瘍。",
-      "評估保護性造口功能，必要時調整引流管。",
+      "給予涵蓋腸道菌的抗生素並外科／介入放射評估經皮或經肛引流膿瘍（感染來源控制）。",
+      "確認保護性造口功能與引流管位置；瀰漫腹膜炎、敗血症或引流失敗時緊急手術評估。",
       "監測發燒、骨盆痛與引流量，營養支持。"
     ],
     "avoid": [
@@ -268,14 +268,14 @@
   },
   "sources": [
     {
-      "title": "達文西大腸直腸手術：骨盆腔深處微創治療與神經功能保護",
-      "publisher": "臺北市立萬芳醫院",
-      "url": "https://www.wanfang.gov.tw/departments/education/post/1de875fd30bd0d9c",
-      "sourceRegion": "taiwan",
-      "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
-      "country": "Taiwan",
-      "notes": "查證目錄所附來源，支持本案診斷方向、檢查選擇與處置原則；病例內容為合成原創敘述。"
+      "title": "Management of Acute Anastomotic Leaks",
+      "publisher": "Clinics in Colon and Rectal Surgery (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8610640/",
+      "sourceRegion": "us",
+      "country": "United States",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "notes": "直接支持急性吻合漏處置：穩定者抗生素合併經皮膿瘍引流，不穩定／無反應者手術引流與近端轉流。原台灣來源為達文西手術介紹頁錯置，故改美國文獻。"
     }
   ],
   "provenance": {
@@ -284,8 +284,22 @@
     "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，不含真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適用性。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：原 reject 修正後獨立複審 pass。MRI 改 optional 不延誤引流，補腹膜炎／敗血症手術門檻；來源改美國吻合漏處置文獻（台灣無直接對應來源可保留）。 本標記為 ai-expert-reviewed，非真人醫師人工審核，不得宣稱人工醫學審核完成。"
+  },
+  "difficultyLevel": "L3",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

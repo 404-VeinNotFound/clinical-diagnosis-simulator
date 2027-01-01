@@ -1,0 +1,300 @@
+{
+  "id": "b01p09-35-lupus-nephritis-flare",
+  "version": 1,
+  "setting": "emergency",
+  "title": "臉部紅疹水腫與尿液泡沫增加",
+  "chiefComplaint": "最近臉頰紅疹、關節痛，腳腫、尿泡泡很多，血壓也變高。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "rheumatology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "狼瘡性腎炎",
+    "蛋白尿",
+    "高血壓"
+  ],
+  "patient": {
+    "ageRange": [
+      22,
+      42
+    ],
+    "sex": "female",
+    "background": [
+      "全身性紅斑狼瘡"
+    ],
+    "medications": [
+      "免疫抑制藥物曾自行減量"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "最近臉頰紅疹、關節痛，腳腫、尿泡泡很多，血壓也變高。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        88,
+        110
+      ],
+      "sbp": [
+        146,
+        176
+      ],
+      "dbp": [
+        92,
+        112
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "臉頰紅疹、關節痛、水腫、泡沫尿與疲倦。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數週漸進，自行減藥後加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "全身性紅斑狼瘡數年，曾有蛋白尿。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "日曬後皮疹加重，無新藥。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒、排尿灼痛；月經正常。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "蝶形紅斑、下肢水腫，關節輕腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "preeclampsia",
+      "name": "子癇前症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "水腫與高血壓"
+      ],
+      "opposingFeatures": [
+        "妊娠試驗與病史需排除"
+      ]
+    },
+    {
+      "id": "nephrotic-syndrome-other",
+      "name": "其他腎病症候群",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "水腫與蛋白尿"
+      ],
+      "opposingFeatures": [
+        "狼瘡活動徵象明確"
+      ]
+    },
+    {
+      "id": "uti",
+      "name": "泌尿道感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "尿液異常"
+      ],
+      "opposingFeatures": [
+        "蛋白尿與腎功能下降不支持單純感染"
+      ]
+    },
+    {
+      "id": "sle-without-nephritis",
+      "name": "狼瘡活動無腎炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "皮疹與關節痛"
+      ],
+      "opposingFeatures": [
+        "尿液與腎功能異常提示腎侵犯"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "lupus-nephritis-flare",
+    "name": "狼瘡性腎炎發作",
+    "englishName": "Lupus nephritis flare",
+    "keyClues": [
+      "已知狼瘡合併皮疹、關節痛與水腫",
+      "蛋白尿、血尿與腎功能下降",
+      "高血壓提示腎臟發炎活動"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "尿液分析與尿蛋白定量",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "蛋白尿與血尿明顯。",
+      "interpretation": "腎炎活動評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升。",
+      "interpretation": "急性腎損傷程度。"
+    },
+    {
+      "id": "test-3",
+      "name": "補體與抗雙股DNA抗體",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "補體下降、抗體上升。",
+      "interpretation": "狼瘡活動線索。"
+    },
+    {
+      "id": "test-4",
+      "name": "血液常規",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "貧血與白血球偏低。",
+      "interpretation": "全身活動評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "腎臟大小正常，無阻塞。",
+      "interpretation": "切片前評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "妊娠試驗",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "陰性。",
+      "interpretation": "排除妊娠相關高血壓。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即腎臟與風濕免疫科評估，監測血壓、尿量與腎功能。",
+      "安排腎臟切片評估以決定免疫治療。",
+      "核對藥物遵從性並避免腎毒性藥物。"
+    ],
+    "disposition": "急診評估後住院。",
+    "consultation": [
+      "腎臟科",
+      "風濕免疫科"
+    ],
+    "followUp": [
+      "追蹤蛋白尿、腎功能與狼瘡活動。",
+      "疫苗、骨骼與感染預防規劃。"
+    ],
+    "redFlags": [
+      "尿量驟減、呼吸困難或意識改變",
+      "血壓失控、抽搐或視力改變"
+    ],
+    "avoid": [
+      "自行減停免疫抑制藥",
+      "未評估腎臟侵犯只治療皮疹"
+    ]
+  },
+  "explanation": "狼瘡病人出現皮疹、關節痛、水腫、蛋白尿與腎功能下降，高度提示狼瘡性腎炎發作；需緊急專科評估與切片規劃。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2019 Update of the Joint EULAR and ERA-EDTA Recommendations for the Management of Lupus Nephritis",
+      "publisher": "European League Against Rheumatism / European Renal Association",
+      "url": "https://ard.eular.org/article/S0003-4967(24)66749-X/abstract",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（nephrology視角，L3）：初審revise（妊娠試驗升essential＋來源換EULAR/ERA狼瘡腎炎建議），修正後重審pass。診斷由線索支持、鑑別含must-not-miss、處置與disposition安全、來源與診斷對應。非真人醫學審核。詳見docs/reviews/batch-01-part-09.md。"
+  }
+}

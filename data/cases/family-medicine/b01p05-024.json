@@ -1,0 +1,304 @@
+{
+  "id": "b01p05-024",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "健檢發現血壓、血糖與血脂偏高",
+  "chiefComplaint": "「健檢說三高，我想知道要不要吃藥。」",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "cardiology",
+    "endocrinology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "early-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "代謝症候群",
+    "糖尿病前期",
+    "心血管預防",
+    "生活型態"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      62
+    ],
+    "sex": "any",
+    "background": [
+      "體重過重",
+      "家族心血管疾病"
+    ],
+    "medications": [
+      "無規律用藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「健檢說三高，我想知道要不要吃藥。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        72,
+        92
+      ],
+      "sbp": [
+        136,
+        152
+      ],
+      "dbp": [
+        82,
+        96
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "健檢發現血壓、空腹血糖與三酸甘油酯偏高。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "無口渴、多尿、胸痛或喘。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "久坐、外食多、睡眠不足，偶爾飲酒。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無類固醇或新藥使用。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "腰圍增加，家人有糖尿病與心肌梗塞。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，腰圍增加。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無神經缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "頸部黑棘皮症，無水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "type-2-diabetes",
+      "name": "第二型糖尿病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "空腹血糖偏高需確認是否達診斷"
+      ],
+      "opposingFeatures": [
+        "重複檢測與糖化血色素落在糖尿病前期範圍"
+      ]
+    },
+    {
+      "id": "hypothyroidism",
+      "name": "甲狀腺功能低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "體重增加與血脂異常可相符"
+      ],
+      "opposingFeatures": [
+        "甲狀腺功能正常，腰圍與胰島素阻抗線索明顯"
+      ]
+    },
+    {
+      "id": "cushing-syndrome",
+      "name": "庫欣氏症候群",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "高血壓、血糖與體重增加可相符"
+      ],
+      "opposingFeatures": [
+        "無紫紋、近端肌無力或典型脂肪分布"
+      ]
+    },
+    {
+      "id": "familial-hypercholesterolemia",
+      "name": "家族性高膽固醇血症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "血脂異常與家族心血管病可相符"
+      ],
+      "opposingFeatures": [
+        "以三酸甘油酯與代謝風險群聚為主，仍需評估低密度脂蛋白"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "metabolic-syndrome-prediabetes",
+    "name": "代謝症候群合併糖尿病前期",
+    "englishName": "Metabolic syndrome with prediabetes",
+    "keyClues": [
+      "腰圍增加合併高血壓與血脂異常",
+      "空腹血糖與糖化血色素達糖尿病前期",
+      "心血管與糖尿病進展風險上升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "重複血壓測量與居家血壓紀錄",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "多次測量偏高。",
+      "interpretation": "避免白袍效應並確認高血壓。"
+    },
+    {
+      "id": "test-2",
+      "name": "糖化血色素與空腹血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "落在糖尿病前期範圍。",
+      "interpretation": "確認血糖分類與追蹤間隔。"
+    },
+    {
+      "id": "test-3",
+      "name": "血脂、肝功能與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "三酸甘油酯高、高密度脂蛋白低，肝酵素略升。",
+      "interpretation": "評估心血管與脂肪肝風險。"
+    },
+    {
+      "id": "test-4",
+      "name": "尿白蛋白／肌酸酐比",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "建立腎臟風險基線。",
+      "interpretation": "高血壓與血糖異常需早期篩檢。"
+    },
+    {
+      "id": "test-5",
+      "name": "腰圍、體重與生活型態評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "腰圍增加、活動量低、睡眠不足。",
+      "interpretation": "設定可執行的飲食與運動目標。"
+    },
+    {
+      "id": "test-6",
+      "name": "心血管風險與吸菸飲酒評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "家族史與多重風險因子。",
+      "interpretation": "決定血壓與血脂治療強度。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "設定體重、飲食、運動、睡眠與戒菸／減酒目標，安排營養衛教。",
+      "依重複血壓、血脂與整體風險，由醫師決定是否藥物治療。",
+      "定期追蹤血糖是否進展為糖尿病。"
+    ],
+    "avoid": [
+      "避免只看單次健檢數值就下診斷或開藥。",
+      "避免忽略睡眠呼吸中止與脂肪肝風險。"
+    ],
+    "consultation": [
+      "家庭醫學科",
+      "營養師"
+    ],
+    "disposition": "門診預防追蹤。",
+    "followUp": [
+      "短期回診檢視居家血壓與生活型態目標。",
+      "定期追蹤糖化血色素、血脂、腎功能與尿白蛋白。"
+    ],
+    "redFlags": [
+      "胸痛、喘或神經症狀",
+      "口渴多尿與體重下降",
+      "血壓明顯升高合併頭痛視力變化"
+    ]
+  },
+  "explanation": "腰圍增加、高血壓、血脂異常與糖尿病前期群聚，符合代謝症候群。重點是確認數值、量化心血管風險並以生活型態與必要藥物共同降低進展。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "預防「三高」有3個技巧",
+      "publisher": "Health Promotion Administration, Ministry of Health and Welfare, Taiwan",
+      "url": "https://www.hpa.gov.tw/4576/15654/n",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: pass. 腰圍/血壓/血脂/糖尿病前期群聚；重複測量確認後生活型態與風險導向治療。修正/問題：無。來源：國健署三高防治直接對應。Not human-reviewed."
+  }
+}

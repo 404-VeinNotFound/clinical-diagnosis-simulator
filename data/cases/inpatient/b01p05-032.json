@@ -1,0 +1,304 @@
+{
+  "id": "b01p05-032",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院胸痛排除心臟原因後仍有火燒心",
+  "chiefComplaint": "「胸口灼熱，躺下更明顯，酸水會上來。」",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "cardiology",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "火燒心",
+    "胸痛鑑別",
+    "逆流",
+    "警訊症狀"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      68
+    ],
+    "sex": "any",
+    "background": [
+      "肥胖",
+      "高血壓"
+    ],
+    "medications": [
+      "間歇使用制酸劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「胸口灼熱，躺下更明顯，酸水會上來。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        76,
+        96
+      ],
+      "sbp": [
+        126,
+        148
+      ],
+      "dbp": [
+        74,
+        90
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "因胸口灼熱住院觀察，飯後與躺下加重。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "酸水上湧、夜間咳嗽，制酸劑可緩解。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "肥胖與高血壓，無糖尿病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "晚餐常吃宵夜，飲酒少量。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無吞嚥困難、體重下降、嘔血或黑便。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常，無呼吸窘迫。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "上腹輕壓痛，無腹膜徵象。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無局灶缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無皮疹或黃疸。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "acute-coronary-syndrome",
+      "name": "急性冠狀動脈症候群",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "胸口不適與高血壓必須先排除"
+      ],
+      "opposingFeatures": [
+        "心電圖與肌鈣蛋白未見缺血，症狀與姿勢進食相關"
+      ]
+    },
+    {
+      "id": "peptic-ulcer-disease",
+      "name": "消化性潰瘍",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "上腹灼熱可相符"
+      ],
+      "opposingFeatures": [
+        "酸水上湧與躺下加重更支持逆流，無出血警訊"
+      ]
+    },
+    {
+      "id": "biliary-colic",
+      "name": "膽絞痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "飯後上腹不適可相符"
+      ],
+      "opposingFeatures": [
+        "無右上腹劇痛或放射至肩胛，超音波無結石阻塞"
+      ]
+    },
+    {
+      "id": "panic-attack",
+      "name": "恐慌發作",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "胸悶與焦慮可相符"
+      ],
+      "opposingFeatures": [
+        "症狀與進食姿勢明確相關且有酸逆流"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "gastroesophageal-reflux-disease",
+    "name": "胃食道逆流疾病",
+    "englishName": "Gastroesophageal reflux disease",
+    "keyClues": [
+      "火燒心與酸水上湧",
+      "飯後與躺下加重",
+      "心臟檢查排除急性缺血且無警訊症狀"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "心電圖與肌鈣蛋白",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無急性缺血變化。",
+      "interpretation": "胸痛先排除心臟急症。"
+    },
+    {
+      "id": "test-2",
+      "name": "血球與糞便潛血評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無貧血或明顯出血。",
+      "interpretation": "警訊症狀會改變內視鏡急迫性。"
+    },
+    {
+      "id": "test-3",
+      "name": "上消化道內視鏡（有警訊或治療反應差時）",
+      "category": "procedure",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "目前無吞嚥困難或體重下降，可依專科決定。",
+      "interpretation": "評估食道炎、巴瑞特食道與其他病灶。"
+    },
+    {
+      "id": "test-4",
+      "name": "幽門螺旋桿菌檢測（依風險）",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "依病史與地區風險評估。",
+      "interpretation": "不應取代逆流症狀與警訊評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無膽結石或膽管擴張。",
+      "interpretation": "飯後上腹痛時排除膽道疾病。"
+    },
+    {
+      "id": "test-6",
+      "name": "體重、飲食與用藥檢視",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "宵夜、肥胖與飲酒為誘因。",
+      "interpretation": "生活型態是長期控制一部分。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "確認心臟急症已排除，衛教減重、避免宵夜、抬高床頭與誘發食物。",
+      "依醫師指示使用抑酸治療並設定停藥或減量評估。",
+      "若警訊症狀或治療反應差，安排腸胃科與內視鏡。"
+    ],
+    "avoid": [
+      "避免未排除心臟原因就把胸痛歸因逆流。",
+      "避免長期抑酸治療而未定期檢視必要性。"
+    ],
+    "consultation": [
+      "腸胃科",
+      "家庭醫學科"
+    ],
+    "disposition": "住院觀察穩定後出院門診追蹤。",
+    "followUp": [
+      "追蹤症狀、體重與藥物需求。",
+      "評估骨骼、鎂與藥物交互作用風險。"
+    ],
+    "redFlags": [
+      "胸痛放射、喘或冒冷汗",
+      "吞嚥困難、嘔血或黑便",
+      "體重下降或持續嘔吐"
+    ]
+  },
+  "explanation": "火燒心、酸水上湧且飯後躺下加重，符合胃食道逆流；但胸痛仍須先排除心臟急症。無警訊症狀時以生活型態與限期抑酸治療為主。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Gastro-oesophageal reflux disease and dyspepsia in adults: investigation and management - Recommendations",
+      "publisher": "National Institute for Health and Care Excellence (NICE)",
+      "url": "https://www.nice.org.uk/guidance/cg184/chapter/Recommendations",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 火燒心/酸水上湧飯後躺下加重；先排 ACS，無警訊限期抑酸與生活型態。修正/問題：來源為幽門螺旋桿菌與 GERD 風論文且地區誤標 taiwan，換 NICE GERD 指引。來源：換後直接對應。Not human-reviewed."
+  }
+}

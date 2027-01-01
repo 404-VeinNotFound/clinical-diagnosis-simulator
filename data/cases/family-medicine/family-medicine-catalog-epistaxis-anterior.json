@@ -7,7 +7,7 @@
   "difficulty": "intermediate",
   "patient": {
     "ageRange": [
-      5,
+      18,
       90
     ],
     "sex": "any",
@@ -257,8 +257,8 @@
       "url": "https://wd.vghtpe.gov.tw/ent/Fpage.action?muid=93&fid=275",
       "sourceRegion": "taiwan",
       "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與處置原則，病例內容為合成原創敘述。",
+      "accessedAt": "2026-12-31",
+      "notes": "AI expert review 2026-12-31：來源與本案診斷方向、關鍵檢查及初始處置原則對應；病例為合成原創。",
       "country": "Taiwan"
     }
   ],
@@ -268,9 +268,12 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與檢查結果均為虛構合成，未複製來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容與處置建議。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "notes": "AI expert review 2026-12-31（clinical_expert_reviewer skill，AI 專家角色、非真人醫師）：初審 revise——專科誤標（心臟）改耳鼻喉為主；難度 L2→L1；年齡範圍與中老年敘述一致化；前傾壓迫與不自行停抗血小板正確。修正後複審 pass。",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31"
   },
   "tags": [
     "鼻出血",
@@ -282,5 +285,16 @@
     "nurse",
     "other-clinical-staff"
   ],
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L1",
+  "primarySpecialty": "ent",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

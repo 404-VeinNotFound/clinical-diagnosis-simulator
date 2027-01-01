@@ -1,0 +1,277 @@
+{
+  "id": "b02p05-hiv-tb-coinfection-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "HIV又得結核，藥要一起開始嗎",
+  "chiefComplaint": "咳瘦發燒，驗出HIV又結核，怕藥互相影響。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "pulmonology",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "HIV",
+    "肺結核",
+    "IRIS"
+  ],
+  "patient": {
+    "ageRange": [
+      32,
+      55
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院新診斷HIV合併肺結核，討論抗結核與抗病毒治療時機。",
+    "vitals": {
+      "temp": [
+        37.6,
+        38.6
+      ],
+      "hr": [
+        96,
+        120
+      ],
+      "sbp": [
+        104,
+        132
+      ],
+      "dbp": [
+        62,
+        84
+      ],
+      "spo2": [
+        92,
+        97
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "咳三週夜汗體重下降，HIV新診斷。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "CD4偏低，未曾抗病毒治療。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無頭痛頸僵或視力變化。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "家人接觸史，營養差。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "腹瀉輕微，無皮疹。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸稍快，肺部囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無頸僵。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "消瘦，口腔念珠菌輕微。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-hiv-tb-coinfection-inpatient-d1",
+      "name": "結核腦膜炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-hiv-tb-coinfection-inpatient-d2",
+      "name": "其他伺機感染",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-hiv-tb-coinfection-inpatient-d3",
+      "name": "藥物性肝損傷",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-hiv-tb-coinfection-inpatient-d4",
+      "name": "抗藥性結核",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-hiv-tb-coinfection-inpatient-dx",
+    "name": "HIV合併肺結核之治療時機與免疫重建風險評估",
+    "englishName": "HIV and tuberculosis coinfection: treatment timing and IRIS risk",
+    "keyClues": [
+      "結核治療優先，抗病毒治療時機依CD4與腦膜炎與否",
+      "藥物交互作用影響抗病毒選擇",
+      "免疫重建發炎症候群需衛教監測"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "痰液結核核酸培養藥敏",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "結核陽性，藥敏追蹤中。",
+      "interpretation": "確認治療與抗藥風險。"
+    },
+    {
+      "id": "test-2",
+      "name": "CD4與HIV病毒量",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "CD4低，病毒量高。",
+      "interpretation": "抗病毒時機與伺機感染預防。"
+    },
+    {
+      "id": "test-3",
+      "name": "肝腎功能血球",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肝指數輕升，貧血。",
+      "interpretation": "藥物安全基準。"
+    },
+    {
+      "id": "test-4",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "上肺浸潤空洞。",
+      "interpretation": "結核嚴重度。"
+    },
+    {
+      "id": "test-5",
+      "name": "腦膜炎篩檢評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無神經症狀，必要時腰椎穿刺。",
+      "interpretation": "腦膜炎會改變抗病毒時機。"
+    },
+    {
+      "id": "test-6",
+      "name": "藥物交互作用核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "rifampin與抗病毒藥交互作用需調整。",
+      "interpretation": "選擇相容 regimen。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即空氣隔離並開始抗結核治療與營養支持",
+      "依CD4與腦膜炎評估安排抗病毒治療時機與預防性藥物",
+      "監測肝功能、IRIS症狀與藥物交互作用",
+      "先開始抗結核治療與空氣隔離；ART時機依CD4與結核部位：無結核腦膜炎且CD4低於50時一般在抗結核治療開始後2週內，CD4較高者8週內，結核腦膜炎則專科個別延後評估IRIS傷害；處理rifampin與ART交互作用，依適應症給予伺機感染預防，監測肝功能並衛教IRIS與服藥支持"
+    ],
+    "disposition": "感染科住院隔離治療；神經症狀或呼吸惡化升級。",
+    "avoid": [
+      "避免結核未治就急著抗病毒忽略交互作用",
+      "避免忽略接觸者與通報"
+    ],
+    "consultation": [
+      "感染科",
+      "胸腔科",
+      "藥師"
+    ],
+    "followUp": [
+      "追蹤痰液轉陰、CD4與病毒量",
+      "服藥支持與社會資源連結"
+    ],
+    "redFlags": [
+      "頭痛頸僵意識改變",
+      "咳血呼吸困難",
+      "黃疸嘔吐或皮疹"
+    ]
+  },
+  "explanation": "HIV合併結核要排治療順序、看CD4與腦膜炎，並處理交互作用與IRIS。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Timing of highly active antiretroviral therapy initiation in HIV-infected patients with tuberculosis in Taiwan",
+      "publisher": "BMC Infectious Diseases (Taiwan cohort)",
+      "url": "https://link.springer.com/article/10.1186/1471-2334-14-304",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: revise→pass: difficulty L1→L3; old surveillance paper replaced with Taiwan HIV/TB ART-timing cohort; CD4/meningitis ART timing, rifampin interactions, IRIS specified. Not human-reviewed."
+  }
+}

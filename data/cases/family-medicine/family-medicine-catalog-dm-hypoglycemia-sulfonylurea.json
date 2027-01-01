@@ -243,17 +243,20 @@
   "management": {
     "immediate": [
       "立即給予快速醣類並在短時間後重測血糖，症狀與數值改善後再給含碳水化合物點心",
-      "暫停或調整磺醯尿素類藥物，評估改用低血糖風險較低的治療並衛教漏餐處理"
+      "暫停或調整磺醯尿素類藥物，評估改用低血糖風險較低的治療並衛教漏餐處理",
+      "15 克快速醣類後 15 分鐘重測，恢復後給長效碳水化合物；高齡、腎功能下降且血糖反覆下降者轉急診/住院觀察至少 24 小時",
+      "反覆低血糖時評估靜脈葡萄糖輸注與 octreotide（專科/毒物指導）；衛教駕駛安全與低血糖處理"
     ],
     "avoid": [
       "避免漏餐仍照原劑量服藥",
-      "避免只吃巧克力等吸收慢食物處理急性低血糖"
+      "避免只吃巧克力等吸收慢食物處理急性低血糖",
+      "避免以 glucagon 作為磺醯尿素低血糖唯一治療（可能刺激胰島素分泌使復發）"
     ],
     "consultation": [
       "內分泌科",
       "藥師（藥物檢視）"
     ],
-    "disposition": "門診處置後留觀觀察復發，必要時轉急診或住院監測",
+    "disposition": "轉急診留觀或住院監測復發，待血糖穩定且藥物調整後出院",
     "followUp": [
       "居家血糖紀錄與低血糖日誌",
       "腎功能與HbA1c目標個別化追蹤"
@@ -271,11 +274,11 @@
       "title": "6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026",
       "publisher": "American Diabetes Association",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690178/",
-      "sourceRegion": "global",
+      "sourceRegion": "us",
       "country": "International",
       "evidenceType": "guideline",
       "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、必要檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+      "notes": "來源支持本案診斷方向、必要檢查與初始處置原則；病例內容為原創合成，未複製原文。 Source region reclassified 2026-12-31; verify publisher region during source strengthening."
     }
   ],
   "provenance": {
@@ -284,8 +287,23 @@
     "transformationNotes": "由查證目錄（catalog）主題合成原創病例，病患敘述、檢查結果與數值皆為教學用虛構，未使用真實病患資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置建議。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（endocrinology視角，L2）：初審revise，修正後複審pass。補 15/15 原則、24 小時觀察、octreotide 評估、glucagon 警告、駕駛安全。來源判斷：ADA Standards 對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
+  },
+  "difficultyLevel": "L2",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "family-medicine",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

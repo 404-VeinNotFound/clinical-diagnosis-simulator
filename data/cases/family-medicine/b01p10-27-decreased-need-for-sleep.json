@@ -1,0 +1,302 @@
+{
+  "id": "b01p10-27-decreased-need-for-sleep",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "幾天睡很少卻精力旺盛",
+  "chiefComplaint": "家屬：「他連續幾天睡很少，還一直講話、亂買東西，說自己有大計畫。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "psychiatry",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "睡很少",
+    "話多",
+    "衝動消費"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      45
+    ],
+    "sex": "any",
+    "background": [
+      "過去曾有憂鬱發作"
+    ],
+    "medications": [
+      "曾使用抗憂鬱藥，近期自行停藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家屬：「他連續幾天睡很少，還一直講話、亂買東西，說自己有大計畫。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.1
+      ],
+      "hr": [
+        88,
+        112
+      ],
+      "sbp": [
+        118,
+        142
+      ],
+      "dbp": [
+        70,
+        90
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        15,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "情緒高昂、話多、思緒快速，睡眠需求明顯減少。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "症狀一週逐漸加重，衝動消費與工作衝突。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "過去曾有憂鬱時期，近期自行停抗憂鬱藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "否認刺激物使用，家人未發現藥物。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾不規律，無發燒或頭痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳偏快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，話多、注意力易分散，無局灶缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無疹，無外傷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "schizophrenia",
+      "name": "思覺失調症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "可有誇大妄想與行為異常"
+      ],
+      "opposingFeatures": [
+        "情緒高昂、睡眠需求減少與過去憂鬱較支持躁症"
+      ]
+    },
+    {
+      "id": "hyperthyroidism",
+      "name": "甲狀腺機能亢進",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "躁動、心悸與體重下降可相似"
+      ],
+      "opposingFeatures": [
+        "需檢測甲狀腺功能排除"
+      ]
+    },
+    {
+      "id": "substance-induced-mania",
+      "name": "物質誘發躁症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "刺激物可造成類似表現"
+      ],
+      "opposingFeatures": [
+        "需詢問與檢測物質使用"
+      ]
+    },
+    {
+      "id": "anxiety-disorder",
+      "name": "焦慮症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "失眠與坐立不安可相似"
+      ],
+      "opposingFeatures": [
+        "誇大、衝動與精力旺盛程度不符合單純焦慮"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "bipolar-mania",
+    "name": "雙相情緒障礙躁症發作",
+    "englishName": "Bipolar mania",
+    "keyClues": [
+      "睡眠需求減少但精力旺盛",
+      "話多、思緒飛躍與誇大計畫",
+      "衝動消費與功能受損"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "精神狀態與安全評估",
+      "category": "psychiatry",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "情緒高昂、誇大想法、衝動行為，否認自傷但判斷力下降。",
+      "interpretation": "評估自傷、傷人、財務與性衝動風險。"
+    },
+    {
+      "id": "test-2",
+      "name": "甲狀腺功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "甲狀腺功能正常。",
+      "interpretation": "排除甲亢模仿者。"
+    },
+    {
+      "id": "test-3",
+      "name": "物質使用評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "依同意與臨床需要檢測，初步否認使用。",
+      "interpretation": "刺激物可誘發躁症樣表現。"
+    },
+    {
+      "id": "test-4",
+      "name": "血液常規、電解質與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "作為治療前基準。",
+      "interpretation": "部分情緒穩定藥物需監測腎功能。"
+    },
+    {
+      "id": "test-5",
+      "name": "睡眠與功能紀錄",
+      "category": "clinical",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "連續多日睡眠極少但精力旺盛。",
+      "interpretation": "區分失眠疲倦與躁症睡眠需求減少。"
+    },
+    {
+      "id": "test-6",
+      "name": "家屬提供病程資訊",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "家人證實過去憂鬱與近期行為改變。",
+      "interpretation": "病程資訊對雙相障礙診斷重要。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "安排精神科緊急評估，討論住院或密切門診與安全計畫。",
+      "家人協助減少刺激、保管財務與鑰匙，避免重大決策。",
+      "由精神科選擇情緒穩定治療並監測身體檢查與藥物不良反應。"
+    ],
+    "avoid": [
+      "不要只開安眠藥而忽略躁症與安全風險。",
+      "不要與病人爭辯誇大計畫而升高衝突。"
+    ],
+    "consultation": [
+      "精神科",
+      "家醫科"
+    ],
+    "disposition": "依安全與判斷力決定急診精神科評估或住院。",
+    "followUp": [
+      "追蹤睡眠、情緒、衝動行為與藥物不良反應。",
+      "建立復發警訊與家人聯絡計畫。"
+    ],
+    "redFlags": [
+      "出現自傷或傷人想法",
+      "完全不睡、躁動加劇",
+      "衝動駕駛、消費或性行為風險"
+    ]
+  },
+  "explanation": "睡眠需求減少卻精力旺盛、話多、誇大計畫與衝動消費，合併過去憂鬱病史，符合雙相情緒障礙躁症發作。處置重點是安全評估、精神科治療、家人參與與排除甲亢或物質誘發。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Practice Guidelines for Bipolar Disorder by the Japanese Society of Mood Disorders",
+      "publisher": "Japanese Society of Mood Disorders",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11804931/",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「雙相情緒障礙躁症發作」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（psychiatry/family-medicine視角，L2）：初審pass。睡眠需求減少、誇大、衝動消費與既往憂鬱符合躁症；安全評估與排除甲亢/物質完整。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "id": "b01p04-35-obstructive-pyelonephritis",
+  "version": 1,
+  "setting": "emergency",
+  "title": "發燒腰痛尿少與結石急診",
+  "chiefComplaint": "高燒腰痛、尿很少，之前有腎結石。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "urology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "阻塞性腎盂腎炎",
+    "敗血症"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      70
+    ],
+    "sex": "female",
+    "background": [
+      "糖尿病",
+      "高血壓",
+      "腎結石"
+    ],
+    "medications": [
+      "糖尿病與降壓藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高燒腰痛、尿很少，之前有腎結石。",
+    "vitals": {
+      "temp": [
+        38.8,
+        40
+      ],
+      "hr": [
+        110,
+        140
+      ],
+      "sbp": [
+        80,
+        105
+      ],
+      "dbp": [
+        45,
+        70
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        20,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右腰痛、高燒、排尿灼熱，尿量減少。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩天惡化，結石病史。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病、高血壓。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "噁心畏寒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "高燒心跳快血壓偏低。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右肋脊角敲痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "倦怠嗜睡。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚溫暖潮紅。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "uncomplicated-pyelonephritis",
+      "name": "單純腎盂腎炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒腰痛可見"
+      ],
+      "opposingFeatures": [
+        "阻塞水腎改變處置"
+      ]
+    },
+    {
+      "id": "renal-colic",
+      "name": "腎絞痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "腰痛可見"
+      ],
+      "opposingFeatures": [
+        "發燒敗血症不支持單純絞痛"
+      ]
+    },
+    {
+      "id": "appendicitis",
+      "name": "闌尾炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "腹痛發燒可見"
+      ],
+      "opposingFeatures": [
+        "腰痛尿症狀與影像指向泌尿"
+      ]
+    },
+    {
+      "id": "emphysematous-pyelonephritis",
+      "name": "氣腫性腎盂腎炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "糖尿病重症感染可見"
+      ],
+      "opposingFeatures": [
+        "影像無腎實質氣體"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "obstructive-pyelonephritis-stone",
+    "name": "結石阻塞性腎盂腎炎合併敗血症",
+    "englishName": "Obstructive pyelonephritis due to stone with sepsis",
+    "keyClues": [
+      "發燒腰痛排尿症狀",
+      "結石阻塞與水腎",
+      "低血壓或乳酸上升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "尿液血液培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "已留取，尿白血球細菌多",
+      "interpretation": "病原導引"
+    },
+    {
+      "id": "test-2",
+      "name": "乳酸腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸上升，急性腎損傷",
+      "interpretation": "敗血症嚴重度"
+    },
+    {
+      "id": "test-3",
+      "name": "泌尿道電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輸尿管結石合併水腎",
+      "interpretation": "阻塞證實"
+    },
+    {
+      "id": "test-4",
+      "name": "血球電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球上升",
+      "interpretation": "感染與藥物安全"
+    },
+    {
+      "id": "test-5",
+      "name": "血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "上升",
+      "interpretation": "糖尿病管理"
+    },
+    {
+      "id": "test-6",
+      "name": "凝血血型",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "引流前評估",
+      "interpretation": "處置準備"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "培養後早期抗生素與敗血症復甦。",
+      "緊急泌尿科引流阻塞，支架或腎造瘻依狀況選擇。",
+      "加護監測灌流與腎功能。"
+    ],
+    "avoid": [
+      "不要只抗生素治療阻塞感染。",
+      "不要延誤引流等待結石自行排出。"
+    ],
+    "consultation": [
+      "泌尿科",
+      "感染科",
+      "重症醫學"
+    ],
+    "disposition": "急診後住院或加護，引流後監測。",
+    "followUp": [
+      "結石確定性治療",
+      "糖尿病與復發預防"
+    ],
+    "redFlags": [
+      "血壓下降或意識惡化",
+      "尿量持續少",
+      "腰痛高燒不退"
+    ]
+  },
+  "explanation": "感染合併泌尿阻塞是泌尿急症，抗生素無法取代緊急引流。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Clinical Practice Guidelines for the Antibiotic Treatment of Community-Acquired Urinary Tract Infections",
+      "publisher": "Korean Society of Infectious Diseases and Korean Society for Chemotherapy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5895837/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (泌尿／感染 perspective; not human review): pass. 阻塞性腎盂腎炎抗生素外必須緊急引流，韓國 UTI 指引對應。Difficulty L3 / infectious-disease appropriate."
+  }
+}

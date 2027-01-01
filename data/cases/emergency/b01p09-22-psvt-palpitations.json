@@ -1,0 +1,297 @@
+{
+  "id": "b01p09-22-psvt-palpitations",
+  "version": 1,
+  "setting": "emergency",
+  "title": "突發心悸頭暈",
+  "chiefComplaint": "心臟突然跳得非常快，胸口悶、頭暈，手腳發麻。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "typical",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心悸",
+    "PSVT",
+    "心律不整"
+  ],
+  "patient": {
+    "ageRange": [
+      24,
+      52
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [
+      "咖啡因飲料"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "心臟突然跳得非常快，胸口悶、頭暈，手腳發麻。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        168,
+        205
+      ],
+      "sbp": [
+        104,
+        132
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "心悸突發、胸悶、頭暈與手腳發麻，無昏厥。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "休息時突然開始，持續約半小時；過去曾短暫發作自行停止。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無心臟病史，近期睡眠不足。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "發作前喝濃咖啡與能量飲料。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛放射、呼吸困難或發燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快速規則，血壓穩定，呼吸平穩。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，略焦慮。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚溫暖，無水腫或發紺。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "atrial-fibrillation",
+      "name": "心房顫動",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "快速心悸"
+      ],
+      "opposingFeatures": [
+        "節律規則且窄QRS"
+      ]
+    },
+    {
+      "id": "ventricular-tachycardia",
+      "name": "心室頻脈",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "快速心悸與頭暈"
+      ],
+      "opposingFeatures": [
+        "QRS窄且血壓穩定"
+      ]
+    },
+    {
+      "id": "panic-attack",
+      "name": "恐慌發作",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "心悸、手麻與胸悶"
+      ],
+      "opposingFeatures": [
+        "心電圖證實心律不整"
+      ]
+    },
+    {
+      "id": "hyperthyroidism",
+      "name": "甲狀腺亢進",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "心悸與手抖"
+      ],
+      "opposingFeatures": [
+        "突發規則快速節律需先處理"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "paroxysmal-svt",
+    "name": "陣發性上心室性心律不整",
+    "englishName": "Paroxysmal supraventricular tachycardia",
+    "keyClues": [
+      "突發規則快速心悸",
+      "心電圖窄QRS心搏過速",
+      "休息與咖啡因後發作"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "12導程心電圖",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "規則窄QRS心搏過速，P波不易見。",
+      "interpretation": "支持PSVT並排除寬QRS頻脈。"
+    },
+    {
+      "id": "test-2",
+      "name": "血壓與血氧監測",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "穩定。",
+      "interpretation": "決定是否需同步電擊。"
+    },
+    {
+      "id": "test-3",
+      "name": "電解質與鎂磷",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "大致正常。",
+      "interpretation": "尋找誘因。"
+    },
+    {
+      "id": "test-4",
+      "name": "甲狀腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "安排檢查。",
+      "interpretation": "排除甲狀腺亢進。"
+    },
+    {
+      "id": "test-5",
+      "name": "心臟酵素",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "未明顯上升。",
+      "interpretation": "胸悶時評估心肌傷害。"
+    },
+    {
+      "id": "test-6",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "門診安排評估結構。",
+      "interpretation": "反覆發作需評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "持續心電與血壓監測，建立靜脈通路。",
+      "血壓穩定時依流程嘗試迷走神經操作，必要時藥物治療。",
+      "若血流動力不穩，立即同步電擊並急會診心臟科。"
+    ],
+    "disposition": "急診觀察至節律恢復，安排心臟科追蹤。",
+    "consultation": [
+      "心臟內科"
+    ],
+    "followUp": [
+      "討論長期藥物或電燒治療選項。",
+      "減少咖啡因、睡眠不足等誘因。"
+    ],
+    "redFlags": [
+      "胸痛、昏厥、低血壓或呼吸困難",
+      "心悸持續不緩解"
+    ],
+    "avoid": [
+      "未看心電圖即歸因恐慌",
+      "血流動力不穩時延誤電擊"
+    ]
+  },
+  "explanation": "突發規則快速心悸合併窄QRS心搏過速符合PSVT；急診先依血流動力穩定度處置，再評估誘因與長期治療。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "陣發性上心室性心律不整治療指引",
+      "publisher": "Taiwan Society of Emergency Medicine",
+      "url": "http://imohw.tmu.edu.tw/idohtmu/wp-content/uploads/2013/04/15%E9%99%A3%E7%99%BC%E6%80%A7%E4%B8%8A%E5%BF%83%E5%AE%A4%E6%80%A7%E5%BF%83%E5%BE%8B%E4%B8%8D%E6%95%B4%E8%87%A8%E5%BA%8A%E8%A8%BA%E7%99%82%E6%8C%87%E5%BC%95.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（emergency視角，L2）：初審pass。診斷由線索支持、鑑別含must-not-miss、處置與disposition安全、來源與診斷對應。非真人醫學審核。詳見docs/reviews/batch-01-part-09.md。"
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "id": "b01p04-43-hcc-chronic-hbv-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "右上腹痛體重下降住院",
+  "chiefComplaint": "右上腹悶痛、體重下降，之前有 B 型肝炎沒追蹤。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "oncology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肝細胞癌",
+    "慢性B型肝炎"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      70
+    ],
+    "sex": "male",
+    "background": [
+      "慢性 B 型肝炎",
+      "糖尿病"
+    ],
+    "medications": [
+      "糖尿病藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "右上腹悶痛、體重下降，之前有 B 型肝炎沒追蹤。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.4
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        110,
+        140
+      ],
+      "dbp": [
+        65,
+        90
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右上腹悶痛、食慾差、體重下降。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數月漸進，B 肝多年未追蹤。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "慢性 B 肝、糖尿病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "飲酒中量，家人肝癌。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "倦怠，無黃疸明顯。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定，肺清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右上腹壓痛，肝臟可觸及，無腹水。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無明顯黃染。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "liver-abscess",
+      "name": "肝膿瘍",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "右上腹痛可見"
+      ],
+      "opposingFeatures": [
+        "無高燒且腫瘤影像典型"
+      ]
+    },
+    {
+      "id": "metastatic-cancer",
+      "name": "轉移性肝癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "肝腫塊體重下降可見"
+      ],
+      "opposingFeatures": [
+        "B 肝背景與影像型態指向 HCC"
+      ]
+    },
+    {
+      "id": "hepatic-hemangioma",
+      "name": "肝血管瘤",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "肝腫塊可見"
+      ],
+      "opposingFeatures": [
+        "症狀與增強型態不支持"
+      ]
+    },
+    {
+      "id": "cholecystitis",
+      "name": "膽囊炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "右上腹痛可見"
+      ],
+      "opposingFeatures": [
+        "病程慢性且影像腫瘤"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hepatocellular-carcinoma-hbv",
+    "name": "慢性 B 型肝炎相關肝細胞癌",
+    "englishName": "Hepatocellular carcinoma in chronic hepatitis B",
+    "keyClues": [
+      "慢性 B 肝未規律監測",
+      "右上腹痛體重下降",
+      "影像肝腫瘤典型增強型態"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肝腫瘤",
+      "interpretation": "初步定位"
+    },
+    {
+      "id": "test-2",
+      "name": "對比增強電腦斷層或核磁",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "動脈期增強靜脈期洗出",
+      "interpretation": "HCC 影像診斷"
+    },
+    {
+      "id": "test-3",
+      "name": "甲胎蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "上升",
+      "interpretation": "輔助但不單獨診斷"
+    },
+    {
+      "id": "test-4",
+      "name": "肝功能凝血血小板",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肝功能輕異常",
+      "interpretation": "治療可行性"
+    },
+    {
+      "id": "test-5",
+      "name": "HBV DNA",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "病毒量待結果",
+      "interpretation": "抗病毒評估"
+    },
+    {
+      "id": "test-6",
+      "name": "胸部影像與骨評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "分期檢查安排",
+      "interpretation": "轉移評估"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "照會腸胃肝膽、肝膽外科與腫瘤團隊分期。",
+      "評估肝功能、門脈高壓與根治或局部全身治療選項。",
+      "啟動 B 肝抗病毒評估與家人篩檢。"
+    ],
+    "avoid": [
+      "不要只靠甲胎蛋白排除或確診。",
+      "不要未分期就承諾手術。"
+    ],
+    "consultation": [
+      "腸胃肝膽科",
+      "肝膽外科",
+      "腫瘤科"
+    ],
+    "disposition": "住院完成分期與治療計畫。",
+    "followUp": [
+      "肝癌監測與治療反應",
+      "B 肝家人篩檢疫苗"
+    ],
+    "redFlags": [
+      "腹痛劇烈或血壓下降",
+      "黃疸腹水吐血",
+      "意識改變"
+    ]
+  },
+  "explanation": "慢性 B 肝病人出現肝腫瘤典型影像與體重下降需以 HCC 分期流程評估，肝功能與病毒量共同決定治療。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Management Consensus Guidelines for Hepatocellular Carcinoma: 2023 Update on Surveillance, Diagnosis, Systemic Treatment, and Posttreatment Monitoring by the Taiwan Liver Cancer Association and the Gastroenterological Society of Taiwan",
+      "publisher": "Taiwan Liver Cancer Association and Gastroenterological Society of Taiwan / Liver Cancer",
+      "url": "https://karger.com/lic/article-pdf/13/5/468/4315290/000537686.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (肝膽／腫瘤 perspective; not human review): revise→pass. 來源為抗病毒治療中非典型 HCC 研究、與診斷分期間接；換台灣 HCC 共識指引 2023 更新。典型增強型態、肝功能與分期決定治療，不以 AFP 單獨確診正確。Difficulty L1 / gastroenterology appropriate."
+  }
+}

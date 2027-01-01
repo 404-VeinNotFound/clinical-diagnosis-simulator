@@ -1,0 +1,275 @@
+{
+  "id": "b02p04-40-adult-epiglottitis-airway",
+  "version": 1,
+  "setting": "emergency",
+  "title": "喉嚨劇痛流口水聲音悶",
+  "chiefComplaint": "喉嚨痛到吞不下口水，聲音變悶，坐著比較能呼吸。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "ent",
+  "secondarySpecialties": [
+    "critical-care",
+    "anesthesiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "急性會厭炎",
+    "氣道",
+    "流口水"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      65
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診成人急性會厭炎氣道威脅，需先保護氣道再檢查。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.4
+      ],
+      "hr": [
+        108,
+        138
+      ],
+      "sbp": [
+        112,
+        138
+      ],
+      "dbp": [
+        66,
+        88
+      ],
+      "spo2": [
+        86,
+        93
+      ],
+      "rr": [
+        26,
+        36
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "喉嚨劇痛、流口水、聲音悶，吞嚥困難。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "一天內快速惡化，發燒。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病，無過敏史。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無異物或藥物暴露。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "呼吸稍喘，無皮疹。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸急促、血氧邊緣，肺部清。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "焦躁但意識清楚，前傾坐。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "頸部輕腫，無蕁麻疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p04-40-adult-epiglottitis-airway-d1",
+      "name": "扁桃腺周圍膿瘍",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-40-adult-epiglottitis-airway-d2",
+      "name": "深頸感染",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-40-adult-epiglottitis-airway-d3",
+      "name": "過敏性血管水腫",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-40-adult-epiglottitis-airway-d4",
+      "name": "異物阻塞",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p04-40-adult-epiglottitis-airway-diagnosis",
+    "name": "成人急性會厭炎合併氣道威脅的處置決策",
+    "englishName": "Adult acute epiglottitis with airway threat: management decision",
+    "keyClues": [
+      "劇烈喉痛、流口水與悶聲",
+      "吞嚥困難與前傾坐姿",
+      "壓舌檢查可能誘發氣道阻塞"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "氣道評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "流口水、悶聲、呼吸費力。",
+      "interpretation": "立即召集麻醉與耳鼻喉科。"
+    },
+    {
+      "id": "test-2",
+      "name": "柔軟喉鏡適應症",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "在氣道團隊在場下評估。",
+      "interpretation": "確認會厭腫脹。"
+    },
+    {
+      "id": "test-3",
+      "name": "頸部影像適應症",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "穩定且有人陪同才考慮。",
+      "interpretation": "不可單獨送影像延誤氣道。"
+    },
+    {
+      "id": "test-4",
+      "name": "血液培養與發炎指標",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "已抽取。",
+      "interpretation": "抗生素前但不延誤氣道。"
+    },
+    {
+      "id": "test-5",
+      "name": "血糖與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "血糖高。",
+      "interpretation": "感染與藥物劑量。"
+    },
+    {
+      "id": "test-6",
+      "name": "過敏評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無新藥食物或蕁麻疹。",
+      "interpretation": "降低血管水腫可能。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "保持坐姿給氧，立即麻醉與耳鼻喉科到場準備困難氣道",
+      "避免壓舌與鎮靜，必要時手術室清醒插管或氣管切開備援",
+      "氣道安全後給抗生素並加護監測"
+    ],
+    "disposition": "加護病房監測氣道；腫脹改善前不可回普通病房獨處。",
+    "avoid": [
+      "避免用壓舌板強行看喉嚨",
+      "避免讓病人平躺單獨去做電腦斷層"
+    ],
+    "consultation": [
+      "耳鼻喉科",
+      "麻醉科",
+      "重症醫學科"
+    ],
+    "followUp": [
+      "追蹤喉鏡腫脹與吞嚥",
+      "糖尿病控制與疫苗評估"
+    ],
+    "redFlags": [
+      "呼吸更喘、流口水增加或聲音消失",
+      "血氧下降、意識改變",
+      "頸部腫脹快速擴大"
+    ]
+  },
+  "explanation": "成人會厭炎以喉痛、流口水與悶聲表現；氣道團隊先行，檢查與影像都不能凌駕氣道安全。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Risk of acute epiglottitis in patients with preexisting diabetes mellitus: A population-based case-control study",
+      "publisher": "PLoS ONE (Taiwan National Health Insurance Research Database)",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0199036",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (耳鼻喉／麻醉／重症 perspective; not human medical review): revise→pass. 流口水悶聲前傾坐，氣道團隊先行、禁壓舌與單獨送CT正確，高風險複審通過 Fix: 發燒病史與體溫矛盾、來源2006個案；修體溫、換台灣健保資料庫會厭炎研究"
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "id": "b02p05-crs-nasal-polyps-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "鼻塞聞不到、睡不好住院評估",
+  "chiefComplaint": "鼻塞好幾個月，聞不到味道，鼻涕倒流咳不停。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "ent",
+  "secondarySpecialties": [
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "chronic-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "慢性鼻竇炎",
+    "鼻息肉",
+    "嗅覺喪失"
+  ],
+  "patient": {
+    "ageRange": [
+      38,
+      60
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院評估慢性鼻竇炎合併鼻息肉與嗅覺喪失。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "鼻塞嗅覺差半年，夜咳睡不好。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "氣喘與阿斯匹靈敏感史。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "鼻噴劑斷斷續續使用。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無單側鼻血或視力變化。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "臉脹輕微，無高燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸平穩，肺部輕喘鳴。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "鼻黏膜腫脹，雙側息肉樣組織。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-crs-nasal-polyps-inpatient-d1",
+      "name": "過敏性鼻炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-crs-nasal-polyps-inpatient-d2",
+      "name": "急性細菌性鼻竇炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-crs-nasal-polyps-inpatient-d3",
+      "name": "鼻腔腫瘤",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-crs-nasal-polyps-inpatient-d4",
+      "name": "氣喘共病",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-crs-nasal-polyps-inpatient-dx",
+    "name": "慢性鼻竇炎合併鼻息肉嗅覺喪失評估",
+    "englishName": "Chronic rhinosinusitis with nasal polyps and smell loss",
+    "keyClues": [
+      "鼻塞、嗅覺下降、鼻涕倒流超過十二週",
+      "鼻內視鏡見息肉與黏膜水腫",
+      "鼻內類固醇與鹽水沖洗為基礎，手術依反應評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "鼻內視鏡",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "雙側鼻息肉與黏液膿性分泌物。",
+      "interpretation": "確認慢性鼻竇炎表型。"
+    },
+    {
+      "id": "test-2",
+      "name": "鼻竇電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "多竇黏膜增厚息肉樣變化，無骨破壞。",
+      "interpretation": "手術規劃與排除腫瘤。"
+    },
+    {
+      "id": "test-3",
+      "name": "嗅覺與症狀評分",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "嗅覺明顯下降，生活品質受影響。",
+      "interpretation": "治療反應追蹤。"
+    },
+    {
+      "id": "test-4",
+      "name": "氣喘與肺功能",
+      "category": "pulmonary-function",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "阻塞輕度，控制尚可。",
+      "interpretation": "上下呼吸道共病管理。"
+    },
+    {
+      "id": "test-5",
+      "name": "過敏與血嗜酸性球",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "嗜酸性球偏高。",
+      "interpretation": "第二型發炎線索。"
+    },
+    {
+      "id": "test-6",
+      "name": "眼眶與神經檢查",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無眼球突出視力正常。",
+      "interpretation": "排除併發症。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "規律鼻內類固醇、鹽水沖洗並修正噴劑技巧",
+      "處理氣喘與過敏共病，評估短期全身類固醇利弊",
+      "藥物反應不佳或併發症時轉耳鼻喉科手術評估",
+      "氣喘、鼻息肉與阿斯匹靈敏感提示阿斯匹靈加重呼吸道疾病：避免阿斯匹靈與NSAID，除非專科減敏計畫；圍手術期明確標示藥物警示，全身類固醇若使用須短程並權衡血糖血壓"
+    ],
+    "disposition": "住院評估後耳鼻喉門診追蹤；眼腫視力變化立即就醫。",
+    "avoid": [
+      "避免長期反覆抗生素當慢性鼻竇炎主要治療",
+      "避免單側病灶未排除腫瘤",
+      "避免未告知阿斯匹靈敏感就開立NSAID止痛"
+    ],
+    "consultation": [
+      "耳鼻喉科",
+      "胸腔科"
+    ],
+    "followUp": [
+      "追蹤嗅覺、鼻塞與氣喘控制",
+      "噴劑順從性與技巧回診"
+    ],
+    "redFlags": [
+      "眼腫痛視力下降",
+      "高燒頭痛頸僵",
+      "大量鼻血"
+    ]
+  },
+  "explanation": "慢性鼻竇炎合併息肉需長期鼻內治療與共病管理，手術是藥物不足時的選項。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Executive Summary of EPOS 2020 Including Integrated Care Pathways",
+      "publisher": "European Rhinologic Society / Rhinology",
+      "url": "https://www.rhinologyjournal.com/Documents/Supplements/EPOS2020_executive_summary.pdf",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: revise→pass: aspirin-exacerbated respiratory disease NSAID avoidance/desensitization-only exception and perioperative warning added; EPOS 2020 direct. Not human-reviewed."
+  }
+}

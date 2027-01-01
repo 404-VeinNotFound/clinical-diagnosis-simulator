@@ -1,0 +1,303 @@
+{
+  "id": "b01p09-39-pulmonary-tuberculosis-chronic-cough",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "咳嗽超過三週合併夜間盜汗",
+  "chiefComplaint": "咳嗽快兩個月，痰有時帶血，晚上盜汗、體重也下降。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "pulmonology",
+    "public-health"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "typical",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肺結核",
+    "慢性咳嗽",
+    "咳血"
+  ],
+  "patient": {
+    "ageRange": [
+      42,
+      76
+    ],
+    "sex": "male",
+    "background": [
+      "糖尿病",
+      "吸菸史"
+    ],
+    "medications": [
+      "咳嗽藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "咳嗽快兩個月，痰有時帶血，晚上盜汗、體重也下降。",
+    "vitals": {
+      "temp": [
+        37.6,
+        38.6
+      ],
+      "hr": [
+        88,
+        110
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "咳嗽、痰中帶血、夜間盜汗與體重下降。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "症狀持續六週，咳嗽藥無效。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病與吸菸史，家人曾治療結核。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "工作場所通風差，密切接觸史。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾差、低燒，無胸痛或呼吸困難明顯。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "體溫略升，心肺聽診上肺野濕囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "消瘦，無淋巴結明顯腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "lung-cancer",
+      "name": "肺癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "慢性咳嗽、咳血與體重下降"
+      ],
+      "opposingFeatures": [
+        "盜汗與接觸史支持結核，影像需區分"
+      ]
+    },
+    {
+      "id": "bronchiectasis",
+      "name": "支氣管擴張症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "慢性咳嗽與咳血"
+      ],
+      "opposingFeatures": [
+        "全身症狀較支持結核"
+      ]
+    },
+    {
+      "id": "pneumonia",
+      "name": "肺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "咳嗽與發燒"
+      ],
+      "opposingFeatures": [
+        "病程過長"
+      ]
+    },
+    {
+      "id": "copd",
+      "name": "慢性阻塞性肺病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "慢性咳嗽"
+      ],
+      "opposingFeatures": [
+        "咳血與盜汗需排除結核"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "pulmonary-tuberculosis",
+    "name": "肺結核",
+    "englishName": "Pulmonary tuberculosis",
+    "keyClues": [
+      "咳嗽超過三週合併咳血",
+      "夜間盜汗與體重下降",
+      "糖尿病與接觸史增加風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "上肺野浸潤與空洞。",
+      "interpretation": "結核典型影像。"
+    },
+    {
+      "id": "test-2",
+      "name": "痰液抗酸菌塗片與培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "送檢中，初步塗片陽性。",
+      "interpretation": "確認診斷與傳染性。"
+    },
+    {
+      "id": "test-3",
+      "name": "痰液核酸檢測",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "結核菌陽性，藥物抗藥性評估中。",
+      "interpretation": "快速診斷與治療規劃。"
+    },
+    {
+      "id": "test-4",
+      "name": "血液常規與發炎指標",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "貧血與發炎指標上升。",
+      "interpretation": "全身影響評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "肝腎功能與血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "治療前基線檢查。",
+      "interpretation": "藥物安全與糖尿病控制。"
+    },
+    {
+      "id": "test-6",
+      "name": "HIV篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "安排檢查。",
+      "interpretation": "共感染評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "實施空氣隔離並通報公共衛生流程。",
+      "留取痰液檢查後依專科建議開始抗結核治療。",
+      "評估密切接觸者與糖尿病控制。"
+    ],
+    "disposition": "門診或住院隔離治療依傳染性與病情決定。",
+    "consultation": [
+      "胸腔內科",
+      "感染科",
+      "公共衛生"
+    ],
+    "followUp": [
+      "追蹤痰液轉陰、影像與藥物副作用。",
+      "完成接觸者篩檢與治療遵從支持。"
+    ],
+    "redFlags": [
+      "大量咳血、呼吸困難或高燒",
+      "黃疸、視力改變等藥物副作用"
+    ],
+    "avoid": [
+      "未隔離即在候診區久留",
+      "症狀改善就自行停藥"
+    ]
+  },
+  "explanation": "慢性咳嗽、咳血、盜汗與體重下降合併上肺野空洞，高度提示肺結核；門診需隔離、痰液檢查、通報與專科治療。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Taiwan Guidelines for TB Diagnosis & Treatment",
+      "publisher": "Taiwan Centers for Disease Control",
+      "url": "https://www.cdc.gov.tw/En/InfectionReport/Info/9YUAXbFsmorP5T10V8qvMA?infoId=9qq_6LqI1gU4k7Ih0D-ipQ",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（infectious-disease視角，L2）：初審pass。診斷由線索支持、鑑別含must-not-miss、處置與disposition安全、來源與診斷對應。非真人醫學審核。詳見docs/reviews/batch-01-part-09.md。"
+  }
+}

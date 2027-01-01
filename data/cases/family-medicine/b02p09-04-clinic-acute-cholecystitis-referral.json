@@ -1,0 +1,274 @@
+{
+  "id": "b02p09-04-clinic-acute-cholecystitis-referral",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "門診右上腹痛合併發燒",
+  "chiefComplaint": "右上腹痛兩天，進食油膩食物後更痛，發燒畏寒。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "gastroenterology",
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "急性膽囊炎",
+    "右上腹痛",
+    "轉診"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      70
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家醫門診病人右上腹壓痛明顯，深吸氣時疼痛加劇。",
+    "vitals": {
+      "temp": [
+        37.8,
+        38.8
+      ],
+      "hr": [
+        90,
+        115
+      ],
+      "sbp": [
+        110,
+        140
+      ],
+      "dbp": [
+        65,
+        90
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "疼痛位於右上腹並放射右肩，持續不退。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩天前開始，昨晚發燒38.5°C。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "有膽結石病史，未曾手術。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊或生食史。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "噁心、食慾差，無黃疸或茶色尿。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "發燒、心跳快，血壓穩定。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右上腹壓痛，Murphy徵象陽性，無腹膜炎。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無黃疸，四肢溫暖。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p09-04-clinic-acute-cholecystitis-referral-d1",
+      "name": "膽管炎合併敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-04-clinic-acute-cholecystitis-referral-d2",
+      "name": "急性胰臟炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-04-clinic-acute-cholecystitis-referral-d3",
+      "name": "消化性潰瘍穿孔",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-04-clinic-acute-cholecystitis-referral-d4",
+      "name": "膽絞痛",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p09-04-clinic-acute-cholecystitis-referral-diagnosis",
+    "name": "急性膽囊炎需同日外科評估",
+    "englishName": "Acute cholecystitis requiring same-day surgical assessment",
+    "keyClues": [
+      "右上腹痛持續超過6小時合併發燒",
+      "Murphy徵象陽性",
+      "發炎指標上升提示非單純膽絞痛"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "膽囊壁增厚、膽結石與超音波Murphy陽性。",
+      "interpretation": "支持急性膽囊炎。"
+    },
+    {
+      "id": "test-2",
+      "name": "全血球與CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球與CRP上升。",
+      "interpretation": "發炎程度需住院評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "肝功能與膽紅素",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "膽紅素正常，肝酵素輕升。",
+      "interpretation": "較不支持膽道阻塞或膽管炎。"
+    },
+    {
+      "id": "test-4",
+      "name": "脂肪酶",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "正常。",
+      "interpretation": "降低胰臟炎可能。"
+    },
+    {
+      "id": "test-5",
+      "name": "生命徵象與敗血症評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無低血壓，乳酸正常。",
+      "interpretation": "目前穩定但仍需同日轉診。"
+    },
+    {
+      "id": "test-6",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無缺血變化。",
+      "interpretation": "排除上腹痛的心臟來源。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "禁食、止痛並同日轉急診或外科評估",
+      "依嚴重度給予輸液與抗生素，不以門診口服藥觀察取代轉診",
+      "確認有無黃疸、低血壓等膽管炎或敗血症徵象"
+    ],
+    "disposition": "同日急診／外科住院評估，討論早期膽囊切除或引流。",
+    "avoid": [
+      "避免只開胃藥與止痛藥回家",
+      "避免延誤至出現腹膜炎或敗血症才轉診"
+    ],
+    "consultation": [
+      "一般外科",
+      "腸胃科"
+    ],
+    "followUp": [
+      "術後病理與膽道影像追蹤",
+      "低脂飲食與傷口照護衛教"
+    ],
+    "redFlags": [
+      "黃疸、畏寒或低血壓",
+      "腹痛擴散或腹膜炎",
+      "持續嘔吐無法進食"
+    ]
+  },
+  "explanation": "持續右上腹痛、發燒與Murphy徵象使急性膽囊炎高於膽絞痛；家醫門診的關鍵決策是同日轉診與外科評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2020 World Society of Emergency Surgery updated guidelines for the diagnosis and treatment of acute calculus cholecystitis",
+      "publisher": "World Society of Emergency Surgery",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10115127/1/s13017-020-00336-x.pdf",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review（not human review）: revise→pass。原ESTES課程教材弱，換WSES急性結石性膽囊炎指引（EU）。持續右上腹痛、發燒、Murphy徵象與同日轉診正確，L2外科適當。"
+  }
+}

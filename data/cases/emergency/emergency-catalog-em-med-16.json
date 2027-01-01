@@ -122,7 +122,7 @@
     {
       "id": "emergency-catalog-em-med-16-diff-1",
       "name": "一般病毒感染",
-      "mustNotMiss": true,
+      "mustNotMiss": false,
       "supportingFeatures": [
         "發燒喉嚨痛常見於病毒感染"
       ],
@@ -144,7 +144,7 @@
     {
       "id": "emergency-catalog-em-med-16-diff-3",
       "name": "再生不良性貧血",
-      "mustNotMiss": true,
+      "mustNotMiss": false,
       "supportingFeatures": [
         "血球低下原因之一"
       ],
@@ -275,9 +275,8 @@
       "sourceRegion": "taiwan",
       "country": "Taiwan",
       "evidenceType": "government",
-      "accessedAt": "2026-12-20",
-      "license": "待查核",
-      "notes": "此來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+      "accessedAt": "2026-12-31",
+      "notes": "AI expert review 2026-12-31：來源與本案診斷方向、關鍵檢查及初始處置原則對應；病例為合成原創。"
     }
   ],
   "provenance": {
@@ -286,8 +285,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值均為虛構合成，不含可識別個人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、檢查判讀與處置符合最新指引。"
-  }
+    "status": "ai-expert-reviewed",
+    "notes": "AI expert review 2026-12-31（clinical_expert_reviewer skill，AI 專家角色、非真人醫師）：初審 revise——專科改用藥安全為主（移除腸胃）；難度 L2→L3（發燒性嗜中性球低下處置）；病毒感染與再生不良性貧血非 must-not-miss；立即停藥不可再挑戰正確。修正後複審 pass。",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31"
+  },
+  "difficultyLevel": "L3",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "psychiatry",
+    "infectious-disease",
+    "hematology-oncology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

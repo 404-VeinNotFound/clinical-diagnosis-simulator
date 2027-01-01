@@ -1,0 +1,301 @@
+{
+  "id": "b01p06-009-perforated-appendicitis-abscess",
+  "version": 1,
+  "setting": "emergency",
+  "title": "右下腹痛一週又發燒的孩子",
+  "chiefComplaint": "右下腹痛、發燒、食慾差已一週",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "radiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "surgery",
+    "appendicitis",
+    "abscess"
+  ],
+  "patient": {
+    "ageRange": [
+      10,
+      13
+    ],
+    "sex": "male",
+    "background": [
+      "無慢性病"
+    ],
+    "medications": [
+      "退燒藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "11歲男童疼痛先在肚臍周圍，後固定右下腹，近兩天高燒並摸到腫塊感。",
+    "vitals": {
+      "temp": [
+        38.6,
+        39.4
+      ],
+      "hr": [
+        122,
+        140
+      ],
+      "sbp": [
+        96,
+        112
+      ],
+      "dbp": [
+        56,
+        70
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右下腹持續痛，走路彎腰"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "一週前開始，嘔吐與食慾差，發燒加重"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無泌尿道症狀或慢性腹瀉"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊或病人接觸"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "腹瀉少量、尿量減少，無血便"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快，肺部清澈"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右下腹壓痛與可觸及腫塊，局部腹膜徵象"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但倦怠"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚乾燥，四肢灌流尚可"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "perforated-appendicitis-abscess",
+      "name": "穿孔性闌尾炎合併膿瘍",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "病程一週、發燒、右下腹腫塊"
+      ],
+      "opposingFeatures": [
+        "需影像確認膿瘍範圍"
+      ]
+    },
+    {
+      "id": "uncomplicated-appendicitis",
+      "name": "單純急性闌尾炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "右下腹痛與發燒"
+      ],
+      "opposingFeatures": [
+        "病程長且有腫塊"
+      ]
+    },
+    {
+      "id": "crohn-disease",
+      "name": "克隆氏症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "右下腹痛與發燒"
+      ],
+      "opposingFeatures": [
+        "急性一週病程且無慢性腸道症狀"
+      ]
+    },
+    {
+      "id": "pyelonephritis",
+      "name": "腎盂腎炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒與腹痛"
+      ],
+      "opposingFeatures": [
+        "疼痛固定右下腹且無排尿症狀"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "perforated-appendicitis-abscess",
+    "name": "穿孔性闌尾炎合併膿瘍",
+    "englishName": "Perforated appendicitis with appendiceal abscess",
+    "keyClues": [
+      "症狀超過數日",
+      "右下腹腫塊",
+      "影像顯示膿瘍"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右下腹複雜液體聚集，闌尾腫脹",
+      "interpretation": "支持膿瘍形成"
+    },
+    {
+      "id": "test-2",
+      "name": "腹部電腦斷層（必要時）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "闌尾周圍膿瘍，無瀰漫性腹膜炎",
+      "interpretation": "引流與手術決策依據"
+    },
+    {
+      "id": "test-3",
+      "name": "全血球與發炎指標",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球與發炎指標明顯上升",
+      "interpretation": "感染嚴重度評估"
+    },
+    {
+      "id": "test-4",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "脫水相關變化",
+      "interpretation": "輸液與手術前評估"
+    },
+    {
+      "id": "test-5",
+      "name": "血液培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "已於抗生素前留取",
+      "interpretation": "敗血症評估"
+    },
+    {
+      "id": "test-6",
+      "name": "尿液檢查",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無膿尿",
+      "interpretation": "降低泌尿道感染可能"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "禁食、輸液、止痛並監測敗血症徵象",
+      "給予廣效抗生素並會診小兒外科與放射科",
+      "依膿瘍大小與病情評估經皮引流或手術"
+    ],
+    "disposition": "住院治療，後續評估間隔闌尾切除",
+    "consultation": [
+      "小兒外科",
+      "介入放射科",
+      "感染科"
+    ],
+    "followUp": [
+      "追蹤引流、發炎指標與復發症狀"
+    ],
+    "avoid": [
+      "只退燒出院觀察",
+      "未評估膿瘍即貿然手術造成腸道損傷風險"
+    ],
+    "redFlags": [
+      "瀰漫腹痛、血壓下降或意識改變",
+      "持續高燒與尿量減少"
+    ]
+  },
+  "explanation": "闌尾炎病程延長、發燒與右下腹腫塊提示穿孔膿瘍；處置需抗生素、引流或手術的個別化決策。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Therapeutic effectiveness of percutaneous drainage and factors for performing an interval appendectomy in pediatric appendiceal abscess",
+      "publisher": "Wan Fang Medical Center, Taipei Medical University / PMC",
+      "url": "http://pmc.ncbi.nlm.nih.gov/articles/PMC5070137/?term=%22BMC%20Surg%22%5Bjour%5D",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 一週病程+腫塊+膿瘍，抗生素+引流/手術個別化，間隔闌尾切除評估。修正/問題：兒童 CT 由 essential 降 useful（必要時，輻射考量）。來源：台灣經皮引流研究直接對應。Not human-reviewed."
+  }
+}

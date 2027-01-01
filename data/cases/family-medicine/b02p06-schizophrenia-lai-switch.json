@@ -1,0 +1,278 @@
+{
+  "id": "b02p06-schizophrenia-lai-switch",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "口服藥常漏吃，想改一個月打一次",
+  "chiefComplaint": "思覺失調症穩定但輪班工作常漏藥，詢問長效針劑。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "psychiatry",
+  "secondarySpecialties": [
+    "family-medicine",
+    "pharmacy"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "chronic-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "思覺失調症",
+    "長效針劑",
+    "復發預防"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      50
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家醫門診病患與家人討論復發預防，擔心注射疼痛與副作用。",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.9
+      ],
+      "hr": [
+        66,
+        88
+      ],
+      "sbp": [
+        110,
+        132
+      ],
+      "dbp": [
+        66,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        12,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "幻聽已緩解半年，但每月漏藥數次，曾因此復發住院。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "口服aripiprazole耐受良好，無明顯靜坐不能。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "輪班工作，家人可陪同每月回診。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無酒精或安非他命使用。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "擔心體重與泌乳素副作用。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "意識清楚，言談連貫，無急性激躁。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "無錐體外症狀或遲發性運動障礙。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "體重與腰圍較去年增加。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "血壓正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p06-schizophrenia-lai-switch-d1",
+      "name": "雙相情緒障礙",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p06-schizophrenia-lai-switch-d2",
+      "name": "物質使用障礙",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-schizophrenia-lai-switch-d3",
+      "name": "甲狀腺功能異常",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p06-schizophrenia-lai-switch-d4",
+      "name": "憂鬱症合併精神病症狀",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p06-schizophrenia-lai-switch-dx",
+    "name": "思覺失調症轉換長效注射抗精神病藥決策",
+    "englishName": "Switching to long-acting injectable antipsychotic in schizophrenia",
+    "keyClues": [
+      "症狀穩定但口服順從性受工作型態影響",
+      "已耐受口服aripiprazole",
+      "轉換需評估耐受性、注射間隔與代謝監測"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "精神症狀與復發史評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "目前穩定，漏藥與復發明確相關。",
+      "interpretation": "支持長效劑型降低復發風險。"
+    },
+    {
+      "id": "test-2",
+      "name": "代謝檢查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血糖血脂輕度異常。",
+      "interpretation": "需持續監測。"
+    },
+    {
+      "id": "test-3",
+      "name": "泌乳素與心電圖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "正常。",
+      "interpretation": "作為轉換前基準。"
+    },
+    {
+      "id": "test-4",
+      "name": "口服耐受性確認",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "已使用同成分口服藥且耐受。",
+      "interpretation": "可依仿單轉換。"
+    },
+    {
+      "id": "test-5",
+      "name": "懷孕計畫與避孕諮詢",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "目前無懷孕計畫。",
+      "interpretation": "長效藥物停藥後清除較久需告知。"
+    },
+    {
+      "id": "test-6",
+      "name": "注射可近性評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "可每月回診，家人支持。",
+      "interpretation": "提高持續治療機會。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "與精神科共同決策轉換aripiprazole長效針劑，依仿單重疊口服期",
+      "衛教注射部位反應、漏打處理與復發警訊",
+      "持續代謝、運動症狀與自殺風險監測",
+      "穩定且口服aripiprazole耐受者才轉換同分子長效針劑，依仿單口服重疊並安排注射、漏打、代謝、錐體外症狀與復發監測"
+    ],
+    "disposition": "門診持續追蹤；症狀惡化或自殺意念立即精神科急診。",
+    "avoid": [
+      "避免未確認口服耐受就直接長效注射",
+      "避免把長效針劑當作取代心理社會治療"
+    ],
+    "consultation": [
+      "精神科",
+      "藥師",
+      "個案管理師"
+    ],
+    "followUp": [
+      "每月注射與症狀回診",
+      "三至六個月代謝檢查"
+    ],
+    "redFlags": [
+      "幻聽命令、自殺意念或嚴重激躁",
+      "肌肉僵硬發燒",
+      "嚴重靜坐不能或注射處感染"
+    ]
+  },
+  "explanation": "長效針劑的價值在順從性與復發預防；轉換前確認同成分耐受、重疊期與長期監測，才能安全執行。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Taiwan Expert Consensus Recommendations for Switching to Aripiprazole Long-Acting Once-Monthly in Patients with Schizophrenia",
+      "publisher": "Journal of Personalized Medicine / PMC (Taiwan)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8621108/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source",
+      "notes": "AI expert review 2027-01-01：來源與本案診斷、關鍵檢查及處置原則直接對應；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI專家審核（非真人醫師、非人工醫學審核）2027-01-01。初審：revise→pass。專科視角：psychiatry。依逐案表修正來源、難度／專科、檢查或處置精確度後複審。一致性、must-not-miss、洩漏、檢查、處置、五地區來源、難度專科與重複決策點複審通過。"
+  }
+}

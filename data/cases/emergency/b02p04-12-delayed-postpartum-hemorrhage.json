@@ -1,0 +1,275 @@
+{
+  "id": "b02p04-12-delayed-postpartum-hemorrhage",
+  "version": 1,
+  "setting": "emergency",
+  "title": "產後十天出血變多",
+  "chiefComplaint": "生完十天惡露本來變少，今天突然大量出血有血塊。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "obstetrics-gynecology",
+  "secondarySpecialties": [
+    "critical-care",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "延遲性產後出血",
+    "胎盤殘留",
+    "子宮內膜炎"
+  ],
+  "patient": {
+    "ageRange": [
+      26,
+      40
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診延遲性產後出血，需找胎盤殘留、感染與凝血問題。",
+    "vitals": {
+      "temp": [
+        37.6,
+        38.6
+      ],
+      "hr": [
+        118,
+        142
+      ],
+      "sbp": [
+        78,
+        98
+      ],
+      "dbp": [
+        42,
+        62
+      ],
+      "spo2": [
+        90,
+        96
+      ],
+      "rr": [
+        22,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "大量陰道出血與血塊，頭暈。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "自然產後10天，惡露一度減少後再增加。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無已知凝血疾病，產後服用鐵劑。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "哺乳中，無新藥物。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "下腹痛、惡露異味，輕微發燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快，血壓邊緣，肺部清。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "子宮底壓痛，腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但蒼白。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "會陰傷口無裂開，皮膚無瘀斑。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p04-12-delayed-postpartum-hemorrhage-d1",
+      "name": "子宮收縮無力",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-12-delayed-postpartum-hemorrhage-d2",
+      "name": "胎盤植入殘留",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-12-delayed-postpartum-hemorrhage-d3",
+      "name": "凝血功能異常",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-12-delayed-postpartum-hemorrhage-d4",
+      "name": "子宮頸或陰道裂傷",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p04-12-delayed-postpartum-hemorrhage-diagnosis",
+    "name": "延遲性產後出血疑胎盤殘留與子宮內膜炎的處置決策",
+    "englishName": "Delayed postpartum haemorrhage: retained products and endometritis decision",
+    "keyClues": [
+      "產後10天出血突然增加合併血塊",
+      "子宮壓痛與惡露異味提示感染",
+      "清宮可止血但感染與子宮穿孔風險需權衡"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血紅素、血型與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "Hb下降，纖維蛋白原正常。",
+      "interpretation": "評估輸血與凝血異常。"
+    },
+    {
+      "id": "test-2",
+      "name": "骨盆超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "子宮腔內異質組織合併血流。",
+      "interpretation": "疑胎盤殘留，需結合臨床。"
+    },
+    {
+      "id": "test-3",
+      "name": "感染指標與培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球與CRP上升，培養已抽。",
+      "interpretation": "支持子宮內膜炎。"
+    },
+    {
+      "id": "test-4",
+      "name": "懷孕試驗與β-hCG",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低值下降中。",
+      "interpretation": "排除滋養層疾病需追蹤。"
+    },
+    {
+      "id": "test-5",
+      "name": "子宮頸與陰道檢查",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無活動性裂傷出血。",
+      "interpretation": "出血較像子宮腔來源。"
+    },
+    {
+      "id": "test-6",
+      "name": "腎功能與乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "乳酸輕升。",
+      "interpretation": "評估灌流。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "建立靜脈通路、監測並備血，給予子宮收縮劑與抗生素",
+      "婦產科評估超音波導引清宮或子宮鏡時機與感染控制",
+      "若血流動力不穩或出血不止，啟動大量輸血與手術或栓塞備援"
+    ],
+    "disposition": "住院婦產科觀察；休克或持續出血轉手術室或加護病房。",
+    "avoid": [
+      "避免只給子宮收縮劑而忽略胎盤殘留與感染",
+      "避免未備血就進行清宮"
+    ],
+    "consultation": [
+      "婦產科",
+      "麻醉科",
+      "介入放射科"
+    ],
+    "followUp": [
+      "追蹤血紅素、惡露與體溫",
+      "確認病理結果與避孕諮詢"
+    ],
+    "redFlags": [
+      "出血再增加、暈厥或血壓下降",
+      "高燒、腹痛加劇或惡露惡臭",
+      "胸痛或呼吸喘"
+    ]
+  },
+  "explanation": "延遲性產後出血常由胎盤殘留與感染共同造成；止血、抗生素與清除殘留組織的時機需一起決策。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "產後大出血之危機管理",
+      "publisher": "Taiwan Society of Perinatology",
+      "url": "https://www.tsop.org.tw/upload/news/20230522143533_news_0.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (產科／重症 perspective; not human medical review): revise→pass. 延遲出血胎盤殘留+內膜炎，備血、抗生素與清宮時機權衡正確，高風險複審通過 Fix: 體溫範圍未涵蓋輕微發燒、來源2018會訊舊；修體溫、換2023周產期醫學會產後大出血危機管理"
+  }
+}

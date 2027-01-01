@@ -1,0 +1,274 @@
+{
+  "id": "b02p04-36-surgical-site-infection-recognition",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "手術傷口紅腫滲液",
+  "chiefComplaint": "腹部手術後一週傷口紅腫、滲液，開始發燒。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "手術部位感染",
+    "傷口",
+    "轉介"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      72
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "基層門診術後傷口異常，需辨識手術部位感染與轉回外科時機。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.4
+      ],
+      "hr": [
+        98,
+        122
+      ],
+      "sbp": [
+        108,
+        132
+      ],
+      "dbp": [
+        62,
+        82
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "傷口紅腫、滲黃色液體，疼痛增加。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "大腸手術後第7天出院，昨天發燒。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病，營養狀態差。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "傷口照護不熟，洗澡弄濕敷料。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾差，無嘔吐或腹脹明顯。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "發燒心跳快，肺部清。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部傷口周圍紅腫壓痛，無腹膜徵象。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "傷口滲液，皮膚無壞死。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p04-36-surgical-site-infection-recognition-d1",
+      "name": "傷口血腫",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p04-36-surgical-site-infection-recognition-d2",
+      "name": "吻合處滲漏",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-36-surgical-site-infection-recognition-d3",
+      "name": "腹腔膿瘍",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-36-surgical-site-infection-recognition-d4",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p04-36-surgical-site-infection-recognition-diagnosis",
+    "name": "腹部手術後手術部位感染的早期辨識與轉介決策",
+    "englishName": "Gastrointestinal surgical site infection: early recognition and referral",
+    "keyClues": [
+      "術後傷口紅腫熱痛與滲液",
+      "發燒與疼痛增加而非改善",
+      "深部感染與吻合處滲漏需排除"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "傷口評估與培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "滲液培養已送。",
+      "interpretation": "抗生素前取得檢體。"
+    },
+    {
+      "id": "test-2",
+      "name": "發炎指標與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "CRP與白血球上升。",
+      "interpretation": "感染嚴重度。"
+    },
+    {
+      "id": "test-3",
+      "name": "腹部電腦斷層適應症",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "安排外科評估後決定。",
+      "interpretation": "排除深部膿瘍或滲漏。"
+    },
+    {
+      "id": "test-4",
+      "name": "血糖與營養評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血糖偏高，白蛋白低。",
+      "interpretation": "影響傷口癒合。"
+    },
+    {
+      "id": "test-5",
+      "name": "引流液性質",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "混濁但無腸內容物。",
+      "interpretation": "仍需警戒滲漏。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "預防性抗生素已停。",
+      "interpretation": "治療性抗生素需外科共決。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即聯絡原手術團隊或轉急診外科評估",
+      "抽培養後依嚴重度給抗生素，傷口引流與清創由外科決定",
+      "控制血糖、營養支持與傷口照護衛教"
+    ],
+    "disposition": "住院或外科門診密切追蹤；腹膜徵象或敗血症立即急診。",
+    "avoid": [
+      "避免只換藥觀察深部感染",
+      "避免未評估滲漏就只口服抗生素"
+    ],
+    "consultation": [
+      "一般外科",
+      "感染科",
+      "營養師"
+    ],
+    "followUp": [
+      "每日傷口與體溫追蹤",
+      "培養結果調整抗生素"
+    ],
+    "redFlags": [
+      "腹痛加劇、腹脹嘔吐",
+      "傷口裂開、腸內容物滲出",
+      "高燒不退、血壓下降"
+    ]
+  },
+  "explanation": "術後傷口疼痛與紅腫在改善後再惡化是手術部位感染警訊；深部感染與滲漏必須由外科排除。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The Japan Society for Surgical Infection: guidelines for the prevention, detection, and management of gastroenterological surgical site infection, 2018",
+      "publisher": "Japan Society for Surgical Infection",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33320283/",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (一般外科／感染 perspective; not human medical review): pass. 術後7天紅腫滲液發燒，排除深部膿瘍/吻合滲漏、回原手術團隊正確，日本SSI指引對應"
+  }
+}

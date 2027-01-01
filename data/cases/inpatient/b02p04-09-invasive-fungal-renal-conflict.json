@@ -1,0 +1,276 @@
+{
+  "id": "b02p04-09-invasive-fungal-renal-conflict",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院發燒肺部出現結節",
+  "chiefComplaint": "白血病住院治療中持續發燒，咳嗽帶血絲。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "hematology-oncology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "nephrology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "侵襲性黴菌感染",
+    "抗黴菌",
+    "腎毒性"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      72
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院侵襲性黴菌感染需選抗黴菌藥，同時面對腎毒性與交互作用。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.4
+      ],
+      "hr": [
+        98,
+        122
+      ],
+      "sbp": [
+        108,
+        132
+      ],
+      "dbp": [
+        62,
+        82
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "持續發燒、乾咳與少量咳血，胸痛輕微。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "化療後嗜中性低下第12天，廣效抗生素無效。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "急性白血病，腎功能邊緣，服用多種交互作用藥物。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "曾使用黴菌預防藥但吸收不穩。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "鼻竇悶痛，無皮疹。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸稍快，右上肺呼吸音減弱。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無壞死皮損，口腔黏膜炎改善。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p04-09-invasive-fungal-renal-conflict-d1",
+      "name": "細菌性肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-09-invasive-fungal-renal-conflict-d2",
+      "name": "肺結核",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p04-09-invasive-fungal-renal-conflict-d3",
+      "name": "白血病肺浸潤",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p04-09-invasive-fungal-renal-conflict-d4",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p04-09-invasive-fungal-renal-conflict-diagnosis",
+    "name": "血液惡性腫瘤侵襲性黴菌感染的抗黴菌藥選擇衝突",
+    "englishName": "Invasive fungal disease in haematological malignancy: antifungal choice conflict",
+    "keyClues": [
+      "持續嗜中性低下與發燒不退",
+      "肺部結節合併暈環與咳血",
+      "抗黴菌藥效、腎毒性與化療交互作用需權衡"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "胸部電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右上肺結節合併暈環，接近血管。",
+      "interpretation": "高度懷疑侵襲性麴菌症並評估咳血風險。"
+    },
+    {
+      "id": "test-2",
+      "name": "半乳甘露聚醣",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血清陽性。",
+      "interpretation": "支持麴菌感染，需結合預防用藥。"
+    },
+    {
+      "id": "test-3",
+      "name": "痰與支氣管鏡檢體",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "已送培養與黴菌檢測。",
+      "interpretation": "在血小板與氧合允許下取得證據。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎肝功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升，鉀鎂偏低。",
+      "interpretation": "影響藥物選擇與監測。"
+    },
+    {
+      "id": "test-5",
+      "name": "藥物交互作用核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "化療與止吐藥與唑類抗黴菌藥有交互作用。",
+      "interpretation": "需藥師調整劑量與監測濃度。"
+    },
+    {
+      "id": "test-6",
+      "name": "血小板與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "血小板低。",
+      "interpretation": "侵入性檢查與手術風險高。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "儘速啟動有效抗麴菌治療並依腎功能、肝功能與交互作用選藥監測",
+      "評估咳血與血管侵犯，必要時介入放射或胸腔外科共同決策",
+      "調整免疫抑制與化療時程，補充電解質並監測藥物濃度"
+    ],
+    "disposition": "留在血液科或加護病房密切監測咳血與呼吸；大量咳血立即氣道處置。",
+    "avoid": [
+      "避免等待培養證實才治療高度懷疑的侵襲性黴菌感染",
+      "避免忽略唑類藥物交互作用與肝腎毒性"
+    ],
+    "consultation": [
+      "血液腫瘤科",
+      "感染科",
+      "胸腔科",
+      "藥師"
+    ],
+    "followUp": [
+      "追蹤影像、黴菌標記與腎肝功能",
+      "訂定抗黴菌療程與化療銜接計畫"
+    ],
+    "redFlags": [
+      "大量咳血或血氧下降",
+      "發燒再起、胸痛加劇",
+      "腎功能惡化或意識改變"
+    ]
+  },
+  "explanation": "侵襲性黴菌感染治療需在病原覆蓋、器官毒性與化療交互作用間取捨；影像與標記支持時不應等待培養才行動。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2016 guideline strategies for the use of antifungal agents in patients with hematological malignancies or hematopoietic stem cell transplantation recipients in Taiwan",
+      "publisher": "Infectious Diseases Society of Taiwan and Hematology Society of Taiwan",
+      "url": "http://www.idsroc.org.tw/DB/health/28.pdf?v=202481375815",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (血液腫瘤／感染／腎臟 perspective; not human medical review): pass. 結節暈環+半乳甘露聚醣陽性不待培養治療，腎毒性/唑類交互作用/咳血血管侵犯並評"
+  }
+}

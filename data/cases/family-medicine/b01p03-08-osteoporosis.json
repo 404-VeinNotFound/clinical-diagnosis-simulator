@@ -1,0 +1,278 @@
+{
+  "id": "b01p03-08-osteoporosis",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "骨質疏鬆症",
+  "chiefComplaint": "身高變矮、駝背，輕輕跌倒就背痛",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "orthopedics",
+  "secondarySpecialties": [
+    "endocrinology",
+    "rehabilitation"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "骨質疏鬆",
+    "家醫科"
+  ],
+  "patient": {
+    "ageRange": [
+      64,
+      88
+    ],
+    "sex": "female",
+    "background": [
+      "停經後",
+      "既往骨折"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "身高變矮、駝背，輕輕跌倒就背痛",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "慢性下背痛，站久加劇"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩年身高減少，近日輕跌後背痛加重"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "停經多年，過去腕部骨折"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "少曬太陽，乳製品攝取少"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒、體重驟降或夜間劇痛"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "下肢肌力與感覺正常"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "胸椎後凸，脊椎局部壓痛"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "osteoarthritis",
+      "name": "退化性關節炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "multiple-myeloma",
+      "name": "多發性骨髓瘤",
+      "mustNotMiss": true
+    },
+    {
+      "id": "osteomalacia",
+      "name": "骨軟化症",
+      "mustNotMiss": false
+    },
+    {
+      "id": "metastasis",
+      "name": "骨轉移",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "osteoporosis",
+    "name": "骨質疏鬆症",
+    "englishName": "Osteoporosis",
+    "keyClues": [
+      "高齡、身高下降與駝背",
+      "低能量跌倒後背痛",
+      "DXA骨密度低或脆弱性骨折"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "DXA骨密度",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "髖部與腰椎骨密度達骨質疏鬆範圍",
+      "interpretation": "確立診斷與骨折風險"
+    },
+    {
+      "id": "test-2",
+      "name": "脊椎X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "胸腰椎楔形變形，符合壓迫性骨折",
+      "interpretation": "評估新舊骨折"
+    },
+    {
+      "id": "test-3",
+      "name": "鈣磷與維生素D",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "維生素D不足，鈣正常",
+      "interpretation": "尋找次發原因"
+    },
+    {
+      "id": "test-4",
+      "name": "腎功能與甲狀腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "大致正常",
+      "interpretation": "排除次發性骨鬆"
+    },
+    {
+      "id": "test-5",
+      "name": "骨折風險評估",
+      "category": "other",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "高骨折風險",
+      "interpretation": "決定藥物治療"
+    },
+    {
+      "id": "test-6",
+      "name": "跌倒與肌力評估",
+      "category": "other",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "步態不穩、肌力下降",
+      "interpretation": "安排復健與居家安全"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "止痛、活動指導與跌倒預防",
+      "補充鈣與維生素D不足，評估抗骨鬆藥物",
+      "安排阻力與平衡訓練、居家安全改善"
+    ],
+    "avoid": [
+      "勿長期臥床不活動",
+      "勿只補鈣而忽略高風險藥物治療評估"
+    ],
+    "consultation": [
+      "骨科",
+      "內分泌科",
+      "復健科"
+    ],
+    "disposition": "門診治療與追蹤",
+    "followUp": [
+      "定期DXA與藥物順從性追蹤",
+      "骨折聯絡服務或骨鬆門診"
+    ],
+    "redFlags": [
+      "新發劇烈背痛",
+      "下肢無力",
+      "身高持續下降"
+    ]
+  },
+  "explanation": "骨質疏鬆症常在脆弱性骨折後被發現。治療結合藥物、營養、運動與跌倒預防，以降低再次骨折。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Revised osteoporosis diagnostic criteria and Japanese practice guideline on osteoporosis",
+      "publisher": "Japanese Society for Bone and Mineral Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24369275/",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（AI專家審核，非真人人工醫學審核）。專科視角：骨科／家醫。初審：revise→pass（修正後複審通過）。修正：來源由研討會報導換日本骨鬆指引。理由：停經後身高下降、駝背、脆弱性骨折與低骨密度一致；髓瘤/轉移鑑別適當。"
+  }
+}

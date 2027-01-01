@@ -241,7 +241,8 @@
     "immediate": [
       "立即停用 SGLT2 抑制劑並通知手術與內分泌團隊。",
       "給予含葡萄糖輸液合併胰島素，抑制酮體生成。",
-      "密切監測鉀離子、酸鹼與血糖，治療禁食與感染等誘因。"
+      "密切監測鉀離子、酸鹼與血糖，治療禁食與感染等誘因。",
+      "胰島素前先確認血鉀，低鉀先補鉀再啟動胰島素輸注，避免鉀進一步下降。"
     ],
     "avoid": [
       "不要因血糖不高而排除酮酸中毒",
@@ -273,8 +274,8 @@
       "url": "https://wd.vghtpe.gov.tw/pharm/files/5.4/SGLT2-2.pdf",
       "sourceRegion": "taiwan",
       "evidenceType": "government",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
+      "accessedAt": "2026-12-31",
+      "notes": "AI expert review 2026-12-31：來源與本案診斷方向、關鍵檢查及初始處置原則對應；病例為合成原創。",
       "country": "Taiwan"
     }
   ],
@@ -284,8 +285,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
-  }
+    "status": "ai-expert-reviewed",
+    "notes": "AI expert review 2026-12-31（clinical_expert_reviewer skill，AI 專家角色、非真人醫師）：初審 revise——難度 L2→L3（正常血糖陷阱與含糖輸液＋胰島素決策）；次專科外科改重症；補胰島素前血鉀門檻。修正後複審 pass。",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31"
+  },
+  "difficultyLevel": "L3",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "medication-safety",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

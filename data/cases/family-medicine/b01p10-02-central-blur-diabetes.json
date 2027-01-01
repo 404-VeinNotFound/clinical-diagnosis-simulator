@@ -1,0 +1,304 @@
+{
+  "id": "b01p10-02-central-blur-diabetes",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "糖尿病患者中央視力逐漸模糊",
+  "chiefComplaint": "「我看東西中間霧霧的，直線好像彎掉，換眼鏡也沒有比較清楚。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "ophthalmology",
+  "secondarySpecialties": [
+    "endocrinology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "視力模糊",
+    "糖尿病",
+    "眼底檢查"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      72
+    ],
+    "sex": "any",
+    "background": [
+      "第二型糖尿病多年",
+      "高血壓"
+    ],
+    "medications": [
+      "降血糖藥",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我看東西中間霧霧的，直線好像彎掉，換眼鏡也沒有比較清楚。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        72,
+        88
+      ],
+      "sbp": [
+        132,
+        150
+      ],
+      "dbp": [
+        78,
+        92
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "雙眼中央模糊，右眼較明顯，閱讀困難、直線變彎，無眼痛。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數月逐漸加重，無突然失明或閃光飛蚊暴增。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病多年，近期血糖控制不理想；同時有高血壓。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無眼外傷；家人有糖尿病。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無頭痛、複視或肢體無力。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺聽診無明顯異常，血壓偏高。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無壓痛；眼部外觀無紅腫，瞳孔反應正常。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無局灶神經缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "雙足皮膚完整，無潰瘍。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "cataract",
+      "name": "白內障",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "糖尿病與年齡可造成視力模糊"
+      ],
+      "opposingFeatures": [
+        "通常整體霧化，較少直線彎曲與黃斑積液"
+      ]
+    },
+    {
+      "id": "retinal-vein-occlusion",
+      "name": "視網膜靜脈阻塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "可造成單眼視力下降與黃斑水腫"
+      ],
+      "opposingFeatures": [
+        "眼底常有特定象限出血與靜脈擴張"
+      ]
+    },
+    {
+      "id": "age-related-macular-degeneration",
+      "name": "老年性黃斑部退化",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "中央視力模糊與變形可相似"
+      ],
+      "opposingFeatures": [
+        "需眼底影像區分滲出與糖尿病變化"
+      ]
+    },
+    {
+      "id": "refractive-error",
+      "name": "屈光不正",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "換眼鏡後仍模糊需考慮"
+      ],
+      "opposingFeatures": [
+        "不能解釋視物變形與黃斑部積液"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "diabetic-macular-edema",
+    "name": "糖尿病黃斑部水腫",
+    "englishName": "Diabetic macular edema",
+    "keyClues": [
+      "糖尿病多年且血糖控制不佳",
+      "中央視力模糊與視物變形",
+      "眼底與光學同調斷層顯示黃斑部增厚積液"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "視力與眼壓檢查",
+      "category": "ophthalmology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "矯正視力下降，眼壓在可接受範圍。",
+      "interpretation": "建立治療前基準並排除眼壓問題。"
+    },
+    {
+      "id": "test-2",
+      "name": "散瞳眼底檢查",
+      "category": "ophthalmology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "可見糖尿病視網膜病變與黃斑部滲出。",
+      "interpretation": "支持糖尿病眼部併發症，需視網膜專科分級。"
+    },
+    {
+      "id": "test-3",
+      "name": "光學同調斷層掃描",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "黃斑部增厚並有視網膜內積液。",
+      "interpretation": "直接證實水腫並供追蹤治療反應。"
+    },
+    {
+      "id": "test-4",
+      "name": "糖化血色素與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "糖化血色素偏高，尿蛋白陽性。",
+      "interpretation": "反映全身微血管風險，需整合糖尿病照護。"
+    },
+    {
+      "id": "test-5",
+      "name": "血壓與血脂評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "血壓與血脂控制未達個人目標。",
+      "interpretation": "兩者都會影響視網膜病變進展。"
+    },
+    {
+      "id": "test-6",
+      "name": "螢光眼底血管攝影評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "由眼科依缺血與滲漏判斷是否需要。",
+      "interpretation": "不是每位病人都必須立即進行。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "安排眼科／視網膜專科評估，討論眼內治療與追蹤間隔。",
+      "與家醫或內分泌科檢視血糖、血壓、血脂與腎臟保護計畫。",
+      "教導單眼遮蓋自我檢查視物變形與突然視力變化。"
+    ],
+    "avoid": [
+      "不要只換眼鏡而延誤眼底檢查。",
+      "不要自行使用眼藥水期待消除黃斑積液。"
+    ],
+    "consultation": [
+      "眼科",
+      "內分泌科"
+    ],
+    "disposition": "門診追蹤；若突然視力喪失、大量飛蚊或閃光，立即急診眼科評估。",
+    "followUp": [
+      "依眼科安排回診與影像追蹤。",
+      "定期糖尿病眼底、腎臟與足部篩檢。"
+    ],
+    "redFlags": [
+      "突然單眼視力喪失",
+      "新出現閃光、飛蚊暴增或視野缺損",
+      "眼痛合併噁心嘔吐"
+    ]
+  },
+  "explanation": "糖尿病多年、中央視力模糊與變形，合併黃斑部增厚積液，符合糖尿病黃斑部水腫。處置核心是視網膜專科治療評估，加上長期血糖、血壓、血脂與腎臟風險管理。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Guidelines for the Management of Diabetic Macular Edema by EURETINA",
+      "publisher": "European Society of Retina Specialists",
+      "url": "https://euretina.org/resource/guidelines-for-the-management-of-diabetic-macular-edema-by-the-european-society-of-retina-specialists-euretina/",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「糖尿病黃斑部水腫」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（ophthalmology/endocrinology視角，L2）：初審pass。中央模糊變形、OCT積液與糖尿病病程一致；鑑別含視網膜靜脈阻塞，轉介與全身風險管理安全。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

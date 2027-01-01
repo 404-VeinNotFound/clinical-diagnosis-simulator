@@ -1,0 +1,285 @@
+{
+  "id": "b02p03-15-preterm-vaccine-schedule",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "早產寶寶疫苗時間疑問",
+  "chiefComplaint": "早產兒出院後，家長不確定疫苗要依出生日還是預產期。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "pediatrics",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "screening",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "早產兒",
+    "疫苗時程",
+    "補種"
+  ],
+  "patient": {
+    "ageRange": [
+      0,
+      1
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "門診早產嬰兒生長穩定，家長帶來疫苗紀錄詢問補種。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.5
+      ],
+      "hr": [
+        110,
+        150
+      ],
+      "sbp": [
+        72,
+        102
+      ],
+      "dbp": [
+        42,
+        66
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        30,
+        48
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "早產出生，住院數週後出院。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "目前餵食與體重增加穩定。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "住院期間部分疫苗已接種。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒、呼吸困難或抽搐。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "家長擔心疫苗負擔過重。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定，呼吸平順。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "活動力與肌張力符合矯正年齡。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無疹，注射部位正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p03-15-preterm-vaccine-schedule-d1",
+      "name": "疫苗禁忌症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-15-preterm-vaccine-schedule-d2",
+      "name": "免疫缺陷",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-15-preterm-vaccine-schedule-d3",
+      "name": "急性中重度疾病需延後",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p03-15-preterm-vaccine-schedule-d4",
+      "name": "生長遲緩",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p03-15-preterm-vaccine-schedule-diagnosis",
+    "name": "早產兒依實際年齡接種疫苗之時程決策",
+    "englishName": "Immunization timing by chronological age in preterm infants",
+    "keyClues": [
+      "多數疫苗依實際出生年齡而非矯正年齡接種",
+      "需檢視出生體重、住院期間已接種項目與穩定度",
+      "延遲接種增加感染風險，需補種計畫"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "疫苗紀錄核對",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "部分項目到期未接種。",
+      "interpretation": "制定補種表。"
+    },
+    {
+      "id": "test-2",
+      "name": "生長曲線",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "time": "即時",
+      "result": "體重沿曲線增加。",
+      "interpretation": "整體健康狀態。"
+    },
+    {
+      "id": "test-3",
+      "name": "體溫與感染評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "time": "即時",
+      "result": "無發燒或急性疾病。",
+      "interpretation": "可否接種判斷。"
+    },
+    {
+      "id": "test-4",
+      "name": "出生與住院紀錄",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "確認出生體重、母親HBsAg狀態、住院期間已接種項目與特殊疫苗需求。",
+      "interpretation": "個別化時程。"
+    },
+    {
+      "id": "test-5",
+      "name": "過敏史",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "time": "即時",
+      "result": "無疫苗嚴重過敏史。",
+      "interpretation": "安全性確認。"
+    },
+    {
+      "id": "test-6",
+      "name": "家長衛教評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "time": "即時",
+      "result": "理解接種後發燒處理。",
+      "interpretation": "降低延遲接種。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依實際年齡與紀錄安排到期疫苗",
+      "說明早產兒更需要準時保護與常見反應",
+      "給予書面補種時程與回診日期",
+      "例外個別確認：出生體重低於2000公克者B肝疫苗劑次計算、母親HBsAg陽性者HBIG與疫苗時機，依疾管署規定辦理"
+    ],
+    "disposition": "門診接種後觀察，依時程追蹤生長發展。",
+    "avoid": [
+      "避免以矯正年齡無限期延後所有疫苗",
+      "避免輕微感冒就取消接種評估",
+      "避免把矯正年齡用於延後多數常規疫苗；輪狀病毒等有年齡上限者更不可拖延"
+    ],
+    "consultation": [
+      "小兒科",
+      "新生兒科"
+    ],
+    "followUp": [
+      "下一次疫苗與發展篩檢",
+      "體重與餵食追蹤"
+    ],
+    "redFlags": [
+      "接種後呼吸困難或全身疹",
+      "持續高燒或活動力差",
+      "餵食明顯減少"
+    ]
+  },
+  "explanation": "早產兒疫苗原則上依實際年齡接種；準時保護比等待矯正年齡更能降低感染風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Childhood Immunization Schedule in Taiwan",
+      "publisher": "Taiwan Centers for Disease Control",
+      "url": "https://www.cdc.gov.tw/Uploads/2d89829b-c9a9-4bfb-9f36-ebe02d1f218d.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    },
+    {
+      "title": "B型肝炎免疫球蛋白 Q&A",
+      "publisher": "Taiwan Centers for Disease Control",
+      "url": "https://www.cdc.gov.tw/Category/QAPage/WhgGPa8ifNOZ7i6iFakM3A",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01（AI專家審核，非真人人工醫學審核）。專科視角：小兒科。初審：revise→pass（修正後複審通過）。修正：嬰兒使用成人生命徵象嚴重錯誤；改嬰兒範圍，補低出生體重B肝與HBIG例外。來源：台灣疾管署時程保留並新增疾管署HBIG Q&A。理由：早產兒多數疫苗依實際年齡，例外個別確認。"
+  }
+}

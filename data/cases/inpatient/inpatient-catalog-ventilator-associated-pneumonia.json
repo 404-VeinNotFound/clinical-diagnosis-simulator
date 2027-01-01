@@ -125,29 +125,45 @@
       "id": "inpatient-catalog-ventilator-associated-pneumonia-diff-1",
       "name": "肺水腫",
       "mustNotMiss": false,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "氧合變差、影像浸潤"
+      ],
+      "opposingFeatures": [
+        "新發燒、膿痰與白血球上升指向感染"
+      ]
     },
     {
       "id": "inpatient-catalog-ventilator-associated-pneumonia-diff-2",
       "name": "ARDS進展",
       "mustNotMiss": true,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "氧合變差"
+      ],
+      "opposingFeatures": [
+        "局部膿痰與新浸潤較支持肺炎，仍可並存"
+      ]
     },
     {
       "id": "inpatient-catalog-ventilator-associated-pneumonia-diff-3",
       "name": "肺栓塞",
       "mustNotMiss": true,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "氧合變差、血壓偏低"
+      ],
+      "opposingFeatures": [
+        "發燒膿痰與新浸潤為主，仍須依風險評估"
+      ]
     },
     {
       "id": "inpatient-catalog-ventilator-associated-pneumonia-diff-4",
       "name": "肺出血",
       "mustNotMiss": false,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "氧合變差"
+      ],
+      "opposingFeatures": [
+        "分泌物為膿性而非血性，無血紅素驟降線索"
+      ]
     }
   ],
   "diagnosis": {
@@ -225,7 +241,7 @@
   ],
   "management": {
     "immediate": [
-      "培養後儘早抗生素，依在地抗藥性調整",
+      "培養後儘早抗生素，依 MRSA/綠膿桿菌風險與在地抗藥性選擇，並依培養降階",
       "呼吸器照護 bundle：床頭抬高、口腔照護、鎮靜評估",
       "肺保護通氣與每日拔管評估"
     ],
@@ -267,9 +283,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（非真人醫師）2026-12-31：以 critical-care 視角逐案審核，revise 修正後複審 pass。L4→L3；補齊鑑別特徵與抗藥風險分層。來源為院感監測報告（相鄰）。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "pulmonology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

@@ -1,0 +1,271 @@
+{
+  "id": "b01p02-18-lost-interest",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "什麼都不想做、睡也睡不好",
+  "chiefComplaint": "「以前喜歡的事現在完全沒興趣。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "psychiatry",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "typical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "情緒低落",
+    "失眠"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      55
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「以前喜歡的事現在完全沒興趣。」",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.9
+      ],
+      "hr": [
+        72,
+        84
+      ],
+      "sbp": [
+        110,
+        126
+      ],
+      "dbp": [
+        67,
+        77
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        13,
+        17
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "情緒低落、沒興趣，覺得自己沒用。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "症狀超過兩個月，工作效率下降。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無過去躁症或精神病症狀。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "工作壓力大，支持系統少。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "早醒、食慾差、疲倦。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，情感低落，思緒慢。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無自傷痕跡，活動量低。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "hypothyroidism",
+      "name": "甲狀腺低下",
+      "mustNotMiss": false
+    },
+    {
+      "id": "anemia",
+      "name": "貧血",
+      "mustNotMiss": false
+    },
+    {
+      "id": "bipolar-depression",
+      "name": "雙極性憂鬱",
+      "mustNotMiss": true
+    },
+    {
+      "id": "grief",
+      "name": "哀傷反應",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "major-depressive-disorder",
+    "name": "重度憂鬱症",
+    "englishName": "Major depressive disorder",
+    "keyClues": [
+      "持續情緒低落與快感缺失",
+      "睡眠食慾與專注力改變",
+      "功能受損且無躁症證據"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "憂鬱症狀量表",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "分數達中重度範圍。",
+      "interpretation": "量化嚴重度與追蹤。"
+    },
+    {
+      "id": "test-2",
+      "name": "自殺風險評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "有被動死亡想法，無立即計畫與工具。",
+      "interpretation": "安全計畫不可省略。"
+    },
+    {
+      "id": "test-3",
+      "name": "甲狀腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "正常。",
+      "interpretation": "排除甲狀腺低下。"
+    },
+    {
+      "id": "test-4",
+      "name": "血球與鐵質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無明顯貧血。",
+      "interpretation": "疲倦非貧血主因。"
+    },
+    {
+      "id": "test-5",
+      "name": "物質使用評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "酒精使用增加。",
+      "interpretation": "影響情緒與睡眠。"
+    },
+    {
+      "id": "test-6",
+      "name": "躁症篩檢",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無過去異常高昂或不需睡眠時期。",
+      "interpretation": "降低雙極性可能。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "建立安全計畫與危機聯絡方式",
+      "討論心理治療與藥物治療選項",
+      "處理睡眠、酒精與社會支持",
+      "約定短期回診與危機時聯絡方式，並確認支持者知情（經同意）"
+    ],
+    "disposition": "家醫門診密切追蹤並轉介精神科",
+    "avoid": [
+      "勿只說想開一點",
+      "勿未問自殺想法與計畫"
+    ],
+    "consultation": [
+      "精神科"
+    ],
+    "followUp": [
+      "症狀量表與功能追蹤",
+      "家人支持衛教"
+    ],
+    "redFlags": [
+      "出現自殺計畫或意圖",
+      "無法照顧自己或精神病症狀"
+    ]
+  },
+  "explanation": "持續快感缺失、情緒低落、睡眠食慾與功能改變符合重度憂鬱症；身體檢查與實驗室用來排除模仿疾病。安全評估與持續追蹤是核心。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "accessedAt": "2026-12-31",
+      "evidenceType": "guideline",
+      "publisher": "Frontiers in Psychiatry",
+      "sourceRegion": "taiwan",
+      "title": "A Delphi consensus on clinical features, diagnosis and treatment of major depressive disorder patients with anhedonia amongst psychiatrists in the Asia-Pacific",
+      "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2024.1338063/full"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（非真人人工醫學審核）。專科視角：精神科／家醫。初審：pass（僅微調）。修正：補短期回診與危機聯絡。 理由：快感缺失、情緒低落、睡眠食慾與功能改變逾兩月，符合重度憂鬱症；自殺風險與雙極篩檢完整。"
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "id": "b01p01-aml-leukostasis-risk",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "白血球非常高又喘",
+  "chiefComplaint": "新診斷白血病，白血球很高，現在喘又頭暈。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "hematology-oncology",
+  "secondarySpecialties": [
+    "critical-care",
+    "transfusion-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "急性白血病",
+    "高白血球",
+    "白血球淤滯"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      65
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "新診斷急性白血病者白血球極高，喘、頭暈與牙齦出血。",
+    "vitals": {
+      "temp": [
+        37.8,
+        38.8
+      ],
+      "hr": [
+        110,
+        132
+      ],
+      "sbp": [
+        102,
+        128
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        89,
+        94
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "喘、頭暈、耳鳴，偶有視力模糊。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數週疲倦瘀青，近兩天呼吸變差。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "剛診斷急性骨髓性白血病，尚未化療。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊或接觸病人。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "牙齦出血、骨痛與夜間盜汗。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸急促，血氧偏低，心率快。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "肝脾輕度腫大。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒，無局部無力。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "多處瘀青與牙齦滲血。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b01p01-aml-leukostasis-risk-d1",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-aml-leukostasis-risk-d2",
+      "name": "肺炎敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-aml-leukostasis-risk-d3",
+      "name": "貧血心衰竭",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b01p01-aml-leukostasis-risk-d4",
+      "name": "腦出血",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b01p01-aml-hyperleukocytosis-leukostasis",
+    "name": "急性骨髓性白血病高白血球與白血球淤滯風險",
+    "englishName": "AML with hyperleukocytosis and leukostasis risk",
+    "keyClues": [
+      "白血球極高合併芽細胞",
+      "呼吸困難、頭暈或視力變化提示淤滯",
+      "腫瘤溶解與凝血異常風險並存"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "CBC與血液抹片",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球極高，芽細胞比例高，血小板低。",
+      "interpretation": "需立即血液科處置。"
+    },
+    {
+      "id": "test-2",
+      "name": "凝血與纖維蛋白原",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "凝血時間延長，纖維蛋白原下降。",
+      "interpretation": "評估瀰漫性血管內凝血。"
+    },
+    {
+      "id": "test-3",
+      "name": "腫瘤溶解檢驗",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "尿酸、鉀與磷上升，鈣偏低。",
+      "interpretation": "化療前後均需預防與監測。"
+    },
+    {
+      "id": "test-4",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "雙肺浸潤，無大量積液。",
+      "interpretation": "淤滯、感染或出血皆可能。"
+    },
+    {
+      "id": "test-5",
+      "name": "血氣與乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "低氧，乳酸上升。",
+      "interpretation": "器官灌流與氧合受影響。"
+    },
+    {
+      "id": "test-6",
+      "name": "血型與交叉配血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "已備血，血小板需求評估中。",
+      "interpretation": "輸血需與血液科協調，避免加重黏稠度。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即監測氧合與神經狀態，會診血液科與重症科",
+      "積極輸液並預防腫瘤溶解，儘速安排降白血球治療評估",
+      "矯正凝血與血小板問題，輸紅血球前先與專科討論黏稠度風險"
+    ],
+    "disposition": "轉加護或血液科高監測病房；呼吸或神經惡化立即升級支持。",
+    "avoid": [
+      "避免未評估就大量輸紅血球",
+      "避免延誤化療或白血球分離術評估"
+    ],
+    "consultation": [
+      "血液腫瘤科",
+      "重症醫學科",
+      "輸血醫學科"
+    ],
+    "followUp": [
+      "追蹤血球、凝血與腫瘤溶解指標",
+      "感染預防與口腔出血衛教"
+    ],
+    "redFlags": [
+      "意識下降、抽搐或視力喪失",
+      "血氧惡化或咳血",
+      "大量出血與尿量減少"
+    ]
+  },
+  "explanation": "高白血球合併呼吸或神經症狀是急症；處置需同時處理淤滯、凝血、腫瘤溶解與感染風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "JSH practical guidelines for hematological malignancies, 2023: I. Leukemia-1. Acute myeloid leukemia (AML)",
+      "publisher": "Japanese Society of Hematology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38483689/",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (血液腫瘤／重症 perspective; not human review): pass. 高風險複審通過。淤滯、DIC、腫瘤溶解並行，輸紅血球黏稠度警示正確。Difficulty L2 / hematology-oncology appropriate."
+  }
+}

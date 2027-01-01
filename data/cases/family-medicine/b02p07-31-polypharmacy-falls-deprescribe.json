@@ -1,0 +1,275 @@
+{
+  "id": "b02p07-31-polypharmacy-falls-deprescribe",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "吃很多藥，最近常跌倒",
+  "chiefComplaint": "長者服用安眠、止痛與降壓藥，夜間起床跌倒。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "geriatrics",
+    "pharmacy"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "medication-related",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "多重用藥",
+    "跌倒",
+    "減藥"
+  ],
+  "patient": {
+    "ageRange": [
+      75,
+      90
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "長者服用安眠、止痛與降壓藥，夜間起床跌倒。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "三個月跌倒兩次，多在夜間如廁。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "頭暈、口乾、便秘與嗜睡。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、失眠、膝痛，藥物十種。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "獨居，使用助行器不規律。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛心悸，記憶稍差。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "躺臥血壓132/78，站立下降至106/64，心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，步態不穩。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "膝部瘀青，無骨折徵象。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p07-31-polypharmacy-falls-deprescribe-d1",
+      "name": "心律不整暈厥",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-31-polypharmacy-falls-deprescribe-d2",
+      "name": "中風",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-31-polypharmacy-falls-deprescribe-d3",
+      "name": "貧血",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p07-31-polypharmacy-falls-deprescribe-d4",
+      "name": "帕金森氏症",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p07-31-polypharmacy-falls-deprescribe-dx",
+    "name": "多重用藥與跌倒之減藥評估",
+    "englishName": "Polypharmacy and falls: deprescribing assessment",
+    "keyClues": [
+      "鎮靜與抗膽鹼藥物負荷高",
+      "姿勢性低血壓與夜尿",
+      "跌倒骨折風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "用藥核對",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "安眠藥、抗組織胺、鴉片類止痛與多種降壓藥。",
+      "interpretation": "高風險藥物需減量。"
+    },
+    {
+      "id": "test-2",
+      "name": "姿勢血壓與心電圖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "姿勢性低血壓，心律正常。",
+      "interpretation": "跌倒機轉。"
+    },
+    {
+      "id": "test-3",
+      "name": "血球與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輕度貧血，鈉正常。",
+      "interpretation": "評估其他原因。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "eGFR下降。",
+      "interpretation": "藥物劑量調整。"
+    },
+    {
+      "id": "test-5",
+      "name": "認知與憂鬱評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "輕度認知下降。",
+      "interpretation": "抗膽鹼負荷影響。"
+    },
+    {
+      "id": "test-6",
+      "name": "居家安全評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "夜間照明不足、地毯多。",
+      "interpretation": "環境介入。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "藥師共同核對，逐步減停鎮靜/抗膽鹼藥物並調整降壓時機",
+      "物理治療、助行器、夜間照明與如廁安全計畫",
+      "衛教減藥戒斷症狀與跌倒紀錄"
+    ],
+    "disposition": "家庭醫學門診追蹤，必要時老年醫學轉介。",
+    "avoid": [
+      "避免突然停用長期安眠藥造成戒斷",
+      "避免新增藥物治療藥物副作用"
+    ],
+    "consultation": [
+      "藥師",
+      "老年醫學科",
+      "物理治療師"
+    ],
+    "followUp": [
+      "兩週後血壓、睡眠與跌倒追蹤",
+      "藥物清單定期回顧"
+    ],
+    "redFlags": [
+      "跌倒受傷、頭痛嘔吐",
+      "暈厥、胸痛或心悸",
+      "意識混亂或無法排尿"
+    ]
+  },
+  "explanation": "長者跌倒常是多重用藥、姿勢低血壓與環境共同造成，系統性減藥與安全介入可降低風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The updated PIM-Taiwan criteria: a list of potentially inappropriate medications in older people",
+      "publisher": "Therapeutic Advances in Chronic Disease (Taiwan expert consensus)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6779000/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer)"
+    ],
+    "notes": "AI expert review 2027-01-01: revise (source, BP consistency) fixed and re-reviewed, pass. See docs/reviews/batch-02-part-07.md. Not human-reviewed."
+  }
+}

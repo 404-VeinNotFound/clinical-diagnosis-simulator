@@ -1,0 +1,275 @@
+{
+  "id": "b01p01-inpatient-iron-deficiency-transfusion",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院貧血要不要輸血",
+  "chiefComplaint": "住院檢查發現血紅素低，但沒有喘，家人問要不要輸血。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "gastroenterology",
+    "hematology-oncology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "貧血",
+    "輸血門檻",
+    "缺鐵"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      85
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院發現缺鐵性貧血，血流動力穩定但糞便潛血陽性。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        88,
+        110
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "疲倦，活動稍喘，無胸痛。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "住院檢查發現貧血，近月食慾差。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、心臟病，使用抗血小板藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "飲食少肉，長期止痛藥。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "大便顏色深，無嘔血。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心率稍快，血壓穩定，血氧正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "上腹輕壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "結膜蒼白，無黃疸。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b01p01-inpatient-iron-deficiency-transfusion-d1",
+      "name": "活動性胃腸道出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-inpatient-iron-deficiency-transfusion-d2",
+      "name": "急性冠心症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-inpatient-iron-deficiency-transfusion-d3",
+      "name": "慢性腎病貧血",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b01p01-inpatient-iron-deficiency-transfusion-d4",
+      "name": "骨髓增生不良",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b01p01-inpatient-iron-deficiency-transfusion-threshold",
+    "name": "住院缺鐵性貧血的輸血與病因追蹤決策",
+    "englishName": "Inpatient iron deficiency anemia: transfusion and cause evaluation",
+    "keyClues": [
+      "缺鐵性貧血但血流動力穩定",
+      "輸血需看症狀、出血與心肺共病",
+      "病因追蹤不可被輸血取代"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "CBC趨勢與網狀紅血球",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素低但穩定，小球性。",
+      "interpretation": "無快速下降。"
+    },
+    {
+      "id": "test-2",
+      "name": "鐵蛋白與轉鐵蛋白飽和度",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "缺鐵明確。",
+      "interpretation": "補鐵與病因追蹤。"
+    },
+    {
+      "id": "test-3",
+      "name": "糞便潛血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "陽性。",
+      "interpretation": "胃腸道失血可能。"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖與肌鈣蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無缺血變化。",
+      "interpretation": "輸血門檻評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "腎功能與B12葉酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "腎功能輕度下降，B12正常。",
+      "interpretation": "多重原因評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "胃腸鏡風險評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "抗血小板藥與心臟病需協調。",
+      "interpretation": "檢查時機決策。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先評估活動性出血、症狀與血紅素趨勢，再決定輸血",
+      "補鐵並安排胃腸道病因追蹤，調整傷胃藥物",
+      "與心臟科協調抗血小板藥與內視鏡時機"
+    ],
+    "disposition": "一般病房觀察；血紅素快速下降、胸痛或血壓不穩需輸血與急診處置。",
+    "avoid": [
+      "避免只看單一血紅素數字輸血",
+      "避免輸血後取消病因追蹤"
+    ],
+    "consultation": [
+      "肝膽胃腸科",
+      "血液科",
+      "心臟科"
+    ],
+    "followUp": [
+      "追蹤血紅素與鐵質反應",
+      "出院後內視鏡與飲食衛教"
+    ],
+    "redFlags": [
+      "嘔血、黑便增加或昏厥",
+      "胸痛、喘加重",
+      "血壓下降"
+    ]
+  },
+  "explanation": "穩定缺鐵性貧血不必然需要輸血；症狀、出血速度與心肺共病決定門檻，病因追蹤仍是核心。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Red Blood Cell Transfusion: 2023 AABB International Guidelines",
+      "publisher": "AABB / JAMA / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37824153/",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (輸血／胃腸 perspective; not human review): revise→pass. 來源為 2013 缺鐵文未涵蓋輸血門檻；換 AABB 2023。穩定病人限制性輸血、症狀與共病決策，病因追蹤不取消。Difficulty L2 / family-medicine appropriate."
+  }
+}

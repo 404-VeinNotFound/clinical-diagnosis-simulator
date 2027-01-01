@@ -29,7 +29,7 @@
     "vitals": {
       "temp": [
         36.4,
-        37.0
+        37
       ],
       "hr": [
         68,
@@ -116,7 +116,7 @@
     {
       "id": "family-medicine-catalog-pain-chronic-low-back-nonspecific-diff-1",
       "name": "椎間盤突出",
-      "mustNotMiss": true,
+      "mustNotMiss": false,
       "supportingFeatures": [],
       "opposingFeatures": []
     },
@@ -137,7 +137,7 @@
     {
       "id": "family-medicine-catalog-pain-chronic-low-back-nonspecific-diff-4",
       "name": "發炎性脊椎炎",
-      "mustNotMiss": true,
+      "mustNotMiss": false,
       "supportingFeatures": [],
       "opposingFeatures": []
     }
@@ -245,8 +245,8 @@
       "url": "https://wd.vghtpe.gov.tw/pmr/Fpage.action?muid=1195&fid=705",
       "sourceRegion": "taiwan",
       "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、鑑別檢查與原則性處置；病例內容為原創合成，未複製原文。"
+      "accessedAt": "2026-12-31",
+      "notes": "AI expert review 2026-12-31：來源與本案診斷方向、關鍵檢查及初始處置原則對應；病例為合成原創。"
     }
   ],
   "provenance": {
@@ -255,9 +255,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為虛構合成，不含真實個人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "notes": "AI expert review 2026-12-31（clinical_expert_reviewer skill，AI 專家角色、非真人醫師）：初審 revise——專科改家醫為主；椎間盤突出與發炎性脊椎炎非 must-not-miss（馬尾症候群紅旗已於 redFlags 呈現）；無紅旗不常規 MRI、保持活動正確。修正後複審 pass。",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L1",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "orthopedics"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

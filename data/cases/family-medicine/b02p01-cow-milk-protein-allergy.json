@@ -1,0 +1,277 @@
+{
+  "id": "b02p01-cow-milk-protein-allergy",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "嬰兒血絲便與濕疹",
+  "chiefComplaint": "3個月嬰兒喝配方奶後大便帶血絲、濕疹，精神食慾尚可。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "pediatrics",
+  "secondarySpecialties": [
+    "allergy-immunology",
+    "gastroenterology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "牛奶蛋白過敏",
+    "嬰兒血便",
+    "濕疹"
+  ],
+  "patient": {
+    "ageRange": [
+      0,
+      1
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家醫門診中媽媽很焦慮，問是否要換水解奶粉或停母乳。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        110,
+        140
+      ],
+      "sbp": [
+        70,
+        95
+      ],
+      "dbp": [
+        40,
+        60
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        30,
+        45
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "大便帶血絲與黏液，臉部濕疹，偶吐奶。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "換配方奶兩週後開始，精神食慾佳。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "足月出生，體重成長沿曲線。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "母親飲食含乳製品，嬰兒混合餵養。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒、腹脹或膽汁性嘔吐。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定，無脫水。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無腫塊。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，活動力佳。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "臉頰濕疹，肛門周圍輕微紅，無裂傷出血點。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p01-cow-milk-protein-allergy-d1",
+      "name": "肛裂",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-cow-milk-protein-allergy-d2",
+      "name": "感染性腸炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-cow-milk-protein-allergy-d3",
+      "name": "腸套疊",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-cow-milk-protein-allergy-d4",
+      "name": "壞死性腸炎",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p01-cow-milk-protein-allergy-dx",
+    "name": "嬰兒牛奶蛋白過敏（食物蛋白誘發直腸結腸炎）",
+    "englishName": "Cow's milk protein allergy in infancy",
+    "keyClues": [
+      "嬰兒血絲便合併濕疹，整體狀況良好",
+      "與牛奶蛋白攝取時間相關",
+      "排除飲食後改善、再挑戰復發支持診斷"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "生長曲線",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "體重沿百分位成長。",
+      "interpretation": "整體營養尚可，降低重症可能。"
+    },
+    {
+      "id": "test-2",
+      "name": "糞便檢查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "潛血陽性，無病原檢出。",
+      "interpretation": "支持發炎而非感染。"
+    },
+    {
+      "id": "test-3",
+      "name": "血液檢查",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血紅素正常，嗜酸性球輕度上升。",
+      "interpretation": "無明顯貧血。"
+    },
+    {
+      "id": "test-4",
+      "name": "飲食紀錄",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "症狀與配方奶及母親乳製品攝取相關。",
+      "interpretation": "協助排除飲食設計。"
+    },
+    {
+      "id": "test-5",
+      "name": "腹部超音波評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無腹痛腫塊，未安排急診超音波。",
+      "interpretation": "目前不支持腸套疊，但衛教警訊。"
+    },
+    {
+      "id": "test-6",
+      "name": "過敏檢測判讀",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "特異性IgE不一定陽性。",
+      "interpretation": "非IgE媒介型不能只靠抽血排除。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "在兒科指導下進行2–4週牛奶蛋白排除（母親排除乳製品或使用深度水解配方），再計畫性再挑戰確認",
+      "衛教部分水解配方不適合治療已確診過敏",
+      "濕疹皮膚護理與營養追蹤，確保鈣質攝取",
+      "母親排除乳製品期間補充鈣與維生素D並追蹤營養"
+    ],
+    "disposition": "門診追蹤生長與症狀，警訊出現立即急診。",
+    "avoid": [
+      "避免未經指導長期多種食物排除造成營養不足",
+      "避免只靠過敏抽血診斷或排除",
+      "避免忽略腸套疊等急腹症警訊"
+    ],
+    "consultation": [
+      "小兒科",
+      "小兒腸胃科",
+      "營養師"
+    ],
+    "followUp": [
+      "追蹤體重、血便與濕疹",
+      "依年齡計畫牛奶再引入評估"
+    ],
+    "redFlags": [
+      "陣發性哭鬧、嘔吐、果醬便",
+      "發燒、腹脹、精神差",
+      "體重不增或脫水"
+    ]
+  },
+  "explanation": "狀況良好的嬰兒血絲便合併濕疹要想到牛奶蛋白過敏；診斷靠排除與再挑戰，治療需兼顧營養與母親飲食負擔。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Allergic Colitis in Infants Related to Cow's Milk: Clinical Characteristics, Pathologic Changes, and Immunologic Findings",
+      "publisher": "Pediatrics and Neonatology（國立成功大學醫學院附設醫院）",
+      "url": "https://www.pediatr-neonatol.com/article/S1875-9572(12)00181-7/pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (小兒腸胃／過敏 perspective; not human review): revise→pass. 來源為診所衛教頁；換成大嬰兒牛奶相關過敏性結腸炎研究，補母親排除飲食鈣/維生素D。狀況良好嬰兒血絲便、排除再挑戰、深度水解與部分水解不治療、IgE可陰性正確。Difficulty L3 / pediatrics appropriate."
+  }
+}

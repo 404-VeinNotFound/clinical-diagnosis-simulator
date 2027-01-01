@@ -1,0 +1,277 @@
+{
+  "id": "b02p01-drug-qt-prolongation",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院中多藥併用後心電圖異常",
+  "chiefComplaint": "78歲女性肺炎住院，使用抗生素與止吐藥後心電圖QTc延長。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "pharmacy",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "QT延長",
+    "用藥安全",
+    "心律不整"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      90
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病房護理師發現監測心電圖QT間期變長，病人血鉀偏低。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        55,
+        80
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "無胸痛，偶心悸與頭暈。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "肺炎住院第三天，新增抗生素、止吐與安眠藥後發現。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "心衰竭、慢性腎病，服用利尿劑與抗憂鬱藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無家族猝死史。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾差，腹瀉一天。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象尚穩，心律規則，肺部囉音減少。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "下肢輕度水腫，皮膚無疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p01-drug-qt-prolongation-d1",
+      "name": "先天性長QT症候群",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-drug-qt-prolongation-d2",
+      "name": "心肌缺血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-drug-qt-prolongation-d3",
+      "name": "電解質異常致心律不整",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-drug-qt-prolongation-d4",
+      "name": "甲狀腺功能低下",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p01-drug-qt-prolongation-dx",
+    "name": "藥物誘發QT延長與尖端扭轉風險",
+    "englishName": "Drug-induced QT prolongation with torsades risk",
+    "keyClues": [
+      "多種QT延長藥物併用",
+      "高齡、腎功能不佳與低血鉀增加風險",
+      "QTc>500ms或增加>60ms屬嚴重延長"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "12導程心電圖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "QTc 540ms，較入院增加約80ms。",
+      "interpretation": "嚴重QT延長，尖端扭轉風險高。"
+    },
+    {
+      "id": "test-2",
+      "name": "電解質與鎂離子",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血鉀3.0、血鎂偏低。",
+      "interpretation": "需立即矯正至安全範圍。"
+    },
+    {
+      "id": "test-3",
+      "name": "用藥核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "併用多種已知延長QT藥物，含抗生素與精神科藥物。",
+      "interpretation": "藥物交互作用為主要可修正原因。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升。",
+      "interpretation": "藥物清除下降，加重蓄積。"
+    },
+    {
+      "id": "test-5",
+      "name": "心臟監測",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "連續監測未見尖端扭轉，偶有心室早期收縮。",
+      "interpretation": "需持續監測至QT恢復。"
+    },
+    {
+      "id": "test-6",
+      "name": "甲狀腺與鈣離子",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "鈣離子正常，甲狀腺功能待回。",
+      "interpretation": "排除其他QT延長原因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用或替換非必要的QT延長藥物，與藥師逐項核對交互作用",
+      "矯正低血鉀、低血鎂並連續心電監測，備妥鎂劑與除顫設備",
+      "若發生尖端扭轉依急救流程處理並會診心臟科",
+      "若發生尖端扭轉：立即鎂劑與除顫準備、矯正血鉀至安全範圍，避免amiodarone等延長QT的抗心律不整藥"
+    ],
+    "disposition": "轉入有心電監測的病房或加護病房，至QTc明顯改善。",
+    "avoid": [
+      "避免再加入其他QT延長藥物止吐或鎮靜",
+      "避免只補鉀不檢視藥物清單",
+      "避免在QT未恢復時出院"
+    ],
+    "consultation": [
+      "心臟科",
+      "藥師",
+      "感染科"
+    ],
+    "followUp": [
+      "出院用藥清單標註QT風險藥物",
+      "門診複查心電圖與電解質"
+    ],
+    "redFlags": [
+      "暈厥、心悸或抽搐",
+      "QTc持續延長或出現心室心律不整",
+      "血鉀再次下降"
+    ]
+  },
+  "explanation": "住院病人QT延長常是多藥併用、電解質異常與腎功能不佳疊加的結果；決策核心是停藥、矯正電解質與監測，而非只盯單一數值。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Exploring the link between antipsychotic and antidepressant use and severe QT prolongation",
+      "publisher": "PubMed（台灣多中心研究）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41397500/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (心臟／藥學／重症 perspective; not human review): revise→pass. 補尖端扭轉處置細節：鎂劑與除顫優先、避免amiodarone等延長QT抗心律不整藥；來源台灣多中心嚴重QT研究直接對應保留。多藥併用、CKD、腹瀉低鉀低鎂疊加的住院用藥安全決策，與既有雙藥QT案決策點不同。Difficulty L2 / cardiology appropriate."
+  }
+}

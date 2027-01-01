@@ -1,0 +1,273 @@
+{
+  "id": "b01p03-20-dengue-warning",
+  "version": 1,
+  "setting": "emergency",
+  "title": "登革熱合併警示徵象",
+  "chiefComplaint": "高燒退了卻肚子痛、一直吐、牙齦出血",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "登革熱",
+    "傳染病"
+  ],
+  "patient": {
+    "ageRange": [
+      24,
+      64
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "高燒退了卻肚子痛、一直吐、牙齦出血",
+    "vitals": {
+      "temp": [
+        36,
+        37.4
+      ],
+      "hr": [
+        104,
+        126
+      ],
+      "sbp": [
+        100,
+        118
+      ],
+      "dbp": [
+        68,
+        86
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "高燒、眼窩痛、肌肉痠痛後退燒"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "第五天腹痛、持續嘔吐、牙齦出血"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無慢性病"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "住家附近有登革熱病例，蚊蟲多"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "疲倦、食慾差、尿量減少"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心搏過速，肺部清晰"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部壓痛，肝臟輕微腫大"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但倦怠"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚潮紅與點狀出血，束臂試驗陽性"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "influenza",
+      "name": "流感",
+      "mustNotMiss": false
+    },
+    {
+      "id": "leptospirosis",
+      "name": "鉤端螺旋體病",
+      "mustNotMiss": false
+    },
+    {
+      "id": "scrub-typhus",
+      "name": "恙蟲病",
+      "mustNotMiss": false
+    },
+    {
+      "id": "sepsis",
+      "name": "敗血症",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "dengue",
+    "name": "登革熱合併警示徵象",
+    "englishName": "Dengue with Warning Signs",
+    "keyClues": [
+      "流行地區蚊蟲暴露與高燒",
+      "退燒期腹痛嘔吐與出血傾向",
+      "血小板下降與血比容上升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "登革熱檢驗",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "NS1或抗體依病程陽性",
+      "interpretation": "支持診斷並需通報評估"
+    },
+    {
+      "id": "test-2",
+      "name": "血球與血比容",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血小板下降、血比容上升",
+      "interpretation": "血漿滲漏警訊"
+    },
+    {
+      "id": "test-3",
+      "name": "肝腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肝酵素上升",
+      "interpretation": "器官影響"
+    },
+    {
+      "id": "test-4",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "膽囊壁增厚、少量腹水",
+      "interpretation": "血漿滲漏"
+    },
+    {
+      "id": "test-5",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "需追蹤出血風險",
+      "interpretation": "嚴重登革熱評估"
+    },
+    {
+      "id": "test-6",
+      "name": "血壓與尿量監測",
+      "category": "other",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "脈壓稍窄、尿量減少",
+      "interpretation": "警示期需密切監測是否進展休克"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依病程密切監測生命徵象、血比容與尿量",
+      "謹慎補液並評估住院",
+      "通報與防蚊隔離衛教，避免再被蚊叮咬傳播"
+    ],
+    "avoid": [
+      "避免使用可能增加出血風險的止痛藥",
+      "勿只因退燒就認為已痊癒"
+    ],
+    "consultation": [
+      "感染科",
+      "急診醫學科"
+    ],
+    "disposition": "住院觀察警示期",
+    "followUp": [
+      "清除孳生源",
+      "家人發燒篩檢衛教"
+    ],
+    "redFlags": [
+      "血壓下降",
+      "大量出血",
+      "意識改變"
+    ]
+  },
+  "explanation": "登革熱危險期常在退燒前後，血漿滲漏可導致休克。腹痛、持續嘔吐、出血與血比容上升是重要警示。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "登革熱臨床症狀、診斷與治療",
+      "publisher": "衛生福利部疾病管制署",
+      "url": "https://www.cdc.gov.tw/Uploads/files/201608/674662bb-1b84-4214-bfbc-d5a76295cc84.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（AI專家審核，非真人人工醫學審核）。專科視角：感染科（高風險）。初審：revise→pass（修正後複審通過）。修正：休克級血壓與警示徵象標題不一致，修正為警示期未休克；來源換疾管署臨床手冊。理由：退燒期腹痛嘔吐、牙齦出血、血小板降與血比容升符合警示徵象；避免NSAID正確。"
+  }
+}

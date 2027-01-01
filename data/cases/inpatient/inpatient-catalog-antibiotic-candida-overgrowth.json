@@ -123,22 +123,46 @@
     {
       "id": "inpatient-catalog-antibiotic-candida-overgrowth-diff-1",
       "name": "細菌菌血症",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "血培養酵母菌與導管／TPN 背景較支持念珠菌血流感染"
+      ]
     },
     {
       "id": "inpatient-catalog-antibiotic-candida-overgrowth-diff-2",
       "name": "導管感染",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "血培養酵母菌與導管／TPN 背景較支持念珠菌血流感染"
+      ]
     },
     {
       "id": "inpatient-catalog-antibiotic-candida-overgrowth-diff-3",
       "name": "腹腔膿瘍",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "血培養酵母菌與導管／TPN 背景較支持念珠菌血流感染"
+      ]
     },
     {
       "id": "inpatient-catalog-antibiotic-candida-overgrowth-diff-4",
       "name": "藥物熱",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "血培養酵母菌與導管／TPN 背景較支持念珠菌血流感染"
+      ]
     }
   ],
   "diagnosis": {
@@ -219,7 +243,8 @@
     "immediate": [
       "依感染科建議儘早開始抗黴菌治療並做菌種鑑定與藥敏",
       "評估拔除或更換中心導管，減少不必要 TPN 暴露",
-      "重複血培養確認清除並安排眼科檢查"
+      "重複血培養確認清除並安排眼科檢查",
+      "若中心導管為疑似來源且可安全移除，應儘早拔除；每日或隔日重複血培養至清除，療程由感染科依清除日與深部感染評估"
     ],
     "disposition": "住院病房監測，血流動力不穩則轉加護單位",
     "avoid": [
@@ -259,9 +284,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "clinical_expert_reviewer (AI expert, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "獨立 AI 專家逐案審核（非真人人工醫學審核）：初審 revise 項目已修正並複審通過，詳見 docs/reviews/existing-part-10.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

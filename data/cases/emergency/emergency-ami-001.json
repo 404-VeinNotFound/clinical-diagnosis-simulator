@@ -2,9 +2,9 @@
   "id": "emergency-ami-001",
   "version": 1,
   "setting": "emergency",
-  "title": "急性心肌梗塞",
+  "title": "壓迫性胸痛冒冷汗、放射至左肩與下巴",
   "chiefComplaint": "「醫生…我胸口好像被大石頭壓住一樣非常悶痛，還一直冒冷汗，痛到左邊肩膀跟下巴都麻麻的！」",
-  "difficulty": "intermediate",
+  "difficulty": "foundation",
   "targetRoles": [
     "physician",
     "nurse",
@@ -115,17 +115,17 @@
     {
       "id": "pe",
       "name": "肺栓塞",
-      "mustNotMiss": false
+      "mustNotMiss": true
     },
     {
       "id": "pneumothorax",
       "name": "自發性氣胸",
-      "mustNotMiss": false
+      "mustNotMiss": true
     },
     {
       "id": "ppu",
       "name": "消化性潰瘍穿孔",
-      "mustNotMiss": false
+      "mustNotMiss": true
     },
     {
       "id": "pancreatitis",
@@ -151,7 +151,7 @@
       "priority": "optional",
       "cost": 15,
       "result": "WBC 10,800 /μL，Hb 14.1 g/dL，血小板正常。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "白血球輕升可見於心肌壞死與壓力反應，非診斷依據。"
     },
     {
       "id": "biochem",
@@ -160,7 +160,7 @@
       "priority": "essential",
       "cost": 20,
       "result": "【危險值】Troponin-I 3.85 ng/mL (↑↑↑)，CK-MB 42 U/L (↑↑)，血糖 156 mg/dL。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "interpretation": "心肌肌鈣蛋白顯著上升支持心肌損傷；STEMI 不需等酵素才啟動再灌流。"
     },
     {
       "id": "urine",
@@ -169,7 +169,7 @@
       "priority": "optional",
       "cost": 15,
       "result": "尿液檢查無明顯異常。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "無助於急性胸痛鑑別，屬低價值檢查。"
     },
     {
       "id": "ecg",
@@ -178,7 +178,7 @@
       "priority": "essential",
       "cost": 15,
       "result": "【異常】12 導程心電圖顯示 V2-V5 導程明顯 ST 節段上升 (ST-segment elevation) 合併對應導程 ST 下降。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "interpretation": "前壁導程 ST 上升合併對應壓低，符合前壁 STEMI，需立即啟動再灌流。"
     },
     {
       "id": "cxr",
@@ -187,7 +187,7 @@
       "priority": "optional",
       "cost": 20,
       "result": "心臟略微擴大，雙側肺門血管紋路輕微增加，無氣胸或縱膈腔變寬。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "無縱膈腔變寬或氣胸，降低主動脈剝離與氣胸可能，但不可延誤再灌流。"
     },
     {
       "id": "imaging",
@@ -196,38 +196,69 @@
       "priority": "essential",
       "cost": 25,
       "result": "【床邊心臟超音波】左心室前壁收縮運動明顯減弱 (Anterior wall hypokinesia)。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "interpretation": "前壁運動減弱與 ECG 區域一致；不可因等待超音波延誤心導管。"
     }
   ],
   "management": {
     "immediate": [
-      "立即給予氧氣、雙重抗血小板藥物 (Aspirin + P2Y12 抑制劑)、肝素抗凝血，並於黃金時間內啟動緊急心導管冠狀動脈介入治療 (Primary PCI)。"
+      "立即 12 導程 ECG、監測與靜脈通路，啟動 STEMI 再灌流流程（primary PCI 優先）。",
+      "依流程給予 aspirin 與抗血小板／抗凝治療（先確認過敏與出血風險），疼痛與低氧依評估處理。",
+      "緊急會診心臟內科／心導管團隊，記錄發作與到院時間。"
     ],
-    "avoid": [],
+    "avoid": [
+      "不要等待 troponin 結果才啟動再灌流",
+      "血壓偏低或疑右心室梗塞時避免貿然給硝酸鹽類",
+      "不要常規給氧於血氧正常者"
+    ],
     "consultation": [
       "心臟內科"
     ],
-    "disposition": "待依新版玩法與臨床 review 補齊",
-    "followUp": [],
+    "disposition": "緊急心導管再灌流後入住加護／冠心病照護單位",
+    "followUp": [
+      "二級預防藥物與心臟復健評估",
+      "追蹤左心室功能、血脂血糖與戒菸"
+    ],
     "redFlags": [
-      "典型壓迫性胸痛放射至左肩/下巴並伴隨冒冷汗",
-      "心電圖呈現 V2-V5 ST 節段上升 (STEMI)",
-      "心肌酵素 Troponin-I 顯著飆升"
+      "胸痛持續或再發",
+      "血壓下降、喘或意識改變",
+      "心律不整或心跳停止徵象"
     ]
   },
-  "explanation": "急性心肌梗塞多因冠狀動脈粥狀硬化斑塊破裂形成血栓，導致心肌急性缺血壞死。三高與抽菸為主要危險因子。",
+  "explanation": "典型壓迫性胸痛放射至左肩與下巴、冒冷汗，ECG 前壁 ST 上升合併對應壓低，符合前壁 STEMI。肺栓塞、氣胸與潰瘍穿孔為 must-not-miss 鑑別，但 ECG 區域性變化指向冠狀動脈急性阻塞。處置核心是立即再灌流，不等待 troponin。",
   "scoring": {
     "actionPoints": 100
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "ACC, AHA Issue New Acute Coronary Syndromes Guideline (Press Release)",
+      "publisher": "American College of Cardiology",
+      "url": "https://www.acc.org/About-ACC/Press-Releases/2025/02/28/17/51/ACC-AHA-Issue-New-Acute-Coronary-Syndromes-Guideline",
+      "sourceRegion": "us",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
   "provenance": {
     "origin": "migrated-prototype",
-    "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
+    "transformationNotes": "由單檔 HTML 原型自動遷移後經 AI 專家審核修訂（2026-12-31）；來源已補，病例為合成原創敘述，非真人人工醫學 review。",
     "deidentified": true
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill) — not a human physician"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：revise 後複審 pass。非真人醫師人工審核。"
+  },
+  "difficultyLevel": "L1",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

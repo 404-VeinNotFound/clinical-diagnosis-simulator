@@ -1,0 +1,278 @@
+{
+  "id": "b02p03-20-arni-switch-hypotension",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "心衰換藥後血壓偏低",
+  "chiefComplaint": "住院心衰改善，換藥後頭暈血壓低。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "nephrology",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心臟衰竭",
+    "ARNI",
+    "藥物安全"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      80
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院病人射出分率降低，計畫轉換至血管收縮素受體腦啡肽酶抑制劑。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37
+      ],
+      "hr": [
+        68,
+        90
+      ],
+      "sbp": [
+        94,
+        112
+      ],
+      "dbp": [
+        58,
+        72
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "呼吸喘住院，利尿後改善。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "長期服ACE抑制劑與乙型阻斷劑。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "站起頭暈，無胸痛。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無嘴唇舌頭腫脹或呼吸困難。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "近期食慾差。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏低，心率正常，肺部囉音減少。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "下肢水腫改善。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚溫暖，無疹或腫脹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p03-20-arni-switch-hypotension-d1",
+      "name": "心因性休克",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-20-arni-switch-hypotension-d2",
+      "name": "脫水性低血壓",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p03-20-arni-switch-hypotension-d3",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-20-arni-switch-hypotension-d4",
+      "name": "血管性水腫",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p03-20-arni-switch-hypotension-diagnosis",
+    "name": "射出分率降低心衰ARNI轉換與低血壓腎功能監測",
+    "englishName": "ARNI switch with hypotension and renal monitoring in HFrEF",
+    "keyClues": [
+      "轉換前需確認ACE抑制劑洗脫期以降低血管性水腫風險",
+      "低血壓、腎功能與鉀離子決定劑量調整",
+      "心衰藥物優化需長期追蹤而非住院一次完成"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血壓姿勢變化",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "站立血壓下降並頭暈。",
+      "interpretation": "劑量調整依據。"
+    },
+    {
+      "id": "test-2",
+      "name": "腎功能與鉀",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "肌酸酐輕升，鉀正常。",
+      "interpretation": "藥物安全。"
+    },
+    {
+      "id": "test-3",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "time": "即時",
+      "result": "射出分率降低。",
+      "interpretation": "治療適應症。"
+    },
+    {
+      "id": "test-4",
+      "name": "BNP趨勢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "time": "即時",
+      "result": "較入院下降。",
+      "interpretation": "心衰改善。"
+    },
+    {
+      "id": "test-5",
+      "name": "用藥核對",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 20,
+      "time": "即時",
+      "result": "確認ACE抑制劑停藥時間。",
+      "interpretation": "避免血管性水腫風險。"
+    },
+    {
+      "id": "test-6",
+      "name": "體重與出入量",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 25,
+      "time": "即時",
+      "result": "體液負荷改善。",
+      "interpretation": "利尿劑調整。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "確認洗脫期、血壓、腎功能與鉀後再轉換或調整劑量",
+      "檢視利尿劑與其他降壓藥疊加",
+      "衛教頭暈、腫脹與呼吸困難警訊",
+      "ACE抑制劑轉換ARNI須完成至少36小時洗脫期；曾有血管性水腫者不可使用"
+    ],
+    "disposition": "住院觀察穩定後出院，心衰門診短期追蹤。",
+    "avoid": [
+      "避免ACE抑制劑未洗脫即併用ARNI",
+      "避免低血壓仍快速加量",
+      "避免收縮壓過低、症狀性低血壓或腎功能快速惡化時仍啟動或加量ARNI"
+    ],
+    "consultation": [
+      "心臟科",
+      "藥師",
+      "腎臟科"
+    ],
+    "followUp": [
+      "一至兩週血壓腎功能鉀離子",
+      "心衰症狀與體重紀錄"
+    ],
+    "redFlags": [
+      "嘴唇舌頭腫脹呼吸困難",
+      "暈厥或胸痛",
+      "尿量減少或呼吸喘加重"
+    ]
+  },
+  "explanation": "ARNI轉換的關鍵在洗脫期與血壓腎功能監測；藥物優化是逐步過程。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2023 Consensus of Taiwan Society of Cardiology on the Pharmacological Treatment of Chronic Heart Failure",
+      "publisher": "Taiwan Society of Cardiology / Acta Cardiologica Sinica",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10203721/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01（AI專家審核，非真人人工醫學審核）。專科視角：心臟科。初審：revise→pass（修正後複審通過）。修正：生命徵象無低血壓與敘述矛盾；下修至94-112，補ACE洗脫期與血管性水腫禁忌。來源：換台灣心臟學會心衰共識PMC，取代藥品HTA PDF。理由：ARNI轉換後低血壓需調整合併用藥與監測。"
+  }
+}

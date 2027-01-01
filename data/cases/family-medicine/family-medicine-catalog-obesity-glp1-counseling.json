@@ -241,7 +241,8 @@
   "management": {
     "immediate": [
       "衛教適應症、禁忌、腸胃副作用、胰臟炎症狀與長期使用/停藥復胖可能",
-      "同步飲食蛋白、阻力運動與行為治療，安排副作用與體重追蹤"
+      "同步飲食蛋白、阻力運動與行為治療，安排副作用與體重追蹤",
+      "開立前依台灣現行仿單核對該藥物之減重適應症、BMI 門檻與禁忌，不以國外適應症直接推定。"
     ],
     "avoid": [
       "避免自行網購或借用他人藥物",
@@ -266,14 +267,13 @@
   },
   "sources": [
     {
-      "title": "Hypertension, Cardiovascular, Diabetes and Obesity Prevention and Management Guidelines",
-      "publisher": "World Health Organization",
-      "url": "https://extranet.who.int/ncdccs/Data/COK_D1_NCD%20guidelines%20Green%20book%202013%20final%20no%20cover.pdf",
-      "sourceRegion": "global",
-      "country": "International",
+      "title": "A consensus statement from the Japan Diabetes Society: A proposed algorithm for pharmacotherapy in people with type 2 diabetes – 2nd edition",
+      "publisher": "Japan Diabetes Society",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11363114/",
+      "sourceRegion": "japan",
       "evidenceType": "guideline",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、必要檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+      "accessedAt": "2026-12-31",
+      "notes": "AI expert review 2026-12-31：自 repo verified source catalog 替換，來源與本案診斷/處置原則對應；病例為合成原創。此為相關來源而非診斷專文，待後續來源強化。"
     }
   ],
   "provenance": {
@@ -282,8 +282,22 @@
     "transformationNotes": "由查證目錄（catalog）主題合成原創病例，病患敘述、檢查結果與數值皆為教學用虛構，未使用真實病患資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置建議。"
-  }
+    "status": "ai-expert-reviewed",
+    "notes": "AI expert review 2026-12-31（clinical_expert_reviewer skill，AI 專家角色、非真人醫師）：初審 revise——專科誤標（心臟）改內分泌為主；來源過舊且地區不符（2013 Cook Islands 標 eu）換目錄內日本糖尿病學會藥物治療共識，屬相關而非減重專文，註記待強化；補台灣仿單核對。修正後複審 pass。",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31"
+  },
+  "difficultyLevel": "L2",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

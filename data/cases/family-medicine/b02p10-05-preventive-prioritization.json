@@ -1,0 +1,312 @@
+{
+  "id": "b02p10-05-preventive-prioritization",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "多重風險成人預防保健優先順序",
+  "chiefComplaint": "「我健檢血壓血糖血脂都紅字，又抽菸，到底先做什麼？」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "cardiology",
+    "endocrinology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "screening-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "三高",
+    "預防保健",
+    "戒菸"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      64
+    ],
+    "sex": "male",
+    "background": [
+      "高血壓前期",
+      "糖尿病前期",
+      "血脂異常",
+      "吸菸"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我健檢血壓血糖血脂都紅字，又抽菸，到底先做什麼？」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        72,
+        90
+      ],
+      "sbp": [
+        132,
+        148
+      ],
+      "dbp": [
+        82,
+        94
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "無明顯症狀，健檢血壓、空腹血糖、三酸甘油酯偏高且 HDL 偏低，腰圍 96 公分。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "多年吸菸，運動少，家族心血管病史。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無已知糖尿病與心臟病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "工作久坐，飲食外食多。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "偶打鼾，無胸痛喘。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺音正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部肥胖，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無傷口，足部脈搏正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diabetes",
+      "name": "第二型糖尿病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "血糖異常"
+      ],
+      "opposingFeatures": [
+        "需確認是否達診斷門檻"
+      ]
+    },
+    {
+      "id": "hypothyroidism",
+      "name": "甲狀腺低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "疲倦體重增加"
+      ],
+      "opposingFeatures": [
+        "不能解釋全部三高"
+      ]
+    },
+    {
+      "id": "sleep-apnea",
+      "name": "睡眠呼吸中止",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "打鼾肥胖高血壓"
+      ],
+      "opposingFeatures": [
+        "需篩檢但非唯一問題"
+      ]
+    },
+    {
+      "id": "ckd",
+      "name": "慢性腎臟病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "高血壓血糖異常"
+      ],
+      "opposingFeatures": [
+        "需查腎功能與尿蛋白"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "metabolic-risk-prevention",
+    "name": "代謝症候群與心血管風險預防決策",
+    "englishName": "Metabolic syndrome and cardiovascular risk prevention",
+    "keyClues": [
+      "腰圍、血壓、血糖、三酸甘油酯與 HDL 多項達代謝症候群切點",
+      "吸菸與腹部肥胖",
+      "無症狀但整體心血管風險高"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血壓標準化量測",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "診間血壓偏高，需居家血壓確認。",
+      "interpretation": "避免單次量測誤判。"
+    },
+    {
+      "id": "test-2",
+      "name": "血糖與糖化血色素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "空腹血糖與糖化血色素在糖尿病前期範圍。",
+      "interpretation": "決定生活型態與藥物門檻。"
+    },
+    {
+      "id": "test-3",
+      "name": "血脂與心血管風險",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "三酸甘油酯偏高、HDL 偏低，低密度脂蛋白亦偏高。",
+      "interpretation": "與腰圍、血壓、血糖共同構成代謝症候群並決定降脂策略。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎功能與尿蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腎功能大致正常，尿蛋白待確認。",
+      "interpretation": "三高需評估器官損傷。"
+    },
+    {
+      "id": "test-5",
+      "name": "癌症與疫苗篩檢盤點",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "大腸癌篩檢與流感疫苗逾期。",
+      "interpretation": "預防保健不只三高。"
+    },
+    {
+      "id": "test-6",
+      "name": "吸菸與生活型態評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "每日吸菸，運動不足。",
+      "interpretation": "戒菸效益最大。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "以戒菸、飲食、運動與體重為共同處方，設定可量測目標。",
+      "依居家血壓、血糖與血脂風險決定藥物與複查間隔。",
+      "同步安排適齡癌症篩檢、疫苗與腎功能尿蛋白追蹤。"
+    ],
+    "avoid": [
+      "不要只開降血脂藥忽略戒菸與血壓。",
+      "不要一次給過多目標讓病人無法執行。"
+    ],
+    "consultation": [
+      "家庭醫學科"
+    ],
+    "disposition": "門診追蹤，短期複評血壓血糖血脂與戒菸進展。",
+    "followUp": [
+      "居家血壓紀錄回診。",
+      "三個月複查代謝指標。"
+    ],
+    "redFlags": [
+      "胸痛或喘",
+      "血壓極高合併頭痛視力變化",
+      "血糖症狀明顯"
+    ]
+  },
+  "explanation": "無症狀三高加吸菸的決策是整體心血管風險排序：戒菸與生活型態、確認血壓血糖血脂、器官損傷與篩檢疫苗同步，而非逐項開藥。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Adult Preventive Healthcare Services",
+      "publisher": "Health Promotion Administration, Ministry of Health and Welfare, Taiwan",
+      "url": "https://www.hpa.gov.tw/EngPages/Detail.aspx?nodeid=1076&pid=18516",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2027-01-01",
+      "notes": "支持本案「代謝症候群與心血管風險預防決策」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    },
+    {
+      "title": "代謝症候群",
+      "publisher": "Health Promotion Administration, Ministry of Health and Welfare, Taiwan",
+      "url": "https://www.hpa.gov.tw/pages/list.aspx?nodeid=221",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2027-01-01",
+      "notes": "AI expert review 2027-01-01 換/增直接對應來源；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。補腰圍96cm與TG/HDL使代謝症候群成立，增國健署來源；整體風險而非單一數值處置正確，L3適當。 Not human-reviewed."
+  }
+}

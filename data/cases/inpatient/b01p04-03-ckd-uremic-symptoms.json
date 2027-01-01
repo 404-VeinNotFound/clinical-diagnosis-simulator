@@ -1,0 +1,301 @@
+{
+  "id": "b01p04-03-ckd-uremic-symptoms",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "倦怠噁心與水腫住院",
+  "chiefComplaint": "最近越來越累、噁心，腳也腫，晚上睡覺會喘。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "cardiology",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "慢性腎臟病",
+    "尿毒症狀"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      85
+    ],
+    "sex": "female",
+    "background": [
+      "糖尿病",
+      "高血壓"
+    ],
+    "medications": [
+      "降壓與糖尿病藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "最近越來越累、噁心，腳也腫，晚上睡覺會喘。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        80,
+        105
+      ],
+      "sbp": [
+        145,
+        175
+      ],
+      "dbp": [
+        80,
+        100
+      ],
+      "spo2": [
+        92,
+        96
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "雙下肢水腫、食慾差、噁心，尿量逐漸減少。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數月漸進，近一週夜間需墊高枕頭。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病、高血壓多年，腎功能曾被告知不佳。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新藥、顯影劑或腹瀉脫水。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "皮膚癢、抽筋，無胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，呼吸稍快，肺底濕囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無壓痛，雙下肢凹陷性水腫。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但倦怠，無局部缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚蒼白乾燥，無疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "acute-kidney-injury",
+      "name": "急性腎損傷",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "肌酸酐上升可見"
+      ],
+      "opposingFeatures": [
+        "病程數月且腎臟縮小較支持慢性"
+      ]
+    },
+    {
+      "id": "heart-failure",
+      "name": "心臟衰竭",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "水腫與夜間喘可見"
+      ],
+      "opposingFeatures": [
+        "同時有尿毒與電解質異常"
+      ]
+    },
+    {
+      "id": "hypothyroidism",
+      "name": "甲狀腺低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "倦怠水腫可見"
+      ],
+      "opposingFeatures": [
+        "腎功能與酸鹼異常不能以此解釋"
+      ]
+    },
+    {
+      "id": "anemia-gi-bleed",
+      "name": "消化道出血貧血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "貧血倦怠可見"
+      ],
+      "opposingFeatures": [
+        "無黑便且合併 CKD 併發症"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "advanced-ckd-complications",
+    "name": "晚期慢性腎臟病合併尿毒症狀與貧血",
+    "englishName": "Advanced chronic kidney disease with uremic symptoms and anemia",
+    "keyClues": [
+      "多年糖尿病高血壓與腎功能逐漸下降",
+      "水腫、噁心倦怠與夜間喘",
+      "貧血、代謝性酸中毒與高磷"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐與尿素氮明顯上升，鉀偏高",
+      "interpretation": "符合晚期腎功能下降並需處理高鉀"
+    },
+    {
+      "id": "test-2",
+      "name": "血球與鐵質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "正球性貧血，鐵質待判讀",
+      "interpretation": "CKD 貧血需排除缺鐵與出血"
+    },
+    {
+      "id": "test-3",
+      "name": "酸鹼與礦物質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "代謝性酸中毒，磷高鈣偏低",
+      "interpretation": "典型 CKD 併發症"
+    },
+    {
+      "id": "test-4",
+      "name": "尿液與蛋白尿",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "蛋白尿明顯",
+      "interpretation": "支持慢性腎損傷"
+    },
+    {
+      "id": "test-5",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "雙腎縮小、皮質變薄",
+      "interpretation": "支持慢性而非單純急性"
+    },
+    {
+      "id": "test-6",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "高鉀相關變化需排除",
+      "interpretation": "高鉀時不可延誤"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "監測心電圖、鉀與酸鹼，處理肺水腫與高鉀風險。",
+      "照會腎臟科評估透析準備、血管通路與保守治療選項。",
+      "檢視腎毒性藥物並調整經腎排除藥物。"
+    ],
+    "avoid": [
+      "不要給 NSAID 止痛或未評估容量就大量輸液。",
+      "不要只輸血處理貧血而未找原因。"
+    ],
+    "consultation": [
+      "腎臟科",
+      "營養師"
+    ],
+    "disposition": "住院穩定併發症並進行腎臟替代治療共享決策。",
+    "followUp": [
+      "貧血、骨礦物質與心血管風險管理",
+      "透析教育或保守照護計畫"
+    ],
+    "redFlags": [
+      "喘加劇或無法平躺",
+      "胸痛、心律不整或意識改變",
+      "尿量驟減或鉀持續上升"
+    ]
+  },
+  "explanation": "晚期 CKD 會同時出現容量、酸鹼、鉀、貧血與礦物質異常，住院重點是辨認危及生命併發症並及早討論透析或保守照護。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "KDIGO 2024 clinical practice guideline on evaluation and management of chronic kidney disease: A primer",
+      "publisher": "KDIGO / American Journal of Health-System Pharmacy (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158546/",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (腎臟科 perspective; not human review): revise→pass. 來源為 ERA 指引總覽頁過泛；換 KDIGO 2024 CKD 指引。尿毒症狀、貧血、酸中毒與小腎一致，透析共享決策與高鉀監測正確。Difficulty L1 / nephrology appropriate."
+  }
+}

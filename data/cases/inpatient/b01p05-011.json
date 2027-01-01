@@ -1,0 +1,304 @@
+{
+  "id": "b01p05-011",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院中右下腹痛、發燒與腹腔膿瘍",
+  "chiefComplaint": "「肚子痛了好幾天，現在發燒又更痛。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "右下腹痛",
+    "腹腔膿瘍",
+    "敗血症風險",
+    "外科急症"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      70
+    ],
+    "sex": "any",
+    "background": [
+      "糖尿病"
+    ],
+    "medications": [
+      "降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「肚子痛了好幾天，現在發燒又更痛。」",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.4
+      ],
+      "hr": [
+        104,
+        126
+      ],
+      "sbp": [
+        104,
+        128
+      ],
+      "dbp": [
+        62,
+        82
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "五天前臍周悶痛，後轉至右下腹並逐漸加重。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "食慾差、噁心，近兩天發燒與寒顫。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病多年，無腹部手術史。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊或食物中毒接觸。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "排便減少，無血便或頻尿。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右下腹明顯壓痛與局部腹膜徵象，可疑觸及腫塊。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但疲倦。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚溫熱，無皮疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "uncomplicated-appendicitis",
+      "name": "單純急性闌尾炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "右下腹痛與發燒可相符"
+      ],
+      "opposingFeatures": [
+        "病程較長且影像見穿孔與膿瘍，已屬複雜型"
+      ]
+    },
+    {
+      "id": "cecal-diverticulitis",
+      "name": "盲腸憩室炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "右下腹痛與發燒可相符"
+      ],
+      "opposingFeatures": [
+        "影像顯示闌尾腫脹、糞石與周圍膿瘍"
+      ]
+    },
+    {
+      "id": "inflammatory-bowel-disease",
+      "name": "發炎性腸道疾病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "腹痛、發燒與食慾差可相符"
+      ],
+      "opposingFeatures": [
+        "急性病程與闌尾影像變化更支持闌尾穿孔"
+      ]
+    },
+    {
+      "id": "pyelonephritis",
+      "name": "急性腎盂腎炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒與腹痛需排除"
+      ],
+      "opposingFeatures": [
+        "無排尿症狀，壓痛集中右下腹且影像指向闌尾"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "perforated-appendicitis-abscess",
+    "name": "穿孔性闌尾炎合併腹腔膿瘍",
+    "englishName": "Perforated appendicitis with intra-abdominal abscess",
+    "keyClues": [
+      "右下腹痛病程延長並出現發燒",
+      "影像見闌尾腫脹、糞石與周圍膿瘍",
+      "發炎指標與心跳上升提示感染擴大"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血球計數、C 反應蛋白與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球與 C 反應蛋白明顯上升，乳酸略高。",
+      "interpretation": "評估感染嚴重度與灌流。"
+    },
+    {
+      "id": "test-2",
+      "name": "腹部骨盆電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "闌尾腫脹、壁不連續，右下腹膿瘍形成。",
+      "interpretation": "區分單純、穿孔與可引流膿瘍。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能、電解質與血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輕度脫水，血糖偏高。",
+      "interpretation": "手術或引流前的安全評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "血液培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "抗生素前採檢。",
+      "interpretation": "發燒與可能敗血症時尋找菌血症。"
+    },
+    {
+      "id": "test-5",
+      "name": "尿液常規與妊娠檢測（適用時）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無明顯膿尿，妊娠檢測陰性。",
+      "interpretation": "排除泌尿與婦科模仿疾病。"
+    },
+    {
+      "id": "test-6",
+      "name": "麻醉與手術風險評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "糖尿病與感染增加手術風險。",
+      "interpretation": "協助選擇立即手術、引流或保守治療路徑。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "禁食、輸液、止痛並儘速給予涵蓋腸道菌的抗生素治療。",
+      "會診一般外科與影像介入，依膿瘍大小、敗血症與腹膜炎決定手術或引流。",
+      "密切監測血壓、尿量與腹痛變化，惡化時立即升級處置。"
+    ],
+    "avoid": [
+      "避免只用止痛藥觀察而未處理感染來源。",
+      "避免在未評估腹膜炎與敗血症前延誤外科會診。"
+    ],
+    "consultation": [
+      "一般外科",
+      "影像介入科",
+      "感染科"
+    ],
+    "disposition": "住院治療，必要時加護監測。",
+    "followUp": [
+      "追蹤膿瘍消退、抗生素療程與是否需要間隔闌尾切除。",
+      "年齡與風險適合者安排大腸評估。"
+    ],
+    "redFlags": [
+      "腹痛擴散、血壓下降或意識改變",
+      "持續高燒、尿量減少",
+      "嘔吐加劇或腹脹"
+    ]
+  },
+  "explanation": "右下腹痛病程延長、發燒與影像膿瘍顯示已非單純闌尾炎，而是穿孔合併腹腔感染。治療需同時控制敗血症並由外科決定手術或引流時機。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Early versus late surgical management for complicated appendicitis in adults: a multicenter propensity score matching study",
+      "publisher": "Korean Surgical Society",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6669132/",
+      "sourceRegion": "korea",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: pass. 病程延長+發燒+影像膿瘍；抗生素與手術/引流時機由外科決定。修正/問題：無。來源：韓國複雜性闌尾炎手術時機研究直接對應。Not human-reviewed."
+  }
+}

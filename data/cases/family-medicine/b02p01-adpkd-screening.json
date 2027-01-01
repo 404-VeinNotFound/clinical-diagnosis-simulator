@@ -1,0 +1,276 @@
+{
+  "id": "b02p01-adpkd-screening",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "年輕高血壓與家族洗腎史",
+  "chiefComplaint": "34歲男性血壓高、腰痛，父親50歲洗腎，超音波雙腎多囊腫。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "genetics",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "多囊腎",
+    "高血壓",
+    "遺傳諮詢"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      50
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家醫門診中他擔心遺傳給孩子，問是否需要基因檢測與用藥。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        140,
+        160
+      ],
+      "dbp": [
+        90,
+        105
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "血壓高、腰部痠痛，偶血尿。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "健檢發現腎囊腫，血壓逐漸上升。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "父親多囊腎洗腎，姑姑腦出血。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "不抽菸，偶喝酒。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無水腫，尿量正常。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓150/95，心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部可摸到腫大腎臟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無疹，下肢無水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p01-adpkd-screening-d1",
+      "name": "單純腎囊腫",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-adpkd-screening-d2",
+      "name": "慢性腎絲球腎炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-adpkd-screening-d3",
+      "name": "腎結石",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-adpkd-screening-d4",
+      "name": "腦動脈瘤破裂",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p01-adpkd-screening-dx",
+    "name": "自體顯性多囊腎病",
+    "englishName": "Autosomal dominant polycystic kidney disease",
+    "keyClues": [
+      "年輕高血壓、腰痛、血尿",
+      "雙腎多發囊腫與家族史",
+      "子女各有五成遺傳機率"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "雙腎腫大、多發囊腫，肝臟少數囊腫。",
+      "interpretation": "符合多囊腎型態。"
+    },
+    {
+      "id": "test-2",
+      "name": "腎功能與尿液",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腎功能尚正常，尿液少量蛋白。",
+      "interpretation": "基線與進展追蹤。"
+    },
+    {
+      "id": "test-3",
+      "name": "血壓評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "診間與居家血壓偏高。",
+      "interpretation": "早期血壓控制重要。"
+    },
+    {
+      "id": "test-4",
+      "name": "家族史與基因諮詢",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "父親確診，子女遺傳風險五成。",
+      "interpretation": "基因檢測與家族篩檢討論。"
+    },
+    {
+      "id": "test-5",
+      "name": "腦動脈瘤風險評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "家族腦出血史。",
+      "interpretation": "是否影像篩檢需專科討論。"
+    },
+    {
+      "id": "test-6",
+      "name": "代謝評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "血糖血脂待追蹤。",
+      "interpretation": "心血管風險管理。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "轉介腎臟科確認診斷、評估進展風險與延緩病程藥物適應症",
+      "嚴格血壓控制、低鹽飲食、充足水分與避免腎毒性藥物",
+      "家族篩檢與遺傳諮詢，討論生育與子女檢查時機"
+    ],
+    "disposition": "門診長期追蹤腎功能、血壓與囊腫併發症。",
+    "avoid": [
+      "避免未評估就給NSAID長期止痛",
+      "避免忽略家族腦動脈瘤風險",
+      "避免只追蹤囊腫大小不控制血壓"
+    ],
+    "consultation": [
+      "腎臟科",
+      "遺傳諮詢",
+      "心臟科"
+    ],
+    "followUp": [
+      "定期腎功能、尿蛋白與血壓追蹤",
+      "家族成員篩檢安排"
+    ],
+    "redFlags": [
+      "突發劇烈頭痛",
+      "血尿加重、腰痛發燒",
+      "血壓失控"
+    ]
+  },
+  "explanation": "年輕高血壓合併雙腎多囊腫與家族洗腎史要想到自體顯性多囊腎；早期血壓控制、家族篩檢與進展風險評估是核心。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The screening, diagnosis, and management of patients with autosomal dominant polycystic kidney disease: A national consensus statement from Taiwan",
+      "publisher": "Nephrology（台灣全國共識）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38462235/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (腎臟／遺傳諮詢 perspective; not human review): revise→pass. 來源為照護線上衛教文；換台灣ADPKD全國共識（2024）。血壓控制、進展風險與tolvaptan專科評估、避免NSAID、家族篩檢與腦動脈瘤討論正確。Difficulty L3 / nephrology appropriate."
+  }
+}

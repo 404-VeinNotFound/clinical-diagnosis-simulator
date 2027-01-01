@@ -1,0 +1,301 @@
+{
+  "id": "b01p04-14-ards-rv-failure",
+  "version": 1,
+  "setting": "emergency",
+  "title": "肺炎後嚴重低氧與血壓不穩",
+  "chiefComplaint": "肺炎治療中血氧一直掉，呼吸器壓力越來越高，血壓也不穩。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "pulmonology",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "ARDS",
+    "右心衰竭"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      70
+    ],
+    "sex": "male",
+    "background": [
+      "糖尿病",
+      "肥胖"
+    ],
+    "medications": [
+      "糖尿病藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "肺炎治療中血氧一直掉，呼吸器壓力越來越高，血壓也不穩。",
+    "vitals": {
+      "temp": [
+        37.5,
+        38.8
+      ],
+      "hr": [
+        105,
+        130
+      ],
+      "sbp": [
+        85,
+        110
+      ],
+      "dbp": [
+        50,
+        70
+      ],
+      "spo2": [
+        82,
+        90
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "呼吸困難快速惡化，需高濃度氧氣。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "肺炎住院三天後插管，氧合持續差。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病、肥胖。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新過敏或輸血反應。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "尿量減少、血壓需升壓藥。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸器下血氧低，心跳快血壓不穩。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部輕脹，無腹膜徵象。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "鎮靜中，瞳孔對稱。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "四肢微涼，水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "cardiogenic-edema",
+      "name": "心因性肺水腫",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "雙側浸潤低氧可見"
+      ],
+      "opposingFeatures": [
+        "心臟超音波左心功能尚可"
+      ]
+    },
+    {
+      "id": "pulmonary-embolism",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低氧低血壓右心負荷可見"
+      ],
+      "opposingFeatures": [
+        "雙側浸潤與肺炎時序較支持 ARDS"
+      ]
+    },
+    {
+      "id": "ventilator-pneumothorax",
+      "name": "呼吸器相關氣胸",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "壓力上升低氧可見"
+      ],
+      "opposingFeatures": [
+        "影像無氣胸"
+      ]
+    },
+    {
+      "id": "fluid-overload",
+      "name": "輸液過量",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "肺水腫可見"
+      ],
+      "opposingFeatures": [
+        "低氧程度與順應性更符合 ARDS"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "ards-right-ventricular-failure",
+    "name": "急性呼吸窘迫症候群合併右心室功能不全",
+    "englishName": "Acute respiratory distress syndrome with right ventricular failure",
+    "keyClues": [
+      "肺炎後雙側浸潤與嚴重低氧",
+      "肺順應性差",
+      "右心室擴大與低血壓"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "嚴重低氧血症",
+      "interpretation": "量化氧合與通氣"
+    },
+    {
+      "id": "test-2",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "雙側瀰漫浸潤，無氣胸",
+      "interpretation": "符合 ARDS 型態"
+    },
+    {
+      "id": "test-3",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "右心室擴大、左心功能尚可",
+      "interpretation": "評估右心負荷"
+    },
+    {
+      "id": "test-4",
+      "name": "呼吸器力學",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "順應性差，驅動壓高",
+      "interpretation": "調整肺保護通氣"
+    },
+    {
+      "id": "test-5",
+      "name": "感染培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "痰與血培養追蹤中",
+      "interpretation": "病原導引治療"
+    },
+    {
+      "id": "test-6",
+      "name": "乳酸與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "乳酸上升、尿量少",
+      "interpretation": "器官灌流評估"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "採肺保護通氣、適當 PEEP 與俯臥評估，避免肺過度擴張。",
+      "照會重症與 ECMO 團隊評估難治性低氧。",
+      "謹慎液體與升壓策略，監測右心功能。"
+    ],
+    "avoid": [
+      "不要只提高潮氣量追求二氧化碳正常。",
+      "不要大量輸液處理右心衰竭低血壓。"
+    ],
+    "consultation": [
+      "重症醫學",
+      "胸腔內科"
+    ],
+    "disposition": "加護病房，評估轉介 ECMO 中心。",
+    "followUp": [
+      "感染控制與抗生素調整",
+      "復健與呼吸器脫離計畫"
+    ],
+    "redFlags": [
+      "血氧持續下降",
+      "血壓不穩或乳酸上升",
+      "氣胸或呼吸器壓力驟升"
+    ]
+  },
+  "explanation": "ARDS 合併右心負荷時，通氣壓力、液體與升壓策略互相影響，需肺保護通氣、俯臥與早期 ECMO 評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "ARDS Clinical Practice Guideline 2021",
+      "publisher": "Japanese Society of Intensive Care Medicine / Japanese Respiratory Society",
+      "url": "https://link.springer.com/content/pdf/10.1186/s40560-022-00615-6.pdf",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (重症／胸腔 perspective; not human review): revise→pass. 來源為 ESICM 文章評論頁；換日本 ARDS 臨床指引。肺保護通氣、俯臥、右心液體策略與 ECMO 評估正確，高風險複審通過。Difficulty L3 / critical-care appropriate."
+  }
+}

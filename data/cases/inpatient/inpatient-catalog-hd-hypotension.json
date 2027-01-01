@@ -37,7 +37,7 @@
     "vitals": {
       "temp": [
         36.4,
-        37.0
+        37
       ],
       "hr": [
         92,
@@ -124,22 +124,46 @@
     {
       "id": "inpatient-catalog-hd-hypotension-diff-1",
       "name": "心肌梗塞",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "透析後段、超濾量大且停超濾後血壓回升較支持透析中低血壓"
+      ]
     },
     {
       "id": "inpatient-catalog-hd-hypotension-diff-2",
       "name": "敗血症",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "透析後段、超濾量大且停超濾後血壓回升較支持透析中低血壓"
+      ]
     },
     {
       "id": "inpatient-catalog-hd-hypotension-diff-3",
       "name": "出血",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "透析後段、超濾量大且停超濾後血壓回升較支持透析中低血壓"
+      ]
     },
     {
       "id": "inpatient-catalog-hd-hypotension-diff-4",
       "name": "透析器反應",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "透析後段、超濾量大且停超濾後血壓回升較支持透析中低血壓"
+      ]
     }
   ],
   "diagnosis": {
@@ -217,7 +241,7 @@
   ],
   "management": {
     "immediate": [
-      "立即停止超濾，採頭低腳高並依醫囑給予輸液，持續監測血壓",
+      "立即停止超濾，依醫囑給予輸液並持續監測血壓；姿勢調整僅為輔助，不延誤病因評估",
       "評估胸痛、出血與感染等其他低血壓原因，必要時心電圖與抽血",
       "與腎臟科調整乾體重、脫水速率與透析前降壓藥安排"
     ],
@@ -258,9 +282,21 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "clinical_expert_reviewer (AI expert, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "獨立 AI 專家逐案審核（非真人人工醫學審核）：初審 revise 項目已修正並複審通過，詳見 docs/reviews/existing-part-10.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L1",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

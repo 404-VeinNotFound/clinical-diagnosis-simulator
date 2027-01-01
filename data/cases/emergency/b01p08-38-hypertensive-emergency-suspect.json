@@ -1,0 +1,280 @@
+{
+  "id": "b01p08-38-hypertensive-emergency-suspect",
+  "version": 1,
+  "setting": "emergency",
+  "title": "血壓極高頭痛視力模糊",
+  "chiefComplaint": "頭痛、視力模糊、血壓量測極高",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "emergency",
+    "nephrology",
+    "neurology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "cardiology",
+    "hypertensive-emergency-suspect"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      70
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "50–70歲病人因「頭痛、視力模糊、血壓量測極高」就醫。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        88,
+        112
+      ],
+      "sbp": [
+        196,
+        228
+      ],
+      "dbp": [
+        112,
+        136
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        16,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "頭痛、視力模糊、噁心"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "今晨加重"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓漏服藥"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "高鹽飲食"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛喘"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓極高心搏偏快"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部正常"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚、視野模糊"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無皮疹"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "偏頭痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "diff-2",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "diff-3",
+      "name": "急性冠心症",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "diff-4",
+      "name": "主動脈剝離",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "hypertensive-emergency-suspect",
+    "name": "高血壓急症",
+    "englishName": "Suspected Hypertensive Emergency",
+    "keyClues": [
+      "血壓極高",
+      "頭痛視力模糊",
+      "眼底與腎臟急性器官損傷"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "重複血壓量測",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "持續極高",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-2",
+      "name": "眼底檢查",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "視網膜出血滲出",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能尿液",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升、蛋白尿",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "左心室肥厚",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-5",
+      "name": "腦部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無出血",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-6",
+      "name": "心肌酵素",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "正常",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "安靜監測、重複正確量測血壓，急診評估腦、心、腎與眼底器官損傷，依專科流程受控降壓並住院監測"
+    ],
+    "avoid": [
+      "避免自行口服快速降壓",
+      "避免未評估器官損傷即歸因焦慮或偏頭痛"
+    ],
+    "consultation": [
+      "心臟科",
+      "重症醫學科",
+      "眼科"
+    ],
+    "disposition": "急診觀察或住院",
+    "followUp": [
+      "追蹤血壓、腎功能、眼底與心電圖，調整長期降壓治療"
+    ],
+    "redFlags": [
+      "胸痛、喘或神經缺損",
+      "視力持續惡化",
+      "尿量減少"
+    ]
+  },
+  "explanation": "血壓極高合併急性器官損傷才是高血壓急症，需受控降壓而非快速拉低。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2022 Guidelines of the Taiwan Society of Cardiology and the Taiwan Hypertension Society for the Management of Hypertension",
+      "publisher": "Acta Cardiologica Sinica / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9121756/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31: initial revise -> fixed and re-reviewed -> pass. 已有眼底與腎損傷，診斷由疑似改高血壓急症；鑑別加主動脈剝離. Systemic fixes: redFlags replaced key-clue copies, mustNotMiss corrected, avoid/consultation/followUp made case-specific. Not human-reviewed."
+  }
+}

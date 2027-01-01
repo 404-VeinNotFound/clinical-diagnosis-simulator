@@ -158,7 +158,7 @@
     {
       "id": "family-medicine-catalog-melioidosis-post-typhoon-diff-4",
       "name": "登革熱",
-      "mustNotMiss": true,
+      "mustNotMiss": false,
       "supportingFeatures": [
         "發燒可見於流行地區"
       ],
@@ -244,7 +244,9 @@
     "immediate": [
       "立即轉急診住院：先抽培養後儘速給予涵蓋此菌的靜脈抗生素（依指引與專科建議）",
       "敗血症評估與支持治療，控制血糖，評估膿瘍引流需求",
-      "依規定通報，詳細記錄污水土壤暴露史"
+      "依規定通報，詳細記錄污水土壤暴露史",
+      "急性期靜脈 ceftazidime 或 meropenem（依嚴重度與專科指引），之後口服 trimethoprim-sulfamethoxazole 根除療程數月以防復發",
+      "影像尋找深部膿瘍（肝、脾、攝護腺等）並評估引流；監測敗血症與血糖"
     ],
     "disposition": "緊急住院治療，不宜門診觀察",
     "avoid": [
@@ -284,9 +286,24 @@
     "transformationNotes": "由查證目錄主題與來源事實合成原創病例，未使用真實病患資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、藥物原則與來源適切性。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（infectious-disease視角，L3）：初審revise，修正後複審pass。補 ceftazidime/meropenem 與 TMP-SMX 根除療程、深部膿瘍搜尋；次專科清理。來源判斷：疾管署類鼻疽警訊直接對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "pulmonology",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

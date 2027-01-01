@@ -1,0 +1,274 @@
+{
+  "id": "b01p02-36-collapsed-no-pulse",
+  "version": 1,
+  "setting": "emergency",
+  "title": "突然倒下、摸不到脈搏",
+  "chiefComplaint": "「他剛剛倒下，叫不醒也沒呼吸。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "cardiology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "倒下",
+    "無脈搏"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      75
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「他剛剛倒下，叫不醒也沒呼吸。」",
+    "vitals": {
+      "temp": [
+        35.8,
+        36.5
+      ],
+      "hr": [
+        0,
+        0
+      ],
+      "sbp": [
+        0,
+        0
+      ],
+      "dbp": [
+        0,
+        0
+      ],
+      "spo2": [
+        0,
+        0
+      ],
+      "rr": [
+        0,
+        0
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "胸悶後突然倒下，無正常呼吸。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數分鐘前發作，旁人立即呼救。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓與抽菸史。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "公共場所有人取得自動體外心臟電擊去顫器。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無外傷。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "無脈搏，呼吸停止。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無明顯異常。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "無意識。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚蒼白。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "asystole",
+      "name": "心搏停止",
+      "mustNotMiss": false
+    },
+    {
+      "id": "pea",
+      "name": "無脈性電氣活動",
+      "mustNotMiss": true
+    },
+    {
+      "id": "syncope",
+      "name": "單純昏厥",
+      "mustNotMiss": false
+    },
+    {
+      "id": "seizure",
+      "name": "癲癇發作",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "vf-cardiac-arrest",
+    "name": "心室顫動心跳停止",
+    "englishName": "Ventricular fibrillation cardiac arrest",
+    "keyClues": [
+      "突發倒下無脈搏",
+      "監視器顯示心室顫動",
+      "電擊與心肺復甦後恢復循環"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "心律監視",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心室顫動波形。",
+      "interpretation": "可電擊心律。"
+    },
+    {
+      "id": "test-2",
+      "name": "自動體外心臟電擊去顫器紀錄",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "建議電擊並已執行。",
+      "interpretation": "早期電擊關鍵。"
+    },
+    {
+      "id": "test-3",
+      "name": "恢復循環後心電圖",
+      "category": "monitoring",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "ST 段上升。",
+      "interpretation": "尋找心肌梗塞原因。"
+    },
+    {
+      "id": "test-4",
+      "name": "血氣與乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸升高。",
+      "interpretation": "灌流不足程度。"
+    },
+    {
+      "id": "test-5",
+      "name": "電解質與血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "鉀大致正常。",
+      "interpretation": "可逆原因評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "肌鈣蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "上升。",
+      "interpretation": "心肌損傷評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即高品質心肺復甦與電擊流程",
+      "恢復循環後穩定呼吸血壓並找原因",
+      "評估冠狀動脈介入與加護照護",
+      "恢復循環後避免高氧與低碳酸血症，並評估體溫管理與冠狀動脈介入"
+    ],
+    "disposition": "急診復甦後加護病房",
+    "avoid": [
+      "勿延誤壓胸與電擊等待檢查",
+      "勿在無脈搏時只給氧不壓胸"
+    ],
+    "consultation": [
+      "急診醫學",
+      "心臟內科",
+      "重症醫學"
+    ],
+    "followUp": [
+      "神經功能與心臟追蹤",
+      "家屬支持"
+    ],
+    "redFlags": [
+      "再次無脈搏",
+      "血壓下降或抽搐"
+    ]
+  },
+  "explanation": "突發倒下、無脈搏與心室顫動波形符合可電擊心跳停止；早期壓胸與電擊、恢復後找冠心症原因是主軸。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2020 Korean Guidelines for Cardiopulmonary Resuscitation. Part 1. Update process and highlights",
+      "publisher": "Korean Society of Emergency Medicine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8171178/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（非真人人工醫學審核）。專科視角：急診／心臟內科（高風險心跳停止）。初審：pass（僅微調）。修正：補 ROSC 後氧合/二氧化碳與體溫管理。 理由：突發倒下無脈搏、VF 波形、早期電擊與 ROSC 後 ST 上升，處置主軸正確。"
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "id": "b02p04-19-severe-asthma-biologic-eligibility",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "氣喘一直要用類固醇",
+  "chiefComplaint": "住院氣喘改善了，但一年發作好幾次、常吃類固醇。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "allergy-immunology",
+    "pharmacy"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "嚴重氣喘",
+    "生物製劑",
+    "類固醇減量"
+  ],
+  "patient": {
+    "ageRange": [
+      32,
+      60
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院嚴重氣喘需評估生物製劑資格與類固醇減量。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        76,
+        98
+      ],
+      "sbp": [
+        112,
+        138
+      ],
+      "dbp": [
+        68,
+        88
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        16,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "夜間喘醒、活動受限，一年三次急診。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "本次惡化住院，現氧合改善。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "吸入藥順從性佳，鼻息肉與過敏性鼻炎。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "抽菸已戒，工作粉塵暴露少。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "體重增加、血糖上升，疑類固醇副作用。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸平穩，雙肺輕喘鳴。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "鼻息肉，皮膚無疹，下肢無水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p04-19-severe-asthma-biologic-eligibility-d1",
+      "name": "慢性阻塞性肺病",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p04-19-severe-asthma-biologic-eligibility-d2",
+      "name": "聲帶功能障礙",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p04-19-severe-asthma-biologic-eligibility-d3",
+      "name": "過敏性支氣管肺麴菌症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-19-severe-asthma-biologic-eligibility-d4",
+      "name": "心臟衰竭",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p04-19-severe-asthma-biologic-eligibility-diagnosis",
+    "name": "嚴重氣喘住院後生物製劑資格與口服類固醇減量決策",
+    "englishName": "Severe asthma after admission: biologic eligibility and oral corticosteroid tapering",
+    "keyClues": [
+      "高劑量吸入治療仍頻繁惡化",
+      "嗜酸性白血球與IgE表型線索",
+      "長期口服類固醇副作用與減量復發衝突"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "肺功能",
+      "category": "pulmonary-function",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "阻塞性通氣障礙，支氣管擴張劑可逆性佳。",
+      "interpretation": "確認氣喘生理特徵。"
+    },
+    {
+      "id": "test-2",
+      "name": "嗜酸性白血球與IgE",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "嗜酸性白血球高，IgE上升。",
+      "interpretation": "表型評估生物製劑選擇。"
+    },
+    {
+      "id": "test-3",
+      "name": "呼氣一氧化氮",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "FeNO高。",
+      "interpretation": "支持第二型發炎。"
+    },
+    {
+      "id": "test-4",
+      "name": "吸入技巧與順從性",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "技巧正確，領藥紀錄規律。",
+      "interpretation": "排除假性嚴重氣喘。"
+    },
+    {
+      "id": "test-5",
+      "name": "共病評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "鼻息肉、胃食道逆流與肥胖。",
+      "interpretation": "共病會加重控制不佳。"
+    },
+    {
+      "id": "test-6",
+      "name": "類固醇副作用篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "血糖與血壓上升，骨密度下降。",
+      "interpretation": "減量需求明確。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "確認診斷、吸入技巧、順從性與共病後再判定嚴重氣喘",
+      "依表型與審查建議評估生物製劑申請與追蹤指標",
+      "訂定口服類固醇逐步減量與惡化行動計畫，監測腎上腺功能"
+    ],
+    "disposition": "住院改善後出院胸腔科追蹤；生物製劑審查期間維持控制治療。",
+    "avoid": [
+      "避免未排除吸入技巧問題就升級生物製劑",
+      "避免突然停口服類固醇造成腎上腺危象"
+    ],
+    "consultation": [
+      "胸腔科",
+      "過敏免疫科",
+      "藥師"
+    ],
+    "followUp": [
+      "追蹤惡化次數、肺功能與類固醇劑量",
+      "監測血糖、血壓與骨健康"
+    ],
+    "redFlags": [
+      "喘鳴加劇、血氧下降",
+      "發燒咳黃痰或胸痛",
+      "類固醇減量後極度疲倦、頭暈嘔吐"
+    ]
+  },
+  "explanation": "嚴重氣喘生物製劑決策先排除假性嚴重，再以表型、惡化史與類固醇負擔決定，並同步規劃安全減量。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "台灣胸腔暨重症加護醫學會對嚴重氣喘生物製劑申請審查建議",
+      "publisher": "Taiwan Society of Pulmonary and Critical Care Medicine",
+      "url": "https://www.asthma-copd.tw/front_detail.php?id=36",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (胸腔／過敏免疫 perspective; not human medical review): revise→pass. 先排除假性嚴重、表型評估生物製劑、口服類固醇漸減防腎上腺危象正確 Fix: 生命徵象為重症惡化值與「氧合改善」矛盾；修為改善後範圍"
+  }
+}

@@ -177,21 +177,21 @@
       "id": "inv-1",
       "name": "足部負重 X 光",
       "category": "imaging",
-      "priority": "useful",
+      "priority": "optional",
       "cost": 10,
       "timeMinutes": 20,
       "result": "跟骨無骨折線，可見小骨刺，無關節破壞。",
-      "interpretation": "排除壓力骨折；骨刺本身不證明疼痛來源。"
+      "interpretation": "排除壓力骨折；骨刺本身不證明疼痛來源。 典型表現不需常規影像，持續或非典型時再安排。"
     },
     {
       "id": "inv-2",
       "name": "足底超音波",
       "category": "imaging",
-      "priority": "useful",
+      "priority": "optional",
       "cost": 10,
       "timeMinutes": 20,
       "result": "足底筋膜近端增厚、低回音，無撕裂。",
-      "interpretation": "支持筋膜負荷相關變化。"
+      "interpretation": "支持筋膜負荷相關變化。 典型表現不需常規影像，持續或非典型時再安排。"
     },
     {
       "id": "inv-3",
@@ -242,7 +242,8 @@
     ],
     "avoid": [
       "避免赤腳走硬地",
-      "避免突然增加跑步量"
+      "避免突然增加跑步量",
+      "避免反覆足底類固醇注射（筋膜斷裂與脂肪墊萎縮風險）；避免長期 NSAID"
     ],
     "consultation": [
       "骨科或復健科（持續或非典型時）"
@@ -264,13 +265,14 @@
   },
   "sources": [
     {
-      "title": "避免老年跌倒與骨折：長者關節健康守則",
-      "publisher": "上醫預防醫學發展協會（台灣）",
-      "url": "https://gcm.org.tw/blog/prevent-elderly-falls-and-fractures/",
-      "sourceRegion": "taiwan",
-      "evidenceType": "education",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+      "title": "Plantar fasciitis",
+      "publisher": "NHS 111 Wales",
+      "url": "https://111.wales.nhs.uk/plantarfasciitis/",
+      "sourceRegion": "eu",
+      "country": "United Kingdom",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31",
+      "notes": "支持足底筋膜炎負荷調整、伸展與鞋具衛教；病例為合成原創。"
     }
   ],
   "provenance": {
@@ -279,8 +281,20 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（orthopedics視角，L1）：初審revise，修正後複審pass。影像改 optional 非常規；來源改 NHS 足底筋膜炎；補注射風險。來源判斷：NHS 衛教對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
+  },
+  "difficultyLevel": "L1",
+  "primarySpecialty": "orthopedics",
+  "secondarySpecialties": [],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

@@ -1,0 +1,272 @@
+{
+  "id": "b01p02-17-bp-still-high",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "吃好幾種血壓藥還是降不下來",
+  "chiefComplaint": "「藥都有吃，血壓還是常常很高。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "nephrology",
+    "endocrinology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "chronic-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "血壓控制不佳",
+    "頭脹"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      65
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「藥都有吃，血壓還是常常很高。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        78,
+        90
+      ],
+      "sbp": [
+        160,
+        176
+      ],
+      "dbp": [
+        97,
+        107
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "頭脹、耳鳴，居家血壓多次偏高。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數年控制不佳，已規律服用三類降壓藥（含利尿劑）仍高。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病前期，體重過重；已確認袖帶尺寸與服藥順從性。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "鹽分攝取高，打鼾明顯。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "偶有肌肉無力，無胸痛喘。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常，無雜音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無血管雜音。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "下肢無水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "white-coat",
+      "name": "白袍高血壓",
+      "mustNotMiss": false
+    },
+    {
+      "id": "primary-aldosteronism",
+      "name": "原發性醛固酮增多症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "renal-artery-stenosis",
+      "name": "腎動脈狹窄",
+      "mustNotMiss": false
+    },
+    {
+      "id": "sleep-apnea",
+      "name": "睡眠呼吸中止症",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "resistant-hypertension",
+    "name": "頑固型高血壓",
+    "englishName": "Resistant hypertension",
+    "keyClues": [
+      "多類降壓藥下血壓仍高",
+      "居家血壓確認非白袍效應",
+      "需排除次發原因與服藥問題"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "居家血壓紀錄",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "多日平均仍高於目標。",
+      "interpretation": "確認非單次或白袍效應。"
+    },
+    {
+      "id": "test-2",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鉀偏低，肌酸酐輕度上升。",
+      "interpretation": "提示醛固酮或藥物影響需評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "尿白蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "升高。",
+      "interpretation": "靶器官損傷證據。"
+    },
+    {
+      "id": "test-4",
+      "name": "醛固酮腎素比",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "偏高，需依流程確認。",
+      "interpretation": "篩檢原發性醛固酮增多症；判讀需考量正在使用的降壓藥與血鉀。"
+    },
+    {
+      "id": "test-5",
+      "name": "睡眠評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "打鼾與日間嗜睡明顯。",
+      "interpretation": "睡眠呼吸中止可加重血壓。"
+    },
+    {
+      "id": "test-6",
+      "name": "藥物與飲食檢視",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "偶用止痛藥與高鹽飲食。",
+      "interpretation": "找出可逆干擾因子。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "確認測量方式、服藥與居家血壓",
+      "檢視干擾藥物、鹽分、酒精與睡眠",
+      "安排次發高血壓評估與專科轉介"
+    ],
+    "disposition": "住院評估靶器官與調整治療後門診追蹤",
+    "avoid": [
+      "勿只不斷加藥不查原因",
+      "勿忽略低血鉀線索"
+    ],
+    "consultation": [
+      "心臟內科",
+      "腎臟科"
+    ],
+    "followUp": [
+      "居家血壓日誌",
+      "腎功能與電解質追蹤"
+    ],
+    "redFlags": [
+      "胸痛、喘或神經症狀",
+      "血壓驟升合併視力改變"
+    ]
+  },
+  "explanation": "正確測量與服藥下多類藥物仍控制不佳符合頑固型高血壓；低血鉀、打鼾與止痛藥使用提供次發與可逆因素線索。住院價值在靶器官評估與系統性排查。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "accessedAt": "2026-12-31",
+      "evidenceType": "guideline",
+      "publisher": "Acta Cardiologica Sinica / PMC",
+      "sourceRegion": "taiwan",
+      "title": "2022 Guidelines of the Taiwan Society of Cardiology and the Taiwan Hypertension Society for the Management of Hypertension",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9121756/"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（非真人人工醫學審核）。專科視角：心臟內科／腎臟科。初審：revise→pass（修正後複審通過）。修正：明示三類藥含利尿劑、順從性與袖帶；醛固酮比判讀 caution。 理由：居家血壓確認、多類藥仍高、低血鉀與打鼾線索，符合頑固型高血壓並需排查次發原因。"
+  }
+}

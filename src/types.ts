@@ -1,4 +1,32 @@
 export type Setting = 'emergency' | 'family-medicine' | 'inpatient';
+export type DifficultyLevel = 'L1' | 'L2' | 'L3' | 'L4';
+export type SourceRegion = 'taiwan' | 'eu' | 'japan' | 'korea' | 'us';
+
+export interface CaseSource {
+  title: string;
+  publisher: string;
+  url: string;
+  sourceRegion: SourceRegion;
+  evidenceType: 'guideline' | 'government' | 'medical-society' | 'hospital' | 'peer-reviewed' | 'case-report' | 'education';
+  accessedAt: string;
+  publishedAt?: string;
+  updatedAt?: string;
+  country?: string;
+  license?: string;
+  notes?: string;
+}
+
+export interface CaseManifestEntry {
+  id: string;
+  path: string;
+  setting: Setting;
+  difficultyLevel: DifficultyLevel;
+  primarySpecialty: string;
+  secondarySpecialties: string[];
+  ageRange: [number, number];
+  diagnosis: { id: string; name: string; englishName?: string };
+  reviewStatus: string;
+}
 
 export interface ActionItem {
   id: string;
@@ -25,6 +53,11 @@ export interface ClinicalCase {
   title: string;
   chiefComplaint: string;
   difficulty: 'foundation' | 'intermediate' | 'advanced';
+  difficultyLevel: DifficultyLevel;
+  primarySpecialty: string;
+  secondarySpecialties: string[];
+  audienceTracks?: string[];
+  presentationType?: string;
   targetRoles?: string[];
   tags?: string[];
   patient: {
@@ -65,10 +98,10 @@ export interface ClinicalCase {
   };
   explanation: string;
   scoring?: Record<string, unknown>;
-  sources: Array<Record<string, unknown>>;
+  sources: CaseSource[];
   provenance?: Record<string, unknown>;
   review: {
-    status: 'draft' | 'needs-review' | 'reviewed' | 'published' | 'retired';
+    status: 'draft' | 'needs-review' | 'ai-expert-reviewed' | 'reviewed' | 'published' | 'retired';
     reviewers?: string[];
     reviewedAt?: string;
     notes?: string;

@@ -1,0 +1,273 @@
+{
+  "id": "b02p04-04-cll-incidental-lymphocytosis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院檢查淋巴球偏高",
+  "chiefComplaint": "因肺炎住院，血液檢查說淋巴球很多，但我沒不舒服。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "hematology-oncology",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "慢性淋巴性白血病",
+    "觀察等待",
+    "分期"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      82
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院偶然發現持續淋巴球增多，需判斷是否立即治療或觀察。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "無發燒盜汗或體重下降，肺炎咳嗽改善中。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "淋巴球增多至少半年，近期更明顯。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓，無化療或免疫抑制藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新感染接觸或旅遊。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無出血、黃疸或反覆感染。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "肺部囉音減少，生命徵象穩定。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "脾臟輕度腫大，腹部不痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "頸部與腋下多處小淋巴結，無壓痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p04-04-cll-incidental-lymphocytosis-d1",
+      "name": "急性白血病",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-04-cll-incidental-lymphocytosis-d2",
+      "name": "病毒感染反應性淋巴球增多",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p04-04-cll-incidental-lymphocytosis-d3",
+      "name": "淋巴瘤",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-04-cll-incidental-lymphocytosis-d4",
+      "name": "自體免疫溶血性貧血",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p04-04-cll-incidental-lymphocytosis-diagnosis",
+    "name": "住院偶然發現慢性淋巴性白血病的觀察與分期決策",
+    "englishName": "Incidental chronic lymphocytic leukaemia: staging and watch-and-wait decision",
+    "keyClues": [
+      "持續絕對淋巴球增多",
+      "頸部與腋下小淋巴結腫大",
+      "無B症狀、貧血或血小板低下時常先觀察"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "全血球與抹片",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "WBC 38,000/µL，淋巴球82%，Hb與血小板正常。",
+      "interpretation": "持續淋巴球增多需流式細胞儀確認。"
+    },
+    {
+      "id": "test-2",
+      "name": "流式細胞儀免疫分型",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "單株B細胞表現符合慢性淋巴性白血病。",
+      "interpretation": "建立診斷並排除其他淋巴增生疾病。"
+    },
+    {
+      "id": "test-3",
+      "name": "乳酸脫氫酶與免疫球蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "LDH正常，IgG偏低。",
+      "interpretation": "評估疾病活動與感染風險。"
+    },
+    {
+      "id": "test-4",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "脾臟輕度腫大，無壓迫症狀。",
+      "interpretation": "分期與症狀評估的一部分。"
+    },
+    {
+      "id": "test-5",
+      "name": "TP53與IGHV等風險檢測",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "已送檢，結果待回。",
+      "interpretation": "影響未來治療選擇，非急診處置。"
+    },
+    {
+      "id": "test-6",
+      "name": "感染篩檢",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "B肝核心抗體陽性。",
+      "interpretation": "未來免疫治療前需預防再活化。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先治療肺炎並完成血液腫瘤分期與症狀評估",
+      "無治療指徵時採主動觀察並衛教警訊，不因淋巴球數字立即化療",
+      "安排疫苗、感染預防與B肝再活化風險評估"
+    ],
+    "disposition": "肺炎改善後出院，血液科門診規律追蹤；出現進行性貧血、血小板低下或壓迫症狀再評估治療。",
+    "avoid": [
+      "避免只因白血球高就立即給化療",
+      "避免忽略B肝篩檢與疫苗狀態"
+    ],
+    "consultation": [
+      "血液腫瘤科",
+      "感染科"
+    ],
+    "followUp": [
+      "每3至6個月追蹤血球與淋巴結",
+      "記錄B症狀、感染與出血情形"
+    ],
+    "redFlags": [
+      "快速淋巴結腫大或脾臟疼痛",
+      "發燒盜汗、體重下降",
+      "貧血、出血或反覆感染"
+    ]
+  },
+  "explanation": "慢性淋巴性白血病常偶然發現；治療時機取決於症狀、骨髓功能與疾病進展，而非淋巴球絕對數 alone。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The APLC expert consensus recommendations on the management of chronic lymphocytic leukaemia in Asia",
+      "publisher": "Asia-Pacific Leukaemia Consortium / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41920799/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (血液腫瘤 perspective; not human medical review): pass. 持續淋巴球增多流式確認、無治療指徵主動觀察、B肝與疫苗評估正確"
+  }
+}

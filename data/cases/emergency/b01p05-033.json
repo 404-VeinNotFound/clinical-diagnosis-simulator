@@ -1,0 +1,302 @@
+{
+  "id": "b01p05-033",
+  "version": 1,
+  "setting": "emergency",
+  "title": "突然眼痛、視力模糊與噁心",
+  "chiefComplaint": "「右眼突然很痛，看燈有彩虹圈，還想吐。」",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "ophthalmology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "眼痛",
+    "視力模糊",
+    "眼壓升高",
+    "眼科急症"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      78
+    ],
+    "sex": "female",
+    "background": [
+      "遠視",
+      "未規律眼科追蹤"
+    ],
+    "medications": [
+      "無規律用藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「右眼突然很痛，看燈有彩虹圈，還想吐。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.1
+      ],
+      "hr": [
+        82,
+        104
+      ],
+      "sbp": [
+        132,
+        156
+      ],
+      "dbp": [
+        76,
+        94
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "晚間看電影後右眼劇痛、視力模糊與噁心。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "看燈有彩虹圈，頭痛集中右側。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "遠視多年，未做青光眼評估。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無眼外傷或新藥使用。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "左眼無症狀，無發燒或神經症狀。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常，血壓偏高。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無局灶神經缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "右眼結膜充血、角膜霧濁、瞳孔中度放大且反應差。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "migraine",
+      "name": "偏頭痛",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "頭痛、噁心與視覺症狀可相符"
+      ],
+      "opposingFeatures": [
+        "單眼劇痛、角膜霧濁與瞳孔異常指向眼科急症"
+      ]
+    },
+    {
+      "id": "acute-uveitis",
+      "name": "急性葡萄膜炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "眼痛、充血與視力模糊可相符"
+      ],
+      "opposingFeatures": [
+        "眼壓明顯升高且前房淺，瞳孔中度放大"
+      ]
+    },
+    {
+      "id": "conjunctivitis",
+      "name": "結膜炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "眼睛紅可相符"
+      ],
+      "opposingFeatures": [
+        "劇痛、視力下降與角膜霧濁不符合單純結膜炎"
+      ]
+    },
+    {
+      "id": "temporal-arteritis",
+      "name": "顳動脈炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "年長者頭痛與視力症狀需考慮"
+      ],
+      "opposingFeatures": [
+        "眼壓升高與前房淺可直接解釋急性表現"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "acute-angle-closure-glaucoma",
+    "name": "急性隅角閉鎖性青光眼",
+    "englishName": "Acute angle-closure glaucoma",
+    "keyClues": [
+      "突然單眼劇痛、視力模糊與彩虹圈",
+      "角膜霧濁、瞳孔中度放大",
+      "眼壓明顯升高且前房淺"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "視力、瞳孔與眼壓測量",
+      "category": "ophthalmology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右眼視力下降、眼壓明顯升高。",
+      "interpretation": "眼痛合併視力下降需立即量眼壓。"
+    },
+    {
+      "id": "test-2",
+      "name": "裂隙燈與前房深度評估",
+      "category": "ophthalmology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "角膜水腫、前房淺、隅角閉鎖。",
+      "interpretation": "確認機轉並指導緊急治療。"
+    },
+    {
+      "id": "test-3",
+      "name": "眼底檢查（眼壓控制後）",
+      "category": "ophthalmology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "評估視神經與視網膜。",
+      "interpretation": "角膜霧濁時可能需先降眼壓。"
+    },
+    {
+      "id": "test-4",
+      "name": "另一眼隅角評估",
+      "category": "ophthalmology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "左眼前房也偏淺。",
+      "interpretation": "對側眼有發作風險，需預防評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "血壓、血糖與用藥檢視",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "血壓偏高，無明確誘發藥物。",
+      "interpretation": "排除全身因素與藥物誘因。"
+    },
+    {
+      "id": "test-6",
+      "name": "頭部影像（神經症狀時）",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "目前無局灶神經缺損，不優先。",
+      "interpretation": "避免延誤眼科處置。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即會診眼科，依專科指示降低眼壓並保護視神經。",
+      "止痛、止吐並監測視力與眼壓，評估雷射周邊虹膜切開時機。",
+      "評估另一眼預防治療與誘發藥物衛教。"
+    ],
+    "avoid": [
+      "避免在暗處久待或使用可能散瞳的藥物。",
+      "避免只當偏頭痛或結膜炎延誤眼科處置。"
+    ],
+    "consultation": [
+      "眼科"
+    ],
+    "disposition": "急診處置後眼科住院或密切門診追蹤。",
+    "followUp": [
+      "追蹤眼壓、視力、視野與另一眼風險。",
+      "衛教眼痛視力變化立即就醫。"
+    ],
+    "redFlags": [
+      "視力更差或眼痛加劇",
+      "另一眼出現彩虹圈或疼痛",
+      "噁心嘔吐持續"
+    ]
+  },
+  "explanation": "突然單眼劇痛、視力模糊、彩虹圈、角膜霧濁與眼壓升高是急性隅角閉鎖性青光眼的典型急症。必須立即眼科處置以保存視力。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The Japan Glaucoma Society Guidelines for Glaucoma, 5th edition (Japanese PDF via Japanese Ophthalmological Society)",
+      "publisher": "Japan Glaucoma Society / Japanese Ophthalmological Society",
+      "url": "https://www.nichigan.or.jp/Portals/0/resources/member/guideline/glaucoma5th%20(2).pdf",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: pass. 單眼劇痛/彩虹圈/角膜霧濁/眼壓高；立即眼科降壓與對側眼預防。修正/問題：無。來源：日本青光眼指引直接對應。Not human-reviewed."
+  }
+}

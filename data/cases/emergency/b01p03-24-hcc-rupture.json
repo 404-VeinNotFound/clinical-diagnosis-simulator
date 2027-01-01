@@ -1,0 +1,278 @@
+{
+  "id": "b01p03-24-hcc-rupture",
+  "version": 1,
+  "setting": "emergency",
+  "title": "肝細胞癌破裂出血",
+  "chiefComplaint": "突然右上腹劇痛、頭暈冒冷汗，肚子脹起來",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "surgery",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肝細胞癌",
+    "出血性休克"
+  ],
+  "patient": {
+    "ageRange": [
+      48,
+      78
+    ],
+    "sex": "male",
+    "background": [
+      "慢性B型肝炎",
+      "肝硬化"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "突然右上腹劇痛、頭暈冒冷汗，肚子脹起來",
+    "vitals": {
+      "temp": [
+        36,
+        37.4
+      ],
+      "hr": [
+        118,
+        142
+      ],
+      "sbp": [
+        78,
+        98
+      ],
+      "dbp": [
+        44,
+        62
+      ],
+      "spo2": [
+        92,
+        97
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右上腹劇痛擴散全腹，肩膀也痛"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "一小時內頭暈、冒冷汗"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "慢性B型肝炎與肝硬化，未規律追蹤"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無外傷或旅遊"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "腹脹、噁心，無吐血"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心搏過速，肺部清晰"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部膨脹壓痛，移動性濁音"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識嗜睡"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚蒼白濕冷，輕微黃疸"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "variceal-bleed",
+      "name": "食道靜脈曲張出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "perforated-ulcer",
+      "name": "潰瘍穿孔",
+      "mustNotMiss": true
+    },
+    {
+      "id": "aaa-rupture",
+      "name": "腹主動脈瘤破裂",
+      "mustNotMiss": true
+    },
+    {
+      "id": "splenic-rupture",
+      "name": "脾臟破裂",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "hcc-rupture",
+    "name": "肝細胞癌破裂",
+    "englishName": "Ruptured Hepatocellular Carcinoma",
+    "keyClues": [
+      "慢性B肝或肝硬化背景",
+      "突發腹痛與低血壓",
+      "影像見肝腫瘤與腹腔積血"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血球與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素下降、凝血異常",
+      "interpretation": "出血與肝功能評估"
+    },
+    {
+      "id": "test-2",
+      "name": "腹部電腦斷層血管攝影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肝腫瘤破裂與腹腔積血、活動性出血",
+      "interpretation": "復甦有反應時定位與介入規劃；不穩定者勿因影像延誤止血"
+    },
+    {
+      "id": "test-3",
+      "name": "血型與交叉配血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "已備血",
+      "interpretation": "大量出血準備"
+    },
+    {
+      "id": "test-4",
+      "name": "肝腎功能與乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肝功能異常、乳酸上升",
+      "interpretation": "休克與器官灌流"
+    },
+    {
+      "id": "test-5",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "腹腔積液與肝腫瘤",
+      "interpretation": "快速評估"
+    },
+    {
+      "id": "test-6",
+      "name": "腫瘤標記",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "甲型胎兒蛋白上升",
+      "interpretation": "輔助但不延誤急救"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "大量出血流程：監測、靜脈通路、輸血與矯正凝血",
+      "緊急會診介入放射與外科評估栓塞或手術",
+      "加護監測並處理肝硬化併發症"
+    ],
+    "avoid": [
+      "勿延誤影像與止血處置等待腫瘤標記",
+      "勿給予可能加重出血的藥物"
+    ],
+    "consultation": [
+      "肝膽腸胃科",
+      "介入放射科",
+      "一般外科"
+    ],
+    "disposition": "急診復甦後加護病房",
+    "followUp": [
+      "腫瘤分期與治療評估",
+      "B肝抗病毒與肝癌篩檢"
+    ],
+    "redFlags": [
+      "血壓再下降",
+      "意識惡化",
+      "腹脹加劇"
+    ]
+  },
+  "explanation": "肝細胞癌破裂可造成腹腔大量出血與休克，慢性B肝是重要背景。復甦與快速止血介入是首要目標。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Management of ruptured hepatocellular carcinoma in a European tertiary care center",
+      "publisher": "European Journal of Gastroenterology & Hepatology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27116657/",
+      "sourceRegion": "eu",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（AI專家審核，非真人人工醫學審核）。專科視角：肝膽／介入放射（高風險休克）。初審：revise→pass（修正後複審通過）。修正：來源換破裂HCC直接文獻；不穩時影像不延誤止血。理由：肝硬化突發腹痛、低血壓、腹腔積血與肝腫瘤破裂一致；大量輸血與栓塞/手術路徑正確。"
+  }
+}

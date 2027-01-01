@@ -1,0 +1,274 @@
+{
+  "id": "b02p01-acute-epididymitis",
+  "version": 1,
+  "setting": "emergency",
+  "title": "陰囊疼痛與發燒",
+  "chiefComplaint": "28歲男性左陰囊疼痛腫脹兩天，排尿灼熱、發燒。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "urology",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "副睪炎",
+    "陰囊疼痛",
+    "睪丸扭轉鑑別"
+  ],
+  "patient": {
+    "ageRange": [
+      18,
+      45
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診中他走路緩慢，左側陰囊紅腫，擔心睪丸扭轉。",
+    "vitals": {
+      "temp": [
+        37.8,
+        38.8
+      ],
+      "hr": [
+        90,
+        115
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "左陰囊疼痛腫脹、排尿灼熱、尿道分泌物少許。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩天漸進，昨起發燒。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無外傷，近期有新性伴侶，未全程使用保險套。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無藥物過敏。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "下腹輕微不適，無嘔吐。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "發燒、心跳快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "下腹輕壓痛，無疝氣突出。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "左副睪腫大壓痛，睪丸位置正常，提睪反射存在。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p01-acute-epididymitis-d1",
+      "name": "睪丸扭轉",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-acute-epididymitis-d2",
+      "name": "睪丸腫瘤",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-acute-epididymitis-d3",
+      "name": "腹股溝疝氣嵌頓",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-acute-epididymitis-d4",
+      "name": "睪丸炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p01-acute-epididymitis-dx",
+    "name": "急性副睪炎",
+    "englishName": "Acute epididymitis",
+    "keyClues": [
+      "漸進陰囊疼痛合併排尿症狀與發燒",
+      "副睪腫大壓痛，抬高陰囊較緩解",
+      "仍須排除睪丸扭轉"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "陰囊超音波都卜勒",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "副睪腫大血流增加，睪丸血流正常。",
+      "interpretation": "支持副睪炎並降低扭轉可能。"
+    },
+    {
+      "id": "test-2",
+      "name": "尿液檢查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球與亞硝酸鹽陽性。",
+      "interpretation": "泌尿道感染/性傳染感染線索。"
+    },
+    {
+      "id": "test-3",
+      "name": "性傳染感染檢測",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "已送披衣菌與淋病核酸檢測。",
+      "interpretation": "年輕男性常見病原需涵蓋。"
+    },
+    {
+      "id": "test-4",
+      "name": "血液發炎指標",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球與CRP上升。",
+      "interpretation": "感染程度評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "性史與伴侶評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "新伴侶、未全程保護。",
+      "interpretation": "需伴侶通知與治療建議。"
+    },
+    {
+      "id": "test-6",
+      "name": "睪丸腫塊篩檢",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無硬塊，疼痛消退後複查。",
+      "interpretation": "排除腫瘤被炎症掩蓋。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先排除扭轉：超音波與泌尿科評估，疑慮高時不等待影像直接手術探查",
+      "依年齡與性史給經驗性抗生素，涵蓋性傳染與腸道菌種並依培養調整",
+      "止痛、陰囊抬高、休息，衛教伴侶就醫與暫停性行為"
+    ],
+    "disposition": "多數門診治療並短期回診；高燒、劇痛或疑扭轉者住院/手術評估。",
+    "avoid": [
+      "避免未排除扭轉就當感染出院",
+      "避免只治療病人不處理伴侶",
+      "避免症狀未消退不追蹤腫塊"
+    ],
+    "consultation": [
+      "泌尿科",
+      "感染科"
+    ],
+    "followUp": [
+      "回診確認疼痛腫脹消退",
+      "性傳染感染複查與安全性行為衛教"
+    ],
+    "redFlags": [
+      "突發劇痛、睪丸位置上提",
+      "高燒、陰囊紅腫快速擴大",
+      "排尿困難或血尿"
+    ]
+  },
+  "explanation": "急性副睪炎與睪丸扭轉的鑑別是急診關鍵：漸進疼痛、發燒與排尿症狀支持感染，但任何扭轉疑慮都應優先排除。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "副睪炎的診斷與治療",
+      "publisher": "台灣家庭醫學會",
+      "url": "https://www.tafm.org.tw/ehc-tafm/s/viewDocument?documentId=252f4283bbd348f4bfe8cebf8697aa0c",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (泌尿／感染 perspective; not human review): pass. 無重大問題。都卜勒、性傳染檢測與伴侶治療、扭轉疑慮高時直接探查正確，台灣家庭醫學會來源直接對應。Difficulty L2 / urology appropriate."
+  }
+}

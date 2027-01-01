@@ -1,0 +1,273 @@
+{
+  "id": "b01p02-38-falls-many-meds",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "吃很多藥、常常跌倒頭昏",
+  "chiefComplaint": "「藥一大包，最近跌倒好幾次。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "geriatrics",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "medication-related",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "跌倒",
+    "頭昏"
+  ],
+  "patient": {
+    "ageRange": [
+      75,
+      90
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「藥一大包，最近跌倒好幾次。」",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.9
+      ],
+      "hr": [
+        66,
+        78
+      ],
+      "sbp": [
+        120,
+        136
+      ],
+      "dbp": [
+        65,
+        75
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        13,
+        17
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "頭昏、口乾、便祕，步態不穩。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "新增睡眠與膀胱藥後跌倒增加。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、失眠、頻尿，多處就醫。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "獨居，夜間起床上廁所。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "記憶力變差，白天嗜睡。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常，站立血壓下降。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部脹，便祕。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但注意力差，無局部無力。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "膝部瘀青，步態慢。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "stroke",
+      "name": "腦中風",
+      "mustNotMiss": true
+    },
+    {
+      "id": "parkinson",
+      "name": "帕金森氏症",
+      "mustNotMiss": false
+    },
+    {
+      "id": "anemia",
+      "name": "貧血",
+      "mustNotMiss": false
+    },
+    {
+      "id": "vitamin-deficiency",
+      "name": "維生素缺乏",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "polypharmacy-falls",
+    "name": "多重用藥與潛在不適當藥物相關跌倒",
+    "englishName": "Polypharmacy-related falls",
+    "keyClues": [
+      "多種鎮靜與抗膽鹼藥物",
+      "姿勢性低血壓與步態不穩",
+      "藥物檢視發現重複與交互作用"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "完整藥物核對",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "多種鎮靜、抗膽鹼與降壓藥重疊。",
+      "interpretation": "跌倒核心可逆因素。"
+    },
+    {
+      "id": "test-2",
+      "name": "姿勢性血壓",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "站立後血壓明顯下降。",
+      "interpretation": "頭昏機轉。"
+    },
+    {
+      "id": "test-3",
+      "name": "血球與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輕度貧血，鈉偏低。",
+      "interpretation": "加重無力與跌倒。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "下降。",
+      "interpretation": "藥物清除受影響。"
+    },
+    {
+      "id": "test-5",
+      "name": "認知與功能評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "注意力與日常功能下降。",
+      "interpretation": "抗膽鹼負荷影響。"
+    },
+    {
+      "id": "test-6",
+      "name": "居家安全評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "夜間照明不足，地毯鬆動。",
+      "interpretation": "環境風險。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "藥師與醫師共同藥物檢視與減藥計畫",
+      "姿勢性低血壓、肌力與居家安全介入",
+      "整合多處處方與追蹤責任",
+      "計算抗膽鹼與鎮靜負荷，逐一確認每種藥的適應症與停藥計畫"
+    ],
+    "disposition": "家醫門診密切追蹤",
+    "avoid": [
+      "勿一次停掉所有藥物不監測",
+      "勿只加止暈藥掩蓋原因"
+    ],
+    "consultation": [
+      "藥物安全",
+      "家醫科"
+    ],
+    "followUp": [
+      "跌倒紀錄與血壓追蹤",
+      "認知與功能評估"
+    ],
+    "redFlags": [
+      "跌倒受傷或昏厥",
+      "意識混亂加重"
+    ]
+  },
+  "explanation": "新增鎮靜與抗膽鹼藥後跌倒、口乾便祕、嗜睡與姿勢性低血壓，指向多重用藥傷害。處置是整合藥物、逐步減藥與環境肌力介入。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "accessedAt": "2026-12-31",
+      "evidenceType": "peer-reviewed",
+      "publisher": "Geriatrics & Gerontology International / PubMed",
+      "sourceRegion": "taiwan",
+      "title": "Potentially inappropriate medication use, polypharmacy, and falls among hospitalized patients",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36054744/"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（非真人人工醫學審核）。專科視角：藥物安全／老年醫學（L4）。初審：pass（僅微調）。修正：補抗膽鹼/鎮靜負荷與逐藥適應症檢視。 理由：新增鎮靜與抗膽鹼藥後跌倒、口乾便祕、嗜睡與姿勢性低血壓，符合多重用藥傷害；L4 因交互作用與減藥衝突成立。"
+  }
+}

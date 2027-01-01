@@ -1,0 +1,276 @@
+{
+  "id": "b02p01-ventilator-weaning-sbt",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "呼吸器脫離評估",
+  "chiefComplaint": "66歲男性肺炎插管五天後改善，團隊評估拔管時機。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "respiratory",
+    "nursing"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "呼吸器脫離",
+    "自主呼吸試驗",
+    "加護病房"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "加護病房中他清醒、咳嗽有力，但呼吸器設定仍未完全降低。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        16,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "呼吸較平順，可配合指令，分泌物減少。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "肺炎治療五天，氧氣需求下降。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病、高血壓，無慢性肺病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "住加護病房，使用鎮靜藥逐步減少。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒，血壓穩定。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定，肺部囉音減少。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，腸道功能恢復。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，可抬頭、握手，咳嗽有力。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚完整，四肢肌力尚可。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p01-ventilator-weaning-sbt-d1",
+      "name": "拔管後喉頭水腫",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-ventilator-weaning-sbt-d2",
+      "name": "心衰竭肺水腫",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-ventilator-weaning-sbt-d3",
+      "name": "呼吸肌無力",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-ventilator-weaning-sbt-d4",
+      "name": "譫妄",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p01-ventilator-weaning-sbt-dx",
+    "name": "呼吸器脫離困難與自主呼吸試驗評估",
+    "englishName": "Ventilator weaning and spontaneous breathing trial assessment",
+    "keyClues": [
+      "原發病改善後進行自主呼吸試驗",
+      "意識、咳嗽與分泌物量影響拔管成功",
+      "拔管後需監測呼吸衰竭與再插管風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "自主呼吸試驗",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低支持下呼吸速率與血氧維持穩定。",
+      "interpretation": "支持拔管評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "血氣分析",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "氧合與二氧化碳在可接受範圍。",
+      "interpretation": "呼吸功能改善。"
+    },
+    {
+      "id": "test-3",
+      "name": "分泌物與咳嗽評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "分泌物量少，咳嗽反射佳。",
+      "interpretation": "氣道保護能力較好。"
+    },
+    {
+      "id": "test-4",
+      "name": "鎮靜與譫妄評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "清醒配合，無明顯譫妄。",
+      "interpretation": "有利拔管後配合。"
+    },
+    {
+      "id": "test-5",
+      "name": "心臟功能評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無明顯肺水腫，液體平衡接近中性。",
+      "interpretation": "降低拔管後心衰竭風險。"
+    },
+    {
+      "id": "test-6",
+      "name": "拔管後支持計畫",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "備妥高流量氧氣或非侵襲通氣評估。",
+      "interpretation": "高風險病人拔管後支持可降低再插管。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "每日篩檢脫離條件並進行自主呼吸試驗，通過後儘早拔管",
+      "拔管前減少鎮靜、坐起、口腔護理與分泌物清除",
+      "拔管後密切監測呼吸、血氧與意識，備妥再插管流程"
+    ],
+    "disposition": "拔管後留在加護病房觀察，穩定後轉病房。",
+    "avoid": [
+      "避免因擔心失敗無限期延後拔管增加感染與肌無力",
+      "避免未評估氣道保護就拔管",
+      "避免拔管後無監測計畫"
+    ],
+    "consultation": [
+      "重症醫學科",
+      "呼吸治療師",
+      "復健科"
+    ],
+    "followUp": [
+      "早期活動與吞嚥評估",
+      "追蹤呼吸功能與營養"
+    ],
+    "redFlags": [
+      "呼吸急促、血氧下降或二氧化碳上升",
+      "喘鳴或無法清除分泌物",
+      "意識變差"
+    ]
+  },
+  "explanation": "呼吸器脫離不是等到完美，而是每日篩檢、自主呼吸試驗與氣道保護評估的組合；及早安全拔管可減少呼吸器相關併發症。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Weaning from Mechanical Ventilator（呼吸器脫離）",
+      "publisher": "台灣胸腔暨重症加護醫學會",
+      "url": "https://www.tsccm.org.tw/od/Elearning/e_l/1090927/N2020927132329_%B3%AF%A5@%B1lnew.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (重症／呼吸治療 perspective; not human review): revise→pass. 來源為COVID-19專屬脫離教材；換台灣胸腔暨重症加護醫學會呼吸器脫離教材。每日篩檢、SBT、咳嗽分泌物意識與拔管後HFNC/NIV計畫完整。Difficulty L2 / critical-care appropriate."
+  }
+}

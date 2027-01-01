@@ -1,0 +1,297 @@
+{
+  "id": "b01p04-04-splenic-injury-damage-control",
+  "version": 1,
+  "setting": "emergency",
+  "title": "車禍後左上腹痛與低血壓",
+  "chiefComplaint": "車禍撞到方向盤，左上腹越來越痛，頭很暈、冒冷汗。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "critical-care",
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "外傷",
+    "出血性休克"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      45
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "車禍撞到方向盤，左上腹越來越痛，頭很暈、冒冷汗。",
+    "vitals": {
+      "temp": [
+        35.8,
+        36.8
+      ],
+      "hr": [
+        115,
+        140
+      ],
+      "sbp": [
+        70,
+        95
+      ],
+      "dbp": [
+        40,
+        60
+      ],
+      "spo2": [
+        93,
+        97
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "左上腹持續痛，放射至左肩，移動加劇。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "一小時前車禍，疼痛與頭暈逐漸加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無慢性病或抗凝血藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "現場無大量外出血；安全帶痕跡明顯。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "噁心、口渴，無嘔血。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓低、心跳快、呼吸快，肺音清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "左上腹壓痛與腹肌緊張，腸音減少。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識焦躁但可回答。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚蒼白濕冷，左側腹壁瘀青。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "liver-laceration",
+      "name": "肝臟撕裂傷",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "外傷低血壓可見"
+      ],
+      "opposingFeatures": [
+        "疼痛與影像集中左上腹"
+      ]
+    },
+    {
+      "id": "hollow-viscus-perforation",
+      "name": "中空臟器穿孔",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腹痛與腹膜徵象可見"
+      ],
+      "opposingFeatures": [
+        "休克與游離液更支持出血"
+      ]
+    },
+    {
+      "id": "pelvic-fracture-bleed",
+      "name": "骨盆骨折出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "外傷休克可見"
+      ],
+      "opposingFeatures": [
+        "骨盆穩定且腹腔液體明顯"
+      ]
+    },
+    {
+      "id": "cardiogenic-shock",
+      "name": "心因性休克",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "低血壓冒汗可見"
+      ],
+      "opposingFeatures": [
+        "外傷時序與腹腔出血證據較強"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "splenic-rupture-hemorrhagic-shock",
+    "name": "脾臟破裂合併出血性休克",
+    "englishName": "Splenic rupture with hemorrhagic shock",
+    "keyClues": [
+      "鈍性腹部外傷後左上腹痛",
+      "低血壓、心跳快與冒冷汗",
+      "FAST 腹腔游離液體"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "FAST 超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腹腔多處游離液體",
+      "interpretation": "外傷休克合併陽性 FAST 需快速止血"
+    },
+    {
+      "id": "test-2",
+      "name": "血球與血型",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素下降趨勢，已備血",
+      "interpretation": "支持急性出血並準備輸血"
+    },
+    {
+      "id": "test-3",
+      "name": "乳酸與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "乳酸上升，凝血待追蹤",
+      "interpretation": "評估休克與凝血病變"
+    },
+    {
+      "id": "test-4",
+      "name": "腹部電腦斷層",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血壓不穩，暫緩",
+      "interpretation": "不應延誤手術止血"
+    },
+    {
+      "id": "test-5",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無大量血胸",
+      "interpretation": "排除胸腔出血來源"
+    },
+    {
+      "id": "test-6",
+      "name": "骨盆影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無不穩定骨折",
+      "interpretation": "降低骨盆出血可能"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "啟動外傷團隊、大量輸血流程與保暖，限制不必要晶體液。",
+      "立即照會外科，血流動力不穩時進手術室止血，必要時損傷控制手術。",
+      "建立大口徑靜脈通路並連續監測。"
+    ],
+    "avoid": [
+      "不要為完整影像延誤止血。",
+      "不要只靠止痛觀察低血壓外傷病人。"
+    ],
+    "consultation": [
+      "一般外科",
+      "麻醉科",
+      "放射科"
+    ],
+    "disposition": "急診復甦後直接手術或介入止血，術後加護病房。",
+    "followUp": [
+      "監測再出血與感染",
+      "脾臟切除後疫苗與衛教評估"
+    ],
+    "redFlags": [
+      "血壓持續下降或意識惡化",
+      "腹脹加劇",
+      "尿量減少或乳酸上升"
+    ]
+  },
+  "explanation": "鈍傷後左上腹痛、休克與 FAST 陽性高度提示脾臟等腹腔出血，處置核心是復甦與快速止血而非等待完整影像。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The European guideline on management of major bleeding and coagulopathy following trauma",
+      "publisher": "Critical Care / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27072503/",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (外傷外科／重症 perspective; not human review): revise→pass. 來源為舊損傷控制手術文；換歐洲外傷大出血指引。休克+FAST 陽性不等待 CT、大量輸血與快速止血正確，高風險複審通過。Difficulty L2 / surgery appropriate."
+  }
+}

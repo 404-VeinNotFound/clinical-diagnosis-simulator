@@ -24,11 +24,11 @@
     "allergies": []
   },
   "presentation": {
-    "initial": "成人反覆腹痛、腹瀉數月，排便後緩解，壓力與外食加重。無血便、夜間腹瀉或體重下降，她擔心腸道發炎。",
+    "initial": "成人反覆腹痛、腹瀉超過半年，排便後緩解，壓力與外食加重。無血便、夜間腹瀉或體重下降，擔心腸道發炎。",
     "vitals": {
       "temp": [
         36.4,
-        37.0
+        37
       ],
       "hr": [
         68,
@@ -139,6 +139,11 @@
       "mustNotMiss": false,
       "supportingFeatures": [],
       "opposingFeatures": []
+    },
+    {
+      "id": "family-medicine-catalog-ibs-diarrhea-diff-5",
+      "name": "乳糜瀉/膽酸腹瀉",
+      "mustNotMiss": false
     }
   ],
   "diagnosis": {
@@ -211,13 +216,25 @@
       "timeMinutes": 45,
       "result": "目前無警訊，暫緩。",
       "interpretation": "警訊或治療無效再安排。"
+    },
+    {
+      "id": "inv-celiac",
+      "name": "乳糜瀉血清學（tTG-IgA）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 1440,
+      "result": "陰性。",
+      "interpretation": "腹瀉型腸躁症應排除乳糜瀉；陽性需腸胃科評估。"
     }
   ],
   "management": {
     "immediate": [
       "飲食與壓力管理衛教，記錄誘因食物",
       "症狀藥物依腹痛腹瀉型態評估",
-      "說明良性病程與警訊回診時機"
+      "說明良性病程與警訊回診時機",
+      "可溶性纖維、規律飲食睡眠與運動；低 FODMAP 飲食應由營養師指導限期執行並逐步再引入，避免長期過度限制",
+      "依症狀評估解痙藥、止瀉藥或腸腦互動治療（心理治療/神經調節藥依專科），設定功能改善目標"
     ],
     "disposition": "門診追蹤，警訊出現轉胃腸科",
     "avoid": [
@@ -254,9 +271,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為虛構合成，不含真實個人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容與來源適切性。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（gastroenterology視角，L2）：初審revise，修正後複審pass。病程改超過半年符合 Rome；補乳糜瀉檢測、低 FODMAP 限期與腸腦治療。來源判斷：馬偕胃腸衛教，註明 Rome 原則。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "psychiatry"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

@@ -4,7 +4,7 @@
   "setting": "emergency",
   "title": "眼痛頭痛看燈虹暈",
   "chiefComplaint": "「我右眼痛到頭也痛、想吐，看燈有一圈虹暈，視力霧霧的。」",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "targetRoles": [
     "physician",
     "nurse",
@@ -120,22 +120,46 @@
     {
       "id": "emergency-catalog-acute-angle-closure-glaucoma-diff-1",
       "name": "偏頭痛",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "偏頭痛可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "emergency-catalog-acute-angle-closure-glaucoma-diff-2",
       "name": "腸胃炎",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "腸胃炎可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "emergency-catalog-acute-angle-closure-glaucoma-diff-3",
       "name": "虹彩炎",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "虹彩炎可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "emergency-catalog-acute-angle-closure-glaucoma-diff-4",
       "name": "顱內出血",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "顱內出血可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     }
   ],
   "diagnosis": {
@@ -214,7 +238,8 @@
     "immediate": [
       "緊急眼科會診，依醫囑給予降眼壓藥物與止吐止痛",
       "避免散瞳藥物與暗處停留，監測視力與眼壓變化",
-      "評估對側眼預防處置與雷射虹膜切開時機"
+      "評估對側眼預防處置與雷射虹膜切開時機",
+      "縮瞳藥僅在眼壓開始下降且眼科指導下使用；乙醯唑胺等全身降壓藥須先評估腎功能、電解質與磺胺過敏。"
     ],
     "disposition": "急診處置後眼科住院/門診密切追蹤，依眼壓與視力決定",
     "avoid": [
@@ -236,14 +261,13 @@
   "explanation": "中年女性眼痛頭痛噁心、虹暈、角膜霧與固定半放大瞳孔指向急性隅角閉鎖，眼壓高確認。偏頭痛瞳孔與眼壓正常；腸胃炎無眼部徵象；虹彩炎瞳孔小、畏光；顱內出血有神經徵象。緊急降眼壓與眼科處置是視力關鍵。",
   "sources": [
     {
-      "title": "眼外傷的處置",
-      "publisher": "臺大醫院眼科部",
-      "url": "https://epaper.ntuh.gov.tw/health/201211/project_1.html",
+      "title": "淺談青光眼",
+      "publisher": "衛生福利部南投醫院",
+      "url": "https://www.nant.mohw.gov.tw/?aid=504&pid=43&page_name=detail&iid=97",
       "sourceRegion": "taiwan",
-      "country": "Taiwan",
-      "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31",
+      "notes": "來源與本案診斷、關鍵檢查或初始處置直接對應；病例為合成原創敘述。"
     }
   ],
   "provenance": {
@@ -252,9 +276,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（非真人醫師）2026-12-31：以 ophthalmology 視角逐案審核，revise 修正後複審 pass。來源由眼外傷改為急性隅角閉鎖直接衛教；補縮瞳時機與全身降眼壓藥禁忌評估。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "ophthalmology",
+  "secondarySpecialties": [
+    "neurology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

@@ -1,0 +1,302 @@
+{
+  "id": "b01p10-36-pain-migration-right-lower-abdomen",
+  "version": 1,
+  "setting": "emergency",
+  "title": "腹痛移至右下腹",
+  "chiefComplaint": "「我一開始肚臍周圍痛，後來變成右下腹痛，還想吐、沒胃口。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "gastroenterology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "右下腹痛",
+    "噁心",
+    "低燒"
+  ],
+  "patient": {
+    "ageRange": [
+      16,
+      45
+    ],
+    "sex": "any",
+    "background": [
+      "無已知慢性病"
+    ],
+    "medications": [
+      "止痛藥偶爾使用"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我一開始肚臍周圍痛，後來變成右下腹痛，還想吐、沒胃口。」",
+    "vitals": {
+      "temp": [
+        37.6,
+        38.5
+      ],
+      "hr": [
+        96,
+        120
+      ],
+      "sbp": [
+        108,
+        134
+      ],
+      "dbp": [
+        64,
+        86
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "肚臍周圍痛移至右下腹，咳嗽與走路加重。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "一天內逐漸定位，食慾差、噁心、低燒。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無腹部手術史；女性需詢問月經與懷孕可能。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊或生食，家人無腹瀉。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無明顯腹瀉、尿痛或陰道出血。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳偏快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右下腹壓痛與反彈痛，腸鳴音減少。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無疹，無黃疸。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "gastroenteritis",
+      "name": "腸胃炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "腹痛噁心常見"
+      ],
+      "opposingFeatures": [
+        "疼痛定位右下腹與壓痛較支持闌尾炎"
+      ]
+    },
+    {
+      "id": "urinary-tract-infection",
+      "name": "泌尿道感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "下腹痛與發燒可相似"
+      ],
+      "opposingFeatures": [
+        "無尿痛，疼痛移行與麥氏點壓痛較支持闌尾炎"
+      ]
+    },
+    {
+      "id": "ovarian-torsion",
+      "name": "卵巢扭轉",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "女性右下腹痛必須排除"
+      ],
+      "opposingFeatures": [
+        "需懷孕檢測與婦科影像評估"
+      ]
+    },
+    {
+      "id": "inflammatory-bowel-disease",
+      "name": "發炎性腸道疾病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "右下腹痛可相似"
+      ],
+      "opposingFeatures": [
+        "急性移行痛與發燒較支持闌尾炎"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "acute-appendicitis",
+    "name": "急性闌尾炎",
+    "englishName": "Acute appendicitis",
+    "keyClues": [
+      "疼痛由肚臍周圍移至右下腹",
+      "食慾差、噁心與低燒",
+      "右下腹壓痛與影像支持"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血液常規與發炎指標",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球與發炎指標上升。",
+      "interpretation": "支持急性發炎。"
+    },
+    {
+      "id": "test-2",
+      "name": "腹部電腦斷層或超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "闌尾腫大，周圍脂肪發炎。",
+      "interpretation": "確認診斷與穿孔、膿瘍等併發症。"
+    },
+    {
+      "id": "test-3",
+      "name": "尿液常規",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輕微異常但無明顯膿尿。",
+      "interpretation": "排除泌尿道感染與結石。"
+    },
+    {
+      "id": "test-4",
+      "name": "懷孕檢測評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "育齡女性依臨床需要檢測。",
+      "interpretation": "排除子宮外孕並影響影像與手術決策。"
+    },
+    {
+      "id": "test-5",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "輕微脫水。",
+      "interpretation": "手術與抗菌治療前評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "凝血與血型評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "依手術計畫安排。",
+      "interpretation": "手術安全準備。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "禁食、補液並立即外科評估手術時機。",
+      "依外科與感染風險給予抗菌治療與止痛。",
+      "監測腹痛、發燒與腹膜炎徵象。"
+    ],
+    "avoid": [
+      "不要自行服用瀉藥或灌腸。",
+      "不要因止痛後改善就延誤外科評估。"
+    ],
+    "consultation": [
+      "一般外科",
+      "急診醫學科"
+    ],
+    "disposition": "急診轉住院接受外科處置。",
+    "followUp": [
+      "術後追蹤傷口、發燒與腸胃功能恢復。",
+      "病理結果與後續門診追蹤。"
+    ],
+    "redFlags": [
+      "腹痛擴散或腹部僵硬",
+      "高燒、寒顫或血壓下降",
+      "持續嘔吐或無法排氣"
+    ]
+  },
+  "explanation": "疼痛由肚臍周圍移至右下腹，合併食慾差、噁心、低燒與右下腹壓痛，影像支持急性闌尾炎。處置是禁食、補液、抗菌治療與外科手術評估，同時排除婦科急症。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines",
+      "publisher": "World Society of Emergency Surgery",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7386163/",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「急性闌尾炎」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（surgery/gastroenterology視角，L2）：初審revise，修正後重審pass。來源僅談抗生素 regimen 之統合分析→換WSES Jerusalem闌尾炎指引2020；禁食、抗菌、外科評估與排除婦科急症正確。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

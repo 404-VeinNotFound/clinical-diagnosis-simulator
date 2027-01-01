@@ -1,0 +1,305 @@
+{
+  "id": "b02p10-16-anastomotic-leak-sepsis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "大腸吻合漏敗血症來源控制決策",
+  "chiefComplaint": "「開完大腸手術第五天突然發燒肚子痛，心跳很快，引流液變混濁。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "critical-care",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "吻合漏",
+    "敗血症",
+    "來源控制"
+  ],
+  "patient": {
+    "ageRange": [
+      58,
+      80
+    ],
+    "sex": "any",
+    "background": [
+      "大腸癌手術後"
+    ],
+    "medications": [
+      "抗生素",
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「開完大腸手術第五天突然發燒肚子痛，心跳很快，引流液變混濁。」",
+    "vitals": {
+      "temp": [
+        38.6,
+        39.6
+      ],
+      "hr": [
+        118,
+        145
+      ],
+      "sbp": [
+        88,
+        112
+      ],
+      "dbp": [
+        50,
+        72
+      ],
+      "spo2": [
+        92,
+        96
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "腹痛、發燒、引流液混濁有臭味。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "術後第五天突然惡化。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "大腸切除吻合術後。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "住院中。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "尿量減少，喘，意識躁動。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快，肺部呼吸音減弱。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部壓痛反彈痛，引流液混濁。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "躁動，意識波動。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚濕冷，傷口滲液。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "ssi",
+      "name": "手術部位感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒傷口滲液"
+      ],
+      "opposingFeatures": [
+        "腹膜徵象與引流液更支持吻合漏"
+      ]
+    },
+    {
+      "id": "pneumonia",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒喘"
+      ],
+      "opposingFeatures": [
+        "腹痛引流變化指向腹腔來源"
+      ]
+    },
+    {
+      "id": "uti",
+      "name": "泌尿道感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "發燒尿少"
+      ],
+      "opposingFeatures": [
+        "腹膜徵象不支持單純泌尿感染"
+      ]
+    },
+    {
+      "id": "ileus",
+      "name": "術後腸阻塞",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "腹脹腹痛"
+      ],
+      "opposingFeatures": [
+        "發燒休克徵象需排除滲漏"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "anastomotic-leak",
+    "name": "大腸吻合口滲漏合併敗血症",
+    "englishName": "Anastomotic leak with sepsis",
+    "keyClues": [
+      "術後第五天發燒腹痛",
+      "引流液混濁",
+      "心跳快血壓偏低尿少"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "乳酸與器官功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸上升，腎功能惡化。",
+      "interpretation": "敗血症嚴重度。"
+    },
+    {
+      "id": "test-2",
+      "name": "血液與引流液培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "已採檢送培養。",
+      "interpretation": "抗生素調整依據。"
+    },
+    {
+      "id": "test-3",
+      "name": "腹部電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "吻合周圍積液與氣體，疑滲漏。",
+      "interpretation": "來源控制決策關鍵，但不穩定不可延誤手術。"
+    },
+    {
+      "id": "test-4",
+      "name": "血紅素與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素穩定，凝血待查。",
+      "interpretation": "手術準備。"
+    },
+    {
+      "id": "test-5",
+      "name": "尿量與血壓監測",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "尿少、血壓偏低。",
+      "interpretation": "復甦與加護評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "引流液性狀",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "混濁糞樣引流液。",
+      "interpretation": "高度提示吻合漏。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即敗血症復甦、廣效抗生素、通知外科與加護團隊。",
+      "儘快來源控制評估，包括引流或再手術，不等待所有培養。",
+      "禁食、鼻胃管與器官支持，監測乳酸尿量血壓。"
+    ],
+    "avoid": [
+      "不要只加抗生素觀察腹膜炎與休克。",
+      "不要在不穩定時長時間影像延誤來源控制。"
+    ],
+    "consultation": [
+      "大腸直腸外科",
+      "重症醫學科",
+      "感染科"
+    ],
+    "disposition": "加護病房監測，依來源控制手術或引流後照護。",
+    "followUp": [
+      "追蹤引流、營養與傷口。",
+      "討論造口與後續癌症治療時程。"
+    ],
+    "redFlags": [
+      "血壓持續下降",
+      "意識惡化",
+      "腹痛加劇或引流暴增"
+    ]
+  },
+  "explanation": "L4 高風險是術後吻合漏敗血症；決策核心是復甦、抗生素與儘快來源控制，影像不可延誤不穩定病人的手術評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The Japan Society for Surgical Infection: guidelines for the prevention, detection, and management of gastroenterological surgical site infection, 2018",
+      "publisher": "Japan Society for Surgical Infection",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33320283/",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "支持本案「大腸吻合口滲漏合併敗血症」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: pass。L4外科/重症複審：術後吻合漏敗血症，復甦、抗生素與來源控制時機正確，影像不延誤手術。 Not human-reviewed."
+  }
+}

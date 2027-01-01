@@ -1,0 +1,275 @@
+{
+  "id": "b02p05-osteoporosis-primary-prevention",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "健檢骨密度低，要馬上吃藥嗎",
+  "chiefComplaint": "我沒跌倒過，骨密度紅字是不是要吃一輩子藥？",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "orthopedics",
+  "secondarySpecialties": [
+    "endocrinology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "screening",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "骨質疏鬆",
+    "DXA",
+    "骨折預防"
+  ],
+  "patient": {
+    "ageRange": [
+      58,
+      72
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家醫門診健檢DXA偏低的停經後女性，詢問骨折風險與治療門檻。",
+    "vitals": {
+      "temp": [
+        36.3,
+        37
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        112,
+        136
+      ],
+      "dbp": [
+        64,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        12,
+        16
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "無背痛或跌倒，身高未明顯變矮。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "停經十年，未用荷爾蒙或骨鬆藥。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "母親曾髖部骨折，自己體重偏輕。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "不抽菸，偶爾喝酒，日曬少。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無類固醇使用或甲狀腺疾病。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓正常，心肺無異常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，步態穩定。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "脊椎無壓痛，四肢肌力正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-osteoporosis-primary-prevention-d1",
+      "name": "骨軟化症",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-osteoporosis-primary-prevention-d2",
+      "name": "多發性骨髓瘤",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-osteoporosis-primary-prevention-d3",
+      "name": "甲狀腺亢進骨流失",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-osteoporosis-primary-prevention-d4",
+      "name": "繼發性副甲狀腺亢進",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-osteoporosis-primary-prevention-dx",
+    "name": "停經後骨質疏鬆的骨折風險評估與初級預防決策",
+    "englishName": "Postmenopausal osteoporosis fracture-risk assessment and primary prevention",
+    "keyClues": [
+      "DXA T值需結合年齡、骨折史與臨床風險因子",
+      "鈣、維生素D、運動與跌倒預防是基礎",
+      "藥物治療依骨折風險分層而非只看單一數字"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "DXA骨密度",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腰椎T值-2.6，髖部-2.2。",
+      "interpretation": "達到骨質疏鬆範圍，需整合骨折風險。"
+    },
+    {
+      "id": "test-2",
+      "name": "骨折風險評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "年齡、家族史與低體重使風險上升。",
+      "interpretation": "協助決定藥物治療與追蹤。"
+    },
+    {
+      "id": "test-3",
+      "name": "鈣、磷、維生素D與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "維生素D不足，鈣與腎功能正常。",
+      "interpretation": "先修正缺乏與排除繼發原因。"
+    },
+    {
+      "id": "test-4",
+      "name": "甲狀腺與副甲狀腺評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "TSH與PTH正常。",
+      "interpretation": "不支持內分泌繼發原因。"
+    },
+    {
+      "id": "test-5",
+      "name": "脊椎影像評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無明顯壓迫骨折。",
+      "interpretation": "沉默骨折會改變風險分級。"
+    },
+    {
+      "id": "test-6",
+      "name": "跌倒與肌力評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "平衡佳，居家有地毯與夜間照明不足。",
+      "interpretation": "跌倒預防與環境改善。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "補充鈣與維生素D、阻力與平衡運動並改善居家跌倒風險",
+      "依骨折風險與病人偏好討論抗骨鬆藥物利弊與牙科腎功能評估",
+      "安排DXA追蹤與身高、背痛監測"
+    ],
+    "disposition": "家醫門診追蹤；新背痛或跌倒後疼痛儘速評估骨折。",
+    "avoid": [
+      "避免只看T值不評估跌倒與繼發原因",
+      "避免未補維生素D就只開藥"
+    ],
+    "consultation": [
+      "骨科",
+      "內分泌科",
+      "物理治療"
+    ],
+    "followUp": [
+      "一年內回診評估順從性與副作用",
+      "依風險安排DXA複查"
+    ],
+    "redFlags": [
+      "跌倒後髖痛或無法負重",
+      "急性背痛或身高快速變矮",
+      "大腿痛或顎骨疼痛"
+    ]
+  },
+  "explanation": "骨質疏鬆預防要把骨密度、骨折風險、跌倒與繼發原因放在一起看。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Clinical practice guidelines for the prevention and treatment of osteoporosis in Taiwan: 2022 update",
+      "publisher": "Taiwan Osteoporosis Association / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36781371/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: revise→pass: multi-region Asia-Pacific source mislabeled Taiwan replaced with Taiwan osteoporosis guideline 2022 update. Not human-reviewed."
+  }
+}

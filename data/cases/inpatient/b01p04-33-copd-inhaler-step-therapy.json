@@ -1,0 +1,303 @@
+{
+  "id": "b01p04-33-copd-inhaler-step-therapy",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "肺阻塞出院前吸入治療調整",
+  "chiefComplaint": "住院喘改善了，但吸入器常吸錯，也反覆惡化住院。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "medication-safety",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "COPD",
+    "吸入治療"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      85
+    ],
+    "sex": "male",
+    "background": [
+      "COPD",
+      "高血壓"
+    ],
+    "medications": [
+      "吸入型肺阻塞藥物",
+      "降壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院喘改善了，但吸入器常吸錯，也反覆惡化住院。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        75,
+        100
+      ],
+      "sbp": [
+        120,
+        145
+      ],
+      "dbp": [
+        70,
+        90
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "活動喘、慢性痰、反覆惡化，吸入器步驟常錯。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "出院前症狀改善但運動耐受差。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "COPD、高血壓，抽菸已戒。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新暴露。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "睡眠差、焦慮。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血氧穩定，呼氣延長輕哮鳴。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無異常。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "杵狀指，無水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "asthma-overlap",
+      "name": "氣喘重疊",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘變異可見"
+      ],
+      "opposingFeatures": [
+        "抽菸與固定阻塞較支持 COPD"
+      ]
+    },
+    {
+      "id": "heart-failure",
+      "name": "心臟衰竭",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘水腫可見"
+      ],
+      "opposingFeatures": [
+        "BNP 與影像不支持主因"
+      ]
+    },
+    {
+      "id": "bronchiectasis",
+      "name": "支氣管擴張",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "痰多反覆感染可見"
+      ],
+      "opposingFeatures": [
+        "影像無明顯支氣管擴張"
+      ]
+    },
+    {
+      "id": "anemia",
+      "name": "貧血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "活動喘可見"
+      ],
+      "opposingFeatures": [
+        "血紅素正常"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "copd-frequent-exacerbator-inhaler",
+    "name": "慢性阻塞性肺病頻繁惡化與吸入治療優化",
+    "englishName": "COPD frequent exacerbator with inhaler therapy optimization",
+    "keyClues": [
+      "一年多次惡化住院",
+      "吸入技巧錯誤",
+      "痰多與活動喘"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "肺量計",
+      "category": "pulmonary-function",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "固定阻塞",
+      "interpretation": "COPD 確認與嚴重度"
+    },
+    {
+      "id": "test-2",
+      "name": "血嗜酸性球",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "偏高",
+      "interpretation": "吸入類固醇決策參考"
+    },
+    {
+      "id": "test-3",
+      "name": "吸入技巧觀察",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "多步驟錯誤",
+      "interpretation": "可修正復發因素"
+    },
+    {
+      "id": "test-4",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肺氣腫，無肺炎",
+      "interpretation": "排除共病"
+    },
+    {
+      "id": "test-5",
+      "name": "血氧與運動評估",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "活動血氧下降",
+      "interpretation": "氧氣與復健評估"
+    },
+    {
+      "id": "test-6",
+      "name": "疫苗與共病檢視",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "疫苗未完整",
+      "interpretation": "預防計畫"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依症狀惡化史與嗜酸性球優化長效吸入治療，平衡肺炎風險。",
+      "示範回示吸入技巧，選擇適合手口協調裝置。",
+      "肺復健、疫苗、戒菸維持與惡化行動計畫。"
+    ],
+    "avoid": [
+      "不要只加藥而不看吸入技巧。",
+      "不要長期口服類固醇預防惡化。"
+    ],
+    "consultation": [
+      "胸腔內科",
+      "呼吸治療",
+      "藥師"
+    ],
+    "disposition": "住院出院規劃後門診追蹤。",
+    "followUp": [
+      "惡化次數與吸入依從追蹤",
+      "肺復健與營養評估"
+    ],
+    "redFlags": [
+      "喘快速惡化或嗜睡",
+      "痰血或胸痛",
+      "血氧下降"
+    ]
+  },
+  "explanation": "頻繁惡化 COPD 出院決策需同時看吸入技巧、嗜酸性球、肺炎風險與裝置適配，而非單純加藥。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Update on guidelines for the treatment of COPD in Taiwan using evidence and GRADE system-based recommendations",
+      "publisher": "National Taiwan University Scholars",
+      "url": "https://scholars.lib.ntu.edu.tw/entities/publication/fbe90ecc-ad18-4b7d-9977-d385f063f8e4",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (胸腔科 perspective; not human review): revise→pass. 來源為 tiotropium 換藥研究、與頻繁惡化優化間接；換台灣 COPD 指引。頻繁惡化、嗜酸性球、肺炎風險與裝置技巧並評使 L4 成立。Difficulty L4 / pulmonology appropriate."
+  }
+}

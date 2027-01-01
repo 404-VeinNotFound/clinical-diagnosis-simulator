@@ -1,0 +1,273 @@
+{
+  "id": "b02p02-sudden-hearing-loss",
+  "version": 1,
+  "setting": "emergency",
+  "title": "早上醒來一耳聽不到",
+  "chiefComplaint": "醒來右耳聽力驟降、耳鳴，無耳痛。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "ent",
+  "secondarySpecialties": [
+    "neurology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "突發性聽損",
+    "聽力圖",
+    "MRI"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      70
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診請你安排聽力檢查與影像。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "早上醒來右耳悶、聽不到電話。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "耳鳴，無耳痛流膿。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "輕微頭暈，無肢體無力。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無外傷、爆震或新藥。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "左耳正常。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "耳道無耳垢，耳膜正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "Weber偏向左耳，Rinne陽性。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "神經學正常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無眼震明顯。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p02-sudden-hearing-loss-d1",
+      "name": "耳垢栓塞",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p02-sudden-hearing-loss-d2",
+      "name": "中耳炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p02-sudden-hearing-loss-d3",
+      "name": "梅尼爾氏症",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p02-sudden-hearing-loss-d4",
+      "name": "聽神經瘤",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p02-sudden-hearing-loss-dx",
+    "name": "突發性感音神經性聽力損失",
+    "englishName": "Sudden sensorineural hearing loss",
+    "keyClues": [
+      "72小時內單耳聽力驟降",
+      "音叉與聽力圖感音神經性",
+      "需排除聽神經瘤／後循環病灶"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "純音聽力圖",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右耳感音神經性聽損。",
+      "interpretation": "確認型態與程度。"
+    },
+    {
+      "id": "test-2",
+      "name": "耳鏡檢查",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無耳垢或中耳積液。",
+      "interpretation": "排除傳導性。"
+    },
+    {
+      "id": "test-3",
+      "name": "MRI內耳道／腦部",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "安排排除聽神經瘤。",
+      "interpretation": "後蝸病灶評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "血糖血壓血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心血管風險評估。",
+      "interpretation": "血管因素。"
+    },
+    {
+      "id": "test-5",
+      "name": "眩暈與神經評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無中樞徵象。",
+      "interpretation": "若有需急影像。"
+    },
+    {
+      "id": "test-6",
+      "name": "藥物史",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無耳毒性藥。",
+      "interpretation": "排除藥物。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "緊急耳鼻喉科與聽力圖，早期類固醇治療依專科評估與禁忌決定",
+      "安排MRI排除聽神經瘤，追蹤聽力恢復",
+      "避免常規抗病毒、血管擴張或高壓氧取代標準評估；鼓室內類固醇可作救援討論"
+    ],
+    "disposition": "急診轉耳鼻喉科門診／住院視程度。",
+    "avoid": [
+      "避免當耳垢或感冒觀察數週",
+      "避免未做聽力圖就給藥"
+    ],
+    "consultation": [
+      "耳鼻喉科",
+      "神經科"
+    ],
+    "followUp": [
+      "1–2週聽力追蹤",
+      "MRI結果與聽力復健"
+    ],
+    "redFlags": [
+      "眩暈嘔吐、肢體無力",
+      "雙耳聽損或耳痛流膿",
+      "聽力持續惡化"
+    ]
+  },
+  "explanation": "突發性感音神經性聽損須以純音聽力圖確認，北榮耳鼻喉部衛教強調MRI排除聽神經瘤等後蝸病灶並早期評估類固醇；血管擴張、抗凝等舊式常規治療不應取代聽力檢查、類固醇評估與影像。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "突發性耳聾",
+      "publisher": "臺北榮民總醫院耳鼻喉頭頸醫學部",
+      "url": "https://wd.vghtpe.gov.tw/ent/Fpage.action?fid=4345",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (耳鼻喉 perspective; not human review): revise→pass. 來源為藥訊；換北榮耳鼻喉部突發性耳聾衛教並警示舊式血管擴張／抗凝非常規。Weber偏健側、聽力圖確認、早期類固醇評估與MRI排除後蝸病灶。Difficulty L2 / ent appropriate."
+  }
+}

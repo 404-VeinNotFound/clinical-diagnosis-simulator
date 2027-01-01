@@ -1,0 +1,279 @@
+{
+  "id": "b02p03-37-knee-injection-anticoag",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "膝痛注射與抗凝藥疑問",
+  "chiefComplaint": "膝骨關節炎疼痛，服用抗凝藥，詢問關節注射。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "rheumatology",
+  "secondarySpecialties": [
+    "orthopedics",
+    "hematology-oncology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complex-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "骨關節炎",
+    "關節注射",
+    "抗凝決策"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      85
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "門診病人膝痛影響走路，不想手術，擔心注射出血感染。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37
+      ],
+      "hr": [
+        72,
+        92
+      ],
+      "sbp": [
+        124,
+        148
+      ],
+      "dbp": [
+        70,
+        88
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "膝痛多年，上下樓梯困難。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "心房顫動服抗凝藥。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病控制尚可。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒、膝部外傷或突然腫脹。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "止痛藥效果有限且胃不適。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "膝部輕腫，活動有摩擦音，無明顯紅熱。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，步態緩慢。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚完整，下肢無水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p03-37-knee-injection-anticoag-d1",
+      "name": "敗血性關節炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-37-knee-injection-anticoag-d2",
+      "name": "痛風性關節炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-37-knee-injection-anticoag-d3",
+      "name": "半月板損傷",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p03-37-knee-injection-anticoag-d4",
+      "name": "髖部病變轉移痛",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p03-37-knee-injection-anticoag-diagnosis",
+    "name": "膝骨關節炎關節內注射合併抗凝治療決策",
+    "englishName": "Intra-articular injection decision in knee osteoarthritis on anticoagulation",
+    "keyClues": [
+      "注射效益通常短期，需與運動減重止痛並行",
+      "抗凝治療增加出血風險但需個別評估停藥",
+      "感染、糖尿病血糖與皮膚狀況影響時機"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "膝部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "time": "即時",
+      "result": "關節間隙狹窄與骨刺。",
+      "interpretation": "骨關節炎程度。"
+    },
+    {
+      "id": "test-2",
+      "name": "疼痛功能量表",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "走路距離受限。",
+      "interpretation": "治療目標。"
+    },
+    {
+      "id": "test-3",
+      "name": "血糖與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "time": "即時",
+      "result": "控制尚可。",
+      "interpretation": "注射後血糖監測。"
+    },
+    {
+      "id": "test-4",
+      "name": "抗凝與出血風險",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "血栓與出血風險核對。",
+      "interpretation": "停藥決策。"
+    },
+    {
+      "id": "test-5",
+      "name": "關節液評估需求",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 20,
+      "time": "即時",
+      "result": "無感染徵象，依專科判斷。",
+      "interpretation": "排除感染結晶。"
+    },
+    {
+      "id": "test-6",
+      "name": "肌力與跌倒評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "time": "即時",
+      "result": "股四頭肌弱。",
+      "interpretation": "復健計畫。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "說明注射短期效益與感染出血風險",
+      "與開藥科別協調抗凝藥處理",
+      "並行運動治療、減重與輔具評估",
+      "說明類固醇注射效益多為短期、頻繁注射的軟骨與血糖風險；抗凝藥是否暫停依注射方式與開藥科別個別決定，不自行停藥"
+    ],
+    "disposition": "門診處置後觀察，疼痛腫脹惡化提前回診。",
+    "avoid": [
+      "避免感染疑慮時注射",
+      "避免自行停抗凝藥",
+      "避免注射後紅腫劇痛發燒只當作注射後反應在家觀察，須排除化膿性關節炎"
+    ],
+    "consultation": [
+      "風濕免疫科",
+      "骨科",
+      "心臟科",
+      "復健科"
+    ],
+    "followUp": [
+      "疼痛功能與血糖追蹤",
+      "手術轉介需求再評估"
+    ],
+    "redFlags": [
+      "膝部紅腫劇痛發燒",
+      "注射後無法負重",
+      "大量瘀青或出血不止"
+    ]
+  },
+  "explanation": "關節注射是多模式膝痛管理的一環；抗凝與感染風險需在處置前明確協調。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "EULAR Recommendations for Intra-articular Therapies",
+      "publisher": "EULAR / Annals of the Rheumatic Diseases",
+      "url": "https://ard.eular.org/article/S0003-4967(24)09613-4/fulltext",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01（AI專家審核，非真人人工醫學審核）。專科視角：風濕免疫科。初審：revise→pass（修正後複審通過）。修正：抗凝暫停敘述過簡；補類固醇短期效益、血糖與化膿性關節炎警訊，英文crepitus改中文。來源：EULAR關節內治療建議，歐盟來源直接對應。理由：膝注射與抗凝、糖尿病風險平衡正確。"
+  }
+}

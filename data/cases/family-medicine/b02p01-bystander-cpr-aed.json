@@ -1,0 +1,275 @@
+{
+  "id": "b02p01-bystander-cpr-aed",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "社區民眾倒地無反應",
+  "chiefComplaint": "58歲男性在社區活動中心突然倒地、無反應，僅偶爾喘息。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "emergency-medicine",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "CPR",
+    "AED",
+    "心搏停止"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      80
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家醫團隊在場，旁邊有AED，家屬慌張不知如何是好。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        0,
+        0
+      ],
+      "sbp": [
+        0,
+        0
+      ],
+      "dbp": [
+        0,
+        0
+      ],
+      "spo2": [
+        0,
+        0
+      ],
+      "rr": [
+        0,
+        0
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "突然倒地、無反應，偶爾喘息聲。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "運動後立即發生，無胸痛前兆敘述。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、抽菸。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "社區活動中心有AED。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無抽搐、無外傷。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "無脈搏、無正常呼吸。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識喪失。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚蒼白，嘴唇發紺。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p01-bystander-cpr-aed-d1",
+      "name": "昏厥",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-bystander-cpr-aed-d2",
+      "name": "癲癇發作",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-bystander-cpr-aed-d3",
+      "name": "低血糖",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-bystander-cpr-aed-d4",
+      "name": "中風",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p01-bystander-cpr-aed-dx",
+    "name": "社區心搏停止旁觀者CPR與AED",
+    "englishName": "Bystander CPR and AED for out-of-hospital cardiac arrest",
+    "keyClues": [
+      "無反應且無正常呼吸即開始CPR",
+      "喘息式呼吸不是正常呼吸",
+      "及早AED電擊提高存活"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "反應與呼吸評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無反應、僅喘息式呼吸。",
+      "interpretation": "視為心搏停止立即CPR。"
+    },
+    {
+      "id": "test-2",
+      "name": "AED分析",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "AED建議電擊。",
+      "interpretation": "可電擊心律，及早除顫。"
+    },
+    {
+      "id": "test-3",
+      "name": "CPR品質",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "壓胸深度與速率由團隊輪替維持。",
+      "interpretation": "高品質CPR是存活關鍵。"
+    },
+    {
+      "id": "test-4",
+      "name": "119通報",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "已撥打119並派人引導救護車。",
+      "interpretation": "串連生命之鏈。"
+    },
+    {
+      "id": "test-5",
+      "name": "血糖評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "復甦後再檢測。",
+      "interpretation": "不延誤CPR與電擊。"
+    },
+    {
+      "id": "test-6",
+      "name": "復甦後評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "恢復脈搏後送醫做心電圖與病因評估。",
+      "interpretation": "評估冠心症與目標體溫等照護。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即叫叫壓電：呼叫求救、撥119、開始高品質胸部按壓、儘早使用AED",
+      "依AED指示電擊並立即恢復按壓，減少中斷",
+      "恢復脈搏後保持氣道、監測並快速送醫"
+    ],
+    "disposition": "救護車送急診，復甦後照護與病因評估。",
+    "avoid": [
+      "避免把喘息式呼吸當正常呼吸而等待",
+      "避免只找脈搏延誤按壓",
+      "避免電擊後長時間停頓檢查"
+    ],
+    "consultation": [
+      "急診醫學科",
+      "心臟科"
+    ],
+    "followUp": [
+      "社區CPR/AED訓練推廣",
+      "家屬心理支持與心血管風險評估"
+    ],
+    "redFlags": [
+      "再次無脈搏",
+      "抽搐或意識未恢復",
+      "胸痛或呼吸困難"
+    ]
+  },
+  "explanation": "社區心搏停止的存活取決於旁觀者立即辨識、按壓與AED電擊；喘息式呼吸是心搏停止表現，不是等待觀察的理由。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "大家不可不會的CPR-民眾版成人心肺復甦術",
+      "publisher": "內政部消防署",
+      "url": "https://www.nfa.gov.tw/pro/index.php?act=article&article_id=905&code=print&ids=21",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (急診／重症／家醫 perspective; not human review): revise→pass. 來源為醫院新聞稿；換內政部消防署民眾版CPR教材。喘息非正常呼吸、叫叫壓電、減少中斷與復甦後病因評估正確；社區旁觀者決策與院內ACLS案不同。Difficulty L2 / critical-care appropriate."
+  }
+}

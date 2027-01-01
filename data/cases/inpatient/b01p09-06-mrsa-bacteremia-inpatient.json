@@ -1,0 +1,302 @@
+{
+  "id": "b01p09-06-mrsa-bacteremia-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院發燒合併中央靜脈導管周圍紅腫",
+  "chiefComplaint": "住院打抗生素幾天了還是發燒，脖子上的管子旁邊紅紅痛痛的。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "critical-care",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "MRSA",
+    "菌血症",
+    "導管感染"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      82
+    ],
+    "sex": "female",
+    "background": [
+      "糖尿病",
+      "中央靜脈導管留置"
+    ],
+    "medications": [
+      "廣效抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院打抗生素幾天了還是發燒，脖子上的管子旁邊紅紅痛痛的。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.6
+      ],
+      "hr": [
+        104,
+        128
+      ],
+      "sbp": [
+        100,
+        128
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "反覆發燒畏寒，導管出口疼痛與紅腫。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "導管留置數日後開始發燒，抗生素治療仍未退燒。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病與腎功能下降；近期多次住院。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "住院期間接受靜脈營養與頻繁抽血。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無咳嗽、排尿灼痛或腹痛；食慾差。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳偏快、體溫上升，血壓尚可。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但疲倦。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "頸部導管出口紅腫壓痛，無明顯膿液；四肢灌流尚可。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "gram-negative-sepsis",
+      "name": "革蘭氏陰性菌敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒與導管留置"
+      ],
+      "opposingFeatures": [
+        "培養結果指向MRSA"
+      ]
+    },
+    {
+      "id": "endocarditis",
+      "name": "感染性心內膜炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "菌血症與持續發燒"
+      ],
+      "opposingFeatures": [
+        "需心臟超音波排除"
+      ]
+    },
+    {
+      "id": "pneumonia-source",
+      "name": "肺炎來源敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "住院發燒"
+      ],
+      "opposingFeatures": [
+        "導管局部徵象與培養較支持導管來源"
+      ]
+    },
+    {
+      "id": "drug-fever",
+      "name": "藥物熱",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "住院用藥後發燒"
+      ],
+      "opposingFeatures": [
+        "局部紅腫與陽性培養不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "mrsa-catheter-bacteremia",
+    "name": "MRSA導管相關菌血症",
+    "englishName": "MRSA catheter-related bloodstream infection",
+    "keyClues": [
+      "中央靜脈導管周圍紅腫疼痛",
+      "持續發燒且血液培養長出MRSA",
+      "需移除感染源並評估轉移性感染"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "周邊與導管血液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "兩者皆長出MRSA，導管培養較早陽性。",
+      "interpretation": "支持導管相關菌血症。"
+    },
+    {
+      "id": "test-2",
+      "name": "導管尖端培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "移除後送檢，與血液菌株一致。",
+      "interpretation": "確認感染源。"
+    },
+    {
+      "id": "test-3",
+      "name": "血液常規與C反應蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球與發炎指標上升。",
+      "interpretation": "追蹤治療反應。"
+    },
+    {
+      "id": "test-4",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "安排檢查以排除贅生物。",
+      "interpretation": "MRSA菌血症需評估心內膜炎。"
+    },
+    {
+      "id": "test-5",
+      "name": "腎功能與藥物濃度監測",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "腎功能需密切追蹤。",
+      "interpretation": "抗MRSA藥物需依腎功能調整。"
+    },
+    {
+      "id": "test-6",
+      "name": "重複血液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "治療後追蹤至清除。",
+      "interpretation": "持續陽性提示深部感染灶。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "儘速移除疑似感染導管並送培養，另建立周邊通路。",
+      "依感染科建議給予抗MRSA治療並監測腎功能。",
+      "重複血液培養並搜尋心內膜炎、骨髓炎等轉移灶。"
+    ],
+    "disposition": "住院治療，血流動力不穩時轉加護病房。",
+    "consultation": [
+      "感染科",
+      "臨床藥學"
+    ],
+    "followUp": [
+      "確認菌血症清除與治療療程。",
+      "加強導管照護與手部衛生教育。"
+    ],
+    "redFlags": [
+      "低血壓、意識改變或持續菌血症",
+      "新出現背痛、心雜音或栓塞徵象"
+    ],
+    "avoid": [
+      "保留感染導管僅靠抗生素",
+      "未追蹤培養清除即縮短療程"
+    ]
+  },
+  "explanation": "中央導管局部發炎合併MRSA菌血症，感染源控制與抗MRSA治療同等重要；必須移除導管、重複培養並排除心內膜炎等深部感染，避免持續菌血症。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Practical guidelines for the management and treatment of infections caused by MRSA, 2019 edition",
+      "publisher": "Japanese Society of Chemotherapy / Japanese Association for Infectious Diseases",
+      "url": "https://www.kansensho.or.jp/uploads/files/guidelines/guideline_mrsa_2019revised-booklet.pdf",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（infectious-disease視角，L3）：初審revise（心超與重複培養升essential），修正後重審pass。診斷由線索支持、鑑別含must-not-miss、處置與disposition安全、來源與診斷對應。非真人醫學審核。詳見docs/reviews/batch-01-part-09.md。"
+  }
+}

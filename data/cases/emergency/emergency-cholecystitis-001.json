@@ -2,7 +2,7 @@
   "id": "emergency-cholecystitis-001",
   "version": 1,
   "setting": "emergency",
-  "title": "急性膽囊炎",
+  "title": "油膩餐後右上腹痛超過12小時合併發燒",
   "chiefComplaint": "「醫生，我昨晚吃了控肉飯後，右上腹就開始劇烈絞痛，還痛到右邊肩膀後面，今天開始發燒！」",
   "difficulty": "intermediate",
   "targetRoles": [
@@ -115,22 +115,46 @@
     {
       "id": "pancreatitis",
       "name": "急性胰臟炎",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "上腹痛可重疊"
+      ],
+      "opposingFeatures": [
+        "右上腹壓痛、Murphy 徵象、發燒與超音波膽囊壁增厚較支持膽囊發炎，仍需以 lipase、ECG 與影像排除"
+      ]
     },
     {
       "id": "appendicitis",
       "name": "急性闌尾炎",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "上腹痛可重疊"
+      ],
+      "opposingFeatures": [
+        "右上腹壓痛、Murphy 徵象、發燒與超音波膽囊壁增厚較支持膽囊發炎，仍需以 lipase、ECG 與影像排除"
+      ]
     },
     {
       "id": "ppu",
       "name": "消化性潰瘍穿孔",
-      "mustNotMiss": false
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "上腹痛可重疊"
+      ],
+      "opposingFeatures": [
+        "右上腹壓痛、Murphy 徵象、發燒與超音波膽囊壁增厚較支持膽囊發炎，仍需以 lipase、ECG 與影像排除"
+      ]
     },
     {
       "id": "ami",
       "name": "急性心肌梗塞",
-      "mustNotMiss": false
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "上腹痛可重疊"
+      ],
+      "opposingFeatures": [
+        "右上腹壓痛、Murphy 徵象、發燒與超音波膽囊壁增厚較支持膽囊發炎，仍需以 lipase、ECG 與影像排除"
+      ]
     }
   ],
   "diagnosis": {
@@ -151,7 +175,7 @@
       "priority": "essential",
       "cost": 15,
       "result": "WBC 14,600 /μL (↑)，CRP 8.5 mg/dL (↑)。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "interpretation": "白血球與 CRP 上升支持急性發炎／感染。"
     },
     {
       "id": "biochem",
@@ -160,7 +184,7 @@
       "priority": "essential",
       "cost": 20,
       "result": "ALP 165 U/L (↑)，Total Bilirubin 1.6 mg/dL (略高)，AST/ALT 輕微上升，Lipase 正常。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "interpretation": "膽道酵素輕升、lipase 正常，較不支持胰臟炎；需追蹤膽紅素排除膽管阻塞。"
     },
     {
       "id": "urine",
@@ -169,7 +193,7 @@
       "priority": "optional",
       "cost": 15,
       "result": "尿液常規檢查正常。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "正常，較不支持泌尿道感染。"
     },
     {
       "id": "ecg",
@@ -178,7 +202,7 @@
       "priority": "optional",
       "cost": 15,
       "result": "正常竇性心律。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "無缺血變化，降低心肌梗塞模仿上腹痛的可能。"
     },
     {
       "id": "cxr",
@@ -187,7 +211,7 @@
       "priority": "optional",
       "cost": 20,
       "result": "無氣胸或橫膈下自由氣體。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "無橫膈下自由氣體，較不支持穿孔。"
     },
     {
       "id": "imaging",
@@ -196,38 +220,70 @@
       "priority": "essential",
       "cost": 25,
       "result": "【腹部超音波】膽囊腫大、膽囊壁增厚達 5mm 並見周圍積液，膽囊頸部嵌塞一顆 1.4 cm 結石，超音波 Murphy 徵象陽性。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "interpretation": "膽囊腫大、壁增厚、周圍積液與嵌塞結石，支持急性結石性膽囊炎。"
     }
   ],
   "management": {
     "immediate": [
-      "禁食、靜脈輸液、止痛及靜脈注射廣效抗生素，並安排早期腹腔鏡膽囊切除術。"
+      "禁食、靜脈輸液、止痛與經驗性抗生素，監測生命徵象",
+      "緊急會診一般外科評估早期腹腔鏡膽囊切除；高手術風險者評估經皮膽囊引流",
+      "追蹤膽紅素與肝功能，警戒膽管炎或膽囊壞疽"
     ],
-    "avoid": [],
+    "avoid": [
+      "不要只給止痛藥回家觀察而延誤外科評估",
+      "避免在未排除膽管阻塞／膽管炎時忽略黃疸與膽紅素趨勢"
+    ],
     "consultation": [
-      "肝膽腸胃科"
+      "一般外科",
+      "肝膽腸胃科（膽管阻塞疑慮時）"
     ],
-    "disposition": "待依新版玩法與臨床 review 補齊",
-    "followUp": [],
+    "disposition": "住院治療，早期手術或引流評估",
+    "followUp": [
+      "術後傷口與飲食恢復追蹤",
+      "若未切除，安排膽囊切除時機與再發警訊衛教"
+    ],
     "redFlags": [
-      "高脂飲食後右上腹持續劇痛並放射至右肩胛",
-      "理學檢查 Murphy's sign 陽性",
-      "腹部超音波見膽囊壁增厚、周圍積液與膽結石嵌塞"
+      "右上腹痛加劇、腹膜徵象或高燒寒顫",
+      "黃疸加深、意識改變或血壓下降"
     ]
   },
-  "explanation": "急性膽囊炎多由膽結石阻塞膽囊管引起膽汁滯留與續發性細菌感染。典型高風險族群具 4F 特徵（Female, Forty, Fat, Fertile）。",
+  "explanation": "油膩餐後右上腹持續痛超過 12 小時、放射至右肩胛，合併發燒、Murphy 徵象陽性、白血球上升，超音波見膽囊壁增厚、周圍積液與嵌塞結石，符合急性結石性膽囊炎。胰臟炎 lipase 正常、穿孔無自由氣體、心肌梗塞 ECG 無缺血。處置為禁食輸液抗生素與早期外科評估。",
   "scoring": {
     "actionPoints": 100
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "Acute cholecystitis: MedlinePlus Medical Encyclopedia",
+      "publisher": "National Library of Medicine",
+      "url": "https://medlineplus.gov/ency/article/000264.htm",
+      "sourceRegion": "us",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
   "provenance": {
     "origin": "migrated-prototype",
     "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
     "deidentified": true
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "clinical_expert_reviewer (AI expert, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "獨立 AI 專家逐案審核（非真人人工醫學審核）：初審 revise 項目已修正並複審通過，詳見 docs/reviews/existing-part-10.md。"
+  },
+  "difficultyLevel": "L1",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

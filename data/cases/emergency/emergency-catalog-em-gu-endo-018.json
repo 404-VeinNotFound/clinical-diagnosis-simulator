@@ -236,11 +236,13 @@
     "immediate": [
       "大口徑靜脈通路、輸液與輸血準備，持續監測。",
       "緊急婦產科會診手術，不因完整影像延誤。",
-      "評估 Rh 血型，陰性者依原則給免疫球蛋白。"
+      "評估 Rh 血型，陰性者依原則給免疫球蛋白。",
+      "大量輸血流程準備（O 型血/交叉配血），休克者勿因等待超音波或 β-hCG 數值延誤手術"
     ],
     "avoid": [
       "不要門診觀察等待",
-      "不要因血壓暫時回升而延誤手術"
+      "不要因血壓暫時回升而延誤手術",
+      "破裂休克時避免 methotrexate 或期待療法"
     ],
     "consultation": [
       "婦產科（緊急）",
@@ -263,14 +265,12 @@
   },
   "sources": [
     {
-      "title": "婦女下腹痛",
-      "publisher": "馬偕紀念醫院",
-      "url": "https://www.mmh.org.tw/know_health_view.php?docid=195",
-      "sourceRegion": "taiwan",
-      "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。",
-      "country": "Taiwan"
+      "title": "Tubal Ectopic Pregnancy",
+      "publisher": "American College of Obstetricians and Gynecologists",
+      "url": "https://www.acog.org/clinical/guidance/practice-bulletin/2018/03/tubal-ectopic-pregnancy/",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
     }
   ],
   "provenance": {
@@ -279,8 +279,22 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（obstetrics-gynecology視角，L2）：初審revise，修正後複審pass。來源改 ACOG 子宮外孕；補大量輸血與勿用 MTX 於破裂休克。來源判斷：ACOG 指引對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
+  },
+  "difficultyLevel": "L2",
+  "primarySpecialty": "obstetrics-gynecology",
+  "secondarySpecialties": [
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

@@ -1,0 +1,305 @@
+{
+  "id": "b01p05-028",
+  "version": 1,
+  "setting": "emergency",
+  "title": "跌倒後髖部疼痛無法站立",
+  "chiefComplaint": "「跌倒後右邊髖部很痛，腳站不起來。」",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "orthopedics",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "髖部骨折",
+    "跌倒",
+    "骨質疏鬆",
+    "手術評估"
+  ],
+  "patient": {
+    "ageRange": [
+      72,
+      90
+    ],
+    "sex": "female",
+    "background": [
+      "骨質疏鬆",
+      "高血壓"
+    ],
+    "medications": [
+      "降血壓藥",
+      "鈣與維生素 D 補充不規律"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「跌倒後右邊髖部很痛，腳站不起來。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        88,
+        110
+      ],
+      "sbp": [
+        128,
+        152
+      ],
+      "dbp": [
+        72,
+        90
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "在家中滑倒後右髖疼痛，無法負重。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "過去身高變矮，曾有腕部骨折。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "骨質疏鬆未規律治療，無癌症病史。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無頭部撞擊或昏厥前兆。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "右腿看起來變短，無麻木或腳部蒼白。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺穩定，血壓偏高。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無局灶神經缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "右下肢外旋縮短，髖部壓痛，足背脈搏可觸及。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "hip-dislocation",
+      "name": "髖關節脫位",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "跌倒後髖痛與無法負重可相符"
+      ],
+      "opposingFeatures": [
+        "影像顯示股骨頸骨折而非脫位"
+      ]
+    },
+    {
+      "id": "pelvic-fracture",
+      "name": "骨盆骨折",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "跌倒後髖部疼痛需考慮"
+      ],
+      "opposingFeatures": [
+        "疼痛與影像集中於股骨頸，骨盆穩定"
+      ]
+    },
+    {
+      "id": "muscle-contusion",
+      "name": "肌肉挫傷",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "跌倒後疼痛可相符"
+      ],
+      "opposingFeatures": [
+        "無法負重、下肢縮短外旋與影像骨折不支持"
+      ]
+    },
+    {
+      "id": "pathologic-fracture-malignancy",
+      "name": "惡性腫瘤病理性骨折",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "年長者骨折需考慮"
+      ],
+      "opposingFeatures": [
+        "低能量跌倒與骨質疏鬆史較支持脆弱性骨折，仍需影像判讀"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "fragility-hip-fracture",
+    "name": "骨質疏鬆脆弱性髖部骨折",
+    "englishName": "Fragility hip fracture",
+    "keyClues": [
+      "低能量跌倒後髖痛與無法負重",
+      "下肢縮短外旋",
+      "影像證實股骨頸骨折且有骨質疏鬆背景"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "髖部與骨盆 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右股骨頸移位骨折。",
+      "interpretation": "決定手術方式與緊急程度。"
+    },
+    {
+      "id": "test-2",
+      "name": "血球、凝血、腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "輕度貧血，腎功能可接受。",
+      "interpretation": "手術與麻醉安全評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "心電圖與心肺風險評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無急性缺血。",
+      "interpretation": "年長骨折病人常合併心血管風險。"
+    },
+    {
+      "id": "test-4",
+      "name": "跌倒原因與用藥檢視",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "居家滑倒，降血壓藥可能造成頭暈。",
+      "interpretation": "預防再次跌倒與骨折。"
+    },
+    {
+      "id": "test-5",
+      "name": "骨密度與維生素 D 評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "安排術後完成。",
+      "interpretation": "骨折後是啟動骨質疏鬆治療的重要時機。"
+    },
+    {
+      "id": "test-6",
+      "name": "認知、營養與譫妄風險評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "意識清楚但疼痛明顯。",
+      "interpretation": "影響手術、復健與出院規劃。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "止痛、禁食、監測神經血管狀態並儘速會診骨科與麻醉科。",
+      "評估早期手術、血栓與感染預防、輸血需求與共病控制。",
+      "術後早期復健、跌倒預防與骨質疏鬆治療評估。"
+    ],
+    "avoid": [
+      "避免讓病人嘗試負重行走。",
+      "避免只處理骨折而忽略骨質疏鬆與跌倒原因。"
+    ],
+    "consultation": [
+      "骨科",
+      "麻醉科",
+      "復健科"
+    ],
+    "disposition": "急診處置後住院手術。",
+    "followUp": [
+      "追蹤傷口、復健進度、骨密度與抗骨鬆治療。",
+      "居家安全與輔具評估。"
+    ],
+    "redFlags": [
+      "疼痛加劇、腳麻或蒼白",
+      "胸痛、喘或發燒",
+      "意識混亂或尿量減少"
+    ]
+  },
+  "explanation": "低能量跌倒後髖痛、無法負重與下肢縮短外旋，影像證實股骨頸骨折，屬脆弱性髖部骨折。照護需早期手術評估、復健與骨質疏鬆次級預防。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Management of Hip Fractures in the Elderly: Evidence-Based Clinical Practice Guideline",
+      "publisher": "American Academy of Orthopaedic Surgeons",
+      "url": "https://www.aaos.org/globalassets/quality-and-practice-resources/hip-fractures-in-the-elderly/management_of_hip_fractures_in_the_elderly-7-24-19.pdf",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 低能量跌倒+縮短外旋+無法負重；止痛、早期手術評估與骨鬆次級預防。修正/問題：來源為 FLS 網絡文獻（次級預防），換 AAOS 老年髖部骨折指引；難度 L2→L1。來源：換後直接對應。Not human-reviewed."
+  }
+}

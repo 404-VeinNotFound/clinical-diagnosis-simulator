@@ -2,7 +2,7 @@
   "id": "emergency-stroke-001",
   "version": 1,
   "setting": "emergency",
-  "title": "缺血性腦中風",
+  "title": "突發臉歪手無力講話不清",
   "chiefComplaint": "「（家屬代述）醫生！爸爸剛才吃早餐時，右手筷子突然掉在地上，右邊臉歪掉，現在講話也大舌頭聽不清楚！」",
   "difficulty": "intermediate",
   "targetRoles": [
@@ -19,12 +19,20 @@
       82
     ],
     "sex": "any",
-    "background": [],
-    "medications": [],
+    "background": [
+      "高血壓",
+      "糖尿病",
+      "陣發性心房顫動"
+    ],
+    "medications": [
+      "降血壓藥",
+      "降血糖藥",
+      "抗凝血劑未規律服用"
+    ],
     "allergies": []
   },
   "presentation": {
-    "initial": "「（家屬代述）醫生！爸爸剛才吃早餐時，右手筷子突然掉在地上，右邊臉歪掉，現在講話也大舌頭聽不清楚！」",
+    "initial": "家屬表示病患吃早餐時突發右臉歪斜、右手筷子掉落、右側肢體無力與講話不清，立即送急診。",
     "vitals": {
       "temp": [
         36.5,
@@ -62,7 +70,7 @@
         "id": "onset",
         "label": "發病時間與經過",
         "cost": 5,
-        "result": "【關鍵】家屬確認 1.5 小時前（早上 7:30）還完全正常，8:00 吃早餐時突然發作，立即叫救護車送醫。"
+        "result": "家屬確認 1.5 小時前（早上 7:30）還完全正常，8:00 吃早餐時突然發作，立即叫救護車送醫。"
       },
       {
         "id": "pmh",
@@ -88,7 +96,7 @@
         "id": "cardiopulm",
         "label": "心肺聽診與叩診",
         "cost": 10,
-        "result": "【異常】心音聽診節律極不規則 (Irregularly irregular)，無明顯雜音；雙肺清晰。"
+        "result": "心音聽診節律極不規則 (Irregularly irregular)，無明顯雜音；雙肺清晰。"
       },
       {
         "id": "abdomen",
@@ -100,7 +108,7 @@
         "id": "neuro",
         "label": "神經學與意識檢查",
         "cost": 10,
-        "result": "【危險體徵】右側中樞型顏面神經麻痺（右嘴角下垂）、右側上下肢肌力降至 1/5 分 (偏癱)、明顯構音困難 (Dysarthria)，右側 Babinski 徵象陽性。"
+        "result": "右側中樞型顏面神經麻痺（右嘴角下垂）、右側上下肢肌力降至 1/5 分 (偏癱)、明顯構音困難 (Dysarthria)，右側 Babinski 徵象陽性。"
       },
       {
         "id": "skin",
@@ -113,23 +121,23 @@
   },
   "differentials": [
     {
-      "id": "meningitis",
-      "name": "細菌性腦膜炎",
+      "id": "emergency-stroke-001-diff-1",
+      "name": "腦出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-stroke-001-diff-2",
+      "name": "低血糖",
+      "mustNotMiss": true
+    },
+    {
+      "id": "emergency-stroke-001-diff-3",
+      "name": "癲癇後 Todd 麻痺",
       "mustNotMiss": false
     },
     {
-      "id": "ami",
-      "name": "急性心肌梗塞",
-      "mustNotMiss": false
-    },
-    {
-      "id": "dka",
-      "name": "糖尿病酮酸中毒",
-      "mustNotMiss": false
-    },
-    {
-      "id": "thyroid_storm",
-      "name": "甲狀腺風暴",
+      "id": "emergency-stroke-001-diff-4",
+      "name": "偏頭痛先兆",
       "mustNotMiss": false
     }
   ],
@@ -145,89 +153,125 @@
   },
   "investigations": [
     {
-      "id": "cbc",
-      "name": "血液常規 (CBC / CRP)",
-      "category": "laboratory",
-      "priority": "optional",
-      "cost": 15,
-      "result": "WBC 8,400 /μL，Hb 13.4 g/dL，血小板 210,000 /μL，凝血功能 (PT/aPTT) 正常。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "id": "inv-1",
+      "name": "床邊血糖與生命徵象",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 5,
+      "result": "血糖 138 mg/dL，血壓偏高。",
+      "interpretation": "先排除低血糖這個可逆的類中風原因；血壓影響血栓溶解資格。"
     },
     {
-      "id": "biochem",
-      "name": "生化檢驗 (肝腎/血糖/酵素)",
-      "category": "laboratory",
-      "priority": "optional",
-      "cost": 20,
-      "result": "隨機血糖 138 mg/dL (排除低血糖)，肝腎功能與電解質正常。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
-    },
-    {
-      "id": "urine",
-      "name": "尿液常規檢查 (U/A)",
-      "category": "laboratory",
-      "priority": "optional",
-      "cost": 15,
-      "result": "正常。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
-    },
-    {
-      "id": "ecg",
-      "name": "12 導程心電圖 (ECG)",
+      "id": "inv-2",
+      "name": "緊急腦部無顯影 CT",
       "category": "imaging",
       "priority": "essential",
-      "cost": 15,
-      "result": "【異常】心房顫動 (Atrial fibrillation)，無急性心肌梗塞變化。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "cost": 30,
+      "timeMinutes": 20,
+      "result": "無顱內出血，左側中大腦動脈高密度徵象。",
+      "interpretation": "排除出血後評估靜脈血栓溶解；高密度徵象提示大血管阻塞。"
     },
     {
-      "id": "cxr",
-      "name": "胸部 X 光 (CXR)",
-      "category": "imaging",
-      "priority": "optional",
-      "cost": 20,
-      "result": "心臟略大，肺部清晰。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
-    },
-    {
-      "id": "imaging",
-      "name": "進階影像 (超音波/CT/穿刺)",
+      "id": "inv-3",
+      "name": "頭頸部 CT 血管攝影",
       "category": "imaging",
       "priority": "essential",
-      "cost": 25,
-      "result": "【緊急腦部無顯影電腦斷層】無顱內出血 (No intracranial hemorrhage)，左側中大腦動脈 (MCA) 呈現早期高密度動脈徵象 (Hyperdense MCA sign)。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "cost": 40,
+      "timeMinutes": 30,
+      "result": "左側中大腦動脈阻塞。",
+      "interpretation": "大血管阻塞需評估動脈取栓，勿因等待檢驗延誤。"
+    },
+    {
+      "id": "inv-4",
+      "name": "NIHSS 與最後正常時間確認",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 5,
+      "timeMinutes": 10,
+      "result": "最後正常約 1.5 小時前，右側偏癱與構音困難。",
+      "interpretation": "時間窗與嚴重度決定血栓溶解與取栓決策。"
+    },
+    {
+      "id": "inv-5",
+      "name": "12 導程心電圖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "心房顫動，無急性 ST 變化。",
+      "interpretation": "支持心因性栓塞來源，後續評估抗凝時機。"
+    },
+    {
+      "id": "inv-6",
+      "name": "CBC、凝血與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血小板與凝血大致正常，腎功能正常。",
+      "interpretation": "出血風險與顯影劑評估；無特殊疑慮時勿等待結果延誤血栓溶解。"
     }
   ],
   "management": {
     "immediate": [
-      "立即確認發病時間、血糖與腦部 CT 排除出血；於發病 4.5 小時內且無禁忌症者，儘速給予靜脈血栓溶解劑 (IV tPA) 治療，大血管阻塞者並評估動脈取栓術 (EVT)。"
+      "立即啟動中風流程：確認最後正常時間、NIHSS、床邊血糖與緊急 CT 排除出血",
+      "發病 4.5 小時內且無禁忌、血壓控制至血栓溶解標準內者，儘速靜脈血栓溶解；大血管阻塞並行評估動脈取栓",
+      "吞嚥篩檢前禁食，監測血壓與神經狀態，安排中風單位照護"
     ],
-    "avoid": [],
+    "avoid": [
+      "出血未排除前避免抗血小板、抗凝或降壓過度；血栓溶解後 24 小時內避免抗栓藥與侵入性處置（依流程）",
+      "避免等待完整抽血結果延誤血栓溶解與取栓評估"
+    ],
     "consultation": [
-      "神經內科"
+      "神經內科",
+      "神經介入團隊"
     ],
-    "disposition": "待依新版玩法與臨床 review 補齊",
-    "followUp": [],
+    "disposition": "中風單位或加護監測，血栓溶解/取栓後密切神經與血壓監測",
+    "followUp": [
+      "24 小時後影像排除出血再評估抗血小板/抗凝時機（心房顫動）",
+      "復健、吞嚥、血壓血糖血脂與中風次級預防"
+    ],
     "redFlags": [
-      "符合 FAST 警訊：突發臉歪、單側肢體偏癱、口齒不清",
-      "心房顫動與高血壓病史，發病時間明確 (<4.5 小時)",
-      "緊急腦部 CT 排除腦出血並見左側 MCA 阻塞徵象"
+      "意識惡化、頭痛嘔吐（疑出血轉化）",
+      "血壓驟升或神經缺損加重",
+      "呼吸困難或嗆咳"
     ]
   },
-  "explanation": "缺血性腦中風佔所有中風約 80%，常因心房顫動產生血栓或動脈硬化阻塞腦血管所致。黃金搶救時間極為關鍵。",
+  "explanation": "突發臉歪、單側偏癱與構音困難符合急性缺血性中風，心房顫動為栓塞來源。腦出血須以 CT 排除，低血糖以床邊血糖排除，Todd 麻痺與偏頭痛先兆病程不同。關鍵是最後正常時間、快速影像、血栓溶解與大血管取栓評估，勿延誤。",
   "scoring": {
     "actionPoints": 100
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "2020台灣腦中風學會與台灣急診醫學會急性缺血中風病人的院前緊急處置與急診診斷治療指引",
+      "publisher": "Taiwan Stroke Society and Taiwan Society of Emergency Medicine",
+      "url": "https://www.stroke.org.tw/files/guideline/2020_485447586-2-V2-4-257-275.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
   "provenance": {
     "origin": "migrated-prototype",
     "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
     "deidentified": true
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（neurology視角，L1）：初審revise，修正後複審pass。原型案重做：鑑別改腦出血/低血糖/Todd/偏頭痛，檢查與處置補 NIHSS、CTA、血栓溶解/取栓、禁食與追蹤；來源改台灣中風指引。來源判斷：台灣中風指引對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
+  },
+  "difficultyLevel": "L1",
+  "primarySpecialty": "neurology",
+  "secondarySpecialties": [],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

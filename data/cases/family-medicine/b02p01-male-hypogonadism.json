@@ -1,0 +1,276 @@
+{
+  "id": "b02p01-male-hypogonadism",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "疲倦性慾低與睪固酮邊緣值",
+  "chiefComplaint": "52歲男性疲倦、性慾低、腹部肥胖，單次下午睪固酮偏低。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "urology",
+    "sleep-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "睪固酮低下",
+    "男性健康",
+    "生育"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      65
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家醫門診中他要求直接補充睪固酮，太太希望先懷孕。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        130,
+        150
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "疲倦、性慾低、勃起硬度下降、腹部肥胖。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩年漸進，單次下午抽血睪固酮偏低。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、糖尿病前期，打鼾。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "服用鴉片類止痛藥治療背痛。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "希望與太太懷孕，情緒低落。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部肥胖，睪丸體積正常。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，情緒低落。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "體毛分布正常，無男性女乳。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p01-male-hypogonadism-d1",
+      "name": "甲狀腺功能低下",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-male-hypogonadism-d2",
+      "name": "憂鬱症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-male-hypogonadism-d3",
+      "name": "腦下垂體腫瘤",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-male-hypogonadism-d4",
+      "name": "睡眠呼吸中止症",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p01-male-hypogonadism-dx",
+    "name": "男性性腺功能低下評估",
+    "englishName": "Evaluation of male hypogonadism",
+    "keyClues": [
+      "症狀合併兩次清晨睪固酮低下才支持診斷",
+      "肥胖、睡眠呼吸中止與藥物可造成功能性低下",
+      "外源睪固酮會抑制精子生成"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "清晨睪固酮（兩次）",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "第一次清晨值邊緣偏低，待第二次確認。",
+      "interpretation": "單次下午值不足以診斷。"
+    },
+    {
+      "id": "test-2",
+      "name": "LH/FSH與泌乳激素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "促性腺激素正常偏低，泌乳激素正常。",
+      "interpretation": "區分原發與中樞性原因。"
+    },
+    {
+      "id": "test-3",
+      "name": "代謝評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血糖與血脂偏高。",
+      "interpretation": "心血管代謝風險管理。"
+    },
+    {
+      "id": "test-4",
+      "name": "睡眠呼吸評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "打鼾、白天嗜睡。",
+      "interpretation": "睡眠呼吸中止可降低睪固酮。"
+    },
+    {
+      "id": "test-5",
+      "name": "精液與生育評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "有生育需求。",
+      "interpretation": "外源睪固酮可能抑制生精。"
+    },
+    {
+      "id": "test-6",
+      "name": "憂鬱篩檢",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "情緒低落、興趣下降。",
+      "interpretation": "症狀重疊需同時處理。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "重複兩次清晨睪固酮並檢視可逆原因：肥胖、睡眠呼吸中止、藥物與慢性病",
+      "有生育需求時轉介泌尿科/生殖醫學，不逕行外源睪固酮",
+      "生活型態、運動、減重與共病控制，評估憂鬱"
+    ],
+    "disposition": "門診追蹤，確認診斷後再討論治療選項。",
+    "avoid": [
+      "避免單次下午低值就開始補充",
+      "避免忽略生育需求給睪固酮",
+      "避免未篩檢攝護腺與血球容積比就長期治療"
+    ],
+    "consultation": [
+      "泌尿科",
+      "內分泌科",
+      "睡眠醫學科"
+    ],
+    "followUp": [
+      "追蹤症狀、睪固酮與代謝指標",
+      "生育計畫追蹤"
+    ],
+    "redFlags": [
+      "視野缺損或嚴重頭痛",
+      "憂鬱惡化或自傷意念",
+      "睪丸腫塊"
+    ]
+  },
+  "explanation": "男性性腺功能低下診斷需要症狀加兩次清晨低值，並先處理肥胖、睡眠與藥物等可逆因素；生育需求會改變治療選擇。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "男性更年期和性功能障礙",
+      "publisher": "國立臺灣大學醫學院附設醫院",
+      "url": "https://www.ntuh.gov.tw/RMC/content?id=pag-79mrn7c36d91",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (內分泌／泌尿 perspective; not human review): revise→pass. 來源為診所行銷頁；換台大醫院男性更年期與性功能障礙衛教。兩次清晨睪固酮、可逆原因、LH/FSH泌乳激素與生育需求下避免外源睪固酮正確。Difficulty L2 / endocrinology appropriate."
+  }
+}

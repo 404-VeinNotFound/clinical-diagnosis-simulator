@@ -109,10 +109,10 @@
       "name": "過敏性結膜炎",
       "mustNotMiss": false,
       "supportingFeatures": [
-        "部分症狀與本案重疊，需在鑑別時考慮。"
+        "充血、流淚與異物感可重疊"
       ],
       "opposingFeatures": [
-        "關鍵病史、分布或檢查結果與本案較不符合，詳見解說。"
+        "以乾澀灼熱、螢幕加重與淚膜不穩為主，無劇癢"
       ]
     },
     {
@@ -120,10 +120,10 @@
       "name": "角膜炎",
       "mustNotMiss": true,
       "supportingFeatures": [
-        "部分症狀與本案重疊，需在鑑別時考慮。"
+        "異物感與角膜染色需排除"
       ],
       "opposingFeatures": [
-        "關鍵病史、分布或檢查結果與本案較不符合，詳見解說。"
+        "無明顯眼痛畏光、潰瘍或白斑，僅散在點狀染色"
       ]
     },
     {
@@ -131,10 +131,10 @@
       "name": "瞼緣炎",
       "mustNotMiss": false,
       "supportingFeatures": [
-        "部分症狀與本案重疊，需在鑑別時考慮。"
+        "瞼緣發炎與瞼板腺阻塞可共存"
       ],
       "opposingFeatures": [
-        "關鍵病史、分布或檢查結果與本案較不符合，詳見解說。"
+        "本案同時有淚膜破裂縮短與視力波動，乾眼為主要解釋"
       ]
     },
     {
@@ -142,10 +142,10 @@
       "name": "甲狀腺眼病",
       "mustNotMiss": false,
       "supportingFeatures": [
-        "部分症狀與本案重疊，需在鑑別時考慮。"
+        "乾澀與充血可見"
       ],
       "opposingFeatures": [
-        "關鍵病史、分布或檢查結果與本案較不符合，詳見解說。"
+        "無眼球突出、眼瞼退縮或複視"
       ]
     }
   ],
@@ -208,17 +208,17 @@
       "priority": "optional",
       "cost": 15,
       "timeMinutes": 10,
-      "result": "依眼科評估施作。",
+      "result": "未常規施作；眼科評估需要區分水液不足時再做。",
       "interpretation": "區分淚液不足與蒸發過快。"
     },
     {
       "id": "family-medicine-catalog-dry-eye-disease-inv-6",
       "name": "自體免疫抽血檢測",
       "category": "laboratory",
-      "priority": "optional",
+      "priority": "not-recommended",
       "cost": 35,
       "timeMinutes": 1440,
-      "result": "無全身症狀，暫不需。",
+      "result": "無明顯口乾、關節痛或皮疹，不常規抽血。",
       "interpretation": "懷疑乾燥症等疾病時才施作。"
     }
   ],
@@ -249,14 +249,14 @@
   "explanation": "乾澀灼熱、異物感、看螢幕加重、視力波動眨眼改善與反射性流淚，加上淚膜不穩與瞼板腺功能異常，符合乾眼症。過敏性結膜炎以劇癢為主；角膜炎有疼痛畏光與角膜病灶；瞼緣炎以眼瞼邊緣結痂發炎為主但常共存；甲狀腺眼病有眼球突出等徵象。人工淚液、環境調整與瞼板腺照護是基礎。",
   "sources": [
     {
-      "title": "眼科門診-疾病與視力保健",
-      "publisher": "臺北榮民總醫院眼科",
-      "url": "https://www.vghtpe.gov.tw/ophopd/Fpage.action?fid=738&muid=2",
+      "title": "台灣乾眼症診斷及治療指引",
+      "publisher": "台灣白內障及屈光手術醫學會",
+      "url": "https://www.tscrs.org.tw/%E9%86%AB%E5%AD%B8%E6%96%B0%E7%9F%A5/%E5%8F%B0%E7%81%A3%E4%B9%BE%E7%9C%BC%E7%97%87%E8%A8%BA%E6%96%B7%E5%8F%8A%E6%B2%BB%E7%99%82%E6%8C%87%E5%BC%95/",
       "sourceRegion": "taiwan",
-      "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與處置原則，病例內容為合成原創敘述。",
-      "country": "Taiwan"
+      "country": "Taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-31",
+      "notes": "台灣乾眼症診斷及治療指引，直接對應淚膜不穩、眼表染色、瞼板腺功能與分型治療。"
     }
   ],
   "provenance": {
@@ -265,9 +265,12 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與檢查結果均為虛構合成，未複製來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容與處置建議。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：原 reject 修正後獨立複審 pass。無全身症狀時自體免疫抽血改 not-recommended，鑑別理由具體化；台灣學會指引直接對應。 本標記為 ai-expert-reviewed，非真人醫師人工審核，不得宣稱人工醫學審核完成。"
   },
   "tags": [
     "眼乾",
@@ -279,5 +282,16 @@
     "nurse",
     "other-clinical-staff"
   ],
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L1",
+  "primarySpecialty": "ophthalmology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

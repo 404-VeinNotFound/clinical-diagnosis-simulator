@@ -1,0 +1,304 @@
+{
+  "id": "b01p06-026-gout-ckd-diuretic",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "大腳趾紅腫、腎功能又不好",
+  "chiefComplaint": "第一蹠趾關節半夜劇痛紅腫",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "rheumatology",
+  "secondarySpecialties": [
+    "nephrology",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "rheumatology",
+    "gout",
+    "chronic-kidney-disease"
+  ],
+  "patient": {
+    "ageRange": [
+      64,
+      72
+    ],
+    "sex": "male",
+    "background": [
+      "慢性腎臟病",
+      "高血壓",
+      "痛風"
+    ],
+    "medications": [
+      "利尿劑",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "68歲男性慢性腎病服用利尿劑，反覆痛風發作，擔心止痛藥傷腎。",
+    "vitals": {
+      "temp": [
+        37.2,
+        38
+      ],
+      "hr": [
+        84,
+        100
+      ],
+      "sbp": [
+        132,
+        150
+      ],
+      "dbp": [
+        76,
+        90
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "第一蹠趾紅腫劇痛，碰床單也痛"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "昨夜突然發作，過去多次類似"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "飲酒、利尿劑與腎病"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無外傷或皮膚傷口"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "輕微發燒，無其他關節腫"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "第一蹠趾關節紅腫熱痛，無潰瘍"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "acute-gout",
+      "name": "急性痛風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "典型第一蹠趾急性紅腫痛"
+      ],
+      "opposingFeatures": [
+        "需排除化膿性關節炎"
+      ]
+    },
+    {
+      "id": "septic-arthritis",
+      "name": "化膿性關節炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "單關節紅腫發燒"
+      ],
+      "opposingFeatures": [
+        "反覆典型痛風史"
+      ]
+    },
+    {
+      "id": "cellulitis",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "紅腫熱痛"
+      ],
+      "opposingFeatures": [
+        "疼痛中心在關節"
+      ]
+    },
+    {
+      "id": "calcium-pyrophosphate-disease",
+      "name": "焦磷酸鈣沉積症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "急性關節炎"
+      ],
+      "opposingFeatures": [
+        "第一蹠趾典型痛風位置"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "acute-gout",
+    "name": "急性痛風",
+    "englishName": "Acute gout flare",
+    "keyClues": [
+      "第一蹠趾急性發作",
+      "高尿酸血症",
+      "腎病與利尿劑"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血清尿酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "尿酸上升",
+      "interpretation": "發作時正常也不能排除"
+    },
+    {
+      "id": "test-2",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腎功能下降",
+      "interpretation": "藥物選擇關鍵"
+    },
+    {
+      "id": "test-3",
+      "name": "關節液檢查（不確定時）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "尿酸鹽結晶，無細菌",
+      "interpretation": "同時排除感染"
+    },
+    {
+      "id": "test-4",
+      "name": "發炎指標與全血球",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "發炎指標上升",
+      "interpretation": "非專一"
+    },
+    {
+      "id": "test-5",
+      "name": "血糖血脂血壓評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "代謝共病存在",
+      "interpretation": "長期風險管理"
+    },
+    {
+      "id": "test-6",
+      "name": "藥物與飲酒史複核",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "利尿劑與飲酒為誘因",
+      "interpretation": "調整需兼顧血壓"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依腎功能與共病選擇抗發炎治療，避免腎毒性",
+      "休息、冰敷與抬高患肢",
+      "討論長期降尿酸治療與發作預防"
+    ],
+    "disposition": "門診追蹤；疑化膿性關節炎轉急診",
+    "consultation": [
+      "風濕免疫科",
+      "腎臟科",
+      "藥師"
+    ],
+    "followUp": [
+      "尿酸達標、腎功能與藥物副作用追蹤"
+    ],
+    "avoid": [
+      "自行長期使用消炎止痛藥",
+      "只在發作時處理不做長期管理"
+    ],
+    "redFlags": [
+      "高燒、關節快速腫脹或皮膚破損",
+      "尿量減少或嚴重藥物反應"
+    ]
+  },
+  "explanation": "痛風合併腎病時，急性治療與長期降尿酸都需依腎功能和共病個別化，並排除化膿性關節炎。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Korean guidelines for the management of gout",
+      "publisher": "Korean College of Rheumatology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10351368/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: pass. 典型 podagra；依腎功能選抗發炎、長期降尿酸、尿酸正常不排除。修正/問題：無。來源：韓國痛風指引直接對應。Not human-reviewed."
+  }
+}

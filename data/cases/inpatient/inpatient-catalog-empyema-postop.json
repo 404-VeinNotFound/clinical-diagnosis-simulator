@@ -216,7 +216,9 @@
     "immediate": [
       "給氧、監測敗血症徵象，培養後調整廣效抗生素",
       "緊急胸外科評估引流是否足夠、追加引流或手術清創",
-      "確認胸管通暢與位置，記錄引流量"
+      "確認胸管通暢與位置，記錄引流量",
+      "肋膜液送 pH、葡萄糖、LDH、革蘭氏染色與培養（ frank 膿液不需以 pH 決定引流）；抗生素涵蓋厭氧菌並依培養調整",
+      "引流不足或分隔腔室時胸外科評估追加引流、纖維溶解/DNase 或 VATS 清創，勿只換抗生素"
     ],
     "disposition": "高依賴或加護監測，視氧合灌流",
     "avoid": [
@@ -240,14 +242,20 @@
   "explanation": "胸手術後持續發燒、胸痛、混濁膿樣引流與分隔液體，指向膿胸。肺炎浸潤在肺實質；吻合口漏需看手術部位與內容物；血胸液體血性；肺膿瘍在肺內。抗生素之外，有效引流與胸外科評估是來源控制核心。",
   "sources": [
     {
-      "title": "Surviving Sepsis Campaign Guidelines 2021",
-      "publisher": "Society of Critical Care Medicine",
-      "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021",
-      "sourceRegion": "global",
-      "country": "International",
+      "title": "Pleurisy, Pleural Effusion, and Pneumothorax",
+      "publisher": "National Heart, Lung, and Blood Institute",
+      "url": "https://www.nhlbi.nih.gov/health/pleural-disorders/types",
+      "sourceRegion": "us",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "title": "The Japanese Clinical Practice Guidelines for Management of Sepsis and Septic Shock 2024",
+      "publisher": "Japanese Society of Intensive Care Medicine / Japanese Association for Acute Medicine",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/ams2.70037",
+      "sourceRegion": "japan",
       "evidenceType": "guideline",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+      "accessedAt": "2026-12-31"
     }
   ],
   "provenance": {
@@ -256,9 +264,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（infectious-disease視角，L3）：初審revise，修正後複審pass。來源改 NHLBI 肋膜疾病+日本敗血症指引；補肋膜液分析與引流選項。來源判斷：肋膜/敗血症指引對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "surgery",
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

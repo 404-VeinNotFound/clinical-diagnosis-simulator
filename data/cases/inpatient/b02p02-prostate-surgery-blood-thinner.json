@@ -1,0 +1,275 @@
+{
+  "id": "b02p02-prostate-surgery-blood-thinner",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "攝護腺手術與抗凝藥衝突",
+  "chiefComplaint": "攝護腺肥大尿滯留住院，心房顫動服用抗凝藥。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "urology",
+  "secondarySpecialties": [
+    "cardiology",
+    "hematology-oncology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "攝護腺肥大",
+    "抗凝藥",
+    "手術出血"
+  ],
+  "patient": {
+    "ageRange": [
+      68,
+      85
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "泌尿科住院請你規劃術式與出血／血栓平衡。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.4
+      ],
+      "hr": [
+        76,
+        98
+      ],
+      "sbp": [
+        126,
+        152
+      ],
+      "dbp": [
+        68,
+        88
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "排尿困難多年，急性尿滯留插尿管。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "心房顫動服用抗凝藥，曾小中風。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "藥物治療效果差，反覆感染。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "擔心停藥中風，也怕手術出血。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無血尿或骨痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "攝護腺腫大，質地平滑。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "尿管引流清澈。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "血壓穩定，無水腫。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "神經學無新缺損。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p02-prostate-surgery-blood-thinner-d1",
+      "name": "攝護腺癌",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-prostate-surgery-blood-thinner-d2",
+      "name": "神經性膀胱",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p02-prostate-surgery-blood-thinner-d3",
+      "name": "尿道狹窄",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p02-prostate-surgery-blood-thinner-d4",
+      "name": "膀胱結石",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p02-prostate-surgery-blood-thinner-dx",
+    "name": "良性攝護腺肥大合併抗凝治療之手術決策",
+    "englishName": "BPH surgery decision on anticoagulation",
+    "keyClues": [
+      "尿滯留、攝護腺肥大需手術",
+      "抗凝藥停用有中風風險，續用增加出血",
+      "雷射汽化／剜除在選定病人可降低出血負擔"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "攝護腺超音波與殘尿",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "攝護腺明顯肥大。",
+      "interpretation": "手術規劃。"
+    },
+    {
+      "id": "test-2",
+      "name": "尿流與症狀分數",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "嚴重下尿路症狀。",
+      "interpretation": "藥物不足。"
+    },
+    {
+      "id": "test-3",
+      "name": "血球、腎功能、凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "腎功能輕度異常。",
+      "interpretation": "抗凝與麻醉評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "PSA與肛門指診",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "PSA輕升，指診無硬結。",
+      "interpretation": "癌症風險評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "心臟評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "AF與既往中風，停藥風險高。",
+      "interpretation": "需心臟科共同決策。"
+    },
+    {
+      "id": "test-6",
+      "name": "尿液培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "治療中。",
+      "interpretation": "術前感染控制。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "處置衝突：停抗凝降低出血但增加中風，續用增加血尿、血塊滯留與輸血；由泌尿與心臟科共同訂定停／續與重啟時機",
+      "選定病人考慮出血較低的雷射攝護腺手術，傳統TURP通常需更謹慎停藥規劃",
+      "術後持續膀胱沖洗、監測血塊滯留與血紅素，重啟抗凝前確認尿色與止血"
+    ],
+    "disposition": "住院手術與監測，術後觀察出血與神經症狀。",
+    "avoid": [
+      "避免病人自行停抗凝藥",
+      "避免術後尿色仍鮮紅就照原時程重啟抗凝"
+    ],
+    "consultation": [
+      "泌尿科",
+      "心臟科",
+      "麻醉科"
+    ],
+    "followUp": [
+      "術後排尿、殘尿與血尿追蹤",
+      "抗凝重啟後中風／出血衛教"
+    ],
+    "redFlags": [
+      "血塊塞住尿管、膀胱脹痛",
+      "頭暈、血壓下降",
+      "臉歪手無力或說話困難"
+    ]
+  },
+  "explanation": "韓國天主教大學研究顯示，選定服用口服抗凝藥的攝護腺肥大病人接受光選擇性汽化（PVP）可有可接受的出血安全性，但證據較早且不代表所有雷射術式皆可續用抗凝藥。停／續與重啟時機仍須依中風風險、藥物、腎功能與術式由泌尿與心臟科共同決定。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Effectiveness and Safety of Photoselective Vaporization of the Prostate with the 120 W HPS Greenlight Laser in Benign Prostatic Hyperplasia Patients Taking Oral Anticoagulants",
+      "publisher": "Catholic University of Korea",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3065129/",
+      "sourceRegion": "korea",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (泌尿／心臟（L4複審） perspective; not human review): revise→pass. L4來源為韓國診所行銷衛教頁；換韓國天主教大學抗凝病人PVP研究並加證據年代警示。AF既往中風與攝護腺手術出血衝突，停／續／重啟共同決策與術式選擇，L4成立。Difficulty L4 / urology appropriate."
+  }
+}

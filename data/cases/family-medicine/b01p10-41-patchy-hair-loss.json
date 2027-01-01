@@ -1,0 +1,301 @@
+{
+  "id": "b01p10-41-patchy-hair-loss",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "頭皮圓形掉髮",
+  "chiefComplaint": "「我頭皮出現幾塊圓形沒頭髮的地方，不太癢，家人說越來越明顯。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "dermatology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "掉髮",
+    "頭皮斑塊"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      45
+    ],
+    "sex": "any",
+    "background": [
+      "無已知慢性病"
+    ],
+    "medications": [
+      "無規律藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我頭皮出現幾塊圓形沒頭髮的地方，不太癢，家人說越來越明顯。」",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.9
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        106,
+        130
+      ],
+      "dbp": [
+        62,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        13,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "頭皮多處圓形掉髮，輕微搔癢。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數週逐漸擴大，無明顯疼痛。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無甲狀腺或自體免疫疾病已知病史。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "家人無類似掉髮，無新洗髮產品。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "指甲輕微凹陷，無發燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺無異常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "頭皮圓形光滑掉髮斑，邊緣短髮，無鱗屑疤痕。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "tinea-capitis",
+      "name": "頭癬",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "掉髮斑塊需排除真菌感染"
+      ],
+      "opposingFeatures": [
+        "無明顯鱗屑、斷髮與淋巴結腫大"
+      ]
+    },
+    {
+      "id": "trichotillomania",
+      "name": "拔毛症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "可造成不規則掉髮"
+      ],
+      "opposingFeatures": [
+        "斑塊圓形光滑且有驚嘆號髮較支持圓形禿"
+      ]
+    },
+    {
+      "id": "androgenetic-alopecia",
+      "name": "雄性禿",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "頭髮逐漸變稀"
+      ],
+      "opposingFeatures": [
+        "圓形完全掉髮斑塊不符合典型分布"
+      ]
+    },
+    {
+      "id": "scarring-alopecia",
+      "name": "疤痕性掉髮",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "需早期排除以免永久掉髮"
+      ],
+      "opposingFeatures": [
+        "頭皮無紅腫、疼痛或疤痕"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "alopecia-areata",
+    "name": "圓形禿",
+    "englishName": "Alopecia areata",
+    "keyClues": [
+      "圓形邊界清楚的掉髮斑塊",
+      "頭皮無明顯鱗屑或疤痕",
+      "邊緣可見驚嘆號髮"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "頭皮與毛髮檢查",
+      "category": "dermatology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "圓形掉髮斑與驚嘆號髮。",
+      "interpretation": "支持圓形禿並評估範圍。"
+    },
+    {
+      "id": "test-2",
+      "name": "皮膚鏡檢查",
+      "category": "dermatology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "可見黃點與短毳毛。",
+      "interpretation": "協助區分其他掉髮原因。"
+    },
+    {
+      "id": "test-3",
+      "name": "真菌檢查評估",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "有鱗屑或斷髮時進行。",
+      "interpretation": "排除頭癬。"
+    },
+    {
+      "id": "test-4",
+      "name": "甲狀腺與自體免疫評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "依症狀與病史決定。",
+      "interpretation": "圓形禿與其他自體免疫疾病可並存。"
+    },
+    {
+      "id": "test-5",
+      "name": "心理影響評估",
+      "category": "clinical",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "外觀改變造成焦慮。",
+      "interpretation": "掉髮治療需同時支持心理健康。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥與治療風險評估",
+      "category": "medication-safety",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "若考慮全身治療需篩檢感染與共病。",
+      "interpretation": "新興免疫治療需專科監測。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "轉介皮膚科依範圍與進展討論外用、注射或全身治療選項。",
+      "衛教病程可能反覆，避免刺激性偏方與過度燙染。",
+      "評估心理影響、甲狀腺與自體免疫共病。"
+    ],
+    "avoid": [
+      "不要自行購買免疫抑制藥物。",
+      "不要忽略頭皮疼痛、膿皰或快速擴大。"
+    ],
+    "consultation": [
+      "皮膚科",
+      "家醫科"
+    ],
+    "disposition": "門診追蹤。",
+    "followUp": [
+      "追蹤掉髮範圍、再生毛髮與心理狀態。",
+      "治療前後拍照記錄並監測不良反應。"
+    ],
+    "redFlags": [
+      "頭皮劇痛、膿皰或發燒",
+      "掉髮快速擴大至眉毛睫毛",
+      "情緒低落或自傷想法"
+    ]
+  },
+  "explanation": "圓形邊界清楚的光滑掉髮斑、驚嘆號髮與無疤痕，符合圓形禿。處置需皮膚科依範圍選擇治療，排除頭癬與疤痕性掉髮，並關注心理影響與自體免疫共病。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Taiwanese Dermatological Association consensus on the diagnosis and management of alopecia areata",
+      "publisher": "National Cheng Kung University Research Output",
+      "url": "https://researchoutput.ncku.edu.tw/en/publications/taiwanese-dermatological-association-consensus-on-the-diagnosis-a/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「圓形禿」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（dermatology/family-medicine視角，L2）：初審revise，修正後重審pass。難度L3→L2：圓形光滑掉髮斑加驚嘆號髮為標準判讀，鑑別頭癬/疤痕性掉髮。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

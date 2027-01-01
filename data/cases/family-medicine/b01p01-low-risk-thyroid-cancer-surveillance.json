@@ -1,0 +1,275 @@
+{
+  "id": "b01p01-low-risk-thyroid-cancer-surveillance",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "甲狀腺小結節一定要開刀嗎",
+  "chiefComplaint": "健檢發現甲狀腺小結節，切片說低風險乳突癌，想知道能否追蹤。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "endocrinology",
+    "radiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "甲狀腺癌",
+    "主動監測",
+    "共同決策"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      60
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "健檢發現小甲狀腺乳突癌，詢問主動監測選項。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "無症狀，健檢超音波發現結節。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "結節小，半年大小穩定。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無頸部放射線暴露，甲狀腺功能正常。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "家人有甲狀腺疾病。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無聲音沙啞、吞嚥困難。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "頸部無明顯腫塊或淋巴結。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b01p01-low-risk-thyroid-cancer-surveillance-d1",
+      "name": "甲狀腺淋巴瘤",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-low-risk-thyroid-cancer-surveillance-d2",
+      "name": "濾泡癌",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b01p01-low-risk-thyroid-cancer-surveillance-d3",
+      "name": "良性結節",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b01p01-low-risk-thyroid-cancer-surveillance-d4",
+      "name": "轉移性淋巴結",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b01p01-low-risk-papillary-thyroid-cancer-active-surveillance",
+    "name": "甲狀腺乳突癌低風險主動監測諮詢",
+    "englishName": "Active surveillance for low-risk papillary thyroid carcinoma",
+    "keyClues": [
+      "小腫瘤、無淋巴結轉移或侵犯",
+      "主動監測需定期超音波與轉換手術門檻",
+      "病人價值與焦慮需共同決策"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "甲狀腺超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "小腫瘤位於腺體內，無可疑淋巴結。",
+      "interpretation": "符合低風險評估要素。"
+    },
+    {
+      "id": "test-2",
+      "name": "細針穿刺病理",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳突癌或高度懷疑。",
+      "interpretation": "診斷基礎。"
+    },
+    {
+      "id": "test-3",
+      "name": "甲狀腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "TSH與游離T4正常。",
+      "interpretation": "治療前基準。"
+    },
+    {
+      "id": "test-4",
+      "name": "頸部淋巴結評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無轉移徵象。",
+      "interpretation": "主動監測前提。"
+    },
+    {
+      "id": "test-5",
+      "name": "聲音與氣管位置評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無侵犯徵象。",
+      "interpretation": "手術風險與監測安全。"
+    },
+    {
+      "id": "test-6",
+      "name": "病人偏好評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "擔心手術疤痕與終身用藥，也焦慮癌症。",
+      "interpretation": "共同決策核心。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "轉介甲狀腺專科團隊確認低風險條件",
+      "說明主動監測、手術與各自風險，訂定超音波追蹤與轉換門檻",
+      "提供書面計畫與焦慮支持"
+    ],
+    "disposition": "門診追蹤；出現淋巴結腫大、聲音沙啞或腫瘤生長需重新評估手術。",
+    "avoid": [
+      "避免未評估淋巴結就保證可監測",
+      "避免以恐懼推動立即手術而不討論選項"
+    ],
+    "consultation": [
+      "內分泌科",
+      "甲狀腺外科",
+      "放射科"
+    ],
+    "followUp": [
+      "定期超音波與甲狀腺功能",
+      "記錄腫瘤大小與症狀"
+    ],
+    "redFlags": [
+      "頸部腫塊快速長大",
+      "聲音沙啞、呼吸或吞嚥困難",
+      "新出現淋巴結腫大"
+    ]
+  },
+  "explanation": "低風險甲狀腺乳突癌可經專科評估後主動監測；關鍵是嚴格選案、定期影像與明確轉換手術條件。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2025 Korean Thyroid Association Clinical Management Guideline on Active Surveillance for Low-Risk Papillary Thyroid Carcinoma",
+      "publisher": "Korean Thyroid Association",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12230268/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (內分泌／甲狀腺外科 perspective; not human review): pass. 無重大問題。低風險選案、超音波追蹤與轉換手術門檻，韓國指引直接對應。Difficulty L3 / surgery appropriate."
+  }
+}

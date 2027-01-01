@@ -1,0 +1,301 @@
+{
+  "id": "b01p06-029-kidney-failure-dialysis-decision",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "腎功能很低、噁心喘不過氣",
+  "chiefComplaint": "噁心、食慾差、呼吸喘與水腫",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "cardiology",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "nephrology",
+    "kidney-failure",
+    "dialysis"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      74
+    ],
+    "sex": "female",
+    "background": [
+      "糖尿病腎病變"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "69歲女性晚期慢性腎病住院，尿毒症狀與體液過多逐漸明顯。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        92,
+        110
+      ],
+      "sbp": [
+        148,
+        168
+      ],
+      "dbp": [
+        78,
+        94
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        22,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "噁心、搔癢、疲倦與呼吸喘"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數週逐漸加重"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "晚期腎病未透析"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒感染"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "水腫、夜間呼吸困難"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "肺囉音、心跳快"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部脹，無局部壓痛"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡、注意力差"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "全身水腫、皮膚乾燥"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "kidney-failure-uremia",
+      "name": "腎衰竭合併尿毒症狀",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "晚期腎病、噁心搔癢、體液過多"
+      ],
+      "opposingFeatures": [
+        "透析時機需整體評估"
+      ]
+    },
+    {
+      "id": "heart-failure",
+      "name": "心衰竭",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "呼吸喘水腫"
+      ],
+      "opposingFeatures": [
+        "尿毒症狀並存"
+      ]
+    },
+    {
+      "id": "metabolic-acidosis",
+      "name": "代謝性酸中毒",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "呼吸喘噁心"
+      ],
+      "opposingFeatures": [
+        "為腎衰竭併發症"
+      ]
+    },
+    {
+      "id": "anemia",
+      "name": "貧血",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "疲倦呼吸喘"
+      ],
+      "opposingFeatures": [
+        "水腫與尿毒症狀"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "kidney-failure-uremia",
+    "name": "腎衰竭合併尿毒症狀",
+    "englishName": "Kidney failure with uremic symptoms",
+    "keyClues": [
+      "晚期慢性腎病",
+      "尿毒症狀",
+      "體液過多與酸中毒"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "腎功能、電解質與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腎功能極低、酸中毒與鉀上升",
+      "interpretation": "透析評估"
+    },
+    {
+      "id": "test-2",
+      "name": "尿量與體液狀態",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "尿量少、體液過多",
+      "interpretation": "症狀與治療反應"
+    },
+    {
+      "id": "test-3",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "高血鉀監測中",
+      "interpretation": "心臟風險"
+    },
+    {
+      "id": "test-4",
+      "name": "胸部影像與心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肺水腫徵象",
+      "interpretation": "心腎共同評估"
+    },
+    {
+      "id": "test-5",
+      "name": "血紅素與礦物質骨病變檢查",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "貧血與磷上升",
+      "interpretation": "併發症管理"
+    },
+    {
+      "id": "test-6",
+      "name": "透析通路與治療意願評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "與家人討論選項",
+      "interpretation": "共享決策"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "處理體液過多、酸中毒與高血鉀",
+      "腎臟科評估緊急透析適應症",
+      "討論長期透析、保守照護與通路計畫"
+    ],
+    "disposition": "住院監測，必要時透析",
+    "consultation": [
+      "腎臟科",
+      "心臟科",
+      "安寧緩和（依意願）"
+    ],
+    "followUp": [
+      "症狀、電解質與治療計畫追蹤"
+    ],
+    "avoid": [
+      "只依單一腎功能數字決定透析",
+      "忽略病患意願與生活品質"
+    ],
+    "redFlags": [
+      "呼吸衰竭、意識改變",
+      "嚴重高血鉀或心包膜炎徵象"
+    ]
+  },
+  "explanation": "透析決策不只看腎功能數字，也看尿毒症狀、體液、酸鹼電解質與病患意願。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Controversies in Timing of Dialysis Initiation and the Role of Race and Demographics",
+      "publisher": "Seminars in Dialysis / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC3836868/",
+      "sourceRegion": "us",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 尿毒症狀+體液過多+酸中毒；不以單一數字決定透析、納入意願與保守照護。修正/問題：單一觀察性研究換透析時機爭議綜述（症狀導向原則）。來源：換後直接對應。Not human-reviewed."
+  }
+}

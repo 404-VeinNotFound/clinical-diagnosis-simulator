@@ -1,0 +1,295 @@
+{
+  "id": "b02p08-09-child-asthma-hypoxemia",
+  "version": 1,
+  "setting": "emergency",
+  "title": "兒童喘鳴呼吸費力",
+  "chiefComplaint": "感冒後喘、說話斷續、血氧低",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "pediatrics",
+  "secondarySpecialties": [
+    "allergy-immunology",
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "pediatrics",
+    "child-asthma-hypoxemia"
+  ],
+  "patient": {
+    "ageRange": [
+      4,
+      8
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "4–8歲病人因「感冒後喘、說話斷續、血氧低」就醫。",
+    "vitals": {
+      "temp": [
+        37.8,
+        39.2
+      ],
+      "hr": [
+        128,
+        158
+      ],
+      "sbp": [
+        92,
+        112
+      ],
+      "dbp": [
+        54,
+        70
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        28,
+        40
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "咳嗽喘鳴、胸悶，夜間加重"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "感冒兩天後逐漸呼吸費力"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "已知氣喘，吸入藥使用不規律"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "家中有人抽菸，近期病毒感染接觸"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "發燒、低食慾"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸快、輔助肌使用、雙側喘鳴"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部隨呼吸起伏，無壓痛"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但焦躁"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無疹，四肢溫暖"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒咳嗽呼吸快"
+      ],
+      "opposingFeatures": [
+        "喘鳴明顯且過敏史"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "異物吸入",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "突發喘鳴"
+      ],
+      "opposingFeatures": [
+        "雙側喘鳴且有氣喘史"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "哮吼",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "咳嗽呼吸聲"
+      ],
+      "opposingFeatures": [
+        "主要為呼氣喘鳴"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "過敏性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘與呼吸困難"
+      ],
+      "opposingFeatures": [
+        "無蕁麻疹低血壓或過敏原"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "child-asthma-hypoxemia",
+    "name": "兒童氣喘急性惡化合併低血氧",
+    "englishName": "Acute Asthma Exacerbation with Hypoxemia in a Child",
+    "keyClues": [
+      "喘鳴與呼氣延長",
+      "使用輔助呼吸肌",
+      "血氧下降且說話斷續"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血氧監測",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血氧",
+      "interpretation": "「血氧監測」結果為低血氧，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-2",
+      "name": "胸部聽診與呼吸評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "呼氣延長、喘鳴",
+      "interpretation": "「胸部聽診與呼吸評估」結果為呼氣延長、喘鳴，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "過度充氣，無明顯肺炎",
+      "interpretation": "「胸部X光」結果為過度充氣，無明顯肺炎，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-4",
+      "name": "血氣分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "二氧化碳偏低，監測疲乏",
+      "interpretation": "「血氣分析」結果為二氧化碳偏低，監測疲乏，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-5",
+      "name": "病毒檢測",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "呼吸道病毒陽性",
+      "interpretation": "「病毒檢測」結果為呼吸道病毒陽性，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-6",
+      "name": "吸入治療反應",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "治療後喘鳴與血氧改善",
+      "interpretation": "「吸入治療反應」結果為治療後喘鳴與血氧改善，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即給氧與支氣管擴張吸入治療，依嚴重度給全身類固醇並持續監測",
+      "評估吸入技巧、控制藥順從性與菸害暴露，制定氣喘行動計畫"
+    ],
+    "avoid": [
+      "避免只給退燒藥觀察；呼吸疲乏、血氧不升或意識改變須立即升級照護"
+    ],
+    "consultation": [
+      "allergy-immunology",
+      "emergency"
+    ],
+    "disposition": "急診治療後住院觀察至呼吸與血氧穩定",
+    "followUp": [
+      "小兒科追蹤氣喘控制、吸入技巧與行動計畫，菸害暴露移除",
+      "控制藥順從性與生長追蹤，惡化時依行動計畫就醫"
+    ],
+    "redFlags": [
+      "呼吸費力加重、說話更斷續",
+      "嘴唇發紫、嗜睡或反應差",
+      "吸入治療後喘鳴不改善"
+    ]
+  },
+  "explanation": "兒童氣喘惡化以喘鳴、呼吸功與血氧評估嚴重度；早期吸入治療與類固醇可避免呼吸衰竭，出院控制計畫同等重要。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "accessedAt": "2026-12-31",
+      "evidenceType": "medical-society",
+      "publisher": "Taiwan Academy of Pediatric Allergy, Asthma, Immunology & Rheumatology",
+      "sourceRegion": "taiwan",
+      "title": "Publications: Taiwan Guidelines for Pediatric Atopic Dermatitis, Childhood Asthma and related guidelines",
+      "url": "https://www.air.org.tw/en/publications.html",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "notes": "2027-01-01 AI expert review（非真人醫師，未做真人人工醫學審核）：初審 revise，修正後重審 pass。小兒+急診：低血氧氣喘升級路徑明確，來源為台灣兒童氣喘指引出版頁。全案修正redFlags（原複製keyClues）、followUp與檢查判讀模板化問題。"
+  }
+}

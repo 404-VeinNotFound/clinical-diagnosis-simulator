@@ -1,0 +1,302 @@
+{
+  "id": "b01p04-37-post-rosc-ohca",
+  "version": 1,
+  "setting": "emergency",
+  "title": "心跳停止救回後昏迷急診",
+  "chiefComplaint": "到院前心跳停止，電擊後恢復心跳，但人昏迷、血壓不穩。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "cardiology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心跳停止",
+    "復甦後照護"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      75
+    ],
+    "sex": "male",
+    "background": [
+      "高血壓",
+      "高血脂"
+    ],
+    "medications": [
+      "降壓與降脂藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "到院前心跳停止，電擊後恢復心跳，但人昏迷、血壓不穩。",
+    "vitals": {
+      "temp": [
+        35.8,
+        36.8
+      ],
+      "hr": [
+        90,
+        130
+      ],
+      "sbp": [
+        80,
+        110
+      ],
+      "dbp": [
+        45,
+        70
+      ],
+      "spo2": [
+        92,
+        98
+      ],
+      "rr": [
+        12,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "運動胸痛後倒下，旁人 CPR，電擊後恢復脈搏。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "到院前心跳停止，復甦後昏迷。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、高血脂、抽菸。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無藥物過量。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒出血。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓不穩，呼吸器輔助，心律快。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無異常。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "昏迷，瞳孔反應存在。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚蒼白微涼。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "primary-neurologic-event",
+      "name": "原發神經事件",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "昏迷可為腦出血"
+      ],
+      "opposingFeatures": [
+        "胸痛與心電圖缺血指向心臟"
+      ]
+    },
+    {
+      "id": "sepsis-arrest",
+      "name": "敗血症心跳停止",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "低血壓昏迷可見"
+      ],
+      "opposingFeatures": [
+        "無感染前驅"
+      ]
+    },
+    {
+      "id": "pulmonary-embolism-arrest",
+      "name": "肺栓塞心跳停止",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低氧低血壓可見"
+      ],
+      "opposingFeatures": [
+        "心電圖與超音波較支持心肌梗塞"
+      ]
+    },
+    {
+      "id": "drug-overdose-arrest",
+      "name": "藥物過量心跳停止",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "昏迷呼吸抑制可見"
+      ],
+      "opposingFeatures": [
+        "無暴露史且心電圖缺血"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "post-cardiac-arrest-syndrome",
+    "name": "心跳停止復甦後症候群",
+    "englishName": "Post-cardiac arrest syndrome",
+    "keyClues": [
+      "到院前心跳停止後恢復循環",
+      "昏迷與血壓不穩",
+      "心電圖缺血變化"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "12 導程心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "ST 上升缺血變化",
+      "interpretation": "冠狀動脈阻塞評估"
+    },
+    {
+      "id": "test-2",
+      "name": "動脈血氣乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸上升，氧合需調整",
+      "interpretation": "灌流與通氣目標"
+    },
+    {
+      "id": "test-3",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "左心功能下降",
+      "interpretation": "休克病因"
+    },
+    {
+      "id": "test-4",
+      "name": "頭部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "依神經與外傷評估",
+      "interpretation": "排除腦病因"
+    },
+    {
+      "id": "test-5",
+      "name": "電解質血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "待校正",
+      "interpretation": "心律穩定"
+    },
+    {
+      "id": "test-6",
+      "name": "連續監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "血壓氧合二氧化碳監測",
+      "interpretation": "復甦後照護"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "維持氧合通氣與血壓目標，避免高氧低二氧化碳傷害。",
+      "立即心臟科評估冠狀動脈介入。",
+      "加護病房溫度管理、癲癇與器官灌流監測。"
+    ],
+    "avoid": [
+      "不要過度通氣或給過高氧氣。",
+      "不要早期單一檢查判定神經預後。"
+    ],
+    "consultation": [
+      "心臟內科",
+      "重症醫學",
+      "急診醫學"
+    ],
+    "disposition": "急診穩定後心導管與加護病房。",
+    "followUp": [
+      "神經預後多模式評估",
+      "二級預防與復健"
+    ],
+    "redFlags": [
+      "再次心律不整或血壓下降",
+      "血氧二氧化碳異常",
+      "癲癇或瞳孔改變"
+    ]
+  },
+  "explanation": "復甦後照護需同時處理冠狀病因、腦保護與血流動力，氧合通氣和血壓目標不可過度。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "European Resuscitation Council and European Society of Intensive Care Medicine Guidelines 2025: Post-Resuscitation Care",
+      "publisher": "European Resuscitation Council / European Society of Intensive Care Medicine",
+      "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/post-resuscitation-care-guidelines",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (急診／心臟／重症 perspective; not human review): revise→pass. 來源為台灣 EMS 歷史綜述、與復甦後照護無關；換 ERC/ESICM 2025 復甦後照護指引。STEMI 介入、氧合/通氣/血壓目標與延遲神經預後判定使 L4 成立。Difficulty L4 / emergency appropriate."
+  }
+}

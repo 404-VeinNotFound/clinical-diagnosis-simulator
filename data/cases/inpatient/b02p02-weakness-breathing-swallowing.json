@@ -1,0 +1,275 @@
+{
+  "id": "b02p02-weakness-breathing-swallowing",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "肌無力住院後喘與吞嚥困難",
+  "chiefComplaint": "重症肌無力住院感染後說話含糊、吞嚥困難、呼吸喘。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "neurology",
+  "secondarySpecialties": [
+    "critical-care",
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "重症肌無力危象",
+    "呼吸衰竭",
+    "血漿置換"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      70
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "神經科病房請你判斷是否為危象並安排監測。",
+    "vitals": {
+      "temp": [
+        36.8,
+        38.2
+      ],
+      "hr": [
+        104,
+        128
+      ],
+      "sbp": [
+        104,
+        132
+      ],
+      "dbp": [
+        62,
+        84
+      ],
+      "spo2": [
+        92,
+        96
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "重症肌無力多年，近期肺炎。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "說話越來越含糊，吞水嗆咳。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "眼瞼下垂、複視加重。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "使用pyridostigmine與類固醇，近期加抗生素。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無腹瀉、流涎或瞳孔縮小明顯。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸淺快，咳嗽無力。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "構音障礙，吞嚥困難。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "四肢近端無力，疲勞性加重。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "血氧尚可但肺活量下降。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p02-weakness-breathing-swallowing-d1",
+      "name": "膽鹼性危象",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-weakness-breathing-swallowing-d2",
+      "name": "肺炎呼吸衰竭",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-weakness-breathing-swallowing-d3",
+      "name": "格林巴利症候群",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-weakness-breathing-swallowing-d4",
+      "name": "腦幹中風",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p02-weakness-breathing-swallowing-dx",
+    "name": "重症肌無力危象",
+    "englishName": "Myasthenic crisis",
+    "keyClues": [
+      "眼瞼下垂、複視、構音與吞嚥困難惡化",
+      "感染或藥物誘發呼吸肌無力",
+      "血氧正常不能排除通氣衰竭，需肺活量監測"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "肺活量與負壓吸氣力",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "FVC明顯下降趨勢。",
+      "interpretation": "通氣衰竭風險高。"
+    },
+    {
+      "id": "test-2",
+      "name": "血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "二氧化碳上升。",
+      "interpretation": "低通氣。"
+    },
+    {
+      "id": "test-3",
+      "name": "感染評估",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肺炎治療中，培養送檢。",
+      "interpretation": "誘發因子。"
+    },
+    {
+      "id": "test-4",
+      "name": "用藥檢視",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "近期抗生素可能加重肌無力。",
+      "interpretation": "需藥師檢視。"
+    },
+    {
+      "id": "test-5",
+      "name": "乙醯膽鹼受體抗體／胸腺影像",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "既往陽性，胸腺瘤追蹤中。",
+      "interpretation": "背景診斷。"
+    },
+    {
+      "id": "test-6",
+      "name": "吞嚥評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "嗆咳與誤吸風險。",
+      "interpretation": "暫停口服進食評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即加護監測FVC／吸氣負壓趨勢與血氣，勿只看血氧；非侵襲通氣僅在氣道保護與分泌物清除足夠時使用，延髓無力、誤吸或CO2上升者及早評估插管",
+      "神經科評估血漿置換或IVIG，治療感染並停用／調整加重肌無力藥物",
+      "插管期間pyridostigmine與免疫治療依專科調整，預防誤吸與血栓"
+    ],
+    "disposition": "加護病房監測與呼吸支持。",
+    "avoid": [
+      "避免血氧正常就留在一般病房",
+      "避免給加重肌無力的藥物未查核"
+    ],
+    "consultation": [
+      "神經科",
+      "重症醫學科",
+      "藥師"
+    ],
+    "followUp": [
+      "呼吸功能與吞嚥逐步恢復評估",
+      "出院後免疫治療與感染預防"
+    ],
+    "redFlags": [
+      "呼吸更喘、無法說完整句",
+      "嗆咳、血氧下降",
+      "意識嗜睡"
+    ]
+  },
+  "explanation": "台灣神經免疫醫學會肌無力指引強調危象需呼吸監測與免疫治療。延髓與呼吸肌無力是警訊。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "肌無力症臨床照護指引",
+      "publisher": "台灣神經免疫醫學會",
+      "url": "https://www.tnms.com.tw/wp-content/uploads/2025/04/%E5%8F%B0%E7%81%A3%E7%A5%9E%E7%B6%93%E5%85%8D%E7%96%AB%E9%86%AB%E5%AD%B8%E6%9C%83_%E8%82%8C%E7%84%A1%E5%8A%9B%E7%97%87%E8%87%A8%E5%BA%8A%E7%85%A7%E8%AD%B7%E6%8C%95%E5%BC%95%E6%89%8B%E5%86%8A2024_vFinal-31-Mar%E6%8B%B7%E8%B2%9D.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (神經／重症 perspective; not human review): revise→pass. 敘事血氧尚可但vitals SpO2 86–93；NIV未述氣道保護。修正SpO2並補插管門檻。已知MG感染誘發危象，FVC/CO2趨勢、IVIG/PLEX、誘發藥檢視與誤吸預防；與急診MG危象辨識案決策點不同（住院呼吸監測）。Difficulty L3 / neurology appropriate."
+  }
+}

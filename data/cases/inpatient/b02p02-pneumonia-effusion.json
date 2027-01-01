@@ -1,0 +1,275 @@
+{
+  "id": "b02p02-pneumonia-effusion",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "肺炎住院仍發燒喘",
+  "chiefComplaint": "肺炎住院抗生素三天仍發燒，右胸悶喘。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "radiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "膿胸",
+    "胸腔引流",
+    "肺炎"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      80
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病房請你判斷是否需要胸腔引流。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.6
+      ],
+      "hr": [
+        104,
+        128
+      ],
+      "sbp": [
+        104,
+        132
+      ],
+      "dbp": [
+        62,
+        84
+      ],
+      "spo2": [
+        86,
+        93
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "咳嗽、黃痰、發燒五天，住院抗生素。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "第三天仍高燒，右側胸痛、躺平喘。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無下肢腫痛或咳血。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "糖尿病，近期體重穩定。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "痰量減少但呼吸較喘。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "右下肺呼吸音減弱，叩診濁音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "血氧略低，呼吸稍快。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "無頸靜脈怒張或雙下肢水腫。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "心跳快，無明顯雜音。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p02-pneumonia-effusion-d1",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-pneumonia-effusion-d2",
+      "name": "心衰竭積液",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p02-pneumonia-effusion-d3",
+      "name": "肺膿瘍",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-pneumonia-effusion-d4",
+      "name": "抗生素抗藥性肺炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p02-pneumonia-effusion-dx",
+    "name": "肺炎合併複雜性肋膜積液／膿胸",
+    "englishName": "Parapneumonic effusion / empyema",
+    "keyClues": [
+      "肺炎治療中持續發燒與胸痛",
+      "肋膜積液分隔、超音波回音性",
+      "胸水pH低、培養陽性支持引流"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "胸部X光／超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右側中量積液，分隔與回音性物質。",
+      "interpretation": "複雜性積液可能。"
+    },
+    {
+      "id": "test-2",
+      "name": "診斷性胸腔穿刺",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "胸水混濁，pH 7.05，LDH高。",
+      "interpretation": "符合需引流的複雜性積液／膿胸。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸水培養與革蘭氏染色",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "革蘭氏陽性球菌，培養待結果。",
+      "interpretation": "導向抗生素。"
+    },
+    {
+      "id": "test-4",
+      "name": "血球、CRP、乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "發炎指標高，乳酸正常。",
+      "interpretation": "感染未控制但無休克。"
+    },
+    {
+      "id": "test-5",
+      "name": "痰與血液培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "已送檢。",
+      "interpretation": "找病原與菌血症。"
+    },
+    {
+      "id": "test-6",
+      "name": "CT胸部",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "積液分隔，肺實質化，無大肺膿瘍。",
+      "interpretation": "評估引流與手術需求。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "超音波導引胸腔穿刺分析，符合膿胸／複雜性積液即放置胸管引流並送培養",
+      "依培養調整抗生素，監測引流量、血氧與敗血症",
+      "引流不佳或分隔嚴重時與胸腔科討論纖維溶解／DNase或胸腔鏡手術"
+    ],
+    "disposition": "住院胸腔科共同照護；呼吸衰竭或敗血症轉加護病房。",
+    "avoid": [
+      "避免只換抗生素而不引流膿胸",
+      "避免無超音波導引盲目穿刺分隔積液"
+    ],
+    "consultation": [
+      "胸腔科",
+      "感染科",
+      "胸腔外科"
+    ],
+    "followUp": [
+      "追蹤胸管引流與影像",
+      "出院後肺功能與影像追蹤"
+    ],
+    "redFlags": [
+      "血氧下降、呼吸窘迫",
+      "胸管無引流但發燒持續",
+      "血壓下降或意識改變"
+    ]
+  },
+  "explanation": "肺炎合併膿胸時，抗生素難以穿透分隔膿液，來源控制是關鍵。台灣胸腔醫學文獻強調超音波、胸水分析與及時引流。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Pneumonia with Empyema 肺炎合併膿胸之病因、診斷與治療",
+      "publisher": "Formosan Journal of Medicine",
+      "url": "https://www.fma.org.tw/fweb/doc/mgz/29-1/fma29-1-13.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (胸腔／感染 perspective; not human review): revise→pass. 敘事第三天仍高燒但vitals體溫僅36.8–38.2；修正發燒vitals。分隔積液、胸水pH 7.05與革蘭氏陽性球菌，引流來源控制加抗生素，升級纖維溶解／手術討論正確。Difficulty L2 / pulmonology appropriate."
+  }
+}

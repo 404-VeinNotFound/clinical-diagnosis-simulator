@@ -1,0 +1,305 @@
+{
+  "id": "b01p07-14-inpatient-hyperglycemia-cellulitis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院感染期間血糖持續偏高",
+  "chiefComplaint": "因小腿蜂窩性組織炎住院，血糖反覆偏高",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "typical",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "endocrinology",
+    "inpatient",
+    "L1",
+    "typical"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      68
+    ],
+    "sex": "male",
+    "background": [
+      "第二型糖尿病",
+      "肥胖"
+    ],
+    "medications": [
+      "口服糖尿病藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "55至68歲病患，因小腿蜂窩性組織炎住院，血糖反覆偏高。",
+    "vitals": {
+      "temp": [
+        37.8,
+        38.2
+      ],
+      "hr": [
+        92,
+        104
+      ],
+      "sbp": [
+        128,
+        144
+      ],
+      "dbp": [
+        75,
+        85
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "小腿紅腫熱痛住院，血糖測量反覆偏高"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "糖尿病多年，近期飲食與服藥不規律"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、血脂異常"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新類固醇藥物"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "口渴輕微，無嘔吐、腹痛或深快呼吸"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "發燒、心跳略快，肺部清晰"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "小腿紅腫溫熱，無壞死或水泡"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "糖尿病酮酸中毒",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "高血糖與感染"
+      ],
+      "opposingFeatures": [
+        "無深快呼吸、腹痛或明顯酸中毒"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "高滲透壓高血糖狀態",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "高血糖與脫水"
+      ],
+      "opposingFeatures": [
+        "意識清楚且滲透壓未極端上升"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "類固醇誘發高血糖",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "住院血糖上升"
+      ],
+      "opposingFeatures": [
+        "未使用全身性類固醇"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "新診斷第一型糖尿病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "高血糖"
+      ],
+      "opposingFeatures": [
+        "病史與體型及既往治療支持第二型"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "inpatient-hyperglycemia-cellulitis",
+    "name": "第二型糖尿病住院期間高血糖",
+    "englishName": "Inpatient hyperglycemia in type 2 diabetes",
+    "keyClues": [
+      "已知第二型糖尿病",
+      "感染壓力使血糖上升",
+      "無酮酸中毒表現"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血糖趨勢與糖化血色素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "住院血糖偏高，糖化血色素上升",
+      "interpretation": "區分急性壓力與長期控制不佳"
+    },
+    {
+      "id": "test-2",
+      "name": "電解質、腎功能與血液氣體",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 60,
+      "result": "無明顯酸中毒，腎功能穩定",
+      "interpretation": "排除酮酸中毒並評估藥物安全"
+    },
+    {
+      "id": "test-3",
+      "name": "酮體檢查",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 45,
+      "result": "陰性或僅輕微",
+      "interpretation": "高血糖時需排除酮症"
+    },
+    {
+      "id": "test-4",
+      "name": "感染評估與培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 60,
+      "result": "蜂窩性組織炎治療中",
+      "interpretation": "感染控制有助血糖改善"
+    },
+    {
+      "id": "test-5",
+      "name": "足部與皮膚檢查",
+      "category": "examination",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 90,
+      "result": "無潰瘍或壞死",
+      "interpretation": "糖尿病足風險評估"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥與低血糖風險檢視",
+      "category": "medication-review",
+      "priority": "optional",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "口服藥在進食不穩時需調整",
+      "interpretation": "住院治療需兼顧低血糖預防"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "治療感染並建立規律血糖監測",
+      "依進食、腎功能與病情討論住院血糖治療方式",
+      "避免過度嚴格控制造成低血糖",
+      "出院前重新規劃長期糖尿病藥物與衛教"
+    ],
+    "disposition": "住院治療感染與血糖穩定後出院",
+    "consultation": [
+      "內分泌科",
+      "感染科",
+      "糖尿病衛教師"
+    ],
+    "followUp": [
+      "出院後血糖、糖化血色素與腎功能追蹤",
+      "足部照護與感染復發教育"
+    ],
+    "redFlags": [
+      "嘔吐、腹痛、深快呼吸或意識改變",
+      "血糖持續極高或反覆低血糖",
+      "小腿疼痛加劇、水泡或壞死"
+    ],
+    "avoid": [
+      "進食不穩時照常使用易低血糖藥物而不監測",
+      "只看單次血糖就大幅調整治療"
+    ]
+  },
+  "explanation": "感染壓力常使第二型糖尿病住院血糖上升。決策需先排除酮酸中毒與高滲透壓狀態，再依進食與腎功能安全控制血糖，並在出院前重整長期治療。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes",
+      "publisher": "American Diabetes Association",
+      "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S383/173028/16-Diabetes-Care-in-the-Hospital-Standards-of-Care",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31 (batch 1 part 07): pass after re-review. 來源換 ADA 住院糖尿病照護（原日本 T2D 藥物演算法不對應住院高血糖） Not human-reviewed."
+  }
+}

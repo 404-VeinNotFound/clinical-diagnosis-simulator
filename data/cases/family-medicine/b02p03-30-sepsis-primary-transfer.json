@@ -1,0 +1,279 @@
+{
+  "id": "b02p03-30-sepsis-primary-transfer",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "診所病人足部感染發燒血壓低",
+  "chiefComplaint": "糖尿病足潰瘍紅腫疼痛、發燒與血壓偏低，家屬希望先在診所觀察。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "critical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "敗血症",
+    "糖尿病足",
+    "轉診決策",
+    "基層醫療"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      85
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家庭醫學門診病人糖尿病足感染合併意識混亂與低血壓，需決定轉診前處置。",
+    "vitals": {
+      "temp": [
+        38,
+        39.2
+      ],
+      "hr": [
+        112,
+        134
+      ],
+      "sbp": [
+        82,
+        100
+      ],
+      "dbp": [
+        46,
+        62
+      ],
+      "spo2": [
+        92,
+        96
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "糖尿病足潰瘍一週，今日紅腫擴散、疼痛加劇與發燒。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "食慾差，尿量減少，反應變慢。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病、慢性腎病與心臟衰竭病史。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "家屬希望在診所打針觀察避免住院。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛或呼吸困難自述，足部曾有外傷。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓低、心率快、呼吸急促，血氧略降。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "足部潰瘍周圍紅腫熱痛，局部滲液，下肢輕水腫。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識混亂，注意力差。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚濕冷，足背脈搏減弱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p03-30-sepsis-primary-transfer-d1",
+      "name": "敗血性休克",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-30-sepsis-primary-transfer-d2",
+      "name": "壞死性筋膜炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-30-sepsis-primary-transfer-d3",
+      "name": "心臟衰竭肺水腫",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-30-sepsis-primary-transfer-d4",
+      "name": "嚴重脫水",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p03-30-sepsis-primary-transfer-diagnosis",
+    "name": "基層醫療糖尿病足感染合併敗血症之早期辨識與轉診前處置衝突",
+    "englishName": "Early sepsis recognition and pre-transfer care conflict in diabetic foot infection in primary care",
+    "keyClues": [
+      "足部潰瘍紅腫擴散合併低血壓、意識變化與尿量減少，提示感染合併器官功能障礙",
+      "轉診不可被門診觀察延遲，感染源控制需醫院外科評估",
+      "培養、抗生素與輸液需依基層能力與轉送時效並行，心衰與腎病使輸液更需監測"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血氧與生命徵象",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "低血壓、心搏過速與意識混亂。",
+      "interpretation": "感染合併器官功能障礙警訊，不可門診觀察。"
+    },
+    {
+      "id": "test-2",
+      "name": "床邊血糖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 15,
+      "time": "即時",
+      "result": "血糖偏高。",
+      "interpretation": "感染壓力反應，也影響足部感染控制。"
+    },
+    {
+      "id": "test-3",
+      "name": "心電圖",
+      "category": "cardiology",
+      "priority": "useful",
+      "cost": 10,
+      "time": "即時",
+      "result": "竇性心搏過速。",
+      "interpretation": "休克與心臟負荷評估，不延遲轉送。"
+    },
+    {
+      "id": "test-4",
+      "name": "血液培養與乳酸安排",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "不延遲轉送下取得或於轉診醫院立即完成。",
+      "interpretation": "敗血症處置鏈；培養不應延遲抗生素與轉診。"
+    },
+    {
+      "id": "test-5",
+      "name": "足部傷口與灌流評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 20,
+      "time": "即時",
+      "result": "潰瘍紅腫擴散、滲液，足背脈搏減弱。",
+      "interpretation": "需醫院評估深部感染、壞死與血管灌流，決定清創或引流。"
+    },
+    {
+      "id": "test-6",
+      "name": "腎功能與血球",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 25,
+      "time": "即時",
+      "result": "急性腎損傷與白血球升高待確認。",
+      "interpretation": "嚴重度分層與藥物安全。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即啟動緊急轉診並給氧監測，通知接收醫院疑似敗血症",
+      "在不延遲轉送下依流程給予抗生素與謹慎輸液，心衰與腎病者密切監測呼吸與血壓",
+      "覆蓋傷口、減少足部負重，清楚向家屬說明延遲轉診與感染源控制的風險"
+    ],
+    "disposition": "救護車轉送急診，評估加護與足部外科感染源控制需求。",
+    "avoid": [
+      "避免門診長時間觀察取代轉診",
+      "避免大量輸液不監測呼吸與心衰",
+      "避免只換藥包紮而忽略低血壓、意識變化與深部感染"
+    ],
+    "consultation": [
+      "急診醫學",
+      "重症醫學",
+      "感染科",
+      "足部外科／整形外科"
+    ],
+    "followUp": [
+      "轉診後追蹤培養、器官功能與傷口處置",
+      "出院後基層糖尿病足與照護銜接"
+    ],
+    "redFlags": [
+      "意識惡化或呼吸衰竭",
+      "血壓持續下降或尿量消失",
+      "足部疼痛劇增、紫黑、水泡或紅腫快速擴散"
+    ]
+  },
+  "explanation": "基層敗血症的關鍵決策是早期辨識與不延遲轉診；糖尿病足感染還需醫院評估深部感染與感染源控制，處置須與轉送並行而非互相排斥。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "台灣急診醫學通訊：敗血症與敗血性休克處置",
+      "publisher": "Taiwan Society of Emergency Medicine / Cathay General Hospital",
+      "url": "https://www.sem.org.tw/EJournal/Detail/7",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01（AI專家審核，非真人人工醫學審核）。專科視角：重症醫學＋感染科＋家庭醫學。初審：reject→pass（修正後複審通過）。修正：原案與39同為家庭醫學肺炎敗血症轉診，實質重複且來源為重症講義；同slot改寫為糖尿病足感染敗血症，補感染源控制與家屬拒轉溝通。來源：換台灣急診醫學會敗血症處置文章，台灣直接來源。理由：L4複審：低血壓意識變化、心衰腎病輸液衝突與轉診拒絕構成L4；改寫後與39決策點明確區隔。"
+  }
+}

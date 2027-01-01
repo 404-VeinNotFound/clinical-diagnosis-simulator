@@ -1,0 +1,278 @@
+{
+  "id": "b02p03-18-ckd-sglt2-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院發現蛋白尿與腎功能下降",
+  "chiefComplaint": "因心衰住院，尿蛋白明顯，詢問腎臟保護藥物。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "cardiology",
+    "endocrinology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "慢性腎臟病",
+    "白蛋白尿",
+    "SGLT2"
+  ],
+  "patient": {
+    "ageRange": [
+      58,
+      78
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院病人腎功能中度下降、白蛋白尿，血壓與體液狀態仍在調整。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37
+      ],
+      "hr": [
+        72,
+        92
+      ],
+      "sbp": [
+        108,
+        130
+      ],
+      "dbp": [
+        64,
+        82
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "呼吸喘住院，利尿治療後改善。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "糖尿病與高血壓多年。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "近期食慾差，體重下降。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無血尿泡沫尿明顯變化自述。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "曾自行服用止痛藥。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏低至正常，肺部囉音減少。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "下肢水腫改善。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚乾燥，黏膜略乾。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p03-18-ckd-sglt2-inpatient-d1",
+      "name": "急性腎損傷",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-18-ckd-sglt2-inpatient-d2",
+      "name": "腎病症候群",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-18-ckd-sglt2-inpatient-d3",
+      "name": "尿路感染",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p03-18-ckd-sglt2-inpatient-d4",
+      "name": "心腎症候群惡化",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p03-18-ckd-sglt2-inpatient-diagnosis",
+    "name": "慢性腎臟病合併白蛋白尿之SGLT2抑制劑啟動時機",
+    "englishName": "SGLT2 inhibitor initiation timing in CKD with albuminuria during hospitalization",
+    "keyClues": [
+      "白蛋白尿是腎臟與心血管風險標記",
+      "啟動腎臟保護治療需評估體液、血壓與急性腎損傷",
+      "糖尿病與否都可能受益但需監測感染與脫水"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "eGFR趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "腎功能中度下降且趨穩定。",
+      "interpretation": "啟動時機判斷。"
+    },
+    {
+      "id": "test-2",
+      "name": "尿白蛋白肌酸酐比",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "白蛋白尿明顯。",
+      "interpretation": "腎臟風險分層。"
+    },
+    {
+      "id": "test-3",
+      "name": "電解質與酸鹼",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "time": "即時",
+      "result": "鉀正常，輕度代謝酸中毒。",
+      "interpretation": "藥物安全。"
+    },
+    {
+      "id": "test-4",
+      "name": "尿液沉渣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "time": "即時",
+      "result": "無活躍沉渣。",
+      "interpretation": "降低腎絲球腎炎可能。"
+    },
+    {
+      "id": "test-5",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "time": "即時",
+      "result": "腎臟大小正常，無阻塞。",
+      "interpretation": "排除阻塞。"
+    },
+    {
+      "id": "test-6",
+      "name": "血糖與心衰評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "time": "即時",
+      "result": "血糖偏高，心衰改善中。",
+      "interpretation": "整體治療效益。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "確認急性腎損傷與體液狀態穩定後再啟動腎臟保護藥物",
+      "檢視NSAID與可能傷腎藥物",
+      "衛教生殖器感染、脫水與生病日用藥原則",
+      "啟動後預期eGFR可短暫小幅下降，須以趨勢、血壓、體液與鉀綜合判讀，不因單次變化自行停藥"
+    ],
+    "disposition": "住院穩定後出院，腎臟科與心臟科追蹤。",
+    "avoid": [
+      "避免脫水或急性腎損傷未穩即啟動",
+      "避免只看eGFR忽略白蛋白尿",
+      "避免在進食差、脫水、急性感染或手術禁食期間未評估即繼續使用而增加酮酸中毒風險"
+    ],
+    "consultation": [
+      "腎臟科",
+      "心臟科",
+      "藥師"
+    ],
+    "followUp": [
+      "啟動後短期腎功能、鉀與血壓",
+      "尿白蛋白與心衰症狀追蹤"
+    ],
+    "redFlags": [
+      "尿量明顯減少",
+      "呼吸喘或水腫加重",
+      "發燒排尿疼痛或生殖器紅腫"
+    ]
+  },
+  "explanation": "CKD管理需同時看eGFR與白蛋白尿；住院是啟動保護治療的機會，但時機需避開急性不穩期。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2025 Taiwan consensus recommendations for primary care of chronic kidney disease",
+      "publisher": "Taiwan Society of Nephrology / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41290499/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01（AI專家審核，非真人人工醫學審核）。專科視角：腎臟科。初審：revise→pass（修正後複審通過）。修正：血壓與低至正常敘述矛盾；下修，補eGFR初期下降與生病日停藥評估。來源：台灣慢性腎臟病共識直接對應。理由：住院穩定後啟動SGLT2抑制劑，與43案門診選藥不同。"
+  }
+}

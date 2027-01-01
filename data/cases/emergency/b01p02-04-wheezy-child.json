@@ -1,0 +1,271 @@
+{
+  "id": "b01p02-04-wheezy-child",
+  "version": 1,
+  "setting": "emergency",
+  "title": "小朋友喘鳴與呼吸費力",
+  "chiefComplaint": "「他咳到一直喘，講話都斷斷續續。」",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "pediatrics",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "typical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "喘鳴",
+    "兒童呼吸困難"
+  ],
+  "patient": {
+    "ageRange": [
+      5,
+      10
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「他咳到一直喘，講話都斷斷續續。」",
+    "vitals": {
+      "temp": [
+        36.9,
+        37.5
+      ],
+      "hr": [
+        122,
+        134
+      ],
+      "sbp": [
+        96,
+        112
+      ],
+      "dbp": [
+        59,
+        69
+      ],
+      "spo2": [
+        91,
+        94
+      ],
+      "rr": [
+        28,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "喘鳴與胸悶，咳嗽夜間更明顯。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "感冒兩天後逐漸加重，過去多次類似發作。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "有濕疹與過敏性鼻炎，曾用吸入藥物。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "家中有人吸菸，近期天氣轉冷。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無蕁麻疹、嘴唇腫或吞嚥困難。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "雙肺瀰漫喘鳴，呼氣延長，肋間凹陷。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但說話短句。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚有濕疹，無蕁麻疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "croup",
+      "name": "哮吼",
+      "mustNotMiss": false
+    },
+    {
+      "id": "foreign-body",
+      "name": "異物吸入",
+      "mustNotMiss": true
+    },
+    {
+      "id": "pneumonia",
+      "name": "肺炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "anaphylaxis",
+      "name": "過敏性休克",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "childhood-asthma-exacerbation",
+    "name": "兒童氣喘急性惡化",
+    "englishName": "Childhood asthma exacerbation",
+    "keyClues": [
+      "反覆夜咳與喘鳴",
+      "呼氣延長與輔助肌使用",
+      "支氣管擴張治療後改善"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "脈搏血氧",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血氧偏低，治療後上升。",
+      "interpretation": "評估嚴重度與反應。"
+    },
+    {
+      "id": "test-2",
+      "name": "呼吸評估與尖峰流速",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "尖峰流速低於個人最佳值。",
+      "interpretation": "可量化氣流受限。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肺過度充氣，無局部浸潤。",
+      "interpretation": "不支持典型肺炎。"
+    },
+    {
+      "id": "test-4",
+      "name": "血氣分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "二氧化碳未明顯上升。",
+      "interpretation": "目前無明顯換氣衰竭。"
+    },
+    {
+      "id": "test-5",
+      "name": "全血球計數",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "嗜酸性球略高。",
+      "interpretation": "支持過敏性發炎背景。"
+    },
+    {
+      "id": "test-6",
+      "name": "過敏原病史評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "塵蟎暴露後症狀較明顯。",
+      "interpretation": "協助長期控制計畫。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即評估氣道與呼吸、給氧並監測",
+      "依兒童氣喘流程給支氣管擴張與全身性抗發炎治療並反覆評估反應",
+      "評估吸入技巧與誘發因子"
+    ],
+    "disposition": "急診觀察，改善後帶行動計畫出院",
+    "avoid": [
+      "勿延誤呼吸窘迫處置等待影像",
+      "勿只用止咳藥掩蓋喘鳴",
+      "勿給鎮靜藥掩蓋呼吸窘迫"
+    ],
+    "consultation": [
+      "小兒科"
+    ],
+    "followUp": [
+      "吸入器技巧與氣喘行動計畫",
+      "避免菸煙暴露"
+    ],
+    "redFlags": [
+      "說話困難或嘴唇發紫",
+      "吸入藥物效果越來越短"
+    ]
+  },
+  "explanation": "反覆喘鳴、夜咳、過敏背景與瀰漫呼氣喘鳴符合兒童氣喘惡化；無突發單側喘鳴較不支持異物，無皮膚黏膜腫脹較不支持過敏性休克。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "台灣兒童氣喘診療指引（2023）",
+      "publisher": "台灣兒童過敏氣喘免疫及風濕病醫學會",
+      "url": "https://www.air.org.tw/photo/2023%20%e5%8f%b0%e7%81%a3%e5%85%92%e7%ab%a5%e6%b0%a3%e5%96%98%e8%a8%ba%e7%99%82%e6%8c%87%e5%bc%95.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（非真人人工醫學審核）。專科視角：小兒科／兒童氣喘。初審：revise→pass（修正後複審通過）。修正：來源換台灣兒童氣喘指引；明示全身性抗發炎治療與反覆評估。 理由：反覆喘鳴、夜咳、過敏背景、瀰漫呼氣喘鳴與低血氧符合兒童氣喘惡化；異物與過敏性休克鑑別適當。"
+  }
+}

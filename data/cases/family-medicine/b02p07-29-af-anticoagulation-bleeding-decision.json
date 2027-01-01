@@ -1,0 +1,275 @@
+{
+  "id": "b02p07-29-af-anticoagulation-bleeding-decision",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "心房顫動怕中風也怕出血",
+  "chiefComplaint": "新診斷心房顫動，曾胃出血，是否抗凝血引發猶豫。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "gastroenterology",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "chronic-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心房顫動",
+    "抗凝血",
+    "出血風險"
+  ],
+  "patient": {
+    "ageRange": [
+      68,
+      84
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "新診斷心房顫動，曾胃出血，是否抗凝血引發猶豫。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        88,
+        112
+      ],
+      "sbp": [
+        130,
+        155
+      ],
+      "dbp": [
+        70,
+        92
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "心悸與活動喘，健檢心電圖心房顫動。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩年前胃潰瘍出血，已治療幽門桿菌。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、糖尿病，偶用NSAID止痛。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "飲酒每週數次。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛、黑便或神經症狀。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓146/86，心律不規則，肺部少許囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無局灶缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "下肢輕度水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p07-29-af-anticoagulation-bleeding-decision-d1",
+      "name": "心房撲動",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p07-29-af-anticoagulation-bleeding-decision-d2",
+      "name": "甲狀腺亢進誘發心律不整",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p07-29-af-anticoagulation-bleeding-decision-d3",
+      "name": "急性冠心症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-29-af-anticoagulation-bleeding-decision-d4",
+      "name": "心衰竭惡化",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p07-29-af-anticoagulation-bleeding-decision-dx",
+    "name": "心房顫動抗凝血與出血風險共同決策",
+    "englishName": "Atrial fibrillation anticoagulation versus bleeding risk decision",
+    "keyClues": [
+      "心房顫動中風風險高",
+      "既往胃出血可修正因子",
+      "需評估血壓、酒精、NSAID與腎功能"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "心電圖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心房顫動，心室率102。",
+      "interpretation": "確診與速率控制評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "中風與出血風險評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "CHA2DS2-VASc高，出血因子部分可修正。",
+      "interpretation": "抗凝血效益通常大於風險。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能與血球",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "eGFR 58，血紅素正常。",
+      "interpretation": "DOAC劑量依據。"
+    },
+    {
+      "id": "test-4",
+      "name": "甲狀腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "正常。",
+      "interpretation": "排除甲亢誘因。"
+    },
+    {
+      "id": "test-5",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "左心房擴大，射出分率保留。",
+      "interpretation": "結構評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "胃腸出血風險回顧",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "潰瘍已癒合，仍用NSAID。",
+      "interpretation": "停NSAID並評估胃保護。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依中風風險啟動抗凝血共同決策，修正血壓、酒精、NSAID等出血因子",
+      "速率控制與心衰竭/共病治療，評估節律控制轉介",
+      "衛教出血警示、服藥順從性與手術前停藥諮詢"
+    ],
+    "disposition": "家庭醫學門診追蹤，必要時心臟科評估。",
+    "avoid": [
+      "避免只因出血風險分數高就不用抗凝血",
+      "避免阿斯匹靈替代抗凝血預防中風"
+    ],
+    "consultation": [
+      "心臟科",
+      "藥師",
+      "腸胃科"
+    ],
+    "followUp": [
+      "腎功能、血紅素與血壓追蹤",
+      "出血與中風症狀衛教"
+    ],
+    "redFlags": [
+      "黑便、血尿或異常瘀青",
+      "臉歪手無力言語不清",
+      "胸痛、喘或暈厥"
+    ]
+  },
+  "explanation": "心房顫動抗凝血決策需量化中風風險並修正可控出血因子，依ESC AF-CARE整合共病照護。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2024 ESC Guidelines for the Management of Atrial Fibrillation",
+      "publisher": "European Society of Cardiology",
+      "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/atrial-fibrillation/",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer)"
+    ],
+    "notes": "AI expert review 2027-01-01: revise (difficulty) fixed and re-reviewed, pass. See docs/reviews/batch-02-part-07.md. Not human-reviewed."
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "id": "b02p02-alkali-eye-splash",
+  "version": 1,
+  "setting": "emergency",
+  "title": "清潔劑噴到眼睛劇痛",
+  "chiefComplaint": "鹼性清潔劑噴入右眼，劇痛睜不開。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "ophthalmology",
+  "secondarySpecialties": [
+    "occupational-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "化學性眼傷",
+    "鹼傷",
+    "立即沖洗"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      60
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診請你先沖洗還是先檢查。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.4
+      ],
+      "hr": [
+        88,
+        112
+      ],
+      "sbp": [
+        128,
+        156
+      ],
+      "dbp": [
+        76,
+        94
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "打掃時管道疏通劑噴入右眼。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "劇痛、流淚、睜不開。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "已用少量水沖一下。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無撞擊或金屬異物。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "帶來清潔劑瓶照片。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "眼瞼痙攣，結膜充血。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "角膜混濁，視力下降。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "沖洗中難以完整檢查。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "左眼正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p02-alkali-eye-splash-d1",
+      "name": "角膜異物",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-alkali-eye-splash-d2",
+      "name": "眼球穿透傷",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-alkali-eye-splash-d3",
+      "name": "酸性化學傷",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p02-alkali-eye-splash-d4",
+      "name": "急性結膜炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p02-alkali-eye-splash-dx",
+    "name": "鹼性化學性眼傷",
+    "englishName": "Alkali chemical eye injury",
+    "keyClues": [
+      "鹼性物質滲透深、傷害持續",
+      "立即大量沖洗優先於詳細檢查",
+      "翻眼瞼清除顆粒並反覆測pH"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "眼表pH",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鹼性，沖洗後仍偏高。",
+      "interpretation": "需持續沖洗。"
+    },
+    {
+      "id": "test-2",
+      "name": "沖洗量與時間",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "大量生理食鹽水／清水沖洗。",
+      "interpretation": "降低化學傷害。"
+    },
+    {
+      "id": "test-3",
+      "name": "翻眼瞼檢查",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "清除結膜穹窿殘留顆粒。",
+      "interpretation": "避免持續釋放鹼。"
+    },
+    {
+      "id": "test-4",
+      "name": "裂隙燈與螢光染色",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "角膜上皮缺損與混濁。",
+      "interpretation": "分級與預後。"
+    },
+    {
+      "id": "test-5",
+      "name": "視力與眼壓",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "視力下降，眼壓後續評估。",
+      "interpretation": "追蹤。"
+    },
+    {
+      "id": "test-6",
+      "name": "化學品資訊",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "鹼性清潔劑。",
+      "interpretation": "傷害深度判斷。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即大量沖洗至少30分鐘並持續至pH中性，沖洗優先於視力／裂隙燈詳細檢查",
+      "翻上下眼瞼、沖洗穹窿、移除顆粒，暫停沖洗後再測pH確認不反彈",
+      "緊急眼科，依分級給予抗生素、睫狀肌麻痺、類固醇等專科治療，不可酸鹼中和",
+      "若配戴隱形眼鏡先移除；局部麻醉藥僅由臨床人員用於協助沖洗／檢查，不可帶回家自行使用"
+    ],
+    "disposition": "急診沖洗後眼科住院／密集門診。",
+    "avoid": [
+      "避免揉眼或用酸性液中和",
+      "避免未沖洗就做冗長檢查"
+    ],
+    "consultation": [
+      "眼科"
+    ],
+    "followUp": [
+      "每日角膜與眼壓追蹤",
+      "工作防護眼鏡衛教"
+    ],
+    "redFlags": [
+      "視力再下降、眼痛加劇",
+      "角膜變白或穿孔",
+      "分泌物與感染徵象"
+    ]
+  },
+  "explanation": "長庚眼球化學性灼傷衛教強調立即大量沖洗至少30分鐘並儘速送醫。鹼傷需反覆pH與眼科分級。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "眼球化學性灼傷及熱灼傷病人須知",
+      "publisher": "長庚醫療財團法人",
+      "url": "https://cgmhoph.org/wp-content/uploads/2022/11/%E7%9C%BC%E7%90%83%E5%8C%96%E5%AD%B8%E6%80%A7%E7%81%BC%E5%82%B7%E5%8F%8A%E7%86%B1%E7%81%BC%E5%82%B7%E7%97%85%E4%BA%BA%E9%A0%88%E7%9F%A5.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (眼科／急診 perspective; not human review): revise→pass. 補隱形眼鏡移除與局部麻醉藥僅臨床人員使用警示。鹼傷立即大量沖洗至pH中性、翻瞼清穹窿、禁酸鹼中和，長庚衛教對應。Difficulty L2 / ophthalmology appropriate."
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "id": "b02p06-inpatient-preventive-screening-gap",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院才發現多年沒做篩檢",
+  "chiefComplaint": "肺炎住院改善，發現多年未做大腸癌與肝炎篩檢，出院前討論補齊。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "pharmacy",
+    "radiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "screening",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "預防篩檢",
+    "出院銜接",
+    "戒菸"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      75
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病房出院規劃時護理師提醒篩檢紀錄空白。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.1
+      ],
+      "hr": [
+        68,
+        92
+      ],
+      "sbp": [
+        120,
+        145
+      ],
+      "dbp": [
+        70,
+        90
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        14,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "肺炎住院五天改善準備出院。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "十年未做糞便潛血或大腸鏡。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "B肝帶原狀態不明。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "吸菸三十年，血壓偏高。（每日一包、約30包年，仍吸菸）。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無血便體重減輕。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸改善，血氧正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "無黃疸淋巴結腫大。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "血壓138/84。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p06-inpatient-preventive-screening-gap-d1",
+      "name": "大腸癌",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-inpatient-preventive-screening-gap-d2",
+      "name": "慢性B型肝炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-inpatient-preventive-screening-gap-d3",
+      "name": "肺癌",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-inpatient-preventive-screening-gap-d4",
+      "name": "糖尿病",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p06-inpatient-preventive-screening-gap-dx",
+    "name": "住院偶然發現預防篩檢缺口的銜接決策",
+    "englishName": "Linking inpatient preventive screening gaps to outpatient care",
+    "keyClues": [
+      "住院是補齊篩檢的機會但不應延誤出院",
+      "需依年齡風險安排大腸癌、肝炎與疫苗",
+      "異常結果需明確追蹤責任"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "篩檢紀錄核對",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "大腸癌、肝炎、疫苗紀錄缺失。",
+      "interpretation": "建立補齊清單。"
+    },
+    {
+      "id": "test-2",
+      "name": "糞便免疫化學檢測",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "安排門診檢測。",
+      "interpretation": "陽性需大腸鏡。"
+    },
+    {
+      "id": "test-3",
+      "name": "HBsAg、anti-HCV、血糖血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "抽血送驗。",
+      "interpretation": "連結治療。"
+    },
+    {
+      "id": "test-4",
+      "name": "吸菸與肺癌篩檢資格",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "重度吸菸史。",
+      "interpretation": "評估低劑量CT資格與戒菸。"
+    },
+    {
+      "id": "test-5",
+      "name": "疫苗紀錄",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "流感與肺炎鏈球菌未接種。",
+      "interpretation": "出院後安排。"
+    },
+    {
+      "id": "test-6",
+      "name": "出院追蹤責任確認",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "家醫門診兩週回診。",
+      "interpretation": "避免結果無人追蹤。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "出院前開立篩檢並預約家醫追蹤，不延誤肺炎出院",
+      "戒菸諮詢與疫苗安排，衛教篩檢意義",
+      "異常結果由指定門診追蹤並通知病患",
+      "出院前明訂責任門診與時程：45–74歲每2年糞便潛血、依年齡／風險安排B/C肝篩檢、30包年且仍吸菸者評估低劑量CT資格與戒菸、補齊疫苗"
+    ],
+    "disposition": "出院門診銜接；篩檢陽性加速專科轉介。",
+    "avoid": [
+      "避免住院期間做非急迫侵入篩檢延誤出院",
+      "避免抽血後無追蹤責任"
+    ],
+    "consultation": [
+      "家庭醫學科",
+      "戒菸門診"
+    ],
+    "followUp": [
+      "兩週回診看篩檢結果",
+      "糞便潛血陽性安排大腸鏡"
+    ],
+    "redFlags": [
+      "血便、體重減輕",
+      "黃疸",
+      "咳嗽喘再惡化"
+    ]
+  },
+  "explanation": "住院預防照護的價值在銜接而非堆檢查；明確追蹤責任才能讓篩檢真正完成。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "健康台灣–擴展腸癌防護網 「腸」常篩檢護健康",
+      "publisher": "衛生福利部國民健康署",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=18761",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2027-01-01",
+      "license": "see source",
+      "notes": "AI expert review 2027-01-01：來源與本案診斷、關鍵檢查及處置原則直接對應；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI專家審核（非真人醫師、非人工醫學審核）2027-01-01。初審：revise→pass。專科視角：family-medicine。依逐案表修正來源、難度／專科、檢查或處置精確度後複審。一致性、must-not-miss、洩漏、檢查、處置、五地區來源、難度專科與重複決策點複審通過。"
+  }
+}

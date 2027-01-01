@@ -1,0 +1,317 @@
+{
+  "id": "b02p10-18-npo-insulin-hypoglycemia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院禁食胰島素低血糖預防",
+  "chiefComplaint": "「明天要做檢查不能吃東西，我的胰島素還要照打嗎？」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "糖尿病",
+    "禁食",
+    "低血糖預防"
+  ],
+  "patient": {
+    "ageRange": [
+      58,
+      78
+    ],
+    "sex": "any",
+    "background": [
+      "第二型糖尿病",
+      "住院檢查"
+    ],
+    "medications": [
+      "基礎胰島素",
+      "餐前胰島素",
+      "metformin",
+      "SGLT2 抑制劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「明天要做檢查不能吃東西，我的胰島素還要照打嗎？」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        72,
+        92
+      ],
+      "sbp": [
+        118,
+        142
+      ],
+      "dbp": [
+        66,
+        86
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "無低血糖症狀，擔心禁食。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "住院安排侵入性檢查需禁食。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病多年，腎功能輕度異常。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無感染。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾正常，無冒汗顫抖。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "足部無潰瘍。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "hypoglycemia",
+      "name": "低血糖",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "胰島素使用"
+      ],
+      "opposingFeatures": [
+        "目前無症狀需預防"
+      ]
+    },
+    {
+      "id": "hyperglycemia",
+      "name": "高血糖",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "糖尿病禁食壓力"
+      ],
+      "opposingFeatures": [
+        "過度停胰島素可能惡化"
+      ]
+    },
+    {
+      "id": "dka",
+      "name": "糖尿病酮酸中毒",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "糖尿病"
+      ],
+      "opposingFeatures": [
+        "無噁心腹痛呼吸急促"
+      ]
+    },
+    {
+      "id": "aki",
+      "name": "急性腎損傷",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腎功能異常"
+      ],
+      "opposingFeatures": [
+        "影響藥物清除"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "inpatient-diabetes-npo",
+    "name": "住院糖尿病禁食胰島素調整",
+    "englishName": "Inpatient diabetes management during fasting",
+    "keyClues": [
+      "禁食檢查",
+      "基礎與餐前胰島素使用",
+      "腎功能輕度異常增加低血糖風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血糖監測計畫",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "禁食期間定期測血糖。",
+      "interpretation": "即時調整。"
+    },
+    {
+      "id": "test-2",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腎功能輕度異常。",
+      "interpretation": "胰島素與口服藥需調整。"
+    },
+    {
+      "id": "test-3",
+      "name": "用藥清單核對",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "確認基礎、餐前與口服藥種類。",
+      "interpretation": "不同藥禁食處理不同。"
+    },
+    {
+      "id": "test-4",
+      "name": "檢查時程確認",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "禁食時間與恢復進食時間明確。",
+      "interpretation": "避免過長禁食。"
+    },
+    {
+      "id": "test-5",
+      "name": "低血糖處置準備",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "葡萄糖與升糖素可及性確認。",
+      "interpretation": "住院安全。"
+    },
+    {
+      "id": "test-6",
+      "name": "糖化血色素",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "控制大致穩定。",
+      "interpretation": "避免過度積極降糖。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依醫囑調整禁食期間胰島素與口服藥，餐前藥通常需配合進食狀態。",
+      "增加血糖監測，準備低血糖處置並衛教症狀。",
+      "恢復進食後再逐步回到原治療計畫 並複評腎功能。",
+      "禁食期間停餐前胰島素，基礎胰島素依血糖與腎功能調整而非全停；metformin 與 SGLT2 抑制劑依檢查、腎功能與酮酸中毒風險暫停，恢復進食且腎功能穩定後再評估重啟。",
+      "禁食期間每 4–6 小時測血糖並給校正劑量評估；多數非重症住院病人避免低血糖，血糖目標個別化。"
+    ],
+    "avoid": [
+      "不要禁食仍照常餐前胰島素不監測。",
+      "不要自行全停基礎胰島素而不告知團隊。"
+    ],
+    "consultation": [
+      "內分泌科",
+      "麻醉科"
+    ],
+    "disposition": "住院監測至檢查完成、進食恢復與血糖穩定。",
+    "followUp": [
+      "出院前確認居家血糖紀錄。",
+      "門診調整長期治療。"
+    ],
+    "redFlags": [
+      "冒汗顫抖意識改變",
+      "血糖持續極高",
+      "嘔吐腹痛呼吸急促"
+    ]
+  },
+  "explanation": "住院禁食糖尿病決策是依進食狀態與腎功能調整胰島素、加強監測與低血糖準備，而非照常或全停。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2022第2型糖尿病臨床照護指引 DAROC Clinical Practice Guidelines for Type 2 Diabetes Care",
+      "publisher": "Diabetes Association of the Republic of China (Taiwan)",
+      "url": "http://www.endo-dm.org.tw/DB/book/88/2022%20DAROC%20T2DM%20guideline-core%20slide.pdf?v=1765480085541",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "支持本案「住院糖尿病禁食胰島素調整」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    },
+    {
+      "title": "住院患者之血糖控制",
+      "publisher": "Taichung Tzu Chi Hospital Drug Bulletin",
+      "url": "https://taichung.tzuchi.com.tw/images/med/2022/12/Drug_202212_87f64.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2027-01-01",
+      "notes": "AI expert review 2027-01-01 換/增直接對應來源；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。明示基礎/餐前胰島素、metformin與SGLT2禁食處理差異，增台灣住院血糖來源，L2適當。 Not human-reviewed."
+  }
+}

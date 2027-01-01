@@ -1,0 +1,276 @@
+{
+  "id": "b02p07-06-trauma-bleeding-tbi-conflict",
+  "version": 1,
+  "setting": "emergency",
+  "title": "止血與腦灌流互相拉扯",
+  "chiefComplaint": "車禍多重外傷，骨盆出血低血壓又合併腦傷，血壓目標引發爭論。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "critical-care",
+    "neurosurgery"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "重大外傷",
+    "大出血",
+    "腦傷"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      50
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "車禍多重外傷，骨盆出血低血壓又合併腦傷，血壓目標引發爭論。",
+    "vitals": {
+      "temp": [
+        35.8,
+        36.6
+      ],
+      "hr": [
+        120,
+        145
+      ],
+      "sbp": [
+        72,
+        95
+      ],
+      "dbp": [
+        40,
+        58
+      ],
+      "spo2": [
+        88,
+        95
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "車禍後骨盆疼痛、意識變差，現場血壓低。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "到院後輸血中，瞳孔不等大，骨盆不穩定。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無已知慢性病，疑似服用抗凝血藥不明。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "高速撞擊，安全帶痕明顯。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "呼吸急促、腹部膨脹，尿量少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "低血壓、心跳快，左肺呼吸音減弱。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部膨脹壓痛，骨盆壓痛不穩定。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "GCS 8，右瞳孔較大。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "多處擦傷，四肢冰冷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p07-06-trauma-bleeding-tbi-conflict-d1",
+      "name": "張力性氣胸",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-06-trauma-bleeding-tbi-conflict-d2",
+      "name": "心包填塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-06-trauma-bleeding-tbi-conflict-d3",
+      "name": "腹腔內出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-06-trauma-bleeding-tbi-conflict-d4",
+      "name": "脊髓休克",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p07-06-trauma-bleeding-tbi-conflict-dx",
+    "name": "重大外傷大出血合併腦傷之復甦衝突",
+    "englishName": "Major trauma hemorrhage with traumatic brain injury: resuscitation conflict",
+    "keyClues": [
+      "骨盆骨折與活動性出血造成休克",
+      "腦傷需要足夠腦灌流壓",
+      "凝血病與低體溫惡化出血"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "FAST與胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腹腔游離液體，左側血胸。",
+      "interpretation": "需同時處理胸腹出血來源。"
+    },
+    {
+      "id": "test-2",
+      "name": "骨盆X光/CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "不穩定骨盆骨折伴造影劑外滲（血流動力暫穩時影像）。",
+      "interpretation": "支持骨盆出血需綁帶/栓塞/手術；不穩定時不延誤止血去做CT。"
+    },
+    {
+      "id": "test-3",
+      "name": "頭部CT",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "硬腦膜下血腫與腦挫傷，中線偏移。",
+      "interpretation": "腦灌流與手術評估急迫。"
+    },
+    {
+      "id": "test-4",
+      "name": "乳酸、血紅素與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸高、血紅素下降、纖維蛋白原低。",
+      "interpretation": "創傷凝血病需平衡輸血。"
+    },
+    {
+      "id": "test-5",
+      "name": "血型與鈣離子",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "已啟動大量輸血，離子鈣偏低。",
+      "interpretation": "補鈣與保溫避免凝血惡化。"
+    },
+    {
+      "id": "test-6",
+      "name": "瞳孔與顱內壓評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "瞳孔不等大，疑顱內壓上升。",
+      "interpretation": "需高滲透壓治療與神經外科評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "衝突核心：限制性輸液/低血壓止血策略不利腦傷；以止血為先同時維持較高平均動脈壓保障腦灌流，平衡輸血與TXA時機",
+      "骨盆綁帶、胸管、大量輸血、保溫補鈣，儘速栓塞或手術止血",
+      "氣道保護、避免低氧低血壓高碳酸，神經外科評估血腫手術"
+    ],
+    "disposition": "急診復甦後直接進手術室/血管攝影與加護病房，依出血與腦傷優先序處置。",
+    "avoid": [
+      "避免大量晶體液稀釋凝血因子",
+      "避免為止血長期容許低血壓而加重腦傷"
+    ],
+    "consultation": [
+      "外傷外科",
+      "神經外科",
+      "介入放射科",
+      "重症醫學科"
+    ],
+    "followUp": [
+      "加護病房追蹤凝血、乳酸與顱內壓",
+      "復健與多專科追蹤"
+    ],
+    "redFlags": [
+      "瞳孔散大或GCS下降",
+      "血壓再降、乳酸上升",
+      "低體溫、酸中毒或凝血惡化"
+    ]
+  },
+  "explanation": "大出血合併腦傷時，止血與腦灌流目標衝突；需快速控制出血、平衡輸血，並避免低血壓低氧造成二次腦傷。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition",
+      "publisher": "Critical Care / Task Force for Advanced Bleeding Care in Trauma",
+      "url": "https://ddd.uab.cat/pub/artpub/2023/pmc_9977110/pmc_9977110.pdf",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer)"
+    ],
+    "notes": "AI expert review 2027-01-01: revise (source, must-not-miss, CT caveat) fixed and re-reviewed, pass. See docs/reviews/batch-02-part-07.md. Not human-reviewed."
+  }
+}

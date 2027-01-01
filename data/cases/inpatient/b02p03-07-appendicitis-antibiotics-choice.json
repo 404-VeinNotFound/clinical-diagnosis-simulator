@@ -1,0 +1,276 @@
+{
+  "id": "b02p03-07-appendicitis-antibiotics-choice",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "右下腹痛但不想開刀",
+  "chiefComplaint": "右下腹痛一天、食慾下降與低燒，希望先用抗生素治療而不開刀。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "闌尾炎",
+    "抗生素治療",
+    "共享決策"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      55
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院病人右下腹痛與低燒，影像未見穿孔或膿瘍，詢問能否不手術。",
+    "vitals": {
+      "temp": [
+        37.4,
+        38.4
+      ],
+      "hr": [
+        86,
+        106
+      ],
+      "sbp": [
+        108,
+        130
+      ],
+      "dbp": [
+        64,
+        82
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右下腹痛一天，食慾下降與低燒。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "無嘔吐腹瀉或排尿症狀。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "過去無腹部手術。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "擔心麻醉與手術疤痕。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "疼痛未擴散至全腹。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "體溫輕度升高，心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右下腹壓痛，無明顯反彈痛或僵硬。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無疹，下肢活動正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p03-07-appendicitis-antibiotics-choice-d1",
+      "name": "穿孔性闌尾炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-07-appendicitis-antibiotics-choice-d2",
+      "name": "闌尾膿瘍",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-07-appendicitis-antibiotics-choice-d3",
+      "name": "右側大腸憩室炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p03-07-appendicitis-antibiotics-choice-d4",
+      "name": "泌尿道結石",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p03-07-appendicitis-antibiotics-choice-diagnosis",
+    "name": "單純性急性闌尾炎抗生素治療與手術共享決策",
+    "englishName": "Antibiotic-first versus surgery decision in uncomplicated appendicitis",
+    "keyClues": [
+      "影像無膿瘍、穿孔或糞石等複雜因素",
+      "抗生素治療可能避免手術但有復發與延遲手術風險",
+      "需密切監測腹痛、發燒與炎症指標變化"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "白血球與CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "白血球與CRP升高。",
+      "interpretation": "支持急性炎症。"
+    },
+    {
+      "id": "test-2",
+      "name": "腹部電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "闌尾腫大壁增厚，無膿瘍或游離空氣。",
+      "interpretation": "符合單純性闌尾炎評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "time": "即時",
+      "result": "無明顯膿尿或血尿。",
+      "interpretation": "降低泌尿道病因可能。"
+    },
+    {
+      "id": "test-4",
+      "name": "懷孕試驗",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "time": "即時",
+      "result": "有懷孕可能者為陰性；不適用者已確認。",
+      "interpretation": "有懷孕可能時排除婦科急症並影響影像與治療選擇。"
+    },
+    {
+      "id": "test-5",
+      "name": "疼痛與生命徵象趨勢",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 20,
+      "time": "即時",
+      "result": "抗生素後疼痛逐步減輕。",
+      "interpretation": "決定是否繼續保守治療。"
+    },
+    {
+      "id": "test-6",
+      "name": "手術風險評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "time": "即時",
+      "result": "無重大共病，麻醉風險低。",
+      "interpretation": "共享決策需呈現兩種選項。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "住院禁食、輸液與抗生素並密切腹部檢查",
+      "清楚說明抗生素治療失敗與復發可能及手術選項",
+      "疼痛或發燒惡化時立即重新評估手術",
+      "告知抗生素優先雖可避免部分手術，但一年內復發與後續闌尾切除並不少見，須共同決策"
+    ],
+    "disposition": "住院觀察；改善後出院並安排外科追蹤，惡化則手術。",
+    "avoid": [
+      "避免門診口服抗生素自行觀察",
+      "避免疼痛惡化仍延遲手術評估",
+      "避免把抗生素優先用於糞石、膿瘍、穿孔或瀰漫腹膜炎等複雜性闌尾炎"
+    ],
+    "consultation": [
+      "一般外科",
+      "放射科"
+    ],
+    "followUp": [
+      "出院後回診確認症狀完全緩解",
+      "復發時就醫與間隔闌尾切除討論"
+    ],
+    "redFlags": [
+      "腹痛擴散或腹部僵硬",
+      "高燒寒顫或嘔吐加劇",
+      "頭暈、低血壓或無法進食"
+    ]
+  },
+  "explanation": "單純性闌尾炎可討論抗生素優先，但必須住院監測並預先設定轉手術的觸發條件。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Optimal initial antibiotic regimen for the treatment of acute appendicitis: a systematic review and network meta-analysis with surgical intervention as the common comparator",
+      "publisher": "National Taiwan University Hospital / Journal of Antimicrobial Chemotherapy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33792691/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01（AI專家審核，非真人人工醫學審核）。專科視角：一般外科。初審：revise→pass（修正後複審通過）。修正：主訴洩漏診斷、發燒心率與單純性闌尾炎不符；改症狀主訴並下修生命徵象，補復發共同決策。來源：改PubMed台灣作者網絡統合分析，取代院內PDF連結。理由：無穿孔膿瘍時抗生素優先為合理共同決策。"
+  }
+}

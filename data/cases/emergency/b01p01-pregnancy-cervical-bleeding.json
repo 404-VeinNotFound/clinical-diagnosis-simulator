@@ -1,0 +1,277 @@
+{
+  "id": "b01p01-pregnancy-cervical-bleeding",
+  "version": 1,
+  "setting": "emergency",
+  "title": "懷孕中反覆陰道出血",
+  "chiefComplaint": "懷孕十八週，這週三次出血，內診好像看到子宮頸有腫塊。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "obstetrics-gynecology",
+  "secondarySpecialties": [
+    "gynecologic-oncology",
+    "maternal-fetal-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "懷孕出血",
+    "子宮頸病灶",
+    "多專科決策"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      42
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "懷孕十八週反覆出血，窺器檢查見子宮頸脆弱腫塊。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        88,
+        110
+      ],
+      "sbp": [
+        104,
+        126
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "出血多在性交或內診後，量由點狀增至需用衛生棉。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "懷孕十八週，近一週反覆發生，無規律宮縮。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "過去抹片曾異常但未完成追蹤。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無外傷或新藥物使用。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "輕微下腹悶痛，無發燒或破水。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定，胎心可測得。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "子宮大小與週數相符，無明顯壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無頭暈。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "窺器檢查見子宮頸外口脆弱菜花樣病灶，觸碰易出血。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b01p01-pregnancy-cervical-bleeding-d1",
+      "name": "前置胎盤",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-pregnancy-cervical-bleeding-d2",
+      "name": "胎盤早期剝離",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-pregnancy-cervical-bleeding-d3",
+      "name": "子宮頸息肉",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b01p01-pregnancy-cervical-bleeding-d4",
+      "name": "先兆性流產",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b01p01-cervical-cancer-in-pregnancy-bleeding",
+    "name": "懷孕合併疑似子宮頸癌病灶出血的處置決策",
+    "englishName": "Suspected cervical cancer with bleeding in pregnancy",
+    "keyClues": [
+      "懷孕中接觸性或反覆陰道出血",
+      "子宮頸可見脆弱腫塊或潰瘍病灶",
+      "出血量與胎兒狀況需同時評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血型、CBC與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素略低，凝血正常。",
+      "interpretation": "評估出血嚴重度與輸血準備。"
+    },
+    {
+      "id": "test-2",
+      "name": "產科超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "胎兒存活，胎盤位置正常，無明顯血腫。",
+      "interpretation": "降低前置胎盤與剝離可能性。"
+    },
+    {
+      "id": "test-3",
+      "name": "子宮頸細胞學與HPV",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "高度鱗狀上皮內病變，HPV陽性。",
+      "interpretation": "需專科評估，不能只以懷孕延後。"
+    },
+    {
+      "id": "test-4",
+      "name": "陰道鏡評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "病灶血管異常，專科建議切片。",
+      "interpretation": "切片需在可止血與產科支援下進行。"
+    },
+    {
+      "id": "test-5",
+      "name": "感染篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "梅毒與HIV篩檢陰性，分泌物培養待回。",
+      "interpretation": "排除部分感染性病灶。"
+    },
+    {
+      "id": "test-6",
+      "name": "胎兒監測",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "胎心率正常，無宮縮。",
+      "interpretation": "目前胎兒狀況穩定。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先評估出血量、生命徵象與胎兒狀況，建立靜脈通路並備血",
+      "立即會診婦產科與婦癌專科，安排安全條件下陰道鏡與切片",
+      "與病人討論懷孕週數、病灶分期檢查與治療時機的共同決策",
+      "分期影像優先討論無顯影劑骨盆 MRI，避免盲目錐狀切除止血"
+    ],
+    "disposition": "住院觀察出血並完成專科評估；大量出血時啟動產科大量出血流程。",
+    "avoid": [
+      "避免盲目電燒或切除病灶",
+      "避免因懷孕而無限期延後組織診斷"
+    ],
+    "consultation": [
+      "婦產科",
+      "婦癌科",
+      "母胎醫學科",
+      "麻醉科"
+    ],
+    "followUp": [
+      "依病理與影像安排多專科會議",
+      "密切追蹤胎兒生長與出血"
+    ],
+    "redFlags": [
+      "出血量暴增、頭暈或腹痛加劇",
+      "破水、宮縮或胎動減少",
+      "發燒與惡臭分泌物"
+    ]
+  },
+  "explanation": "懷孕不應讓可見子宮頸病灶的評估自動延後；需同時穩定母體與胎兒，取得組織診斷並由多專科依週數與分期規劃。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "癌症與懷孕: Management of CIN lesions and cervical cancer in pregnancy",
+      "publisher": "Taipei Medical Association / MacKay Memorial Hospital",
+      "url": "https://www.taipei-cma.org/cma/webFiles/files/23_%E5%A9%A6%E5%A5%B3%E9%86%AB%E5%AD%B8%E9%83%A8-%E5%90%88-02.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (婦癌／母胎醫學 perspective; not human review): revise→pass. L4 補無顯影劑 MRI 分期討論與避免錐狀切除盲目止血。懷孕不延後組織診斷，母胎雙評估與共同決策。Difficulty L4 / obstetrics-gynecology appropriate."
+  }
+}

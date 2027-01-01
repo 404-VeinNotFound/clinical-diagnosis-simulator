@@ -1,0 +1,277 @@
+{
+  "id": "b02p05-tb-treatment-hepatotoxicity",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "結核藥吃兩週，眼睛變黃",
+  "chiefComplaint": "咳有好一點，可是吃不下、尿變茶色，眼睛黃黃的。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "pulmonology",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "medication-related",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肺結核",
+    "藥物性肝損傷",
+    "停藥決策"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      72
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "肺結核住院治療第二週，肝指數上升，團隊討論要不要停藥。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.3
+      ],
+      "hr": [
+        80,
+        102
+      ],
+      "sbp": [
+        112,
+        138
+      ],
+      "dbp": [
+        66,
+        86
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "咳嗽與夜汗改善，但噁心、食慾差、茶色尿三天。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩週前開始標準四合一抗結核治療。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "B型肝炎帶原，偶爾喝酒，服用止痛藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "同住家人已安排接觸者檢查。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無腹痛發燒，皮膚搔癢輕微。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸平穩，肺部囉音減少。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右上腹輕壓痛，無腹膜徵象。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無撲翼樣震顫。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "鞏膜黃染，無皮疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-tb-treatment-hepatotoxicity-d1",
+      "name": "急性病毒性肝炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-tb-treatment-hepatotoxicity-d2",
+      "name": "膽道阻塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-tb-treatment-hepatotoxicity-d3",
+      "name": "酒精性肝炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-tb-treatment-hepatotoxicity-d4",
+      "name": "結核本身肝侵犯",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-tb-treatment-hepatotoxicity-dx",
+    "name": "肺結核治療中藥物性肝損傷的停藥與再挑戰決策",
+    "englishName": "Antituberculosis drug-induced liver injury: interruption and rechallenge decisions",
+    "keyClues": [
+      "抗結核藥後黃疸、噁心與轉胺酶上升",
+      "需依症狀與倍數決定停藥並排除病毒性肝炎",
+      "停藥期間仍需感染控制與替代方案評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "肝功能與膽紅素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "ALT超過正常上限五倍，膽紅素上升。",
+      "interpretation": "符合需停用肝毒性藥物的警訊。"
+    },
+    {
+      "id": "test-2",
+      "name": "凝血與白蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "INR輕度延長。",
+      "interpretation": "評估肝合成能力與嚴重度。"
+    },
+    {
+      "id": "test-3",
+      "name": "病毒性肝炎與HBV DNA",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "HBsAg陽性，HBV DNA待回，HCV陰性。",
+      "interpretation": "排除B肝 flare 與藥物傷害並存。"
+    },
+    {
+      "id": "test-4",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肝實質回音增加，膽管未擴張。",
+      "interpretation": "不支持膽道阻塞。"
+    },
+    {
+      "id": "test-5",
+      "name": "痰液結核菌與藥敏",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "塗片轉弱，培養與藥敏追蹤中。",
+      "interpretation": "停藥決策需兼顧傳染性與抗藥風險。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "同時使用含乙醯胺酚止痛藥並飲酒。",
+      "interpretation": "加重肝損傷的可修正因子。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用isoniazid、rifampin、pyrazinamide等肝毒性抗結核藥，並停酒精與含乙醯胺酚等非必要肝毒性藥物；維持空氣隔離，由感染科評估替代療程",
+      "密切追蹤肝功能、凝血與意識，評估肝衰竭徵象",
+      "與感染科討論替代 regimen 與肝功能恢復後逐一再挑戰順序",
+      "若HBV DNA顯示B肝flare，肝膽科評估抗病毒治療，不把肝損傷全歸因於藥物或酒精"
+    ],
+    "disposition": "留在住院隔離與監測；若凝血惡化或意識改變，轉肝膽科與加護評估。",
+    "avoid": [
+      "避免肝指數明顯上升仍照舊服藥只加保肝藥",
+      "避免未評估傳染性就解除隔離"
+    ],
+    "consultation": [
+      "感染科",
+      "肝膽腸胃科",
+      "藥師"
+    ],
+    "followUp": [
+      "肝功能恢復後依計畫再挑戰並頻繁抽血",
+      "完成接觸者評估與服藥衛教"
+    ],
+    "redFlags": [
+      "意識混亂、出血或INR快速上升",
+      "嘔吐無法進食、腹痛加重",
+      "咳血或呼吸困難"
+    ]
+  },
+  "explanation": "抗結核藥肝損傷的重點是及早停藥、排除病毒與膽道原因，並在感染控制下規劃再挑戰。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Taiwan Guidelines for TB Diagnosis & Treatment",
+      "publisher": "Taiwan Centers for Disease Control",
+      "url": "https://www.cdc.gov.tw/En/InfectionReport/Info/9YUAXbFsmorP5T10V8qvMA?infoId=9qq_6LqI1gU4k7Ih0D-ipQ",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: revise→pass: named hepatotoxic drugs to stop, HBV flare/antiviral assessment, isolation/alternative regimen clarified; Taiwan CDC TB guideline direct. Not human-reviewed."
+  }
+}

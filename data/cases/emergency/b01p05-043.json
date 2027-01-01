@@ -1,0 +1,306 @@
+{
+  "id": "b01p05-043",
+  "version": 1,
+  "setting": "emergency",
+  "title": "突然大量飛蚊與視力下降",
+  "chiefComplaint": "「眼前突然很多黑影，視力也變模糊。」",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "ophthalmology",
+  "secondarySpecialties": [
+    "endocrinology",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "飛蚊症",
+    "玻璃體出血",
+    "糖尿病視網膜病變",
+    "視力下降"
+  ],
+  "patient": {
+    "ageRange": [
+      52,
+      76
+    ],
+    "sex": "any",
+    "background": [
+      "第二型糖尿病多年",
+      "高血壓"
+    ],
+    "medications": [
+      "降血糖藥",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「眼前突然很多黑影，視力也變模糊。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        76,
+        96
+      ],
+      "sbp": [
+        132,
+        156
+      ],
+      "dbp": [
+        76,
+        94
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "今早突然大量飛蚊、黑影漂浮與右眼視力下降。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "糖尿病多年，眼底追蹤不規律。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無眼外傷、眼痛或閃光後簾幕感。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無頭痛或神經症狀。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "左眼視力大致穩定。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常，血壓偏高。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無局灶神經缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "右眼視力下降，眼球外觀無充血，瞳孔反應大致正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "retinal-detachment",
+      "name": "視網膜剝離",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "突然飛蚊與視力下降必須排除"
+      ],
+      "opposingFeatures": [
+        "超音波未見剝離，玻璃體出血與增殖病變更突出"
+      ]
+    },
+    {
+      "id": "posterior-vitreous-detachment",
+      "name": "後玻璃體剝離",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "飛蚊突然增加可相符"
+      ],
+      "opposingFeatures": [
+        "視力下降明顯且糖尿病增殖病變與出血證據強"
+      ]
+    },
+    {
+      "id": "retinal-vein-occlusion",
+      "name": "視網膜靜脈阻塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "糖尿病高血壓病人視力下降需考慮"
+      ],
+      "opposingFeatures": [
+        "眼底與超音波指向增殖性糖尿病病變出血"
+      ]
+    },
+    {
+      "id": "migraine-aura",
+      "name": "偏頭痛先兆",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "視覺黑影可相符"
+      ],
+      "opposingFeatures": [
+        "症狀持續、單眼且眼底異常不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "proliferative-diabetic-retinopathy-vitreous-hemorrhage",
+    "name": "增殖性糖尿病視網膜病變合併玻璃體出血",
+    "englishName": "Proliferative diabetic retinopathy with vitreous hemorrhage",
+    "keyClues": [
+      "長期糖尿病且眼底追蹤不規律",
+      "突然飛蚊與視力下降",
+      "眼底見新生血管與玻璃體出血"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "視力、眼壓與散瞳眼底檢查",
+      "category": "ophthalmology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右眼玻璃體出血遮蔽眼底，左眼增殖病變。",
+      "interpretation": "先排除視網膜剝離並評估雙眼。"
+    },
+    {
+      "id": "test-2",
+      "name": "眼部超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "玻璃體出血，未見視網膜剝離。",
+      "interpretation": "眼底看不清時的重要檢查。"
+    },
+    {
+      "id": "test-3",
+      "name": "光學同調斷層掃描",
+      "category": "ophthalmology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "評估黃斑部水腫。",
+      "interpretation": "影響視力預後與治療選擇。"
+    },
+    {
+      "id": "test-4",
+      "name": "血糖、糖化血色素、血壓與血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血糖與血壓控制不佳。",
+      "interpretation": "全身控制影響病變進展。"
+    },
+    {
+      "id": "test-5",
+      "name": "腎功能與尿白蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "評估糖尿病微血管併發症。",
+      "interpretation": "視網膜病變常合併腎病變。"
+    },
+    {
+      "id": "test-6",
+      "name": "螢光眼底攝影（專科決定）",
+      "category": "ophthalmology",
+      "priority": "optional",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "評估缺血與新生血管範圍。",
+      "interpretation": "出血清除後再依專科安排。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "儘速會診眼科視網膜專科，評估抗血管內皮生長因子、雷射或手術需求。",
+      "控制血糖、血壓與血脂，但避免未諮詢就快速大幅改變。",
+      "衛教另一眼追蹤與視力警訊，安排糖尿病整合照護。"
+    ],
+    "avoid": [
+      "避免把突然飛蚊與視力下降當作老化延誤就醫。",
+      "避免劇烈用力或自行停用抗血小板藥，需醫師評估。"
+    ],
+    "consultation": [
+      "眼科",
+      "內分泌科",
+      "家庭醫學科"
+    ],
+    "disposition": "急診眼科評估後密切門診或住院處置。",
+    "followUp": [
+      "追蹤出血吸收、視力、黃斑水腫與另一眼病變。",
+      "定期眼底、腎功能與心血管風險追蹤。"
+    ],
+    "redFlags": [
+      "視野缺損擴大或簾幕感",
+      "眼痛、紅眼或視力再下降",
+      "閃光與飛蚊快速增加"
+    ]
+  },
+  "explanation": "長期糖尿病病人突然大量飛蚊與視力下降，眼底見增殖病變與玻璃體出血，符合增殖性糖尿病視網膜病變併發症。需儘速視網膜專科評估並排除剝離。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Diabetic Retinopathy Practice Guideline, 1st edition (Japanese PDF)",
+      "publisher": "Japanese Ophthalmological Society",
+      "url": "https://www.nichigan.or.jp/Portals/0/resources/member/guideline/diabetic_retinopathy.pdf",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: pass. 長期糖尿病突然飛蚊視力下降+玻璃體出血；眼超音波排視網膜剝離、視網膜專科評估。修正/問題：無。來源：日本糖尿病視網膜病變指引直接對應。Not human-reviewed."
+  }
+}

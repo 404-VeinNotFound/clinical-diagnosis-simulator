@@ -1,0 +1,307 @@
+{
+  "id": "b01p05-034",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院中尿量減少與肌酸酐上升",
+  "chiefComplaint": "「這幾天尿變少，抽血說腎功能變差。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "family-medicine",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "急性腎損傷",
+    "慢性腎臟病",
+    "藥物相關",
+    "電解質"
+  ],
+  "patient": {
+    "ageRange": [
+      62,
+      82
+    ],
+    "sex": "any",
+    "background": [
+      "慢性腎臟病",
+      "高血壓",
+      "糖尿病"
+    ],
+    "medications": [
+      "利尿劑",
+      "血管收縮素轉換酶抑制劑",
+      "近期止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「這幾天尿變少，抽血說腎功能變差。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        84,
+        106
+      ],
+      "sbp": [
+        104,
+        128
+      ],
+      "dbp": [
+        62,
+        80
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "腹瀉與食慾差三天後尿量減少。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "住院抽血發現肌酸酐較基線上升。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "慢性腎臟病與高血壓，近期使用止痛藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒、血尿或新感染接觸。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "口渴、頭暈，無喘或水腫快速增加。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏低正常，黏膜乾燥，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，膀胱未脹大。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，反應稍慢。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚彈性下降，無皮疹或明顯水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "ckd-progression-only",
+      "name": "單純慢性腎臟病進展",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "肌酸酐上升可相符"
+      ],
+      "opposingFeatures": [
+        "數天內變化且有脫水與藥物誘因，符合急性損傷"
+      ]
+    },
+    {
+      "id": "urinary-obstruction",
+      "name": "尿路阻塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "尿量減少必須排除"
+      ],
+      "opposingFeatures": [
+        "膀胱未脹且超音波無腎盂積水"
+      ]
+    },
+    {
+      "id": "glomerulonephritis",
+      "name": "腎絲球腎炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腎功能惡化需考慮"
+      ],
+      "opposingFeatures": [
+        "尿沉渣無活動性圓柱體或明顯血尿"
+      ]
+    },
+    {
+      "id": "sepsis-aki",
+      "name": "敗血症引起的急性腎損傷",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "尿量減少與疲倦可相符"
+      ],
+      "opposingFeatures": [
+        "無發燒或感染來源，脫水與藥物時序更明確"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "aki-on-ckd",
+    "name": "慢性腎臟病合併急性腎損傷",
+    "englishName": "Acute kidney injury on chronic kidney disease",
+    "keyClues": [
+      "肌酸酐在數天內較基線上升",
+      "脫水、利尿劑與止痛藥為誘因",
+      "尿量減少且排除阻塞與活動性沉渣"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "肌酸酐趨勢、尿量與估算腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐明顯高於基線，尿量減少。",
+      "interpretation": "急性腎損傷以趨勢與尿量判定。"
+    },
+    {
+      "id": "test-2",
+      "name": "電解質、碳酸氫根與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鉀上升、碳酸氫根下降。",
+      "interpretation": "評估立即併發症。"
+    },
+    {
+      "id": "test-3",
+      "name": "尿液常規、沉渣與尿鈉",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "沉渣不活動，尿鈉偏低。",
+      "interpretation": "協助區分腎前性、腎性與阻塞。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎臟與膀胱超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無腎盂積水，膀胱未過度充盈。",
+      "interpretation": "排除阻塞。"
+    },
+    {
+      "id": "test-5",
+      "name": "血球、血糖與感染評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無明顯感染或貧血惡化。",
+      "interpretation": "尋找其他誘因。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥與容量狀態檢視",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "利尿劑、降血壓藥與止痛藥合併脫水。",
+      "interpretation": "藥物調整是治療核心。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估容量狀態並謹慎補液，監測尿量、血壓與電解質。",
+      "暫停或調整可能傷腎與影響腎灌流的藥物，停用止痛藥。",
+      "若高血鉀、酸中毒、肺水腫或尿毒症狀，評估透析。"
+    ],
+    "avoid": [
+      "避免繼續腎毒性藥物或不必要顯影劑。",
+      "避免在容量過多時盲目大量輸液。"
+    ],
+    "consultation": [
+      "腎臟科",
+      "藥師"
+    ],
+    "disposition": "住院監測至腎功能改善。",
+    "followUp": [
+      "追蹤肌酸酐、鉀、尿白蛋白與血壓。",
+      "衛教生病日用藥調整需先諮詢醫療團隊。"
+    ],
+    "redFlags": [
+      "尿量持續減少或喘",
+      "高血鉀、意識改變",
+      "血尿、發燒或腰痛"
+    ]
+  },
+  "explanation": "慢性腎臟病病人因脫水與藥物影響，數天內肌酸酐上升與尿量減少，符合急性腎損傷疊加慢性病。處置重點是容量評估、停用誘因藥物與電解質監測。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Summary of NICE Guidelines: Acute kidney injury NG148",
+      "publisher": "NICE guideline summary via Association for Laboratory Medicine",
+      "url": "https://labmed.org.uk/static/67773610-ec05-451a-868393085b96a0ac/NG148-Acute-kidney-injury.pdf",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. CKD 上脫水+利尿劑/ACEi/NSAID 致肌酸酐驟升；容量評估、停誘因藥、排阻塞。修正/問題：來源為 CKD 基層照護共識（錯置），換 NICE AKI 指引摘要。來源：換後直接對應。Not human-reviewed."
+  }
+}

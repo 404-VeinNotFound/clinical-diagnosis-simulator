@@ -1,0 +1,276 @@
+{
+  "id": "b02p01-central-retinal-artery-occlusion",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "單眼突然無痛視力喪失",
+  "chiefComplaint": "72歲男性住院中左眼突然無痛視力喪失，僅剩光感。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "ophthalmology",
+  "secondarySpecialties": [
+    "neurology",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "眼中風",
+    "視網膜動脈阻塞",
+    "中風預防"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      90
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病房中他說左眼像布幕落下，眼科檢查視網膜蒼白、櫻桃紅斑。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        150,
+        180
+      ],
+      "dbp": [
+        85,
+        105
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "左眼突然視力喪失，無痛、無閃光飛蚊。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩小時前發生，持續未恢復。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、糖尿病、心房顫動未規律抗凝。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "抽菸多年。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無頭痛、頭皮壓痛或顎痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，心律不整。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無肢體無力。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "左眼視力僅光感，瞳孔反應遲鈍。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p01-central-retinal-artery-occlusion-d1",
+      "name": "視網膜剝離",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-central-retinal-artery-occlusion-d2",
+      "name": "玻璃體出血",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-central-retinal-artery-occlusion-d3",
+      "name": "巨細胞動脈炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-central-retinal-artery-occlusion-d4",
+      "name": "急性青光眼",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p01-central-retinal-artery-occlusion-dx",
+    "name": "視網膜中央動脈阻塞",
+    "englishName": "Central retinal artery occlusion",
+    "keyClues": [
+      "單眼突發無痛嚴重視力喪失",
+      "視網膜蒼白合併櫻桃紅斑",
+      "視為急性缺血性中風需緊急評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "眼底檢查",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "視網膜蒼白水腫、櫻桃紅斑、動脈變細。",
+      "interpretation": "支持中央動脈阻塞。"
+    },
+    {
+      "id": "test-2",
+      "name": "腦部MRI與血管影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "安排緊急中風評估，尋找頸動脈狹窄。",
+      "interpretation": "視網膜缺血與腦中風風險相關。"
+    },
+    {
+      "id": "test-3",
+      "name": "心電圖與心臟評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "心房顫動。",
+      "interpretation": "心因性栓塞來源評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "發炎指標",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "ESR/CRP待結果。",
+      "interpretation": "50歲以上排除巨細胞動脈炎。"
+    },
+    {
+      "id": "test-5",
+      "name": "血糖血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "血糖與血脂偏高。",
+      "interpretation": "次級預防。"
+    },
+    {
+      "id": "test-6",
+      "name": "視力與眼壓",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "左眼光感，眼壓正常。",
+      "interpretation": "排除青光眼。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即啟動中風流程，轉介眼科與神經科緊急評估",
+      "評估溶栓等急性治療適應症與時間窗，不延誤轉送",
+      "次級預防：抗血小板/抗凝決策、頸動脈與心臟來源處理、危險因子控制"
+    ],
+    "disposition": "住院中風評估，密切神經監測。",
+    "avoid": [
+      "避免只當眼科問題門診追蹤",
+      "避免過度承諾眼球按摩等未證實療法延誤中風評估",
+      "避免忽略巨細胞動脈炎"
+    ],
+    "consultation": [
+      "眼科",
+      "神經科",
+      "心臟科"
+    ],
+    "followUp": [
+      "追蹤視力與中風預防用藥",
+      "頸動脈狹窄追蹤"
+    ],
+    "redFlags": [
+      "肢體無力、言語不清",
+      "另一眼視力變化",
+      "頭痛、頭皮壓痛"
+    ]
+  },
+  "explanation": "視網膜中央動脈阻塞是眼中風，應比照急性缺血性中風緊急評估病因與次級預防，而非單純眼科追蹤。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Visual outcomes of central retinal artery occlusion: Exploring treatment strategies beyond the conventional time window",
+      "publisher": "Journal of Stroke and Cerebrovascular Diseases（臺北榮民總醫院）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39809373/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (眼科／神經中風 perspective; not human review): revise→pass. 來源為醫院新聞衛教；換北榮視網膜中央動脈阻塞治療結果研究。比照急性缺血性中風、溶栓時間窗評估、頸動脈/心房顫動來源與GCA排除正確。Difficulty L3 / ophthalmology appropriate."
+  }
+}

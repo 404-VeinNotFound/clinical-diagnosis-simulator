@@ -1,9 +1,11 @@
 import '@fortawesome/fontawesome-free/css/all.min.css';
 import './styles.css';
-import { caseCounts, cases, casesBySetting} from './cases';
+import { caseCounts, caseManifest, casesBySetting, loadCase } from './cases';
 import { ShuffleBag } from './random';
 import { scoreDiagnosis} from './scoring';
-import type { ActionItem, ClinicalCase, Investigation, Setting} from './types';
+import { caseMatchesAge, caseMatchesSpecialty, difficultyLevel, specialtyTracks } from './settings';
+import type { AgeFilter, DifficultyFilter } from './settings';
+import type { ActionItem, CaseManifestEntry, ClinicalCase, Investigation, Setting} from './types';
 
 type SettingFilter = Setting | 'all';
 type Tab = 'history' | 'physical' | 'labs' | 'notes';
@@ -61,10 +63,14 @@ used: new Set<string>(),
 clues: [] as Clue[],
 selectedDiagnosis: '',
 recent: [] as string[],
-bags: new Map<string, ShuffleBag<ClinicalCase>>(),
+bags: new Map<string, ShuffleBag<CaseManifestEntry>>(),
 submitted: false,
 started: false,
 normalOptionsViewed: false,
+difficulty: 'all' as DifficultyFilter,
+specialty: 'all',
+age: 'all' as AgeFilter,
+showAbnormal: true,
 };
 
 function el<T extends HTMLElement>(id: string): T {
@@ -145,7 +151,8 @@ el('clue-count-badge').textContent = String(state.clues.length);
 renderNotes();
 }
 
-function setVitalStyle(id: string, abnormal: boolean, flag: string, normalColor: string): void {
+function setVitalStyle(id: string, rawAbnormal: boolean, flag: string, normalColor: string): void {
+const abnormal = state.showAbnormal && rawAbnormal;
 const card = el(`vital-card-${id}`);
 const value = el(`vital-${id}`);
 const flagElement = el(`vital-flag-${id}`);
@@ -154,7 +161,7 @@ card.classList.toggle('bg-rose-950/30', abnormal);
 card.classList.toggle('vital-alert', abnormal);
 card.classList.toggle('border-slate-800',!abnormal);
 value.className = value.className.replace(/text-\w+-\d+/g, '').trim() + ` ${abnormal? 'text-rose-400': normalColor}`;
-flagElement.textContent = abnormal? flag: 'NORMAL';
+flagElement.textContent = abnormal? flag: state.showAbnormal? 'NORMAL': '';
 flagElement.className = abnormal
 ? 'text-xs font-mono font-bold text-rose-400'
 : 'text-[10px] font-mono text-slate-500';
@@ -247,7 +254,7 @@ card.className = done
 card.innerHTML = done? `
 <div class="flex items-center justify-between">
 <span class="font-bold text-sm text-slate-800 flex items-center gap-2"><i class="fa-solid ${icons[item.id]?? 'fa-user-nurse'} ${abnormal? 'text-rose-500': 'text-teal-600'}"></i>${escapeHtml(item.label)}</span>
-<span class="text-[11px] font-bold px-2 py-0.5 rounded-full ${abnormal? 'bg-rose-100 text-rose-700': 'bg-emerald-100 text-emerald-700'}">${abnormal? '異常發現': '正常'}</span>
+<span class="text-[11px] font-bold px-2 py-0.5 rounded-full ${abnormal? 'bg-rose-100 text-rose-700': 'bg-emerald-100 text-emerald-700'}">${state.showAbnormal? (abnormal? '異常發現': '正常'): '已完成'}</span>
 </div>
 <p class="text-sm text-slate-700 leading-relaxed">${escapeHtml(item.result)}</p>`: `
 <div class="flex items-center justify-between">
@@ -286,7 +293,7 @@ card.className = done
 card.innerHTML = done? `
 <div class="flex items-center justify-between">
 <span class="font-bold text-sm text-slate-800 flex items-center gap-2"><i class="fa-solid ${icons[item.id]?? 'fa-flask-vial'} ${abnormal? 'text-rose-500': 'text-teal-600'}"></i>${escapeHtml(item.name)}</span>
-<span class="text-[11px] font-bold px-2 py-0.5 rounded-full ${abnormal? 'bg-rose-100 text-rose-700': 'bg-emerald-100 text-emerald-700'}">${abnormal? '異常報告': '正常'}</span>
+<span class="text-[11px] font-bold px-2 py-0.5 rounded-full ${abnormal? 'bg-rose-100 text-rose-700': 'bg-emerald-100 text-emerald-700'}">${state.showAbnormal? (abnormal? '異常報告': '正常'): '已完成'}</span>
 </div>
 <p class="text-sm text-slate-700 leading-relaxed">${escapeHtml(item.result?? '尚無結果')}</p>`: `
 <div class="flex items-center justify-between">
@@ -320,8 +327,8 @@ return;
 list.innerHTML = state.clues.map((clue) => `
 <div class="p-3 rounded-xl border ${clue.isAbnormal? 'bg-rose-50/40 border-rose-200': 'bg-slate-50 border-slate-200'} text-sm">
 <div class="flex items-center justify-between mb-1">
-<span class="text-xs font-bold ${clue.isAbnormal? 'text-rose-600': 'text-teal-700'}">[${escapeHtml(clue.category)}] ${escapeHtml(clue.title)}</span>
-${clue.isAbnormal? '<span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-rose-100 text-rose-700">重點異常</span>': ''}
+<span class="text-xs font-bold ${state.showAbnormal && clue.isAbnormal? 'text-rose-600': 'text-teal-700'}">[${escapeHtml(clue.category)}] ${escapeHtml(clue.title)}</span>
+${state.showAbnormal && clue.isAbnormal? '<span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-rose-100 text-rose-700">重點異常</span>': ''}
 </div>
 <p class="text-slate-700 leading-relaxed">${escapeHtml(clue.content)}</p>
 </div>`).join('');
@@ -382,11 +389,13 @@ function renderDifficulty(): void {
   el<HTMLSelectElement>('next-setting-select').value = state.setting;
   el<HTMLSelectElement>('next-mode-select').value = state.expert ? 'expert' : 'normal';
   renderHomeSelection();
+  renderSettings();
 }
 
 function setExpertMode(expert: boolean, announce = true): void {
   const changed = state.expert !== expert;
   state.expert = expert;
+  saveSettings();
   renderDifficulty();
   if (changed && announce) {
     const bonusNote = expert && state.normalOptionsViewed
@@ -396,18 +405,137 @@ function setExpertMode(expert: boolean, announce = true): void {
   }
 }
 
-function generateNewPatient(): void {
-const available = casesBySetting(state.setting);
+
+const difficultyLabels: Record<DifficultyFilter, string> = {
+  all: '全部難度', L1: 'L1 基礎', L2: 'L2 進階', L3: 'L3 困難', L4: 'L4 專家',
+};
+const ageLabels: Record<AgeFilter, string> = {
+  all: '全部年齡', pediatric: '兒童／青少年', adult: '成人', 'older-adult': '高齡',
+};
+
+function filteredCases(overrides: Partial<{ setting: SettingFilter; difficulty: DifficultyFilter; specialty: string; age: AgeFilter }> = {}): CaseManifestEntry[] {
+  const setting = overrides.setting ?? state.setting;
+  const difficulty = overrides.difficulty ?? state.difficulty;
+  const specialty = overrides.specialty ?? state.specialty;
+  const age = overrides.age ?? state.age;
+  return casesBySetting(setting).filter((clinicalCase) =>
+    (difficulty === 'all' || difficultyLevel(clinicalCase) === difficulty) &&
+    caseMatchesSpecialty(clinicalCase, specialty) &&
+    caseMatchesAge(clinicalCase, age));
+}
+
+function settingsSummary(): string {
+  const specialty = state.specialty === 'all'
+    ? '全部專科'
+    : specialtyTracks.find((track) => track.id === state.specialty)?.label ?? '全部專科';
+  return `${difficultyLabels[state.difficulty]}・${specialty}・${ageLabels[state.age]}${state.showAbnormal ? '' : '・隱藏異常標記'}`;
+}
+
+function optionButton(label: string, count: number, selected: boolean, dataName: string, value: string): string {
+  return `<button data-${dataName}="${value}" ${count ? '' : 'disabled'} class="rounded-xl border-2 p-3 text-left transition ${selected ? 'border-teal-600 bg-teal-50 ring-2 ring-teal-500/20' : 'border-slate-200 bg-white hover:border-teal-300'} ${count ? '' : 'cursor-not-allowed opacity-40'}">
+    <span class="block text-sm font-black text-slate-800">${label}</span>
+    <span class="mt-1 block text-xs font-bold text-teal-700">${count ? `${count} 案` : '建置中'}</span>
+  </button>`;
+}
+
+function renderSettings(): void {
+  const settingOptions: Array<[SettingFilter, string]> = [
+    ['all', '全部場景'], ['emergency', '急診'], ['family-medicine', '家醫／門診'], ['inpatient', '住院併發症'],
+  ];
+  el('settings-setting-options').innerHTML = settingOptions.map(([value, label]) =>
+    optionButton(label, filteredCases({ setting: value }).length, state.setting === value, 'settings-setting', value)).join('');
+  el('settings-difficulty-options').innerHTML = (Object.keys(difficultyLabels) as DifficultyFilter[]).map((value) =>
+    optionButton(difficultyLabels[value], filteredCases({ difficulty: value }).length, state.difficulty === value, 'settings-difficulty', value)).join('');
+  el('settings-age-options').innerHTML = (Object.keys(ageLabels) as AgeFilter[]).map((value) =>
+    optionButton(ageLabels[value], filteredCases({ age: value }).length, state.age === value, 'settings-age', value)).join('');
+
+  const specialtySelect = el<HTMLSelectElement>('settings-specialty-select');
+  specialtySelect.innerHTML = [
+    `<option value="all">全部專科（${filteredCases({ specialty: 'all' }).length} 案）</option>`,
+    ...specialtyTracks.map((track) => {
+      const count = filteredCases({ specialty: track.id }).length;
+      return `<option value="${track.id}" ${count ? '' : 'disabled'}>${track.label}（${count ? `${count} 案` : '建置中'}）</option>`;
+    }),
+  ].join('');
+  specialtySelect.value = state.specialty;
+  el<HTMLInputElement>('settings-show-abnormal').checked = state.showAbnormal;
+
+  const matchCount = filteredCases().length;
+  el('settings-summary').textContent = settingsSummary();
+  el('settings-match-count').textContent = `目前符合條件 ${matchCount} 案，開始後隨機抽題。`;
+  el('settings-modal-match-count').textContent = `${matchCount} 案`;
+  el<HTMLButtonElement>('btn-start-game').disabled = matchCount === 0;
+  el<HTMLButtonElement>('btn-start-game').classList.toggle('opacity-50', matchCount === 0);
+  el<HTMLButtonElement>('btn-start-game').classList.toggle('cursor-not-allowed', matchCount === 0);
+  el<HTMLButtonElement>('btn-next-patient').disabled = matchCount === 0;
+  el<HTMLButtonElement>('btn-next-patient').classList.toggle('opacity-50', matchCount === 0);
+
+  document.querySelectorAll<HTMLButtonElement>('[data-settings-setting]').forEach((button) => {
+    button.addEventListener('click', () => { state.setting = button.dataset.settingsSetting as SettingFilter; saveSettings(); renderDifficulty(); });
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-settings-difficulty]').forEach((button) => {
+    button.addEventListener('click', () => { state.difficulty = button.dataset.settingsDifficulty as DifficultyFilter; saveSettings(); renderSettings(); });
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-settings-age]').forEach((button) => {
+    button.addEventListener('click', () => { state.age = button.dataset.settingsAge as AgeFilter; saveSettings(); renderSettings(); });
+  });
+}
+
+function saveSettings(): void {
+  try {
+    localStorage.setItem('clinical-simulator-settings', JSON.stringify({
+      setting: state.setting, difficulty: state.difficulty, specialty: state.specialty,
+      age: state.age, showAbnormal: state.showAbnormal, expert: state.expert,
+    }));
+  } catch {
+    // Some embedded sandboxes block localStorage; settings must still work for this session.
+  }
+}
+
+function loadSettings(): void {
+  try {
+    const saved = JSON.parse(localStorage.getItem('clinical-simulator-settings') ?? '{}') as Record<string, unknown>;
+    if (['all', 'emergency', 'family-medicine', 'inpatient'].includes(String(saved.setting))) state.setting = saved.setting as SettingFilter;
+    if (['all', 'L1', 'L2', 'L3', 'L4'].includes(String(saved.difficulty))) state.difficulty = saved.difficulty as DifficultyFilter;
+    if (saved.specialty === 'all' || specialtyTracks.some((track) => track.id === saved.specialty)) state.specialty = String(saved.specialty);
+    if (['all', 'pediatric', 'adult', 'older-adult'].includes(String(saved.age))) state.age = saved.age as AgeFilter;
+    if (typeof saved.showAbnormal === 'boolean') state.showAbnormal = saved.showAbnormal;
+    if (typeof saved.expert === 'boolean') state.expert = saved.expert;
+    if (!filteredCases().length) {
+      state.difficulty = 'all'; state.specialty = 'all'; state.age = 'all';
+    }
+  } catch {
+    // Ignore invalid saved settings and use defaults.
+  }
+}
+
+function openSettings(): void {
+  renderSettings();
+  const modal = el('settings-modal');
+  modal.classList.remove('hidden');
+  modal.classList.add('flex');
+}
+
+function closeSettings(): void {
+  const modal = el('settings-modal');
+  modal.classList.add('hidden');
+  modal.classList.remove('flex');
+}
+
+async function generateNewPatient(): Promise<void> {
+const available = filteredCases();
 if (!available.length) {
-showToast('此情境目前尚無病例。', 'warn');
+showToast('目前設定沒有符合的病例，請調整病例設定。', 'warn');
 return;
 }
-let bag = state.bags.get(state.setting);
+const bagKey = [state.setting, state.difficulty, state.specialty, state.age].join(':');
+let bag = state.bags.get(bagKey);
 if (!bag) {
-bag = new ShuffleBag<ClinicalCase>();
-state.bags.set(state.setting, bag);
+bag = new ShuffleBag<CaseManifestEntry>();
+state.bags.set(bagKey, bag);
 }
-const clinicalCase = bag.draw(available)!;
+const entry = bag.draw(available)!;
+const clinicalCase = await loadCase(entry);
 state.currentCase = clinicalCase;
 state.recent = [...state.recent, clinicalCase.id].slice(-5);
 const sex = clinicalCase.patient.sex === 'any'
@@ -453,11 +581,11 @@ switchTab('history');
 function diagnosisOptions(): Array<{ id: string; name: string; englishName?: string; specialty: string}> {
 if (!state.currentCase) return [];
 if (state.expert) {
-const unique = new Map(cases.map((item) => [item.diagnosis.id, {
+const unique = new Map(caseManifest.map((item) => [item.diagnosis.id, {
 id: item.diagnosis.id,
 name: item.diagnosis.name,
 englishName: item.diagnosis.englishName,
-specialty: item.tags?.[0]?? settingName(item.setting),
+specialty: specialtyTracks.find((track) => track.id === item.primarySpecialty)?.label ?? settingName(item.setting),
 }]));
 return [...unique.values()].sort((a, b) => a.name.localeCompare(b.name, 'zh-Hant'));
 }
@@ -466,15 +594,15 @@ const options = [
 id: state.currentCase.diagnosis.id,
 name: state.currentCase.diagnosis.name,
 englishName: state.currentCase.diagnosis.englishName,
-specialty: state.currentCase.tags?.[0]?? settingName(state.currentCase.setting),
+specialty: specialtyTracks.find((track) => track.id === state.currentCase!.primarySpecialty)?.label ?? settingName(state.currentCase.setting),
 },
 ...state.currentCase.differentials.map((diff) => {
-const match = cases.find((item) => item.diagnosis.id === diff.id);
+const match = caseManifest.find((item) => item.diagnosis.id === diff.id);
 return {
 id: diff.id,
 name: diff.name,
 englishName: match?.diagnosis.englishName,
-specialty: match?.tags?.[0]?? '鑑別診斷',
+specialty: specialtyTracks.find((track) => track.id === match?.primarySpecialty)?.label ?? '鑑別診斷',
 };
 }),
 ];
@@ -513,7 +641,7 @@ function renderDiagnosisModal(): void {
   if (!state.expert) state.normalOptionsViewed = true;
   el('expert-search-box').classList.toggle('hidden', !state.expert);
   el('diag-modal-desc').textContent = state.expert
-    ? `專家模式：從完整疾病資料庫 (${new Set(cases.map((item) => item.diagnosis.id)).size} 種疾病) 搜尋診斷${state.normalOptionsViewed ? '；本案已看過一般選項，不適用 1.5 倍積分' : '；答對享 1.5 倍積分'}。`
+    ? `專家模式：從完整疾病資料庫 (${new Set(caseManifest.map((item) => item.diagnosis.id)).size} 種疾病) 搜尋診斷${state.normalOptionsViewed ? '；本案已看過一般選項，不適用 1.5 倍積分' : '；答對享 1.5 倍積分'}。`
     : '一般模式：從 5 個鑑別診斷中選出最符合本案者。';
   renderDifficulty();
   renderDiagnosisOptions(el<HTMLInputElement>('expert-search-input').value);
@@ -541,7 +669,7 @@ if (!state.currentCase ||!state.selectedDiagnosis || state.submitted) return;
 closeDiagnosisModal();
 state.submitted = true;
 const correct = state.selectedDiagnosis === state.currentCase.diagnosis.id;
-const chosen = cases.find((item) => item.diagnosis.id === state.selectedDiagnosis);
+const chosen = caseManifest.find((item) => item.diagnosis.id === state.selectedDiagnosis);
 const scored = scoreDiagnosis(correct, state.ap, state.expert && !state.normalOptionsViewed);
 state.total += 1;
 state.correct += correct? 1: 0;
@@ -570,11 +698,11 @@ modal.classList.remove('hidden');
 modal.classList.add('flex');
 }
 
-function nextPatient(): void {
+async function nextPatient(): Promise<void> {
 const modal = el('result-modal');
 modal.classList.add('hidden');
 modal.classList.remove('flex');
-generateNewPatient();
+await generateNewPatient();
 }
 
 // ECG monitor, adapted from the original prototype.
@@ -640,16 +768,16 @@ window.requestAnimationFrame(animateEcg);
 function updateSettingOptions(): void {
   const counts = caseCounts();
   const options = `
-    <option value="all">全部場景（${cases.length}）</option>
-    <option value="emergency">急診（${counts.emergency}/200）</option>
-    <option value="family-medicine">家醫／門診（${counts['family-medicine']}/200）</option>
-    <option value="inpatient" ${counts.inpatient ? '' : 'disabled'}>住院併發症（${counts.inpatient}/200）</option>`;
+    <option value="all">全部場景（${caseManifest.length}）</option>
+    <option value="emergency">急診（${counts.emergency}/1050）</option>
+    <option value="family-medicine">家醫／門診（${counts['family-medicine']}/1050）</option>
+    <option value="inpatient" ${counts.inpatient ? '' : 'disabled'}>住院併發症（${counts.inpatient}/1050）</option>`;
   el<HTMLSelectElement>('setting-select').innerHTML = options;
   el<HTMLSelectElement>('next-setting-select').innerHTML = options;
-  el('home-count-all').textContent = `目前 ${cases.length} 案`;
-  el('home-count-emergency').textContent = `目前 ${counts.emergency}／200 案`;
-  el('home-count-family-medicine').textContent = `目前 ${counts['family-medicine']}／200 案`;
-  el('home-count-inpatient').textContent = counts.inpatient ? `目前 ${counts.inpatient}／200 案` : '病例建置中';
+  el('home-count-all').textContent = `目前 ${caseManifest.length} 案`;
+  el('home-count-emergency').textContent = `目前 ${counts.emergency}／1050 案`;
+  el('home-count-family-medicine').textContent = `目前 ${counts['family-medicine']}／1050 案`;
+  el('home-count-inpatient').textContent = counts.inpatient ? `目前 ${counts.inpatient}／1050 案` : '病例建置中';
   document.querySelectorAll<HTMLButtonElement>('[data-home-setting]').forEach((button) => {
     const setting = button.dataset.homeSetting as SettingFilter;
     button.disabled = setting !== 'all' && counts[setting] === 0;
@@ -676,6 +804,7 @@ el<HTMLButtonElement>('diag-mode-expert').addEventListener('click', () => {
 el<HTMLSelectElement>('setting-select').addEventListener('change', (event) => {
   // Scene changes never reroll or replace the current patient.
   state.setting = (event.target as HTMLSelectElement).value as SettingFilter;
+  saveSettings();
   renderDifficulty();
 });
 document.querySelectorAll<HTMLButtonElement>('[data-home-mode]').forEach((button) => {
@@ -684,13 +813,14 @@ document.querySelectorAll<HTMLButtonElement>('[data-home-mode]').forEach((button
 document.querySelectorAll<HTMLButtonElement>('[data-home-setting]').forEach((button) => {
   button.addEventListener('click', () => {
     state.setting = button.dataset.homeSetting as SettingFilter;
+    saveSettings();
     renderDifficulty();
   });
 });
-el('btn-start-game').addEventListener('click', () => {
+el('btn-start-game').addEventListener('click', async () => {
   state.started = true;
   el('home-screen').classList.add('hidden');
-  generateNewPatient();
+  await generateNewPatient();
   resizeEcgCanvas();
   showToast('已隨機安排病患，開始接診。');
 });
@@ -709,12 +839,40 @@ window.addEventListener('resize', resizeEcgCanvas);
 
 el<HTMLSelectElement>('next-setting-select').addEventListener('change', (event) => {
   state.setting = (event.target as HTMLSelectElement).value as SettingFilter;
+  saveSettings();
   renderDifficulty();
 });
 el<HTMLSelectElement>('next-mode-select').addEventListener('change', (event) => {
   setExpertMode((event.target as HTMLSelectElement).value === 'expert', false);
 });
 
+
+el('btn-open-settings').addEventListener('click', openSettings);
+el('btn-open-settings-home').addEventListener('click', openSettings);
+el('btn-close-settings').addEventListener('click', closeSettings);
+el('btn-apply-settings').addEventListener('click', () => {
+  closeSettings();
+  showToast(state.started && !state.submitted
+    ? `設定已套用：${settingsSummary()}；目前病患不變，下一案生效。`
+    : `設定已套用：${settingsSummary()}，共 ${filteredCases().length} 案。`);
+});
+el('btn-reset-settings').addEventListener('click', () => {
+  state.setting = 'all'; state.difficulty = 'all'; state.specialty = 'all'; state.age = 'all'; state.showAbnormal = true;
+  saveSettings(); renderDifficulty(); renderPatientAndVitals(); renderPhysical(); renderLabs(); renderNotes();
+});
+el<HTMLSelectElement>('settings-specialty-select').addEventListener('change', (event) => {
+  state.specialty = (event.target as HTMLSelectElement).value;
+  saveSettings(); renderSettings();
+});
+el<HTMLInputElement>('settings-show-abnormal').addEventListener('change', (event) => {
+  state.showAbnormal = (event.target as HTMLInputElement).checked;
+  saveSettings(); renderSettings(); renderPatientAndVitals(); renderPhysical(); renderLabs(); renderNotes();
+});
+el('settings-modal').addEventListener('click', (event) => {
+  if (event.target === el('settings-modal')) closeSettings();
+});
+
+loadSettings();
 updateSettingOptions();
 renderStats();
 renderAp();

@@ -106,47 +106,23 @@
   "differentials": [
     {
       "id": "family-medicine-catalog-contact-lens-keratitis-diff-1",
-      "name": "結膜炎",
-      "mustNotMiss": false,
-      "supportingFeatures": [
-        "部分症狀與本案重疊，需在鑑別時考慮。"
-      ],
-      "opposingFeatures": [
-        "關鍵病史、分布或檢查結果與本案較不符合，詳見解說。"
-      ]
+      "name": "單純皰疹角膜炎",
+      "mustNotMiss": true
     },
     {
       "id": "family-medicine-catalog-contact-lens-keratitis-diff-2",
-      "name": "角膜擦傷",
-      "mustNotMiss": false,
-      "supportingFeatures": [
-        "部分症狀與本案重疊，需在鑑別時考慮。"
-      ],
-      "opposingFeatures": [
-        "關鍵病史、分布或檢查結果與本案較不符合，詳見解說。"
-      ]
+      "name": "棘阿米巴角膜炎",
+      "mustNotMiss": true
     },
     {
       "id": "family-medicine-catalog-contact-lens-keratitis-diff-3",
-      "name": "虹膜炎",
-      "mustNotMiss": false,
-      "supportingFeatures": [
-        "部分症狀與本案重疊，需在鑑別時考慮。"
-      ],
-      "opposingFeatures": [
-        "關鍵病史、分布或檢查結果與本案較不符合，詳見解說。"
-      ]
+      "name": "黴菌性角膜炎",
+      "mustNotMiss": true
     },
     {
       "id": "family-medicine-catalog-contact-lens-keratitis-diff-4",
       "name": "急性青光眼",
-      "mustNotMiss": true,
-      "supportingFeatures": [
-        "部分症狀與本案重疊，需在鑑別時考慮。"
-      ],
-      "opposingFeatures": [
-        "關鍵病史、分布或檢查結果與本案較不符合，詳見解說。"
-      ]
+      "mustNotMiss": true
     }
   ],
   "diagnosis": {
@@ -226,7 +202,8 @@
     "immediate": [
       "立即停戴隱形眼鏡，保留鏡片與鏡盒供檢驗，不要丟棄。",
       "同日緊急轉眼科，依專科指示密集使用抗生素眼藥水。",
-      "停用自行使用的類固醇眼藥水，避免惡化感染。"
+      "停用自行使用的類固醇眼藥水，避免惡化感染。",
+      "勿自行點麻醉眼藥水止痛；疼痛與視力變化需同日眼科，必要時角膜刮取培養後密集抗微生物治療"
     ],
     "disposition": "緊急眼科處置，必要時住院密集點藥與追蹤；不可門診觀察等待。",
     "avoid": [
@@ -246,16 +223,17 @@
       "角膜穿孔徵象如突然流淚不止"
     ]
   },
-  "explanation": "隱形眼鏡過夜配戴、衛生不良，合併眼痛畏光、視力下降與角膜浸潤白斑，符合隱形眼鏡相關角膜炎，屬視力急症。結膜炎視力多正常且無角膜浸潤；角膜擦傷疼痛但少有浸潤白斑；虹膜炎有深部痛與瞳孔異常；急性青光眼有虹暈噁心與眼壓高。立即停戴、緊急眼科與培養是處置核心。",
+  "explanation": "隱形眼鏡過夜配戴、衛生不良（自來水沖洗），合併眼痛畏光、視力下降與角膜浸潤白斑，符合隱形眼鏡相關微生物角膜炎，屬視力急症。皰疹、棘阿米巴與黴菌感染需眼科培養與特殊檢查區分；急性青光眼有虹暈噁心與眼壓高。立即停戴、停類固醇、緊急眼科與培養是處置核心。",
   "sources": [
     {
-      "title": "Clinical Overview of Pink Eye (Conjunctivitis)",
-      "publisher": "U.S. Centers for Disease Control and Prevention",
-      "url": "https://tools.cdc.gov/api/v2/resources/media/128362/content.html",
-      "sourceRegion": "global",
-      "evidenceType": "government",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與處置原則，病例內容為合成原創敘述。"
+      "title": "Bacterial Keratitis PPP 2023",
+      "publisher": "American Academy of Ophthalmology",
+      "url": "https://www.aao.org/education/preferred-practice-pattern/bacterial-keratitis-ppp-2023#related-comments",
+      "sourceRegion": "us",
+      "country": "United States",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持隱形眼鏡相關微生物角膜炎培養與治療原則；病例為合成原創。"
     }
   ],
   "provenance": {
@@ -264,9 +242,12 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與檢查結果均為虛構合成，未複製來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容與處置建議。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（ophthalmology視角，L3）：初審revise，修正後複審pass。鑑別改皰疹/棘阿米巴/黴菌/青光眼；來源結膜炎錯置改 AAO 細菌角膜炎 PPP。來源判斷：AAO 指引對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
   },
   "tags": [
     "眼痛",
@@ -279,5 +260,14 @@
     "nurse",
     "other-clinical-staff"
   ],
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "ophthalmology",
+  "secondarySpecialties": [],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

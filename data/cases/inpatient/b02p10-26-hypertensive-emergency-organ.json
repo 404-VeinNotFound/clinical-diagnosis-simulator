@@ -1,0 +1,307 @@
+{
+  "id": "b02p10-26-hypertensive-emergency-organ",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "高血壓急症合併腎眼損傷降壓速度",
+  "chiefComplaint": "「血壓 220，頭痛看東西模糊，尿也變少。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "nephrology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "高血壓急症",
+    "視力模糊",
+    "尿少"
+  ],
+  "patient": {
+    "ageRange": [
+      52,
+      74
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓未規律治療",
+      "慢性腎臟病"
+    ],
+    "medications": [
+      "降血壓藥（不規律）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「血壓 220，頭痛看東西模糊，尿也變少。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        96,
+        122
+      ],
+      "sbp": [
+        205,
+        235
+      ],
+      "dbp": [
+        112,
+        132
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "頭痛、視力模糊、尿少、喘。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數日血壓極高症狀加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓腎病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無外傷。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛，無單側無力。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "肺底囉音，心跳快。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但頭痛，視力模糊。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "下肢水腫，皮膚無疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "hypertensive-urgency",
+      "name": "高血壓緊急狀態無器官損傷",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "血壓極高"
+      ],
+      "opposingFeatures": [
+        "已有眼腎肺損傷"
+      ]
+    },
+    {
+      "id": "aortic-dissection",
+      "name": "主動脈剝離",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "高血壓胸背痛可能"
+      ],
+      "opposingFeatures": [
+        "無撕裂痛但需評估"
+      ]
+    },
+    {
+      "id": "stroke",
+      "name": "急性中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "頭痛視力模糊"
+      ],
+      "opposingFeatures": [
+        "無局灶缺損仍需影像評估"
+      ]
+    },
+    {
+      "id": "preeclampsia",
+      "name": "子癇前症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "高血壓頭痛視力"
+      ],
+      "opposingFeatures": [
+        "非妊娠"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hypertensive-emergency",
+    "name": "高血壓急症",
+    "englishName": "Hypertensive emergency",
+    "keyClues": [
+      "血壓極高",
+      "視力與腎臟急性損傷",
+      "肺鬱血徵象"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "眼底與視力評估",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "高血壓視網膜病變。",
+      "interpretation": "器官損傷證據。"
+    },
+    {
+      "id": "test-2",
+      "name": "腎功能尿量電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升，尿量減少。",
+      "interpretation": "降壓需保護腎灌流。"
+    },
+    {
+      "id": "test-3",
+      "name": "心電圖與心肌酵素",
+      "category": "electrocardiography",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "左心室肥厚，無明顯缺血。",
+      "interpretation": "心臟損傷評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "頭部影像評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "依神經症狀排除出血梗塞。",
+      "interpretation": "頭痛視力需評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "肺鬱血。",
+      "interpretation": "心衰竭成分。"
+    },
+    {
+      "id": "test-6",
+      "name": "血壓連續監測",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "動脈或頻繁血壓監測。",
+      "interpretation": "控制降壓速度。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "入加護監測，依專科以可控方式逐步降壓，避免驟降。",
+      "評估腦心腎眼肺損傷與主動脈剝離警訊。",
+      "處理肺鬱血與腎功能，逐步轉口服藥與長期控制。",
+      "除主動脈剝離等例外，第一小時平均動脈壓降幅通常不超過約 25%，其後依器官灌流逐步控制；使用可滴定靜脈降壓藥並連續監測。"
+    ],
+    "avoid": [
+      "不要口服速效藥把血壓驟降到正常。",
+      "不要只看數字忽略器官損傷。",
+      "不要舌下速效 nifedipine 或口服藥造成不可控驟降。"
+    ],
+    "consultation": [
+      "心臟內科",
+      "腎臟科",
+      "眼科"
+    ],
+    "disposition": "加護病房監測降壓與器官功能。",
+    "followUp": [
+      "追蹤視力腎功能血壓。",
+      "出院後居家血壓與服藥依從性。"
+    ],
+    "redFlags": [
+      "胸背撕裂痛",
+      "神經症狀",
+      "喘加重尿更少"
+    ]
+  },
+  "explanation": "L4 高風險是血壓極高合併眼腎肺急性損傷；決策是加護監測下可控逐步降壓，避免驟降造成灌流傷害。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2022 Guidelines of the Taiwan Society of Cardiology and the Taiwan Hypertension Society for the Management of Hypertension",
+      "publisher": "Acta Cardiologica Sinica / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9121756/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "支持本案「高血壓急症」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。L4心臟/腎臟/重症複審：多器官急性損傷與降壓速度衝突；補第一小時MAP降幅與可控靜脈降壓，台灣高血壓指引對應。 Not human-reviewed."
+  }
+}

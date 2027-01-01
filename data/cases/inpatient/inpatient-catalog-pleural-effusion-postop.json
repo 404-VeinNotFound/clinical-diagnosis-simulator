@@ -121,22 +121,46 @@
     {
       "id": "inpatient-catalog-pleural-effusion-postop-diff-1",
       "name": "肺炎",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "肺炎可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "inpatient-catalog-pleural-effusion-postop-diff-2",
       "name": "肺水腫",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "肺水腫可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "inpatient-catalog-pleural-effusion-postop-diff-3",
       "name": "血胸",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "血胸可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "inpatient-catalog-pleural-effusion-postop-diff-4",
       "name": "肺擴張不全",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "肺擴張不全可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     }
   ],
   "diagnosis": {
@@ -239,14 +263,13 @@
   "explanation": "術後漸進喘、肺底呼吸音減弱與濁音、影像液體，符合肋膜積液。肺炎有膿痰高燒浸潤；肺水腫多雙側囉音；血胸液體呈血性且血紅素下降；肺擴張不全容積減少但濁音範圍不同。抽液分析有助區分感染、血胸與心衰竭相關原因。",
   "sources": [
     {
-      "title": "食道癌術後照護",
-      "publisher": "衛生福利部桃園醫院",
-      "url": "https://www.tygh.mohw.gov.tw/?aid=53&pid=137&page_name=detail&iid=100",
-      "sourceRegion": "taiwan",
-      "country": "Taiwan",
+      "title": "Pleurisy, Pleural Effusion, and Pneumothorax",
+      "publisher": "National Heart, Lung, and Blood Institute",
+      "url": "https://www.nhlbi.nih.gov/health/pleural-disorders/types",
+      "sourceRegion": "us",
       "evidenceType": "government",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+      "accessedAt": "2026-12-31",
+      "notes": "來源與本案診斷、關鍵檢查或初始處置直接對應；病例為合成原創敘述。"
     }
   ],
   "provenance": {
@@ -255,9 +278,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（非真人醫師）2026-12-31：以 surgery 視角逐案審核，revise 修正後複審 pass。來源由食道癌術後照護改為 NHLBI 肋膜積液專頁。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

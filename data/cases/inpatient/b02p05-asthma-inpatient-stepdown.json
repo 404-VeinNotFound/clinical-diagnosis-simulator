@@ -1,0 +1,275 @@
+{
+  "id": "b02p05-asthma-inpatient-stepdown",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "氣喘住院好轉，吸入藥怎麼降階",
+  "chiefComplaint": "喘有好一點，回家藥要一直這麼重嗎？",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "氣喘",
+    "降階治療",
+    "吸入技巧"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      52
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "氣喘惡化住院改善後，團隊討論出院控制藥與降階時機。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        82,
+        104
+      ],
+      "sbp": [
+        116,
+        140
+      ],
+      "dbp": [
+        68,
+        88
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "感冒後喘鳴夜醒住院，現可平躺說話。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "平日只用急救吸入器，控制藥常停。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "有過敏性鼻炎，抽菸已戒。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "家中貓毛與塵蟎暴露。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛腳腫，痰量減少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸平穩，肺部輕微喘鳴。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "鼻黏膜腫脹，皮膚無疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-asthma-inpatient-stepdown-d1",
+      "name": "慢性阻塞性肺病",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-asthma-inpatient-stepdown-d2",
+      "name": "肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-asthma-inpatient-stepdown-d3",
+      "name": "心臟衰竭",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-asthma-inpatient-stepdown-d4",
+      "name": "過敏性鼻炎未控制",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-asthma-inpatient-stepdown-dx",
+    "name": "氣喘惡化住院後控制治療優化與降階時機評估",
+    "englishName": "Asthma control optimization and step-down timing after inpatient exacerbation",
+    "keyClues": [
+      "惡化後需確認控制藥含吸入類固醇並修正技巧",
+      "降階太早易復發，需穩定一段時間再評估",
+      "肺功能與症狀分數共同追蹤"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "肺量計",
+      "category": "pulmonary-function",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "阻塞改善但仍低於預測值，支氣管擴張反應陽性。",
+      "interpretation": "支持氣喘並作為追蹤基準。"
+    },
+    {
+      "id": "test-2",
+      "name": "症狀控制評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "夜醒與急救藥使用仍頻繁。",
+      "interpretation": "尚未達到可降階的穩定控制。"
+    },
+    {
+      "id": "test-3",
+      "name": "吸入技巧檢查",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "乾粉吸入器吸氣力道不足。",
+      "interpretation": "技巧錯誤會誤判藥效。"
+    },
+    {
+      "id": "test-4",
+      "name": "血嗜酸性球與IgE",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "嗜酸性球偏高。",
+      "interpretation": "提示第二型發炎與惡化風險。"
+    },
+    {
+      "id": "test-5",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無浸潤，肺過度充氣改善。",
+      "interpretation": "排除肺炎。"
+    },
+    {
+      "id": "test-6",
+      "name": "共病與暴露評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "鼻炎未治療，臥室塵蟎暴露高。",
+      "interpretation": "共病處理有助控制。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "出院維持含吸入類固醇控制治療並提供書面行動計畫",
+      "修正吸入技巧、治療鼻炎並減少過敏原暴露",
+      "穩定控制數月後再與門診討論降階，不自行停藥"
+    ],
+    "disposition": "一般病房出院後胸腔或家醫門診追蹤；喘鳴加重依行動計畫就醫。",
+    "avoid": [
+      "避免症狀一好就停控制藥只留急救藥",
+      "避免未查技巧就判定藥物無效"
+    ],
+    "consultation": [
+      "胸腔科",
+      "家醫科",
+      "藥師"
+    ],
+    "followUp": [
+      "二到四週回診評估控制與肺功能",
+      "記錄夜醒與急救藥用量"
+    ],
+    "redFlags": [
+      "說話困難或急救藥無效",
+      "血氧下降、嘴唇發紫",
+      "發燒咳黃痰胸痛"
+    ]
+  },
+  "explanation": "氣喘惡化出院不是降階時機；先穩定控制、修正技巧與共病，再談減藥。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Summary of Korean Asthma Guideline",
+      "publisher": "Korean Academy of Tuberculosis and Respiratory Diseases",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10323208/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: pass: no premature step-down, ICS controller/technique/action plan; Korean asthma guideline direct. Not human-reviewed."
+  }
+}

@@ -216,7 +216,8 @@
     "immediate": [
       "氧氣與通氣支持評估（高流量/CPAP/插管依狀況），監測血氧與呼吸功",
       "充分止痛，評估區域阻斷，避免因疼痛淺呼吸與痰液滯留",
-      "胸腔外科會診評估肋骨固定，住院密切監測肺挫傷惡化"
+      "胸腔外科會診評估肋骨固定，住院密切監測肺挫傷惡化",
+      "正壓通氣前先評估並處理氣胸/血胸，避免張力生理惡化"
     ],
     "disposition": "住院至加護/高依賴病房監測呼吸",
     "avoid": [
@@ -240,14 +241,14 @@
   "explanation": "多根肋骨多處骨折造成胸壁矛盾運動，合併肺挫傷使血氧延遲惡化。氣胸呼吸音消失鼓音；血胸濁音與休克；肺炎有感染病程；ARDS通常較晚且雙側浸潤。氧合通氣支持、止痛與監測惡化是重點。",
   "sources": [
     {
-      "title": "肋骨骨折(Rib fracture)",
-      "publisher": "馬偕紀念醫院",
-      "url": "https://www.mmh.org.tw/know_health_view.php?docid=157",
-      "sourceRegion": "taiwan",
-      "country": "Taiwan",
-      "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+      "title": "Flail Chest",
+      "publisher": "MSD Manual Professional Edition",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/flail-chest",
+      "sourceRegion": "us",
+      "country": "United States",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-31",
+      "notes": "AI expert review 2026-12-31：來源與本案診斷、關鍵檢查及初始處置原則直接對應；病例為合成原創。"
     }
   ],
   "provenance": {
@@ -256,9 +257,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "notes": "AI expert review 2026-12-31（clinical_expert_reviewer skill，AI 專家角色、非真人醫師）：初審 revise——L4 過度分級降 L3，專科改重症/胸腔，來源換連枷胸專文，補正壓通氣前排除氣血胸，複審通過。。修正後複審 pass。",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "pulmonology",
+    "surgery"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

@@ -34,7 +34,7 @@
     "vitals": {
       "temp": [
         36.4,
-        37.0
+        37
       ],
       "hr": [
         78,
@@ -216,13 +216,13 @@
     },
     {
       "id": "inv-5",
-      "name": "感染與血栓評估",
+      "name": "病因與併發症評估",
       "category": "laboratory",
       "priority": "useful",
       "cost": 10,
       "timeMinutes": 30,
-      "result": "CBC 大致正常，D-dimer 輕升需臨床判斷。",
-      "interpretation": "低白蛋白增加感染血栓風險。"
+      "result": "HBV/HCV/HIV、ANA/補體、血糖與藥物史送檢；無單側腿腫痛或胸痛。",
+      "interpretation": "成人腎病症候群需找次發病因；D-dimer 不用於常規篩檢血栓，依症狀影像評估。"
     },
     {
       "id": "inv-6",
@@ -239,11 +239,14 @@
     "immediate": [
       "儘速轉腎臟科評估病因，必要時腎臟切片。",
       "限鹽、評估利尿劑緩解水腫，監測血壓腎功能。",
-      "衛教感染與血栓警訊，避免腎毒藥。"
+      "衛教感染與血栓警訊，避免腎毒藥。",
+      "評估 ACE inhibitor/ARB 抗蛋白尿、statin 與血壓控制（依腎功能與血鉀監測）；疫苗接種與感染預防衛教",
+      "抗凝預防僅限高血栓風險（如極低白蛋白、膜性腎病、既往血栓）由腎臟科評估，勿常規給予"
     ],
     "avoid": [
       "避免高鹽飲食與 NSAID",
-      "避免自行服用利尿劑或草藥"
+      "避免自行服用利尿劑或草藥",
+      "避免高蛋白飲食補充白蛋白；避免自行利尿造成急性腎損傷與電解質異常"
     ],
     "consultation": [
       "腎臟科"
@@ -280,8 +283,22 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（nephrology視角，L2）：初審revise，修正後複審pass。難度 L4 改 L2；補病因篩檢、抗蛋白尿/疫苗、抗凝門檻；移除 D-dimer 篩檢暗示。來源判斷：台灣腎臟醫學會護腎衛教。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
+  },
+  "difficultyLevel": "L2",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

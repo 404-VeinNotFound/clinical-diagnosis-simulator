@@ -169,8 +169,8 @@
   ],
   "diagnosis": {
     "id": "covid-ards",
-    "name": "病毒性肺炎ARDS",
-    "englishName": "Viral pneumonia ARDS",
+    "name": "COVID-19 肺炎合併 ARDS",
+    "englishName": "COVID-19 pneumonia with ARDS",
     "keyClues": [
       "淋巴球低",
       "發燒咳嗽",
@@ -185,7 +185,7 @@
       "priority": "essential",
       "cost": 15,
       "timeMinutes": 30,
-      "result": "呼吸道病毒檢測陽性。",
+      "result": "SARS-CoV-2 檢測陽性。",
       "interpretation": "支持病毒感染背景，仍需評估細菌重複感染。"
     },
     {
@@ -202,11 +202,11 @@
       "id": "inv-3",
       "name": "胸部 CT",
       "category": "imaging",
-      "priority": "essential",
+      "priority": "useful",
       "cost": 15,
       "timeMinutes": 30,
       "result": "雙側瀰漫毛玻璃與實變，無大片單側膿胸。",
-      "interpretation": "瀰漫肺泡損傷型態較不支持單純心衰竭。"
+      "interpretation": "雙側瀰漫變化支持 ARDS；低血氧不穩時勿為 CT 延誤呼吸支持與轉送安全評估。"
     },
     {
       "id": "inv-4",
@@ -243,7 +243,9 @@
     "immediate": [
       "立即升級氧療（高流量/非侵襲通氣評估）並轉重症監測。",
       "依現行指引評估抗病毒與免疫調節治療，培養後視需要抗生素。",
-      "評估俯臥通氣與插管時機，採肺保護通氣原則。"
+      "評估俯臥通氣與插管時機，採肺保護通氣原則。",
+      "需氧者依現行指引評估 dexamethasone 與抗病毒/免疫調節治療時機，並給血栓預防（出血風險評估後）",
+      "插管後肺保護通氣（低潮氣量、平台壓限制），中重度 ARDS 評估俯臥通氣與 ECMO 轉介"
     ],
     "avoid": [
       "避免過量輸液加重肺水腫",
@@ -285,11 +287,26 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（critical-care視角，L3）：初審revise，修正後複審pass。診斷明確化 COVID-19 ARDS；補 dexamethasone、肺保護通氣、俯臥/ECMO；CT 改 useful。來源判斷：台灣 COVID 呼吸衰竭指引對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
   },
   "scoring": {
     "actionPoints": 100
-  }
+  },
+  "difficultyLevel": "L3",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "pulmonology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

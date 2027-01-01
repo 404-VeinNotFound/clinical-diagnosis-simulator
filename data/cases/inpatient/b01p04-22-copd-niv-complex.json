@@ -1,0 +1,307 @@
+{
+  "id": "b01p04-22-copd-niv-complex",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "肺阻塞惡化合併心衰與肺炎住院",
+  "chiefComplaint": "喘到不能躺，痰多，腳腫，血氧和二氧化碳都不穩。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "cardiology",
+    "critical-care",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complex-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "COPD",
+    "心衰",
+    "肺炎"
+  ],
+  "patient": {
+    "ageRange": [
+      70,
+      90
+    ],
+    "sex": "male",
+    "background": [
+      "COPD",
+      "心臟衰竭",
+      "糖尿病",
+      "慢性腎臟病"
+    ],
+    "medications": [
+      "吸入藥物",
+      "心衰藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "喘到不能躺，痰多，腳腫，血氧和二氧化碳都不穩。",
+    "vitals": {
+      "temp": [
+        37.5,
+        38.8
+      ],
+      "hr": [
+        100,
+        130
+      ],
+      "sbp": [
+        130,
+        165
+      ],
+      "dbp": [
+        75,
+        100
+      ],
+      "spo2": [
+        84,
+        92
+      ],
+      "rr": [
+        26,
+        36
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "喘、端坐呼吸、黃痰、腳腫，嗜睡。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "一週惡化，近一天明顯。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "COPD、心衰、糖尿病、慢性腎臟病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無胸痛；近期鹽分攝取高。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "尿量減少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸快血氧低，哮鳴與濕囉音並存。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "肝腫大、下肢水腫。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡可喚醒。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "發紺與杵狀指。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "pure-heart-failure",
+      "name": "單純心臟衰竭",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "水腫肺水腫可見"
+      ],
+      "opposingFeatures": [
+        "高碳酸與哮鳴支持 COPD 共存"
+      ]
+    },
+    {
+      "id": "pure-pneumonia",
+      "name": "單純肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "浸潤發燒可見"
+      ],
+      "opposingFeatures": [
+        "阻塞病史與二氧化碳上升"
+      ]
+    },
+    {
+      "id": "pulmonary-embolism",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低氧喘可見"
+      ],
+      "opposingFeatures": [
+        "浸潤水腫與痰改變較能解釋"
+      ]
+    },
+    {
+      "id": "ards",
+      "name": "急性呼吸窘迫症候群",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "嚴重低氧可見"
+      ],
+      "opposingFeatures": [
+        "浸潤局灶且心衰證據存在"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "copd-exacerbation-overlap",
+    "name": "慢性阻塞性肺病急性惡化合併肺炎與心臟衰竭",
+    "englishName": "COPD exacerbation with pneumonia and heart failure overlap",
+    "keyClues": [
+      "COPD 惡化與高碳酸血症",
+      "肺浸潤與發炎指標上升",
+      "水腫與 BNP 上升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "高碳酸酸血症與低氧",
+      "interpretation": "非侵襲通氣決策"
+    },
+    {
+      "id": "test-2",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "局灶浸潤合併肺水腫",
+      "interpretation": "多重病因"
+    },
+    {
+      "id": "test-3",
+      "name": "BNP 腎功能電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "BNP 上升，腎功能惡化",
+      "interpretation": "心衰與治療平衡"
+    },
+    {
+      "id": "test-4",
+      "name": "感染培養與 CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "發炎上升，培養待結果",
+      "interpretation": "抗生素導引"
+    },
+    {
+      "id": "test-5",
+      "name": "心電圖與超音波",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "右心負荷與左心功能下降",
+      "interpretation": "重疊病因"
+    },
+    {
+      "id": "test-6",
+      "name": "血球血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "白血球與血糖上升",
+      "interpretation": "感染與類固醇監測"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "加護監測，評估非侵襲通氣與插管門檻。",
+      "同時治療 COPD、肺炎與容量過載，頻繁重評血氣腎功能。",
+      "照會胸腔、心臟與重症，討論治療目標。"
+    ],
+    "avoid": [
+      "不要只利尿或只抗生素而忽略其他病因。",
+      "不要過高氧氣濃度未監測二氧化碳。"
+    ],
+    "consultation": [
+      "胸腔內科",
+      "心臟內科",
+      "重症醫學"
+    ],
+    "disposition": "加護或高依賴病房。",
+    "followUp": [
+      "出院吸入、心衰與疫苗整合",
+      "預立醫療與惡化計畫"
+    ],
+    "redFlags": [
+      "意識惡化或酸血症加重",
+      "血氧下降",
+      "尿量減少或低血壓"
+    ]
+  },
+  "explanation": "高齡 COPD 惡化常與肺炎、心衰重疊，專家決策在通氣、抗感染與去充血之間依血氣和器官功能動態平衡。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Management of COPD Exacerbations: a European Respiratory Society/American Thoracic Society Guideline",
+      "publisher": "European Respiratory Society",
+      "url": "https://publications.ersnet.org/content/erj/49/3/1600791",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (胸腔／心臟／重症 perspective; not human review): pass. COPD+肺炎+心衰三病因並存、NIV 與插管門檻衝突，L4 成立，ERS/ATS 對應。Difficulty L4 / pulmonology appropriate."
+  }
+}

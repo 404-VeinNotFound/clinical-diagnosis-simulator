@@ -1,0 +1,277 @@
+{
+  "id": "b02p03-38-hbv-immunosuppression-prophylaxis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "化療前發現B肝帶原",
+  "chiefComplaint": "住院準備免疫抑制治療，篩檢發現B型肝炎帶原。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "oncology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "慢性B型肝炎",
+    "再活化預防",
+    "免疫抑制"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      75
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院病人即將接受化療，HBsAg陽性但肝功能正常。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "新診斷淋巴瘤，計畫含抗CD20抗體的化療合併免疫治療。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "過去不知B肝帶原。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無黃疸、腹水或意識改變。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無飲酒過量。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "未曾抗病毒治療。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "淋巴結腫大，腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無黃疸，下肢無水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p03-38-hbv-immunosuppression-prophylaxis-d1",
+      "name": "化療藥物肝毒性",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-38-hbv-immunosuppression-prophylaxis-d2",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-38-hbv-immunosuppression-prophylaxis-d3",
+      "name": "肝臟腫瘤侵犯",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-38-hbv-immunosuppression-prophylaxis-d4",
+      "name": "急性病毒性肝炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p03-38-hbv-immunosuppression-prophylaxis-diagnosis",
+    "name": "慢性B型肝炎免疫抑制治療前預防性抗病毒決策",
+    "englishName": "Prophylactic antiviral decision before immunosuppression in chronic hepatitis B",
+    "keyClues": [
+      "免疫抑制可導致HBV再活化與肝衰竭",
+      "預防需在治療前或同時啟動並延續至風險期後",
+      "需監測HBV DNA與肝功能"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "HBsAg anti-HBc anti-HBs",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "HBsAg陽性，提示慢性感染。",
+      "interpretation": "再活化風險。"
+    },
+    {
+      "id": "test-2",
+      "name": "HBV DNA",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "病毒量可測得。",
+      "interpretation": "預防與監測依據。"
+    },
+    {
+      "id": "test-3",
+      "name": "肝功能與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "time": "即時",
+      "result": "目前正常。",
+      "interpretation": "基礎肝臟狀態。"
+    },
+    {
+      "id": "test-4",
+      "name": "肝臟影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "time": "即時",
+      "result": "無明顯腫瘤或肝硬化徵象。",
+      "interpretation": "分期與肝病評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "time": "即時",
+      "result": "正常。",
+      "interpretation": "抗病毒藥選擇。"
+    },
+    {
+      "id": "test-6",
+      "name": "免疫抑制療程評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 25,
+      "time": "即時",
+      "result": "含高再活化風險藥物。",
+      "interpretation": "預防強度。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "在免疫抑制前或同時啟動預防性抗病毒治療",
+      "與腫瘤科協調化療時程不因等待而延誤",
+      "衛教黃疸、疲倦與腹水警訊",
+      "預防性抗病毒須延續至免疫抑制結束後一段風險期，停藥後仍監測HBV DNA與肝功能"
+    ],
+    "disposition": "住院治療並門診肝膽追蹤病毒量與肝功能。",
+    "avoid": [
+      "避免肝功能正常就忽略預防",
+      "避免免疫抑制結束立即自行停抗病毒藥",
+      "避免免疫抑制結束當下即自行停用抗病毒藥"
+    ],
+    "consultation": [
+      "肝膽腸胃科",
+      "血液腫瘤科"
+    ],
+    "followUp": [
+      "HBV DNA與肝功能定期監測",
+      "抗病毒療程完成後再活化追蹤"
+    ],
+    "redFlags": [
+      "黃疸尿色深或意識混亂",
+      "腹水下肢水腫",
+      "發燒或出血傾向"
+    ]
+  },
+  "explanation": "HBV再活化可預防但後果嚴重；篩檢與預防性抗病毒是免疫抑制治療的安全前提。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Taiwan consensus statement on the management of chronic hepatitis B",
+      "publisher": "Taiwan Association for the Study of the Liver / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30527436/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01（AI專家審核，非真人人工醫學審核）。專科視角：肝膽腸胃科。初審：revise→pass（修正後複審通過）。修正：免疫抑制強度未明；補抗CD20療程、停藥後延續預防與監測。來源：台灣慢性B肝共識直接對應。理由：高風險免疫抑制前B肝預防完整。"
+  }
+}

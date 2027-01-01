@@ -1,0 +1,277 @@
+{
+  "id": "b02p06-nstemi-bleeding-dapt-timing",
+  "version": 1,
+  "setting": "emergency",
+  "title": "胸痛要通血管，抗血小板先吃嗎",
+  "chiefComplaint": "急診胸痛肌鈣蛋白上升，過去胃潰瘍出血，討論侵入策略。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "gastroenterology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "NSTEMI",
+    "抗血小板",
+    "出血風險"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      85
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診病患胸悶冒汗，心電圖ST下降，家屬擔心出血。",
+    "vitals": {
+      "temp": [
+        36.3,
+        37
+      ],
+      "hr": [
+        82,
+        110
+      ],
+      "sbp": [
+        125,
+        155
+      ],
+      "dbp": [
+        70,
+        95
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        14,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "胸悶兩小時，休息未緩解。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "高血壓糖尿病，去年潰瘍出血。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "服用阿斯匹靈，無抗凝藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無黑便或嘔血。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "血壓心率穩定。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "冒冷汗，肺部清澈。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "心臟無雜音。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "腹部柔軟，糞便正常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無神經缺損。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p06-nstemi-bleeding-dapt-timing-d1",
+      "name": "主動脈剝離",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-nstemi-bleeding-dapt-timing-d2",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-nstemi-bleeding-dapt-timing-d3",
+      "name": "胃潰瘍出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-nstemi-bleeding-dapt-timing-d4",
+      "name": "心包膜炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p06-nstemi-bleeding-dapt-timing-dx",
+    "name": "高出血風險NSTEMI抗血小板負荷時機決策",
+    "englishName": "Antiplatelet loading timing in NSTEMI with high bleeding risk",
+    "keyClues": [
+      "NSTEMI需依風險決定早期侵入時機",
+      "高出血風險影響P2Y12負荷時機",
+      "需平衡缺血與出血並胃保護"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "心電圖連續監測",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "ST段下降，無STEMI。",
+      "interpretation": "NSTEMI評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "高敏感度肌鈣蛋白趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "明顯上升。",
+      "interpretation": "心肌損傷。"
+    },
+    {
+      "id": "test-3",
+      "name": "血紅素與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血紅素正常。",
+      "interpretation": "出血風險基準。"
+    },
+    {
+      "id": "test-4",
+      "name": "GRACE與出血風險評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "缺血風險中高，出血風險高。",
+      "interpretation": "侵入時機決策。"
+    },
+    {
+      "id": "test-5",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "輕度異常。",
+      "interpretation": "顯影與用藥評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "胃腸出血史核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "潰瘍出血一年前已治療。",
+      "interpretation": "PPI胃保護。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "心臟科評估早期冠狀動脈攝影時機，P2Y12負荷依解剖與手術可能決定",
+      "阿斯匹靈與抗凝依指引，合併PPI胃保護",
+      "監測胸痛、心律、血紅素與出血徵象",
+      "預計24小時內早期血管攝影時不常規上游負荷P2Y12抑制劑；待冠脈解剖與PCI／CABG決策後再選藥，若血管攝影延遲超過24小時再與心臟科評估上游治療"
+    ],
+    "disposition": "住院心臟科；不穩定或難治胸痛立即侵入。",
+    "avoid": [
+      "避免未評估出血與手術可能就常規預載強效P2Y12",
+      "避免只因出血史就延誤高風險缺血評估"
+    ],
+    "consultation": [
+      "心臟科",
+      "胃腸科",
+      "藥師"
+    ],
+    "followUp": [
+      "冠狀動脈攝影後雙抗血小板療程規劃",
+      "血紅素與胃腸警訊追蹤"
+    ],
+    "redFlags": [
+      "胸痛加劇、喘或昏厥",
+      "黑便嘔血",
+      "心律不整"
+    ]
+  },
+  "explanation": "NSTEMI決策是缺血與出血風險的平衡；抗血小板負荷時機應與侵入策略和手術可能一起決定。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+      "publisher": "American College of Cardiology / American Heart Association",
+      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source",
+      "notes": "AI expert review 2027-01-01：來源與本案診斷、關鍵檢查及處置原則直接對應；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI專家審核（非真人醫師、非人工醫學審核）2027-01-01。初審：revise→pass。專科視角：cardiology。依逐案表修正來源、難度／專科、檢查或處置精確度後複審。一致性、must-not-miss、洩漏、檢查、處置、五地區來源、難度專科與重複決策點複審通過。"
+  }
+}

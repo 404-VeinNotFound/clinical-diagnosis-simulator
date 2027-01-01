@@ -1,0 +1,278 @@
+{
+  "id": "b02p03-09-frail-hypertension-japan",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "高齡衰弱與血壓目標",
+  "chiefComplaint": "八十多歲走路變慢，血壓控制嚴格但常頭暈。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "geriatrics",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "chronic-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "高齡高血壓",
+    "衰弱",
+    "跌倒預防"
+  ],
+  "patient": {
+    "ageRange": [
+      78,
+      90
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "門診高齡病人帶來居家血壓，站起時頭暈，家屬擔心跌倒。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37
+      ],
+      "hr": [
+        72,
+        92
+      ],
+      "sbp": [
+        124,
+        148
+      ],
+      "dbp": [
+        70,
+        88
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "站起頭暈，曾差點跌倒。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "服用多種降壓藥與安眠藥。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "食慾下降，體重減輕。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無胸痛或呼吸困難。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "夜間頻尿影響睡眠。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "坐站血壓下降明顯，心率反應不足。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "心肺聽診正常，下肢輕度水腫。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "步態緩慢，握力下降。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚乾燥，黏膜略乾。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p03-09-frail-hypertension-japan-d1",
+      "name": "心因性暈厥",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-09-frail-hypertension-japan-d2",
+      "name": "藥物相關姿勢性低血壓",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-09-frail-hypertension-japan-d3",
+      "name": "貧血",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p03-09-frail-hypertension-japan-d4",
+      "name": "甲狀腺功能異常",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p03-09-frail-hypertension-japan-diagnosis",
+    "name": "高齡衰弱者高血壓治療目標與姿勢性低血壓平衡",
+    "englishName": "Blood pressure target balancing in frail older adults with orthostatic symptoms",
+    "keyClues": [
+      "衰弱與跌倒風險改變降壓強度決策",
+      "居家血壓與姿勢變化比單次診間值重要",
+      "需檢視降壓藥、鎮靜藥與脫水因素"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "居家血壓紀錄",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "清晨與睡前血壓偏低至正常。",
+      "interpretation": "可能過度治療。"
+    },
+    {
+      "id": "test-2",
+      "name": "姿勢性血壓測量",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "站立後收縮壓明顯下降並頭暈。",
+      "interpretation": "支持姿勢性低血壓。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "time": "即時",
+      "result": "肌酸酐略升，鈉鉀正常。",
+      "interpretation": "藥物安全評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "全血球",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "time": "即時",
+      "result": "輕度貧血。",
+      "interpretation": "頭暈可能多因素。"
+    },
+    {
+      "id": "test-5",
+      "name": "心電圖",
+      "category": "cardiology",
+      "priority": "useful",
+      "cost": 20,
+      "time": "即時",
+      "result": "無明顯傳導阻斷。",
+      "interpretation": "排除部分心因性原因。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥核對",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 25,
+      "time": "即時",
+      "result": "降壓與鎮靜藥物疊加。",
+      "interpretation": "去處方化機會。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "檢視並簡化可能造成頭暈的藥物",
+      "設定個別化血壓目標並持續居家監測",
+      "跌倒預防、肌力與營養介入",
+      "檢視安眠藥、抗膽鹼藥與夜間頻尿用藥，逐步減量而非突然全停"
+    ],
+    "disposition": "門診密切追蹤，頭暈或跌倒加重時提前回診。",
+    "avoid": [
+      "避免只追求數字而忽略跌倒",
+      "避免突然停用所有降壓藥",
+      "避免在姿勢性頭暈未改善時再加強降壓或鎮靜藥物"
+    ],
+    "consultation": [
+      "家庭醫學科",
+      "老年醫學",
+      "藥師"
+    ],
+    "followUp": [
+      "兩至四週複核居家血壓與頭暈",
+      "定期腎功能與跌倒評估"
+    ],
+    "redFlags": [
+      "暈厥或跌倒受傷",
+      "胸痛呼吸困難",
+      "單側無力或言語不清"
+    ]
+  },
+  "explanation": "高齡衰弱者的血壓管理需平衡心血管保護與跌倒、腎功能和生活功能，個別化目標優於一體適用。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Key Points of the 2019 Japanese Society of Hypertension Guidelines for the Management of Hypertension",
+      "publisher": "Korean Circulation Journal / Japanese Society of Hypertension",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6875598/",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01（AI專家審核，非真人人工醫學審核）。專科視角：家庭醫學／老年醫學。初審：revise→pass（修正後複審通過）。修正：priority與多重用藥檢視不足；補安眠與抗膽鹼藥檢視。來源：日本高血壓學會指引重點，保留日本歸類。理由：衰弱、姿勢性症狀與跌倒風險下個別化血壓目標正確。"
+  }
+}

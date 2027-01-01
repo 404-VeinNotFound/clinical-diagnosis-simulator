@@ -1,0 +1,303 @@
+{
+  "id": "b01p09-05-copd-exacerbation-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "慢性咳喘病人呼吸困難加重",
+  "chiefComplaint": "這幾天咳得更厲害，痰變黃綠色，走去廁所就喘到不行。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "critical-care",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "COPD",
+    "呼吸困難",
+    "急性惡化"
+  ],
+  "patient": {
+    "ageRange": [
+      66,
+      84
+    ],
+    "sex": "male",
+    "background": [
+      "慢性阻塞性肺病",
+      "長期吸菸史"
+    ],
+    "medications": [
+      "吸入型支氣管擴張劑",
+      "吸入型類固醇"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "這幾天咳得更厲害，痰變黃綠色，走去廁所就喘到不行。",
+    "vitals": {
+      "temp": [
+        37.2,
+        38.2
+      ],
+      "hr": [
+        98,
+        118
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        86,
+        92
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "呼吸困難、咳嗽與痰量增加，痰轉黃綠色，夜間需坐起休息。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "三天漸進惡化，吸入藥使用次數增加仍無法緩解。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "COPD多年、長期吸菸；曾因惡化住院。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "近期家人感冒，無長途旅行或胸部外傷。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾下降，無胸痛、咳血或下肢腫脹。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸偏快，使用輔助呼吸肌，血氧偏低。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，略焦躁；無撲翼震顫。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "嘴唇略發紺，雙肺瀰漫喘鳴與呼吸音減弱，下肢無水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "pneumonia",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "咳嗽、痰與呼吸困難"
+      ],
+      "opposingFeatures": [
+        "無高燒與局部濕囉音，影像需排除"
+      ]
+    },
+    {
+      "id": "heart-failure",
+      "name": "心臟衰竭惡化",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "呼吸困難與活動受限"
+      ],
+      "opposingFeatures": [
+        "無端坐呼吸與明顯水腫"
+      ]
+    },
+    {
+      "id": "pulmonary-embolism",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "呼吸困難加重"
+      ],
+      "opposingFeatures": [
+        "數日漸進且有痰液改變"
+      ]
+    },
+    {
+      "id": "pneumothorax",
+      "name": "氣胸",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "呼吸困難"
+      ],
+      "opposingFeatures": [
+        "雙側呼吸音存在且非突發胸痛"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "copd-acute-exacerbation",
+    "name": "慢性阻塞性肺病急性惡化",
+    "englishName": "Acute exacerbation of COPD",
+    "keyClues": [
+      "已知COPD且呼吸困難、咳嗽與痰量增加",
+      "痰液顏色改變提示急性惡化",
+      "活動耐受度明顯下降"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血氧合併二氧化碳上升。",
+      "interpretation": "評估呼吸衰竭與通氣支持需求。"
+    },
+    {
+      "id": "test-2",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肺氣腫表現，無明顯肺炎浸潤或氣胸。",
+      "interpretation": "排除肺炎與氣胸。"
+    },
+    {
+      "id": "test-3",
+      "name": "血液常規與C反應蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "發炎指標上升。",
+      "interpretation": "支持感染或發炎誘發惡化。"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖與心臟酵素",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "竇性心搏過速，無急性缺血變化。",
+      "interpretation": "排除心臟事件。"
+    },
+    {
+      "id": "test-5",
+      "name": "痰液培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "已送檢，結果待回。",
+      "interpretation": "反覆惡化者有助抗生素選擇。"
+    },
+    {
+      "id": "test-6",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "大致穩定。",
+      "interpretation": "評估藥物與補液安全。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "給予受控氧氣並監測血氧與二氧化碳，避免過度氧合。",
+      "使用吸入支氣管擴張劑、全身性類固醇，依感染線索評估抗生素。",
+      "評估非侵入性通氣需求與加護病房轉介時機。"
+    ],
+    "disposition": "住院監測呼吸狀態，惡化時轉加護病房。",
+    "consultation": [
+      "胸腔內科",
+      "呼吸治療"
+    ],
+    "followUp": [
+      "出院前檢查吸入器技巧與維持治療。",
+      "安排戒菸、疫苗與肺復健。"
+    ],
+    "redFlags": [
+      "嗜睡、意識改變或二氧化碳持續上升",
+      "血氧無法維持或呼吸肌疲乏"
+    ],
+    "avoid": [
+      "無監測下給予高濃度氧氣",
+      "忽略心臟衰竭與肺栓塞等共病"
+    ]
+  },
+  "explanation": "COPD病人出現呼吸困難、咳嗽與痰液性質改變，符合急性惡化；住院重點是受控氧氣、支氣管擴張、類固醇與感染評估，同時以血氣判斷通氣支持需求。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Update on guidelines for the treatment of COPD in Taiwan using evidence and GRADE system-based recommendations",
+      "publisher": "National Taiwan University Scholars",
+      "url": "https://scholars.lib.ntu.edu.tw/entities/publication/fbe90ecc-ad18-4b7d-9977-d385f063f8e4",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（pulmonology視角，L2）：初審pass。診斷由線索支持、鑑別含must-not-miss、處置與disposition安全、來源與診斷對應。非真人醫學審核。詳見docs/reviews/batch-01-part-09.md。"
+  }
+}

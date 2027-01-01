@@ -1,0 +1,305 @@
+{
+  "id": "b01p10-20-post-rosc-hypotension",
+  "version": 1,
+  "setting": "emergency",
+  "title": "恢復心跳後血壓不穩",
+  "chiefComplaint": "急救團隊：「病人恢復自發循環，但血壓偏低、意識未恢復，心電圖有缺血變化。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "cardiology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "恢復循環",
+    "低血壓",
+    "昏迷"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      78
+    ],
+    "sex": "any",
+    "background": [
+      "冠心病風險",
+      "高血壓"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急救團隊：「病人恢復自發循環，但血壓偏低、意識未恢復，心電圖有缺血變化。」",
+    "vitals": {
+      "temp": [
+        35.9,
+        36.8
+      ],
+      "hr": [
+        104,
+        132
+      ],
+      "sbp": [
+        82,
+        104
+      ],
+      "dbp": [
+        46,
+        66
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "恢復心跳後仍昏迷、血壓低，呼吸由機器輔助。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "倒地前胸痛，現場心肺復甦與去顫後恢復循環。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓與吸菸史。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "公共場所倒地，無外傷。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒或已知感染。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸器輔助下雙肺輕囉音，心跳快。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無出血。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "昏迷，對疼痛有反應，無局灶缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "四肢冰冷，無大片瘀傷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "ongoing-cardiogenic-shock",
+      "name": "持續心因性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低血壓與灌流不足可重疊"
+      ],
+      "opposingFeatures": [
+        "可能與心搏停止後心肌功能不全並存，需心臟評估"
+      ]
+    },
+    {
+      "id": "septic-shock",
+      "name": "敗血性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低血壓與乳酸上升可相似"
+      ],
+      "opposingFeatures": [
+        "倒地前胸痛與心電圖缺血較支持心臟誘因"
+      ]
+    },
+    {
+      "id": "intracranial-hemorrhage",
+      "name": "顱內出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "意識未恢復需考慮"
+      ],
+      "opposingFeatures": [
+        "需依瞳孔、病史與影像評估，不能延誤循環支持"
+      ]
+    },
+    {
+      "id": "pulmonary-embolism",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "可造成心搏停止與低血壓"
+      ],
+      "opposingFeatures": [
+        "心電圖缺血與胸痛病史需同步評估冠心症"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "post-cardiac-arrest-syndrome",
+    "name": "心搏停止後症候群",
+    "englishName": "Post-cardiac arrest syndrome",
+    "keyClues": [
+      "心搏停止後恢復自發循環",
+      "低血壓與意識未恢復",
+      "心電圖提示可能心肌缺血誘因"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "十二導程心電圖",
+      "category": "cardiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "有缺血性變化。",
+      "interpretation": "評估是否需緊急冠狀動脈介入。"
+    },
+    {
+      "id": "test-2",
+      "name": "乳酸與血液氣體",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸上升，酸中毒改善中。",
+      "interpretation": "追蹤灌流與通氣。"
+    },
+    {
+      "id": "test-3",
+      "name": "電解質、腎功能與心肌酵素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "鉀與腎功能需校正，心肌酵素上升。",
+      "interpretation": "尋找誘因並監測器官傷害。"
+    },
+    {
+      "id": "test-4",
+      "name": "心臟超音波",
+      "category": "cardiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "左心功能下降。",
+      "interpretation": "評估心因性休克與結構問題。"
+    },
+    {
+      "id": "test-5",
+      "name": "頭部影像評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "依神經學、抗凝血與外傷風險決定。",
+      "interpretation": "排除顱內出血或其他腦部原因。"
+    },
+    {
+      "id": "test-6",
+      "name": "體溫與血糖監測",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "需持續監測並避免發燒與低血糖。",
+      "interpretation": "心搏停止後照護的重要部分。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即入加護病房，維持氧合、通氣、血壓與灌流。",
+      "由心臟科評估緊急冠狀動脈攝影與介入時機。",
+      "避免發燒、低血氧、低血壓與血糖劇烈波動，持續神經監測。"
+    ],
+    "avoid": [
+      "不要在血壓不穩時延誤重症與心臟科評估。",
+      "不要過早判定神經預後。"
+    ],
+    "consultation": [
+      "重症醫學科",
+      "心臟內科",
+      "神經內科"
+    ],
+    "disposition": "急診穩定後入加護病房。",
+    "followUp": [
+      "追蹤心臟功能、神經狀態與器官灌流。",
+      "康復期安排心臟復健與植入式去顫器評估。"
+    ],
+    "redFlags": [
+      "再次心律不整或血壓下降",
+      "抽搐或瞳孔改變",
+      "尿量減少或乳酸上升"
+    ]
+  },
+  "explanation": "恢復自發循環後低血壓、昏迷與器官灌流不足，符合心搏停止後症候群；心電圖缺血提示需評估冠心症誘因。照護重點是加護監測、灌流與氧合維持、體溫與血糖管理，以及不過早判定神經預後。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "European Resuscitation Council and European Society of Intensive Care Medicine Guidelines 2025: Post-Resuscitation Care",
+      "publisher": "European Resuscitation Council / European Society of Intensive Care Medicine",
+      "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/post-resuscitation-care-guidelines",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「心搏停止後症候群」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（emergency/cardiology/critical-care視角，L3）：初審revise，修正後重審pass。來源為2015韓國ACLS指引過舊→換ERC/ESICM 2025復甦後照護指引；灌流、冠脈評估與避免過早神經預後正確。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

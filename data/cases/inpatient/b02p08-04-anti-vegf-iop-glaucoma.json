@@ -1,0 +1,295 @@
+{
+  "id": "b02p08-04-anti-vegf-iop-glaucoma",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "眼內注射後眼痛視力霧",
+  "chiefComplaint": "糖尿病黃斑水腫注射後眼脹、頭痛、看燈有光暈",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "ophthalmology",
+  "secondarySpecialties": [
+    "endocrinology",
+    "glaucoma"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "ophthalmology",
+    "anti-vegf-iop-glaucoma"
+  ],
+  "patient": {
+    "ageRange": [
+      64,
+      76
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "64–76歲病人因「糖尿病黃斑水腫注射後眼脹、頭痛、看燈有光暈」就醫。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        92
+      ],
+      "sbp": [
+        128,
+        152
+      ],
+      "dbp": [
+        76,
+        94
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        19
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "多次眼內注射後眼脹、晨起頭痛、光暈"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "糖尿病黃斑水腫治療兩年，近期眼壓紀錄上升"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、糖尿病，疑似青光眼未用藥"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無眼外傷或類固醇眼藥水"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒，另一眼視力穩定"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，心肺正常"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無異常"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，頭痛無神經學缺損"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "眼結膜輕紅、角膜輕水腫、瞳孔反應存在"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "眼內炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "注射後眼痛視力下降"
+      ],
+      "opposingFeatures": [
+        "無明顯前房積膿與劇烈紅痛"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "急性隅角閉鎖青光眼",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "眼脹頭痛光暈"
+      ],
+      "opposingFeatures": [
+        "隅角開放但眼壓高"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "視網膜剝離",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "視力模糊"
+      ],
+      "opposingFeatures": [
+        "無閃光飛蚊簾幕感"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "黃斑水腫惡化",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "中央模糊"
+      ],
+      "opposingFeatures": [
+        "眼壓高與光暈無法解釋"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "anti-vegf-iop-glaucoma",
+    "name": "抗VEGF注射後眼壓升高合併青光眼風險",
+    "englishName": "Intraocular Pressure Elevation After Anti-VEGF Injection with Glaucoma Risk",
+    "keyClues": [
+      "反覆抗VEGF注射後眼壓逐步升高",
+      "眼脹光暈與視神經盤凹陷",
+      "停注射怕黃斑水腫復發、續注射怕視神經損傷的衝突"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "眼壓測量",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "注射眼眼壓明顯升高",
+      "interpretation": "「眼壓測量」結果為注射眼眼壓明顯升高，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-2",
+      "name": "眼底與視神經盤",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "視神經盤凹陷擴大",
+      "interpretation": "「眼底與視神經盤」結果為視神經盤凹陷擴大，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-3",
+      "name": "OCT黃斑",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "水腫改善但仍有液體",
+      "interpretation": "「OCT黃斑」結果為水腫改善但仍有液體，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-4",
+      "name": "隅角鏡檢查",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "隅角開放",
+      "interpretation": "「隅角鏡檢查」結果為隅角開放，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-5",
+      "name": "視野檢查",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "鼻側階梯缺損",
+      "interpretation": "「視野檢查」結果為鼻側階梯缺損，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-6",
+      "name": "前房檢查",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無積膿，輕度發炎細胞",
+      "interpretation": "「前房檢查」結果為無積膿，輕度發炎細胞，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即眼科評估降眼壓治療與視神經保護，確認是否需雷射或手術轉介",
+      "與視網膜專科共同權衡續抗VEGF、延長間隔或換藥，並密集監測眼壓"
+    ],
+    "avoid": [
+      "避免只追黃斑水腫而忽略眼壓；眼痛視力下降時不可等下次注射才處理，也不可自行停所有眼藥"
+    ],
+    "consultation": [
+      "endocrinology",
+      "glaucoma"
+    ],
+    "disposition": "住院眼科觀察眼壓與視力，穩定後門診密集追蹤",
+    "followUp": [
+      "眼科密集追蹤眼壓、視野與視神經，抗VEGF間隔由視網膜與青光眼團隊共同決定",
+      "糖尿病血壓控制同步追蹤，眼痛視力變化立即就醫"
+    ],
+    "redFlags": [
+      "眼痛劇烈、噁心嘔吐或視力驟降",
+      "看燈光暈加重、眼紅",
+      "頭痛合併血壓極高"
+    ]
+  },
+  "explanation": "抗VEGF可伴隨短暫或持續眼壓升高；已有視神經損傷時，治療黃斑與保護視神經須同時規劃，延誤降壓可造成不可逆視野喪失。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Management of Intraocular Pressure Elevation in Retinal Diseases Receiving Anti-VEGF Injections",
+      "publisher": "European Society of Retina Specialists",
+      "url": "https://euretina.org/resource/abstract_2021_management-of-intraocular-pressure-elevation-in-patients-with-retinal-diseases-receiving-intravitreal-injections-of-anti-vascular-endothelial-growth-factor/",
+      "sourceRegion": "eu",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "notes": "2027-01-01 AI expert review（非真人醫師，未做真人人工醫學審核）：初審 revise，修正後重審 pass。眼科L4專科複審：抗VEGF眼壓與視神經衝突成立；修正高血壓急症模板生命徵象與眼壓敘述一致。全案修正redFlags（原複製keyClues）、followUp與檢查判讀模板化問題。"
+  }
+}

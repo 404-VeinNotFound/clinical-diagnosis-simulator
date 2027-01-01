@@ -2,7 +2,7 @@
   "id": "family-medicine-gout-001",
   "version": 1,
   "setting": "family-medicine",
-  "title": "痛風性關節炎",
+  "title": "半夜大腳趾根部紅腫劇痛",
   "chiefComplaint": "「醫生！我右腳大拇趾半夜突然痛到爆，又紅又腫又燙，連棉被輕輕蓋上去都痛到受不了！」",
   "difficulty": "intermediate",
   "targetRoles": [
@@ -19,12 +19,16 @@
       68
     ],
     "sex": "male",
-    "background": [],
+    "background": [
+      "高血壓",
+      "代謝症候群",
+      "健檢尿酸偏高未治療"
+    ],
     "medications": [],
     "allergies": []
   },
   "presentation": {
-    "initial": "「醫生！我右腳大拇趾半夜突然痛到爆，又紅又腫又燙，連棉被輕輕蓋上去都痛到受不了！」",
+    "initial": "中年男性海鮮火鍋與啤酒後凌晨被右腳大拇趾根部劇痛痛醒，關節紅腫熱痛，輕觸棉被也難以忍受，至門診評估。",
     "vitals": {
       "temp": [
         37.3,
@@ -113,24 +117,48 @@
   },
   "differentials": [
     {
-      "id": "dengue",
-      "name": "登革熱",
-      "mustNotMiss": false
+      "id": "family-medicine-gout-001-diff-1",
+      "name": "化膿性關節炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "單一關節紅腫熱痛合併低燒，必須排除"
+      ],
+      "opposingFeatures": [
+        "關節液見尿酸鈉結晶且培養追蹤中；若高燒或無法負重仍須緊急處理"
+      ]
     },
     {
-      "id": "zoster",
-      "name": "帶狀皰疹",
-      "mustNotMiss": false
+      "id": "family-medicine-gout-001-diff-2",
+      "name": "焦磷酸鈣沉積病（假性痛風）",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "急性結晶性關節炎表現相似"
+      ],
+      "opposingFeatures": [
+        "第一蹠趾關節典型位置與針狀負雙折射結晶支持痛風"
+      ]
     },
     {
-      "id": "pyelonephritis",
-      "name": "急性腎盂腎炎",
-      "mustNotMiss": false
+      "id": "family-medicine-gout-001-diff-3",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "局部紅腫熱痛"
+      ],
+      "opposingFeatures": [
+        "疼痛集中於關節、活動嚴重受限，關節液有結晶"
+      ]
     },
     {
-      "id": "ida",
-      "name": "缺鐵性貧血",
-      "mustNotMiss": false
+      "id": "family-medicine-gout-001-diff-4",
+      "name": "骨折或扭傷",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "足部劇痛腫脹"
+      ],
+      "opposingFeatures": [
+        "無外傷史，凌晨突發且有高尿酸與飲食誘因"
+      ]
     }
   ],
   "diagnosis": {
@@ -145,89 +173,127 @@
   },
   "investigations": [
     {
-      "id": "cbc",
-      "name": "血液常規 (CBC / CRP)",
-      "category": "laboratory",
-      "priority": "essential",
-      "cost": 15,
-      "result": "WBC 12,100 /μL (輕微上升)，CRP 6.4 mg/dL (↑)。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
-    },
-    {
-      "id": "biochem",
-      "name": "生化檢驗 (肝腎/血糖/酵素)",
+      "id": "investigation-1",
+      "name": "關節液抽吸與偏光顯微鏡",
       "category": "laboratory",
       "priority": "essential",
       "cost": 20,
-      "result": "【異常】血清尿酸 Uric acid 9.8 mg/dL (↑↑)，腎功能正常。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "timeMinutes": 60,
+      "result": "關節液見針狀負雙折射尿酸鈉結晶，革蘭氏染色未見細菌，培養送檢中。",
+      "interpretation": "證實痛風，同時排除化膿性關節炎不能只靠結晶，須追蹤培養。"
     },
     {
-      "id": "urine",
-      "name": "尿液常規檢查 (U/A)",
+      "id": "investigation-2",
+      "name": "血清尿酸",
       "category": "laboratory",
-      "priority": "optional",
+      "priority": "useful",
       "cost": 15,
-      "result": "尿液呈酸性，無感染徵象。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "timeMinutes": 45,
+      "result": "尿酸9.8 mg/dL。",
+      "interpretation": "支持高尿酸背景；急性發作時尿酸也可能正常，不能單獨排除痛風。"
     },
     {
-      "id": "ecg",
-      "name": "12 導程心電圖 (ECG)",
-      "category": "imaging",
-      "priority": "optional",
-      "cost": 15,
-      "result": "正常竇性心律。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
-    },
-    {
-      "id": "cxr",
-      "name": "胸部 X 光 (CXR)",
-      "category": "imaging",
-      "priority": "optional",
-      "cost": 20,
-      "result": "心肺野正常。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
-    },
-    {
-      "id": "imaging",
-      "name": "進階影像 (超音波/CT/穿刺)",
-      "category": "imaging",
+      "id": "investigation-3",
+      "name": "CBC、CRP與腎功能",
+      "category": "laboratory",
       "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "WBC 12,100/µL，CRP 6.4 mg/dL，腎功能正常。",
+      "interpretation": "發炎反應與用藥安全基準，腎功能影響消炎藥選擇。"
+    },
+    {
+      "id": "investigation-4",
+      "name": "關節超音波",
+      "category": "imaging",
+      "priority": "useful",
       "cost": 25,
-      "result": "【關節超音波 / 關節液抽吸】關節軟骨可見雙軌徵象 (Double contour sign)；關節液偏光顯微鏡見針狀負雙折射尿酸鈉結晶 (MSU crystals)。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "timeMinutes": 40,
+      "result": "軟骨表面雙軌徵象，關節積液。",
+      "interpretation": "支持尿酸鹽沉積並協助抽吸定位。"
+    },
+    {
+      "id": "investigation-5",
+      "name": "用藥與共病核對",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 10,
+      "result": "高血壓與代謝症候群，無抗凝血藥，腎功能正常。",
+      "interpretation": "決定 NSAID、秋水仙素或類固醇的禁忌與交互作用。"
+    },
+    {
+      "id": "investigation-6",
+      "name": "血糖、血脂與血壓評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 45,
+      "result": "代謝風險偏高，安排追蹤。",
+      "interpretation": "痛風常合併心代謝疾病，需整體管理。"
     }
   ],
   "management": {
     "immediate": [
-      "急性期以消炎止痛為主：給予 NSAIDs、秋水仙素 (Colchicine) 或短期類固醇；【急性發作期切勿立即開始或調整降尿酸藥物】，待緩解後再長期控制尿酸與飲食。"
+      "急性期依腎功能、腸胃與心血管風險及交互作用，選擇 NSAID、秋水仙素或短期類固醇消炎止痛，並冰敷休息。",
+      "追蹤關節液培養；若高燒、疼痛惡化或培養陽性，立即以化膿性關節炎處理。",
+      "緩解後評估長期降尿酸治療適應症、飲食酒精與代謝共病管理；既有降尿酸藥不要因發作自行停用。"
     ],
-    "avoid": [],
+    "avoid": [
+      "不要忽略化膿性關節炎而只給止痛藥回家",
+      "避免未評估腎功能、潰瘍與抗凝血藥即使用 NSAID",
+      "避免自行開始、停用或調整降尿酸藥"
+    ],
     "consultation": [
       "風濕免疫科"
     ],
-    "disposition": "待依新版玩法與臨床 review 補齊",
-    "followUp": [],
+    "disposition": "門診治療並短期追蹤培養與疼痛改善；疑化膿性關節炎或無法負重時急診",
+    "followUp": [
+      "一週內追蹤疼痛、培養與藥物副作用",
+      "緩解後複查尿酸並規劃長期降尿酸與生活型態",
+      "血壓、血糖、血脂與腎功能追蹤"
+    ],
     "redFlags": [
-      "高普林飲食（海鮮、啤酒）後凌晨突發單一關節劇痛",
-      "典型侵犯第一蹠趾關節 (大腳趾根部)，極度紅腫熱痛",
-      "高尿酸血症與關節液見針狀負雙折射結晶"
+      "高燒寒顫、關節紅腫快速擴散",
+      "疼痛加劇無法負重",
+      "服藥後黑便、尿量減少或嚴重腹瀉"
     ]
   },
-  "explanation": "痛風是因尿酸鈉結晶沉積在關節腔內引發的急性劇烈發炎反應，最常好發於大腳趾根部關節。",
+  "explanation": "高普林飲食與啤酒後凌晨突發第一蹠趾關節紅腫熱痛，關節液見針狀負雙折射尿酸鈉結晶，符合急性痛風。化膿性關節炎是最重要鑑別，結晶存在仍須送培養追蹤。急性期消炎止痛須依共病選藥，緩解後再規劃長期尿酸與代謝管理。",
   "scoring": {
     "actionPoints": 100
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "Gout Clinical Practice Guidelines",
+      "publisher": "American College of Rheumatology",
+      "url": "https://rheumatology.org/gout-guideline",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
   "provenance": {
     "origin": "migrated-prototype",
     "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
     "deidentified": true
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI 專家審核（非真人醫師）2026-12-31：初審 revise，修正後複審 pass；詳見 docs/reviews/existing-part-08.md。"
+  },
+  "difficultyLevel": "L1",
+  "primarySpecialty": "rheumatology",
+  "secondarySpecialties": [],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

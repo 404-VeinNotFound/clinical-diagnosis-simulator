@@ -242,12 +242,14 @@
     "immediate": [
       "ABCDEF bundle：止痛優先、每日喚醒與呼吸評估、譫妄監測、早期活動。",
       "睡眠照護、眼鏡助聽器、家屬參與與定向。",
-      "調整鎮靜藥物選擇，避免深度鎮靜與約束。"
+      "調整鎮靜藥物選擇，避免深度鎮靜與約束。",
+      "先處理疼痛、尿滯留、便秘、低氧與呼吸器不同步；躁動妨礙拔管時依重症團隊評估 dexmedetomidine"
     ],
     "avoid": [
       "避免深度鎮靜延長呼吸器天數",
       "不要只加鎮靜忽略疼痛",
-      "避免身體約束"
+      "避免身體約束",
+      "避免常規抗精神病藥預防/治療譫妄；避免 benzodiazepine（酒精/鎮靜戒斷除外）"
     ],
     "consultation": [
       "重症醫學",
@@ -272,11 +274,11 @@
       "title": "New NICE guideline set to encourage healthcare professionals to 'think delirium'",
       "publisher": "National Institute for Health and Care Excellence",
       "url": "https://www.nice.org.uk/guidance/cg103/resources/new-nice-guideline-set-to-encourage-healthcare-professionals-to-think-delirium-and-take-steps-to-prevent-it3",
-      "sourceRegion": "global",
+      "sourceRegion": "eu",
       "country": "Global",
       "evidenceType": "guideline",
       "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。 Source region reclassified 2026-12-31; verify publisher region during source strengthening."
     }
   ],
   "provenance": {
@@ -285,11 +287,25 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（critical-care視角，L2）：初審revise，修正後複審pass。補疼痛/尿滯留處理、dexmedetomidine 評估、避免常規抗精神病藥與 benzodiazepine。來源判斷：NICE 譫妄指引對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
   },
   "scoring": {
     "actionPoints": 100
-  }
+  },
+  "difficultyLevel": "L2",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "neurology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

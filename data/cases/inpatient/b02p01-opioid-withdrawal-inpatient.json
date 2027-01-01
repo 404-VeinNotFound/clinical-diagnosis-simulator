@@ -1,0 +1,277 @@
+{
+  "id": "b02p01-opioid-withdrawal-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "長期止痛藥住院後疼痛與戒斷",
+  "chiefComplaint": "60歲男性長期服用鴉片類止痛藥，因肺炎住院後藥物被停，出現疼痛、焦躁、腹瀉。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "pharmacy",
+    "pain-medicine",
+    "psychiatry"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "鴉片類戒斷",
+    "疼痛管理",
+    "用藥安全"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      80
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病房中他要求止痛藥，團隊擔心成癮而猶豫。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        95,
+        120
+      ],
+      "sbp": [
+        140,
+        165
+      ],
+      "dbp": [
+        85,
+        105
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "全身痠痛、焦躁、流淚流鼻水、腹瀉、失眠。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "住院後止痛藥被停第二天出現。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "慢性背痛長期鴉片類藥物，肺炎住院。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無酒精濫用。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "咳嗽改善，無發燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快、血壓偏高，肺部囉音減少。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，腸音活躍。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，焦躁不安，瞳孔放大。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚冒汗、起雞皮疙瘩。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p01-opioid-withdrawal-inpatient-d1",
+      "name": "敗血症惡化",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-opioid-withdrawal-inpatient-d2",
+      "name": "酒精戒斷",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-opioid-withdrawal-inpatient-d3",
+      "name": "甲狀腺風暴",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-opioid-withdrawal-inpatient-d4",
+      "name": "腸胃炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p01-opioid-withdrawal-inpatient-dx",
+    "name": "長期鴉片類藥物住院戒斷與疼痛衝突",
+    "englishName": "Inpatient opioid withdrawal and pain management conflict",
+    "keyClues": [
+      "長期使用後突然停藥出現戒斷症狀",
+      "疼痛未控制與戒斷互相加重",
+      "不可突然停藥或快速減量"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "用藥史核對",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "長期規律使用，生理依賴已形成。",
+      "interpretation": "突然停藥造成戒斷。"
+    },
+    {
+      "id": "test-2",
+      "name": "戒斷嚴重度評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "症狀符合鴉片類戒斷。",
+      "interpretation": "指導治療與監測。"
+    },
+    {
+      "id": "test-3",
+      "name": "感染評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "發炎指標下降。",
+      "interpretation": "肺炎改善，症狀非感染惡化為主。"
+    },
+    {
+      "id": "test-4",
+      "name": "疼痛評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "背痛與戒斷痛感放大。",
+      "interpretation": "需多模式止痛。"
+    },
+    {
+      "id": "test-5",
+      "name": "共用鎮靜藥核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "同時使用安眠藥。",
+      "interpretation": "合併鎮靜增加呼吸抑制風險。"
+    },
+    {
+      "id": "test-6",
+      "name": "心理狀態評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "焦慮、無助感，無自傷意念。",
+      "interpretation": "戒斷與疼痛影響情緒。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "恢復適當鴉片類藥物或依專科建議轉換治療，避免突然停藥，之後再緩慢減量計畫",
+      "多模式止痛：非藥物、非鴉片類藥物與復健",
+      "避免酒精、苯二氮平類與gabapentinoid等鎮靜藥物併用加重呼吸抑制，監測呼吸"
+    ],
+    "disposition": "留在病房監測，疼痛與戒斷穩定後出院並安排門診減量計畫。",
+    "avoid": [
+      "避免以懲罰方式突然停藥",
+      "避免只加鎮靜藥壓制焦躁",
+      "避免出院無止痛與減量計畫"
+    ],
+    "consultation": [
+      "疼痛科",
+      "藥師",
+      "精神科/成癮團隊"
+    ],
+    "followUp": [
+      "門診緩慢減量與功能目標追蹤",
+      "慢性疼痛復健與心理支持"
+    ],
+    "redFlags": [
+      "呼吸抑制、意識改變",
+      "疼痛失控或自傷意念",
+      "發燒呼吸惡化"
+    ]
+  },
+  "explanation": "生理依賴不等於成癮行為；住院突然停用鴉片類藥物會造成戒斷與疼痛失控，安全做法是維持、轉換與緩慢減量並避免鎮靜藥疊加。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "醫師為非癌症慢性頑固性疼痛病人長期處方成癮性麻醉藥品使用指引暨管理注意事項",
+      "publisher": "衛生福利部食品藥物管理署（馬偕紀念醫院轉載）",
+      "url": "https://www.hc.mmh.org.tw/upload/doc/56/35.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (家醫／疼痛／成癮 perspective; not human review): revise→pass. 來源為泛用風險溝通文件；換食藥署長期成癮性麻醉藥品使用指引。生理依賴不等於成癮、恢復/轉換基礎劑量後緩慢減量、多模式止痛與鎮靜疊加警示正確。Difficulty L2 / family-medicine appropriate."
+  }
+}

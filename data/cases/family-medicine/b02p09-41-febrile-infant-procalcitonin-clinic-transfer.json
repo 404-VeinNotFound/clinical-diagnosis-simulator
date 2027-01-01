@@ -1,0 +1,276 @@
+{
+  "id": "b02p09-41-febrile-infant-procalcitonin-clinic-transfer",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "五個月嬰兒發燒吃奶變差",
+  "chiefComplaint": "發燒38.9°C、吃奶減少、哭鬧不安，診所檢驗降鈣素原偏高。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "pediatrics",
+    "infectious-disease",
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "atypical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "嬰兒發燒",
+    "降鈣素原",
+    "嚴重細菌感染"
+  ],
+  "patient": {
+    "ageRange": [
+      0,
+      1
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家醫門診嬰兒發燒、活動力下降，家屬詢問能否回家觀察。",
+    "vitals": {
+      "temp": [
+        38.5,
+        39.8
+      ],
+      "hr": [
+        160,
+        190
+      ],
+      "sbp": [
+        70,
+        100
+      ],
+      "dbp": [
+        40,
+        65
+      ],
+      "spo2": [
+        94,
+        99
+      ],
+      "rr": [
+        40,
+        60
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "發燒、哭鬧、吃奶量減半，尿量減少。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "昨晚開始，退燒藥效果短。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "足月出生，疫苗按時。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "哥哥感冒。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無咳嗽流鼻水明顯，無皮疹。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "發燒、心跳快、呼吸快。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，囟門平坦。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒，哭聲弱。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無紫斑，微血管回填稍慢。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p09-41-febrile-infant-procalcitonin-clinic-transfer-d1",
+      "name": "泌尿道感染",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-41-febrile-infant-procalcitonin-clinic-transfer-d2",
+      "name": "菌血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-41-febrile-infant-procalcitonin-clinic-transfer-d3",
+      "name": "腦膜炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-41-febrile-infant-procalcitonin-clinic-transfer-d4",
+      "name": "病毒感染",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p09-41-febrile-infant-procalcitonin-clinic-transfer-diagnosis",
+    "name": "嬰兒發燒疑似嚴重細菌感染需轉診評估",
+    "englishName": "Febrile infant with suspected serious bacterial infection requiring referral",
+    "keyClues": [
+      "五個月嬰兒發燒合併吃奶差與活動力下降",
+      "降鈣素原偏高支持細菌感染但不能單獨決定",
+      "需尿液、血液培養與急診評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "生命徵象與灌流評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "發燒、心跳呼吸快、回填稍慢。",
+      "interpretation": "需緊急轉診。"
+    },
+    {
+      "id": "test-2",
+      "name": "降鈣素原與CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "降鈣素原偏高，CRP上升。",
+      "interpretation": "支持細菌感染風險，但不取代培養與臨床評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "尿液分析與培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白血球酯酶陽性，培養送檢。",
+      "interpretation": "泌尿道感染常見來源。"
+    },
+    {
+      "id": "test-4",
+      "name": "血液培養與全血球",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "培養送檢，白血球上升。",
+      "interpretation": "菌血症評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "血糖與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "血糖正常，輕度脫水。",
+      "interpretation": "支持治療依據。"
+    },
+    {
+      "id": "test-6",
+      "name": "疫苗與接觸史核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "疫苗按時，兄長感冒。",
+      "interpretation": "仍不能排除嚴重細菌感染。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即轉急診，途中監測體溫、呼吸與灌流",
+      "不以單一降鈣素原決定回家或抗生素，依嬰兒整體狀態處置",
+      "給予退燒與水分支持，避免延誤培養與抗生素評估"
+    ],
+    "disposition": "救護或家屬立即送急診，預期住院評估。",
+    "avoid": [
+      "避免只因降鈣素原不高就回家觀察活動力差的嬰兒",
+      "避免等待門診培養結果才轉診"
+    ],
+    "consultation": [
+      "小兒科",
+      "小兒重症",
+      "感染科"
+    ],
+    "followUp": [
+      "培養結果與抗生素調整",
+      "疫苗與發燒衛教"
+    ],
+    "redFlags": [
+      "呼吸困難或血氧下降",
+      "意識變差、囟門膨出",
+      "尿量減少或紫斑"
+    ]
+  },
+  "explanation": "嬰兒發燒合併吃奶差與活動力下降時，降鈣素原只能輔助風險評估；轉診、培養與整體臨床狀態決定處置。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Application of procalcitonin in pediatric emergency and critical care settings",
+      "publisher": "Taiwan Society of Pediatric Emergency Medicine / Pediatrics & Neonatology",
+      "url": "https://www.pediatr-neonatol.com/article/S1875-9572(26)00143-9/fulltext",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review（not human review）: revise→pass。2026台灣小兒急重症降鈣素原共識經查證真實且直接對應保留；降鈣素原／CRP由essential降useful，轉診決策以臨床狀態為準、不因檢驗延誤。L3重症適當。"
+  }
+}

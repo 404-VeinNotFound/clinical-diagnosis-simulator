@@ -1,0 +1,277 @@
+{
+  "id": "b02p09-21-refractory-vf-hyperkalemia-dialysis",
+  "version": 1,
+  "setting": "emergency",
+  "title": "透析病人心室顫動電擊後仍復發",
+  "chiefComplaint": "洗腎日未到院，家中倒地無脈搏，急救中反覆心室顫動。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "nephrology",
+    "cardiology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心室顫動",
+    "高血鉀",
+    "高級救命術"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      80
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "末期腎臟病病人到院前心跳停止，CPR與電擊持續中。",
+    "vitals": {
+      "temp": [
+        35.5,
+        37
+      ],
+      "hr": [
+        0,
+        40
+      ],
+      "sbp": [
+        0,
+        60
+      ],
+      "dbp": [
+        0,
+        40
+      ],
+      "spo2": [
+        70,
+        95
+      ],
+      "rr": [
+        0,
+        12
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "倒地前胸悶無力，之後無反應無脈搏。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "錯過兩次透析，近一天尿量極少。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "末期腎臟病、心衰竭。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無毒品或新藥物暴露。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "家屬立即CPR並使用AED。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "無脈搏，CPR中，瞳孔放大。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無明顯異常。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識昏迷。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚冰冷，無外傷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p09-21-refractory-vf-hyperkalemia-dialysis-d1",
+      "name": "急性心肌梗塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-21-refractory-vf-hyperkalemia-dialysis-d2",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-21-refractory-vf-hyperkalemia-dialysis-d3",
+      "name": "藥物中毒",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-21-refractory-vf-hyperkalemia-dialysis-d4",
+      "name": "低體溫",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p09-21-refractory-vf-hyperkalemia-dialysis-diagnosis",
+    "name": "高血鉀相關難治性心室顫動心跳停止",
+    "englishName": "Refractory ventricular fibrillation cardiac arrest associated with hyperkalemia",
+    "keyClues": [
+      "透析延誤與高血鉀背景",
+      "反覆VF對電擊與腎上腺素反應差",
+      "需同時CPR、除顫與高血鉀治療"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "心電圖監測",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "反覆心室顫動，電擊後短暫有組織節律。",
+      "interpretation": "持續高品質CPR與除顫。"
+    },
+    {
+      "id": "test-2",
+      "name": "床邊血氣與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鉀7.2 mmol/L，嚴重酸中毒。",
+      "interpretation": "高血鉀是可逆原因需立即治療。"
+    },
+    {
+      "id": "test-3",
+      "name": "血糖與鈣離子",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血糖正常，鈣偏低。",
+      "interpretation": "鈣劑可穩定心肌膜。"
+    },
+    {
+      "id": "test-4",
+      "name": "床邊超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心臟活動弱，無心包填塞。",
+      "interpretation": "排除填塞並評估ROSC。"
+    },
+    {
+      "id": "test-5",
+      "name": "肌鈣蛋白與心電圖（ROSC後）",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "待循環恢復後評估。",
+      "interpretation": "排除心肌梗塞需在ROSC後。"
+    },
+    {
+      "id": "test-6",
+      "name": "透析史與用藥核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "錯過透析並服用保鉀藥物。",
+      "interpretation": "緊急透析或連續腎替代治療評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "持續高品質CPR、除顫與腎上腺素，依ALS流程給予抗心律不整藥",
+      "給予鈣劑與胰島素葡萄糖等高血鉀治療（碳酸氫鈉僅限嚴重酸血症時依ALS判斷，非常規）並安排緊急透析評估",
+      "ROSC後立即評估冠心症、血氧、血壓與體溫管理"
+    ],
+    "disposition": "加護病房，腎臟科與心臟科共同照護。",
+    "avoid": [
+      "避免中斷CPR等待檢驗結果",
+      "避免只反覆電擊不處理高血鉀",
+      "避免ROSC後過度氧合或低血壓"
+    ],
+    "consultation": [
+      "重症醫學",
+      "腎臟科",
+      "心臟科"
+    ],
+    "followUp": [
+      "神經預後評估與透析計畫",
+      "心臟影像與次級預防"
+    ],
+    "redFlags": [
+      "再次心跳停止",
+      "血鉀或酸中毒惡化",
+      "血壓無法維持"
+    ]
+  },
+  "explanation": "難治性VF需在ALS流程中尋找可逆原因；透析延誤合併高血鉀時，除顫與降鉀、透析評估必須並行。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2020 Korean Guidelines for Cardiopulmonary Resuscitation. Part 4. Adult advanced life support",
+      "publisher": "Korean Society of Emergency Medicine / Clinical and Experimental Emergency Medicine",
+      "url": "https://ceemjournal.org/journal/view.php?doi=10.15441/ceem.21.023",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review（not human review）: revise→pass。原2015韓國ACLS舊且共用，換2020韓國CPR指引成人高級救命術；碳酸氫鈉改為非常規、僅嚴重酸血症依ALS判斷。CPR／除顫、鈣劑降鉀與透析評估並行正確，L3急診適當。"
+  }
+}

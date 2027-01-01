@@ -1,0 +1,277 @@
+{
+  "id": "b02p06-uc-biologic-screening",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "腸炎要打生物製劑，先做哪些檢查",
+  "chiefComplaint": "潰瘍性結腸炎反覆血便，門診討論生物製劑前篩檢。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "pharmacy"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "chronic-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "潰瘍性結腸炎",
+    "生物製劑",
+    "感染篩檢"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      55
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家醫門診協調轉介，病患擔心感染與疫苗問題。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        76,
+        100
+      ],
+      "sbp": [
+        108,
+        132
+      ],
+      "dbp": [
+        64,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        13,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "血便腹瀉每日六次，類固醇減量就復發。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "體重下降，無發燒或劇烈腹痛。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "未接種流感與肺炎鏈球菌疫苗。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "家人曾肺結核。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無黃疸或肝病史。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "輕度蒼白，腹部輕壓痛。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "無腹膜徵象。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "口腔無潰瘍，肛門無瘻管。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "生命徵象穩定。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p06-uc-biologic-screening-d1",
+      "name": "困難梭菌感染",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-uc-biologic-screening-d2",
+      "name": "克隆氏症",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p06-uc-biologic-screening-d3",
+      "name": "感染性結腸炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-uc-biologic-screening-d4",
+      "name": "大腸癌",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p06-uc-biologic-screening-dx",
+    "name": "潰瘍性結腸炎生物製劑前感染篩檢",
+    "englishName": "Pre-biologic infection screening in ulcerative colitis",
+    "keyClues": [
+      "中重度潰瘍性結腸炎傳統治療不足",
+      "生物製劑前需篩檢結核與B肝",
+      "疫苗時機需在免疫抑制前規劃"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "大腸鏡與切片",
+      "category": "endoscopy",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "連續性結腸發炎，符合潰瘍性結腸炎。",
+      "interpretation": "確認疾病範圍與嚴重度。"
+    },
+    {
+      "id": "test-2",
+      "name": "糞便困難梭菌與培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "陰性。",
+      "interpretation": "排除感染加重。"
+    },
+    {
+      "id": "test-3",
+      "name": "結核IGRA與胸部X光",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "IGRA陽性，X光無活動性病灶。",
+      "interpretation": "潛伏結核需預防治療。"
+    },
+    {
+      "id": "test-4",
+      "name": "HBsAg、anti-HBc、HCV、HIV",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "HBsAg陰性、anti-HBc陽性。",
+      "interpretation": "需B肝再活化預防評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "CBC、CRP、糞便鈣衛蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "發炎指標上升，輕度貧血。",
+      "interpretation": "追蹤治療反應。"
+    },
+    {
+      "id": "test-6",
+      "name": "疫苗紀錄核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "缺流感、肺炎鏈球菌與帶狀疱疹疫苗。",
+      "interpretation": "免疫抑制前安排非活性疫苗。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "胃腸科啟動生物製劑前完成結核、B肝等篩檢並處理潛伏感染",
+      "安排非活性疫苗，避免免疫抑制期間活性疫苗",
+      "訂定感染警訊與疾病活動追蹤計畫",
+      "潛伏結核治療與HBV預防／監測依選定藥物風險分層（尤其抗TNF與其他機轉不同），疫苗優先不活化／重組型並避開免疫抑制期間活疫苗"
+    ],
+    "disposition": "門診與胃腸科共同照護；重度發作或中毒性巨腸轉急診住院。",
+    "avoid": [
+      "避免未篩檢就開始強免疫抑制",
+      "避免把感染性腹瀉誤認為單純發作加藥"
+    ],
+    "consultation": [
+      "胃腸科",
+      "感染科",
+      "藥師"
+    ],
+    "followUp": [
+      "糞便鈣衛蛋白與內視鏡追蹤",
+      "疫苗與感染篩檢結果追蹤"
+    ],
+    "redFlags": [
+      "大量血便、發燒或劇烈腹痛",
+      "腹脹嘔吐",
+      "咳嗽發燒或黃疸"
+    ]
+  },
+  "explanation": "生物製劑決策不只選藥，還包括結核、B肝與疫苗的時序安排，才能降低可預防感染。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Korean clinical practice guidelines on biologics and small molecules for moderate-to-severe ulcerative colitis",
+      "publisher": "Korean Association for the Study of Intestinal Diseases",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9911265/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI專家審核（非真人醫師、非人工醫學審核）2027-01-01。初審：revise→pass。專科視角：gastroenterology。依逐案表修正來源、難度／專科、檢查或處置精確度後複審。一致性、must-not-miss、洩漏、檢查、處置、五地區來源、難度專科與重複決策點複審通過。"
+  }
+}

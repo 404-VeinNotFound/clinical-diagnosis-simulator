@@ -1,0 +1,275 @@
+{
+  "id": "b02p04-01-ckd-primary-care",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "健檢腎功能逐年下降",
+  "chiefComplaint": "健檢說腎功能變差，最近腳踝腫、夜尿變多。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "family-medicine",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "screening",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "慢性腎臟病",
+    "基層照護",
+    "白蛋白尿"
+  ],
+  "patient": {
+    "ageRange": [
+      58,
+      72
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "基層門診追蹤健檢異常，需判斷腎病期別與轉介時機。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        76,
+        98
+      ],
+      "sbp": [
+        158,
+        186
+      ],
+      "dbp": [
+        92,
+        112
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "腳踝水腫傍晚較明顯，夜尿2次，無泡泡尿明顯增加。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "近兩年eGFR由68降至42 mL/min/1.73m²。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、第二型糖尿病，服用降壓與降糖藥，偶用止痛藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無中藥或保健品長期使用，無泌尿道感染。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無呼吸喘、胸痛或血尿。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，心肺無囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無膀胱脹。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無尿毒味。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "雙踝輕度凹陷性水腫，皮膚無疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p04-01-ckd-primary-care-d1",
+      "name": "急性腎損傷",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-01-ckd-primary-care-d2",
+      "name": "腎病症候群",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-01-ckd-primary-care-d3",
+      "name": "阻塞性腎病變",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p04-01-ckd-primary-care-d4",
+      "name": "心臟衰竭造成水腫",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p04-01-ckd-primary-care-diagnosis",
+    "name": "慢性腎臟病第三期基層照護與轉介時機評估",
+    "englishName": "Stage 3 chronic kidney disease: primary-care management and referral timing",
+    "keyClues": [
+      "eGFR持續下降超過三個月且合併白蛋白尿",
+      "高血壓與糖尿病為主要背景",
+      "需同時評估心血管風險與腎毒性藥物"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "eGFR與尿液白蛋白肌酸酐比",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "eGFR 42，UACR 180 mg/g，複測相近。",
+      "interpretation": "符合持續性腎功能下降合併白蛋白尿，需分期追蹤。"
+    },
+    {
+      "id": "test-2",
+      "name": "電解質、鈣磷與副甲狀腺素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鉀正常，磷與PTH略高。",
+      "interpretation": "評估礦物質骨病變與用藥安全。"
+    },
+    {
+      "id": "test-3",
+      "name": "血紅素與鐵蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "Hb 11.2 g/dL，鐵蛋白偏低。",
+      "interpretation": "貧血需區分鐵缺乏與腎性貧血。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "雙腎大小正常，無水腎。",
+      "interpretation": "不支持阻塞，仍需看皮質回音。"
+    },
+    {
+      "id": "test-5",
+      "name": "血糖與血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "HbA1c 7.8%，LDL偏高。",
+      "interpretation": "心腎風險需整合控制。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "偶用NSAID，ACE抑制劑劑量未調整。",
+      "interpretation": "腎毒性與高血鉀風險需監測。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "確認異常持續性並完成CKD分期與白蛋白尿分級",
+      "控制血壓、血糖與血脂，評估具腎保護效益藥物的適用性與監測計畫",
+      "停用或避免NSAID等腎毒性藥物，衛教低鹽與適當蛋白質攝取"
+    ],
+    "disposition": "留在基層規律追蹤；若eGFR快速下降、白蛋白尿大量或併發症難控制，轉腎臟科。",
+    "avoid": [
+      "避免只看單次肌酸酐就下診斷",
+      "避免未監測鉀與腎功能就調整腎素—血管張力素系統藥物"
+    ],
+    "consultation": [
+      "腎臟科",
+      "營養師",
+      "藥師"
+    ],
+    "followUp": [
+      "3個月內複查eGFR、UACR與鉀離子",
+      "年度評估心血管風險與疫苗接種"
+    ],
+    "redFlags": [
+      "尿量驟減或呼吸喘",
+      "血鉀上升、酸中毒或意識改變",
+      "血尿、泡泡尿快速增加或水腫惡化"
+    ]
+  },
+  "explanation": "CKD基層照護重點是確認持續性、依eGFR與白蛋白尿分級，並同時處理心血管風險與腎毒性暴露；轉介時機取決於下降速度與併發症，而非單一數值。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2025 Taiwan consensus recommendations for primary care of chronic kidney disease",
+      "publisher": "Taiwan Society of Nephrology / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41290499/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (腎臟／家醫 perspective; not human medical review): pass. eGFR 42持續下降+UACR 180分期、腎毒藥與轉介門檻正確，台灣基層CKD共識對應"
+  }
+}

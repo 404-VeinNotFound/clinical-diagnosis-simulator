@@ -1,0 +1,302 @@
+{
+  "id": "b01p09-07-ohca-vf-cpr-aed",
+  "version": 1,
+  "setting": "emergency",
+  "title": "突然倒地且無反應",
+  "chiefComplaint": "家人說他剛剛還在說話，突然倒下，叫不醒也摸不到脈搏。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "cardiology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心跳停止",
+    "CPR",
+    "去顫"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      75
+    ],
+    "sex": "male",
+    "background": [
+      "高血壓",
+      "吸菸史"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家人說他剛剛還在說話，突然倒下，叫不醒也摸不到脈搏。",
+    "vitals": {
+      "temp": [
+        35.8,
+        36.8
+      ],
+      "hr": [
+        0,
+        0
+      ],
+      "sbp": [
+        0,
+        0
+      ],
+      "dbp": [
+        0,
+        0
+      ],
+      "spo2": [
+        0,
+        0
+      ],
+      "rr": [
+        0,
+        0
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "倒地前曾抱怨胸悶，隨即失去反應。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數分鐘前突發，旁人已開始胸外按壓並使用AED。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓與吸菸史，近期活動時胸悶。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無外傷、溺水或藥物暴露史。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無抽搐持續、嘔吐或明顯出血。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "無自主呼吸與脈搏，正在接受CPR。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無明顯膨脹或外傷。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "昏迷，對疼痛無反應。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚蒼白濕冷，無明顯外傷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "asystole",
+      "name": "心搏停止（asystole）",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "無脈搏與無反應"
+      ],
+      "opposingFeatures": [
+        "監測波形為心室顫動而非平直線"
+      ]
+    },
+    {
+      "id": "pea",
+      "name": "無脈性電氣活動",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "無脈搏"
+      ],
+      "opposingFeatures": [
+        "波形非有組織節律"
+      ]
+    },
+    {
+      "id": "massive-stroke",
+      "name": "大面積中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "突發倒地"
+      ],
+      "opposingFeatures": [
+        "無脈搏指向心跳停止"
+      ]
+    },
+    {
+      "id": "seizure",
+      "name": "癲癇發作",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "突發倒地"
+      ],
+      "opposingFeatures": [
+        "無脈搏且監測顯示致命心律"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "vf-cardiac-arrest",
+    "name": "心室顫動導致心跳停止",
+    "englishName": "Ventricular fibrillation cardiac arrest",
+    "keyClues": [
+      "突發倒地、無反應且無脈搏",
+      "心電圖監測顯示心室顫動",
+      "需立即CPR與去顫"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "心電圖監測",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心室顫動。",
+      "interpretation": "可去顫節律，需立即電擊並持續CPR。"
+    },
+    {
+      "id": "test-2",
+      "name": "呼氣末二氧化碳",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "CPR期間可測得，趨勢上升。",
+      "interpretation": "評估按壓品質與自發循環恢復線索。"
+    },
+    {
+      "id": "test-3",
+      "name": "血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "未見低血糖。",
+      "interpretation": "排除可逆代謝原因。"
+    },
+    {
+      "id": "test-4",
+      "name": "血液氣體與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸上升，鉀需追蹤。",
+      "interpretation": "評估缺氧與可逆因素。"
+    },
+    {
+      "id": "test-5",
+      "name": "床邊心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "復甦間歇快速評估，無明顯心包填塞。",
+      "interpretation": "協助排除可逆原因但不中斷按壓。"
+    },
+    {
+      "id": "test-6",
+      "name": "恢復循環後心電圖",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "待自發循環恢復後立即檢查。",
+      "interpretation": "評估急性冠心症與再灌流需求。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "持續高品質胸外按壓，儘量減少中斷並輪替按壓者。",
+      "心室顫動立即去顫，依高級心臟救命術流程給藥與建立呼吸道。",
+      "同步尋找可逆原因，恢復循環後評估心導管與加護照護。"
+    ],
+    "disposition": "急診復甦後轉加護病房，心臟科共同照護。",
+    "consultation": [
+      "心臟內科",
+      "重症醫學科"
+    ],
+    "followUp": [
+      "評估神經預後與體溫管理。",
+      "完成冠心症與心律不整原因調查。"
+    ],
+    "redFlags": [
+      "反覆心室顫動或無法恢復循環",
+      "恢復循環後低血壓與缺氧"
+    ],
+    "avoid": [
+      "長時間中斷按壓做檢查",
+      "只給藥不去顫可電擊節律"
+    ]
+  },
+  "explanation": "突發無脈搏倒地且監測為心室顫動，存活關鍵是立即高品質CPR與早期去顫；復甦同時尋找可逆原因，恢復循環後再處理冠心症與腦保護。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2020 Korean Guidelines for Cardiopulmonary Resuscitation. Part 1. Update process and highlights",
+      "publisher": "Korean Society of Emergency Medicine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8171178/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（emergency視角，L1）：初審revise（鑑別改asystole避免與診斷重複），修正後重審pass。診斷由線索支持、鑑別含must-not-miss、處置與disposition安全、來源與診斷對應。非真人醫學審核。詳見docs/reviews/batch-01-part-09.md。"
+  }
+}

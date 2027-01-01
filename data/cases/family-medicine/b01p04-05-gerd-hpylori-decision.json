@@ -1,0 +1,298 @@
+{
+  "id": "b01p04-05-gerd-hpylori-decision",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "火燒心多年與胃幽門螺旋桿菌陽性",
+  "chiefComplaint": "吃完飯就火燒心、酸水上來，檢查說胃有細菌，擔心治療會更嚴重。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "胃食道逆流",
+    "幽門螺旋桿菌"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      65
+    ],
+    "sex": "female",
+    "background": [
+      "高血壓"
+    ],
+    "medications": [
+      "降壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "吃完飯就火燒心、酸水上來，檢查說胃有細菌，擔心治療會更嚴重。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        65,
+        90
+      ],
+      "sbp": [
+        115,
+        140
+      ],
+      "dbp": [
+        70,
+        90
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "胸骨後灼熱與酸逆流，夜間平躺加劇。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數年反覆，近月因壓力與晚餐較晚加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓；偶用 NSAID。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無菸酒過量；家人曾胃癌。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無吞嚥困難、嘔血、黑便或體重下降。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定，心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "上腹輕壓痛，無腹膜徵象。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "神經檢查正常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚正常，無蒼白。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "functional-dyspepsia",
+      "name": "功能性消化不良",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "上腹不適可見"
+      ],
+      "opposingFeatures": [
+        "典型逆流症狀較明顯"
+      ]
+    },
+    {
+      "id": "peptic-ulcer",
+      "name": "消化性潰瘍",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "上腹痛可見"
+      ],
+      "opposingFeatures": [
+        "疼痛以逆流為主且無出血"
+      ]
+    },
+    {
+      "id": "cardiac-ischemia",
+      "name": "心肌缺血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "胸口不適必須排除"
+      ],
+      "opposingFeatures": [
+        "與進食躺臥相關、無活動誘發症狀"
+      ]
+    },
+    {
+      "id": "eosinophilic-esophagitis",
+      "name": "嗜酸性食道炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "吞嚥問題可見"
+      ],
+      "opposingFeatures": [
+        "無食物卡住或過敏史"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "gerd-with-h-pylori",
+    "name": "胃食道逆流合併幽門螺旋桿菌感染",
+    "englishName": "Gastroesophageal reflux disease with Helicobacter pylori infection",
+    "keyClues": [
+      "餐後與躺下時火燒心、酸逆流",
+      "無吞嚥困難、體重下降等警訊",
+      "幽門螺旋桿菌檢測陽性"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "幽門螺旋桿菌檢測",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "糞便抗原陽性",
+      "interpretation": "支持感染，需確認治療後根除"
+    },
+    {
+      "id": "test-2",
+      "name": "血球",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無貧血",
+      "interpretation": "無出血警訊"
+    },
+    {
+      "id": "test-3",
+      "name": "上消化道內視鏡",
+      "category": "endoscopy",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "尚未安排，無警訊",
+      "interpretation": "有警訊或治療失敗時優先"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "正常",
+      "interpretation": "胸部不適時排除心臟來源"
+    },
+    {
+      "id": "test-5",
+      "name": "藥物檢視",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "偶用 NSAID",
+      "interpretation": "可能加重上消化道症狀"
+    },
+    {
+      "id": "test-6",
+      "name": "症狀與飲食紀錄",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "晚餐與平躺誘發",
+      "interpretation": "支持逆流機制"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "說明根除幽門螺旋桿菌的胃癌與潰瘍預防效益，並安排合併酸抑制的根除治療。",
+      "調整晚餐時間、體重、菸酒與 NSAID 使用，抬高床頭。",
+      "安排治療後根除確認與症狀追蹤。"
+    ],
+    "avoid": [
+      "不要因擔心逆流而無限期延後根除治療。",
+      "不要長期自行加倍酸抑制藥而未評估警訊。"
+    ],
+    "consultation": [
+      "腸胃肝膽科"
+    ],
+    "disposition": "門診治療與追蹤，出現警訊立即轉介內視鏡。",
+    "followUp": [
+      "根除確認檢測",
+      "逆流症狀與藥物減量計畫"
+    ],
+    "redFlags": [
+      "吞嚥困難或食物卡住",
+      "嘔血、黑便或貧血",
+      "持續嘔吐或體重下降"
+    ]
+  },
+  "explanation": "GERD 與幽門螺旋桿菌可共存；根除治療的長期效益通常大於逆流疑慮，但需同時處理生活因子、NSAID 與警訊評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Screening and eradication of Helicobacter pylori for gastric cancer prevention: Taipei Global Consensus II",
+      "publisher": "National Taiwan University Scholars",
+      "url": "https://scholars.lib.ntu.edu.tw/entities/publication/d75305f6-c7da-4a16-809b-6c3ac4838cd3",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (胃腸科 perspective; not human review): revise→pass. 來源出處與地區標示可疑且非指引；換台北全球共識 II。無警訊 GERD 合併 H. pylori，根除效益、確認根除與 NSAID 檢視正確。Difficulty L3 / gastroenterology appropriate."
+  }
+}

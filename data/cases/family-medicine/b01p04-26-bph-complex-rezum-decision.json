@@ -1,0 +1,305 @@
+{
+  "id": "b01p04-26-bph-complex-rezum-decision",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "攝護腺肥大合併抗凝與反覆滯留門診",
+  "chiefComplaint": "尿流很差、夜尿多次，曾尿不出來，又在吃抗凝血藥，擔心手術出血。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "urology",
+  "secondarySpecialties": [
+    "cardiology",
+    "medication-safety",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complex-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "攝護腺肥大",
+    "共享決策"
+  ],
+  "patient": {
+    "ageRange": [
+      70,
+      85
+    ],
+    "sex": "male",
+    "background": [
+      "心房顫動",
+      "糖尿病",
+      "慢性腎臟病"
+    ],
+    "medications": [
+      "抗凝血藥",
+      "攝護腺藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "尿流很差、夜尿多次，曾尿不出來，又在吃抗凝血藥，擔心手術出血。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        100
+      ],
+      "sbp": [
+        120,
+        145
+      ],
+      "dbp": [
+        70,
+        90
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "尿流細、排尿遲疑、夜尿、曾兩次尿滯留。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數年惡化，藥物效果有限且頭暈。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "心房顫動抗凝、糖尿病、慢性腎臟病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無血尿骨痛。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "便秘、睡眠受影響。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓穩定，心律不規則。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "下腹膀胱可觸及，殘尿感。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "神經正常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "prostate-cancer",
+      "name": "攝護腺癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "排尿症狀與 PSA 上升需排除"
+      ],
+      "opposingFeatures": [
+        "影像與檢查未見硬結節"
+      ]
+    },
+    {
+      "id": "neurogenic-bladder",
+      "name": "神經性膀胱",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "尿滯留可見"
+      ],
+      "opposingFeatures": [
+        "神經檢查正常"
+      ]
+    },
+    {
+      "id": "urethral-stricture",
+      "name": "尿道狹窄",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "尿流差可見"
+      ],
+      "opposingFeatures": [
+        "攝護腺體積與內視鏡評估不支持"
+      ]
+    },
+    {
+      "id": "overactive-bladder",
+      "name": "膀胱過動症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "夜尿急尿可見"
+      ],
+      "opposingFeatures": [
+        "殘尿與阻塞證據明顯"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "complex-bph-treatment-decision",
+    "name": "複雜良性攝護腺肥大治療決策",
+    "englishName": "Complex benign prostatic hyperplasia treatment decision",
+    "keyClues": [
+      "嚴重下泌尿道症狀與反覆滯留",
+      "攝護腺體積大",
+      "抗凝治療與麻醉風險使處置需共享決策"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "症狀評分與排尿日記",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "症狀嚴重，夜尿頻繁",
+      "interpretation": "治療目標量化"
+    },
+    {
+      "id": "test-2",
+      "name": "殘尿與尿流速",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "殘尿多，流速低",
+      "interpretation": "阻塞嚴重度"
+    },
+    {
+      "id": "test-3",
+      "name": "攝護腺體積影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "體積明顯增大",
+      "interpretation": "微創與手術選擇"
+    },
+    {
+      "id": "test-4",
+      "name": "腎功能尿液",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腎功能輕度異常，無感染",
+      "interpretation": "併發症評估"
+    },
+    {
+      "id": "test-5",
+      "name": "PSA 與癌症風險",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "輕升，需專科判讀",
+      "interpretation": "排除癌症"
+    },
+    {
+      "id": "test-6",
+      "name": "麻醉與抗凝評估",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "出血與中風風險並存",
+      "interpretation": "共享決策"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "泌尿科評估藥物、微創治療與手術的效益出血與麻醉風險。",
+      "與心臟科協調抗凝中斷計畫，不自行停藥。",
+      "處理便秘、夜間液體與跌倒風險，設定追蹤目標。"
+    ],
+    "avoid": [
+      "不要自行停抗凝血藥準備處置。",
+      "不要只看攝護腺大小決定治療。"
+    ],
+    "consultation": [
+      "泌尿科",
+      "心臟內科",
+      "麻醉科"
+    ],
+    "disposition": "門診共享決策，尿滯留或腎損傷時急診。",
+    "followUp": [
+      "症狀、殘尿與腎功能追蹤",
+      "治療後性功能與尿失禁諮詢"
+    ],
+    "redFlags": [
+      "完全尿不出或發燒",
+      "血尿血塊",
+      "腰痛或腎功能惡化"
+    ]
+  },
+  "explanation": "複雜 BPH 決策需整合症狀、殘尿、攝護腺體積、癌症風險、抗凝與麻醉風險，微創選項不適合所有體積與解剖。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Surgical Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline",
+      "publisher": "American Urological Association",
+      "url": "https://www.auanet.org/documents/guidelines/pdf/bph-surgical-management-2020.pdf",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (泌尿／心臟 perspective; not human review): revise→pass. 來源為 Rezum 會議摘要；換 AUA BPH 手術指引。大體積、反覆滯留、抗凝與麻醉風險共享決策使 L4 成立。Difficulty L4 / urology appropriate."
+  }
+}

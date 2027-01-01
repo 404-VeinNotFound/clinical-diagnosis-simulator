@@ -1,0 +1,311 @@
+{
+  "id": "b02p10-34-sepsis-fluid-overload-balance",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "敗血症輸液與心衰竭鬱血平衡",
+  "chiefComplaint": "「感染住院血壓低，給水後更喘，腳也腫，怎麼辦？」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "cardiology",
+    "nephrology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "敗血症",
+    "輸液",
+    "心衰竭"
+  ],
+  "patient": {
+    "ageRange": [
+      66,
+      86
+    ],
+    "sex": "any",
+    "background": [
+      "心臟衰竭",
+      "慢性腎臟病",
+      "泌尿道感染"
+    ],
+    "medications": [
+      "抗生素",
+      "利尿劑"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「感染住院血壓低，給水後更喘，腳也腫，怎麼辦？」",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.4
+      ],
+      "hr": [
+        112,
+        140
+      ],
+      "sbp": [
+        84,
+        108
+      ],
+      "dbp": [
+        48,
+        70
+      ],
+      "spo2": [
+        88,
+        94
+      ],
+      "rr": [
+        26,
+        36
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "發燒、喘加重、水腫、尿少。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "感染敗血症輸液後喘惡化。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "心衰竭腎病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "住院中。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "意識躁動，無胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "肺部囉音，頸靜脈怒張。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部輕脹。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "躁動嗜睡交替。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "下肢水腫，皮膚濕冷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "cardiogenic-shock",
+      "name": "心因性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘水腫血壓低"
+      ],
+      "opposingFeatures": [
+        "感染發燒支持敗血症並存"
+      ]
+    },
+    {
+      "id": "ards",
+      "name": "急性呼吸窘迫症候群",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低氧喘"
+      ],
+      "opposingFeatures": [
+        "感染來源與鬱血需鑑別"
+      ]
+    },
+    {
+      "id": "pe",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘血壓低"
+      ],
+      "opposingFeatures": [
+        "發燒水腫較指向感染鬱血"
+      ]
+    },
+    {
+      "id": "pneumonia",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒喘囉音"
+      ],
+      "opposingFeatures": [
+        "泌尿感染與鬱血可並存"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "septic-shock-fluid-balance",
+    "name": "敗血性休克合併輸液鬱血平衡決策",
+    "englishName": "Septic shock with fluid overload balance",
+    "keyClues": [
+      "感染發燒血壓低",
+      "輸液後喘水腫加重",
+      "心腎共病"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "乳酸與灌流評估",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸上升，尿少皮膚濕冷。",
+      "interpretation": "休克嚴重度。"
+    },
+    {
+      "id": "test-2",
+      "name": "培養與感染來源",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血液尿液培養送檢。",
+      "interpretation": "抗生素與來源控制。"
+    },
+    {
+      "id": "test-3",
+      "name": "肺部超音波影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肺鬱血與浸潤需判讀。",
+      "interpretation": "輸液反應評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "心臟超音波評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心功能下降，充盈壓高。",
+      "interpretation": "升壓與利尿決策。"
+    },
+    {
+      "id": "test-5",
+      "name": "腎功能電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升，鉀待查。",
+      "interpretation": "器官損傷。"
+    },
+    {
+      "id": "test-6",
+      "name": "輸液反應性評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "被動抬腿與血壓尿量反應有限。",
+      "interpretation": "避免盲目大量輸液。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "早期抗生素、培養與來源控制，升壓藥評估不延誤。",
+      "小量輸液並頻繁再評估 喘、氧合、尿量與灌流，鬱血時調整利尿與通氣支持。",
+      "加護監測乳酸、血壓、氧合與腎功能。",
+      "平均動脈壓目標約 ≥65 mmHg；輸液反應有限或肺鬱血加重時及早以周邊靜脈去甲腎上腺素橋接，不等待中心靜脈導管。",
+      "檢查尿管通暢與泌尿道阻塞，必要時影像與引流來源控制；平衡晶體液小量挑戰並反覆評估氧合、尿量與乳酸。"
+    ],
+    "avoid": [
+      "不要固定大量輸液不看肺鬱血。",
+      "不要因心衰竭就完全不復甦休克。"
+    ],
+    "consultation": [
+      "重症醫學科",
+      "感染科",
+      "心臟內科",
+      "腎臟科"
+    ],
+    "disposition": "加護病房監測休克與呼吸。",
+    "followUp": [
+      "每日輸液平衡與體重。",
+      "追蹤乳酸腎功能。"
+    ],
+    "redFlags": [
+      "血壓持續低",
+      "氧合惡化",
+      "意識惡化"
+    ]
+  },
+  "explanation": "敗血症合併心腎共病的決策是抗生素來源控制與升壓評估，同時小量輸液頻繁評估鬱血，避免盲目大量輸液。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Controversies in Surviving Sepsis Campaign Sepsis Bundles",
+      "publisher": "Taiwan Society of Critical Care Medicine",
+      "url": "https://www.tsccm.org.tw/od/Elearning/e_l/980321/04.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2027-01-01",
+      "notes": "支持本案「敗血性休克合併輸液鬱血平衡決策」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。補MAP目標、周邊去甲腎上腺素橋接、泌尿阻塞來源控制與小量輸液反覆評估；台灣重症來源主題直接但年代較舊，已註明限制，L3適當。 Not human-reviewed."
+  }
+}

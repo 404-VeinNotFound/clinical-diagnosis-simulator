@@ -1,0 +1,306 @@
+{
+  "id": "b01p05-002",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院中疲倦、食慾差與腎功能異常",
+  "chiefComplaint": "「最近很累、沒胃口，抽血說腎功能不好。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "cardiology",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "慢性腎臟病",
+    "貧血",
+    "代謝性酸中毒",
+    "高血壓"
+  ],
+  "patient": {
+    "ageRange": [
+      62,
+      78
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "糖尿病",
+      "長期慢性腎臟病追蹤"
+    ],
+    "medications": [
+      "降血壓藥",
+      "降血糖藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「最近很累、沒胃口，抽血說腎功能不好。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        76,
+        96
+      ],
+      "sbp": [
+        142,
+        162
+      ],
+      "dbp": [
+        80,
+        94
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "數月來疲倦、食慾下降與活動耐受度變差，無急性胸痛或呼吸困難。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "腎功能在過去一年逐漸下降，近期無明顯尿量驟減。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓與糖尿病多年，偶爾自行服用止痛藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒、血尿、皮疹或新藥暴露。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "夜間需起床排尿，雙腳傍晚輕微水腫，無泡泡尿明顯增加。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，心肺聽診大致正常，無肺水腫徵象。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無壓痛，膀胱未脹大。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，反應稍慢但無局灶缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "結膜略蒼白，雙踝輕度水腫，無皮疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "acute-kidney-injury",
+      "name": "急性腎損傷",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "肌酸酐上升且疲倦食慾差"
+      ],
+      "opposingFeatures": [
+        "與一年前相比呈緩慢進展，腎臟偏小且有慢性併發症"
+      ]
+    },
+    {
+      "id": "heart-failure",
+      "name": "心臟衰竭",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "疲倦、水腫與高血壓可相符"
+      ],
+      "opposingFeatures": [
+        "無端坐呼吸、頸靜脈怒張或肺囉音，腎臟異常更突出"
+      ]
+    },
+    {
+      "id": "hypothyroidism",
+      "name": "甲狀腺功能低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "疲倦、食慾與活動力下降可相符"
+      ],
+      "opposingFeatures": [
+        "同時有長期腎功能下降、貧血與酸中毒"
+      ]
+    },
+    {
+      "id": "multiple-myeloma-kidney",
+      "name": "多發性骨髓瘤相關腎病變",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "年長者貧血與腎功能異常需考慮"
+      ],
+      "opposingFeatures": [
+        "無骨痛、高血鈣或明顯蛋白尿差距，仍需依風險排除"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "ckd-stage-4-complications",
+    "name": "慢性腎臟病第四期合併貧血與代謝性酸中毒",
+    "englishName": "Stage 4 chronic kidney disease with anemia and metabolic acidosis",
+    "keyClues": [
+      "腎功能長期逐步下降而非單次急性變化",
+      "貧血、碳酸氫根下降與鈣磷異常符合慢性腎臟病併發症",
+      "尿白蛋白增加且腎臟超音波偏小"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "肌酸酐、估算腎絲球過濾率與既往趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "估算腎絲球過濾率落在第四期範圍，且過去一年逐步下降。",
+      "interpretation": "趨勢比單一數值更能區分慢性進展與急性損傷。"
+    },
+    {
+      "id": "test-2",
+      "name": "尿白蛋白／肌酸酐比與尿液常規",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白蛋白尿增加，沉渣無活動性圓柱體。",
+      "interpretation": "用於腎臟風險分層與病因評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "電解質、碳酸氫根、鈣磷與副甲狀腺素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "碳酸氫根偏低，磷與副甲狀腺素上升，鉀需追蹤。",
+      "interpretation": "辨認需要處理的慢性腎臟病併發症。"
+    },
+    {
+      "id": "test-4",
+      "name": "血球計數、鐵蛋白與轉鐵蛋白飽和度",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "正球性貧血，鐵儲存偏低至正常。",
+      "interpretation": "先排除缺鐵與出血，再評估腎性貧血治療。"
+    },
+    {
+      "id": "test-5",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "雙腎體積偏小、皮質變薄，無阻塞。",
+      "interpretation": "支持慢性化並排除尿路阻塞。"
+    },
+    {
+      "id": "test-6",
+      "name": "心電圖與血壓紀錄",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "左心室肥厚線索，無高血鉀典型變化。",
+      "interpretation": "評估心血管風險與電解質影響。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "核對所有藥物與腎功能劑量需求，停用或避免腎毒性藥物。",
+      "處理酸中毒、鉀、容量與血壓，並評估貧血及礦物質骨病變。",
+      "安排腎臟科、營養師與糖尿病／心血管風險共同照護。"
+    ],
+    "avoid": [
+      "避免非類固醇消炎止痛藥、脫水與不必要顯影劑。",
+      "避免只依單次肌酸酐就判定透析需求。"
+    ],
+    "consultation": [
+      "腎臟科",
+      "營養師"
+    ],
+    "disposition": "住院評估穩定後出院，門診密切追蹤。",
+    "followUp": [
+      "定期追蹤腎功能、尿白蛋白、鉀、碳酸氫根與血紅素。",
+      "討論腎臟替代治療教育與疫苗、心血管預防。"
+    ],
+    "redFlags": [
+      "呼吸困難或肺水腫",
+      "高血鉀、嚴重酸中毒或意識改變",
+      "尿量驟減、血尿或發燒"
+    ]
+  },
+  "explanation": "長期腎功能逐步下降，合併貧血、酸中毒、鈣磷與副甲狀腺異常，是慢性腎臟病進展至後期併發症的典型組合。照護重點在延緩進展、處理併發症、調整藥物並提前規劃追蹤。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "KDIGO 2024 clinical practice guideline on evaluation and management of chronic kidney disease: A primer",
+      "publisher": "KDIGO / American Journal of Health-System Pharmacy (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158546/",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 長期趨勢+貧血/酸中毒/鈣磷異常符合 CKD4 併發症；排 AKI/骨髓瘤。修正/問題：ERA 指引總覽頁過泛，換 KDIGO 2024 CKD 指引；難度 L1→L2（多重併發症）。來源：換後直接對應。Not human-reviewed."
+  }
+}

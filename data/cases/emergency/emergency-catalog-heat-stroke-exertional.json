@@ -30,7 +30,7 @@
     "initial": "年輕成人在高溫下長跑後意識混亂、皮膚乾熱，核心體溫超過40°C，緊急送醫。",
     "vitals": {
       "temp": [
-        40.0,
+        40,
         41.5
       ],
       "hr": [
@@ -77,7 +77,7 @@
         "id": "h4",
         "label": "伴隨症狀",
         "cost": 5,
-        "result": "頭痛、噁心、肌肉痠痛，尿色變深，汗量減少。"
+        "result": "頭痛、噁心、肌肉痠痛，尿色變深；仍有出汗（勞力型中暑不一定無汗）。"
       },
       {
         "id": "h5",
@@ -97,7 +97,7 @@
         "id": "e2",
         "label": "皮膚檢查",
         "cost": 10,
-        "result": "皮膚乾熱潮紅，汗液少。"
+        "result": "皮膚乾熱潮紅，汗液量不一，不能以有無出汗排除中暑。"
       },
       {
         "id": "e3",
@@ -212,12 +212,15 @@
     "immediate": [
       "立即快速降溫，優先評估冷水浸泡，目標儘速降低核心體溫",
       "維持ABC、監測核心體溫與心律，依灌流與電解質謹慎輸液",
-      "監測腎肝功能、凝血與CK，評估加護病房需求"
+      "監測腎肝功能、凝血與CK，評估加護病房需求",
+      "冷水浸泡為首選快速降溫，儘速降至約 38.6–39°C 後停止主動降溫避免過度低體溫；降溫與 ABC 並行，勿等待檢驗",
+      "抽搐或躁動依流程給 benzodiazepine 類藥物；評估橫紋肌溶解、DIC、急性腎肝損傷並補液監測尿量"
     ],
     "disposition": "住院至加護病房監測器官損傷",
     "avoid": [
       "勿僅給退燒藥處理高體溫",
-      "勿延誤降溫等待完整檢驗"
+      "勿延誤降溫等待完整檢驗",
+      "避免 acetaminophen/NSAID 退燒（無效且加重肝腎損傷）"
     ],
     "consultation": [
       "重症醫學科",
@@ -235,14 +238,14 @@
   "explanation": "高溫勞力後核心體溫>40°C合併中樞神經異常定義中暑，橫紋肌溶解與多器官損傷是主要風險。熱衰竭意識多清楚體溫較低；敗血症有感染源；甲狀腺風暴有甲狀腺病史與顫抖；藥物中毒需暴露史。立即快速降溫優先於完整檢查。",
   "sources": [
     {
-      "title": "炎熱高溫氣候 3字訣解渴又消暑",
-      "publisher": "衛生福利部國民健康署",
-      "url": "https://www.mohw.gov.tw/cp-16-74758-1.html",
-      "sourceRegion": "taiwan",
-      "country": "Taiwan",
+      "title": "Heat Stress: First Aid for Heat Illness",
+      "publisher": "Centers for Disease Control and Prevention / NIOSH",
+      "url": "https://www.cdc.gov/niosh/docs/2024-100/pdfs/2024-100.pdf",
+      "sourceRegion": "us",
+      "country": "United States",
       "evidenceType": "government",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創，正式發布前需人工核對來源適用性。"
+      "accessedAt": "2026-12-31",
+      "notes": "支持勞力型中暑快速冷水浸泡降溫；病例為合成原創。"
     }
   ],
   "provenance": {
@@ -251,9 +254,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（emergency視角，L4）：初審revise，修正後複審pass。專科 dermatology 改 emergency；修正無汗迷思；補冷水浸泡目標溫度與避免退燒藥；來源改 CDC/NIOSH。來源判斷：CDC/NIOSH 中暑急救對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L4",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "critical-care",
+    "nephrology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

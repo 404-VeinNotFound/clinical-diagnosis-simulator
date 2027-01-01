@@ -1,0 +1,305 @@
+{
+  "id": "b01p05-010",
+  "version": 1,
+  "setting": "emergency",
+  "title": "目擊下突然倒地且無脈搏",
+  "chiefComplaint": "「他剛剛還在說話，突然倒下去沒有反應。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "cardiology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心跳停止",
+    "心肺復甦",
+    "去顫",
+    "急救"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      75
+    ],
+    "sex": "male",
+    "background": [
+      "高血壓",
+      "吸菸史"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「他剛剛還在說話，突然倒下去沒有反應。」",
+    "vitals": {
+      "temp": [
+        36,
+        36.8
+      ],
+      "hr": [
+        0,
+        0
+      ],
+      "sbp": [
+        0,
+        0
+      ],
+      "dbp": [
+        0,
+        0
+      ],
+      "spo2": [
+        0,
+        0
+      ],
+      "rr": [
+        0,
+        0
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "在公共場所突然倒地，目擊者表示倒地前短暫胸悶。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "無反應且無正常呼吸，立即呼叫急救並開始壓胸。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓與吸菸史，無已知癲癇。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無外傷、溺水或藥物暴露資訊。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "自動體外去顫器提示需要電擊。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "無脈搏、無正常呼吸，壓胸進行中。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無明顯外傷。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "無反應，瞳孔對光反應遲鈍。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚蒼白偏冷，無明顯出血。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "pulseless-electrical-activity",
+      "name": "無脈搏電氣活動",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "心跳停止時必須依節律區分"
+      ],
+      "opposingFeatures": [
+        "監測顯示心室顫動而非有組織電氣活動"
+      ]
+    },
+    {
+      "id": "asystole",
+      "name": "心搏停止",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "無脈搏與無反應可相符"
+      ],
+      "opposingFeatures": [
+        "心電監測為可電擊的心室顫動"
+      ]
+    },
+    {
+      "id": "seizure-with-postictal-state",
+      "name": "癲癇發作後狀態",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "突然倒地可相符"
+      ],
+      "opposingFeatures": [
+        "無脈搏且監測證實心室顫動"
+      ]
+    },
+    {
+      "id": "syncope",
+      "name": "昏厥",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "突然倒地可相符"
+      ],
+      "opposingFeatures": [
+        "持續無反應、無脈搏與無正常呼吸不符合單純昏厥"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "vf-cardiac-arrest",
+    "name": "心室顫動導致的心跳停止",
+    "englishName": "Ventricular fibrillation cardiac arrest",
+    "keyClues": [
+      "目擊突然倒地、無反應且無脈搏",
+      "監測顯示心室顫動",
+      "需要立即心肺復甦與去顫"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "心律監測與去顫器判讀",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心室顫動。",
+      "interpretation": "可電擊節律需儘速去顫並減少壓胸中斷。"
+    },
+    {
+      "id": "test-2",
+      "name": "呼吸道、氧合與呼氣末二氧化碳監測",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "建立進階呼吸道後持續監測。",
+      "interpretation": "協助確認通氣與自發循環恢復線索。"
+    },
+    {
+      "id": "test-3",
+      "name": "血糖、電解質與血氣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "復甦中採檢，等待結果。",
+      "interpretation": "尋找可逆代謝原因。"
+    },
+    {
+      "id": "test-4",
+      "name": "12 導程心電圖（恢復循環後）",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "評估 ST 段上升或其他缺血變化。",
+      "interpretation": "決定緊急冠狀動脈處置路徑。"
+    },
+    {
+      "id": "test-5",
+      "name": "心臟超音波（不中斷壓胸下）",
+      "category": "bedside",
+      "priority": "optional",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "評估心包填塞、右心負荷或心臟活動。",
+      "interpretation": "只在不延誤壓胸與去顫時進行。"
+    },
+    {
+      "id": "test-6",
+      "name": "病史、用藥與可逆原因檢視",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "評估低氧、低血容、電解質、毒物與血栓等原因。",
+      "interpretation": "復甦同時系統性尋找病因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即高品質壓胸、儘速去顫並依急救流程給予藥物與呼吸道支持。",
+      "減少壓胸中斷，輪換壓胸者並持續監測節律。",
+      "恢復自發循環後穩定血壓氧合，評估緊急心導管與加護照護。"
+    ],
+    "avoid": [
+      "避免只做檢查而延誤壓胸或去顫。",
+      "避免在未確認脈搏與節律前停止復甦。"
+    ],
+    "consultation": [
+      "急診醫學科",
+      "心臟科",
+      "重症醫學科"
+    ],
+    "disposition": "急診復甦後轉加護病房。",
+    "followUp": [
+      "評估神經預後、心臟病因與植入式去顫器需求。",
+      "安排家屬溝通與復健評估。"
+    ],
+    "redFlags": [
+      "再次心律不整或血壓下降",
+      "缺氧、抽搐或意識未恢復",
+      "胸痛或心電圖缺血變化"
+    ]
+  },
+  "explanation": "目擊倒地、無脈搏且監測為心室顫動時，存活關鍵是立即高品質壓胸與儘速去顫。恢復循環後再系統性尋找冠狀動脈與其他可逆原因。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2020 American Heart Association Guidelines for CPR and ECC: Adult Basic and Advanced Life Support",
+      "publisher": "American Heart Association",
+      "url": "https://cpr.heart.org/-/media/cpr-files/resus-science/ecc-digital-digest/kj1457_2020_aha_guidelines_for_adult_aclsac.pdf",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 目擊倒地 VF；高品質壓胸、儘速去顫、ROSC 後找冠脈/可逆原因。修正/問題：來源為 CPR 指引 Part 1 總覽，換 AHA CPR/ECC 指引；難度 L1→L2。來源：換後直接對應。Not human-reviewed."
+  }
+}

@@ -4,7 +4,7 @@
   "setting": "inpatient",
   "title": "夜間端坐呼吸粉紅泡沫痰低血氧",
   "chiefComplaint": "半夜喘到坐起來，咳粉紅色泡沫痰。",
-  "difficulty": "intermediate",
+  "difficulty": "advanced",
   "targetRoles": [
     "physician",
     "nurse",
@@ -226,7 +226,8 @@
     "immediate": [
       "坐起、氧氣或非侵襲通氣支持",
       "利尿與血管擴張治療評估，監測血壓尿量",
-      "尋找並治療誘因如高血壓、缺血、心律不整"
+      "尋找並治療誘因如高血壓、缺血、心律不整",
+      "硝酸鹽類血管擴張劑使用前確認血壓與禁忌（如低血壓、右心室梗塞、近期 PDE5 抑制劑）"
     ],
     "disposition": "加護或高依賴病房監測",
     "avoid": [
@@ -250,13 +251,14 @@
   "explanation": "端坐呼吸、粉紅泡沫痰、雙側囉音、頸靜脈怒張與高血壓，指向急性心因性肺水腫呼吸衰竭。需與肺炎、ARDS、肺栓塞與氣喘區分。坐起、氧氣/非侵襲通氣、利尿血管擴張與治療誘因是重點。",
   "sources": [
     {
-      "title": "認識肺炎",
-      "publisher": "臺北榮民總醫院鳳林分院",
-      "url": "https://org.vghtpe.gov.tw:443/flvh/freePage/-1/15",
-      "sourceRegion": "taiwan",
-      "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+      "title": "Pulmonary Edema",
+      "publisher": "MSD Manual Professional Edition",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/pulmonary-edema",
+      "sourceRegion": "us",
+      "country": "United States",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-31",
+      "notes": "AI expert review 2026-12-31：來源與本案診斷、關鍵檢查及初始處置原則直接對應；病例為合成原創。"
     }
   ],
   "provenance": {
@@ -265,9 +267,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "notes": "AI expert review 2026-12-31（clinical_expert_reviewer skill，AI 專家角色、非真人醫師）：初審 revise——來源錯置（肺炎衛教）換肺水腫專文，專科改心臟，難度 L2→L3，補硝酸鹽禁忌，複審通過。。修正後複審 pass。",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "critical-care",
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

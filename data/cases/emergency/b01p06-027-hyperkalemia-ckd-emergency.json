@@ -1,0 +1,303 @@
+{
+  "id": "b01p06-027-hyperkalemia-ckd-emergency",
+  "version": 1,
+  "setting": "emergency",
+  "title": "腎病患者全身無力、心跳慢",
+  "chiefComplaint": "疲倦無力、噁心，心跳變慢",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "cardiology",
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "nephrology",
+    "hyperkalemia",
+    "chronic-kidney-disease"
+  ],
+  "patient": {
+    "ageRange": [
+      68,
+      78
+    ],
+    "sex": "female",
+    "background": [
+      "慢性腎臟病",
+      "高血壓"
+    ],
+    "medications": [
+      "降血壓藥",
+      "止痛藥",
+      "含鉀補充品"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "73歲女性慢性腎病，近期自行服用止痛藥與含鉀補充品。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        42,
+        56
+      ],
+      "sbp": [
+        132,
+        150
+      ],
+      "dbp": [
+        70,
+        86
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "全身無力、噁心"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數日逐漸加重"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "腎病、止痛藥與補充品"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒腹瀉"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "尿量減少，無胸痛"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳慢，肺部清澈"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，肌力下降"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "輕度水腫"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "hyperkalemia",
+      "name": "高血鉀症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腎病、無力、心跳慢、心電圖變化"
+      ],
+      "opposingFeatures": [
+        "需排除溶血假性上升"
+      ]
+    },
+    {
+      "id": "bradyarrhythmia",
+      "name": "緩脈心律不整",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "心跳慢無力"
+      ],
+      "opposingFeatures": [
+        "鉀明顯上升"
+      ]
+    },
+    {
+      "id": "uremia",
+      "name": "尿毒症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腎病噁心疲倦"
+      ],
+      "opposingFeatures": [
+        "心電圖指向高血鉀"
+      ]
+    },
+    {
+      "id": "hypothyroidism",
+      "name": "甲狀腺功能低下",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "疲倦心跳慢"
+      ],
+      "opposingFeatures": [
+        "急性無力與藥物誘因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hyperkalemia",
+    "name": "高血鉀症",
+    "englishName": "Hyperkalemia",
+    "keyClues": [
+      "慢性腎病",
+      "心電圖高尖T波",
+      "血鉀上升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "心電圖與持續監測",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "高尖T波與心跳慢",
+      "interpretation": "心臟毒性警訊"
+    },
+    {
+      "id": "test-2",
+      "name": "血鉀與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血鉀明顯上升，腎功能惡化",
+      "interpretation": "緊急治療依據"
+    },
+    {
+      "id": "test-3",
+      "name": "血氣分析",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "代謝性酸中毒",
+      "interpretation": "加重高血鉀"
+    },
+    {
+      "id": "test-4",
+      "name": "全血球與溶血評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無明顯溶血",
+      "interpretation": "排除假性高血鉀"
+    },
+    {
+      "id": "test-5",
+      "name": "藥物與飲食複核",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "含鉀補充品與腎毒性藥物",
+      "interpretation": "去除誘因"
+    },
+    {
+      "id": "test-6",
+      "name": "尿量與腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無阻塞",
+      "interpretation": "腎功能惡化原因"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "心電監測並依指引緊急降鉀與心臟膜穩定治療",
+      "停用含鉀與腎毒性藥物",
+      "會診腎臟科評估透析需求"
+    ],
+    "disposition": "住院監測或加護病房",
+    "consultation": [
+      "腎臟科",
+      "心臟科"
+    ],
+    "followUp": [
+      "鉀、腎功能與藥物清單追蹤"
+    ],
+    "avoid": [
+      "只等重抽血不監測心電圖",
+      "繼續含鉀補充品"
+    ],
+    "redFlags": [
+      "心律不整、意識改變",
+      "無尿或酸中毒加重"
+    ]
+  },
+  "explanation": "腎病患者無力心跳慢需立即檢查血鉀與心電圖，高血鉀可快速致命。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Expert consensus document on the management of hyperkalaemia in patients with cardiovascular disease treated with renin angiotensin aldosterone system inhibitors",
+      "publisher": "European Society of Cardiology Working Group on Cardiovascular Pharmacotherapy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29726985/",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. CKD+含鉀補充+NSAID、心跳慢高尖 T；心電監測、緊急降鉀、透析評估、排假性高血鉀。修正/問題：ERA 指引總覽頁過泛，換 ESC 高血鉀共識；難度上修。來源：換後直接對應。Not human-reviewed."
+  }
+}

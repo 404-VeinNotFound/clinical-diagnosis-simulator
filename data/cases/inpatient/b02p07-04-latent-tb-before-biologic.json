@@ -1,0 +1,274 @@
+{
+  "id": "b02p07-04-latent-tb-before-biologic",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "用生物製劑前結核檢驗陽性",
+  "chiefComplaint": "類風濕住院評估，IGRA陽性但無咳嗽，是否先治療潛伏結核。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "rheumatology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "screening",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "潛伏結核",
+    "IGRA",
+    "生物製劑"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      65
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "類風濕住院評估，IGRA陽性但無咳嗽，是否先治療潛伏結核。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "關節腫痛多年，準備升級生物製劑，篩檢IGRA陽性。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "無咳嗽、夜汗或體重下降。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "曾用methotrexate與低劑量類固醇，肝功能正常。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "父親曾患肺結核，童年同住。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒、咳血或淋巴結腫大。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定，肺部聽診清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無肝脾腫大。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，關節對稱腫脹。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無皮疹或淋巴結腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p07-04-latent-tb-before-biologic-d1",
+      "name": "活動性肺結核",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-04-latent-tb-before-biologic-d2",
+      "name": "非結核分枝桿菌感染",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p07-04-latent-tb-before-biologic-d3",
+      "name": "既往結核已治癒",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p07-04-latent-tb-before-biologic-d4",
+      "name": "IGRA偽陽性",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p07-04-latent-tb-before-biologic-dx",
+    "name": "生物製劑前潛伏結核感染之治療決策",
+    "englishName": "Latent tuberculosis infection before biologic therapy",
+    "keyClues": [
+      "IGRA陽性且胸部影像無活動性結核",
+      "計畫使用抗TNF生物製劑",
+      "無咳嗽、發燒或體重減輕"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "IGRA",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "陽性。",
+      "interpretation": "支持結核感染，需排除活動性疾病。"
+    },
+    {
+      "id": "test-2",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無浸潤、空洞或粟粒影。",
+      "interpretation": "不支持活動性肺結核。"
+    },
+    {
+      "id": "test-3",
+      "name": "活動性結核症狀與影像複核",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無咳嗽、發燒、夜汗或體重減輕，胸部影像無活動性病灶；無痰不常規誘痰。",
+      "interpretation": "不支持活動性結核，可進入潛伏結核治療評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "肝功能與全血球",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "正常。",
+      "interpretation": "可評估預防性治療安全性。"
+    },
+    {
+      "id": "test-5",
+      "name": "HIV與肝炎篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "陰性。",
+      "interpretation": "影響治療選擇與追蹤。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥與交互作用回顧",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無明顯與isoniazid/rifamycin衝突藥物。",
+      "interpretation": "可選擇適當療程。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先排除活動性結核，再開始潛伏結核預防性治療",
+      "與風濕科協調生物製劑啟動時機，通常於預防治療開始後依風險安排",
+      "衛教肝毒性症狀並監測肝功能與服藥順從性"
+    ],
+    "disposition": "住院評估完成後門診治療潛伏結核，生物製劑時機由感染科與風濕科共同決定。",
+    "avoid": [
+      "避免未排除活動性結核就單藥預防治療",
+      "避免IGRA陽性就永久禁止生物製劑"
+    ],
+    "consultation": [
+      "感染科",
+      "風濕免疫科",
+      "藥師"
+    ],
+    "followUp": [
+      "肝功能與症狀追蹤",
+      "預防治療開始後依感染/風濕科評估生物製劑啟動時機，不必等全療程完成"
+    ],
+    "redFlags": [
+      "咳嗽、發燒、夜汗或咳血",
+      "黃疸、噁心或右上腹痛",
+      "關節炎嚴重惡化"
+    ]
+  },
+  "explanation": "免疫抑制前IGRA陽性需先排除活動性結核，再給預防性治療並協調生物製劑時機，以降低再活化風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Diagnosis and Treatment of Latent Tuberculosis Infection in Adults in South Korea",
+      "publisher": "Korean Academy of Tuberculosis and Respiratory Diseases",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11704725/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer)"
+    ],
+    "notes": "AI expert review 2027-01-01: revise (over-testing, timing) fixed and re-reviewed, pass. See docs/reviews/batch-02-part-07.md. Not human-reviewed."
+  }
+}

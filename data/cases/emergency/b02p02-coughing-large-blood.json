@@ -1,0 +1,278 @@
+{
+  "id": "b02p02-coughing-large-blood",
+  "version": 1,
+  "setting": "emergency",
+  "title": "咳出大量鮮血呼吸喘",
+  "chiefComplaint": "支氣管擴張症患者咳出大量鮮血、呼吸喘。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "interventional-radiology",
+    "thoracic-surgery",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "大量咳血",
+    "支氣管動脈栓塞",
+    "氣道保護"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      80
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診請你同時保護氣道並安排止血。",
+    "vitals": {
+      "temp": [
+        36.8,
+        38.2
+      ],
+      "hr": [
+        104,
+        128
+      ],
+      "sbp": [
+        104,
+        132
+      ],
+      "dbp": [
+        62,
+        84
+      ],
+      "spo2": [
+        86,
+        93
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "支氣管擴張症多年，今日咳血數百毫升。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "呼吸喘、胸悶，仍持續咳血。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "服用抗血小板藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無嘔血、黑便。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "過去曾栓塞治療。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血氧低，呼吸急促。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右肺囉音，左肺較清。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "血壓偏低、心跳快。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "口腔有鮮血，無鼻出血。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p02-coughing-large-blood-d1",
+      "name": "上消化道出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-coughing-large-blood-d2",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-coughing-large-blood-d3",
+      "name": "肺結核空洞出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-coughing-large-blood-d4",
+      "name": "凝血異常",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p02-coughing-large-blood-dx",
+    "name": "危及生命的大量咳血",
+    "englishName": "Life-threatening massive hemoptysis",
+    "keyClues": [
+      "大量鮮血、血氧下降，窒息風險大於失血",
+      "已知右肺支氣管擴張，病灶側向下",
+      "需支氣管動脈栓塞與手術備援"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "氣道與血氧監測",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血氧下降，咳血持續。",
+      "interpretation": "立即氣道保護評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "血球、凝血、血型交叉",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素下降，備血。",
+      "interpretation": "輸血與凝血校正。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部CT血管攝影",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "氣道與血壓初步穩定後CT血管攝影：右下肺支氣管擴張，支氣管動脈肥大。",
+      "interpretation": "栓塞定位並找非支氣管來源；不穩定者不可為CT延誤氣道處置與栓塞。"
+    },
+    {
+      "id": "test-4",
+      "name": "支氣管鏡評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "重症／胸腔科評估定位與清除血塊。",
+      "interpretation": "氣道管理。"
+    },
+    {
+      "id": "test-5",
+      "name": "痰培養與結核評估",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "送檢。",
+      "interpretation": "感染與結核鑑別。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥檢視",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "抗血小板藥使用。",
+      "interpretation": "止血與心血管風險平衡。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "處置衝突：抗血小板停用有心血管風險，但大量咳血窒息優先；立即氣道保護、病灶側向下、大口徑靜脈、備血並校正凝血",
+      "緊急支氣管動脈栓塞，胸腔外科與重症備援；栓塞失敗或復發考慮手術",
+      "避免鎮靜抑制咳嗽清除血塊，除非已建立氣道與專科在場",
+      "準備大口徑氣管內管、抽吸與支氣管鏡／肺隔離（支氣管阻斷器）由重症、胸腔與麻醉專科評估"
+    ],
+    "disposition": "加護病房與介入放射治療。",
+    "avoid": [
+      "避免平躺讓血液流入健側肺",
+      "避免只給止血藥觀察大量咳血"
+    ],
+    "consultation": [
+      "胸腔科",
+      "介入放射科",
+      "胸腔外科",
+      "重症醫學科"
+    ],
+    "followUp": [
+      "栓塞後再出血監測",
+      "支氣管擴張與感染長期管理"
+    ],
+    "redFlags": [
+      "血氧驟降、意識改變",
+      "咳血再增加",
+      "胸痛或血壓下降"
+    ]
+  },
+  "explanation": "台灣胸腔醫學病例文獻指出大量咳血支氣管動脈栓塞為第一線止血，但需注意非支氣管全身動脈來源與再出血。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Massive Hemoptysis: Be Aware of Non-Bronchial Systemic Arterial Supply – A Case Report and Literature Review",
+      "publisher": "Taipei Veterans General Hospital / Thoracic Medicine",
+      "url": "https://www.saints-united.com/pcc/pccm/doc/mgzp/33-3/pccm_mgz_p33-3-6.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (胸腔／介入放射／胸外／重症（L4複審） perspective; not human review): revise→pass. CT未述穩定條件、氣道裝備未明；補CT不延誤氣道／栓塞、大口徑氣管內管與肺隔離準備。支氣管擴張大量咳血窒息優先、患側向下、BAE與手術備援、抗血小板衝突，L4成立；台灣胸腔醫學BAE／非支氣管來源文獻對應。Difficulty L4 / pulmonology appropriate."
+  }
+}

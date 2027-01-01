@@ -1,0 +1,275 @@
+{
+  "id": "b02p04-07-child-severe-asthma-escalation",
+  "version": 1,
+  "setting": "emergency",
+  "title": "孩子喘到說不出話",
+  "chiefComplaint": "氣喘發作吸藥沒改善，現在只能說單字、嘴唇發白。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "pediatrics",
+  "secondarySpecialties": [
+    "critical-care",
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "兒童氣喘",
+    "重症",
+    "呼吸衰竭"
+  ],
+  "patient": {
+    "ageRange": [
+      6,
+      12
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "兒童重症氣喘低氧，需在升級藥物、非侵入通氣與插管間決策。",
+    "vitals": {
+      "temp": [
+        36.8,
+        38
+      ],
+      "hr": [
+        130,
+        160
+      ],
+      "sbp": [
+        95,
+        120
+      ],
+      "dbp": [
+        55,
+        80
+      ],
+      "spo2": [
+        86,
+        93
+      ],
+      "rr": [
+        28,
+        40
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "喘鳴、胸悶，只能說單字，吸入藥效果短暫。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "感冒後2天惡化，今晚快速變喘。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "氣喘多年，控制藥使用不規律，曾住院。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無食物或藥物過敏暴露。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "咳嗽多，無高燒或胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸急促、凹陷呼吸，雙肺喘鳴且進氣減少。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "焦躁但意識清楚，反應變慢需警戒。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "嘴唇蒼白，無蕁麻疹或血管水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p04-07-child-severe-asthma-escalation-d1",
+      "name": "異物吸入",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-07-child-severe-asthma-escalation-d2",
+      "name": "過敏性休克",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-07-child-severe-asthma-escalation-d3",
+      "name": "肺炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p04-07-child-severe-asthma-escalation-d4",
+      "name": "氣胸",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p04-07-child-severe-asthma-escalation-diagnosis",
+    "name": "兒童重症氣喘急性惡化合併低氧的升級治療衝突",
+    "englishName": "Severe childhood asthma exacerbation with hypoxaemia: escalation conflict",
+    "keyClues": [
+      "說話斷續、輔助呼吸肌使用與血氧下降",
+      "支氣管擴張劑與全身類固醇反應不足",
+      "插管可救命但鎮靜與正壓可能加重空氣滯留"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血氧與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "SpO2 88%，二氧化碳上升。",
+      "interpretation": "顯示通氣不足與疲乏風險。"
+    },
+    {
+      "id": "test-2",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "過度充氣，無氣胸或大片浸潤。",
+      "interpretation": "排除氣胸與肺炎為主因。"
+    },
+    {
+      "id": "test-3",
+      "name": "連續霧化治療反應",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "短暫改善後又惡化。",
+      "interpretation": "需升級而非重複相同處置。"
+    },
+    {
+      "id": "test-4",
+      "name": "電解質與血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鉀偏低，血糖上升。",
+      "interpretation": "β2促效劑與類固醇影響需監測。"
+    },
+    {
+      "id": "test-5",
+      "name": "心電圖與血壓",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "竇性頻脈，血壓正常。",
+      "interpretation": "監測藥物副作用與灌流。"
+    },
+    {
+      "id": "test-6",
+      "name": "氣喘控制與吸入技巧評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "控制藥常漏用， spacer技巧不佳。",
+      "interpretation": "急性期後需重整長期計畫。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即給氧、連續支氣管擴張劑、全身類固醇並監測血氣與疲乏徵象",
+      "依反應考慮靜脈鎂、腎上腺素或非侵入通氣，同時準備兒童加護與插管團隊",
+      "若意識下降、二氧化碳持續上升或呼吸疲乏，及早由熟練團隊插管並採低呼吸速率、長吐氣策略"
+    ],
+    "disposition": "急診復甦後轉兒童加護病房，不可回一般病房觀察。",
+    "avoid": [
+      "避免因害怕插管而延誤呼吸衰竭處置",
+      "避免過度通氣造成空氣滯留與低血壓"
+    ],
+    "consultation": [
+      "兒童重症醫學科",
+      "兒童胸腔科",
+      "麻醉科"
+    ],
+    "followUp": [
+      "出院前重整控制藥、吸入技巧與行動計畫",
+      "追蹤肺功能與誘發因子"
+    ],
+    "redFlags": [
+      "意識變差、呼吸變慢或血氧再降",
+      "胸痛、單側呼吸音消失",
+      "說話更困難或嘴唇發紫"
+    ]
+  },
+  "explanation": "重症兒童氣喘的衝突在於升級太慢會呼吸衰竭、插管通氣不當又加重空氣滯留；需以血氣、疲乏與反應趨勢同步決策並提早召集兒童重症團隊。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Japanese guidelines for childhood asthma 2020",
+      "publisher": "Japanese Society of Pediatric Allergy and Clinical Immunology",
+      "url": "https://www.jstage.jst.go.jp/article/allergolint/69/3/69_314/_article",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (兒童重症／兒童胸腔 perspective; not human medical review): revise→pass. L4成立：低氧+CO2上升，鎂/NIV與插管空氣滯留衝突、提早兒童重症團隊，高風險複審通過 Fix: 兒童血壓套用成人範圍；修為兒童範圍"
+  }
+}

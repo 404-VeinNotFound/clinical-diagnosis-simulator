@@ -2,7 +2,7 @@
   "id": "inpatient-catalog-adrenal-crisis",
   "version": 1,
   "setting": "inpatient",
-  "title": "停類固醇後嘔吐腹痛血壓低",
+  "title": "停腎上腺替代治療後嘔吐腹痛血壓低",
   "chiefComplaint": "「藥停了幾天，現在一直吐、肚子痛，站不起來。」",
   "difficulty": "advanced",
   "targetRoles": [
@@ -25,19 +25,19 @@
     ],
     "sex": "any",
     "background": [
-      "長期類固醇治療",
+      "原發性腎上腺功能不足",
       "自體免疫疾病"
     ],
     "medications": [
-      "類固醇（近期自行停用）"
+      "hydrocortisone 與 fludrocortisone（近期自行停用）"
     ],
     "allergies": []
   },
   "presentation": {
-    "initial": "長期使用類固醇的住院病人因感染與停藥後出現嘔吐、腹痛、發燒與低血壓，皮膚色素沉著，血糖偏低。",
+    "initial": "原發性腎上腺功能不足住院病人因感染與停用替代治療後出現嘔吐、腹痛、發燒與低血壓，皮膚色素沉著，血糖偏低。",
     "vitals": {
       "temp": [
-        38.0,
+        38,
         39.2
       ],
       "hr": [
@@ -66,7 +66,7 @@
         "id": "h1",
         "label": "停藥時序",
         "cost": 5,
-        "result": "類固醇停用數日，恰逢感冒發燒。"
+        "result": "腎上腺替代治療停用數日，恰逢感冒發燒。"
       },
       {
         "id": "h2",
@@ -269,14 +269,13 @@
   "explanation": "長期類固醇停藥加上感染壓力，出現嘔吐腹痛、低血壓、色素沉著、低鈉高鉀與低血糖，符合腎上腺功能不足急性惡化。需與敗血、急性腹症、甲狀腺危象與低血容鑑別；抽血後立即輸液、類固醇與葡萄糖是關鍵。",
   "sources": [
     {
-      "title": "休克",
-      "publisher": "臺北榮民總醫院",
-      "url": "https://ihealth.vghtpe.gov.tw/media/324",
+      "title": "台灣急診醫學通訊：腎上腺機能不全",
+      "publisher": "台灣急診醫學會",
+      "url": "https://www.sem.org.tw/EJournal/Detail/155",
       "sourceRegion": "taiwan",
-      "country": "Taiwan",
-      "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-31",
+      "notes": "來源與本案診斷、關鍵檢查或初始處置直接對應；病例為合成原創敘述。"
     }
   ],
   "provenance": {
@@ -285,11 +284,25 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（非真人醫師）2026-12-31：以 endocrinology 視角逐案審核，revise 修正後複審 pass。一致性修正：色素沉著+低鈉高鉀屬原發性腎上腺不足，與長期類固醇停藥的次發性型態矛盾，改為原發性並停替代治療；L2→L3；來源改台灣腎上腺機能不全文章。"
   },
   "scoring": {
     "actionPoints": 100
-  }
+  },
+  "difficultyLevel": "L3",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

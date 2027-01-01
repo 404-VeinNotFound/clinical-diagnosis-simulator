@@ -1,0 +1,278 @@
+{
+  "id": "b01p08-41-stable-copd-monitoring",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "慢性咳痰走路喘門診追蹤",
+  "chiefComplaint": "走一層樓喘、吸入器常忘記",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "pulmonology",
+    "stable-copd-monitoring"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      78
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "60–78歲病人因「走一層樓喘、吸入器常忘記」就醫。",
+    "vitals": {
+      "temp": [
+        36.3,
+        37
+      ],
+      "hr": [
+        76,
+        98
+      ],
+      "sbp": [
+        118,
+        142
+      ],
+      "dbp": [
+        68,
+        88
+      ],
+      "spo2": [
+        92,
+        96
+      ],
+      "rr": [
+        16,
+        23
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "咳痰、活動喘"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "多年漸進、近月無急性惡化"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "曾抽菸已戒"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "粉塵暴露史"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "體重下降"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血氧略低、呼氣延長"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部正常"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "桶狀胸"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "氣喘",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "diff-2",
+      "name": "心臟衰竭",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "diff-3",
+      "name": "貧血",
+      "mustNotMiss": true,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    },
+    {
+      "id": "diff-4",
+      "name": "體能下降",
+      "mustNotMiss": false,
+      "supportingFeatures": [],
+      "opposingFeatures": []
+    }
+  ],
+  "diagnosis": {
+    "id": "stable-copd-monitoring",
+    "name": "穩定COPD監測與吸入治療優化",
+    "englishName": "Stable COPD Monitoring",
+    "keyClues": [
+      "慢性咳痰活動喘",
+      "肺功能阻塞",
+      "惡化風險評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "肺功能",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "阻塞性通氣障礙",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-2",
+      "name": "血氧與運動測試",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "活動後下降",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肺氣腫變化",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-4",
+      "name": "吸入技巧",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "步驟錯誤",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-5",
+      "name": "疫苗紀錄",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "待補強",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    },
+    {
+      "id": "test-6",
+      "name": "症狀量表",
+      "category": "clinical-assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "中度影響",
+      "interpretation": "需結合臨床表現與其他檢查判讀，不能單獨作為診斷依據。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "矯正吸入技巧、維持戒菸、補強疫苗與肺復健轉介，依症狀與惡化風險優化吸入治療並訂行動計畫"
+    ],
+    "avoid": [
+      "避免只加藥而不矯正吸入技巧與順從性",
+      "避免忽略疫苗、復健與共病"
+    ],
+    "consultation": [
+      "胸腔科",
+      "家庭醫學科",
+      "復健科"
+    ],
+    "disposition": "家庭醫學與胸腔門診定期追蹤",
+    "followUp": [
+      "定期追蹤症狀量表、肺功能、惡化次數、疫苗與吸入技巧"
+    ],
+    "redFlags": [
+      "喘或痰量快速增加",
+      "血氧下降",
+      "發燒或胸痛"
+    ]
+  },
+  "explanation": "穩定COPD照護重點在吸入技巧、惡化預防、疫苗與復健，而非只加藥。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "肺阻塞的監測與追蹤及實例探討: COPD核心課程",
+      "publisher": "Taiwan Society of Pulmonary and Critical Care Medicine",
+      "url": "https://www.asthma-copd.tw/medical/content/7.%E5%9F%BA%E7%A4%8E%E8%AA%B2%E7%A8%8B-%E8%82%BA%E9%98%BB%E5%A1%9E%E7%9A%84%E8%87%A8%E5%BA%8A%E7%9B%A3%E6%B8%AC%E5%8F%8A%E5%AF%A6%E4%BE%8B%E6%8E%A2%E8%A8%8E.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI expert review 2026-12-31: initial revise -> fixed and re-reviewed -> pass. 補依症狀/惡化風險優化治療與共病. Systemic fixes: redFlags replaced key-clue copies, mustNotMiss corrected, avoid/consultation/followUp made case-specific. Not human-reviewed."
+  }
+}

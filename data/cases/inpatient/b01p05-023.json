@@ -1,0 +1,305 @@
+{
+  "id": "b01p05-023",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院中咳痰增加、喘與嗜睡",
+  "chiefComplaint": "「痰變黃、喘得厲害，整個人很想睡。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "critical-care",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "慢性阻塞性肺病",
+    "急性惡化",
+    "高碳酸血症",
+    "呼吸衰竭"
+  ],
+  "patient": {
+    "ageRange": [
+      64,
+      82
+    ],
+    "sex": "male",
+    "background": [
+      "慢性阻塞性肺病",
+      "長期吸菸史"
+    ],
+    "medications": [
+      "吸入型支氣管擴張劑",
+      "居家氧氣"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「痰變黃、喘得厲害，整個人很想睡。」",
+    "vitals": {
+      "temp": [
+        37.4,
+        38.4
+      ],
+      "hr": [
+        104,
+        126
+      ],
+      "sbp": [
+        132,
+        156
+      ],
+      "dbp": [
+        76,
+        94
+      ],
+      "spo2": [
+        86,
+        91
+      ],
+      "rr": [
+        26,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "三天咳嗽、黃痰、喘與活動耐受度惡化。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "今日嗜睡，家人發現反應變慢。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "慢性阻塞性肺病多年，居家氧氣使用中。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "近期接觸感冒家人，仍偶爾吸菸。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛、咳血或單側腿腫。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸急促、桶狀胸、雙肺喘鳴與延長吐氣。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒，無局灶神經缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "嘴唇略發紺，無明顯水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "pneumonia",
+      "name": "肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒、黃痰與喘可相符"
+      ],
+      "opposingFeatures": [
+        "影像無局灶浸潤，慢性阻塞與二氧化碳滯留更突出"
+      ]
+    },
+    {
+      "id": "heart-failure",
+      "name": "心臟衰竭",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "喘與低血氧需排除"
+      ],
+      "opposingFeatures": [
+        "無頸靜脈怒張、奔馬律或肺水腫，喘鳴與吐氣延長明顯"
+      ]
+    },
+    {
+      "id": "pulmonary-embolism",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "急性喘與低血氧必須考慮"
+      ],
+      "opposingFeatures": [
+        "痰量與喘鳴惡化、發燒及高碳酸血症較符合急性惡化"
+      ]
+    },
+    {
+      "id": "pneumothorax",
+      "name": "氣胸",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "慢性肺病病人急性喘需排除"
+      ],
+      "opposingFeatures": [
+        "雙側呼吸音存在，影像無氣胸"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "copd-exacerbation-hypercapnia",
+    "name": "慢性阻塞性肺病急性惡化合併高碳酸血症",
+    "englishName": "COPD exacerbation with hypercapnia",
+    "keyClues": [
+      "慢性阻塞性肺病病人咳痰與喘急性惡化",
+      "血氧下降且二氧化碳上升合併嗜睡",
+      "影像排除氣胸與明顯肺炎"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "動脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血氧、二氧化碳上升與呼吸性酸中毒。",
+      "interpretation": "決定氧氣目標、非侵襲通氣與加護需求。"
+    },
+    {
+      "id": "test-2",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肺過度充氣，無氣胸或局灶肺炎。",
+      "interpretation": "排除需不同處置的併發症。"
+    },
+    {
+      "id": "test-3",
+      "name": "血球、C 反應蛋白與痰培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "發炎指標上升，痰培養已採檢。",
+      "interpretation": "協助判斷感染與抗生素需求。"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖與利鈉肽",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "竇性心搏過速，利鈉肽未明顯上升。",
+      "interpretation": "排除心衰竭與缺血。"
+    },
+    {
+      "id": "test-5",
+      "name": "電解質、腎功能與血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "大致可接受，血糖偏高。",
+      "interpretation": "類固醇與呼吸衰竭治療前基線。"
+    },
+    {
+      "id": "test-6",
+      "name": "吸入藥物與氧氣使用檢視",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "吸入技巧不佳，氧氣流量常自行調高。",
+      "interpretation": "過量氧氣可能加重二氧化碳滯留。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "控制氧氣目標並密切監測血氣、意識與呼吸肌疲勞。",
+      "給予支氣管擴張、依專科評估全身類固醇與抗生素適應症。",
+      "若高碳酸酸中毒或意識惡化，儘速評估非侵襲通氣或插管。"
+    ],
+    "avoid": [
+      "避免無監測地給予高濃度氧氣。",
+      "避免鎮靜藥加重呼吸抑制。"
+    ],
+    "consultation": [
+      "胸腔內科",
+      "重症醫學科"
+    ],
+    "disposition": "住院監測，必要時加護病房。",
+    "followUp": [
+      "出院前優化吸入治療、戒菸、疫苗與肺復健。",
+      "提供急性惡化行動計畫。"
+    ],
+    "redFlags": [
+      "嗜睡加重、呼吸變慢或血氧下降",
+      "胸痛、咳血",
+      "發燒持續或痰量快速增加"
+    ]
+  },
+  "explanation": "慢性阻塞性肺病病人出現咳痰、喘惡化與二氧化碳滯留嗜睡，符合急性惡化合併高碳酸血症。處置需控制氧氣、支氣管擴張與及早評估通氣支持。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "台灣肺阻塞臨床照護指引-簡明版",
+      "publisher": "衛生福利部國民健康署、台灣胸腔暨重症加護醫學會",
+      "url": "https://www.tspccm.org.tw/download/4343/77d485c48cca1e674a2ec451eafd2b41/%E5%8F%B0%E7%81%A3%E8%82%BA%E9%98%BB%E5%A1%9E%E8%87%A8%E5%BA%8A%E7%85%A7%E8%AD%B7%E6%8C%87%E5%BC%95-%E7%B0%A1%E6%98%8E%E7%89%88.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. COPD 惡化+CO2 滯留嗜睡；控制氧氣目標、支氣管擴張、及早 NIV 評估。修正/問題：來源為學者頁面（過泛），換台灣肺阻塞臨床照護指引；難度 L1→L2（高碳酸/NIV 決策）。來源：換後直接對應。Not human-reviewed."
+  }
+}

@@ -185,7 +185,7 @@
       "cost": 15,
       "timeMinutes": 30,
       "result": "肺動脈主幹/分支充盈缺損，右心擴大。",
-      "interpretation": "直接支持肺動脈阻塞，需立即專科處置。"
+      "interpretation": "血流動力可轉送時直接證實阻塞；極不穩定者先床邊超音波與復甦，勿因 CT 延誤再灌注決策。"
     },
     {
       "id": "inv-2",
@@ -242,7 +242,9 @@
     "immediate": [
       "立即給氧、監測並召集重症/心臟團隊，維持灌流壓。",
       "依專科評估抗凝與溶栓或介入/手術取栓（權衡術後出血風險）。",
-      "謹慎輸液，避免右心過度負荷。"
+      "謹慎輸液，避免右心過度負荷。",
+      "首選靜脈 unfractionated heparin（便於介入/手術與逆轉）；近期大手術溶栓出血風險高，優先評估導管取栓/溶栓、手術取栓或 VA-ECMO 橋接",
+      "norepinephrine 維持灌流壓；插管正壓通氣可能加重右心衰竭，需重症/麻醉團隊共同決策"
     ],
     "avoid": [
       "不要大量輸液加重右心衰竭",
@@ -272,11 +274,11 @@
       "title": "2019 ESC Guidelines for the Diagnosis and Management of Acute PE",
       "publisher": "American College of Cardiology",
       "url": "https://www.ACC.org/latest-in-cardiology/articles/2020/07/10/08/44/2019-esc-guidelines-for-the-diagnosis-and-management-of-acute-pe",
-      "sourceRegion": "global",
+      "sourceRegion": "us",
       "country": "Global",
       "evidenceType": "guideline",
       "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。 Source region reclassified 2026-12-31; verify publisher region during source strengthening."
     }
   ],
   "provenance": {
@@ -285,11 +287,27 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（cardiology視角，L3）：初審revise，修正後複審pass。補不穩定先超音波、UFH 首選、導管/手術取栓與 ECMO、插管警告。來源判斷：ESC PE 指引摘要對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
   },
   "scoring": {
     "actionPoints": 100
-  }
+  },
+  "difficultyLevel": "L3",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "critical-care",
+    "surgery",
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

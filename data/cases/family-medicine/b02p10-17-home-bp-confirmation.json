@@ -1,0 +1,301 @@
+{
+  "id": "b02p10-17-home-bp-confirmation",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "診間血壓高與居家血壓確認",
+  "chiefComplaint": "「我在診所量都高，回家量好像正常，要吃藥嗎？」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "screening-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "血壓",
+    "居家量測",
+    "白袍高血壓"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      62
+    ],
+    "sex": "any",
+    "background": [
+      "焦慮",
+      "血脂異常"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我在診所量都高，回家量好像正常，要吃藥嗎？」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        76,
+        94
+      ],
+      "sbp": [
+        138,
+        156
+      ],
+      "dbp": [
+        84,
+        98
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "無症狀，診間血壓高。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "近月健檢與診間多次偏高。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無糖尿病腎病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "工作壓力大，睡眠差。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "偶頭脹，無胸痛視力變化。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚正常，足部脈搏正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "sustained-hypertension",
+      "name": "持續性高血壓",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "診間多次高"
+      ],
+      "opposingFeatures": [
+        "需居家或二十四小時確認"
+      ]
+    },
+    {
+      "id": "masked-hypertension",
+      "name": "隱匿性高血壓",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "診間高"
+      ],
+      "opposingFeatures": [
+        "居家低較不支持"
+      ]
+    },
+    {
+      "id": "hyperthyroidism",
+      "name": "甲狀腺亢進",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "心跳偏快焦慮"
+      ],
+      "opposingFeatures": [
+        "血壓型態需確認"
+      ]
+    },
+    {
+      "id": "sleep-apnea",
+      "name": "睡眠呼吸中止",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "睡眠差高血壓"
+      ],
+      "opposingFeatures": [
+        "需篩檢共因"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "white-coat-hypertension",
+    "name": "白袍高血壓（居家確認決策）",
+    "englishName": "White-coat hypertension",
+    "keyClues": [
+      "診間血壓高",
+      "居家量測較低",
+      "無器官損傷症狀"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "標準化診間量測",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "休息後重測仍偏高。",
+      "interpretation": "量測技巧影響判讀。"
+    },
+    {
+      "id": "test-2",
+      "name": "居家血壓七二二紀錄",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "早晚各兩次連續七日平均 118/74 mmHg，低於居家高血壓門檻 130/80 mmHg。",
+      "interpretation": "符合白袍高血壓型態，仍需定期追蹤是否轉為持續性高血壓。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能尿蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "腎功能正常，尿蛋白陰性。",
+      "interpretation": "器官損傷評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "血糖血脂心電圖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血脂偏高，心電圖無明顯肥厚。",
+      "interpretation": "整體風險評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "生活型態評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "鹽分、酒精、睡眠與運動待改善。",
+      "interpretation": "非藥物治療基礎。"
+    },
+    {
+      "id": "test-6",
+      "name": "二十四小時血壓評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "若居家與診間不一致持續，安排確認。",
+      "interpretation": "避免誤診與漏診。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "教正確居家量測並以七二二原則紀錄，依平均值決策。",
+      "同步生活型態調整與血脂睡眠處理。",
+      "若居家平均達高血壓或器官損傷，啟動藥物並追蹤。"
+    ],
+    "avoid": [
+      "不要只依單次診間血壓就長期用藥。",
+      "不要因居家正常就永不追蹤。"
+    ],
+    "consultation": [
+      "家庭醫學科",
+      "心臟內科"
+    ],
+    "disposition": "門診追蹤居家血壓與整體風險。",
+    "followUp": [
+      "一至三個月回診看紀錄。",
+      "年度腎功能與代謝追蹤。"
+    ],
+    "redFlags": [
+      "血壓極高合併胸痛",
+      "神經症狀",
+      "視力變化"
+    ]
+  },
+  "explanation": "診間高、居家低的決策是標準化量測與居家七二二紀錄確認白袍高血壓，同時評估器官損傷與整體風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2022 Guidelines of the Taiwan Society of Cardiology and the Taiwan Hypertension Society for the Management of Hypertension",
+      "publisher": "Acta Cardiologica Sinica / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9121756/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "AI expert review 2027-01-01 換/增直接對應來源；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。補722居家平均118/74與130/80門檻，來源換台灣2022高血壓指引，白袍型態成立，L2適當。 Not human-reviewed."
+  }
+}

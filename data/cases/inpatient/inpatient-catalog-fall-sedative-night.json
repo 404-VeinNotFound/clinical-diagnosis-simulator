@@ -31,7 +31,8 @@
     "medications": [
       "助眠鎮靜藥",
       "降血壓藥",
-      "止痛藥"
+      "止痛藥",
+      "抗凝藥使用狀態待確認"
     ],
     "allergies": []
   },
@@ -192,13 +193,13 @@
     },
     {
       "id": "inv-2",
-      "name": "頭部 CT（視風險）",
+      "name": "頭部 CT 與抗凝藥核對",
       "category": "imaging",
-      "priority": "useful",
+      "priority": "essential",
       "cost": 10,
       "timeMinutes": 45,
-      "result": "無急性顱內出血。",
-      "interpretation": "排除嚴重頭傷。"
+      "result": "無急性顱內出血；抗凝藥使用狀態已核對。",
+      "interpretation": "高齡頭部撞傷合併嗜睡需影像排除出血，抗凝者延遲出血風險更高需觀察。"
     },
     {
       "id": "inv-3",
@@ -245,7 +246,8 @@
     "immediate": [
       "頭傷監測與傷口處理，防跌陪同。",
       "停/減鎮靜安眠藥，睡眠衛生與非藥物助眠。",
-      "夜間協助、呼叫鈴、床邊照明與如廁計畫。"
+      "夜間協助、呼叫鈴、床邊照明與如廁計畫。",
+      "物理/職能治療評估步態、肌力、視力與居家環境；檢視 Beers 類高風險藥物並逐步減停"
     ],
     "avoid": [
       "避免再給鎮靜藥助眠",
@@ -280,6 +282,14 @@
       "evidenceType": "government",
       "accessedAt": "2026-12-20",
       "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例敘述與數值為合成原創，未複製原文。"
+    },
+    {
+      "title": "Potentially inappropriate medication use, polypharmacy, and falls among hospitalized patients",
+      "publisher": "Geriatrics & Gerontology International / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36054744/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31"
     }
   ],
   "provenance": {
@@ -288,11 +298,25 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（family-medicine視角，L1）：初審revise，修正後複審pass。專科 surgery 改 family-medicine；頭部 CT 改 essential 並核對抗凝；加多重用藥跌倒文獻。來源判斷：國健署防跌+台灣多重用藥研究。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
   },
   "scoring": {
     "actionPoints": 100
-  }
+  },
+  "difficultyLevel": "L1",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

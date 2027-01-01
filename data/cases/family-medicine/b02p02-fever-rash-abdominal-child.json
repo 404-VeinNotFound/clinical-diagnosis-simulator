@@ -1,0 +1,276 @@
+{
+  "id": "b02p02-fever-rash-abdominal-child",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "兒童高燒出疹腹痛",
+  "chiefComplaint": "8歲新冠後三週高燒、腹痛、出疹、嘴唇紅。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "pediatrics",
+  "secondarySpecialties": [
+    "cardiology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "MIS-C",
+    "兒童休克",
+    "新冠後發炎"
+  ],
+  "patient": {
+    "ageRange": [
+      5,
+      12
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家醫門診請你判斷是否立即轉送兒童急診。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.6
+      ],
+      "hr": [
+        118,
+        148
+      ],
+      "sbp": [
+        78,
+        94
+      ],
+      "dbp": [
+        42,
+        58
+      ],
+      "spo2": [
+        96,
+        100
+      ],
+      "rr": [
+        22,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "三週前新冠輕症康復。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "高燒三天，腹痛嘔吐。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "全身出疹、眼睛紅、嘴唇乾裂。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "精神差、手腳腫。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無咳嗽明顯。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "發燒、心跳快、血壓偏低。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "結膜充血、草莓舌、唇紅。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "腹部壓痛，無腹膜徵象。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "四肢紅腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p02-fever-rash-abdominal-child-d1",
+      "name": "川崎症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-fever-rash-abdominal-child-d2",
+      "name": "中毒性休克症候群",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-fever-rash-abdominal-child-d3",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-fever-rash-abdominal-child-d4",
+      "name": "急性闌尾炎",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p02-fever-rash-abdominal-child-dx",
+    "name": "兒童多系統發炎症候群疑似",
+    "englishName": "Suspected multisystem inflammatory syndrome in children",
+    "keyClues": [
+      "新冠後數週持續發燒",
+      "腹痛、出疹、結膜炎、唇紅與休克徵象",
+      "發炎與心臟指標上升，需PICU評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血球、CRP、ESR、ferritin",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "發炎指標明顯高。",
+      "interpretation": "高發炎狀態。"
+    },
+    {
+      "id": "test-2",
+      "name": "心臟酵素與BNP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "上升。",
+      "interpretation": "心肌受累可能。"
+    },
+    {
+      "id": "test-3",
+      "name": "心電圖與心臟超音波安排",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "急診／住院評估冠狀動脈與心功能。",
+      "interpretation": "MIS-C心臟併發症。"
+    },
+    {
+      "id": "test-4",
+      "name": "血培養與感染評估",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "送檢排除敗血症。",
+      "interpretation": "不可延誤抗生素若疑似。"
+    },
+    {
+      "id": "test-5",
+      "name": "肝腎功能與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "轉胺酶上升、血小板變化。",
+      "interpretation": "多系統受累。"
+    },
+    {
+      "id": "test-6",
+      "name": "腹部評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "腹痛但無典型闌尾徵象。",
+      "interpretation": "仍需外科鑑別。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "處置衝突：腹痛易誤判腸胃炎／闌尾炎，但休克與心臟受累風險高；立即轉兒童急診／PICU，監測血壓與心功能",
+      "住院依專科給予IVIG、類固醇與支持治療，疑似敗血症同步抗生素",
+      "補液需謹慎評估心功能，避免大量輸液加重心衰竭",
+      "依冠狀動脈與左心功能、出血風險由專科評估低劑量aspirin與抗凝治療"
+    ],
+    "disposition": "EMS轉兒童急診，住院／PICU監測。",
+    "avoid": [
+      "避免門診退燒觀察",
+      "避免只做腹部檢查忽略心臟與休克"
+    ],
+    "consultation": [
+      "兒科",
+      "兒童心臟科",
+      "兒童重症"
+    ],
+    "followUp": [
+      "心臟超音波與冠狀動脈追蹤",
+      "出院後發炎與心功能追蹤"
+    ],
+    "redFlags": [
+      "呼吸喘、胸痛、昏厥",
+      "意識變差、尿量少",
+      "腹痛加劇或持續嘔吐"
+    ]
+  },
+  "explanation": "MIS-C於新冠後數週出現高燒與多系統發炎，可合併休克與心肌／冠狀動脈受累。台灣臨床藥學會藥物治療綜述指出IVIG為第一線、類固醇可合併或替代，難治者專科評估anakinra等；低劑量aspirin與抗凝依冠狀動脈瘤／左心功能與出血風險決定，補液須謹慎。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "兒童多系統發炎症候群MIS-C 介紹與藥物治療",
+      "publisher": "台灣臨床藥學會",
+      "url": "https://www.tshp.org.tw/ehc-tshp/s/w/ebook/published/journalContent/d6089de21a614d459b05c622fc287ea3?queryCondition=null",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (兒科／心臟／重症（L4複審） perspective; not human review): revise→pass. 敘事血壓低但vitals未呈低血壓、來源為2022兒科衛教；修正血壓、補aspirin／抗凝評估，換台灣臨床藥學會MIS-C藥物治療綜述。新冠後MIS-C休克與心臟受累，PICU、IVIG／類固醇、謹慎補液、敗血症同步抗生素，L4成立。Difficulty L4 / pediatrics appropriate."
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "id": "b01p04-34-occult-trauma-shock-index",
+  "version": 1,
+  "setting": "emergency",
+  "title": "車禍後血壓正常但心跳快腹痛",
+  "chiefComplaint": "車禍後說只是肚子痛，血壓看似正常但心跳很快、臉色蒼白。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "surgery",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "early-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "外傷",
+    "休克指數"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      50
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [
+      "抗凝血藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "車禍後說只是肚子痛，血壓看似正常但心跳很快、臉色蒼白。",
+    "vitals": {
+      "temp": [
+        36,
+        36.8
+      ],
+      "hr": [
+        115,
+        140
+      ],
+      "sbp": [
+        95,
+        115
+      ],
+      "dbp": [
+        55,
+        75
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "腹痛逐漸加重，頭暈口渴。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "車禍一小時，初期血壓正常。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無慢性病，服用抗凝血藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "安全帶痕，車速高。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "噁心，無外出血。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快、血壓邊緣、呼吸快，肺清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部壓痛腹脹，腸音減少。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "焦躁但意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚蒼白濕冷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "pelvic-fracture-bleed",
+      "name": "骨盆骨折出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "外傷休克可見"
+      ],
+      "opposingFeatures": [
+        "腹腔游離液與腹痛較指向腹腔來源，仍需影像排除"
+      ]
+    },
+    {
+      "id": "tension-pneumothorax",
+      "name": "張力性氣胸",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "外傷後頻脈呼吸快"
+      ],
+      "opposingFeatures": [
+        "肺音對稱且胸部影像無大量氣胸"
+      ]
+    },
+    {
+      "id": "cardiogenic-shock",
+      "name": "心因性休克（含心包填塞）",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低血壓邊緣與頻脈"
+      ],
+      "opposingFeatures": [
+        "腹腔出血證據與乳酸上升較強"
+      ]
+    },
+    {
+      "id": "pain-anxiety-tachycardia",
+      "name": "疼痛焦慮頻脈",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "腹痛可致頻脈"
+      ],
+      "opposingFeatures": [
+        "蒼白濕冷、乳酸上升與游離液不支持"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "occult-hemorrhagic-shock-trauma",
+    "name": "外傷隱匿性出血性休克",
+    "englishName": "Occult hemorrhagic shock after trauma",
+    "keyClues": [
+      "外傷後心跳快與蒼白",
+      "休克指數上升",
+      "腹痛與乳酸上升"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "FAST 超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腹腔游離液體",
+      "interpretation": "隱匿出血定位"
+    },
+    {
+      "id": "test-2",
+      "name": "乳酸與血球",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸上升，血紅素下降趨勢",
+      "interpretation": "灌流與出血"
+    },
+    {
+      "id": "test-3",
+      "name": "血型凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "已備血",
+      "interpretation": "輸血準備"
+    },
+    {
+      "id": "test-4",
+      "name": "腹部骨盆影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血流穩定後電腦斷層評估",
+      "interpretation": "出血來源"
+    },
+    {
+      "id": "test-5",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無大量血胸",
+      "interpretation": "排除胸腔來源"
+    },
+    {
+      "id": "test-6",
+      "name": "連續生命徵象",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "心跳上升血壓下降趨勢",
+      "interpretation": "早期休克辨認"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "啟動外傷團隊與輸血準備，連續監測灌流。",
+      "外科與放射評估手術或栓塞止血。",
+      "保暖並限制延誤止血的檢查。",
+      "確認抗凝血藥種類與最後服藥時間，依出血嚴重度與專科評估逆轉治療。"
+    ],
+    "avoid": [
+      "不要因單次血壓正常排除休克。",
+      "不要只止痛觀察腹痛外傷。"
+    ],
+    "consultation": [
+      "一般外科",
+      "放射科",
+      "急診醫學"
+    ],
+    "disposition": "急診復甦後手術或介入止血。",
+    "followUp": [
+      "再出血監測",
+      "抗凝藥物重啟計畫"
+    ],
+    "redFlags": [
+      "血壓下降或意識改變",
+      "腹脹疼痛加劇",
+      "尿量減少乳酸上升"
+    ]
+  },
+  "explanation": "年輕外傷病人可維持血壓至失代償，頻脈、蒼白、乳酸與 FAST 液體是隱匿出血警訊。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Use of Reverse Shock Index Multiplied by Simplified Motor Score in a Five-Level Triage System: Identifying Trauma in Adult Patients at a High Risk of Mortality",
+      "publisher": "Medicina / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11052466/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (外傷外科／急診 perspective; not human review): revise→pass. 鑑別缺骨盆骨折出血等 must-not-miss 且未處理抗凝逆轉評估；補骨盆/胸腔出血鑑別與抗凝藥種類/逆轉評估。血壓正常但休克指數與乳酸上升，不以單次血壓排除休克正確。Difficulty L3 / emergency appropriate."
+  }
+}

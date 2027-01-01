@@ -1,0 +1,301 @@
+{
+  "id": "b01p06-015-septic-shock-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "肺炎住院後血壓掉下來",
+  "chiefComplaint": "呼吸喘、意識混亂、尿量減少",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "critical-care",
+    "septic-shock",
+    "sepsis"
+  ],
+  "patient": {
+    "ageRange": [
+      68,
+      76
+    ],
+    "sex": "female",
+    "background": [
+      "糖尿病",
+      "慢性腎臟病"
+    ],
+    "medications": [
+      "抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "72歲女性因肺炎住院，今晨血壓下降、四肢冰冷，乳酸上升。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.2
+      ],
+      "hr": [
+        118,
+        136
+      ],
+      "sbp": [
+        78,
+        94
+      ],
+      "dbp": [
+        42,
+        56
+      ],
+      "spo2": [
+        88,
+        93
+      ],
+      "rr": [
+        26,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "呼吸喘與咳嗽加重"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "肺炎住院第三天突然惡化"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病與腎病，免疫力較差"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新旅遊接觸"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "意識混亂、尿量減少、皮膚斑駁"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸急促、肺部囉音，心跳快"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟無局部壓痛"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡、定向感差"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "四肢冰冷、微血管回填延遲"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "septic-shock",
+      "name": "敗血性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "感染、血壓下降、乳酸上升、器官功能異常"
+      ],
+      "opposingFeatures": [
+        "需尋找其他休克原因"
+      ]
+    },
+    {
+      "id": "cardiogenic-shock",
+      "name": "心因性休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低血壓與呼吸喘"
+      ],
+      "opposingFeatures": [
+        "發燒與感染證據明顯"
+      ]
+    },
+    {
+      "id": "pulmonary-embolism",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低血氧與低血壓"
+      ],
+      "opposingFeatures": [
+        "發燒、肺炎影像與乳酸上升"
+      ]
+    },
+    {
+      "id": "hypovolemic-shock",
+      "name": "低血容休克",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "尿量減少"
+      ],
+      "opposingFeatures": [
+        "無出血或大量體液流失"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "septic-shock",
+    "name": "敗血性休克",
+    "englishName": "Septic shock",
+    "keyClues": [
+      "肺炎感染",
+      "持續低血壓",
+      "乳酸上升與器官功能異常"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "乳酸與血氣分析",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸明顯上升，代謝性酸中毒",
+      "interpretation": "組織灌流不足"
+    },
+    {
+      "id": "test-2",
+      "name": "血液與痰液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "已於調整抗生素前留取",
+      "interpretation": "病原與藥敏依據"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肺炎浸潤擴大",
+      "interpretation": "感染來源評估"
+    },
+    {
+      "id": "test-4",
+      "name": "腎肝功能與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "急性腎損傷與凝血異常",
+      "interpretation": "器官功能評估"
+    },
+    {
+      "id": "test-5",
+      "name": "心電圖與床邊心臟超音波",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "心跳快，無明顯右心擴大",
+      "interpretation": "排除其他休克型態"
+    },
+    {
+      "id": "test-6",
+      "name": "尿量與灌流監測",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "尿量持續偏低",
+      "interpretation": "復甦反應追蹤"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "啟動敗血症處置、氧氣與監測",
+      "儘速廣效抗生素並尋找感染源控制需求",
+      "輸液復甦並依灌流與肺水腫反應重評，仍低血壓時使用升壓藥並轉加護病房"
+    ],
+    "disposition": "加護病房",
+    "consultation": [
+      "重症醫學",
+      "感染科"
+    ],
+    "followUp": [
+      "乳酸清除、器官功能與抗生素降階"
+    ],
+    "avoid": [
+      "等待培養結果才給抗生素",
+      "只輸液不重評灌流與升壓需求"
+    ],
+    "redFlags": [
+      "意識惡化或呼吸衰竭",
+      "尿量持續減少與乳酸上升"
+    ]
+  },
+  "explanation": "感染合併持續低血壓、乳酸上升與器官功能異常為敗血性休克，需早期抗生素、復甦與來源控制。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+      "publisher": "Society of Critical Care Medicine / European Society of Intensive Care Medicine",
+      "url": "https://www.ovid.com/jnls/ccmjournal/fulltext/10.1097/ccm.0000000000005337~surviving-sepsis-campaign-international-guidelines-for",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 肺炎+持續低血壓+乳酸+器官功能異常；早期抗生素、升壓、ICU、來源控制。修正/問題：舊版爭議投影片換 Surviving Sepsis 2021；輸液加依灌流/肺水腫重評。來源：換後直接對應。Not human-reviewed."
+  }
+}

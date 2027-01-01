@@ -34,7 +34,7 @@
     "vitals": {
       "temp": [
         36.2,
-        37.0
+        37
       ],
       "hr": [
         64,
@@ -122,29 +122,45 @@
       "id": "inpatient-catalog-opioid-hypoventilation-diff-1",
       "name": "中風",
       "mustNotMiss": true,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "鴉片類增量後呼吸8次/分、瞳孔縮小與高碳酸血症較支持藥物低通氣"
+      ]
     },
     {
       "id": "inpatient-catalog-opioid-hypoventilation-diff-2",
       "name": "低血糖",
       "mustNotMiss": false,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "鴉片類增量後呼吸8次/分、瞳孔縮小與高碳酸血症較支持藥物低通氣"
+      ]
     },
     {
       "id": "inpatient-catalog-opioid-hypoventilation-diff-3",
       "name": "敗血症腦病變",
       "mustNotMiss": false,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "鴉片類增量後呼吸8次/分、瞳孔縮小與高碳酸血症較支持藥物低通氣"
+      ]
     },
     {
       "id": "inpatient-catalog-opioid-hypoventilation-diff-4",
       "name": "鎮靜藥過量",
       "mustNotMiss": true,
-      "supportingFeatures": [],
-      "opposingFeatures": []
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "鴉片類增量後呼吸8次/分、瞳孔縮小與高碳酸血症較支持藥物低通氣"
+      ]
     }
   ],
   "diagnosis": {
@@ -224,7 +240,8 @@
     "immediate": [
       "停用鴉片類藥物，刺激喚醒並協助通氣給氧",
       "評估 naloxone 使用與再鎮靜監測",
-      "調整止痛計畫，採多模式止痛"
+      "調整止痛計畫，採多模式止痛",
+      "naloxone 以恢復通氣為目標滴定，避免過度逆轉造成劇痛與交感風暴；其作用短於多數鴉片類，須監測再鎮靜"
     ],
     "disposition": "高依賴或加護病房監測至呼吸穩定",
     "avoid": [
@@ -248,13 +265,13 @@
   "explanation": "鴉片類增量後呼吸速率8、瞳孔縮小、嗜睡與二氧化碳升高，指向藥物低通氣。需與中風、低血糖、敗血症腦病變與鎮靜藥過量區分。停藥、通氣支持、naloxone評估與再鎮靜監測是關鍵。",
   "sources": [
     {
-      "title": "其他重症：休克",
-      "publisher": "高雄榮民總醫院重症醫學部",
-      "url": "https://org.vghks.gov.tw/ccm/cp.aspx?n=FE4D0CDCB63D68C6",
-      "sourceRegion": "taiwan",
-      "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創。"
+      "title": "NARCAN (naloxone hydrochloride) nasal spray prescribing information",
+      "publisher": "U.S. Food and Drug Administration",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/208411s007lbl.pdf",
+      "sourceRegion": "us",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31",
+      "notes": "AI 專家審核查證：來源與本案診斷、關鍵檢查或處置原則直接對應；病例為合成原創敘述，未複製原文。"
     }
   ],
   "provenance": {
@@ -263,9 +280,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，不複製來源原文，無真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "clinical_expert_reviewer (AI expert, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "獨立 AI 專家逐案審核（非真人人工醫學審核）：初審 revise 項目已修正並複審通過，詳見 docs/reviews/existing-part-10.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "critical-care",
+    "surgery"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

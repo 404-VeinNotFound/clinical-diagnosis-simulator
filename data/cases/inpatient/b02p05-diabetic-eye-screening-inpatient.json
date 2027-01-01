@@ -1,0 +1,275 @@
+{
+  "id": "b02p05-diabetic-eye-screening-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院才發現糖尿病，眼睛要不要馬上檢查",
+  "chiefComplaint": "我看東西還清楚，為什麼住院要看眼科？",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "ophthalmology",
+  "secondarySpecialties": [
+    "endocrinology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "screening",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "糖尿病視網膜病變",
+    "眼底篩檢",
+    "併發症預防"
+  ],
+  "patient": {
+    "ageRange": [
+      48,
+      68
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "新診斷糖尿病住院病人無視力症狀，團隊安排出院前眼底篩檢與轉診時機。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.1
+      ],
+      "hr": [
+        76,
+        98
+      ],
+      "sbp": [
+        128,
+        152
+      ],
+      "dbp": [
+        74,
+        92
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "口渴多尿、體重下降，視力自覺正常。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "健檢多年未追蹤，血壓偏高。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無眼痛、飛蚊或視野缺損。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "抽菸多年，家族有糖尿病。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "腳麻輕微，無傷口。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定，心肺無異常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，視力表檢查大致正常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "足部感覺稍減，皮膚完整。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-diabetic-eye-screening-inpatient-d1",
+      "name": "糖尿病黃斑部水腫",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-diabetic-eye-screening-inpatient-d2",
+      "name": "高血壓視網膜病變",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-diabetic-eye-screening-inpatient-d3",
+      "name": "白內障",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-diabetic-eye-screening-inpatient-d4",
+      "name": "視網膜靜脈阻塞",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-diabetic-eye-screening-inpatient-dx",
+    "name": "住院新診斷糖尿病之視網膜病變篩檢與轉診時機",
+    "englishName": "Diabetic retinopathy screening and referral timing in newly diagnosed inpatient diabetes",
+    "keyClues": [
+      "第二型糖尿病常在診斷前已存在多年",
+      "無症狀不代表無視網膜病變",
+      "眼底檢查結果決定追蹤間隔與治療轉診"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "散瞳眼底檢查",
+      "category": "ophthalmology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "雙眼微血管瘤與小出血點，無黃斑水腫徵象。",
+      "interpretation": "符合輕中度非增殖性視網膜病變，需定期追蹤。"
+    },
+    {
+      "id": "test-2",
+      "name": "光學同調斷層掃描",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "中央視網膜厚度正常。",
+      "interpretation": "排除糖尿病黃斑部水腫。"
+    },
+    {
+      "id": "test-3",
+      "name": "HbA1c與血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "HbA1c明顯偏高，LDL上升。",
+      "interpretation": "血糖、血壓與血脂共同影響進展。"
+    },
+    {
+      "id": "test-4",
+      "name": "尿白蛋白與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白蛋白尿陽性，腎功能輕度下降。",
+      "interpretation": "微血管併發症常同時存在。"
+    },
+    {
+      "id": "test-5",
+      "name": "血壓與足部評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "血壓未達標，足部保護感覺下降。",
+      "interpretation": "需整合併發症預防。"
+    },
+    {
+      "id": "test-6",
+      "name": "視力與眼壓",
+      "category": "ophthalmology",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "視力良好，眼壓正常。",
+      "interpretation": "作為追蹤基準。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "安排散瞳眼底篩檢並記錄病變分級與下次檢查時間",
+      "同步優化血糖、血壓、血脂並戒菸衛教",
+      "若有黃斑水腫或增殖性變化，儘速轉視網膜專科評估抗VEGF或雷射"
+    ],
+    "disposition": "一般病房照護，出院後眼科與糖尿病門診追蹤；出現視力驟變立即就醫。",
+    "avoid": [
+      "避免因無症狀就省略眼底篩檢",
+      "避免血糖快速下降時不告知視力可能短暫波動"
+    ],
+    "consultation": [
+      "眼科",
+      "內分泌科",
+      "糖尿病衛教師"
+    ],
+    "followUp": [
+      "依分級安排眼底追蹤間隔",
+      "三個月複查HbA1c、腎功能與尿白蛋白"
+    ],
+    "redFlags": [
+      "突然飛蚊、閃光或視野遮蔽",
+      "視力快速下降或眼痛",
+      "血糖過低或足部傷口感染"
+    ]
+  },
+  "explanation": "糖尿病視網膜病變早期常無症狀，住院是補上眼底、腎臟與足部篩檢的好時機。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Early Screening for Diabetic Retinopathy in Newly Diagnosed Type 2 Diabetes and Its Effectiveness in Terms of Morbidity and Clinical Treatment: A Nationwide Population-Based Cohort",
+      "publisher": "Frontiers in Public Health (Taiwan nationwide cohort)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9094682/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: revise→pass: replaced epidemiology cohort with Taiwan nationwide diabetic-retinopathy early-screening cohort. Not human-reviewed."
+  }
+}

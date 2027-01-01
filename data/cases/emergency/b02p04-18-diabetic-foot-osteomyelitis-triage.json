@@ -1,0 +1,276 @@
+{
+  "id": "b02p04-18-diabetic-foot-osteomyelitis-triage",
+  "version": 1,
+  "setting": "emergency",
+  "title": "腳底傷口腫痛發燒",
+  "chiefComplaint": "糖尿病腳底傷口一週，現在紅腫疼痛又發燒。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "orthopedics",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "糖尿病足",
+    "骨髓炎",
+    "保肢"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      78
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診糖尿病足感染需分層骨髓炎與壞死性感染風險。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.4
+      ],
+      "hr": [
+        98,
+        122
+      ],
+      "sbp": [
+        108,
+        132
+      ],
+      "dbp": [
+        62,
+        82
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "足底傷口滲液、紅腫擴大，疼痛加劇。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "傷口一週，昨天起發燒畏寒。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病15年，腎功能邊緣，曾足部潰瘍。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "赤腳走路，鞋具不合腳。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "血糖偏高，無胸痛呼吸喘。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "發燒心跳快，肺部清。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "足底潰瘍、周圍紅腫，足背脈搏弱，無捻髮音。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p04-18-diabetic-foot-osteomyelitis-triage-d1",
+      "name": "壞死性筋膜炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-18-diabetic-foot-osteomyelitis-triage-d2",
+      "name": "痛風急性發作",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p04-18-diabetic-foot-osteomyelitis-triage-d3",
+      "name": "深部靜脈血栓",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p04-18-diabetic-foot-osteomyelitis-triage-d4",
+      "name": "蜂窩性組織炎無骨侵犯",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p04-18-diabetic-foot-osteomyelitis-triage-diagnosis",
+    "name": "糖尿病足感染合併骨髓炎風險的急診分層決策",
+    "englishName": "Diabetic foot infection with osteomyelitis risk: emergency triage",
+    "keyClues": [
+      "足底潰瘍合併紅腫熱痛與發燒",
+      "探針觸骨與發炎指標上升提示骨髓炎",
+      "周邊動脈疾病影響癒合與手術決策"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "發炎指標與血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "CRP與白血球高，血糖280 mg/dL。",
+      "interpretation": "感染嚴重度與血糖控制需處理。"
+    },
+    {
+      "id": "test-2",
+      "name": "傷口深部培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "清創後取得檢體送培養。",
+      "interpretation": "表面拭子易污染，深部檢體較可靠。"
+    },
+    {
+      "id": "test-3",
+      "name": "足部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "骨質侵蝕疑慮，無氣體。",
+      "interpretation": "評估骨髓炎與壞死性感染。"
+    },
+    {
+      "id": "test-4",
+      "name": "磁振造影適應症",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "安排住院後檢查。",
+      "interpretation": "確認骨髓炎範圍。"
+    },
+    {
+      "id": "test-5",
+      "name": "血管評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "足背脈搏弱，踝肱指數偏低。",
+      "interpretation": "血流不足影響抗生素與癒合。"
+    },
+    {
+      "id": "test-6",
+      "name": "探針觸骨測試",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "陽性。",
+      "interpretation": "提高骨髓炎可能性。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "抽培養後給予經驗性抗生素，控制血糖並評估敗血症",
+      "外科或骨科評估清創、引流與截肢風險，卸除足部壓力",
+      "評估血管重建需求與骨髓炎療程，衛教足部照護"
+    ],
+    "disposition": "住院治療；若壞死、氣體或敗血症惡化立即手術。",
+    "avoid": [
+      "避免只口服抗生素讓深部感染在家觀察",
+      "避免未評估血流就期待傷口癒合"
+    ],
+    "consultation": [
+      "骨科",
+      "感染科",
+      "血管外科",
+      "糖尿病衛教師"
+    ],
+    "followUp": [
+      "追蹤傷口、CRP與血糖",
+      "出院後鞋具與壓力卸除評估"
+    ],
+    "redFlags": [
+      "紅腫快速擴大、皮膚變黑或劇痛",
+      "高燒不退、血壓下降",
+      "傷口惡臭、氣泡或麻木加劇"
+    ]
+  },
+  "explanation": "糖尿病足感染分層看深度、骨侵犯、血流與全身反應；早期清創、抗生素與血流評估決定保肢機會。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2022第2型糖尿病臨床照護指引 DAROC Clinical Practice Guidelines for Type 2 Diabetes Care",
+      "publisher": "Diabetes Association of the Republic of China (Taiwan)",
+      "url": "http://www.endo-dm.org.tw/DB/book/88/2022%20DAROC%20T2DM%20guideline-core%20slide.pdf?v=1765480085541",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (內分泌／骨科／感染 perspective; not human medical review): pass. 探針觸骨+CRP高+X光侵蝕，培養後抗生素、清創與血流評估決定保肢正確"
+  }
+}

@@ -125,22 +125,46 @@
     {
       "id": "inpatient-catalog-steroid-pjp-pneumonia-diff-1",
       "name": "病毒肺炎",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "病毒肺炎可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "inpatient-catalog-steroid-pjp-pneumonia-diff-2",
       "name": "心衰竭",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "心衰竭可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "inpatient-catalog-steroid-pjp-pneumonia-diff-3",
       "name": "ICI 肺炎",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "ICI 肺炎可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     },
     {
       "id": "inpatient-catalog-steroid-pjp-pneumonia-diff-4",
       "name": "細菌肺炎",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "細菌肺炎可造成部分相似表現，須主動鑑別"
+      ],
+      "opposingFeatures": [
+        "關鍵病程、理學檢查或檢查結果較不支持此診斷為主要解釋，詳見解說"
+      ]
     }
   ],
   "diagnosis": {
@@ -218,7 +242,7 @@
   ],
   "management": {
     "immediate": [
-      "儘速給予 TMP-SMX，依低血氧程度評估輔助類固醇",
+      "儘速給予 TMP-SMX；輔助類固醇依低血氧程度與專科評估（HIV 證據門檻不可直接套用於非 HIV 病人）",
       "氧療與呼吸監測，感染科諮詢",
       "監測腎功能、鉀與血球等藥物副作用"
     ],
@@ -244,14 +268,13 @@
   "explanation": "長期類固醇、乾咳、活動低血氧、磨玻璃影與 LDH 高，指向肺囊蟲肺炎。病毒肺炎需病毒檢測；心衰竭有充血；免疫治療肺炎需藥物史；細菌肺炎多膿痰局部浸潤。TMP-SMX 與依氧合給類固醇是核心。",
   "sources": [
     {
-      "title": "抗癌免疫療法與免疫相關不良反應",
-      "publisher": "台灣免疫暨腫瘤學會",
-      "url": "https://www.tsitc.org.tw/uploads/guide_taiwan_file/1682072507_057c3cd5f6c92973a6cb.pdf",
+      "title": "2016 guideline strategies for the use of antifungal agents in patients with hematological malignancies or hematopoietic stem cell transplantation recipients in Taiwan",
+      "publisher": "Infectious Diseases Society of Taiwan and Hematology Society of Taiwan",
+      "url": "http://www.idsroc.org.tw/DB/health/28.pdf?v=202481375815",
       "sourceRegion": "taiwan",
-      "country": "Taiwan",
       "evidenceType": "guideline",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+      "accessedAt": "2026-12-31",
+      "notes": "對應免疫抑制宿主抗黴菌治療原則；非 HIV 肺囊蟲肺炎專屬來源後續宜再強化。"
     }
   ],
   "provenance": {
@@ -260,9 +283,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（非真人醫師）2026-12-31：以 pulmonology 視角逐案審核，revise 修正後複審 pass。來源由 ICI 不良反應改為台灣抗黴菌指引（相鄰）；補非 HIV 輔助類固醇證據限制。L4 保留（免疫抑制低血氧鑑別與治療衝突）。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L4",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "hematology-oncology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

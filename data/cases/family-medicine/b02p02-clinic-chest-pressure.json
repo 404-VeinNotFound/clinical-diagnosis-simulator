@@ -1,0 +1,273 @@
+{
+  "id": "b02p02-clinic-chest-pressure",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "診所胸口壓迫冒冷汗",
+  "chiefComplaint": "62歲胸口壓迫30分鐘、冒冷汗，來家醫診所。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "胸痛",
+    "ACS",
+    "緊急轉送"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      75
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "你要在診所完成初步處置並決定轉送方式。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.4
+      ],
+      "hr": [
+        88,
+        112
+      ],
+      "sbp": [
+        128,
+        156
+      ],
+      "dbp": [
+        76,
+        94
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "胸口壓迫30分鐘，休息未緩解。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "冒冷汗、噁心，痛放射左臂。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、糖尿病、抽菸。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無撕裂背痛、呼吸困難或咳血。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "未服用硝酸鹽或阿斯匹靈。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "臉色蒼白、冒汗。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "血壓高，脈搏規律。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "肺部清，無呼吸窘迫。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "四肢脈搏對稱，無神經缺損。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p02-clinic-chest-pressure-d1",
+      "name": "主動脈剝離",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-clinic-chest-pressure-d2",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-clinic-chest-pressure-d3",
+      "name": "氣胸",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-clinic-chest-pressure-d4",
+      "name": "胃食道逆流",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p02-clinic-chest-pressure-dx",
+    "name": "疑似急性冠心症",
+    "englishName": "Suspected acute coronary syndrome",
+    "keyClues": [
+      "休息時胸口壓迫、冒冷汗、放射至左臂",
+      "心電圖缺血變化",
+      "不可等抽血結果延誤轉送"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "12導程心電圖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "前壁ST段壓低與T波倒置。",
+      "interpretation": "缺血性變化，需緊急轉送。"
+    },
+    {
+      "id": "test-2",
+      "name": "血壓雙臂與血氧",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "雙臂血壓接近，血氧正常。",
+      "interpretation": "較不支持剝離但不能排除。"
+    },
+    {
+      "id": "test-3",
+      "name": "血糖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "偏高。",
+      "interpretation": "糖尿病與壓力反應。"
+    },
+    {
+      "id": "test-4",
+      "name": "心肌酵素",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "診所無法即時取得。",
+      "interpretation": "不可因此延誤EMS。"
+    },
+    {
+      "id": "test-5",
+      "name": "用藥與過敏史",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無阿斯匹靈過敏，無出血。",
+      "interpretation": "抗血小板處置需依流程。"
+    },
+    {
+      "id": "test-6",
+      "name": "疼痛與症狀時間",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "持續30分鐘以上。",
+      "interpretation": "高風險胸痛。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停止活動、監測生命徵象、做心電圖並呼叫119轉送有心導管能力醫院",
+      "無阿斯匹靈過敏／活動性出血且無禁忌時，依急救流程與接收醫院指示儘早嚼服阿斯匹靈負荷劑量；氧氣只在低血氧時給；P2Y12抑制劑與抗凝不由診所盲目先給，待接收團隊依心電圖與剝離風險決定",
+      "不要自行開車，不要等心肌酵素或症狀完全消失才轉送"
+    ],
+    "disposition": "EMS緊急轉送急診／心臟科，途中監測心律。",
+    "avoid": [
+      "避免給止痛或胃藥後觀察數小時",
+      "避免未排除剝離就盲目抗凝"
+    ],
+    "consultation": [
+      "急診醫學科",
+      "心臟科"
+    ],
+    "followUp": [
+      "轉送後追蹤心電圖與心肌酵素",
+      "出院後戒菸與心血管風險管理"
+    ],
+    "redFlags": [
+      "胸痛加劇或昏厥",
+      "呼吸喘、心律不整",
+      "撕裂背痛或脈搏不對稱"
+    ]
+  },
+  "explanation": "非ST上升型急性冠心症初期以抗血小板等治療為主，高雄榮總重症醫學部綜論指出無過敏或腸胃出血者應儘早給阿斯匹靈。診所重點是早期心電圖、辨識高風險、快速EMS轉送，不等心肌酵素，也不盲目抗凝。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "冠心治療（非ST上升型急性冠心症）",
+      "publisher": "高雄榮民總醫院重症醫學部",
+      "url": "https://org.vghks.gov.tw/ccm/cp.aspx?n=B319E21A269DC85D",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (急診／心臟 perspective; not human review): revise→pass. 抗血小板處置含糊且來源弱；明定阿斯匹靈條件、P2Y12／抗凝待接收團隊，換高雄榮總非ST上升ACS綜論。診所疑似ACS早期心電圖、EMS轉送、不等酵素、氧氣僅低血氧，剝離鑑別保留。Difficulty L3 / emergency appropriate."
+  }
+}

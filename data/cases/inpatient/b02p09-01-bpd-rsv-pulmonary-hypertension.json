@@ -1,0 +1,275 @@
+{
+  "id": "b02p09-01-bpd-rsv-pulmonary-hypertension",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "早產兒住院中氧氣需求突然增加",
+  "chiefComplaint": "支氣管肺發育不全嬰兒咳嗽、喘鳴，血氧反覆下降。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "pediatrics",
+  "secondarySpecialties": [
+    "pulmonology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "RSV",
+    "支氣管肺發育不全",
+    "肺高壓"
+  ],
+  "patient": {
+    "ageRange": [
+      0,
+      1
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院中的早產兒原本低流量氧氣穩定，今晨餵食困難、呼吸費力，護理師請你評估。",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.8
+      ],
+      "hr": [
+        150,
+        180
+      ],
+      "sbp": [
+        70,
+        95
+      ],
+      "dbp": [
+        40,
+        60
+      ],
+      "spo2": [
+        84,
+        93
+      ],
+      "rr": [
+        48,
+        70
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "咳嗽、鼻塞兩天，餵食量減少，哭鬧時嘴唇發紫。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "28週早產，住院期間曾使用呼吸器與氧氣，近期氧氣需求穩定。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "已知支氣管肺發育不全與肺高壓，服用利尿劑與肺血管擴張藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "病房鄰床嬰兒近期有呼吸道症狀，家屬也有感冒。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒至高熱，無抽搐，尿量略減少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸急促、肋間凹陷，血氧在氧氣下仍波動。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，肝臟邊緣可觸及。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識可喚醒，哭聲弱，微血管回填稍慢。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "雙肺瀰漫喘鳴與囉音，第二心音增強。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p09-01-bpd-rsv-pulmonary-hypertension-d1",
+      "name": "細菌性肺炎合併敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-01-bpd-rsv-pulmonary-hypertension-d2",
+      "name": "先天性心臟病左向右分流惡化",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-01-bpd-rsv-pulmonary-hypertension-d3",
+      "name": "胃食道逆流與吸入",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p09-01-bpd-rsv-pulmonary-hypertension-d4",
+      "name": "貧血造成呼吸急促",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p09-01-bpd-rsv-pulmonary-hypertension-diagnosis",
+    "name": "支氣管肺發育不全合併肺高壓因RSV感染惡化",
+    "englishName": "Bronchopulmonary dysplasia with pulmonary hypertension worsened by RSV infection",
+    "keyClues": [
+      "早產與長期氧氣依賴的慢性肺病背景",
+      "RSV感染後氧氣需求與呼吸功上升",
+      "哭鬧或餵食時發紺提示肺高壓危象風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "鼻咽病毒PCR",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "RSV陽性，其他常見病毒陰性。",
+      "interpretation": "支持病毒誘發慢性肺病惡化。"
+    },
+    {
+      "id": "test-2",
+      "name": "連續血氧與血氣",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血氧合併二氧化碳上升，pH略低。",
+      "interpretation": "顯示通氣與氧合同時受影響，需升級呼吸支持。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "過度充氣與間質紋理增加，無大片實變。",
+      "interpretation": "較符合慢性肺病與病毒感染，非典型細菌肺炎。"
+    },
+    {
+      "id": "test-4",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右心室壓力上升，三尖瓣逆流速度增加。",
+      "interpretation": "支持肺高壓惡化，需避免低氧與激動。"
+    },
+    {
+      "id": "test-5",
+      "name": "血液培養與發炎指標",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "培養初步陰性，CRP輕度上升。",
+      "interpretation": "不能完全排除細菌感染，但不支持單獨以抗生素處理。"
+    },
+    {
+      "id": "test-6",
+      "name": "電解質與體液平衡紀錄",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "鈉略低，體重增加，進出量正平衡。",
+      "interpretation": "利尿劑與輸液需依肺水腫和灌流平衡調整。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即給氧並減少刺激，評估高流量鼻導管或正壓支持與轉加護病房",
+      "維持適當氧合與通氣，避免低氧、酸中毒與過度抽痰誘發肺高壓危象",
+      "依體液狀態調整利尿劑與餵食方式，密切監測血氣與右心負荷"
+    ],
+    "disposition": "轉小兒加護病房，持續心肺監測與呼吸支持。",
+    "avoid": [
+      "避免常規支氣管擴張劑、類固醇或抗生素取代氧合與支持治療",
+      "避免快速大量輸液加重右心與肺水腫"
+    ],
+    "consultation": [
+      "小兒重症",
+      "小兒心臟科",
+      "呼吸治療"
+    ],
+    "followUp": [
+      "出院前重新評估居家氧氣與RSV免疫預防資格",
+      "追蹤生長、餵食與肺高壓藥物"
+    ],
+    "redFlags": [
+      "血氧持續下降或呼吸暫停",
+      "意識變差、灌流不良",
+      "餵食嗆咳或體重快速增加"
+    ]
+  },
+  "explanation": "BPD嬰兒感染RSV後不只是細支氣管炎，低氧與酸中毒可使肺血管阻力上升、右心負荷增加；處置核心是氧合、通氣、減少刺激與體液平衡。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Outcomes of and factors associated with the development of bronchopulmonary dysplasia with pulmonary hypertension in very low birth weight infants: A retrospective study in a medical center",
+      "publisher": "Chang Gung Memorial Hospital, Taiwan / Frontiers in Pediatrics",
+      "url": "https://public-pages-files-2025.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2023.1055439/pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review（not human review）: revise→pass。原RSV免疫預防／氣喘發展來源與急性BPD肺高壓惡化不直接對應且共用，換台灣BPD合併肺高壓研究。氧合、減少刺激、體液平衡與PICU決策正確，L3兒科適當。"
+  }
+}

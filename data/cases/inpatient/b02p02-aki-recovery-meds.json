@@ -1,0 +1,274 @@
+{
+  "id": "b02p02-aki-recovery-meds",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "腎功能好轉後藥物何時加回",
+  "chiefComplaint": "急性腎損傷住院改善，血壓上升，團隊討論何時恢復原藥。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "medication-safety",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "AKI恢復",
+    "藥物再啟動",
+    "腎毒性"
+  ],
+  "patient": {
+    "ageRange": [
+      62,
+      82
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "腎臟科病房請你訂定重新啟動藥物的監測計畫。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        72,
+        92
+      ],
+      "sbp": [
+        158,
+        184
+      ],
+      "dbp": [
+        92,
+        108
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "因腸胃炎脫水與止痛藥使用發生AKI。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "住院補液、停用腎毒性藥後尿量恢復。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "原有高血壓與蛋白尿，使用ACE抑制劑與利尿劑。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "近兩天血壓上升，無喘或水腫。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無尿量減少、血尿或新皮疹。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，黏膜濕潤。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "肺部清，無頸靜脈怒張。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "下肢輕微水腫。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "腹部柔軟，膀胱無脹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p02-aki-recovery-meds-d1",
+      "name": "腎前性因素未解除",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-aki-recovery-meds-d2",
+      "name": "急性間質性腎炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p02-aki-recovery-meds-d3",
+      "name": "阻塞性腎病",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-aki-recovery-meds-d4",
+      "name": "心衰竭惡化",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p02-aki-recovery-meds-dx",
+    "name": "急性腎損傷恢復期藥物再啟動",
+    "englishName": "Medication re-initiation after AKI recovery",
+    "keyClues": [
+      "AKI原因已移除且尿量、肌酸酐改善",
+      "RAAS抑制劑與利尿劑需依血壓、鉀與容量狀態逐步加回",
+      "再啟動後需短期追蹤腎功能與電解質"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "肌酸酐趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "由高點下降，接近基礎值。",
+      "interpretation": "腎功能恢復中。"
+    },
+    {
+      "id": "test-2",
+      "name": "鉀與碳酸氫根",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鉀正常，酸鹼改善。",
+      "interpretation": "可謹慎再啟動RAAS抑制劑。"
+    },
+    {
+      "id": "test-3",
+      "name": "尿液與蛋白尿",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "蛋白尿仍存在，無活動性沉渣。",
+      "interpretation": "長期腎保護藥仍有價值。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無水腎。",
+      "interpretation": "排除阻塞。"
+    },
+    {
+      "id": "test-5",
+      "name": "容量與血壓紀錄",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "體重穩定，血壓上升。",
+      "interpretation": "脫水已改善。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "NSAID已停，原慢性藥暫停中。",
+      "interpretation": "需逐一決定加回時機。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "確認AKI原因解除、容量與血壓穩定後，逐步加回RAAS抑制劑／利尿劑，不必永久停用",
+      "再啟動後短期複查肌酸酐、鉀與血壓，衛教生病脫水時暫停原則",
+      "避免NSAID與其他腎毒性藥，調整經腎排泄藥物"
+    ],
+    "disposition": "病房觀察至血壓與腎功能穩定，出院安排早期抽血追蹤。",
+    "avoid": [
+      "避免AKI後把腎保護藥永久刪除",
+      "避免在仍脫水或高血鉀時照舊加回"
+    ],
+    "consultation": [
+      "腎臟科",
+      "藥師"
+    ],
+    "followUp": [
+      "出院後1–2週複查腎功能與鉀",
+      "居家血壓與體重紀錄"
+    ],
+    "redFlags": [
+      "尿量明顯減少",
+      "呼吸喘、水腫快速增加",
+      "頭暈或血壓過低"
+    ]
+  },
+  "explanation": "台灣林口長庚AKI後ACE抑制劑／ARB再啟動時機研究顯示，有適應證者於恢復期較早恢復未見嚴重高血鉀或再AKI住院增加。重點是病因解除、容量與血壓穩定後逐步恢復有益慢性藥，並短期複查肌酸酐、鉀與血壓，而非永久停用。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Impact of Different Angiotensin-Converting Enzyme Inhibitors or Angiotensin Receptor Blocker Resumption Timing on Post Acute Kidney Injury Outcomes",
+      "publisher": "Linkou Chang Gung Memorial Hospital, Taiwan",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11551097/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (腎臟／藥學 perspective; not human review): revise→pass. 來源為腎毒性共識，與藥物再啟動時機切題弱；換台灣林口長庚ACEI/ARB再啟動研究並對齊說明。AKI恢復後逐步加回RAAS抑制劑／利尿劑並監測鉀與肌酸酐，不永久停用腎保護藥。Difficulty L1 / nephrology appropriate."
+  }
+}

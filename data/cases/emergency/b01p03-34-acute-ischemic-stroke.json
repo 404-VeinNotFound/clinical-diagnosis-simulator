@@ -1,0 +1,280 @@
+{
+  "id": "b01p03-34-acute-ischemic-stroke",
+  "version": 1,
+  "setting": "emergency",
+  "title": "急性缺血性腦中風",
+  "chiefComplaint": "突然臉歪、右手右腳無力、講話不清楚",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "neurology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腦中風",
+    "急診"
+  ],
+  "patient": {
+    "ageRange": [
+      58,
+      86
+    ],
+    "sex": "any",
+    "background": [
+      "高血壓",
+      "心房顫動"
+    ],
+    "medications": [
+      "降壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "突然臉歪、右手右腳無力、講話不清楚",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        76,
+        96
+      ],
+      "sbp": [
+        152,
+        182
+      ],
+      "dbp": [
+        86,
+        106
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右側無力、臉歪、言語含糊"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "一小時前突然發生，最後正常時間明確"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、心房顫動未規律治療"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無外傷或旅遊"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無頭痛嘔吐，意識尚清"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心律不規則，肺部清晰"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部正常"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "右側肌力下降，言語障礙"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚溫暖，無瘀斑"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "hemorrhage",
+      "name": "腦出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "hypoglycemia",
+      "name": "低血糖",
+      "mustNotMiss": true
+    },
+    {
+      "id": "seizure",
+      "name": "癲癇後麻痺",
+      "mustNotMiss": false
+    },
+    {
+      "id": "migraine",
+      "name": "偏頭痛先兆",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "ischemic-stroke",
+    "name": "急性缺血性腦中風",
+    "englishName": "Acute Ischemic Stroke",
+    "keyClues": [
+      "突發臉歪肢體無力言語障礙",
+      "症狀符合血管分布",
+      "影像排除出血並尋找大血管阻塞"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "床邊血糖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "正常",
+      "interpretation": "排除低血糖"
+    },
+    {
+      "id": "test-2",
+      "name": "腦部電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無出血，早期缺血變化",
+      "interpretation": "溶栓評估"
+    },
+    {
+      "id": "test-3",
+      "name": "腦血管影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "左中大腦動脈阻塞",
+      "interpretation": "取栓評估"
+    },
+    {
+      "id": "test-4",
+      "name": "血球凝血腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "治療前安全評估",
+      "interpretation": "溶栓與顯影劑"
+    },
+    {
+      "id": "test-5",
+      "name": "心電圖",
+      "category": "other",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "心房顫動",
+      "interpretation": "病因評估"
+    },
+    {
+      "id": "test-6",
+      "name": "吞嚥與神經功能評估",
+      "category": "other",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "吞嚥風險高",
+      "interpretation": "吸入預防"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即啟動中風流程並記錄最後正常時間",
+      "評估靜脈溶栓與機械取栓資格",
+      "監測血壓、血糖、吞嚥與神經變化"
+    ],
+    "avoid": [
+      "勿給予口服藥或食物未評估吞嚥",
+      "勿延誤影像等待一般抽血結果",
+      "勿積極降壓至溶栓門檻以下以外範圍；血壓依中風流程控制"
+    ],
+    "consultation": [
+      "神經內科",
+      "急診醫學科",
+      "介入放射科"
+    ],
+    "disposition": "中風中心住院治療",
+    "followUp": [
+      "復健與次級預防",
+      "抗凝血時機評估"
+    ],
+    "redFlags": [
+      "意識惡化",
+      "出血徵象",
+      "症狀擴大"
+    ]
+  },
+  "explanation": "急性缺血性中風治療具時間敏感性，需快速影像排除出血並評估溶栓取栓，同時尋找心房顫動等病因。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2025台灣腦中風學會急性缺血性腦中風靜脈血栓溶解治療指引更新",
+      "publisher": "台灣腦中風學會",
+      "url": "https://www.stroke.org.tw/files/guideline/2025_2.V7(1)-1-57.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（AI專家審核，非真人人工醫學審核）。專科視角：神經／急診（高風險中風）。初審：revise→pass（修正後複審通過）。修正：溶栓決策L1→L2；血壓模板下修；血管影像列essential；來源換2025台灣指引；補降壓caution。理由：突發臉歪肢體無力言語障礙、血糖正常、無出血且大血管阻塞，再灌流路徑正確。"
+  }
+}

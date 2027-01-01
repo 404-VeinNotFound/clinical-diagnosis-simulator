@@ -1,0 +1,273 @@
+{
+  "id": "b01p02-20-hip-pain-fall",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "跌倒後髖部痛站不起來",
+  "chiefComplaint": "「在家滑倒後右邊髖部痛，腳也變短。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "orthopedics",
+  "secondarySpecialties": [
+    "geriatrics",
+    "rehabilitation"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "髖痛",
+    "跌倒"
+  ],
+  "patient": {
+    "ageRange": [
+      75,
+      90
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「在家滑倒後右邊髖部痛，腳也變短。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        90,
+        102
+      ],
+      "sbp": [
+        130,
+        146
+      ],
+      "dbp": [
+        73,
+        83
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右髖劇痛，無法站立。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "家中低能量跌倒後立即發作。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "骨質疏鬆，未規律治療。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "獨居，家中照明不足。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒或下肢無力。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺穩定。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "右下肢縮短外旋，髖部壓痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "hip-contusion",
+      "name": "髖部挫傷",
+      "mustNotMiss": false
+    },
+    {
+      "id": "pelvic-fracture",
+      "name": "骨盆骨折",
+      "mustNotMiss": false
+    },
+    {
+      "id": "septic-arthritis",
+      "name": "化膿性關節炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "stroke",
+      "name": "腦中風",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "hip-fragility-fracture",
+    "name": "骨質疏鬆性髖部骨折",
+    "englishName": "Osteoporotic hip fracture",
+    "keyClues": [
+      "低能量跌倒後髖痛無法負重",
+      "患肢縮短外旋",
+      "影像顯示股骨頸骨折"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "髖部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "股骨頸移位骨折。",
+      "interpretation": "確認骨折型態。"
+    },
+    {
+      "id": "test-2",
+      "name": "全血球與血型",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "輕度貧血，備血完成。",
+      "interpretation": "手術前評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "大致可接受。",
+      "interpretation": "麻醉風險評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖",
+      "category": "monitoring",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "竇性節律。",
+      "interpretation": "術前心臟評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "骨密度與維生素 D",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "骨密度低，維生素 D 不足。",
+      "interpretation": "再骨折預防。"
+    },
+    {
+      "id": "test-6",
+      "name": "跌倒與藥物評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "多種降壓與鎮靜藥。",
+      "interpretation": "出院安全計畫。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "止痛、禁食與手術評估",
+      "評估抗凝與共病，儘早手術規劃",
+      "術後復健與骨折聯絡服務",
+      "評估靜脈血栓預防、譫妄預防與早期活動計畫"
+    ],
+    "disposition": "住院手術與復健",
+    "avoid": [
+      "勿嘗試自行負重行走",
+      "勿只處理骨折忽略骨質疏鬆與跌倒"
+    ],
+    "consultation": [
+      "骨科",
+      "麻醉科"
+    ],
+    "followUp": [
+      "骨質疏鬆治療與居家安全",
+      "肌力與平衡訓練"
+    ],
+    "redFlags": [
+      "胸痛喘或意識改變",
+      "傷口紅腫發燒"
+    ]
+  },
+  "explanation": "高齡低能量跌倒、患肢縮短外旋與影像骨折符合脆弱性髖骨折。治療不只手術，也包含早期活動、再骨折與跌倒預防。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "accessedAt": "2026-12-31",
+      "evidenceType": "peer-reviewed",
+      "publisher": "Taiwanese Osteoporosis Association / PMC",
+      "sourceRegion": "taiwan",
+      "title": "The development of Taiwan Fracture Liaison Service network",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6362955/"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（非真人人工醫學審核）。專科視角：骨科／老年醫學。初審：pass（僅微調）。修正：補血栓/譫妄預防；骨密度列 optional。 理由：低能量跌倒、患肢縮短外旋與股骨頸骨折影像一致；再骨折與跌倒預防完整。"
+  }
+}

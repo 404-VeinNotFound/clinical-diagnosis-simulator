@@ -1,0 +1,273 @@
+{
+  "id": "b02p07-09-appendiceal-abscess-drainage",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "闌尾膿瘍先引流還是開刀",
+  "chiefComplaint": "住院右下腹痛一週，影像見闌尾膿瘍，發燒逐漸改善。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "闌尾膿瘍",
+    "引流",
+    "間隔手術"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      55
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院右下腹痛一週，影像見闌尾膿瘍，發燒逐漸改善。",
+    "vitals": {
+      "temp": [
+        37.6,
+        38.6
+      ],
+      "hr": [
+        90,
+        112
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右下腹痛一週，起初噁心，後局部壓痛明顯。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "抗生素後發燒下降，但仍有腫塊感。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無腸道疾病史。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊或接觸史。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾差，無血便或排尿困難。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "低燒、心跳稍快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右下腹壓痛與可觸及腫塊，無瀰漫腹膜炎。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無瘀斑，四肢溫暖。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p07-09-appendiceal-abscess-drainage-d1",
+      "name": "盲腸腫瘤穿孔",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-09-appendiceal-abscess-drainage-d2",
+      "name": "克隆氏症",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p07-09-appendiceal-abscess-drainage-d3",
+      "name": "卵巢囊腫扭轉",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-09-appendiceal-abscess-drainage-d4",
+      "name": "憩室炎膿瘍",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p07-09-appendiceal-abscess-drainage-dx",
+    "name": "闌尾膿瘍之引流與間隔闌尾切除決策",
+    "englishName": "Appendiceal abscess: drainage and interval appendectomy decision",
+    "keyClues": [
+      "右下腹痛多日形成局部膿瘍",
+      "發燒與白血球上升",
+      "立即手術可能需較大範圍切除"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "腹部CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "闌尾腫脹伴4公分膿瘍，無自由空氣大量。",
+      "interpretation": "適合抗生素合併引流評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "白血球與CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "上升但較入院下降。",
+      "interpretation": "感染逐漸控制。"
+    },
+    {
+      "id": "test-3",
+      "name": "血液培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "陰性。",
+      "interpretation": "無菌血症證據。"
+    },
+    {
+      "id": "test-4",
+      "name": "大腸鏡風險評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "年齡與症狀需排除腫瘤。",
+      "interpretation": "間隔期評估腸道病灶。"
+    },
+    {
+      "id": "test-5",
+      "name": "超音波引流可行性",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "膿瘍有安全穿刺路徑。",
+      "interpretation": "可經皮引流。"
+    },
+    {
+      "id": "test-6",
+      "name": "營養與血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "白蛋白稍低，血糖正常。",
+      "interpretation": "支持恢復與手術規劃。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "廣效抗生素、禁食或清流質，經皮引流較大膿瘍並送培養",
+      "監測腹膜炎與敗血症，惡化時手術",
+      "康復後討論間隔闌尾切除與大腸鏡排除腫瘤"
+    ],
+    "disposition": "一般病房治療，感染控制後出院並安排間隔手術評估。",
+    "avoid": [
+      "避免膿瘍穩定時貿然手術增加腸切除風險",
+      "避免忽略盲腸腫瘤可能"
+    ],
+    "consultation": [
+      "一般外科",
+      "介入放射科"
+    ],
+    "followUp": [
+      "引流管與影像追蹤",
+      "間隔闌尾切除與大腸鏡安排"
+    ],
+    "redFlags": [
+      "腹痛擴散或高燒再起",
+      "嘔吐、腹脹或無法排氣",
+      "引流液突然增加或出血"
+    ]
+  },
+  "explanation": "闌尾膿瘍常先以抗生素與引流控制感染，待發炎消退後再評估間隔切除並排除腫瘤。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Analysis of Recurrence Management in Patients Who Underwent Nonsurgical Treatment for Acute Appendicitis",
+      "publisher": "Medicine (Taiwan NHIRD cohort)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4998395/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer)"
+    ],
+    "notes": "AI expert review 2027-01-01: revise (difficulty, adult source) fixed and re-reviewed, pass. See docs/reviews/batch-02-part-07.md. Not human-reviewed."
+  }
+}

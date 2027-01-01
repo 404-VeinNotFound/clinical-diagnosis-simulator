@@ -1,0 +1,303 @@
+{
+  "id": "b01p04-38-post-thrombolysis-deterioration",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "中風溶栓後住院意識惡化",
+  "chiefComplaint": "缺血中風治療後本來穩定，住院突然頭痛嘔吐、意識變差。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "neurology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "中風",
+    "出血轉化"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      85
+    ],
+    "sex": "male",
+    "background": [
+      "高血壓",
+      "糖尿病",
+      "心房顫動"
+    ],
+    "medications": [
+      "降壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "缺血中風治療後本來穩定，住院突然頭痛嘔吐、意識變差。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.4
+      ],
+      "hr": [
+        75,
+        105
+      ],
+      "sbp": [
+        160,
+        190
+      ],
+      "dbp": [
+        90,
+        115
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        14,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "頭痛、嘔吐、右側無力加重、嗜睡。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "溶栓後住院一天內惡化。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、糖尿病、心房顫動。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無外傷。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "血壓上升。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓高，心律不規則，肺清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無異常。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡，右側肌力下降。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "recurrent-ischemia",
+      "name": "再次缺血中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "神經惡化可見"
+      ],
+      "opposingFeatures": [
+        "頭痛嘔吐與影像出血較支持出血"
+      ]
+    },
+    {
+      "id": "seizure-poststroke",
+      "name": "中風後癲癇",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "意識改變可見"
+      ],
+      "opposingFeatures": [
+        "無抽搐且影像出血"
+      ]
+    },
+    {
+      "id": "cerebral-edema",
+      "name": "腦水腫",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "意識惡化可見"
+      ],
+      "opposingFeatures": [
+        "出血證據明確"
+      ]
+    },
+    {
+      "id": "metabolic-delirium",
+      "name": "代謝譫妄",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "意識混亂可見"
+      ],
+      "opposingFeatures": [
+        "急性 focal 惡化與頭痛"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "symptomatic-hemorrhagic-transformation",
+    "name": "缺血中風溶栓後症狀性出血轉化",
+    "englishName": "Symptomatic hemorrhagic transformation after thrombolysis",
+    "keyClues": [
+      "溶栓後神經惡化",
+      "頭痛嘔吐血壓上升",
+      "影像腦出血"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "緊急頭部電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "梗塞區出血",
+      "interpretation": "證實出血轉化"
+    },
+    {
+      "id": "test-2",
+      "name": "凝血血球",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "評估凝血與血小板",
+      "interpretation": "止血處置"
+    },
+    {
+      "id": "test-3",
+      "name": "血糖電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "排除模仿因素",
+      "interpretation": "意識評估"
+    },
+    {
+      "id": "test-4",
+      "name": "血壓連續監測",
+      "category": "monitoring",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血壓上升",
+      "interpretation": "出血擴大風險"
+    },
+    {
+      "id": "test-5",
+      "name": "神經評估量表",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "分數惡化",
+      "interpretation": "追蹤嚴重度"
+    },
+    {
+      "id": "test-6",
+      "name": "藥物檢視",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "抗栓藥物狀態",
+      "interpretation": "停藥決策"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用抗栓相關藥物並緊急影像。",
+      "照會神經與神經外科，控制血壓與凝血異常。",
+      "加護監測意識、瞳孔與呼吸道。"
+    ],
+    "avoid": [
+      "不要繼續抗凝或抗血小板等待觀察。",
+      "不要只給止吐藥忽略神經惡化。"
+    ],
+    "consultation": [
+      "神經內科",
+      "神經外科",
+      "重症醫學"
+    ],
+    "disposition": "加護病房監測。",
+    "followUp": [
+      "復健與吞嚥評估",
+      "抗栓重啟時機專科決策"
+    ],
+    "redFlags": [
+      "意識持續下降",
+      "瞳孔不等大",
+      "血壓失控或癲癇"
+    ]
+  },
+  "explanation": "溶栓後頭痛嘔吐與神經惡化必須立即排除出血轉化，停抗栓、影像與血壓凝血管理不可延誤。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2020台灣腦中風學會與台灣急診醫學會急性缺血中風病人的院前緊急處置與急診診斷治療指引",
+      "publisher": "Taiwan Stroke Society and Taiwan Society of Emergency Medicine",
+      "url": "https://www.stroke.org.tw/files/guideline/2020_485447586-2-V2-4-257-275.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (神經科 perspective; not human review): pass. 溶栓後惡化立即停抗栓、緊急 CT 與神外照會正確，台灣中風指引對應。Difficulty L3 / emergency appropriate."
+  }
+}

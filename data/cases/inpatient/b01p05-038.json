@@ -1,0 +1,304 @@
+{
+  "id": "b01p05-038",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "懷孕中陰道出血與子宮頸病灶",
+  "chiefComplaint": "「懷孕後有出血，檢查說子宮頸有病灶。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "obstetrics-gynecology",
+  "secondarySpecialties": [
+    "hematology-oncology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "懷孕",
+    "陰道出血",
+    "子宮頸癌",
+    "多專科決策"
+  ],
+  "patient": {
+    "ageRange": [
+      28,
+      40
+    ],
+    "sex": "female",
+    "background": [
+      "懷孕中期",
+      "子宮頸抹片異常未追蹤"
+    ],
+    "medications": [
+      "孕期維生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「懷孕後有出血，檢查說子宮頸有病灶。」",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.2
+      ],
+      "hr": [
+        84,
+        106
+      ],
+      "sbp": [
+        108,
+        130
+      ],
+      "dbp": [
+        64,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "懷孕中期出現間歇陰道出血與分泌物增加。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "過去子宮頸抹片異常但未完成追蹤。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無腹痛、破水或胎動減少。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒或性接觸後大量出血。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "體重穩定，無骨盆疼痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺穩定，血壓正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，子宮大小符合週數。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無神經缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "子宮頸可見脆弱病灶，接觸易出血。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "cervical-intraepithelial-neoplasia",
+      "name": "子宮頸上皮內贅瘤",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "抹片異常與出血可相符"
+      ],
+      "opposingFeatures": [
+        "切片顯示微侵襲癌而非僅上皮內病變"
+      ]
+    },
+    {
+      "id": "threatened-miscarriage",
+      "name": "先兆性流產",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "懷孕出血必須考慮"
+      ],
+      "opposingFeatures": [
+        "超音波胎兒穩定且子宮頸病灶可解釋出血"
+      ]
+    },
+    {
+      "id": "placenta-previa",
+      "name": "前置胎盤",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "懷孕無痛出血需排除"
+      ],
+      "opposingFeatures": [
+        "超音波胎盤位置正常，子宮頸病灶明顯"
+      ]
+    },
+    {
+      "id": "cervicitis",
+      "name": "子宮頸炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "分泌物與接觸出血可相符"
+      ],
+      "opposingFeatures": [
+        "病灶型態與切片結果支持微侵襲癌"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "microinvasive-cervical-cancer-pregnancy",
+    "name": "懷孕合併微侵襲性子宮頸癌",
+    "englishName": "Microinvasive cervical cancer during pregnancy",
+    "keyClues": [
+      "懷孕中陰道出血與子宮頸脆弱病灶",
+      "切片證實微侵襲性子宮頸癌",
+      "胎兒與胎盤評估穩定，需多專科規劃"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "產科超音波與胎兒評估",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "胎兒生長與心跳穩定，胎盤位置正常。",
+      "interpretation": "先排除產科出血原因並評估胎兒。"
+    },
+    {
+      "id": "test-2",
+      "name": "子宮頸切片病理",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "微侵襲性鱗狀細胞癌。",
+      "interpretation": "組織診斷與侵襲深度影響處置。"
+    },
+    {
+      "id": "test-3",
+      "name": "血球、凝血與血型",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輕度貧血，凝血正常。",
+      "interpretation": "出血與處置前安全評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "骨盆磁振造影（專科評估）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "評估腫瘤大小與局部侵犯，避免不必要輻射。",
+      "interpretation": "懷孕中分期需兼顧母胎安全。"
+    },
+    {
+      "id": "test-5",
+      "name": "感染與性傳染病篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "依產科常規完成。",
+      "interpretation": "影響懷孕與治療規劃。"
+    },
+    {
+      "id": "test-6",
+      "name": "多專科與倫理諮詢評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "婦癌、產科、新生兒與病人價值觀共同討論。",
+      "interpretation": "治療時機需個別化決策。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即會診婦產科、婦癌與新生兒團隊，監測出血與胎兒狀態。",
+      "完成病理與分期評估，討論懷孕週數、腫瘤侵襲與治療時機。",
+      "提供心理支持與清楚的母胎風險諮詢。"
+    ],
+    "avoid": [
+      "避免未完成多專科評估就承諾單一治療路徑。",
+      "避免不必要子宮頸操作加重出血。"
+    ],
+    "consultation": [
+      "婦產科",
+      "婦癌科",
+      "新生兒科"
+    ],
+    "disposition": "住院評估與密切產科追蹤。",
+    "followUp": [
+      "依多專科計畫追蹤腫瘤、胎兒生長與生產時機。",
+      "安排產後完整治療與子宮頸追蹤。"
+    ],
+    "redFlags": [
+      "大量出血、腹痛或破水",
+      "胎動減少或發燒",
+      "頭暈、喘或血壓異常"
+    ]
+  },
+  "explanation": "懷孕中出血合併子宮頸脆弱病灶，切片證實微侵襲性子宮頸癌。處置必須由產科、婦癌與新生兒團隊依週數、侵襲程度與病人意願共同規劃。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "癌症與懷孕: Management of CIN lesions and cervical cancer in pregnancy",
+      "publisher": "Taipei Medical Association / MacKay Memorial Hospital",
+      "url": "https://www.taipei-cma.org/cma/webFiles/files/23_%E5%A9%A6%E5%A5%B3%E9%86%AB%E5%AD%B8%E9%83%A8-%E5%90%88-02.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 孕期出血+脆弱病灶切片微侵襲癌；產科/婦癌/新生兒多專科依週數規劃。修正/問題：來源為單一個案報告，換台灣懷孕合併子宮頸癌處置文獻；難度 L2→L3（母胎決策）。來源：換後直接對應。Not human-reviewed."
+  }
+}

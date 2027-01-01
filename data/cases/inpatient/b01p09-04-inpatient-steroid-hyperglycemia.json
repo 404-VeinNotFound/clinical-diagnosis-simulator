@@ -1,0 +1,304 @@
+{
+  "id": "b01p09-04-inpatient-steroid-hyperglycemia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院使用類固醇後血糖持續上升",
+  "chiefComplaint": "住院治療肺部問題後，護理師說血糖一直很高，我也口渴、尿很多。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "pulmonology",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "medication-related",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "糖尿病",
+    "住院高血糖",
+    "藥物相關"
+  ],
+  "patient": {
+    "ageRange": [
+      58,
+      76
+    ],
+    "sex": "female",
+    "background": [
+      "第2型糖尿病",
+      "高血壓"
+    ],
+    "medications": [
+      "口服降血糖藥",
+      "全身性類固醇"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院治療肺部問題後，護理師說血糖一直很高，我也口渴、尿很多。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        82,
+        102
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "口渴、多尿與疲倦，無腹痛或嘔吐。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "開始全身性類固醇後兩天血糖逐漸上升，餐後尤其明顯。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "第2型糖尿病多年，平日控制尚可；腎功能輕度下降。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "住院中飲食與活動量改變，無新感染暴露。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "呼吸症狀改善中，無發燒或意識改變。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸較入院平穩，肺部仍有少許喘鳴。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無神經缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "黏膜略乾，皮膚彈性尚可，下肢無水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "dka",
+      "name": "糖尿病酮酸血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "高血糖、口渴與多尿"
+      ],
+      "opposingFeatures": [
+        "無腹痛、深快呼吸，酮體需確認"
+      ]
+    },
+    {
+      "id": "hhs",
+      "name": "高滲透壓高血糖狀態",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "年長與高血糖"
+      ],
+      "opposingFeatures": [
+        "意識清楚且脫水不重"
+      ]
+    },
+    {
+      "id": "infection-hyperglycemia",
+      "name": "感染誘發高血糖",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "住院肺部疾病"
+      ],
+      "opposingFeatures": [
+        "時序與類固醇使用高度相關，仍需排除感染惡化"
+      ]
+    },
+    {
+      "id": "medication-nonadherence",
+      "name": "未按時服藥",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "血糖控制不佳"
+      ],
+      "opposingFeatures": [
+        "住院給藥紀錄完整"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "steroid-induced-inpatient-hyperglycemia",
+    "name": "類固醇相關住院高血糖",
+    "englishName": "Steroid-induced inpatient hyperglycemia",
+    "keyClues": [
+      "全身性類固醇治療後血糖持續上升",
+      "口渴與多尿符合高血糖症狀",
+      "住院期間口服藥效果不足需調整"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "毛細血管血糖趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "空腹與餐後均持續偏高。",
+      "interpretation": "需依趨勢調整住院降糖策略。"
+    },
+    {
+      "id": "test-2",
+      "name": "糖化血色素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "較目標略高。",
+      "interpretation": "區分慢性控制與急性上升幅度。"
+    },
+    {
+      "id": "test-3",
+      "name": "酮體與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "酮體陰性，酸鹼正常。",
+      "interpretation": "排除酮酸血症。"
+    },
+    {
+      "id": "test-4",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鉀與肌酸酐需追蹤，無重度異常。",
+      "interpretation": "影響藥物選擇與補液。"
+    },
+    {
+      "id": "test-5",
+      "name": "尿液分析",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "尿糖陽性，無膿尿。",
+      "interpretation": "評估泌尿道感染線索。"
+    },
+    {
+      "id": "test-6",
+      "name": "感染評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "白血球與C反應蛋白下降中。",
+      "interpretation": "肺部感染或發炎改善中。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "建立規律血糖監測，依住院流程評估胰島素等降糖治療並預防低血糖。",
+      "核對類固醇療程、飲食與其他升糖藥物。",
+      "評估脫水、酮體與電解質，教育病人回報症狀。"
+    ],
+    "disposition": "繼續住院治療原疾病並由內分泌或糖尿病團隊協助。",
+    "consultation": [
+      "內分泌科",
+      "臨床藥學",
+      "營養師"
+    ],
+    "followUp": [
+      "類固醇減量時同步下調降糖治療以防低血糖。",
+      "出院前確認居家監測與回診計畫。"
+    ],
+    "redFlags": [
+      "腹痛、嘔吐、深快呼吸或意識改變",
+      "血糖持續上升合併脫水"
+    ],
+    "avoid": [
+      "只增加口服藥而忽略住院監測",
+      "類固醇停用後未調整降糖藥造成低血糖"
+    ]
+  },
+  "explanation": "類固醇會增加肝糖輸出與胰島素阻抗，住院病人常在餐後出現明顯高血糖；處置需結合血糖趨勢、酮體、腎功能與類固醇減量計畫，避免高血糖與低血糖兩端風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes—2024",
+      "publisher": "American Diabetes Association",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10725815/",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（endocrinology視角，L2）：初審revise（胰島素評估＋來源換ADA住院糖尿病指引），修正後重審pass。診斷由線索支持、鑑別含must-not-miss、處置與disposition安全、來源與診斷對應。非真人醫學審核。詳見docs/reviews/batch-01-part-09.md。"
+  }
+}

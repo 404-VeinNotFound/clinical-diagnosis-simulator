@@ -1,0 +1,275 @@
+{
+  "id": "b01p01-inpatient-steroid-hyperglycemia",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院後血糖忽高忽低",
+  "chiefComplaint": "肺炎住院第三天，血糖餐後常超過300，半夜又冒冷汗。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "住院高血糖",
+    "胰島素安全",
+    "低血糖預防"
+  ],
+  "patient": {
+    "ageRange": [
+      62,
+      78
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院第三天血糖餐後偏高、半夜冒冷汗，護理師請你重新檢視胰島素計畫。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        82,
+        104
+      ],
+      "sbp": [
+        122,
+        148
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "餐後血糖反覆偏高，清晨偶有冒冷汗與心悸，吃點心後緩解。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "因肺炎住院，接受抗生素與短期類固醇後血糖上升。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "第二型糖尿病多年，平日口服藥控制，住院後改胰島素。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新接觸史；近期食慾差，晚餐常只吃一半。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無腹痛、嘔吐或呼吸急促，咳嗽逐漸改善。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定，肺部囉音減少，無呼吸窘迫。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，夜間冒冷汗時可正確回答問題。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "注射部位無硬塊或感染，下肢無水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b01p01-inpatient-steroid-hyperglycemia-d1",
+      "name": "糖尿病酮酸中毒",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-inpatient-steroid-hyperglycemia-d2",
+      "name": "敗血症惡化",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b01p01-inpatient-steroid-hyperglycemia-d3",
+      "name": "類固醇高血糖",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b01p01-inpatient-steroid-hyperglycemia-d4",
+      "name": "胰島素注射部位吸收異常",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b01p01-inpatient-hyperglycemia-insulin-safety",
+    "name": "住院高血糖合併胰島素相關夜間低血糖風險",
+    "englishName": "Inpatient hyperglycemia with insulin-related nocturnal hypoglycemia risk",
+    "keyClues": [
+      "感染與類固醇使餐後血糖明顯上升",
+      "進食量不穩時固定校正胰島素造成夜間低血糖",
+      "口服降糖藥在急性病況與腎功能波動下不適合照舊使用"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "床邊血糖趨勢與進食紀錄",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "餐後血糖多在280–340 mg/dL，凌晨曾52 mg/dL。",
+      "interpretation": "顯示高低波動與進食、類固醇時程相關。"
+    },
+    {
+      "id": "test-2",
+      "name": "血酮與靜脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血酮陰性，pH與碳酸氫根正常。",
+      "interpretation": "不支持酮酸中毒，但仍需監測。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐較入院略升，鉀離子正常。",
+      "interpretation": "影響口服藥與胰島素清除，需調整監測。"
+    },
+    {
+      "id": "test-4",
+      "name": "HbA1c",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "HbA1c 8.4%。",
+      "interpretation": "反映住院前控制不佳，非急性變化唯一指標。"
+    },
+    {
+      "id": "test-5",
+      "name": "感染指標與痰液培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "白血球與CRP下降，培養已導向治療。",
+      "interpretation": "感染改善後胰島素需求可能下降。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "晚餐進食少仍給予完整校正劑量，類固醇劑量正逐步減少。",
+      "interpretation": "是夜間低血糖的重要可修正因素。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即處理低血糖並複測，檢視胰島素種類、時機與進食量配對",
+      "暫停不適合急性病況的口服降糖藥，改以可調整的基礎—餐前胰島素策略並加強夜間監測",
+      "隨感染與類固醇減量預先下調胰島素並訂定低血糖處置流程"
+    ],
+    "disposition": "留在一般病房密切監測；若反覆嚴重低血糖或酮症，轉內分泌科共同照護。",
+    "avoid": [
+      "避免只用滑動式校正胰島素追趕高血糖",
+      "避免進食不足時照舊給予完整餐前劑量"
+    ],
+    "consultation": [
+      "內分泌科",
+      "藥師",
+      "糖尿病衛教師"
+    ],
+    "followUp": [
+      "出院前重新評估口服藥與胰島素需求",
+      "安排血糖紀錄與回診追蹤"
+    ],
+    "redFlags": [
+      "意識改變或無法吞嚥的低血糖",
+      "嘔吐、腹痛、深快呼吸或血酮上升",
+      "發燒再起與呼吸惡化"
+    ]
+  },
+  "explanation": "住院高血糖常由感染、壓力與類固醇造成；治療重點不是把單次數值壓到正常，而是依進食、腎功能與病況變化調整胰島素，避免低血糖。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes—2026",
+      "publisher": "American Diabetes Association",
+      "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S339/163925/16-Diabetes-Care-in-the-Hospital-Standards-of-Care",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (內分泌／藥學 perspective; not human review): revise→pass. 來源為糖尿病指引投影片；換 ADA 住院糖尿病標準。進食配對、類固醇減量預調、夜間低血糖預防完整。Difficulty L3 / endocrinology appropriate."
+  }
+}

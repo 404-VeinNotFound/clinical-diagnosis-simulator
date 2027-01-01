@@ -1,0 +1,273 @@
+{
+  "id": "b02p02-child-diarrhea-dehydration",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "幼兒腹瀉嘔吐住院",
+  "chiefComplaint": "2歲腹瀉嘔吐兩天，尿量減少，住院評估。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "pediatrics",
+  "secondarySpecialties": [
+    "nutrition"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "兒童腸胃炎",
+    "脫水",
+    "口服補液"
+  ],
+  "patient": {
+    "ageRange": [
+      1,
+      4
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "兒科病房請你決定補液方式與餵食。",
+    "vitals": {
+      "temp": [
+        37.6,
+        38.6
+      ],
+      "hr": [
+        118,
+        148
+      ],
+      "sbp": [
+        92,
+        112
+      ],
+      "dbp": [
+        54,
+        72
+      ],
+      "spo2": [
+        96,
+        100
+      ],
+      "rr": [
+        22,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "兩天水瀉多次、嘔吐，微燒。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "尿量減少，眼淚少。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無血便、膽汁嘔吐或劇烈腹痛。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "托嬰中心有腹瀉群聚。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "仍願意少量喝水。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "黏膜稍乾，眼窩輕陷。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "皮膚彈性稍差，微血管回填稍慢。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "腹部柔軟，腸音活躍。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "意識清楚但疲倦。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p02-child-diarrhea-dehydration-d1",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-child-diarrhea-dehydration-d2",
+      "name": "腸套疊",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-child-diarrhea-dehydration-d3",
+      "name": "糖尿病酮酸中毒",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-child-diarrhea-dehydration-d4",
+      "name": "泌尿道感染",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p02-child-diarrhea-dehydration-dx",
+    "name": "急性腸胃炎合併中度脫水",
+    "englishName": "Acute gastroenteritis with moderate dehydration",
+    "keyClues": [
+      "腹瀉嘔吐、尿量減少、黏膜乾",
+      "口服補液鹽為首選，休克才靜脈",
+      "持續餵食，不常規抗生素或止瀉藥"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "脫水評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "中度脫水徵象。",
+      "interpretation": "需積極補液。"
+    },
+    {
+      "id": "test-2",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鈉鉀與碳酸氫根輕度異常。",
+      "interpretation": "監測補液。"
+    },
+    {
+      "id": "test-3",
+      "name": "血糖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "正常。",
+      "interpretation": "排除低血糖／DKA線索。"
+    },
+    {
+      "id": "test-4",
+      "name": "糞便檢驗",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "病毒性可能，依群聚與血便決定。",
+      "interpretation": "不常規全面檢驗。"
+    },
+    {
+      "id": "test-5",
+      "name": "尿量與體重",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "尿量少，體重下降。",
+      "interpretation": "補液反應指標。"
+    },
+    {
+      "id": "test-6",
+      "name": "腹部檢查",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無壓痛腫塊。",
+      "interpretation": "不支持外科急腹症。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "低滲口服補液鹽少量多次，嘔吐後稍等再試；無法口服、休克或嚴重脫水才靜脈補液",
+      "持續母乳／正常飲食，依年齡給予適當食物",
+      "避免常規抗生素、止瀉藥與高糖飲料，監測尿量體重"
+    ],
+    "disposition": "住院兒科補液觀察，尿量恢復可出院衛教。",
+    "avoid": [
+      "避免禁食過久",
+      "避免用運動飲料或果汁取代補液鹽"
+    ],
+    "consultation": [
+      "兒科",
+      "營養師"
+    ],
+    "followUp": [
+      "出院後腹瀉照護與洗手",
+      "追蹤體重與尿量"
+    ],
+    "redFlags": [
+      "尿量持續少、嗜睡",
+      "血便、膽汁嘔吐或腹脹",
+      "呼吸快或意識改變"
+    ]
+  },
+  "explanation": "ESPGHAN／ESPID歐洲兒童急性腸胃炎指引強調脫水評估、口服補液與持續餵食，避免不必要藥物。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Evidence-based guidelines for the management of acute gastroenteritis in children in Europe: update 2014",
+      "publisher": "ESPGHAN / ESPID",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1097/MPG.0000000000000375",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (兒科 perspective; not human review): revise→pass. vitals高燒但敘事未提發燒；修正體溫並於病史補微燒。中度脫水ORS優先、持續餵食、避常規抗生素／止瀉藥，ESPGHAN/ESPID歐洲指引對應。Difficulty L1 / pediatrics appropriate."
+  }
+}

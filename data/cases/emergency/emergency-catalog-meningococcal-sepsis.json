@@ -32,7 +32,7 @@
     "vitals": {
       "temp": [
         38.8,
-        40.0
+        40
       ],
       "hr": [
         122,
@@ -119,7 +119,7 @@
     {
       "id": "emergency-catalog-meningococcal-sepsis-diff-1",
       "name": "過敏性休克",
-      "mustNotMiss": false,
+      "mustNotMiss": true,
       "supportingFeatures": [
         "部分表現可與過敏性休克重疊，需主動鑑別"
       ],
@@ -264,13 +264,13 @@
   },
   "sources": [
     {
-      "title": "Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management",
-      "publisher": "NICE",
-      "url": "https://www.nice.org.uk/guidance/ng240/chapter/Rationale-and-impact",
-      "sourceRegion": "global",
-      "evidenceType": "guideline",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述，未複製原文。"
+      "title": "Clinical Guidance for Meningococcal Disease",
+      "publisher": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/meningococcal/hcp/clinical-guidance/index.html",
+      "sourceRegion": "us",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31",
+      "notes": "AI expert review 2026-12-31：自 repo verified source catalog 替換，來源與本案診斷/處置原則對應；病例為合成原創。"
     }
   ],
   "provenance": {
@@ -279,8 +279,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病人敘述與數值為虛構合成，不含真實病人資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適用性與處置原則。"
-  }
+    "status": "ai-expert-reviewed",
+    "notes": "AI expert review 2026-12-31（clinical_expert_reviewer skill，AI 專家角色、非真人醫師）：初審 revise——L4 過度分級降 L3（典型紫斑休克）；來源換目錄內 CDC 腦膜炎雙球菌臨床指引；must-not-miss 標記校正；接觸者預防評估正確。修正後複審 pass。",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31"
+  },
+  "difficultyLevel": "L3",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "critical-care",
+    "emergency",
+    "neurology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

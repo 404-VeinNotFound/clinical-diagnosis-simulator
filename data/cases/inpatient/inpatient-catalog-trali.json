@@ -120,23 +120,23 @@
   },
   "differentials": [
     {
-      "id": "inpatient-catalog-trali-diff-1",
-      "name": "TACO",
+      "id": "taco",
+      "name": "輸血相關循環超載 TACO",
       "mustNotMiss": true
     },
     {
-      "id": "inpatient-catalog-trali-diff-2",
-      "name": "ARDS",
+      "id": "ards",
+      "name": "急性呼吸窘迫症候群（其他原因）",
       "mustNotMiss": true
     },
     {
-      "id": "inpatient-catalog-trali-diff-3",
+      "id": "pneumonia",
       "name": "肺炎",
-      "mustNotMiss": true
+      "mustNotMiss": false
     },
     {
-      "id": "inpatient-catalog-trali-diff-4",
-      "name": "心衰竭",
+      "id": "cardiogenic-edema",
+      "name": "心因性肺水腫",
       "mustNotMiss": true
     }
   ],
@@ -218,7 +218,8 @@
     "immediate": [
       "停止相關輸血並立即通知血庫",
       "氧氣與呼吸支持，必要時插管與肺保護通氣",
-      "維持灌流，避免誤用大量利尿劑"
+      "維持灌流，避免誤用大量利尿劑",
+      "維持灌流、謹慎輸液；利尿劑僅在循環超載證據明確時使用。"
     ],
     "disposition": "加護單位呼吸監測",
     "avoid": [
@@ -248,7 +249,7 @@
       "country": "Taiwan",
       "evidenceType": "hospital",
       "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+      "notes": "台灣醫院輸血相關急性肺損傷資料支持輸血後 6 小時內低血氧、雙側浸潤與血庫通報原則。"
     }
   ],
   "provenance": {
@@ -257,9 +258,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核 pass（非真人醫師審核）：胸腔／輸血視角：TRALI 與 TACO 區分，難度修正後通過。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "hematology-oncology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

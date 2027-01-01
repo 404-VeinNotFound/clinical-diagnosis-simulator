@@ -1,0 +1,276 @@
+{
+  "id": "b02p01-stress-ulcer-prophylaxis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "加護病房病人是否需要胃藥預防出血",
+  "chiefComplaint": "68歲男性敗血症插管呼吸器治療，團隊討論壓力性潰瘍預防用藥。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "pharmacy",
+    "gastroenterology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "壓力性潰瘍預防",
+    "加護病房",
+    "用藥安全"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      85
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院加護病房中他凝血異常、未進食，家屬問胃藥是否要一直吃。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        100,
+        125
+      ],
+      "sbp": [
+        95,
+        120
+      ],
+      "dbp": [
+        55,
+        75
+      ],
+      "spo2": [
+        92,
+        97
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "無腹痛黑便，插管鎮靜中。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "敗血症住院第三天，呼吸器治療，未開始腸道營養。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "慢性肝病、凝血異常。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "使用抗生素與升壓藥。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無嘔血，胃管引流清澈。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓以升壓藥維持，心跳快，肺部囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，腸音弱。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "鎮靜中，意識評估受限。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無疹，下肢水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p01-stress-ulcer-prophylaxis-d1",
+      "name": "壓力性潰瘍出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-stress-ulcer-prophylaxis-d2",
+      "name": "胃食道逆流",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-stress-ulcer-prophylaxis-d3",
+      "name": "藥物性胃炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-stress-ulcer-prophylaxis-d4",
+      "name": "凝血異常出血",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p01-stress-ulcer-prophylaxis-dx",
+    "name": "重症病人壓力性潰瘍預防評估",
+    "englishName": "Stress ulcer prophylaxis assessment in critically ill patients",
+    "keyClues": [
+      "高出血風險者受益較明確：凝血異常、休克、慢性肝病、呼吸器合併其他因子",
+      "低風險者不需常規預防",
+      "風險消失後應停藥，避免出院續用"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "出血風險評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "凝血異常、休克、慢性肝病、呼吸器且未進食。",
+      "interpretation": "屬高風險，預防受益較大。"
+    },
+    {
+      "id": "test-2",
+      "name": "凝血與血球",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血小板低下，凝血延長。",
+      "interpretation": "出血風險因子。"
+    },
+    {
+      "id": "test-3",
+      "name": "腸道營養評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血流動力學穩定後計畫早期腸道營養。",
+      "interpretation": "腸道營養可降低出血風險。"
+    },
+    {
+      "id": "test-4",
+      "name": "藥物交互作用",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "PPI與其他藥物交互作用檢視。",
+      "interpretation": "選擇藥物需藥師評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "感染風險",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "呼吸器相關肺炎與困難梭菌風險監測。",
+      "interpretation": "酸抑制的潛在代價。"
+    },
+    {
+      "id": "test-6",
+      "name": "停藥時機計畫",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "風險因子消失或轉出加護病房時停藥。",
+      "interpretation": "避免不當長期續用。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "高風險期間給予PPI或H2受體阻斷劑預防，PPI效果較佳（依專科與藥師評估）",
+      "儘早開始腸道營養並治療凝血異常與休克",
+      "每日檢視適應症，風險消失或轉出加護病房前停藥並寫入交班"
+    ],
+    "disposition": "加護病房治療，轉病房時重新評估用藥。",
+    "avoid": [
+      "避免低風險病人常規預防",
+      "避免出院後無適應症續用胃藥",
+      "避免只給胃藥忽略腸道營養與凝血問題"
+    ],
+    "consultation": [
+      "重症醫學科",
+      "藥師",
+      "肝膽腸胃科"
+    ],
+    "followUp": [
+      "出院用藥核對",
+      "追蹤出血與感染併發症"
+    ],
+    "redFlags": [
+      "嘔血、黑便或血紅素下降",
+      "腹痛腹脹",
+      "發燒腹瀉"
+    ]
+  },
+  "explanation": "壓力性潰瘍預防應依出血風險分層：高風險者給藥、低風險者不用，風險消失就停藥，避免把加護病房用藥帶回家長期吃。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Gastrointestinal bleeding prophylaxis for critically ill patients: a clinical practice guideline",
+      "publisher": "BMJ Rapid Recommendations",
+      "url": "https://www.ovid.com/journals/bmjd/abstract/10.1136/bmj.l6722~gastrointestinal-bleeding-prophylaxis-for-critically-ill?redirectionsource=fulltextview",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (重症／藥學 perspective; not human review): revise→pass. 來源連結為ResearchGate轉載；換BMJ Rapid Recommendation原文連結（EU）。風險分層給藥、早期腸道營養、每日檢視適應症並於風險消失停藥正確；與活動性壓力性潰瘍出血案決策點不同。Difficulty L1 / critical-care appropriate."
+  }
+}

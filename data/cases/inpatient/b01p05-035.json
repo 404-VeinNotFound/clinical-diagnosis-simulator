@@ -1,0 +1,303 @@
+{
+  "id": "b01p05-035",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院中腹股溝腫塊疼痛與嘔吐",
+  "chiefComplaint": "「腹股溝腫塊推不回去，肚子脹又吐。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "疝氣嵌頓",
+    "腸阻塞",
+    "腹痛",
+    "外科急症"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      82
+    ],
+    "sex": "male",
+    "background": [
+      "腹股溝疝氣多年",
+      "慢性咳嗽"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「腹股溝腫塊推不回去，肚子脹又吐。」",
+    "vitals": {
+      "temp": [
+        37.6,
+        38.6
+      ],
+      "hr": [
+        104,
+        126
+      ],
+      "sbp": [
+        112,
+        138
+      ],
+      "dbp": [
+        68,
+        88
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "腹股溝腫塊多年，今日咳嗽後突出且無法推回。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "腹脹、噁心嘔吐，排氣排便減少。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "慢性咳嗽與便秘，無腹部手術史。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無外傷或發燒接觸。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "腫塊疼痛加劇，皮膚略紅。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快，肺部有慢性咳嗽音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部脹、腸音亢進後減弱，右腹股溝腫塊壓痛不可復位。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但疲倦。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "腫塊皮膚紅腫，無明顯壞死。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "reducible-hernia",
+      "name": "可復位腹股溝疝氣",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "腹股溝腫塊可相符"
+      ],
+      "opposingFeatures": [
+        "腫塊不可復位、疼痛且合併腸阻塞症狀"
+      ]
+    },
+    {
+      "id": "inguinal-lymphadenitis",
+      "name": "腹股溝淋巴結炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "腹股溝腫塊疼痛可相符"
+      ],
+      "opposingFeatures": [
+        "嘔吐、腹脹與影像腸道進入疝囊更支持嵌頓疝氣"
+      ]
+    },
+    {
+      "id": "small-bowel-obstruction-adhesion",
+      "name": "沾黏性小腸阻塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腹脹嘔吐與排便減少可相符"
+      ],
+      "opposingFeatures": [
+        "無手術史且阻塞點位於疝囊"
+      ]
+    },
+    {
+      "id": "testicular-torsion",
+      "name": "睪丸扭轉",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腹股溝與下腹疼痛需考慮"
+      ],
+      "opposingFeatures": [
+        "腫塊位於腹股溝且睪丸檢查正常，影像顯示腸阻塞"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "incarcerated-inguinal-hernia-obstruction",
+    "name": "嵌頓性腹股溝疝氣合併腸阻塞",
+    "englishName": "Incarcerated inguinal hernia with bowel obstruction",
+    "keyClues": [
+      "腹股溝腫塊不可復位且疼痛",
+      "腹脹、嘔吐與排氣排便減少",
+      "影像顯示小腸進入疝囊並阻塞"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血球、C 反應蛋白與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "發炎指標與乳酸上升。",
+      "interpretation": "評估腸缺血與敗血症風險。"
+    },
+    {
+      "id": "test-2",
+      "name": "電解質、腎功能與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "脫水與電解質異常。",
+      "interpretation": "手術前復甦與麻醉評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "腹部骨盆電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "小腸進入右腹股溝疝囊，近端腸道擴張。",
+      "interpretation": "確認阻塞點與缺血徵象。"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖與麻醉風險評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "竇性心搏過速。",
+      "interpretation": "年長病人手術風險評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "腹部與疝氣理學檢查連續評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "腫塊壓痛、皮膚紅腫。",
+      "interpretation": "絞窄徵象會提高手術急迫性。"
+    },
+    {
+      "id": "test-6",
+      "name": "血型與凝血功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "為手術做準備。",
+      "interpretation": "避免延誤急診手術。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "禁食、輸液、止痛並評估鼻胃管減壓，儘速會診外科。",
+      "若有絞窄、腹膜炎或敗血症徵象，立即手術評估。",
+      "監測腹痛、腫塊皮膚、乳酸與尿量。"
+    ],
+    "avoid": [
+      "避免在疼痛、紅腫或腸阻塞時強行推回疝氣。",
+      "避免進食或只觀察而延誤外科處置。"
+    ],
+    "consultation": [
+      "一般外科",
+      "麻醉科"
+    ],
+    "disposition": "住院急診手術評估，必要時加護監測。",
+    "followUp": [
+      "術後追蹤傷口、腸功能與復發預防。",
+      "處理慢性咳嗽與便秘。"
+    ],
+    "redFlags": [
+      "腹痛加劇、發燒或血壓下降",
+      "腫塊皮膚變紫黑",
+      "嘔吐持續、腹脹加重"
+    ]
+  },
+  "explanation": "腹股溝腫塊不可復位且疼痛，合併腹脹嘔吐與影像腸阻塞，符合嵌頓性疝氣。重點是復甦、減壓與及早外科評估，避免腸絞窄。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2017 update of the WSES guidelines for emergency repair of complicated abdominal wall hernias",
+      "publisher": "World Society of Emergency Surgery / World Journal of Emergency Surgery",
+      "url": "https://link.springer.com/article/10.1186/s13017-017-0149-y",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 不可復位疼痛腫塊+腸阻塞；禁食減壓、避免強行推回、及早外科評估絞窄。修正/問題：來源為疝氣學會頁面（內容不明），換 WSES 緊急疝氣指引；難度 L3→L2。來源：換後直接對應。Not human-reviewed."
+  }
+}

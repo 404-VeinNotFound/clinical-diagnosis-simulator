@@ -132,7 +132,7 @@
     {
       "id": "family-medicine-catalog-obesity-metabolic-syndrome-diff-2",
       "name": "甲低",
-      "mustNotMiss": true,
+      "mustNotMiss": false,
       "supportingFeatures": [
         "與本案部分主訴或風險因子重疊，需檢查區分"
       ],
@@ -239,7 +239,9 @@
   "management": {
     "immediate": [
       "飲食、運動、行為治療與含糖飲料戒除，設定逐步減重目標",
-      "評估代謝症候群防治計畫收案與血壓血糖血脂治療需求"
+      "評估代謝症候群防治計畫收案與血壓血糖血脂治療需求",
+      "共享決策討論減重藥物（如 GLP-1 受體促效劑，依台灣適應症、禁忌與費用）與代謝手術轉介門檻，勿以意志力歸因",
+      "評估脂肪肝纖維化風險、睡眠呼吸中止、憂鬱與飲食失調；血壓需正確量測確認"
     ],
     "avoid": [
       "避免極端節食與不明減重藥",
@@ -280,8 +282,20 @@
     "transformationNotes": "由查證目錄（catalog）主題合成原創病例，病患敘述、檢查結果與數值皆為教學用虛構，未使用真實病患資料。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置建議。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（endocrinology視角，L1）：初審revise，修正後複審pass。補減重藥物/手術共享決策、脂肪肝與睡眠呼吸中止評估；must-not-miss 修正。來源判斷：健保代謝症候群計畫對應。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
+  },
+  "difficultyLevel": "L1",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

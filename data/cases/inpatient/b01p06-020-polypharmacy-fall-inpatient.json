@@ -1,0 +1,306 @@
+{
+  "id": "b01p06-020-polypharmacy-fall-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院長者夜裡跌倒",
+  "chiefComplaint": "夜間起床如廁跌倒，白天嗜睡",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "geriatrics",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "medication-related",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "medication-safety",
+    "polypharmacy",
+    "falls"
+  ],
+  "patient": {
+    "ageRange": [
+      80,
+      88
+    ],
+    "sex": "female",
+    "background": [
+      "失眠",
+      "慢性疼痛",
+      "高血壓"
+    ],
+    "medications": [
+      "鎮靜安眠藥",
+      "止痛藥",
+      "降血壓藥",
+      "抗組織胺"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "84歲女性住院中服用多種鎮靜、止痛與降壓藥，站起頭暈。",
+    "vitals": {
+      "temp": [
+        36.4,
+        36.9
+      ],
+      "hr": [
+        78,
+        94
+      ],
+      "sbp": [
+        104,
+        124
+      ],
+      "dbp": [
+        58,
+        72
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "夜間跌倒、頭暈嗜睡"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "住院後新增安眠與止痛藥"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "多重用藥，腎功能下降"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒或感染"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "口乾、便秘、注意力差"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常，姿勢性血壓下降"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部脹，便秘"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒，無局灶缺損"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "臀部瘀青，無明顯骨折變形"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "polypharmacy-adverse-event",
+      "name": "多重用藥不良事件",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "鎮靜抗膽鹼負荷與姿勢性低血壓"
+      ],
+      "opposingFeatures": [
+        "需排除出血與感染"
+      ]
+    },
+    {
+      "id": "delirium",
+      "name": "譫妄",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "注意力差與嗜睡"
+      ],
+      "opposingFeatures": [
+        "與新藥時間相關"
+      ]
+    },
+    {
+      "id": "hip-fracture",
+      "name": "髖部骨折",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "跌倒臀部瘀青"
+      ],
+      "opposingFeatures": [
+        "可活動但需影像"
+      ]
+    },
+    {
+      "id": "stroke",
+      "name": "腦中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "跌倒"
+      ],
+      "opposingFeatures": [
+        "無局灶神經缺損"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "polypharmacy-adverse-event",
+    "name": "多重用藥不良事件",
+    "englishName": "Polypharmacy-related adverse drug event",
+    "keyClues": [
+      "新藥後嗜睡跌倒",
+      "抗膽鹼症狀",
+      "姿勢性低血壓"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "完整用藥核對",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "多種鎮靜與抗膽鹼藥物重疊",
+      "interpretation": "減藥依據"
+    },
+    {
+      "id": "test-2",
+      "name": "姿勢性生命徵象",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "站立血壓下降",
+      "interpretation": "跌倒機轉"
+    },
+    {
+      "id": "test-3",
+      "name": "骨盆髖部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無骨折",
+      "interpretation": "排除重大外傷"
+    },
+    {
+      "id": "test-4",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腎功能下降",
+      "interpretation": "藥物清除受影響"
+    },
+    {
+      "id": "test-5",
+      "name": "譫妄與認知篩檢",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "注意力受損",
+      "interpretation": "追蹤恢復"
+    },
+    {
+      "id": "test-6",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無心律不整",
+      "interpretation": "排除暈厥原因"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估外傷並加強跌倒防護",
+      "藥師共同檢視並逐步減停高風險藥物",
+      "處理便秘、脫水與睡眠非藥物措施"
+    ],
+    "disposition": "住院觀察與復健評估",
+    "consultation": [
+      "藥師",
+      "老年醫學",
+      "復健科"
+    ],
+    "followUp": [
+      "出院用藥清單與照顧者衛教"
+    ],
+    "avoid": [
+      "再加鎮靜藥處理嗜睡混亂",
+      "突然停用所有藥物不監測"
+    ],
+    "redFlags": [
+      "頭部外傷後嘔吐意識改變",
+      "無法負重或劇痛"
+    ]
+  },
+  "explanation": "高齡、多重用藥與腎功能下降增加鎮靜及抗膽鹼不良事件，跌倒後需外傷評估與減藥。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Polypharmacy and Elevated Risk of Severe Adverse Events in Older Adults Based on the Korea Institute of Drug Safety and Risk Management-Korea Adverse Event Reporting System Database",
+      "publisher": "Korean Academy of Medical Sciences",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11263767/",
+      "sourceRegion": "korea",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 鎮靜抗膽鹼負荷+姿勢性低血壓；排骨折、逐步減藥。修正/問題：難度上修；與 022 決策點不同（急性跌倒外傷 vs 慢性認知）。來源：韓國多重用藥研究直接對應。Not human-reviewed."
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "id": "b01p09-16-metastatic-prostate-cord-compression",
+  "version": 1,
+  "setting": "emergency",
+  "title": "背痛加重合併尿滯留與腿無力",
+  "chiefComplaint": "背痛越來越嚴重，今天尿不出來，雙腿也麻麻沒力。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "urology",
+  "secondarySpecialties": [
+    "oncology",
+    "neurology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "脊髓壓迫",
+    "前列腺癌",
+    "尿滯留"
+  ],
+  "patient": {
+    "ageRange": [
+      66,
+      86
+    ],
+    "sex": "male",
+    "background": [
+      "轉移性前列腺癌",
+      "骨轉移"
+    ],
+    "medications": [
+      "荷爾蒙治療",
+      "止痛藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "背痛越來越嚴重，今天尿不出來，雙腿也麻麻沒力。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        88,
+        110
+      ],
+      "sbp": [
+        140,
+        172
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "胸腰背痛夜間加重，雙腿麻木無力，今日尿滯留。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "背痛數週漸進，神經症狀兩天快速惡化。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "轉移性前列腺癌合併骨轉移，接受荷爾蒙治療。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無外傷、發燒或新藥。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "便秘加重，無血尿或發燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高，心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "下腹膀胱脹大，腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "雙下肢肌力下降、感覺異常，肛門括約肌張力下降。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "脊椎局部壓痛，四肢灌流正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "cauda-equina",
+      "name": "馬尾症候群",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "尿滯留與下肢症狀"
+      ],
+      "opposingFeatures": [
+        "已知脊椎轉移，影像區分壓迫位置"
+      ]
+    },
+    {
+      "id": "bph-retention",
+      "name": "前列腺肥大尿滯留",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "尿不出來"
+      ],
+      "opposingFeatures": [
+        "背痛與神經症狀不支持單純阻塞"
+      ]
+    },
+    {
+      "id": "vertebral-fracture",
+      "name": "脊椎骨折",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "背痛與癌症史"
+      ],
+      "opposingFeatures": [
+        "可與脊髓壓迫並存"
+      ]
+    },
+    {
+      "id": "spinal-infection",
+      "name": "脊椎感染",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "背痛與神經症狀"
+      ],
+      "opposingFeatures": [
+        "無發燒且癌症轉移明確"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "metastatic-prostate-cord-compression",
+    "name": "轉移性前列腺癌脊髓壓迫",
+    "englishName": "Spinal cord compression from metastatic prostate cancer",
+    "keyClues": [
+      "已知骨轉移前列腺癌且背痛惡化",
+      "尿滯留與下肢無力麻木為脊髓壓迫警訊",
+      "需緊急影像與專科處置"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "全脊椎磁振造影",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "轉移病灶壓迫脊髓。",
+      "interpretation": "緊急確認壓迫節段與範圍。"
+    },
+    {
+      "id": "test-2",
+      "name": "膀胱超音波與導尿量",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "大量殘尿。",
+      "interpretation": "尿滯留需立即減壓。"
+    },
+    {
+      "id": "test-3",
+      "name": "血液常規與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "腎功能輕度上升。",
+      "interpretation": "評估阻塞與治療安全。"
+    },
+    {
+      "id": "test-4",
+      "name": "鈣與鹼性磷酸酶",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鈣偏高。",
+      "interpretation": "骨轉移併發症評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "前列腺特異抗原",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "較先前上升。",
+      "interpretation": "疾病進展線索。"
+    },
+    {
+      "id": "test-6",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "大致正常。",
+      "interpretation": "手術或處置前評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即導尿、神經評估並安排緊急脊椎磁振造影。",
+      "依專科建議給予類固醇並聯絡腫瘤、放射腫瘤與脊椎外科。",
+      "臥床保護脊椎，避免不必要搬動。"
+    ],
+    "disposition": "急診處置後住院，必要時緊急手術或放療評估。",
+    "consultation": [
+      "血液腫瘤科",
+      "放射腫瘤科",
+      "脊椎外科",
+      "泌尿科"
+    ],
+    "followUp": [
+      "追蹤神經功能、膀胱功能與疼痛。",
+      "調整全身抗癌治療與骨骼照護。"
+    ],
+    "redFlags": [
+      "肌力快速惡化或大小便失禁",
+      "高血鈣症狀或腎功能惡化"
+    ],
+    "avoid": [
+      "只導尿就讓病人回家",
+      "等待門診影像而延誤脊髓壓迫處置"
+    ]
+  },
+  "explanation": "骨轉移癌症病人背痛惡化並出現尿滯留與下肢神經症狀，必須視為脊髓壓迫急症；早期影像與專科處置是保留行走與括約肌功能的關鍵。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2020 Korean guidelines for the management of metastatic prostate cancer",
+      "publisher": "Korean Society of Medical Oncology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8137395/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（urology視角，L3）：初審pass。診斷由線索支持、鑑別含must-not-miss、處置與disposition安全、來源與診斷對應。非真人醫學審核。詳見docs/reviews/batch-01-part-09.md。"
+  }
+}

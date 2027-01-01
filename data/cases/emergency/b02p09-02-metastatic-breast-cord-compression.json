@@ -1,0 +1,275 @@
+{
+  "id": "b02p09-02-metastatic-breast-cord-compression",
+  "version": 1,
+  "setting": "emergency",
+  "title": "乳癌病史合併背痛與雙腳無力",
+  "chiefComplaint": "下背痛一週，今天雙腳無力、解尿困難。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "hematology-oncology",
+  "secondarySpecialties": [
+    "neurology",
+    "orthopedics"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "typical",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "乳癌",
+    "脊髓壓迫",
+    "背痛紅旗"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      75
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "已知轉移性乳癌的病人因背痛加劇與走路不穩到急診。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.4
+      ],
+      "hr": [
+        80,
+        105
+      ],
+      "sbp": [
+        115,
+        145
+      ],
+      "dbp": [
+        65,
+        90
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "背痛夜間更明顯，咳嗽或用力時加重。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "一週內由疼痛進展到雙腳無力與尿滯留。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "乳癌已轉移骨骼，正在接受全身治療。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無外傷，無發燒或靜脈藥物使用。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "下肢麻木，解尿困難。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺穩定，無呼吸窘迫。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部膀胱脹滿，導尿後排出大量尿液。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "雙下肢肌力下降，膝反射亢進，感覺平面約在胸腰段。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "胸腰椎棘突壓痛，皮膚無紅腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p09-02-metastatic-breast-cord-compression-d1",
+      "name": "椎間盤突出合併馬尾症候群",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-02-metastatic-breast-cord-compression-d2",
+      "name": "脊椎感染或硬膜外膿瘍",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p09-02-metastatic-breast-cord-compression-d3",
+      "name": "骨轉移疼痛但無脊髓壓迫",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p09-02-metastatic-breast-cord-compression-d4",
+      "name": "化療周邊神經病變",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p09-02-metastatic-breast-cord-compression-diagnosis",
+    "name": "轉移性乳癌造成脊髓壓迫",
+    "englishName": "Metastatic breast cancer with spinal cord compression",
+    "keyClues": [
+      "已知轉移性乳癌合併進行性背痛",
+      "雙下肢無力與膀胱功能改變",
+      "神經學缺損提示需緊急影像與類固醇"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "全脊椎MRI",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "胸椎轉移病灶壓迫硬膜囊與脊髓。",
+      "interpretation": "確認壓迫位置與範圍，決定放療或手術。"
+    },
+    {
+      "id": "test-2",
+      "name": "神經學檢查與膀胱掃描",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "感覺平面存在，尿滯留明顯。",
+      "interpretation": "神經缺損進展是緊急處置依據。"
+    },
+    {
+      "id": "test-3",
+      "name": "血鈣與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血鈣偏高，肌酸酐輕度上升。",
+      "interpretation": "骨轉移併發症需同步處理。"
+    },
+    {
+      "id": "test-4",
+      "name": "全血球與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血小板足夠，凝血正常。",
+      "interpretation": "評估手術與侵入性處置風險。"
+    },
+    {
+      "id": "test-5",
+      "name": "胸腹骨盆影像回顧",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "多處骨轉移，無新內臟危象。",
+      "interpretation": "協助腫瘤治療與預後討論。"
+    },
+    {
+      "id": "test-6",
+      "name": "疼痛與功能評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "疼痛劇烈，步行需扶持。",
+      "interpretation": "治療目標包含保留行走與膀胱功能。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即給予類固醇並安排緊急全脊椎MRI，不等待門診檢查",
+      "臥床保護脊椎、導尿、止痛並處理高血鈣",
+      "同步會診放射腫瘤、脊椎外科與腫瘤科決定放療或手術"
+    ],
+    "disposition": "住院並緊急專科治療；若神經缺損快速進展，優先手術評估。",
+    "avoid": [
+      "避免只給止痛藥回家觀察",
+      "避免延誤MRI而先做一般復健或推拿"
+    ],
+    "consultation": [
+      "放射腫瘤科",
+      "脊椎外科",
+      "血液腫瘤科"
+    ],
+    "followUp": [
+      "安排全身治療與骨轉移照護調整",
+      "復健、膀胱功能與疼痛追蹤"
+    ],
+    "redFlags": [
+      "肌力快速下降",
+      "感覺平面上升",
+      "尿便失禁惡化"
+    ]
+  },
+  "explanation": "癌症病人出現背痛合併無力或括約肌功能改變時，脊髓壓迫是不能錯過的急症；早期類固醇、MRI與專科治療可保留神經功能。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "ESTRO ACROP guidelines for external beam radiotherapy of patients with complicated bone metastases",
+      "publisher": "European Society for Radiotherapy and Oncology (ESTRO) / Radiotherapy and Oncology",
+      "url": "https://servizi.aieop.org/wp-content/uploads/2025/07/ESTRO-ACROP-guidelines-for-external-beam-radiotherapy-of-patients-with-complicated-bone-metastases.pdf",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review（not human review）: revise→pass。原ESMO乳癌指引過泛，換ESTRO複雜骨轉移指引（EU）；修正會陰感覺／肛門張力與反射亢進不一致。類固醇、全脊椎MRI、導尿與多專科處置正確，L1適當。"
+  }
+}

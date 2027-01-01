@@ -1,0 +1,301 @@
+{
+  "id": "b01p10-31-missed-vaccines-visit",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "兒童疫苗接種延遲",
+  "chiefComplaint": "家長：「我們搬家後漏了幾次疫苗，不知道現在要補哪些，孩子目前很健康。」",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "pediatrics",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "疫苗",
+    "兒童健康檢查"
+  ],
+  "patient": {
+    "ageRange": [
+      2,
+      6
+    ],
+    "sex": "any",
+    "background": [
+      "無已知免疫缺陷"
+    ],
+    "medications": [
+      "無規律藥物"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家長：「我們搬家後漏了幾次疫苗，不知道現在要補哪些，孩子目前很健康。」",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.9
+      ],
+      "hr": [
+        92,
+        118
+      ],
+      "sbp": [
+        92,
+        112
+      ],
+      "dbp": [
+        54,
+        74
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        18,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "孩子健康，家長詢問漏打疫苗如何補。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "搬家與疫情期間延遲多次門診。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無慢性病或嚴重過敏史。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "幼兒園要求接種紀錄。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾活動正常，無發燒咳嗽。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺無異常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，發展大致符合年齡。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無疹，注射部位無異常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "acute-febrile-illness",
+      "name": "急性發燒疾病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "接種前需評估是否生病"
+      ],
+      "opposingFeatures": [
+        "目前無發燒或明顯症狀"
+      ]
+    },
+    {
+      "id": "vaccine-allergy",
+      "name": "疫苗過敏",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "接種前必須詢問嚴重過敏史"
+      ],
+      "opposingFeatures": [
+        "無既往嚴重反應紀錄"
+      ]
+    },
+    {
+      "id": "immunodeficiency",
+      "name": "免疫缺陷",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "活疫苗前需評估"
+      ],
+      "opposingFeatures": [
+        "無反覆嚴重感染或已知免疫問題"
+      ]
+    },
+    {
+      "id": "already-immunized",
+      "name": "已完成接種但紀錄遺失",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "搬家後紀錄可能不完整"
+      ],
+      "opposingFeatures": [
+        "需查詢接種紀錄而非直接重打全部"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "delayed-childhood-immunization",
+    "name": "兒童疫苗接種延遲需補種",
+    "englishName": "Delayed childhood immunization requiring catch-up",
+    "keyClues": [
+      "接種紀錄不完整",
+      "兒童目前健康無急性感染症狀",
+      "需依年齡與紀錄制定補種計畫"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "疫苗接種紀錄核對",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "紀錄顯示多劑延遲，需與接種系統核對。",
+      "interpretation": "避免重複或漏打。"
+    },
+    {
+      "id": "test-2",
+      "name": "過敏與禁忌評估",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無嚴重疫苗過敏或免疫缺陷徵象。",
+      "interpretation": "決定可接種疫苗與觀察方式。"
+    },
+    {
+      "id": "test-3",
+      "name": "生長與發展評估",
+      "category": "clinical",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "生長曲線與發展里程碑大致正常。",
+      "interpretation": "門診同時完成兒童健康檢查。"
+    },
+    {
+      "id": "test-4",
+      "name": "家庭接觸與暴露風險評估",
+      "category": "clinical",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "幼兒園群體生活。",
+      "interpretation": "補種優先順序需考慮暴露風險。"
+    },
+    {
+      "id": "test-5",
+      "name": "接種後衛教評估",
+      "category": "clinical",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "家長了解發燒與局部紅腫的處理。",
+      "interpretation": "降低不必要急診與焦慮。"
+    },
+    {
+      "id": "test-6",
+      "name": "後續預約計畫",
+      "category": "clinical",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "制定分次補種與提醒方式。",
+      "interpretation": "確保完成而非只打一次。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依台灣兒童預防接種時程與紀錄制定補種計畫。",
+      "接種前確認過敏、免疫狀態與當日健康狀況，接種後留觀並衛教。",
+      "安排後續預約與提醒，同步完成生長發展評估。"
+    ],
+    "avoid": [
+      "不要在未核對紀錄前重複施打全部疫苗。",
+      "不要因輕微感冒就無限期延後所有接種，需醫師評估。"
+    ],
+    "consultation": [
+      "小兒科",
+      "家醫科"
+    ],
+    "disposition": "門診接種與追蹤。",
+    "followUp": [
+      "完成補種計畫並更新接種紀錄。",
+      "追蹤生長、發展與幼兒園健康需求。"
+    ],
+    "redFlags": [
+      "接種後呼吸困難或全身蕁麻疹",
+      "高燒不退或反應差",
+      "注射部位紅腫快速擴大"
+    ]
+  },
+  "explanation": "健康兒童因搬家漏打疫苗，重點不是診斷疾病，而是核對紀錄、評估禁忌、依台灣時程補種並安排後續提醒。接種前過敏與免疫狀態評估、接種後留觀衛教同樣重要。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Childhood Immunization Schedule in Taiwan",
+      "publisher": "Taiwan Centers for Disease Control",
+      "url": "https://www.cdc.gov.tw/Uploads/2d89829b-c9a9-4bfb-9f36-ebe02d1f218d.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「兒童疫苗接種延遲需補種」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（pediatrics/family-medicine視角，L1）：初審pass。補種前紀錄核對、禁忌評估、留觀與後續預約正確；台灣CDC時程對應。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

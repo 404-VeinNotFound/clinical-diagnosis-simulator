@@ -2,9 +2,9 @@
   "id": "family-medicine-catalog-delirium-elderly",
   "version": 1,
   "setting": "family-medicine",
-  "title": "住院後急性混亂日夜顛倒",
+  "title": "家人發現兩天內急性混亂帶至家醫門診",
   "chiefComplaint": "「他住院兩天突然糊塗，日夜顛倒，注意力完全集中不了，有時清醒有時躁動。」",
-  "difficulty": "advanced",
+  "difficulty": "intermediate",
   "targetRoles": [
     "physician",
     "nurse",
@@ -33,7 +33,7 @@
     "allergies": []
   },
   "presentation": {
-    "initial": "高齡病患因感染住院後急性混亂、注意力差、意識波動與日夜顛倒。家屬說平常雖健忘但能溝通。",
+    "initial": "高齡病患由家人帶至家庭醫學科門診：兩天內急性混亂、注意力差、意識波動與日夜顛倒，合併發燒咳嗽與排尿困難。家屬說平常雖健忘但能溝通，近期新增安眠與抗膽鹼藥物。本案決策點是門診辨識譫妄（非失智惡化）並同日轉急診／住院尋找誘因，而非開鎮靜藥回家觀察。",
     "vitals": {
       "temp": [
         37.8,
@@ -240,13 +240,16 @@
   ],
   "management": {
     "immediate": [
+      "門診同日安排急診／住院評估（發燒、血氧略低、尿滯留），勿以失智或老化解釋而延誤",
       "立即尋找並治療誘因：感染、脫水、電解質、尿滯留便秘與藥物。",
       "非藥物定向、家人陪伴、眼鏡助聽器、規律日夜節律，避免約束。",
       "密切監測生命徵象與意識，必要時急診或住院治療。"
     ],
     "avoid": [
       "避免身體約束",
-      "避免常規鎮靜藥掩蓋誘因"
+      "避免常規鎮靜藥掩蓋誘因",
+      "避免新開 benzodiazepine／Z-drug 或常規抗精神病藥處理躁動（酒精／鎮靜藥戒斷除外）",
+      "避免把急性波動歸因於失智症而只調整失智藥物"
     ],
     "consultation": [
       "老年醫學",
@@ -263,19 +266,19 @@
       "局灶無力言語不清"
     ]
   },
-  "explanation": "急性波動、注意力障礙與多重誘因是譫妄核心，與失智的慢性漸進不同。憂鬱反應慢但意識清，精神病注意力較保留，中風多局灶。治療誘因與支持性照護優先。",
+  "explanation": "急性波動、注意力障礙與多重誘因是譫妄核心，與失智的慢性漸進不同。憂鬱反應慢但意識清，精神病注意力較保留，中風多局灶。治療誘因與支持性照護優先。與住院譫妄照護束不同，本案是家醫門診第一線辨識與同日升級處置：先排除感染、低氧、電解質、尿滯留便秘與新藥誘因。",
   "scoring": {
     "actionPoints": 100
   },
   "sources": [
     {
-      "title": "失智症者的精神行為症狀與問題，只需吃藥就好了?",
-      "publisher": "衛生福利部國民健康署",
-      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=13504",
-      "sourceRegion": "taiwan",
-      "evidenceType": "government",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+      "title": "Delirium",
+      "publisher": "StatPearls / NCBI Bookshelf",
+      "url": "https://ncbi.nlm.nih.gov/sites/books/NBK470399/?report=reader",
+      "sourceRegion": "us",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "notes": "直接支持 CAM（急性波動＋注意力障礙）、尋找感染／藥物等誘因、非藥物多面向照護與避免常規鎮靜／抗精神病藥。 病例為合成原創，未複製來源原文。"
     }
   ],
   "provenance": {
@@ -284,8 +287,23 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill) — not a human physician"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：reject-fix-3 修正後複審 pass（L2／family-medicine）。已換直接允許地區來源並修正臨床細節，詳見 docs/reviews/reject-fix-3.md。非真人醫師人工審核，不得宣稱人工 reviewed。"
+  },
+  "difficultyLevel": "L2",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

@@ -1,0 +1,276 @@
+{
+  "id": "b01p03-38-major-trauma-shock",
+  "version": 1,
+  "setting": "emergency",
+  "title": "重大外傷出血性休克",
+  "chiefComplaint": "車禍後意識混亂、血壓低、腹部膨脹、骨盆不穩",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "surgery",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "重大外傷",
+    "休克"
+  ],
+  "patient": {
+    "ageRange": [
+      22,
+      66
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "車禍後意識混亂、血壓低、腹部膨脹、骨盆不穩",
+    "vitals": {
+      "temp": [
+        36,
+        37.4
+      ],
+      "hr": [
+        118,
+        142
+      ],
+      "sbp": [
+        78,
+        98
+      ],
+      "dbp": [
+        44,
+        62
+      ],
+      "spo2": [
+        92,
+        97
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "全身疼痛，呼吸喘、頭暈"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "機車車禍一小時前，現場失血"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無重大病史"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "道路外傷，無旅遊"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "腹痛、骨盆痛、左腿變形"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸急促，右肺呼吸音降低"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部膨脹壓痛，骨盆不穩"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識混亂，瞳孔對稱"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚蒼白濕冷，左腿腫脹變形"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "neurogenic-shock",
+      "name": "神經性休克",
+      "mustNotMiss": false
+    },
+    {
+      "id": "tension-pneumothorax",
+      "name": "張力性氣胸",
+      "mustNotMiss": true
+    },
+    {
+      "id": "cardiac-tamponade",
+      "name": "心包填塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "septic-shock",
+      "name": "敗血性休克",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "hemorrhagic-shock",
+    "name": "外傷出血性休克",
+    "englishName": "Traumatic Hemorrhagic Shock",
+    "keyClues": [
+      "高能量外傷",
+      "低血壓、心搏過速、意識改變",
+      "腹腔或骨盆出血徵象"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "初步創傷評估",
+      "category": "other",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "呼吸道與呼吸循環異常需立即處理",
+      "interpretation": "ABCDE流程"
+    },
+    {
+      "id": "test-2",
+      "name": "床邊超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腹腔積液，胸腔積液可能",
+      "interpretation": "出血定位"
+    },
+    {
+      "id": "test-3",
+      "name": "血球乳酸凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "貧血、乳酸上升、凝血異常",
+      "interpretation": "休克與大量輸血評估"
+    },
+    {
+      "id": "test-4",
+      "name": "血型交叉配血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "啟動大量輸血流程",
+      "interpretation": "復甦"
+    },
+    {
+      "id": "test-5",
+      "name": "全身電腦斷層（穩定後）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "多處損傷待評估",
+      "interpretation": "不可延誤止血"
+    },
+    {
+      "id": "test-6",
+      "name": "骨盆與胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "骨盆骨折與血胸",
+      "interpretation": "立即處置導向"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "啟動創傷團隊、止血、輸血與呼吸支持",
+      "骨盆固定，評估胸管、手術或血管栓塞",
+      "避免低體溫、酸中毒與凝血病變惡化"
+    ],
+    "avoid": [
+      "不穩定病人勿長時間離開復甦區做影像",
+      "勿只大量輸液延誤止血與輸血"
+    ],
+    "consultation": [
+      "急診醫學科",
+      "創傷外科",
+      "骨科",
+      "介入放射科"
+    ],
+    "disposition": "手術或介入後加護病房",
+    "followUp": [
+      "復健與心理支持",
+      "外傷後追蹤"
+    ],
+    "redFlags": [
+      "血壓再下降",
+      "意識惡化",
+      "呼吸困難"
+    ]
+  },
+  "explanation": "重大外傷出血性休克需同步復甦與止血，依創傷流程處理呼吸、胸腹骨盆出血與凝血病變。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The European guideline on management of major bleeding and coagulopathy following trauma",
+      "publisher": "Critical Care",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27072503/",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（AI專家審核，非真人人工醫學審核）。專科視角：急診／創傷外科（高風險休克）。初審：revise→pass（修正後複審通過）。修正：多系統外傷休克L2→L3；來源由EMS概論換歐洲外傷大出血指引。理由：高能量外傷、低血壓、腹盆出血與血胸徵象一致；同步復甦止血、不穩不離復甦區正確。"
+  }
+}

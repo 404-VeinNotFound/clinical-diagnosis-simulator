@@ -2,9 +2,9 @@
   "id": "emergency-appendicitis-001",
   "version": 1,
   "setting": "emergency",
-  "title": "急性闌尾炎",
+  "title": "肚臍周圍痛轉移到右下腹",
   "chiefComplaint": "「醫生，我從昨天晚上開始肚子痛，一開始在肚臍周圍悶痛，今天早上痛點跑到右下腹，而且越來越痛！」",
-  "difficulty": "intermediate",
+  "difficulty": "foundation",
   "targetRoles": [
     "physician",
     "nurse",
@@ -125,7 +125,7 @@
     {
       "id": "ppu",
       "name": "消化性潰瘍穿孔",
-      "mustNotMiss": false
+      "mustNotMiss": true
     },
     {
       "id": "pancreatitis",
@@ -151,7 +151,7 @@
       "priority": "essential",
       "cost": 15,
       "result": "WBC 15,200 /μL (↑ 嗜中性球 84%)，CRP 6.8 mg/dL (↑)，Hb 13.8 g/dL。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "interpretation": "白血球與 CRP 明顯上升，支持急性細菌性發炎，但非闌尾炎專一。"
     },
     {
       "id": "biochem",
@@ -160,7 +160,7 @@
       "priority": "optional",
       "cost": 20,
       "result": "AST/ALT、膽紅素、腎功能、血糖及澱粉酶 (Amylase) 皆在正常範圍。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "肝腎與澱粉酶正常，較不支持膽道或胰臟來源。"
     },
     {
       "id": "urine",
@@ -169,7 +169,7 @@
       "priority": "optional",
       "cost": 15,
       "result": "尿液常規檢查正常，無血尿或膿尿（女性驗孕陰性）。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "無膿尿血尿且驗孕陰性，降低泌尿道感染與子宮外孕可能。"
     },
     {
       "id": "ecg",
@@ -178,7 +178,7 @@
       "priority": "optional",
       "cost": 15,
       "result": "竇性心律略快 (Sinus tachycardia)，無 ST-T 節段異常。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "竇性心搏過速可由疼痛發燒解釋，無缺血變化。"
     },
     {
       "id": "cxr",
@@ -187,7 +187,7 @@
       "priority": "optional",
       "cost": 20,
       "result": "心肺野正常，橫膈膜下無游離氣體。",
-      "interpretation": "原型標記為正常；正式版需重新判讀。"
+      "interpretation": "無橫膈下游離氣體，較不支持消化道穿孔。"
     },
     {
       "id": "imaging",
@@ -196,38 +196,66 @@
       "priority": "essential",
       "cost": 25,
       "result": "【腹部電腦斷層】闌尾腫脹直徑達 1.1 cm，管壁增厚並見周圍脂肪浸潤，內部可見一顆糞石 (Appendicolith)。",
-      "interpretation": "原型標記為異常；正式版需重新判讀。"
+      "interpretation": "闌尾腫脹、壁增厚、周圍脂肪浸潤與糞石，強烈支持急性闌尾炎。"
     }
   ],
   "management": {
     "immediate": [
       "禁食 (NPO)、靜脈輸液補充水分、給予廣效性預防抗生素，並儘速會診外科安排腹腔鏡闌尾切除術。"
     ],
-    "avoid": [],
+    "avoid": [
+      "避免只用止痛退燒觀察而延誤外科評估",
+      "術前避免進食"
+    ],
     "consultation": [
       "一般外科"
     ],
-    "disposition": "待依新版玩法與臨床 review 補齊",
-    "followUp": [],
+    "disposition": "住院並儘速外科手術評估（腹腔鏡闌尾切除）",
+    "followUp": [
+      "術後傷口與腹痛、發燒追蹤",
+      "病理報告確認"
+    ],
     "redFlags": [
-      "典型的轉移性腹痛（肚臍周圍轉至右下腹）",
-      "McBurney 點壓痛與反彈痛陽性",
-      "白血球與 CRP 上升，腹部 CT 見腫脹闌尾與糞石"
+      "腹痛擴散成瀰漫性腹膜炎",
+      "高燒、血壓下降或意識改變",
+      "持續嘔吐、腹脹"
     ]
   },
   "explanation": "急性闌尾炎常因糞石或淋巴組織增生阻塞闌尾管腔引起。典型症狀為內臟痛（肚臍周圍）進展為體壁痛（右下腹），伴隨食慾不振與低度發燒。",
   "scoring": {
     "actionPoints": 100
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "Guideline for the Diagnosis and Treatment of Appendicitis",
+      "publisher": "Society of American Gastrointestinal and Endoscopic Surgeons",
+      "url": "https://www.sages.org/publications/guidelines/guideline-for-the-diagnosis-and-treatment-of-appendicitis/",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
   "provenance": {
     "origin": "migrated-prototype",
-    "transformationNotes": "由單檔 HTML 原型自動遷移；尚未補上可信來源與人工醫學 review。",
+    "transformationNotes": "由單檔 HTML 原型遷移；2026-12-31 經 AI 專家審核修正判讀與處置，非真人醫師人工審核。",
     "deidentified": true
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "遷移病例，正式發布前需補來源並完成人工醫學 review。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill) — not a human physician"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：revise 後複審 pass。非真人醫師人工審核。"
+  },
+  "difficultyLevel": "L1",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

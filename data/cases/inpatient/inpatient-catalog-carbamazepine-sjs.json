@@ -120,48 +120,24 @@
   },
   "differentials": [
     {
-      "id": "inpatient-catalog-carbamazepine-sjs-diff-1",
-      "name": "毒性表皮溶解症",
-      "mustNotMiss": true,
-      "supportingFeatures": [
-        "與本案部分症狀或背景重疊，需鑑別"
-      ],
-      "opposingFeatures": [
-        "整體病程、時序與檢查結果較不支持"
-      ]
+      "id": "ten",
+      "name": "毒性表皮溶解症（同一光譜、剝落 ≥30%）",
+      "mustNotMiss": true
     },
     {
-      "id": "inpatient-catalog-carbamazepine-sjs-diff-2",
+      "id": "dress",
+      "name": "DRESS 藥物反應",
+      "mustNotMiss": true
+    },
+    {
+      "id": "pemphigus",
       "name": "天疱瘡",
-      "mustNotMiss": false,
-      "supportingFeatures": [
-        "與本案部分症狀或背景重疊，需鑑別"
-      ],
-      "opposingFeatures": [
-        "整體病程、時序與檢查結果較不支持"
-      ]
+      "mustNotMiss": false
     },
     {
-      "id": "inpatient-catalog-carbamazepine-sjs-diff-3",
+      "id": "erythema-multiforme",
       "name": "多形性紅斑",
-      "mustNotMiss": false,
-      "supportingFeatures": [
-        "與本案部分症狀或背景重疊，需鑑別"
-      ],
-      "opposingFeatures": [
-        "整體病程、時序與檢查結果較不支持"
-      ]
-    },
-    {
-      "id": "inpatient-catalog-carbamazepine-sjs-diff-4",
-      "name": "病毒疹",
-      "mustNotMiss": false,
-      "supportingFeatures": [
-        "與本案部分症狀或背景重疊，需鑑別"
-      ],
-      "opposingFeatures": [
-        "整體病程、時序與檢查結果較不支持"
-      ]
+      "mustNotMiss": false
     }
   ],
   "diagnosis": {
@@ -193,8 +169,8 @@
       "priority": "essential",
       "cost": 30,
       "timeMinutes": 120,
-      "result": "新藥於症狀前12天開始，其他藥物長期未變。",
-      "interpretation": "潛伏期吻合藥物誘發反應。"
+      "result": "新藥為 carbamazepine，症狀前 12 天開始且未做 HLA-B*15:02 篩檢；其他藥物長期未變。",
+      "interpretation": "潛伏期吻合藥物誘發反應；台灣族群 HLA-B*15:02 與 carbamazepine 相關 SJS 風險相關，事後檢測不延誤停藥。"
     },
     {
       "id": "inv3",
@@ -241,7 +217,8 @@
     "immediate": [
       "立即停用可疑新藥並記錄過敏警示，避免再暴露",
       "傷口、黏膜與眼科照護，補液與疼痛控制，感染監測",
-      "儘速轉皮膚科與燒燙傷或加護團隊評估，通報藥物不良反應"
+      "儘速轉皮膚科與燒燙傷或加護團隊評估，通報藥物不良反應",
+      "記錄藥物過敏警示並衛教避免 carbamazepine 及結構相近藥物再暴露，通報藥物不良反應。"
     ],
     "disposition": "轉加護或燒燙傷中心／皮膚科專科病房",
     "avoid": [
@@ -264,7 +241,7 @@
       "敗血症徵象"
     ]
   },
-  "explanation": "新藥2週內出現發燒、疼痛性水泡疹、多處黏膜侵犯與表皮可剝離，是嚴重皮膚不良反應的警訊；剝落面積小於10%與更廣泛型態區分。病毒疹與多形性紅斑通常黏膜與表皮壞死較輕。首要是停藥、專科與眼部照護及支持治療。",
+  "explanation": "Carbamazepine 使用 12 天後發燒、疼痛性水泡疹、多處黏膜侵犯與表皮可剝離，剝落小於 10%，符合 Stevens-Johnson 症候群；剝落範圍擴大至 ≥30% 則屬毒性表皮溶解症同一光譜。DRESS 以嗜伊紅球與器官侵犯為主，天疱瘡與多形性紅斑黏膜及表皮壞死型態不同。首要是立即停藥、專科與眼部照護及支持治療。",
   "sources": [
     {
       "title": "癲通長效膜衣錠藥品仿單",
@@ -274,6 +251,15 @@
       "evidenceType": "government",
       "accessedAt": "2026-12-20",
       "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+    },
+    {
+      "title": "含 Carbamazepine 成分藥品的臨床效益仍高於風險，高危險族群宜進行 HLA-B*1502 基因檢測",
+      "publisher": "衛生福利部食品藥物管理署",
+      "url": "https://www.fda.gov.tw/tc/siteListContent.aspx?sid=1571&id=2550",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31",
+      "notes": "台灣食藥署資料支持 carbamazepine 使用前 HLA-B*15:02 風險評估。"
     }
   ],
   "provenance": {
@@ -282,9 +268,25 @@
     "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核 pass（非真人醫師審核）：皮膚／藥物安全視角：HLA-B*15:02 與 DRESS 鑑別補齊後通過。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "dermatology",
+    "gastroenterology",
+    "ophthalmology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

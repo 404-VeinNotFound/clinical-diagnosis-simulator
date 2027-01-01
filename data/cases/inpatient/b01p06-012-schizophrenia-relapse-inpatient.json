@@ -1,0 +1,301 @@
+{
+  "id": "b01p06-012-schizophrenia-relapse-inpatient",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院後聽見有人罵他",
+  "chiefComplaint": "住院期間失眠、懷疑食物被下毒並聽見批評聲",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "psychiatry",
+  "secondarySpecialties": [
+    "family-medicine",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "psychiatry",
+    "schizophrenia",
+    "relapse"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      35
+    ],
+    "sex": "male",
+    "background": [
+      "思覺失調症"
+    ],
+    "medications": [
+      "抗生素"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "29歲男性因蜂窩性組織炎住院，家人透露他數月未服精神科藥物。",
+    "vitals": {
+      "temp": [
+        36.8,
+        37.5
+      ],
+      "hr": [
+        92,
+        110
+      ],
+      "sbp": [
+        122,
+        140
+      ],
+      "dbp": [
+        72,
+        88
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "幻聽、被害妄想與睡眠減少"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "停藥數月後症狀逐漸復發"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "既往抗精神病藥物有效，無物質濫用"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "感染治療中，無頭部外傷"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾下降、拒食，否認自傷計畫"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺檢查大致正常"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟無壓痛"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但警戒、思緒紊亂，無定向障礙"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "腿部蜂窩性組織炎改善，無皮疹"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "schizophrenia-relapse",
+      "name": "思覺失調症復發",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "停藥後幻聽妄想復發"
+      ],
+      "opposingFeatures": [
+        "需排除譫妄與物質因素"
+      ]
+    },
+    {
+      "id": "delirium",
+      "name": "譫妄",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "住院感染與失眠"
+      ],
+      "opposingFeatures": [
+        "意識與注意力相對穩定、病程數月"
+      ]
+    },
+    {
+      "id": "substance-induced-psychosis",
+      "name": "物質誘發精神病",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "急性精神症狀"
+      ],
+      "opposingFeatures": [
+        "無物質使用證據"
+      ]
+    },
+    {
+      "id": "bipolar-mania",
+      "name": "躁症發作",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "睡眠減少"
+      ],
+      "opposingFeatures": [
+        "無情緒高昂或誇大妄想"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "schizophrenia-relapse",
+    "name": "思覺失調症復發",
+    "englishName": "Schizophrenia relapse",
+    "keyClues": [
+      "停藥後復發",
+      "幻聽與被害妄想",
+      "意識清楚"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "精神狀態與安全評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "幻聽妄想明顯，無立即自傷計畫但拒食",
+      "interpretation": "決定觀察與治療強度"
+    },
+    {
+      "id": "test-2",
+      "name": "感染與代謝檢查",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "感染改善，無電解質異常",
+      "interpretation": "排除譫妄誘因"
+    },
+    {
+      "id": "test-3",
+      "name": "物質篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "陰性",
+      "interpretation": "不支持物質誘發"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖與代謝基線",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無明顯異常",
+      "interpretation": "抗精神病藥物安全基線"
+    },
+    {
+      "id": "test-5",
+      "name": "用藥順從性與副作用史",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "因擔心副作用自行停藥",
+      "interpretation": "共同決策與長效劑型討論"
+    },
+    {
+      "id": "test-6",
+      "name": "認知與注意力評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "注意力大致可維持",
+      "interpretation": "不支持典型譫妄"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "確保安全、降低刺激並持續觀察",
+      "會診精神科，重新啟動適當抗精神病治療",
+      "處理拒食、睡眠與感染治療配合度"
+    ],
+    "disposition": "住院共同照護，必要時轉精神科病房",
+    "consultation": [
+      "精神科",
+      "藥師",
+      "社工"
+    ],
+    "followUp": [
+      "出院後精神科追蹤、復發警訊與支持系統"
+    ],
+    "avoid": [
+      "以約束取代評估與治療",
+      "忽略身體疾病與藥物副作用"
+    ],
+    "redFlags": [
+      "自傷他傷意圖或嚴重激動",
+      "高燒、僵硬或意識改變"
+    ]
+  },
+  "explanation": "停藥後幻聽妄想復發且意識清楚，較符合思覺失調症復發；仍須排除譫妄與物質因素。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "APA Releases New Practice Guideline on Treatment of Patients with Schizophrenia",
+      "publisher": "American Psychiatric Association",
+      "url": "https://www.psychiatry.org/news-room/news-releases/apa-releases-new-practice-guideline-on-treatment-o",
+      "sourceRegion": "us",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: pass. 停藥復發幻聽妄想、意識清楚；排譫妄/物質，安全與拒食處理。修正/問題：無。來源：APA 思覺失調指引發布摘要對應。Not human-reviewed."
+  }
+}

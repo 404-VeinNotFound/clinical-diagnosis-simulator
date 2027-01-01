@@ -1,0 +1,274 @@
+{
+  "id": "b02p05-asthma-copd-overlap-spirometry",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "喘咳多年，氣喘還是肺阻塞",
+  "chiefComplaint": "抽菸又過敏，肺功能報告看不懂，藥越用越多。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complex-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "氣喘COPD重疊",
+    "肺量計",
+    "吸入治療"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      72
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家醫門診慢性喘咳病人肺量計判讀與氣喘COPD重疊決策。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.1
+      ],
+      "hr": [
+        86,
+        108
+      ],
+      "sbp": [
+        124,
+        148
+      ],
+      "dbp": [
+        72,
+        92
+      ],
+      "spo2": [
+        92,
+        97
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "咳喘多年，夜醒與運動喘，痰多。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "抽菸三十年，兒童氣喘過敏。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "急救藥頻用，控制藥不規律。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "曾肺炎住院，怕類固醇。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無咳血，體重穩定。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸稍快，肺部喘鳴痰音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無杵狀指，下肢輕腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-asthma-copd-overlap-spirometry-d1",
+      "name": "支氣管擴張症",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-asthma-copd-overlap-spirometry-d2",
+      "name": "心臟衰竭",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-asthma-copd-overlap-spirometry-d3",
+      "name": "肺結核",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-asthma-copd-overlap-spirometry-d4",
+      "name": "間質性肺病",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-asthma-copd-overlap-spirometry-dx",
+    "name": "氣喘與COPD重疊之肺量計判讀與治療衝突決策",
+    "englishName": "Asthma-COPD overlap spirometry interpretation and treatment conflict",
+    "keyClues": [
+      "抽菸史與過敏氣喘史並存",
+      "支氣管擴張反應與嗜酸性球影響ICS決策",
+      "吸入治療需同時涵蓋氣喘發炎與COPD惡化預防"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "肺量計支氣管擴張試驗",
+      "category": "pulmonary-function",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "阻塞型，擴張後部分改善但仍低於正常。",
+      "interpretation": "同時有可逆與固定阻塞線索。"
+    },
+    {
+      "id": "test-2",
+      "name": "血嗜酸性球IgE",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "嗜酸性球偏高，IgE上升。",
+      "interpretation": "氣喘型發炎支持含ICS治療。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肺氣腫與支氣管壁增厚，無空洞。",
+      "interpretation": "COPD與排除結核。"
+    },
+    {
+      "id": "test-4",
+      "name": "吸入技巧順從性",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "技巧錯誤，領藥不規律。",
+      "interpretation": "先修正再升級。"
+    },
+    {
+      "id": "test-5",
+      "name": "惡化與肺炎史",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "頻繁惡化，曾肺炎一次。",
+      "interpretation": "ICS效益風險權衡。"
+    },
+    {
+      "id": "test-6",
+      "name": "心臟評估",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "BNP輕升，心電圖右心負荷。",
+      "interpretation": "共病判讀。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "確保含ICS的控制治療避免只用長效擴張劑掩蓋氣喘發炎",
+      "依惡化與嗜酸性球調整三合一吸入治療並監測肺炎",
+      "戒菸、疫苗、肺復健與技巧訓練"
+    ],
+    "disposition": "家醫與胸腔科共同追蹤；惡化喘加重儘速就醫。",
+    "avoid": [
+      "避免有氣喘特徵卻不用ICS",
+      "避免肺量計單次結果就定終身診斷"
+    ],
+    "consultation": [
+      "胸腔科",
+      "藥師"
+    ],
+    "followUp": [
+      "三個月評估惡化肺功能與技巧",
+      "追蹤肺炎與吸入順從性"
+    ],
+    "redFlags": [
+      "喘加重說話困難",
+      "發燒咳黃痰胸痛",
+      "咳血血氧下降"
+    ]
+  },
+  "explanation": "氣喘COPD重疊治療要保護氣喘發炎又預防COPD惡化，肺量計需結合病史。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Summary of Korean Asthma Guideline",
+      "publisher": "Korean Academy of Tuberculosis and Respiratory Diseases",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10323208/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: revise→pass (L4 pulmonology re-review): spirometry-only source replaced with Korean asthma guideline covering ACO ICS+bronchodilator; L4 retained for ICS/pneumonia conflict. Not human-reviewed."
+  }
+}

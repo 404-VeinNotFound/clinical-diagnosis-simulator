@@ -1,0 +1,304 @@
+{
+  "id": "b02p10-37-sulfonylurea-hypoglycemia-obs",
+  "version": 1,
+  "setting": "emergency",
+  "title": "磺醯尿素低血糖觀察出院決策",
+  "chiefComplaint": "「我吃糖尿病藥後冒汗顫抖，吃糖好一點，可以回家嗎？」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "medication-related",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "低血糖",
+    "冒汗",
+    "糖尿病藥"
+  ],
+  "patient": {
+    "ageRange": [
+      66,
+      86
+    ],
+    "sex": "any",
+    "background": [
+      "第二型糖尿病",
+      "慢性腎臟病"
+    ],
+    "medications": [
+      "長效磺醯尿素類降血糖藥（glimepiride）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我吃糖尿病藥後冒汗顫抖，吃糖好一點，可以回家嗎？」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        88,
+        112
+      ],
+      "sbp": [
+        122,
+        150
+      ],
+      "dbp": [
+        68,
+        88
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "冒汗、顫抖、心悸、飢餓。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "少吃一餐後發作，吃糖改善。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病腎病，藥物劑量未調整。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無感染。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "意識清楚，無胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳偏快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，輕微顫抖。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚濕冷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "acs",
+      "name": "急性冠心症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "心悸冒汗"
+      ],
+      "opposingFeatures": [
+        "血糖低與症狀改善支持低血糖"
+      ]
+    },
+    {
+      "id": "sepsis",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "冒汗心跳快"
+      ],
+      "opposingFeatures": [
+        "無發燒感染徵象"
+      ]
+    },
+    {
+      "id": "hyperthyroidism",
+      "name": "甲狀腺亢進",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "顫抖心悸"
+      ],
+      "opposingFeatures": [
+        "急性低血糖證據明確"
+      ]
+    },
+    {
+      "id": "panic",
+      "name": "恐慌發作",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "心悸顫抖"
+      ],
+      "opposingFeatures": [
+        "血糖量測可區分"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "sulfonylurea-hypoglycemia",
+    "name": "磺醯尿素類藥物低血糖",
+    "englishName": "Sulfonylurea-induced hypoglycemia",
+    "keyClues": [
+      "冒汗顫抖心悸",
+      "少吃後發作",
+      "腎功能異常延長藥效"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血糖趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "初測低，補糖後上升但需反覆監測。",
+      "interpretation": "磺醯尿素可復發。"
+    },
+    {
+      "id": "test-2",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腎功能異常。",
+      "interpretation": "藥物清除慢。"
+    },
+    {
+      "id": "test-3",
+      "name": "心電圖",
+      "category": "electrocardiography",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "心跳快，無明顯缺血。",
+      "interpretation": "排除心臟事件。"
+    },
+    {
+      "id": "test-4",
+      "name": "用藥與進食史",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "少吃、藥量與酒精史確認。",
+      "interpretation": "復發風險。"
+    },
+    {
+      "id": "test-5",
+      "name": "意識評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "意識清楚。",
+      "interpretation": "嚴重度分級。"
+    },
+    {
+      "id": "test-6",
+      "name": "居家支持評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "獨居，無人夜間觀察。",
+      "interpretation": "出院安全。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "補充葡萄糖並反覆測血糖，觀察復發而非立即出院。",
+      "停用或調整磺醯尿素，內分泌科評估較安全治療計畫。",
+      "衛教低血糖處理、駕駛安全與居家監測。",
+      "至少觀察 24 小時或住院監測反覆低血糖；反覆發作時依專科給含葡萄糖輸液並評估 octreotide，不以單次吃糖改善判定可出院。"
+    ],
+    "avoid": [
+      "不要症狀改善就立即回家不觀察。",
+      "不要繼續原劑量不評估腎功能進食。"
+    ],
+    "consultation": [
+      "急診醫學科",
+      "內分泌科"
+    ],
+    "disposition": "急診觀察或住院至血糖穩定無復發且用藥調整完成。",
+    "followUp": [
+      "門診複查血糖紀錄。",
+      "家屬學習低血糖處理。"
+    ],
+    "redFlags": [
+      "意識改變",
+      "反覆冒汗顫抖",
+      "抽搐"
+    ]
+  },
+  "explanation": "磺醯尿素低血糖可延遲復發，尤其腎功能異常與獨居；決策是觀察監測與調整藥物，而非吃糖改善就出院。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2022第2型糖尿病臨床照護指引 DAROC Clinical Practice Guidelines for Type 2 Diabetes Care",
+      "publisher": "Diabetes Association of the Republic of China (Taiwan)",
+      "url": "http://www.endo-dm.org.tw/DB/book/88/2022%20DAROC%20T2DM%20guideline-core%20slide.pdf?v=1765480085541",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "notes": "支持本案「磺醯尿素類藥物低血糖」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; 30+ years clinical/medical-education role; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "2027-01-01 AI expert review: revise→pass。明示長效磺醯尿素、老年CKD延遲復發，至少24小時觀察與octreotide評估，台灣來源對應，L2適當。 Not human-reviewed."
+  }
+}

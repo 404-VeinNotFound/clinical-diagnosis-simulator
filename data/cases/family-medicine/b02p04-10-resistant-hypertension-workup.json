@@ -1,0 +1,275 @@
+{
+  "id": "b02p04-10-resistant-hypertension-workup",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "血壓藥吃三種還是高",
+  "chiefComplaint": "在家量血壓常160以上，早上頭脹。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "nephrology",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "難治型高血壓",
+    "居家血壓",
+    "繼發性高血壓"
+  ],
+  "patient": {
+    "ageRange": [
+      48,
+      68
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "基層門診難治型高血壓，需排除量測與服藥問題並找繼發原因。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        76,
+        98
+      ],
+      "sbp": [
+        158,
+        186
+      ],
+      "dbp": [
+        92,
+        112
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "晨間頭脹，無胸痛或視力改變。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "高血壓10年，近半年控制變差。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "服用三種降壓藥（含利尿劑），偶漏服，常用NSAID。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "打鼾明顯，配偶目擊呼吸暫停。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "夜尿、腳踝腫，無陣發心悸冒汗。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓高，心肺無囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無雜音，腰圍大。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無神經缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "下肢輕腫，皮膚無紫紋。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p04-10-resistant-hypertension-workup-d1",
+      "name": "白袍高血壓",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p04-10-resistant-hypertension-workup-d2",
+      "name": "原發性醛固酮增多症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-10-resistant-hypertension-workup-d3",
+      "name": "腎動脈狹窄",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-10-resistant-hypertension-workup-d4",
+      "name": "嗜鉻細胞瘤",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p04-10-resistant-hypertension-workup-diagnosis",
+    "name": "難治型高血壓的居家血壓確認與繼發性原因評估",
+    "englishName": "Resistant hypertension: home BP confirmation and secondary-cause evaluation",
+    "keyClues": [
+      "三種降壓藥含利尿劑仍控制不佳",
+      "居家血壓排除白袍效應",
+      "打鼾、肥胖與低血鉀提示繼發原因"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "居家血壓紀錄",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "7天平均158/96 mmHg。",
+      "interpretation": "確認真性控制不佳。"
+    },
+    {
+      "id": "test-2",
+      "name": "電解質與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鉀3.2 mmol/L，eGFR 58。",
+      "interpretation": "低血鉀需評估醛固酮增多。"
+    },
+    {
+      "id": "test-3",
+      "name": "尿液白蛋白與心電圖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白蛋白尿增加，左心室肥厚。",
+      "interpretation": "評估標的器官損傷。"
+    },
+    {
+      "id": "test-4",
+      "name": "醛固酮腎素比",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "已安排並註記藥物干擾。",
+      "interpretation": "篩檢原發性醛固酮增多症。"
+    },
+    {
+      "id": "test-5",
+      "name": "睡眠呼吸中止評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "打鼾與日間嗜睡明顯。",
+      "interpretation": "安排睡眠檢查。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥與生活型態核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "高鹽、酒精與NSAID使用。",
+      "interpretation": "可修正因素需先處理。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先確認量測技巧、服藥順從性、鹽分酒精與干擾藥物",
+      "依指引優化三藥組合並評估加第四線藥物的腎功能與血鉀監測",
+      "針對低血鉀、打鼾與腎功能安排繼發性高血壓檢查與轉介"
+    ],
+    "disposition": "基層密切追蹤居家血壓；若血壓驟升合併胸痛、神經症狀或視力改變急診。",
+    "avoid": [
+      "避免未確認居家血壓就一直加藥",
+      "避免忽略NSAID、酒精與睡眠呼吸中止"
+    ],
+    "consultation": [
+      "心臟科",
+      "腎臟科",
+      "睡眠醫學"
+    ],
+    "followUp": [
+      "2至4週回診帶居家血壓紀錄",
+      "複查鉀、肌酸酐與尿白蛋白"
+    ],
+    "redFlags": [
+      "胸痛、呼吸喘或神經缺損",
+      "血壓極高合併視力模糊",
+      "肌肉無力、心悸或血鉀異常"
+    ]
+  },
+  "explanation": "難治型高血壓先排除假性難治，再以居家血壓、標的器官與繼發原因線索決定加藥或轉介。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2022 Guidelines of the Taiwan Society of Cardiology and the Taiwan Hypertension Society for the Management of Hypertension",
+      "publisher": "Acta Cardiologica Sinica / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9121756/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (心臟／腎臟 perspective; not human medical review): revise→pass. 居家血壓排除假性難治、低鉀查醛固酮、打鼾與NSAID並處理，台灣高血壓指引對應 Fix: keyClue稱含利尿劑但病史未載；補明三藥含利尿劑"
+  }
+}

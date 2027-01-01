@@ -20,7 +20,7 @@
       40,
       75
     ],
-    "sex": "any",
+    "sex": "female",
     "background": [
       "血脂偏高"
     ],
@@ -34,7 +34,7 @@
     "vitals": {
       "temp": [
         36.4,
-        37.0
+        37
       ],
       "hr": [
         64,
@@ -119,48 +119,24 @@
   },
   "differentials": [
     {
-      "id": "family-medicine-catalog-thy-subclinical-hypo-diff-1",
-      "name": "檢驗干擾",
-      "mustNotMiss": false,
-      "supportingFeatures": [
-        "與本案主訴「健檢TSH 7、無症狀」部分重疊，需主動區分"
-      ],
-      "opposingFeatures": [
-        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
-      ]
+      "id": "assay-interference",
+      "name": "檢驗干擾（如 biotin）",
+      "mustNotMiss": false
     },
     {
-      "id": "family-medicine-catalog-thy-subclinical-hypo-diff-2",
-      "name": "恢復期疾病",
-      "mustNotMiss": false,
-      "supportingFeatures": [
-        "與本案主訴「健檢TSH 7、無症狀」部分重疊，需主動區分"
-      ],
-      "opposingFeatures": [
-        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
-      ]
+      "id": "recovery-phase",
+      "name": "疾病恢復期暫時上升",
+      "mustNotMiss": false
     },
     {
-      "id": "family-medicine-catalog-thy-subclinical-hypo-diff-3",
+      "id": "drug-effect",
       "name": "藥物影響",
-      "mustNotMiss": false,
-      "supportingFeatures": [
-        "與本案主訴「健檢TSH 7、無症狀」部分重疊，需主動區分"
-      ],
-      "opposingFeatures": [
-        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
-      ]
+      "mustNotMiss": false
     },
     {
-      "id": "family-medicine-catalog-thy-subclinical-hypo-diff-4",
-      "name": "懷孕",
-      "mustNotMiss": true,
-      "supportingFeatures": [
-        "與本案主訴「健檢TSH 7、無症狀」部分重疊，需主動區分"
-      ],
-      "opposingFeatures": [
-        "關鍵線索與檢查結果較不支持此診斷為主要解釋"
-      ]
+      "id": "pregnancy",
+      "name": "懷孕（改變治療門檻）",
+      "mustNotMiss": false
     }
   ],
   "diagnosis": {
@@ -271,7 +247,7 @@
       "sourceRegion": "taiwan",
       "evidenceType": "hospital",
       "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為原創合成，未複製原文。"
+      "notes": "台灣醫院甲狀腺衛教支持 TSH 與 free T4 判讀及藥物治療原則；亞臨床低下需複檢確認持續性。"
     }
   ],
   "provenance": {
@@ -280,8 +256,20 @@
     "transformationNotes": "由查證目錄主題合成原創病例，病患敘述與數值為教學用虛構並去識別化。"
   },
   "review": {
-    "status": "needs-review",
-    "reviewers": [],
-    "notes": "正式發布前需人工醫學 review，確認臨床正確性與在地處置流程。"
-  }
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核 pass（非真人醫師審核）：內分泌視角：複檢、biotin 干擾與懷孕門檻修正後通過。"
+  },
+  "difficultyLevel": "L2",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation"
 }

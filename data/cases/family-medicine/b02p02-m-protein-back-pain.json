@@ -1,0 +1,275 @@
+{
+  "id": "b02p02-m-protein-back-pain",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "健檢蛋白異常與背痛",
+  "chiefComplaint": "健檢發現M蛋白，近月背痛、疲倦，腎功能變差。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "hematology-oncology",
+  "secondarySpecialties": [
+    "nephrology",
+    "orthopedics"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "M蛋白",
+    "骨髓瘤",
+    "高血鈣"
+  ],
+  "patient": {
+    "ageRange": [
+      62,
+      82
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "家醫門診請你分辨可追蹤與需緊急轉診的情況。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.4
+      ],
+      "hr": [
+        76,
+        98
+      ],
+      "sbp": [
+        126,
+        152
+      ],
+      "dbp": [
+        68,
+        88
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "健檢蛋白電泳見M蛋白。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "近月下背痛、疲倦，活動後喘。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "食慾差、口渴、便秘。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒、體重減輕不明顯。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "止痛藥效果有限。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "臉色蒼白，脊椎壓痛。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "無神經學缺損。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "血壓正常，輕度脫水。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無淋巴結腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p02-m-protein-back-pain-d1",
+      "name": "意義不明單株球蛋白病MGUS",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p02-m-protein-back-pain-d2",
+      "name": "轉移性癌症骨病變",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-m-protein-back-pain-d3",
+      "name": "慢性腎病合併貧血",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p02-m-protein-back-pain-d4",
+      "name": "副甲狀腺功能亢進",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p02-m-protein-back-pain-dx",
+    "name": "多發性骨髓瘤疑似（M蛋白合併器官損傷）",
+    "englishName": "Suspected multiple myeloma with end-organ damage",
+    "keyClues": [
+      "M蛋白合併貧血、腎功能異常與骨痛",
+      "高血鈣與溶骨病灶支持骨髓瘤",
+      "不可當MGUS長期追蹤，需緊急血液科評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血球、鈣、腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "貧血、肌酸酐上升、校正血鈣高。",
+      "interpretation": "符合器官損傷警訊。"
+    },
+    {
+      "id": "test-2",
+      "name": "血清蛋白電泳與游離輕鏈",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "M蛋白明顯，輕鏈比例異常。",
+      "interpretation": "支持漿細胞疾病。"
+    },
+    {
+      "id": "test-3",
+      "name": "尿液蛋白與輕鏈",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "尿輕鏈增加。",
+      "interpretation": "腎損傷可能與輕鏈相關。"
+    },
+    {
+      "id": "test-4",
+      "name": "骨骼影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "脊椎與骨盆多處溶骨病灶。",
+      "interpretation": "需評估骨折與脊髓壓迫。"
+    },
+    {
+      "id": "test-5",
+      "name": "β2微球蛋白、LDH、白蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "β2微球蛋白高。",
+      "interpretation": "分期與預後評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "骨髓檢查安排",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "血液科安排骨髓漿細胞比例與細胞遺傳。",
+      "interpretation": "確認診斷與風險。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "處置衝突：MGUS可追蹤，但合併貧血、腎損傷、高血鈣或骨病灶即不可等待；立即轉血液科並評估住院",
+      "補水、處理高血鈣，避免NSAID與腎毒性顯影劑，疼痛控制與骨折預防",
+      "檢查脊髓壓迫徵象，骨病灶依專科使用骨保護藥並評估牙科／腎功能"
+    ],
+    "disposition": "緊急血液科評估，必要時住院處理高血鈣、腎損傷與骨病灶。",
+    "avoid": [
+      "避免把有器官損傷的M蛋白當MGUS半年後再追蹤",
+      "避免NSAID加重腎損傷"
+    ],
+    "consultation": [
+      "血液腫瘤科",
+      "腎臟科",
+      "骨科"
+    ],
+    "followUp": [
+      "骨髓與影像完成後訂治療計畫",
+      "追蹤鈣、腎功能、血球與M蛋白"
+    ],
+    "redFlags": [
+      "下肢無力、大小便失禁",
+      "意識混亂、嚴重口渴嘔吐",
+      "尿量減少或骨痛驟增"
+    ]
+  },
+  "explanation": "多發性骨髓瘤以M蛋白與CRAB器官損傷表現。北榮治療指引列出完整檢驗與骨骼影像；有器官損傷時需緊急專科處置。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Multiple Myeloma Guideline（多發性骨髓瘤）",
+      "publisher": "臺北榮民總醫院",
+      "url": "https://wd.vghtpe.gov.tw/Cancer_Cen/files/Multiple%20Myeloma%20Guideline%20(%E5%A4%9A%E7%99%BC%E6%80%A7%E9%AA%A8%E9%AB%93%E7%98%A4).pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (血液腫瘤（L4複審） perspective; not human review): pass. 高風險L4複審通過。M蛋白合併CRAB器官損傷不可當MGUS追蹤，緊急血液科、高血鈣補水、避NSAID、脊髓壓迫警戒，L4成立，北榮指引對應。Difficulty L4 / hematology-oncology appropriate."
+  }
+}

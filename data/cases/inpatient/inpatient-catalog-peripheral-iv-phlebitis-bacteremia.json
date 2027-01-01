@@ -122,22 +122,46 @@
     {
       "id": "inpatient-catalog-peripheral-iv-phlebitis-bacteremia-diff-1",
       "name": "蜂窩性組織炎",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "沿靜脈紅痛化膿且血液與膿液同菌種較支持留置處來源"
+      ]
     },
     {
       "id": "inpatient-catalog-peripheral-iv-phlebitis-bacteremia-diff-2",
       "name": "深部血栓",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "沿靜脈紅痛化膿且血液與膿液同菌種較支持留置處來源"
+      ]
     },
     {
       "id": "inpatient-catalog-peripheral-iv-phlebitis-bacteremia-diff-3",
       "name": "其他菌血症源",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "沿靜脈紅痛化膿且血液與膿液同菌種較支持留置處來源"
+      ]
     },
     {
       "id": "inpatient-catalog-peripheral-iv-phlebitis-bacteremia-diff-4",
       "name": "藥疹",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "與本案表現部分重疊，需主動鑑別"
+      ],
+      "opposingFeatures": [
+        "沿靜脈紅痛化膿且血液與膿液同菌種較支持留置處來源"
+      ]
     }
   ],
   "diagnosis": {
@@ -218,7 +242,8 @@
     "immediate": [
       "立即拔除留置針並留培養，依嚴重度給抗生素",
       "評估膿瘍引流與深部感染，通知感控紀錄",
-      "重複血培養並依菌種安排心臟超音波等評估"
+      "重複血培養並依菌種安排心臟超音波等評估",
+      "金黃色葡萄球菌菌血症須感染科會診、重複培養至清除並評估心內膜炎與深部感染，療程不可比照單純蜂窩組織炎縮短"
     ],
     "disposition": "住院病房監測，敗血症徵象升級照護",
     "avoid": [
@@ -258,9 +283,21 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "clinical_expert_reviewer (AI expert, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "獨立 AI 專家逐案審核（非真人人工醫學審核）：初審 revise 項目已修正並複審通過，詳見 docs/reviews/existing-part-10.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L2",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

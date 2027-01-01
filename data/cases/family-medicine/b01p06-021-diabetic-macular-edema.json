@@ -1,0 +1,302 @@
+{
+  "id": "b01p06-021-diabetic-macular-edema",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "看字變形、中央模糊",
+  "chiefComplaint": "糖尿病多年，近月閱讀中央扭曲模糊",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "ophthalmology",
+  "secondarySpecialties": [
+    "endocrinology",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "ophthalmology",
+    "diabetic-macular-edema",
+    "diabetes"
+  ],
+  "patient": {
+    "ageRange": [
+      58,
+      66
+    ],
+    "sex": "male",
+    "background": [
+      "第二型糖尿病",
+      "高血壓"
+    ],
+    "medications": [
+      "降血糖藥",
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "62歲男性血糖控制不佳，右眼視力逐漸下降，無眼痛。",
+    "vitals": {
+      "temp": [
+        36.4,
+        36.8
+      ],
+      "hr": [
+        74,
+        88
+      ],
+      "sbp": [
+        136,
+        152
+      ],
+      "dbp": [
+        76,
+        90
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "中央視力模糊與直線變形"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數月逐漸加重"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病十多年，未規律眼底檢查"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無眼外傷或閃光飛蚊驟增"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無眼痛紅眼"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "視力下降，眼壓正常，黃斑部水腫徵象"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diabetic-macular-edema",
+      "name": "糖尿病黃斑部水腫",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "糖尿病、中央視力變形"
+      ],
+      "opposingFeatures": [
+        "需眼底影像確認"
+      ]
+    },
+    {
+      "id": "cataract",
+      "name": "白內障",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "視力模糊"
+      ],
+      "opposingFeatures": [
+        "變形較指向黃斑部"
+      ]
+    },
+    {
+      "id": "retinal-detachment",
+      "name": "視網膜剝離",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "視力下降"
+      ],
+      "opposingFeatures": [
+        "無閃光飛蚊或視野缺損驟發"
+      ]
+    },
+    {
+      "id": "age-related-macular-degeneration",
+      "name": "老年黃斑部病變",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "中央變形"
+      ],
+      "opposingFeatures": [
+        "糖尿病視網膜病變背景"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "diabetic-macular-edema",
+    "name": "糖尿病黃斑部水腫",
+    "englishName": "Diabetic macular edema",
+    "keyClues": [
+      "糖尿病",
+      "中央視力變形",
+      "光學斷層顯示黃斑水腫"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "散瞳眼底檢查",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "糖尿病視網膜病變與黃斑滲出",
+      "interpretation": "視力威脅評估"
+    },
+    {
+      "id": "test-2",
+      "name": "光學同調斷層掃描",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "黃斑部增厚與液體",
+      "interpretation": "確認水腫與治療反應"
+    },
+    {
+      "id": "test-3",
+      "name": "視力與眼壓",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "中央視力下降，眼壓正常",
+      "interpretation": "基線功能"
+    },
+    {
+      "id": "test-4",
+      "name": "糖化血色素",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "控制不佳",
+      "interpretation": "全身風險管理"
+    },
+    {
+      "id": "test-5",
+      "name": "血壓血脂與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "多項風險因子偏高",
+      "interpretation": "糖尿病併發症評估"
+    },
+    {
+      "id": "test-6",
+      "name": "螢光眼底血管攝影（必要時）",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "由眼科評估是否需要",
+      "interpretation": "缺血與滲漏範圍"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "轉介眼科視網膜專科",
+      "優化血糖血壓血脂但避免視力問題延誤",
+      "討論抗血管內皮生長因子等眼科治療選項"
+    ],
+    "disposition": "門診眼科密切追蹤",
+    "consultation": [
+      "眼科",
+      "內分泌科"
+    ],
+    "followUp": [
+      "視力、黃斑厚度與糖尿病控制追蹤"
+    ],
+    "avoid": [
+      "只換眼鏡觀察",
+      "未追蹤另一眼"
+    ],
+    "redFlags": [
+      "視力驟降、閃光飛蚊或視野缺損",
+      "眼痛紅眼"
+    ]
+  },
+  "explanation": "糖尿病中央視力變形需排除黃斑部水腫，光學斷層與眼科轉介決定治療。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Management of diabetic macular edema: experts' consensus in Taiwan",
+      "publisher": "Japanese Journal of Ophthalmology / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32342244/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31: revise→pass. 中央變形+OCT 黃斑水腫；視網膜專科與全身風險並行。修正/問題：難度下修。來源：台灣 DME 專家共識直接對應。Not human-reviewed."
+  }
+}

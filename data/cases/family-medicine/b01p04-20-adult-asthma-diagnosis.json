@@ -1,0 +1,299 @@
+{
+  "id": "b01p04-20-adult-asthma-diagnosis",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "夜咳喘鳴與運動喘門診",
+  "chiefComplaint": "晚上常咳醒，跑步會喘，感冒後咳很久。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "family-medicine",
+    "allergy-immunology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "early-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "氣喘",
+    "肺量計"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      45
+    ],
+    "sex": "female",
+    "background": [
+      "過敏性鼻炎",
+      "濕疹"
+    ],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "晚上常咳醒，跑步會喘，感冒後咳很久。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        65,
+        90
+      ],
+      "sbp": [
+        105,
+        130
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "乾咳、胸悶、喘鳴，夜間與運動加重。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "半年反覆，感冒後拖延數週。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "過敏性鼻炎、濕疹。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無抽菸，工作粉塵少。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒、咳血或體重下降。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血氧正常，肺部輕哮鳴。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部無異常。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "神經正常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚濕疹，鼻黏膜腫脹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "gerd-cough",
+      "name": "胃食道逆流咳嗽",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "夜咳可見"
+      ],
+      "opposingFeatures": [
+        "喘鳴與可逆阻塞較支持氣喘"
+      ]
+    },
+    {
+      "id": "allergic-rhinitis",
+      "name": "過敏性鼻炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "咳嗽可見"
+      ],
+      "opposingFeatures": [
+        "下呼吸道阻塞證據存在"
+      ]
+    },
+    {
+      "id": "copd",
+      "name": "慢性阻塞性肺病",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "喘咳嗽可見"
+      ],
+      "opposingFeatures": [
+        "年輕無抽菸且可逆性明顯"
+      ]
+    },
+    {
+      "id": "vocal-cord-dysfunction",
+      "name": "聲帶功能異常",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "運動喘可見"
+      ],
+      "opposingFeatures": [
+        "哮鳴與肺量計支持氣喘"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "adult-onset-asthma",
+    "name": "成人新診斷氣喘",
+    "englishName": "Adult-onset asthma",
+    "keyClues": [
+      "夜咳、喘鳴與運動誘發喘",
+      "症狀變異性大",
+      "肺量計阻塞且支氣管擴張後改善"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "肺量計與支氣管擴張試驗",
+      "category": "pulmonary-function",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "阻塞型通氣障礙且可逆",
+      "interpretation": "客觀證實氣喘"
+    },
+    {
+      "id": "test-2",
+      "name": "呼氣一氧化氮",
+      "category": "pulmonary-function",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "上升",
+      "interpretation": "支持第二型發炎"
+    },
+    {
+      "id": "test-3",
+      "name": "血球嗜酸性球",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "偏高",
+      "interpretation": "表型與治療參考"
+    },
+    {
+      "id": "test-4",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "optional",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "正常",
+      "interpretation": "無警訊時非必要"
+    },
+    {
+      "id": "test-5",
+      "name": "過敏評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "塵蟎敏感",
+      "interpretation": "環境控制"
+    },
+    {
+      "id": "test-6",
+      "name": "吸入器與行動計畫評估",
+      "category": "clinical-assessment",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "尚未使用控制藥",
+      "interpretation": "教育起點"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "開始含吸入類固醇的控制治療並教吸入技巧。",
+      "制定惡化行動計畫與誘因控制。",
+      "追蹤症狀、肺功能與鼻炎濕疹共病。"
+    ],
+    "avoid": [
+      "不要只用短效支氣管擴張劑長期控制。",
+      "不要未客觀檢查就終身標籤或排除氣喘。"
+    ],
+    "consultation": [
+      "胸腔內科",
+      "家庭醫學科"
+    ],
+    "disposition": "門診治療與定期追蹤。",
+    "followUp": [
+      "症狀控制與肺功能複查",
+      "疫苗與過敏原管理"
+    ],
+    "redFlags": [
+      "說話困難、血氧下降",
+      "短效藥效果變差",
+      "夜間症狀頻繁"
+    ]
+  },
+  "explanation": "成人氣喘診斷需症狀變異性加客觀可逆阻塞，治療核心是吸入類固醇控制而非只救急。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "European Respiratory Society Guidelines for the Diagnosis of Asthma in Adults",
+      "publisher": "European Respiratory Society",
+      "url": "https://publications.ersnet.org/content/erj/60/3/2101585",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2026-12-31 AI expert review (胸腔科 perspective; not human review): pass. 變異性夜咳喘鳴+可逆阻塞，含 ICS 控制治療與行動計畫正確。Difficulty L1 / pulmonology appropriate."
+  }
+}

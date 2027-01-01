@@ -1,0 +1,271 @@
+{
+  "id": "b01p02-01-foamy-urine",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "泡泡尿與血壓逐漸升高",
+  "chiefComplaint": "「尿尿泡泡很多，血壓也越來越難控制。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "nephrology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "chronic-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "蛋白尿",
+    "慢性腎病"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      70
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「尿尿泡泡很多，血壓也越來越難控制。」",
+    "vitals": {
+      "temp": [
+        36.4,
+        37
+      ],
+      "hr": [
+        72,
+        84
+      ],
+      "sbp": [
+        140,
+        156
+      ],
+      "dbp": [
+        83,
+        93
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "泡泡尿持續數月，夜尿增加，無肉眼血尿或排尿疼痛。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "健檢近兩年肌酸酐逐年上升，近期血壓控制變差。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "第二型糖尿病與高血壓多年，規律門診追蹤。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無近期感染、造影或新藥；偶爾自行買止痛藥。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "輕微腳踝腫，食慾與體重大致穩定。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺聽診無囉音，心律規則。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無腎區敲痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無撲翼樣震顫。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "雙踝輕度凹陷性水腫，皮膚無疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "uti",
+      "name": "泌尿道感染",
+      "mustNotMiss": false
+    },
+    {
+      "id": "heart-failure",
+      "name": "心臟衰竭",
+      "mustNotMiss": false
+    },
+    {
+      "id": "glomerulonephritis",
+      "name": "急性腎絲球腎炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "nephrotic-syndrome",
+      "name": "腎病症候群",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "albuminuric-ckd",
+    "name": "白蛋白尿型慢性腎臟病",
+    "englishName": "Albuminuric chronic kidney disease",
+    "keyClues": [
+      "糖尿病多年合併持續白蛋白尿",
+      "eGFR 緩慢下降超過三個月",
+      "無活動性尿沉渣"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "肌酸酐與 eGFR",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐高於兩年前，eGFR 持續下降。",
+      "interpretation": "慢性趨勢支持慢性腎功能下降而非單次急性變化。"
+    },
+    {
+      "id": "test-2",
+      "name": "尿液白蛋白肌酸酐比",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "明顯升高，重複檢驗仍異常。",
+      "interpretation": "持續白蛋白尿是腎損傷標記。"
+    },
+    {
+      "id": "test-3",
+      "name": "尿液常規與沉渣",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "蛋白尿，無明顯紅血球圓柱體。",
+      "interpretation": "較不支持活動性腎絲球腎炎。"
+    },
+    {
+      "id": "test-4",
+      "name": "電解質與碳酸氫鹽",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "鉀與碳酸氫鹽大致正常。",
+      "interpretation": "目前無緊急代謝併發症。"
+    },
+    {
+      "id": "test-5",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "雙腎大小略小，無腎盂積水。",
+      "interpretation": "排除阻塞，支持慢性變化。"
+    },
+    {
+      "id": "test-6",
+      "name": "糖化血色素與血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "血糖控制未達個人目標，血脂偏高。",
+      "interpretation": "需同時處理心腎風險因子。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "確認慢性趨勢並評估白蛋白尿分期",
+      "檢視腎毒性藥物與止痛藥使用",
+      "與病人討論血壓、血糖與心腎保護治療及轉介時機",
+      "新增或調整心腎保護藥物前確認鉀、腎功能與血壓，並安排短期複查"
+    ],
+    "disposition": "家醫門診持續追蹤，依風險轉介腎臟科",
+    "avoid": [
+      "勿只憑單次肌酸酐下診斷",
+      "勿長期自行使用非類固醇消炎止痛藥"
+    ],
+    "consultation": [
+      "腎臟科"
+    ],
+    "followUp": [
+      "定期 eGFR、尿白蛋白與鉀追蹤",
+      "飲食、運動與戒菸衛教"
+    ],
+    "redFlags": [
+      "尿量驟減或呼吸喘",
+      "明顯水腫或血尿"
+    ]
+  },
+  "explanation": "持續三個月以上的 eGFR 下降與白蛋白尿符合慢性腎臟病；無痛、無發燒與沉渣不活動使感染或急性腎絲球腎炎較不像。重點在分期、心血管風險與避免腎毒性傷害。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "accessedAt": "2026-12-31",
+      "evidenceType": "government",
+      "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "sourceRegion": "us",
+      "title": "Chronic Kidney Disease (CKD)",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/all-content#s1whois"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（非真人人工醫學審核）。專科視角：腎臟科。初審：revise→pass（修正後複審通過）。修正：難度 L3→L2；鑑別改腎病症候群；補心腎藥物監測。 理由：持續白蛋白尿與 eGFR 下降趨勢、無活動性沉渣，符合白蛋白尿型 CKD；鑑別與分期決策完整。"
+  }
+}

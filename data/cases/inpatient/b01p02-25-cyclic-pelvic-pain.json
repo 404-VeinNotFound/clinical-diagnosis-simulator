@@ -1,0 +1,270 @@
+{
+  "id": "b01p02-25-cyclic-pelvic-pain",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "每月經痛到無法上班",
+  "chiefComplaint": "「經期痛到冒冷汗，性交也會痛。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "obstetrics-gynecology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "chronic-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "骨盆痛",
+    "經痛"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      40
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「經期痛到冒冷汗，性交也會痛。」",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.2
+      ],
+      "hr": [
+        82,
+        94
+      ],
+      "sbp": [
+        108,
+        124
+      ],
+      "dbp": [
+        65,
+        75
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "經痛逐年加重，骨盆深部痛。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "症狀與月經週期相關，住院止痛觀察。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "嘗試懷孕一年未成功。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒或異常分泌物。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "經期排便痛，經血量正常。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "下腹壓痛，無反彈痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "pid",
+      "name": "骨盆腔發炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "ovarian-cyst-rupture",
+      "name": "卵巢囊腫破裂",
+      "mustNotMiss": true
+    },
+    {
+      "id": "ibs",
+      "name": "腸躁症",
+      "mustNotMiss": false
+    },
+    {
+      "id": "adenomyosis",
+      "name": "子宮腺肌症",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "endometriosis",
+    "name": "子宮內膜異位症",
+    "englishName": "Endometriosis",
+    "keyClues": [
+      "週期性骨盆痛與性交痛",
+      "不孕或排便痛",
+      "影像見卵巢子宮內膜異位瘤"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "懷孕檢測",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "陰性。",
+      "interpretation": "排除妊娠相關急症。"
+    },
+    {
+      "id": "test-2",
+      "name": "骨盆超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "卵巢囊腫內容物呈毛玻璃樣。",
+      "interpretation": "支持子宮內膜異位瘤。"
+    },
+    {
+      "id": "test-3",
+      "name": "發炎指標與分泌物檢查",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無明顯感染證據。",
+      "interpretation": "骨盆腔發炎較不像。"
+    },
+    {
+      "id": "test-4",
+      "name": "血球",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素正常。",
+      "interpretation": "無明顯急性出血。"
+    },
+    {
+      "id": "test-5",
+      "name": "磁振造影",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "深部浸潤病灶。",
+      "interpretation": "評估範圍與手術規劃。"
+    },
+    {
+      "id": "test-6",
+      "name": "疼痛與生育史評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "疼痛影響工作與生育計畫。",
+      "interpretation": "治療需依目標個別化。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "止痛與排除急腹症",
+      "婦科依生育目標評估手術或輔助生殖轉介；若積極備孕，避免以抑制排卵的荷爾蒙治療延誤受孕",
+      "生育計畫與疼痛長期管理"
+    ],
+    "disposition": "住院觀察後婦科門診追蹤",
+    "avoid": [
+      "勿把嚴重經痛視為正常忍耐",
+      "勿未問生育目標就決定治療"
+    ],
+    "consultation": [
+      "婦產科"
+    ],
+    "followUp": [
+      "疼痛、囊腫與生育追蹤",
+      "心理支持"
+    ],
+    "redFlags": [
+      "突發劇痛或昏厥",
+      "發燒與異常分泌物"
+    ]
+  },
+  "explanation": "週期性骨盆痛、性交痛、排便痛、不孕與典型卵巢囊腫影像指向子宮內膜異位症。治療需同時考慮疼痛、病灶範圍與生育目標。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "ESHRE Guideline: Endometriosis",
+      "publisher": "European Society of Human Reproduction and Embryology",
+      "url": "https://www.eshre.eu/Guideline/Endometriosis",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（非真人人工醫學審核）。專科視角：婦產科。初審：revise→pass（修正後複審通過）。修正：修正治療衝突：積極備孕時避免抑制排卵荷爾蒙延誤受孕。 理由：週期性骨盆痛、性交痛、排便痛、不孕與毛玻璃樣卵巢囊腫，符合子宮內膜異位症。"
+  }
+}

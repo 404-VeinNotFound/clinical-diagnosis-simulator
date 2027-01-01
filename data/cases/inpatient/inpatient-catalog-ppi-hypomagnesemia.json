@@ -123,47 +123,23 @@
   "differentials": [
     {
       "id": "inpatient-catalog-ppi-hypomagnesemia-diff-1",
-      "name": "腹瀉流失",
-      "mustNotMiss": true,
-      "supportingFeatures": [
-        "與本案部分症狀或背景重疊，需鑑別"
-      ],
-      "opposingFeatures": [
-        "整體病程、時序與檢查結果較不支持"
-      ]
+      "name": "腹瀉腸胃流失",
+      "mustNotMiss": false
     },
     {
       "id": "inpatient-catalog-ppi-hypomagnesemia-diff-2",
-      "name": "酒精",
-      "mustNotMiss": false,
-      "supportingFeatures": [
-        "與本案部分症狀或背景重疊，需鑑別"
-      ],
-      "opposingFeatures": [
-        "整體病程、時序與檢查結果較不支持"
-      ]
+      "name": "酒精使用/營養不良",
+      "mustNotMiss": false
     },
     {
       "id": "inpatient-catalog-ppi-hypomagnesemia-diff-3",
-      "name": "腎小管病",
-      "mustNotMiss": false,
-      "supportingFeatures": [
-        "與本案部分症狀或背景重疊，需鑑別"
-      ],
-      "opposingFeatures": [
-        "整體病程、時序與檢查結果較不支持"
-      ]
+      "name": "腎小管疾病/Gitelman 症候群",
+      "mustNotMiss": false
     },
     {
       "id": "inpatient-catalog-ppi-hypomagnesemia-diff-4",
-      "name": "再餵食",
-      "mustNotMiss": false,
-      "supportingFeatures": [
-        "與本案部分症狀或背景重疊，需鑑別"
-      ],
-      "opposingFeatures": [
-        "整體病程、時序與檢查結果較不支持"
-      ]
+      "name": "再餵食症候群",
+      "mustNotMiss": true
     }
   ],
   "diagnosis": {
@@ -242,7 +218,8 @@
     "immediate": [
       "心律監測，補充鎂並同步矯正鉀與鈣",
       "停用或更換抑酸胃藥，檢討利尿劑必要性",
-      "連續電解質與心電圖追蹤，評估抽筋與心律"
+      "連續電解質與心電圖追蹤，評估抽筋與心律",
+      "症狀性低鎂合併 QT 延長：心律監測下靜脈補鎂並複驗，同步矯正鉀鈣；停 PPI 後評估 H2 阻斷劑等替代並追蹤復發"
     ],
     "disposition": "病房心律監測，電解質與QT穩定後續住院或出院追蹤",
     "avoid": [
@@ -267,13 +244,13 @@
   "explanation": "長期抑酸藥影響鎂吸收，合併利尿劑造成低鎂、低鈣、低鉀與QT延長；尿鎂不高指向腸道來源，無腹瀉酒精或再餵食背景。補鎂是矯正其他電解質的前提，並需停換致因藥物。",
   "sources": [
     {
-      "title": "Intravenous fluid therapy in adults in hospital: NICE Clinical Guidelines No. 174",
-      "publisher": "National Institute for Health and Care Excellence",
-      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554180/",
-      "sourceRegion": "global",
-      "evidenceType": "guideline",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例內容為合成原創敘述。"
+      "title": "Recommendations on Medication Errors",
+      "publisher": "European Medicines Agency",
+      "url": "https://www.ema.europa.eu/en/human-regulatory/post-authorisation/pharmacovigilance/medication-errors/recommendations-medication-errors",
+      "sourceRegion": "eu",
+      "evidenceType": "government",
+      "accessedAt": "2026-12-31",
+      "notes": "支持藥物不良反應辨識與停藥評估原則；PPI 低鎂依電解質與心電圖判斷，病例為合成原創。"
     }
   ],
   "provenance": {
@@ -282,9 +259,24 @@
     "transformationNotes": "由查證目錄主題與來源方向合成原創病例，未複製真實病患資料。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源適切性與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（medication-safety視角，L3）：初審revise，修正後複審pass。來源輸液指引錯置改歐洲用藥錯誤建議；鑑別重做；補靜脈補鎂。來源判斷：歐洲用藥安全建議對應停藥評估。非真人醫學審核。詳見docs/reviews/existing-part-09.md。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "nephrology",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

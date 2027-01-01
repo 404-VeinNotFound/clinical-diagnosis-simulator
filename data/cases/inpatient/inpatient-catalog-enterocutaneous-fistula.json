@@ -34,7 +34,7 @@
     "initial": "腹部手術後第8天，傷口出現持續滲液，進食後量增加，周圍皮膚糜爛，病患口渴、體重下降。",
     "vitals": {
       "temp": [
-        37.0,
+        37,
         37.9
       ],
       "hr": [
@@ -121,23 +121,47 @@
   "differentials": [
     {
       "id": "inpatient-catalog-enterocutaneous-fistula-diff-1",
-      "name": "SSI引流",
-      "mustNotMiss": true
+      "name": "手術部位感染引流",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "術後傷口滲液與低燒可見"
+      ],
+      "opposingFeatures": [
+        "滲液為腸內容物、進食後增加且高輸出，非單純膿性引流"
+      ]
     },
     {
       "id": "inpatient-catalog-enterocutaneous-fistula-diff-2",
       "name": "造口問題",
-      "mustNotMiss": false
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "腸內容物外漏可重疊"
+      ],
+      "opposingFeatures": [
+        "病患無造口，滲液來自手術傷口小開口"
+      ]
     },
     {
       "id": "inpatient-catalog-enterocutaneous-fistula-diff-3",
       "name": "傷口裂開",
-      "mustNotMiss": true
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "術後傷口異常需排除"
+      ],
+      "opposingFeatures": [
+        "無組織外露，主要為腸液持續流出與皮膚糜爛"
+      ]
     },
     {
       "id": "inpatient-catalog-enterocutaneous-fistula-diff-4",
-      "name": "膿瘍",
-      "mustNotMiss": true
+      "name": "未引流腹腔膿瘍",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低燒、白血球上升與術後滲液需排除"
+      ],
+      "opposingFeatures": [
+        "CT 無大型未引流膿瘍，但仍須持續監測感染來源"
+      ]
     }
   ],
   "diagnosis": {
@@ -200,7 +224,7 @@
       "cost": 15,
       "timeMinutes": 40,
       "result": "白蛋白低，近期體重明顯下降。",
-      "interpretation": "營養不良影響癒合，需營養團隊介入。"
+      "interpretation": "白蛋白受發炎影響、非單一營養指標；結合體重、攝取與輸出量由營養團隊評估。"
     },
     {
       "id": "inv-6",
@@ -222,7 +246,8 @@
     "disposition": "病房治療，必要時轉至有傷口與營養專長單位",
     "avoid": [
       "勿強行縫合傷口掩蓋輸出",
-      "勿未量化輸出就大量進食刺激分泌"
+      "勿未量化輸出就大量進食刺激分泌",
+      "勿例行使用 octreotide 取代感染控制、皮膚保護與營養支持。"
     ],
     "consultation": [
       "一般外科",
@@ -241,14 +266,14 @@
   "explanation": "腹手術傷口流出腸液、進食後增加、皮膚糜爛與高輸出脫水，符合腸皮膚瘻管。SSI引流多為膿性且量較少；造口問題位置在造口；傷口裂開可見組織外露；膿瘍需影像排除未引流聚集。先控制感染、保護皮膚、校正水分電解質與營養，再規劃確定性處置。",
   "sources": [
     {
-      "title": "Clinical Outcomes after Intracorporeal versus Extracorporeal Anastomosis in Laparoscopic Right Hemicolectomy",
-      "publisher": "Medicina (Changhua Christian Hospital, Taiwan)",
-      "url": "https://www.mdpi.com/1648-9144/60/7/1073",
+      "title": "照顧一位手術後併發腸皮膚瘻管之失智症個案的護理經驗",
+      "publisher": "志為護理（慈濟）",
+      "url": "http://nursing.tzuchi.com.tw/images/pdf/14-4/b33.pdf",
       "sourceRegion": "taiwan",
       "country": "Taiwan",
-      "evidenceType": "hospital",
-      "accessedAt": "2026-12-20",
-      "notes": "來源支持本案診斷方向、關鍵檢查與初始處置原則；病例為合成原創，正式發布前需人工核對來源適用性。"
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "notes": "台灣文獻直接定義術後腸皮膚瘻管、高排出量（>500 mL/日）、皮膚保護、滲液收集量化、電解質與營養照護。"
     }
   ],
   "provenance": {
@@ -257,9 +282,24 @@
     "transformationNotes": "由查證目錄主題合成原創病例，未複製真實病患資料或來源原文。"
   },
   "review": {
-    "status": "needs-review",
-    "notes": "正式發布前需人工醫學 review，確認臨床內容、來源與處置原則。",
-    "reviewers": []
+    "status": "ai-expert-reviewed",
+    "reviewedAt": "2026-12-31",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "notes": "AI 專家審核（clinical_expert_reviewer）2026-12-31：原 reject 修正後獨立複審 pass。補齊鑑別理由，白蛋白判讀修正，補 octreotide 非例行；台灣文獻直接對應高輸出腸皮膚瘻管照護。 本標記為 ai-expert-reviewed，非真人醫師人工審核，不得宣稱人工醫學審核完成。"
   },
-  "scoring": {}
+  "scoring": {},
+  "difficultyLevel": "L3",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "dermatology",
+    "gastroenterology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication"
 }

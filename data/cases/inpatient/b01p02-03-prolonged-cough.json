@@ -1,0 +1,271 @@
+{
+  "id": "b01p02-03-prolonged-cough",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院後仍咳不停與夜間盜汗",
+  "chiefComplaint": "「咳嗽好幾週了，晚上衣服都濕透。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "typical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "慢性咳嗽",
+    "盜汗"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      75
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「咳嗽好幾週了，晚上衣服都濕透。」",
+    "vitals": {
+      "temp": [
+        37.5,
+        38.1
+      ],
+      "hr": [
+        92,
+        104
+      ],
+      "sbp": [
+        116,
+        132
+      ],
+      "dbp": [
+        67,
+        77
+      ],
+      "spo2": [
+        93,
+        96
+      ],
+      "rr": [
+        20,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "咳嗽超過三週，痰中偶有血絲，活動後喘。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "症狀逐漸加重，夜間盜汗，體重下降。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病控制不佳，過去吸菸。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "家人曾長期咳嗽，未完整檢查。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾差，無明顯胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "右上肺呼吸音減弱，少許囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "消瘦，頸部淋巴結輕微腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "pneumonia",
+      "name": "細菌性肺炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "lung-cancer",
+      "name": "肺癌",
+      "mustNotMiss": true
+    },
+    {
+      "id": "copd-exacerbation",
+      "name": "慢性阻塞性肺病惡化",
+      "mustNotMiss": false
+    },
+    {
+      "id": "bronchiectasis",
+      "name": "支氣管擴張症",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "pulmonary-tb",
+    "name": "肺結核",
+    "englishName": "Pulmonary tuberculosis",
+    "keyClues": [
+      "慢性咳嗽、盜汗與體重下降",
+      "上肺野浸潤合併空洞",
+      "痰核酸檢測陽性"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右上肺浸潤合併空洞。",
+      "interpretation": "上肺空洞性病灶需優先排除結核。"
+    },
+    {
+      "id": "test-2",
+      "name": "痰結核核酸檢測",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "陽性。",
+      "interpretation": "快速支持診斷並協助感染控制。"
+    },
+    {
+      "id": "test-3",
+      "name": "痰抹片與培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "抗酸菌抹片陽性，培養送驗中。",
+      "interpretation": "評估傳染性與藥物敏感性。"
+    },
+    {
+      "id": "test-4",
+      "name": "HIV 檢測",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "陰性。",
+      "interpretation": "共病篩檢有助整體照護。"
+    },
+    {
+      "id": "test-5",
+      "name": "肝腎功能與血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "肝功能大致正常，血糖偏高。",
+      "interpretation": "治療前基線與共病評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "痰細菌培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無主要病原菌生長。",
+      "interpretation": "一般細菌肺炎較不像。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即空氣傳播防護並隔離評估",
+      "通報與接觸者追蹤依規定辦理",
+      "由感染科評估抗結核治療與共病"
+    ],
+    "disposition": "住院隔離治療與公共衛生追蹤",
+    "avoid": [
+      "勿在未防護下進行誘痰或支氣管鏡",
+      "勿只給一般抗生素後放行"
+    ],
+    "consultation": [
+      "感染科",
+      "胸腔內科"
+    ],
+    "followUp": [
+      "服藥順從性與肝功能追蹤",
+      "接觸者篩檢"
+    ],
+    "redFlags": [
+      "咳血增加或呼吸困難",
+      "黃疸或嚴重噁心"
+    ]
+  },
+  "explanation": "慢性咳嗽、盜汗、體重下降與上肺空洞是典型組合，痰核酸陽性進一步支持。住院重點不只是治療，也包括隔離、通報、接觸者追蹤與糖尿病共病管理。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "accessedAt": "2026-12-31",
+      "evidenceType": "guideline",
+      "publisher": "Taiwan Centers for Disease Control",
+      "sourceRegion": "taiwan",
+      "title": "Taiwan Guidelines for TB Diagnosis & Treatment",
+      "url": "https://www.cdc.gov.tw/En/InfectionReport/Info/9YUAXbFsmorP5T10V8qvMA?infoId=9qq_6LqI1gU4k7Ih0D-ipQ"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（非真人人工醫學審核）。專科視角：感染科／胸腔內科。初審：pass（僅微調）。修正：飛沫+空氣改為空氣傳播防護。 理由：慢性咳嗽、盜汗、體重下降、上肺空洞與痰核酸陽性一致；隔離、通報與接觸者追蹤完整。"
+  }
+}

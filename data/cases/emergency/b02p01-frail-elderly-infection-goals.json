@@ -1,0 +1,277 @@
+{
+  "id": "b02p01-frail-elderly-infection-goals",
+  "version": 1,
+  "setting": "emergency",
+  "title": "衰弱長者感染與治療目標",
+  "chiefComplaint": "88歲衰弱女性肺炎合併敗血症，家屬對插管與積極治療意見不一。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "critical-care",
+    "geriatrics"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "衰弱",
+    "敗血症",
+    "共同決策"
+  ],
+  "patient": {
+    "ageRange": [
+      80,
+      95
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診中病人呼吸急促、意識嗜睡，兒子要求全救，女兒說母親生前不想插管。",
+    "vitals": {
+      "temp": [
+        38,
+        39
+      ],
+      "hr": [
+        100,
+        125
+      ],
+      "sbp": [
+        90,
+        115
+      ],
+      "dbp": [
+        50,
+        70
+      ],
+      "spo2": [
+        90,
+        95
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "發燒、咳嗽、呼吸急促，進食量差。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "三天漸進，今日嗜睡、尿量減少。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "失智、衰弱需助行器，糖尿病與心衰竭；曾表達不想長期臥床插管。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "住安養機構，近期多名住民呼吸道感染。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛，輕度下肢水腫。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "發燒、心跳快、呼吸快，肺部囉音，血氧偏低。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒，定向感差。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚薄、壓傷風險高，四肢肌力弱。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p01-frail-elderly-infection-goals-d1",
+      "name": "敗血性休克",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-frail-elderly-infection-goals-d2",
+      "name": "急性呼吸衰竭",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-frail-elderly-infection-goals-d3",
+      "name": "譫妄",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-frail-elderly-infection-goals-d4",
+      "name": "心衰竭惡化",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p01-frail-elderly-infection-goals-dx",
+    "name": "衰弱老人急性感染的治療目標決策",
+    "englishName": "Goals-of-care decision in frail older adult with acute infection",
+    "keyClues": [
+      "衰弱、失能與多重共病影響預後",
+      "急性感染可治療但侵入性處置負擔高",
+      "病人先前意願與家屬意見需整合"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "生命徵象與血氧",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血壓偏低、血氧92%（鼻管氧氣）。",
+      "interpretation": "感染合併器官功能受影響。"
+    },
+    {
+      "id": "test-2",
+      "name": "血液與乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球與CRP上升，乳酸偏高，腎功能惡化。",
+      "interpretation": "支持敗血症與灌流不足。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "右下肺浸潤。",
+      "interpretation": "肺炎為感染源。"
+    },
+    {
+      "id": "test-4",
+      "name": "衰弱與功能評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "日常生活需協助，近期體重下降、反覆住院。",
+      "interpretation": "預後與復原能力有限，需納入決策。"
+    },
+    {
+      "id": "test-5",
+      "name": "病人意願查核",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "病歷記載曾討論預立醫療決定，家屬說法不一致。",
+      "interpretation": "應查核正式文件並召開家庭會議。"
+    },
+    {
+      "id": "test-6",
+      "name": "培養與病毒檢測",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "血培養與呼吸道檢測已送。",
+      "interpretation": "導向抗菌治療。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先給予氧氣、抗生素、謹慎補液等可逆治療，同時召開家庭會議釐清病人意願",
+      "以時間限定試驗方式約定治療強度與重新評估時點，避免無限升級或立即放棄",
+      "提供症狀緩和、譫妄預防與家屬陪伴，必要時安寧緩和團隊共同照護",
+      "查核預立醫療決定/意願文件與健保卡註記，家庭會議紀錄共識與重新評估時點"
+    ],
+    "disposition": "依共同決策入住病房或加護病房；若選擇舒適照護，安排安寧緩和照護。",
+    "avoid": [
+      "避免在家屬衝突未釐清時逕行不可逆決定",
+      "避免只以年齡決定治療強度",
+      "避免過量補液加重心衰竭"
+    ],
+    "consultation": [
+      "老年醫學科",
+      "重症醫學科",
+      "安寧緩和團隊"
+    ],
+    "followUp": [
+      "出院或轉安養機構前訂定照護計畫",
+      "追蹤功能、營養與疫苗接種"
+    ],
+    "redFlags": [
+      "呼吸衰竭或血壓持續下降",
+      "意識惡化",
+      "家屬對治療目標再有歧異"
+    ]
+  },
+  "explanation": "L4決策在可治療的感染、衰弱預後、侵入性處置負擔與病人自主之間取得平衡。時間限定試驗與家庭會議能避免全有或全無的衝突。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Advance Care Planning in South Korea",
+      "publisher": "ScienceDirect（韓國預立醫療照護研究）",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S186592172300082X",
+      "sourceRegion": "korea",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (老年／家醫／安寧緩和 perspective; not human review): revise→pass. 來源為韓國衰弱基層指引與治療目標決策間接；換韓國預立醫療照護計畫文獻，補查核預立醫療決定文件與健保註記。可逆治療與意願釐清並行、時間限定試驗、心衰竭謹慎補液，L4成立。Difficulty L4 / family-medicine appropriate."
+  }
+}

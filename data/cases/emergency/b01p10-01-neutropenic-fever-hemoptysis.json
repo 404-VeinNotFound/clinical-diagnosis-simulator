@@ -1,0 +1,304 @@
+{
+  "id": "b01p10-01-neutropenic-fever-hemoptysis",
+  "version": 1,
+  "setting": "emergency",
+  "title": "化療後發燒、胸痛與咳血",
+  "chiefComplaint": "「我化療後一直發燒，今天咳出一口血，右邊胸口吸氣就痛。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "hematology-oncology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "發燒",
+    "咳血",
+    "免疫低下"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      68
+    ],
+    "sex": "any",
+    "background": [
+      "血液惡性腫瘤，近期接受化學治療"
+    ],
+    "medications": [
+      "化療藥物（依血液腫瘤科計畫）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我化療後一直發燒，今天咳出一口血，右邊胸口吸氣就痛。」",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.2
+      ],
+      "hr": [
+        104,
+        122
+      ],
+      "sbp": [
+        108,
+        128
+      ],
+      "dbp": [
+        64,
+        80
+      ],
+      "spo2": [
+        93,
+        96
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右側胸膜性疼痛，咳嗽時加重，咳出少量鮮血。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "化療後數日開始發燒，廣效抗菌治療後仍反覆高燒，今日出現咳血。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "血液惡性腫瘤治療中，近期化療；無已知藥物過敏。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "住院病房接觸史，無近期旅遊；家人無類似症狀。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "輕微呼吸急促與疲倦，無大量咳血、無下肢腫痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸稍快，右上肺呼吸音減弱，無明顯哮鳴。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟無壓痛；口腔無潰瘍。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無局灶神經缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無新疹，化療導管出口無紅腫滲液。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "bacterial-pneumonia",
+      "name": "細菌性肺炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒、咳嗽與肺部浸潤常見"
+      ],
+      "opposingFeatures": [
+        "咳血與結節暈圈較不典型"
+      ]
+    },
+    {
+      "id": "pulmonary-mucormycosis",
+      "name": "肺毛黴菌症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "免疫低下、咳血與壞死性病灶可相似"
+      ],
+      "opposingFeatures": [
+        "需組織或微生物證據區分，不能僅憑影像排除"
+      ]
+    },
+    {
+      "id": "viral-pneumonia",
+      "name": "病毒性肺炎",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "免疫低下者可發燒咳嗽"
+      ],
+      "opposingFeatures": [
+        "多為瀰漫性間質變化，較少單一結節咳血"
+      ]
+    },
+    {
+      "id": "pulmonary-embolism",
+      "name": "肺栓塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "胸痛、咳血與呼吸急促可重疊"
+      ],
+      "opposingFeatures": [
+        "持續嗜中性球低下發燒與結節暈圈不支持單純栓塞"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "invasive-pulmonary-aspergillosis",
+    "name": "侵襲性肺麴菌症",
+    "englishName": "Invasive pulmonary aspergillosis",
+    "keyClues": [
+      "化療後長期嗜中性球低下合併持續發燒",
+      "胸膜性胸痛與咳血",
+      "胸部影像見結節伴暈圈徵象"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血液常規與嗜中性球計數",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球明顯低下，嗜中性球接近零；血小板偏低。",
+      "interpretation": "顯示高度免疫低下與出血風險，需同時評估感染與操作安全。"
+    },
+    {
+      "id": "test-2",
+      "name": "血液培養與痰液培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "已送檢，初步未長菌。",
+      "interpretation": "陰性培養不能排除侵襲性黴菌感染。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "右上肺結節周圍有毛玻璃暈圈，局部有空洞傾向。",
+      "interpretation": "免疫低下宿主中高度提示侵襲性黴菌感染，需專科判讀。"
+    },
+    {
+      "id": "test-4",
+      "name": "血清黴菌生物標記",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "麴菌相關抗原檢測陽性。",
+      "interpretation": "支持診斷，但須結合影像、宿主因素與可能的支氣管鏡檢體。"
+    },
+    {
+      "id": "test-5",
+      "name": "凝血與肝腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "凝血大致正常，腎功能穩定。",
+      "interpretation": "供抗黴菌藥選擇與侵入性檢查風險評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "支氣管鏡檢體評估",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "呼吸與血小板狀況經專科評估後再決定是否取樣。",
+      "interpretation": "取樣可提高證據，但咳血與血小板低下時不可貿然進行。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即監測呼吸與出血量，建立靜脈通路並通知血液腫瘤科與感染科。",
+      "在專科指導下儘早開始針對侵襲性黴菌的治療評估，不等待所有培養結果。",
+      "維持嗜中性球低下防護，評估是否需調整化療或生長因子計畫。"
+    ],
+    "avoid": [
+      "不要因細菌培養陰性就排除黴菌感染。",
+      "不要在未評估出血風險前安排高風險侵入性取樣。"
+    ],
+    "consultation": [
+      "血液腫瘤科",
+      "感染科",
+      "胸腔內科"
+    ],
+    "disposition": "急診處置後住院，依呼吸與出血風險決定一般病房或加護病房。",
+    "followUp": [
+      "追蹤體溫、咳血、血球恢復與影像變化。",
+      "與血液腫瘤科討論後續化療與黴菌預防策略。"
+    ],
+    "redFlags": [
+      "大量咳血或血氧下降",
+      "意識改變或血壓下降",
+      "新出現鼻竇疼痛、眼部症狀或皮膚壞死病灶"
+    ]
+  },
+  "explanation": "化療後嗜中性球低下、抗菌治療仍持續發燒，加上胸痛、咳血與結節暈圈，應高度懷疑侵襲性肺麴菌症。重點是儘早影像與黴菌證據、專科會診及治療，同時謹慎評估取樣與出血風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2016 guideline strategies for the use of antifungal agents in patients with hematological malignancies or hematopoietic stem cell transplantation recipients in Taiwan",
+      "publisher": "Infectious Diseases Society of Taiwan and Hematology Society of Taiwan",
+      "url": "http://www.idsroc.org.tw/DB/health/28.pdf?v=202481375815",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「侵襲性肺麴菌症」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（hematology-oncology/infectious-disease視角，L3）：初審revise，修正後重審pass。難度L2→L3：侵襲性黴菌與毛黴菌鑑別、取樣出血風險屬進階決策；其餘線索、處置與台灣來源對應。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

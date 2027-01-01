@@ -1,0 +1,278 @@
+{
+  "id": "b02p06-atypical-femoral-fracture",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "大腿痛半年，吃骨鬆藥很多年",
+  "chiefComplaint": "住院評估雙側大腿鈍痛，長期服用雙磷酸鹽，X光見外側皮質增厚。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "orthopedics",
+    "radiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "medication-related",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "非典型股骨骨折",
+    "雙磷酸鹽",
+    "骨質疏鬆"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      85
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病房中病患走路疼痛，擔心是否要停骨鬆藥。",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.9
+      ],
+      "hr": [
+        68,
+        90
+      ],
+      "sbp": [
+        118,
+        144
+      ],
+      "dbp": [
+        66,
+        86
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        12,
+        19
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右大腿鈍痛半年，無外傷，負重加重。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "雙磷酸鹽服用八年，未曾藥物假期。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無癌症病史或體重減輕。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "左大腿偶爾痠痛。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "曾有椎體骨折。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "右大腿壓痛，髖關節活動尚可。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "步態跛行，無神經缺損。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "無發燒或腫塊。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "身高較年輕時縮短。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p06-atypical-femoral-fracture-d1",
+      "name": "退化性髖關節炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p06-atypical-femoral-fracture-d2",
+      "name": "骨轉移",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-atypical-femoral-fracture-d3",
+      "name": "股骨頸骨折",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-atypical-femoral-fracture-d4",
+      "name": "坐骨神經痛",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p06-atypical-femoral-fracture-dx",
+    "name": "長期雙磷酸鹽相關非典型股骨骨折",
+    "englishName": "Atypical femoral fracture associated with long-term bisphosphonate",
+    "keyClues": [
+      "長期抗骨吸收藥物使用",
+      "前驅大腿或腹股溝痛",
+      "股骨外側皮質增厚與橫向骨折線"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "雙側股骨X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右側外側皮質增厚伴橫向透亮線，左側皮質增厚。",
+      "interpretation": "符合非典型股骨骨折，需雙側評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "鈣、磷、維生素D與PTH",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "維生素D不足，鈣正常。",
+      "interpretation": "修正礦物質代謝。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能與骨代謝指標",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "腎功能正常，骨轉換指標偏低。",
+      "interpretation": "支持長期抑制。"
+    },
+    {
+      "id": "test-4",
+      "name": "DXA",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "骨密度改善但仍骨鬆。",
+      "interpretation": "停藥後需替代計畫。"
+    },
+    {
+      "id": "test-5",
+      "name": "癌症篩檢回顧",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無已知惡性腫瘤。",
+      "interpretation": "仍排除轉移。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥史核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "雙磷酸鹽八年無假期。",
+      "interpretation": "需停藥並專科評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即停用雙磷酸鹽，骨科評估預防性固定或手術",
+      "保護負重、補充鈣與維生素D，評估造骨藥物轉換",
+      "雙側影像追蹤並衛教對側疼痛警訊",
+      "雙側大腿痛與不完全AFF需保護負重、骨科評估預防性固定門檻，停抗吸收藥並補鈣／維生素D；骨鬆續治以專科評估合成代謝藥轉換，不自行續用denosumab或雙磷酸鹽"
+    ],
+    "disposition": "住院骨科與內分泌共同照護；完全骨折風險高時手術。",
+    "avoid": [
+      "避免繼續抗骨吸收藥物等待自行癒合",
+      "避免只看痛側忽略對側"
+    ],
+    "consultation": [
+      "骨科",
+      "內分泌科",
+      "復健科"
+    ],
+    "followUp": [
+      "術後復健與跌倒預防",
+      "骨密度與骨代謝追蹤"
+    ],
+    "redFlags": [
+      "突發大腿劇痛無法負重",
+      "跌倒",
+      "對側疼痛加重"
+    ]
+  },
+  "explanation": "L4高風險在完全骨折與雙側病灶；長期骨鬆藥合併大腿前驅痛必須影像檢查並停藥會診。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Position Statement: Atypical Femoral Fracture from the Korean Society for Bone and Mineral Research in 2023",
+      "publisher": "Korean Society for Bone and Mineral Research / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10509028/",
+      "sourceRegion": "korea",
+      "evidenceType": "medical-society",
+      "accessedAt": "2027-01-01",
+      "license": "see source",
+      "notes": "AI expert review 2027-01-01：來源與本案診斷、關鍵檢查及處置原則直接對應；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI專家審核（非真人醫師、非人工醫學審核）2027-01-01。初審：revise→pass。專科視角：endocrinology。依逐案表修正來源、難度／專科、檢查或處置精確度後複審。一致性、must-not-miss、洩漏、檢查、處置、五地區來源、難度專科與重複決策點複審通過。"
+  }
+}

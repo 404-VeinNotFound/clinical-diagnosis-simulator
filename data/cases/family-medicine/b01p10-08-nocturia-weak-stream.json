@@ -1,0 +1,301 @@
+{
+  "id": "b01p10-08-nocturia-weak-stream",
+  "version": 1,
+  "setting": "family-medicine",
+  "title": "夜尿與尿流變細",
+  "chiefComplaint": "「我晚上要起來尿好幾次，白天尿也變細、要等一下才尿得出來。」",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "urology",
+  "secondarySpecialties": [
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "夜尿",
+    "排尿困難"
+  ],
+  "patient": {
+    "ageRange": [
+      58,
+      76
+    ],
+    "sex": "male",
+    "background": [
+      "高血壓"
+    ],
+    "medications": [
+      "降血壓藥"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「我晚上要起來尿好幾次，白天尿也變細、要等一下才尿得出來。」",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.9
+      ],
+      "hr": [
+        68,
+        86
+      ],
+      "sbp": [
+        124,
+        146
+      ],
+      "dbp": [
+        72,
+        90
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        13,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "尿流變細、啟動遲疑、夜尿多次，偶有尿不乾淨感。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "症狀數年逐漸加重，近期睡眠受影響。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓；無尿道手術或神經疾病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新藥、咖啡因攝取晚間較多。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒、血尿、尿痛或腰痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺無異常，血壓穩定。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "下腹無明顯脹痛，肋脊角無敲痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無下肢神經缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無水腫；攝護腺檢查由醫師依同意與適應症進行。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "urinary-tract-infection",
+      "name": "泌尿道感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "可造成頻尿夜尿"
+      ],
+      "opposingFeatures": [
+        "無灼熱、發燒或膿尿較不支持"
+      ]
+    },
+    {
+      "id": "prostate-cancer",
+      "name": "攝護腺癌",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "可與增生並存並造成排尿症狀"
+      ],
+      "opposingFeatures": [
+        "需依年齡、檢查與共享決策評估，不能只憑症狀排除"
+      ]
+    },
+    {
+      "id": "overactive-bladder",
+      "name": "膀胱過動症",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "頻尿與夜尿可相似"
+      ],
+      "opposingFeatures": [
+        "尿流變細與餘尿增加較支持出口阻塞"
+      ]
+    },
+    {
+      "id": "diabetes-polyuria",
+      "name": "糖尿病多尿",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "夜尿增加需考慮"
+      ],
+      "opposingFeatures": [
+        "尿量與口渴不明顯，仍應檢測血糖"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "benign-prostatic-hyperplasia",
+    "name": "良性攝護腺增生",
+    "englishName": "Benign prostatic hyperplasia",
+    "keyClues": [
+      "中老年男性下泌尿道症狀",
+      "尿流變細、遲疑與夜尿",
+      "無發燒或血尿，餘尿量增加"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "尿液常規",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無明顯膿尿或血尿。",
+      "interpretation": "排除感染與血尿警訊。"
+    },
+    {
+      "id": "test-2",
+      "name": "膀胱餘尿量超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "排尿後餘尿量增加。",
+      "interpretation": "評估阻塞程度與尿滯留風險。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "腎功能正常。",
+      "interpretation": "長期阻塞可能影響腎臟，需基準值。"
+    },
+    {
+      "id": "test-4",
+      "name": "血糖或糖化血色素",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "未達糖尿病範圍。",
+      "interpretation": "排除多尿的代謝原因。"
+    },
+    {
+      "id": "test-5",
+      "name": "攝護腺特異抗原討論",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "依年齡、家族史與病人偏好共享決策後決定。",
+      "interpretation": "結果需結合檢查判讀，不能單獨診斷癌症。"
+    },
+    {
+      "id": "test-6",
+      "name": "排尿日誌",
+      "category": "clinical",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "夜間尿量與晚間飲水、咖啡因有關。",
+      "interpretation": "協助區分夜間多尿與膀胱出口阻塞。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "衛教晚間飲水、咖啡因與酒精調整，並檢視可能加重排尿困難的藥物。",
+      "由家醫或泌尿科依症狀與餘尿量討論藥物或手術轉介選項。",
+      "教導完全尿不出來、發燒或血尿時立即就醫。"
+    ],
+    "avoid": [
+      "不要自行服用來路不明攝護腺保健品取代評估。",
+      "不要忽略血尿、發燒或尿滯留。"
+    ],
+    "consultation": [
+      "泌尿科",
+      "家醫科"
+    ],
+    "disposition": "門診追蹤；急性尿滯留或感染徵象時急診處理。",
+    "followUp": [
+      "追蹤症狀評分、餘尿量與腎功能。",
+      "依共享決策追蹤攝護腺癌篩檢討論。"
+    ],
+    "redFlags": [
+      "完全尿不出來或下腹劇脹",
+      "發燒、腰痛或尿痛",
+      "肉眼血尿"
+    ]
+  },
+  "explanation": "中老年男性逐漸尿流變細、遲疑、夜尿與餘尿增加，符合良性攝護腺增生。門診重點是排除感染、血尿、腎功能受損與尿滯留，並以共享決策討論藥物、手術轉介與攝護腺癌篩檢。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Surgical Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline",
+      "publisher": "American Urological Association",
+      "url": "https://www.auanet.org/documents/guidelines/pdf/bph-surgical-management-2020.pdf",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "notes": "支持本案「良性攝護腺增生」相關評估與處置方向；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI role, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（urology/family-medicine視角，L1）：初審pass。典型LUTS、餘尿增加，排除感染/血尿/腎損傷，PSA共享決策正確。非真人醫學審核。詳見docs/reviews/batch-01-part-10.md。"
+  }
+}

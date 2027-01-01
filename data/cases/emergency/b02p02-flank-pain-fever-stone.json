@@ -1,0 +1,275 @@
+{
+  "id": "b02p02-flank-pain-fever-stone",
+  "version": 1,
+  "setting": "emergency",
+  "title": "腰痛發燒寒顫",
+  "chiefComplaint": "腰痛、發燒寒顫、噁心，尿量減少。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "urology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "radiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "阻塞性結石",
+    "尿源性敗血症",
+    "緊急引流"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      75
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診請你決定抗生素與引流優先順序。",
+    "vitals": {
+      "temp": [
+        38.6,
+        39.8
+      ],
+      "hr": [
+        110,
+        132
+      ],
+      "sbp": [
+        88,
+        108
+      ],
+      "dbp": [
+        50,
+        68
+      ],
+      "spo2": [
+        92,
+        97
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右腰劇痛放射腹股溝。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "發燒寒顫、噁心。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "尿量減少，排尿痛。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "過去有結石。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛或背部撕裂痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "發燒、心跳快、血壓偏低。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右肋脊角壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無神經缺損。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p02-flank-pain-fever-stone-d1",
+      "name": "腎盂腎炎無阻塞",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p02-flank-pain-fever-stone-d2",
+      "name": "腹主動脈瘤破裂",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-flank-pain-fever-stone-d3",
+      "name": "闌尾炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-flank-pain-fever-stone-d4",
+      "name": "腎梗塞",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p02-flank-pain-fever-stone-dx",
+    "name": "感染性阻塞性輸尿管結石",
+    "englishName": "Infected obstructing ureteral stone",
+    "keyClues": [
+      "腰痛合併發燒寒顫",
+      "影像輸尿管結石與腎水腫",
+      "阻塞加感染需緊急引流，延後碎石"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "CT泌尿道",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "輸尿管結石合併腎水腫。",
+      "interpretation": "阻塞成立。"
+    },
+    {
+      "id": "test-2",
+      "name": "尿液與培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "膿尿、細菌尿，培養送檢。",
+      "interpretation": "感染證據。"
+    },
+    {
+      "id": "test-3",
+      "name": "血液培養與乳酸",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "敗血症評估。",
+      "interpretation": "嚴重度。"
+    },
+    {
+      "id": "test-4",
+      "name": "血球腎功能電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球高、肌酸酐上升。",
+      "interpretation": "器官影響。"
+    },
+    {
+      "id": "test-5",
+      "name": "血壓血氧監測",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "低血壓傾向。",
+      "interpretation": "敗血症處置。"
+    },
+    {
+      "id": "test-6",
+      "name": "凝血評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "引流前檢查。",
+      "interpretation": "支架／腎造瘻選擇。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "培養後立即廣效抗生素與敗血症支持，緊急泌尿科引流：輸尿管支架或經皮腎造瘻",
+      "引流時取腎盂尿培養，延後 definitive 碎石／輸尿管鏡至感染控制",
+      "止痛、監測尿量與血壓，必要時加護病房"
+    ],
+    "disposition": "住院泌尿科緊急引流。",
+    "avoid": [
+      "避免只給抗生素不引流阻塞感染腎",
+      "避免急性感染期直接碎石"
+    ],
+    "consultation": [
+      "泌尿科",
+      "感染科",
+      "介入放射科"
+    ],
+    "followUp": [
+      "感染控制後安排結石 definitive 治療",
+      "支架移除日期與結石預防"
+    ],
+    "redFlags": [
+      "血壓下降、意識改變",
+      "尿量持續少",
+      "腰痛發燒惡化"
+    ]
+  },
+  "explanation": "AUA腎與輸尿管結石指引指出阻塞合併疑似感染應緊急引流並延後結石治療，支架或腎造瘻皆可。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2025)",
+      "publisher": "American Urological Association",
+      "url": "https://www.auanet.org/guidelines-and-quality/guidelines/surgical-management-of-kidney-and-ureteral-stones",
+      "sourceRegion": "us",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (泌尿／急診 perspective; not human review): revise→pass. AUA指引連結為swapcard託管檔，來源可信度疑慮；換AUA官方指引頁。感染性阻塞結石培養、廣效抗生素、緊急支架／腎造瘻引流、延後碎石正確。Difficulty L2 / urology appropriate."
+  }
+}

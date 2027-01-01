@@ -1,0 +1,278 @@
+{
+  "id": "b01p03-21-erythrodermic-psoriasis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "紅皮症型乾癬",
+  "chiefComplaint": "全身皮膚紅腫脫屑、發冷，住院後體溫不穩",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "dermatology",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "乾癬",
+    "紅皮症"
+  ],
+  "patient": {
+    "ageRange": [
+      42,
+      76
+    ],
+    "sex": "male",
+    "background": [
+      "乾癬",
+      "高血壓"
+    ],
+    "medications": [
+      "乾癬治療（自行停用）"
+    ],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "全身皮膚紅腫脫屑、發冷，住院後體溫不穩",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.4
+      ],
+      "hr": [
+        104,
+        126
+      ],
+      "sbp": [
+        104,
+        126
+      ],
+      "dbp": [
+        62,
+        80
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "全身紅、癢、脫屑，畏寒"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "乾癬多年，近期自行停藥後快速惡化"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓，過去使用外用與全身治療"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新旅遊，近期感染與壓力"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "下肢水腫、疲倦，食慾差"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心搏過速，肺部清晰"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "全身瀰漫紅斑與細屑，指甲凹點與油滴狀變化"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "drug-eruption",
+      "name": "藥物疹",
+      "mustNotMiss": true
+    },
+    {
+      "id": "eczema-erythroderma",
+      "name": "濕疹紅皮症",
+      "mustNotMiss": false
+    },
+    {
+      "id": "cutaneous-lymphoma",
+      "name": "皮膚T細胞淋巴瘤",
+      "mustNotMiss": false
+    },
+    {
+      "id": "sepsis",
+      "name": "敗血症",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "erythrodermic-psoriasis",
+    "name": "紅皮症型乾癬",
+    "englishName": "Erythrodermic Psoriasis",
+    "keyClues": [
+      "幾乎全身紅斑脫屑",
+      "既往乾癬病史",
+      "體溫調節、水分與感染風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "皮膚檢查與攝影紀錄",
+      "category": "other",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "紅斑範圍幾乎全身",
+      "interpretation": "嚴重度評估"
+    },
+    {
+      "id": "test-2",
+      "name": "血球與發炎指標",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球上升、貧血傾向",
+      "interpretation": "感染與全身發炎"
+    },
+    {
+      "id": "test-3",
+      "name": "電解質白蛋白與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "白蛋白低、電解質異常",
+      "interpretation": "皮膚屏障流失"
+    },
+    {
+      "id": "test-4",
+      "name": "血液培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "發燒時採檢",
+      "interpretation": "排除敗血症"
+    },
+    {
+      "id": "test-5",
+      "name": "皮膚切片（必要時）",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "支持乾癬或排除其他紅皮症",
+      "interpretation": "鑑別診斷"
+    },
+    {
+      "id": "test-6",
+      "name": "心臟評估",
+      "category": "other",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "高輸出負荷需監測",
+      "interpretation": "紅皮症併發症"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "住院皮膚屏障照護、保濕與體溫水分監測",
+      "皮膚科評估全身治療並篩檢感染",
+      "避免刺激性外用藥與突然停用全身治療"
+    ],
+    "avoid": [
+      "勿大面積使用強效刺激藥物未經皮膚科指導",
+      "勿忽略敗血症與心衰竭徵象"
+    ],
+    "consultation": [
+      "皮膚科",
+      "感染科"
+    ],
+    "disposition": "住院治療",
+    "followUp": [
+      "乾癬長期治療與共病篩檢",
+      "皮膚照護衛教"
+    ],
+    "redFlags": [
+      "高燒寒顫",
+      "皮膚疼痛滲液",
+      "呼吸困難"
+    ]
+  },
+  "explanation": "紅皮症型乾癬是乾癬嚴重型態，皮膚屏障喪失可造成感染、脫水與體溫失衡，需住院與皮膚科主導治療。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Taiwanese Dermatological Association consensus statement on management of psoriasis",
+      "publisher": "Taiwanese Dermatological Association",
+      "url": "https://pure.lib.cgu.edu.tw/en/publications/taiwanese-dermatological-association-consensus-statement-on-manag-3/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（AI專家審核，非真人人工醫學審核）。專科視角：皮膚科（高風險）。初審：revise→pass（修正後複審通過）。修正：L4→L3；來源由勘誤頁換台灣乾癬共識原文。理由：全身紅斑脫屑、既往乾癬、體溫不穩與屏障流失一致；敗血症與高輸出負荷排查完整。"
+  }
+}

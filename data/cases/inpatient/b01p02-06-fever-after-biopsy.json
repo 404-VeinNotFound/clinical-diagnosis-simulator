@@ -1,0 +1,273 @@
+{
+  "id": "b01p02-06-fever-after-biopsy",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "檢查後發燒與排尿灼熱",
+  "chiefComplaint": "「做完攝護腺檢查隔天就發燒尿不出來。」",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "urology",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "發燒",
+    "排尿困難"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      80
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「做完攝護腺檢查隔天就發燒尿不出來。」",
+    "vitals": {
+      "temp": [
+        38.3,
+        38.9
+      ],
+      "hr": [
+        106,
+        118
+      ],
+      "sbp": [
+        110,
+        126
+      ],
+      "dbp": [
+        65,
+        75
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "排尿灼熱、頻尿，尿流變細。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "經直腸攝護腺切片後一天發燒寒顫。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "攝護腺肥大，術前曾用預防性抗生素。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無旅遊或新性接觸。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "下腹脹，會陰部不適。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心肺正常，心搏偏快。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "下腹膨脹，膀胱可觸及。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚溫暖，無疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "prostatic-abscess",
+      "name": "攝護腺膿瘍",
+      "mustNotMiss": true
+    },
+    {
+      "id": "urinary-retention",
+      "name": "單純尿滯留",
+      "mustNotMiss": false
+    },
+    {
+      "id": "pyelonephritis",
+      "name": "腎盂腎炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "sepsis-other",
+      "name": "其他來源敗血症",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "post-prostate-biopsy-uti",
+    "name": "攝護腺切片後泌尿道感染／急性細菌性攝護腺炎",
+    "englishName": "Urinary tract infection / acute bacterial prostatitis after prostate biopsy",
+    "keyClues": [
+      "切片後不久發燒與排尿症狀",
+      "尿液白血球與細菌增多",
+      "尿培養陽性"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "尿液常規",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球與亞硝酸鹽陽性。",
+      "interpretation": "支持泌尿道感染。"
+    },
+    {
+      "id": "test-2",
+      "name": "尿液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "大腸桿菌生長，藥敏送驗。",
+      "interpretation": "協助調整抗菌治療。"
+    },
+    {
+      "id": "test-3",
+      "name": "血液培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "採檢後培養中。",
+      "interpretation": "發燒時評估菌血症。"
+    },
+    {
+      "id": "test-4",
+      "name": "肌酸酐與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐輕度上升。",
+      "interpretation": "可能與尿滯留或感染有關。"
+    },
+    {
+      "id": "test-5",
+      "name": "膀胱超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "殘尿量明顯增加。",
+      "interpretation": "確認尿滯留程度。"
+    },
+    {
+      "id": "test-6",
+      "name": "乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "輕度升高。",
+      "interpretation": "評估組織灌流。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估敗血症並先採培養",
+      "依在地抗藥性與藥敏原則給抗菌治療",
+      "處理尿滯留並監測尿量"
+    ],
+    "disposition": "住院觀察治療",
+    "avoid": [
+      "勿在發燒寒顫時只當一般膀胱炎門診放行",
+      "勿忽略抗藥菌風險",
+      "勿按摩攝護腺；若未改善需評估膿瘍",
+      "勿使用無法穿透攝護腺組織的藥物作為唯一治療"
+    ],
+    "consultation": [
+      "泌尿科",
+      "感染科"
+    ],
+    "followUp": [
+      "培養結果追蹤",
+      "排尿功能評估"
+    ],
+    "redFlags": [
+      "血壓下降或意識改變",
+      "完全無法排尿"
+    ]
+  },
+  "explanation": "切片後短期發燒、排尿症狀與尿液發炎證據指向切片後泌尿道感染，尿滯留會加重風險。需同時處理感染、引流與菌血症評估。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "accessedAt": "2026-12-31",
+      "evidenceType": "peer-reviewed",
+      "publisher": "National Taiwan University Hospital / Wiley",
+      "sourceRegion": "taiwan",
+      "title": "Quinolone Prophylaxis in Transrectal Ultrasound Guided Prostate Biopsy: An Eight-Year Single Center Experience",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1155/2013/452107"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（非真人人工醫學審核）。專科視角：泌尿科／感染科（高風險）。初審：revise→pass（修正後複審通過）。修正：診斷命名精確化；難度 L1→L2；鑑別改攝護腺膿瘍；補勿按摩攝護腺。 理由：經直腸切片後發燒寒顫、排尿症狀、會陰不適與尿滯留，符合切片後泌尿感染／急性細菌性攝護腺炎。"
+  }
+}

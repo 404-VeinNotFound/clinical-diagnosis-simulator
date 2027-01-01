@@ -1,0 +1,273 @@
+{
+  "id": "b01p02-10-fever-after-appendectomy",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "手術後第五天又發燒腹痛",
+  "chiefComplaint": "「開完刀本來好一點，現在又燒起來。」",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "術後發燒",
+    "腹痛"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      55
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "「開完刀本來好一點，現在又燒起來。」",
+    "vitals": {
+      "temp": [
+        38.1,
+        38.7
+      ],
+      "hr": [
+        102,
+        114
+      ],
+      "sbp": [
+        114,
+        130
+      ],
+      "dbp": [
+        69,
+        79
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右下腹與骨盆腔悶痛，排便有墜脹感。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "闌尾切除後第五天再度發燒。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "原為複雜性闌尾炎，術後曾改善。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新接觸或旅遊。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾差，腸蠕動變慢。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸稍快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "右下腹壓痛，無全面腹膜炎。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "傷口輕微紅，無大量滲液。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "wound-infection",
+      "name": "傷口感染",
+      "mustNotMiss": false
+    },
+    {
+      "id": "pneumonia",
+      "name": "術後肺炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "uti",
+      "name": "泌尿道感染",
+      "mustNotMiss": false
+    },
+    {
+      "id": "appendiceal-stump-leak",
+      "name": "闌尾殘端滲漏",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "post-appendectomy-abscess",
+    "name": "闌尾切除術後腹腔膿瘍",
+    "englishName": "Intra-abdominal abscess after appendectomy",
+    "keyClues": [
+      "術後數日再次發燒",
+      "局部腹痛與白血球上升",
+      "影像顯示骨盆腔積液膿瘍"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "全血球與 C 反應蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球與發炎指標再度上升。",
+      "interpretation": "支持術後感染併發症。"
+    },
+    {
+      "id": "test-2",
+      "name": "血液培養",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "採檢送驗。",
+      "interpretation": "發燒時評估菌血症。"
+    },
+    {
+      "id": "test-3",
+      "name": "腹部骨盆電腦斷層",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "骨盆腔邊緣強化積液。",
+      "interpretation": "符合膿瘍形成。"
+    },
+    {
+      "id": "test-4",
+      "name": "尿液常規",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無明顯膿尿。",
+      "interpretation": "泌尿道感染較不像。"
+    },
+    {
+      "id": "test-5",
+      "name": "胸部 X 光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無新浸潤。",
+      "interpretation": "肺炎較不像。"
+    },
+    {
+      "id": "test-6",
+      "name": "引流後引流液培養",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "混合腸道菌生長。",
+      "interpretation": "協助抗菌治療調整。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "評估敗血症並採培養",
+      "影像導引引流評估",
+      "依培養與臨床反應調整抗菌治療",
+      "若瀰漫性腹膜炎或敗血症惡化，立即外科評估手術來源控制"
+    ],
+    "disposition": "住院治療與引流後觀察",
+    "avoid": [
+      "勿只換傷口敷料忽略深部感染",
+      "勿未評估引流需求只延長抗生素"
+    ],
+    "consultation": [
+      "一般外科",
+      "感染科",
+      "介入放射科"
+    ],
+    "followUp": [
+      "引流量與影像追蹤",
+      "腸道功能恢復"
+    ],
+    "redFlags": [
+      "高燒寒顫或血壓下降",
+      "腹痛擴散或嘔吐加劇"
+    ]
+  },
+  "explanation": "術後先改善再發燒、局部疼痛與發炎指標回升，加上影像邊緣強化積液，符合腹腔膿瘍。來源控制與培養導向治療同等重要。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "accessedAt": "2026-12-31",
+      "evidenceType": "peer-reviewed",
+      "publisher": "National Taiwan University Theses and Dissertations Repository",
+      "sourceRegion": "taiwan",
+      "title": "預防性抗生素臨床指引與治療結果之關係: 以闌尾切除術為例",
+      "url": "https://tdr.lib.ntu.edu.tw/handle/123456789/33549"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 1; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2026-12-31",
+    "notes": "AI expert review 2026-12-31（非真人人工醫學審核）。專科視角：一般外科／感染科。初審：revise→pass（修正後複審通過）。修正：鑑別吻合滲漏改闌尾殘端滲漏；引流培養時序精確化；補腹膜炎手術評估。 理由：複雜性闌尾炎術後先改善再發燒、局部痛、發炎指標回升與邊緣強化積液，符合腹腔膿瘍。"
+  }
+}
