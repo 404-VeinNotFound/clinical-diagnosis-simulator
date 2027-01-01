@@ -1,0 +1,278 @@
+{
+  "id": "b02p03-41-lupus-infection-mimic",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "狼瘡住院發燒關節痛",
+  "chiefComplaint": "全身性紅斑狼瘡住院，發燒、關節痛，擔心疾病發作。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "rheumatology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "nephrology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "全身性紅斑狼瘡",
+    "感染鑑別",
+    "住院決策"
+  ],
+  "patient": {
+    "ageRange": [
+      25,
+      50
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院病人服用免疫抑制藥，發燒與皮疹，團隊鑑別感染與發作。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.4
+      ],
+      "hr": [
+        102,
+        124
+      ],
+      "sbp": [
+        104,
+        128
+      ],
+      "dbp": [
+        62,
+        80
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "狼瘡多年，服免疫抑制藥。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "發燒三天，關節痛與臉部紅疹。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "咳嗽輕微，排尿無疼痛。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "近期自行減類固醇。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無新藥物或旅遊。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "體溫升高，心率偏快。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，下肢輕水腫。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "臉部紅斑，關節腫痛。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p03-41-lupus-infection-mimic-d1",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-41-lupus-infection-mimic-d2",
+      "name": "狼瘡腎炎發作",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-41-lupus-infection-mimic-d3",
+      "name": "藥物疹",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-41-lupus-infection-mimic-d4",
+      "name": "病毒感染",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p03-41-lupus-infection-mimic-diagnosis",
+    "name": "全身性紅斑狼瘡發作與感染鑑別之住院決策",
+    "englishName": "Distinguishing lupus flare from infection during hospitalization",
+    "keyClues": [
+      "發燒皮疹關節痛可由發作或感染造成",
+      "免疫抑制增加感染風險且症狀可能被掩蓋",
+      "補體、抗dsDNA、尿液與培養需綜合判讀"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "全血球CRP",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "白血球與CRP升高。",
+      "interpretation": "感染或發炎。"
+    },
+    {
+      "id": "test-2",
+      "name": "補體與抗dsDNA",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "補體下降，抗體上升。",
+      "interpretation": "支持疾病活動。"
+    },
+    {
+      "id": "test-3",
+      "name": "尿液與腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "time": "即時",
+      "result": "蛋白尿增加，腎功能略升。",
+      "interpretation": "腎臟侵犯評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "血液尿液培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "抗生素前取得。",
+      "interpretation": "感染排除。"
+    },
+    {
+      "id": "test-5",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "time": "即時",
+      "result": "無明顯肺炎浸潤。",
+      "interpretation": "感染源搜尋。"
+    },
+    {
+      "id": "test-6",
+      "name": "藥物與順從性核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "time": "即時",
+      "result": "類固醇減量過快。",
+      "interpretation": "發作誘因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "同時搜尋感染並評估狼瘡活動，不二選一延誤",
+      "依嚴重度決定抗生素與免疫治療調整順序",
+      "監測腎功能、血球與生命徵象",
+      "培養與感染源搜尋和狼瘡活動評估平行進行；尿液沉渣、補體與抗dsDNA須與臨床器官侵犯一起判讀"
+    ],
+    "disposition": "住院觀察，依培養與器官功能調整治療。",
+    "avoid": [
+      "避免未排除感染就大幅加強免疫抑制",
+      "避免只給抗生素忽略腎炎發作",
+      "避免只以CRP或前降鈣素單一數值區分狼瘡發作與感染"
+    ],
+    "consultation": [
+      "風濕免疫科",
+      "感染科",
+      "腎臟科"
+    ],
+    "followUp": [
+      "補體抗體尿蛋白追蹤",
+      "疫苗與感染預防計畫"
+    ],
+    "redFlags": [
+      "血壓下降意識混亂",
+      "尿量減少水腫加重",
+      "呼吸困難或胸痛"
+    ]
+  },
+  "explanation": "狼瘡發作與感染可並存且互相模仿；住院決策需平行評估而非單一標籤。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The Taiwan College of Rheumatology Consensus for the Management of Systemic Lupus Erythematosus",
+      "publisher": "Taiwan College of Rheumatology / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41546150/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01（AI專家審核，非真人人工醫學審核）。專科視角：風濕免疫科＋感染科。初審：revise→pass（修正後複審通過）。修正：發作與感染區分工具判讀不足；補平行評估、尿沉渣與前降鈣素限制。來源：台灣SLE共識直接對應。理由：免疫抑制下發燒不可只靠單一發炎指標。"
+  }
+}

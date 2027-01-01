@@ -1,0 +1,276 @@
+{
+  "id": "b02p03-42-discharge-preventive-linkage",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "出院前健康檢查與疫苗補齊",
+  "chiefComplaint": "住院治療穩定，多年未做預防保健，家屬詢問出院後安排。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "geriatrics"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "screening",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "預防保健",
+    "出院連結",
+    "老年照護"
+  ],
+  "patient": {
+    "ageRange": [
+      65,
+      85
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院老年病人即將出院，疫苗與癌症篩檢紀錄不完整。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37
+      ],
+      "hr": [
+        72,
+        92
+      ],
+      "sbp": [
+        124,
+        148
+      ],
+      "dbp": [
+        70,
+        88
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        16,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "肺炎住院改善，準備出院。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "多年未健康檢查。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "疫苗紀錄不清楚。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無血便、體重下降或排便改變。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "擔心檢查太多負擔。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定，肺部改善。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，步態需助行器。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚完整，下肢肌力下降。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p03-42-discharge-preventive-linkage-d1",
+      "name": "未控制高血壓",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-42-discharge-preventive-linkage-d2",
+      "name": "糖尿病未診斷",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-42-discharge-preventive-linkage-d3",
+      "name": "大腸癌",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-42-discharge-preventive-linkage-d4",
+      "name": "衰弱與營養不良",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p03-42-discharge-preventive-linkage-diagnosis",
+    "name": "住院老年出院前預防保健連結與篩檢優先順序",
+    "englishName": "Preventive care linkage and screening prioritization before discharge in older inpatients",
+    "keyClues": [
+      "出院是連結預防保健的機會但需依預後與偏好排序",
+      "疫苗、血壓血糖與癌症篩檢不能一次全做",
+      "需避免過度篩檢造成傷害"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血壓血糖血脂",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "代謝風險待追蹤。",
+      "interpretation": "慢性病篩檢。"
+    },
+    {
+      "id": "test-2",
+      "name": "疫苗紀錄核對",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "流感與肺炎鏈球菌疫苗待確認。",
+      "interpretation": "感染預防。"
+    },
+    {
+      "id": "test-3",
+      "name": "癌症篩檢紀錄",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "time": "即時",
+      "result": "大腸癌篩檢逾期。",
+      "interpretation": "依年齡與偏好安排。"
+    },
+    {
+      "id": "test-4",
+      "name": "營養與衰弱評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "time": "即時",
+      "result": "體重下降肌力不足。",
+      "interpretation": "出院支持。"
+    },
+    {
+      "id": "test-5",
+      "name": "用藥核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "time": "即時",
+      "result": "多重用藥需簡化。",
+      "interpretation": "安全出院。"
+    },
+    {
+      "id": "test-6",
+      "name": "功能與居家支持",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "time": "即時",
+      "result": "需家屬協助與復健。",
+      "interpretation": "照護計畫。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依優先順序安排疫苗與篩檢，不在出院日全做完",
+      "連結家庭醫學門診並給書面清單",
+      "安排復健、營養與用藥衛教"
+    ],
+    "disposition": "出院後基層門診追蹤預防保健計畫。",
+    "avoid": [
+      "避免無視預後與偏好的過度篩檢",
+      "避免出院無追蹤連結"
+    ],
+    "consultation": [
+      "家庭醫學科",
+      "老年醫學",
+      "營養師",
+      "復健科"
+    ],
+    "followUp": [
+      "一至三個月完成優先篩檢與疫苗",
+      "功能營養與慢性病追蹤"
+    ],
+    "redFlags": [
+      "發燒呼吸喘再發",
+      "血便體重下降",
+      "跌倒或無法進食"
+    ]
+  },
+  "explanation": "預防保健需排序與連結，而非出院前一次塞滿；依風險與偏好安排最能落實。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Adult Preventive Healthcare Services",
+      "publisher": "Health Promotion Administration, Ministry of Health and Welfare, Taiwan",
+      "url": "https://www.hpa.gov.tw/EngPages/Detail.aspx?nodeid=1076&pid=18516",
+      "sourceRegion": "taiwan",
+      "evidenceType": "government",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01（AI專家審核，非真人人工醫學審核）。專科視角：家庭醫學／預防醫學。初審：pass→pass（修正後複審通過）。修正：無重大問題；僅明示檢查priority。來源：台灣國民健康署成人預防保健來源直接對應。理由：出院後預防保健連結與共享決策正確。"
+  }
+}

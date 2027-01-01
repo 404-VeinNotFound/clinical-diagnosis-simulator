@@ -1,0 +1,296 @@
+{
+  "id": "b02p08-18-polytrauma-pelvic-bleed",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "車禍骨盆痛血壓低",
+  "chiefComplaint": "多處受傷、骨盆不穩、意識模糊",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "emergency",
+    "orthopedics"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "surgery",
+    "polytrauma-pelvic-bleed"
+  ],
+  "patient": {
+    "ageRange": [
+      24,
+      40
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "24–40歲病人因「多處受傷、骨盆不穩、意識模糊」就醫。",
+    "vitals": {
+      "temp": [
+        36,
+        37.8
+      ],
+      "hr": [
+        112,
+        138
+      ],
+      "sbp": [
+        78,
+        98
+      ],
+      "dbp": [
+        44,
+        62
+      ],
+      "spo2": [
+        92,
+        97
+      ],
+      "rr": [
+        22,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "全身痛、骨盆痛、呼吸急促"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "機車車禍後送醫，現場出血多"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無重大病史"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "高能量撞擊暴露"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "意識模糊、口渴"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "低血壓心搏過速，呼吸快"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部膨脹壓痛，骨盆不穩"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識模糊"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚濕冷，多處擦傷骨折"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "腹腔內出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低血壓腹痛"
+      ],
+      "opposingFeatures": [
+        "骨盆骨折與影像出血為主"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "張力性氣胸",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "呼吸困難低血壓"
+      ],
+      "opposingFeatures": [
+        "雙側呼吸音存在"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "心包填塞",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低血壓頸靜脈怒張"
+      ],
+      "opposingFeatures": [
+        "超音波無心包積液"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "神經性休克",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "低血壓"
+      ],
+      "opposingFeatures": [
+        "心搏過速且有出血證據"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "polytrauma-pelvic-bleed",
+    "name": "多發性外傷合併骨盆骨折出血與凝血病變",
+    "englishName": "Polytrauma with Pelvic Fracture Hemorrhage and Coagulopathy",
+    "keyClues": [
+      "高能量外傷與低血壓",
+      "骨盆骨折疑似後腹腔出血",
+      "凝血病變與低體溫酸血症惡性循環"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "創傷超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腹腔少量液體",
+      "interpretation": "「創傷超音波」結果為腹腔少量液體，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-2",
+      "name": "骨盆X光與CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "不穩定骨盆骨折、造影劑外滲",
+      "interpretation": "「骨盆X光與CT」結果為不穩定骨盆骨折、造影劑外滲，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-3",
+      "name": "血色素乳酸血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "貧血、乳酸高、酸血症",
+      "interpretation": "「血色素乳酸血氣」結果為貧血、乳酸高、酸血症，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-4",
+      "name": "凝血與血栓彈力圖",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "凝血病變",
+      "interpretation": "「凝血與血栓彈力圖」結果為凝血病變，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-5",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "肺挫傷無張力氣胸",
+      "interpretation": "「胸部影像」結果為肺挫傷無張力氣胸，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-6",
+      "name": "血型交叉配血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "啟動大量輸血",
+      "interpretation": "「血型交叉配血」結果為啟動大量輸血，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即止血復甦、骨盆固定、大量輸血流程與創傷外科介入",
+      "同步保溫、矯正凝血與鈣，評估血管栓塞或手術止血",
+      "骨盆綁帶固定、平衡輸血與止血優先於完整影像，不穩定者直接手術或血管栓塞"
+    ],
+    "avoid": [
+      "避免大量晶體液稀釋凝血；不穩定病人不可長時間停留影像檢查延誤止血"
+    ],
+    "consultation": [
+      "emergency",
+      "orthopedics"
+    ],
+    "disposition": "手術室或介入治療後加護病房",
+    "followUp": [
+      "創傷外科與骨科追蹤骨折、凝血與感染，復健計畫",
+      "疼痛、血栓預防與心理支持，傷口照護衛教"
+    ],
+    "redFlags": [
+      "血壓下降、意識更模糊",
+      "腹部膨脹加重或骨盆劇痛",
+      "呼吸困難、血氧下降"
+    ]
+  },
+  "explanation": "多發外傷出血控制優先於完整影像；骨盆固定、平衡輸血、保溫與快速止血可打破凝血病變循環。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "European White Book: Polytrauma and Management of Severely Injured Patients",
+      "publisher": "European Society for Trauma and Emergency Surgery",
+      "url": "https://www.estesonline.org/wp-content/uploads/2025/08/White-Bool-Final-ISBN.pdf",
+      "sourceRegion": "eu",
+      "evidenceType": "medical-society",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "notes": "2027-01-01 AI expert review（非真人醫師，未做真人人工醫學審核）：初審 revise，修正後重審 pass。創傷外科+骨科：骨盆出血止血優先；乳酸凝血配血改essential。全案修正redFlags（原複製keyClues）、followUp與檢查判讀模板化問題。"
+  }
+}

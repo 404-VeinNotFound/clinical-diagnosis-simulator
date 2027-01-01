@@ -1,0 +1,276 @@
+{
+  "id": "b02p06-miliary-tb-meningitis-steroid",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "發燒頭痛又肺部滿天星",
+  "chiefComplaint": "住院發燒頭痛意識混亂，胸部影像瀰漫小結節，疑似結核腦膜炎。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "neurology",
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "粟粒性結核",
+    "結核性腦膜炎",
+    "類固醇"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      75
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病房病患頸部僵硬，家屬說咳嗽消瘦一個月。",
+    "vitals": {
+      "temp": [
+        38,
+        39.4
+      ],
+      "hr": [
+        95,
+        130
+      ],
+      "sbp": [
+        105,
+        140
+      ],
+      "dbp": [
+        60,
+        90
+      ],
+      "spo2": [
+        92,
+        98
+      ],
+      "rr": [
+        18,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "發燒咳嗽消瘦一個月，近三天頭痛嘔吐。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "意識混亂，夜汗。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病，未知HIV狀態。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "接觸者曾肺結核。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無皮疹或抽搐。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "頸部僵硬，意識嗜睡。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "肺部呼吸音粗，無局灶囉音。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "瞳孔等大，輕度畏光。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "淋巴結腫大。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p06-miliary-tb-meningitis-steroid-d1",
+      "name": "細菌性腦膜炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-miliary-tb-meningitis-steroid-d2",
+      "name": "疱疹性腦炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-miliary-tb-meningitis-steroid-d3",
+      "name": "轉移性癌症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-miliary-tb-meningitis-steroid-d4",
+      "name": "真菌性腦膜炎",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p06-miliary-tb-meningitis-steroid-dx",
+    "name": "粟粒性結核合併結核性腦膜炎類固醇決策",
+    "englishName": "Miliary tuberculosis with tuberculous meningitis and corticosteroid decision",
+    "keyClues": [
+      "瀰漫肺結節合併腦膜症狀",
+      "結核性腦膜炎死亡與失能風險高",
+      "抗結核治療合併類固醇需早期決策並監測肝功能"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "胸部CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "瀰漫粟粒狀結節。",
+      "interpretation": "支持粟粒性結核。"
+    },
+    {
+      "id": "test-2",
+      "name": "腰椎穿刺CSF",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "淋巴球為主，蛋白高，糖低，結核PCR送驗。",
+      "interpretation": "符合結核性腦膜炎。"
+    },
+    {
+      "id": "test-3",
+      "name": "痰液結核PCR與培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "PCR陽性。",
+      "interpretation": "確診與藥敏。"
+    },
+    {
+      "id": "test-4",
+      "name": "HIV與肝腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "HIV陰性，肝功能輕異常。",
+      "interpretation": "治療安全評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "腦部MRI",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "基底腦膜強化與小梗塞。",
+      "interpretation": "併發症評估。"
+    },
+    {
+      "id": "test-6",
+      "name": "眼底與視力評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "脈絡膜結節疑似。",
+      "interpretation": "全身播散證據。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即抗結核治療並依腦膜炎指引合併類固醇，感染科神經科共同照護",
+      "空氣隔離、接觸者評估與通報",
+      "監測意識、鈉離子、水腦與肝功能，評估神經外科需求"
+    ],
+    "disposition": "住院隔離；意識下降或水腦轉加護。",
+    "avoid": [
+      "避免等培養結果才開始治療",
+      "避免只給類固醇未抗結核"
+    ],
+    "consultation": [
+      "感染科",
+      "神經科",
+      "胸腔科"
+    ],
+    "followUp": [
+      "藥敏與肝功能追蹤",
+      "復健與視力追蹤"
+    ],
+    "redFlags": [
+      "意識下降抽搐",
+      "視力變化",
+      "黃疸嘔吐"
+    ]
+  },
+  "explanation": "L4高風險在腦膜炎延遲治療；粟粒影像合併腦膜症狀應立即治療、隔離並評估類固醇。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Taiwan Guidelines for TB Diagnosis & Treatment",
+      "publisher": "Taiwan Centers for Disease Control",
+      "url": "https://www.cdc.gov.tw/En/InfectionReport/Info/9YUAXbFsmorP5T10V8qvMA?infoId=9qq_6LqI1gU4k7Ih0D-ipQ",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI專家審核（非真人醫師、非人工醫學審核）2027-01-01。初審：pass。專科視角：infectious-disease。依逐案表修正來源、難度／專科、檢查或處置精確度後複審。一致性、must-not-miss、洩漏、檢查、處置、五地區來源、難度專科與重複決策點複審通過。"
+  }
+}

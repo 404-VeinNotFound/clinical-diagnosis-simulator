@@ -1,0 +1,275 @@
+{
+  "id": "b02p07-02-septic-shock-fluid-ards-conflict",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "升壓藥上去了，肺卻更濕",
+  "chiefComplaint": "肺炎敗血性休克住院，輸液後血氧惡化，團隊爭論再補液或限水。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "pulmonology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "敗血性休克",
+    "ARDS",
+    "輸液衝突"
+  ],
+  "patient": {
+    "ageRange": [
+      62,
+      80
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "肺炎敗血性休克住院，輸液後血氧惡化，團隊爭論再補液或限水。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.4
+      ],
+      "hr": [
+        110,
+        135
+      ],
+      "sbp": [
+        82,
+        102
+      ],
+      "dbp": [
+        45,
+        62
+      ],
+      "spo2": [
+        86,
+        93
+      ],
+      "rr": [
+        26,
+        36
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "發燒、咳嗽三天後呼吸急促與低血壓入加護病房。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "已給抗生素與2L輸液，血壓仍靠升壓藥，血氧下降。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "有糖尿病與慢性腎臟病，平日服用降壓藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "近期無旅遊；同住家人有呼吸道症狀。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "尿量減少，無胸痛或單側腿腫。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸急促、雙肺瀰漫囉音，血氧在高流量氧下仍偏低。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無明顯壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒，無局灶神經缺損。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "四肢稍涼，毛細血管再充填延長，下肢輕度水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p07-02-septic-shock-fluid-ards-conflict-d1",
+      "name": "心因性肺水腫",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-02-septic-shock-fluid-ards-conflict-d2",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-02-septic-shock-fluid-ards-conflict-d3",
+      "name": "輸液過量合併左心衰竭",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p07-02-septic-shock-fluid-ards-conflict-d4",
+      "name": "呼吸器相關肺炎惡化",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p07-02-septic-shock-fluid-ards-conflict-dx",
+    "name": "敗血性休克合併ARDS風險下輸液與升壓處置衝突",
+    "englishName": "Septic shock with evolving ARDS: fluid versus vasopressor conflict",
+    "keyClues": [
+      "感染源為肺炎且乳酸升高",
+      "輸液後氧合惡化提示肺水腫/ARDS",
+      "灌流不足與肺保護需同時兼顧"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "乳酸與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸3.8 mmol/L，PaO2/FiO2 165。",
+      "interpretation": "組織灌流不足且氧合符合中度ARDS範圍。"
+    },
+    {
+      "id": "test-2",
+      "name": "血液與痰液培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "已抽取，初步革蘭氏染色見革蘭氏陰性桿菌。",
+      "interpretation": "指導經驗性抗生素並後續降階。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "雙側瀰漫浸潤，無明顯心臟擴大。",
+      "interpretation": "支持ARDS/肺炎而非單純心衰竭。"
+    },
+    {
+      "id": "test-4",
+      "name": "心臟超音波與下腔靜脈",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "左心收縮尚可，右心輕度擴張，IVC不塌陷。",
+      "interpretation": "再大量輸液益處有限。"
+    },
+    {
+      "id": "test-5",
+      "name": "尿量、肌酸酐與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "尿量減少，肌酸酐上升。",
+      "interpretation": "急性腎損傷需避免腎毒性與過度輸液。"
+    },
+    {
+      "id": "test-6",
+      "name": "被動抬腿/輸液反應性評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "心輸出量反應不明確。",
+      "interpretation": "不支持盲目追加大劑量輸液。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "衝突核心：補液可改善灌流卻惡化氧合；改以早期升壓藥維持平均動脈壓，僅在有輸液反應性時小量輸液並即時重評",
+      "抽培養後儘速廣效抗生素、控制感染源，評估插管與肺保護通氣、俯臥位時機",
+      "限制不必要輸液、監測尿量乳酸與氧合，必要時利尿或腎臟替代治療需與灌流平衡"
+    ],
+    "disposition": "加護病房持續復甦與呼吸支持；氧合或灌流惡化時升級通氣與器官支持。",
+    "avoid": [
+      "避免固定大劑量輸液不重評肺部與灌流",
+      "避免因怕肺水腫而延誤升壓藥與抗生素"
+    ],
+    "consultation": [
+      "重症醫學科",
+      "感染科",
+      "胸腔科"
+    ],
+    "followUp": [
+      "每日評估輸液平衡與降階抗生素",
+      "追蹤腎功能與呼吸器參數"
+    ],
+    "redFlags": [
+      "乳酸持續上升或無尿",
+      "血氧持續惡化",
+      "意識變差或新發心律不整"
+    ]
+  },
+  "explanation": "敗血性休克合併ARDS時，輸液與肺保護互相拉扯；以灌流與輸液反應性導向小量輸液、早期升壓藥與肺保護通氣取得平衡。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "敗血症引起急性腎損傷的診斷與治療",
+      "publisher": "台灣內科醫學會（內科學誌）",
+      "url": "https://www.tsim.org.tw/ehc-tsim/s/viewFile?documentId=39a660c7fe124558b39844dafe137df2",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer)"
+    ],
+    "notes": "AI expert review 2027-01-01: revise (source) fixed and re-reviewed, pass. See docs/reviews/batch-02-part-07.md. Not human-reviewed."
+  }
+}

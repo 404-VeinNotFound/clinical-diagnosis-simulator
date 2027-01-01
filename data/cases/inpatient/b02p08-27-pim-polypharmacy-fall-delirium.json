@@ -1,0 +1,295 @@
+{
+  "id": "b02p08-27-pim-polypharmacy-fall-delirium",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院後混亂跌倒尿不出",
+  "chiefComplaint": "高齡多藥，夜間躁動、口乾便秘",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "medication-safety",
+  "secondarySpecialties": [
+    "geriatrics",
+    "pharmacy"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "medication-safety",
+    "pim-polypharmacy-fall-delirium"
+  ],
+  "patient": {
+    "ageRange": [
+      78,
+      90
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "78–90歲病人因「高齡多藥，夜間躁動、口乾便秘」就醫。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.6
+      ],
+      "hr": [
+        104,
+        132
+      ],
+      "sbp": [
+        104,
+        130
+      ],
+      "dbp": [
+        62,
+        82
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        19,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "夜間躁動、白天嗜睡、跌倒一次"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "住院加用安眠與止痛藥後加重"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓失眠膀胱過動，多種藥"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "近期新藥暴露"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "口乾便秘尿不出"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心搏過速，肺部清楚"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "下腹脹，腸鳴音減少"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "注意力差、定向感波動"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚乾燥，瘀傷"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "敗血症譫妄",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "混亂心搏快"
+      ],
+      "opposingFeatures": [
+        "無發燒感染源"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "中風",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "混亂跌倒"
+      ],
+      "opposingFeatures": [
+        "無局部神經缺損"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "失智症進展",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "記憶差"
+      ],
+      "opposingFeatures": [
+        "急性波動與用藥相關"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "尿路感染",
+      "mustNotMiss": false,
+      "supportingFeatures": [
+        "尿滯留混亂"
+      ],
+      "opposingFeatures": [
+        "尿液無明顯感染"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "pim-polypharmacy-fall-delirium",
+    "name": "住院高齡病人潛在不適當用藥與跌倒譫妄",
+    "englishName": "Potentially Inappropriate Medication, Falls and Delirium in Hospitalized Older Adult",
+    "keyClues": [
+      "多重用藥與抗膽鹼負荷",
+      "譫妄跌倒尿滯留便秘",
+      "停藥與原疾病控制衝突"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "用藥檢視",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "多種抗膽鹼與鎮靜藥",
+      "interpretation": "「用藥檢視」結果為多種抗膽鹼與鎮靜藥，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-2",
+      "name": "尿液與培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無感染，殘尿多",
+      "interpretation": "「尿液與培養」結果為無感染，殘尿多，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-3",
+      "name": "電解質腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "輕度脫水",
+      "interpretation": "「電解質腎功能」結果為輕度脫水，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-4",
+      "name": "腦部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無急性出血梗塞",
+      "interpretation": "「腦部影像」結果為無急性出血梗塞，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-5",
+      "name": "血糖與血氧",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "正常",
+      "interpretation": "「血糖與血氧」結果為正常，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-6",
+      "name": "跌倒與骨骼評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "高跌倒風險、無骨折",
+      "interpretation": "「跌倒與骨骼評估」結果為高跌倒風險、無骨折，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "藥師與老年科檢視停減不適當用藥，處理尿滯留便秘與脫水",
+      "非藥物譫妄照護、定向感、睡眠與活動促進"
+    ],
+    "avoid": [
+      "避免再加鎮靜藥壓制躁動；停藥需評估戒斷與原病復發"
+    ],
+    "consultation": [
+      "geriatrics",
+      "pharmacy"
+    ],
+    "disposition": "繼續住院至譫妄改善，出院簡化用藥並家屬衛教",
+    "followUp": [
+      "出院用藥簡化清單與家屬衛教，藥師定期用藥檢視",
+      "跌倒、認知與營養復健追蹤，譫妄復發警訊"
+    ],
+    "redFlags": [
+      "躁動加重、跌倒受傷",
+      "尿不出、腹脹或嘔吐",
+      "發燒、意識更混亂"
+    ]
+  },
+  "explanation": "高齡住院譫妄常由藥物、尿滯留便秘與環境共同造成；系統性用藥檢視比加藥更安全。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "accessedAt": "2026-12-31",
+      "evidenceType": "peer-reviewed",
+      "publisher": "Geriatrics & Gerontology International / PubMed",
+      "sourceRegion": "taiwan",
+      "title": "Potentially inappropriate medication use, polypharmacy, and falls among hospitalized patients",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36054744/",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "notes": "2027-01-01 AI expert review（非真人醫師，未做真人人工醫學審核）：初審 revise，修正後重審 pass。老年+藥學：PIM譫妄跌倒，敗血症/中風must-not-miss。全案修正redFlags（原複製keyClues）、followUp與檢查判讀模板化問題。"
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "id": "b02p07-42-hip-fracture-anticoagulant-surgery-conflict",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "髖骨折又吃抗凝血，手術等不等",
+  "chiefComplaint": "髖部骨折服用抗凝血藥，心房顫動與貧血，手術時機衝突。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "orthopedics",
+  "secondarySpecialties": [
+    "cardiology",
+    "geriatrics",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "髖部骨折",
+    "抗凝血",
+    "手術時機"
+  ],
+  "patient": {
+    "ageRange": [
+      76,
+      92
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "髖部骨折服用抗凝血藥，心房顫動與貧血，手術時機衝突。",
+    "vitals": {
+      "temp": [
+        36.2,
+        37.2
+      ],
+      "hr": [
+        88,
+        118
+      ],
+      "sbp": [
+        100,
+        132
+      ],
+      "dbp": [
+        58,
+        80
+      ],
+      "spo2": [
+        93,
+        98
+      ],
+      "rr": [
+        16,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "跌倒髖痛無法站立，服用抗凝血藥。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "急診影像股骨頸骨折，血紅素下降。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "心房顫動、心衰竭、骨質疏鬆。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "獨居，家屬擔心手術出血。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "喘輕微，無胸痛黑便。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心律不規則、血壓偏低，肺部少許囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，疼痛明顯。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "髖部腫脹，腿縮短外旋。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p07-42-hip-fracture-anticoagulant-surgery-conflict-d1",
+      "name": "心肌梗塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-42-hip-fracture-anticoagulant-surgery-conflict-d2",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-42-hip-fracture-anticoagulant-surgery-conflict-d3",
+      "name": "消化道出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p07-42-hip-fracture-anticoagulant-surgery-conflict-d4",
+      "name": "譫妄/感染",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p07-42-hip-fracture-anticoagulant-surgery-conflict-dx",
+    "name": "髖部骨折合併抗凝血之手術時機衝突",
+    "englishName": "Hip fracture on anticoagulation: surgery timing conflict",
+    "keyClues": [
+      "髖骨折延遲手術增加併發症",
+      "抗凝血增加出血與麻醉風險",
+      "貧血心衰竭需優化但不能久等"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "髖部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "股骨頸骨折。",
+      "interpretation": "需手術。"
+    },
+    {
+      "id": "test-2",
+      "name": "血球與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "貧血，抗凝血藥效仍在。",
+      "interpretation": "出血風險。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "eGFR下降。",
+      "interpretation": "藥物清除與麻醉評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖與肌鈣蛋白",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心房顫動，肌鈣蛋白輕升。",
+      "interpretation": "心臟風險。"
+    },
+    {
+      "id": "test-5",
+      "name": "血型與備血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "已備血。",
+      "interpretation": "手術準備。"
+    },
+    {
+      "id": "test-6",
+      "name": "譫妄與營養評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "高風險。",
+      "interpretation": "老年共同照護。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "衝突核心：等待抗凝血消退降低出血但延遲手術增加死亡/譫妄；多專科依藥物、腎功能與出血風險決定逆轉、麻醉方式與儘早手術",
+      "止痛、神經阻斷、輸血門檻與心衰竭優化同步進行",
+      "術後早期活動、抗凝血重啟、骨鬆與跌倒預防"
+    ],
+    "disposition": "住院儘早手術，老年醫學共同照護與復健。",
+    "avoid": [
+      "避免無限期等待藥效完全消退",
+      "避免未評估就逆轉抗凝血造成血栓"
+    ],
+    "consultation": [
+      "骨科",
+      "麻醉科",
+      "心臟科",
+      "老年醫學科",
+      "藥師"
+    ],
+    "followUp": [
+      "術後抗凝血重啟計畫",
+      "骨鬆治療與復健追蹤"
+    ],
+    "redFlags": [
+      "胸痛喘或血壓下降",
+      "傷口出血、血紅素再降",
+      "譫妄、發燒或腿腫"
+    ]
+  },
+  "explanation": "髖骨折合併抗凝血需平衡出血與延遲手術風險，以多專科儘早手術、止痛與老年共同照護改善預後。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The development of Taiwan Fracture Liaison Service network",
+      "publisher": "Taiwanese Osteoporosis Association / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6362955/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer)"
+    ],
+    "notes": "AI expert review 2027-01-01: revise (source) fixed and re-reviewed, pass. See docs/reviews/batch-02-part-07.md. Not human-reviewed."
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "id": "b02p06-steroid-taper-discharge-insulin",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "類固醇停了，胰島素還要打這麼多嗎",
+  "chiefComplaint": "住院類固醇減量後血糖下降，出院前討論胰島素減量。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "pharmacy"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "類固醇高血糖",
+    "出院胰島素",
+    "低血糖預防"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      80
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病房病患午餐前血糖偏低，擔心回家低血糖。",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.9
+      ],
+      "hr": [
+        68,
+        92
+      ],
+      "sbp": [
+        118,
+        145
+      ],
+      "dbp": [
+        66,
+        88
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        13,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "因氣喘住院用類固醇，血糖曾超過300。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "類固醇已停，食慾恢復。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "午餐前血糖68，冒汗。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "過去口服降糖藥控制。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "腎功能輕度異常。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸改善，無喘鳴。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "冒汗但意識清楚。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "無水腫或感染徵象。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "注射部位正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p06-steroid-taper-discharge-insulin-d1",
+      "name": "低血糖症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-steroid-taper-discharge-insulin-d2",
+      "name": "糖尿病酮酸中毒",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-steroid-taper-discharge-insulin-d3",
+      "name": "感染復發",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-steroid-taper-discharge-insulin-d4",
+      "name": "腎功能惡化",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p06-steroid-taper-discharge-insulin-dx",
+    "name": "類固醇減量後出院胰島素調整",
+    "englishName": "Discharge insulin adjustment after steroid taper",
+    "keyClues": [
+      "類固醇減量使胰島素需求快速下降",
+      "出院劑量若照住院高峰易低血糖",
+      "需依血糖趨勢、進食與腎功能減量並監測"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血糖趨勢與進食紀錄",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "餐後下降，餐前偏低。",
+      "interpretation": "胰島素過量訊號。"
+    },
+    {
+      "id": "test-2",
+      "name": "HbA1c",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "7.4%。",
+      "interpretation": "住院前控制尚可。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐穩定。",
+      "interpretation": "胰島素清除評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "類固醇療程核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "已停藥兩天。",
+      "interpretation": "需求持續下降。"
+    },
+    {
+      "id": "test-5",
+      "name": "低血糖處置知識",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "家人會測血糖但不知15-15原則。",
+      "interpretation": "衛教重點。"
+    },
+    {
+      "id": "test-6",
+      "name": "出院藥物核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "口服藥可恢復評估。",
+      "interpretation": "避免重疊低血糖風險。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "出院胰島素依趨勢減量或轉回口服藥，訂定監測頻率",
+      "衛教低血糖處置、駕駛安全與生病日規則",
+      "安排一週門診或電話追蹤血糖紀錄",
+      "先處理目前68 mg/dL低血糖：可吞嚥者15克快速醣類、15分鐘複測並依結果重複，穩定後再調整出院胰島素／口服藥"
+    ],
+    "disposition": "出院密切追蹤；反覆低血糖提前回診。",
+    "avoid": [
+      "避免照住院類固醇高峰劑量出院",
+      "避免未衛教低血糖就放行"
+    ],
+    "consultation": [
+      "內分泌科",
+      "藥師",
+      "糖尿病衛教師"
+    ],
+    "followUp": [
+      "一週血糖紀錄回診",
+      "三個月HbA1c"
+    ],
+    "redFlags": [
+      "意識改變或無法吞嚥",
+      "血糖持續過高嘔吐腹痛",
+      "喘或發燒復發"
+    ]
+  },
+  "explanation": "類固醇停用後胰島素需求下降，出院決策核心是預防低血糖而非維持住院劑量。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2022第2型糖尿病臨床照護指引 DAROC Clinical Practice Guidelines for Type 2 Diabetes Care",
+      "publisher": "Diabetes Association of the Republic of China (Taiwan)",
+      "url": "http://www.endo-dm.org.tw/DB/book/88/2022%20DAROC%20T2DM%20guideline-core%20slide.pdf?v=1765480085541",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI專家審核（非真人醫師、非人工醫學審核）2027-01-01。初審：revise→pass。專科視角：endocrinology。依逐案表修正來源、難度／專科、檢查或處置精確度後複審。一致性、must-not-miss、洩漏、檢查、處置、五地區來源、難度專科與重複決策點複審通過。"
+  }
+}

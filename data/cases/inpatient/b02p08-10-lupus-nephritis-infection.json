@@ -1,0 +1,295 @@
+{
+  "id": "b02p08-10-lupus-nephritis-infection",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "狼瘡水腫發燒尿泡多",
+  "chiefComplaint": "臉疹關節痛、水腫、發燒、尿量減少",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "rheumatology",
+  "secondarySpecialties": [
+    "nephrology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "rheumatology",
+    "lupus-nephritis-infection"
+  ],
+  "patient": {
+    "ageRange": [
+      24,
+      38
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "24–38歲病人因「臉疹關節痛、水腫、發燒、尿量減少」就醫。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.5
+      ],
+      "hr": [
+        104,
+        126
+      ],
+      "sbp": [
+        100,
+        124
+      ],
+      "dbp": [
+        58,
+        76
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        20,
+        27
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "臉部紅疹、關節痛、泡泡尿與腳腫"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩週加重，近兩天發燒尿量少"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "系統性紅斑狼瘡，使用免疫抑制藥"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "近期自行停藥，家人感冒"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "口腔潰瘍、掉髮、胸悶"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "發燒心搏過速，肺底囉音"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部輕壓痛，肋脊角壓痛不明顯"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚倦怠"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "蝶形紅疹、下肢水腫"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒心搏過速"
+      ],
+      "opposingFeatures": [
+        "同時有狼瘡活動與腎炎證據"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "腎盂腎炎",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "發燒腰痛"
+      ],
+      "opposingFeatures": [
+        "尿沉渣活動性且補體低"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "子癇前症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "水腫高血壓蛋白尿"
+      ],
+      "opposingFeatures": [
+        "驗孕陰性"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "血栓性微血管病變",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腎損傷血小板低"
+      ],
+      "opposingFeatures": [
+        "需查溶血與ADAMTS13鑑別"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "lupus-nephritis-infection",
+    "name": "狼瘡腎炎活動與感染鑑別及免疫抑制衝突",
+    "englishName": "Lupus Nephritis Flare versus Infection with Immunosuppression Conflict",
+    "keyClues": [
+      "蛋白尿血尿與肌酸酐上升",
+      "補體低、抗dsDNA上升",
+      "發燒可能感染，免疫抑制與抗感染衝突"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "尿液分析與蛋白定量",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血尿蛋白尿、活動性沉渣",
+      "interpretation": "「尿液分析與蛋白定量」結果為血尿蛋白尿、活動性沉渣，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-2",
+      "name": "補體與抗dsDNA",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "補體低、抗體上升",
+      "interpretation": "「補體與抗dsDNA」結果為補體低、抗體上升，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-3",
+      "name": "血液與尿液培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "培養中，初步無生長",
+      "interpretation": "「血液與尿液培養」結果為培養中，初步無生長，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升",
+      "interpretation": "「腎功能與電解質」結果為肌酸酐上升，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-5",
+      "name": "腎臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "腎臟腫大、無阻塞",
+      "interpretation": "「腎臟超音波」結果為腎臟腫大、無阻塞，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-6",
+      "name": "CBC與溶血檢查",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "貧血血小板低，溶血不明顯",
+      "interpretation": "「CBC與溶血檢查」結果為貧血血小板低，溶血不明顯，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即感染篩檢與培養，依敗血症風險先抗感染，同時風濕與腎臟科評估腎炎活動",
+      "免疫抑制升級前排除感染，必要時腎切片決定治療強度"
+    ],
+    "avoid": [
+      "避免未排除感染就大幅升級免疫抑制；也避免只當感染而延誤快速進展的狼瘡腎炎"
+    ],
+    "consultation": [
+      "nephrology",
+      "infectious-disease"
+    ],
+    "disposition": "住院監測腎功能與感染，專科共同照護",
+    "followUp": [
+      "風濕與腎臟科追蹤腎功能、尿蛋白、補體與感染培養結果",
+      "免疫抑制調整與疫苗計畫，血壓水腫每日監測"
+    ],
+    "redFlags": [
+      "尿量持續減少或呼吸喘",
+      "高燒寒顫、血壓下降",
+      "胸痛、意識改變或抽搐"
+    ]
+  },
+  "explanation": "狼瘡腎炎活動與感染可同時存在且互相模仿；培養、補體、尿沉渣與必要時切片能避免免疫抑制與抗感染兩頭落空。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "accessedAt": "2026-12-31",
+      "evidenceType": "guideline",
+      "publisher": "Taiwan College of Rheumatology / PubMed",
+      "sourceRegion": "taiwan",
+      "title": "The Taiwan College of Rheumatology Consensus for the Management of Systemic Lupus Erythematosus",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41546150/",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "notes": "2027-01-01 AI expert review（非真人醫師，未做真人人工醫學審核）：初審 revise，修正後重審 pass。風濕+腎臟+感染L4複審：狼瘡腎炎與感染衝突；培養與腎功能改essential。全案修正redFlags（原複製keyClues）、followUp與檢查判讀模板化問題。"
+  }
+}

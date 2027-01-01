@@ -1,0 +1,275 @@
+{
+  "id": "b02p04-16-sepsis-bundle-nonresponse",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "敗血症治療後尿還是少",
+  "chiefComplaint": "肺炎敗血症已給抗生素和輸液，血壓仍低、尿少。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "敗血症",
+    "休克再評估",
+    "感染源控制"
+  ],
+  "patient": {
+    "ageRange": [
+      62,
+      84
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院敗血症bundle完成後灌流未改善，需重新找感染源與休克類型。",
+    "vitals": {
+      "temp": [
+        36.2,
+        38.6
+      ],
+      "hr": [
+        118,
+        142
+      ],
+      "sbp": [
+        78,
+        98
+      ],
+      "dbp": [
+        42,
+        62
+      ],
+      "spo2": [
+        90,
+        96
+      ],
+      "rr": [
+        22,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "咳嗽、喘、尿量少，叫不太醒。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "肺炎入院第二天，血壓持續偏低。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病、心臟衰竭病史。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "痰培養待回，中心導管留置。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "四肢冰冷，皮膚花斑。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸急促，雙肺囉音，血氧偏低。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無腹膜徵象。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡，反應遲緩。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "微血管回填延遲，導管出口無紅腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p04-16-sepsis-bundle-nonresponse-d1",
+      "name": "心因性休克",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-16-sepsis-bundle-nonresponse-d2",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-16-sepsis-bundle-nonresponse-d3",
+      "name": "未引流膿胸",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-16-sepsis-bundle-nonresponse-d4",
+      "name": "腎上腺危象",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p04-16-sepsis-bundle-nonresponse-diagnosis",
+    "name": "敗血症處置後灌流未改善的感染源與休克再評估",
+    "englishName": "Sepsis bundle non-response: source and shock reassessment",
+    "keyClues": [
+      "抗生素與輸液後乳酸仍高",
+      "少尿與意識變慢顯示器官灌流不足",
+      "需區分未控制感染源、心因性與阻塞性休克"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "乳酸趨勢",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸由4.0降至3.4 mmol/L仍高。",
+      "interpretation": "灌流未完全恢復。"
+    },
+    {
+      "id": "test-2",
+      "name": "床邊心臟超音波",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "左心功能中度下降，無心包積液，右心未擴大。",
+      "interpretation": "休克可能混合心因性成分。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肺炎浸潤合併少量肋膜積液。",
+      "interpretation": "評估膿胸與引流需求。"
+    },
+    {
+      "id": "test-4",
+      "name": "培養與抗生素檢視",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "經驗性藥物涵蓋不足疑慮。",
+      "interpretation": "依培養與抗藥風險調整。"
+    },
+    {
+      "id": "test-5",
+      "name": "尿量與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "少尿，肌酸酐上升。",
+      "interpretation": "器官功能惡化需支持。"
+    },
+    {
+      "id": "test-6",
+      "name": "輸液反應評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "被動抬腿後心輸出反應有限，肺水腫增加。",
+      "interpretation": "不宜盲目大量輸液。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "重新評估感染源、培養與抗生素涵蓋，必要時引流積液",
+      "依灌流與心臟超音波調整升壓藥、強心藥與輸液策略",
+      "評估呼吸支持、腎臟替代治療與加護升級時機"
+    ],
+    "disposition": "加護病房持續復甦；若感染源需手術或引流，立即跨科處置。",
+    "avoid": [
+      "避免bundle完成就停止重新評估",
+      "避免不看肺水腫與心功能一直輸液"
+    ],
+    "consultation": [
+      "重症醫學科",
+      "感染科",
+      "心臟科"
+    ],
+    "followUp": [
+      "每2至4小時追蹤乳酸、尿量與灌流",
+      "每日檢視抗生素與感染源控制"
+    ],
+    "redFlags": [
+      "血壓再降或乳酸上升",
+      "血氧惡化、意識更差",
+      "無尿、出血或皮膚紫斑"
+    ]
+  },
+  "explanation": "敗血症bundle是起點不是終點；灌流未改善時必須回頭找未控制感染源與混合休克機制。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "降鈣素原指引抗生素管理",
+      "publisher": "Resuscitation & Intensive Care Medicine (Taiwan Society of Critical Care Medicine)",
+      "url": "https://www.seccm.org.tw/files/magN_pdf/202207_0205.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (重症／感染 perspective; not human medical review): revise→pass. bundle後乳酸仍高回頭找感染源、混合心因性休克超音波導向輸液/升壓正確，高風險複審通過 Fix: 來源為bundle爭議投影片；換台灣降鈣素原指引抗生素管理文獻"
+  }
+}

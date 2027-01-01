@@ -1,0 +1,276 @@
+{
+  "id": "b02p05-gi-surgery-ssi-leak",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "腸手術後發燒腹痛，是傷口感染還是漏",
+  "chiefComplaint": "開完腸子第五天又發燒，傷口紅，肚子更痛。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "手術部位感染",
+    "吻合口滲漏",
+    "源頭控制"
+  ],
+  "patient": {
+    "ageRange": [
+      58,
+      78
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院腸道手術後發燒腹痛，評估手術部位感染與吻合口滲漏衝突。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.4
+      ],
+      "hr": [
+        110,
+        134
+      ],
+      "sbp": [
+        94,
+        120
+      ],
+      "dbp": [
+        54,
+        78
+      ],
+      "spo2": [
+        93,
+        98
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "大腸手術後第五天發燒，腹痛加重。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "糖尿病，術前營養差。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "傷口滲液增加，引流液混濁。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無咳嗽排尿痛。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾差，腸蠕動未恢復。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "體溫高心跳快血壓邊緣，肺部輕囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部壓痛，傷口紅腫滲液。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但疲倦。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚溫熱，下肢輕腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-gi-surgery-ssi-leak-d1",
+      "name": "吻合口滲漏",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-gi-surgery-ssi-leak-d2",
+      "name": "腹腔膿瘍",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-gi-surgery-ssi-leak-d3",
+      "name": "肺炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-gi-surgery-ssi-leak-d4",
+      "name": "泌尿道感染",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-gi-surgery-ssi-leak-dx",
+    "name": "腸道手術後手術部位感染與吻合口滲漏鑑別處置",
+    "englishName": "Surgical site infection versus anastomotic leak after gastrointestinal surgery",
+    "keyClues": [
+      "術後第五天發燒腹痛心跳快需警惕器官腔隙感染",
+      "傷口紅腫與腹膜徵象、引流液變化提供線索",
+      "影像與感染源控制比單純加抗生素重要"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血球CRP乳酸",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球CRP上升，乳酸輕升。",
+      "interpretation": "感染與灌流評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "腹部電腦斷層",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "吻合口周圍液體與氣泡，疑滲漏膿瘍。",
+      "interpretation": "決定引流或再手術。"
+    },
+    {
+      "id": "test-3",
+      "name": "傷口與引流液培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "培養送檢，革蘭陰性菌疑似。",
+      "interpretation": "導向抗生素。"
+    },
+    {
+      "id": "test-4",
+      "name": "血液培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "抗生素前抽取。",
+      "interpretation": "菌血症評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "腎功能電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升。",
+      "interpretation": "敗血症與藥物劑量。"
+    },
+    {
+      "id": "test-6",
+      "name": "營養與血糖評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "白蛋白低，血糖高。",
+      "interpretation": "傷口癒合與感染風險。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即監測復甦、抽培養後廣效抗生素並禁食評估",
+      "影像確認感染源，安排引流或再手術進行源頭控制",
+      "傷口照護、血糖營養優化並監測敗血症器官功能"
+    ],
+    "disposition": "外科住院或加護監測；腹膜炎或休克立即手術評估。",
+    "avoid": [
+      "避免只換抗生素不找滲漏膿瘍源頭",
+      "避免傷口紅就忽略腹腔內感染"
+    ],
+    "consultation": [
+      "一般外科",
+      "感染科",
+      "放射科"
+    ],
+    "followUp": [
+      "追蹤引流液、發炎指標與營養",
+      "依培養降階抗生素"
+    ],
+    "redFlags": [
+      "腹痛僵硬或血壓下降",
+      "引流液糞便樣或大量出血",
+      "呼吸喘意識改變"
+    ]
+  },
+  "explanation": "術後發燒腹痛要分清表淺傷口感染與器官腔隙滲漏，源頭控制決定預後。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "The Japan Society for Surgical Infection: guidelines for the prevention, detection, and management of gastroenterological surgical site infection, 2018",
+      "publisher": "Japan Society for Surgical Infection",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33320283/",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: pass (L4 surgery/ID/critical-care re-review): superficial SSI vs organ-space leak distinguished, source control prioritized; Japan SSI guideline direct. Not human-reviewed."
+  }
+}

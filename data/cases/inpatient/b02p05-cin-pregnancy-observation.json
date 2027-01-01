@@ -1,0 +1,275 @@
+{
+  "id": "b02p05-cin-pregnancy-observation",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "懷孕發現子宮頸病變，要馬上切嗎",
+  "chiefComplaint": "懷孕三個月抹片異常，怕切了會流產，不切怕變癌。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "obstetrics-gynecology",
+  "secondarySpecialties": [
+    "hematology-oncology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "懷孕",
+    "CIN",
+    "子宮頸病變"
+  ],
+  "patient": {
+    "ageRange": [
+      26,
+      36
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院諮詢懷孕合併子宮頸上皮內贅瘤，討論觀察與切片時機。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        70,
+        95
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "懷孕12週抹片高度異常，無出血腹痛。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "過去抹片不規律，未打HPV疫苗。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無性交後出血，分泌物正常。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "不抽菸，伴侶陪同諮詢。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "焦慮胎兒安全與癌症風險。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，子宮大小符合週數。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，焦慮。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "外陰無病灶，皮膚正常。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-cin-pregnancy-observation-d1",
+      "name": "侵襲性子宮頸癌",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-cin-pregnancy-observation-d2",
+      "name": "子宮頸炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-cin-pregnancy-observation-d3",
+      "name": "流產徵兆",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-cin-pregnancy-observation-d4",
+      "name": "子宮頸息肉",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-cin-pregnancy-observation-dx",
+    "name": "懷孕合併子宮頸上皮內贅瘤的觀察與追蹤決策",
+    "englishName": "Cervical intraepithelial neoplasia in pregnancy: observation and follow-up",
+    "keyClues": [
+      "懷孕期CIN多可觀察至產後再治療",
+      "重點是排除侵襲癌而非立即切除",
+      "陰道鏡與切片需由專科評估出血風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "陰道鏡評估",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "轉化區變化疑高度病變，未見明顯侵襲徵象。",
+      "interpretation": "排除侵襲癌是懷孕期首要目標。"
+    },
+    {
+      "id": "test-2",
+      "name": "子宮頸切片病理",
+      "category": "pathology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "CIN2，無侵襲。",
+      "interpretation": "支持觀察至產後再 definitive 治療。"
+    },
+    {
+      "id": "test-3",
+      "name": "HPV檢測",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "高風險HPV陽性。",
+      "interpretation": "產後追蹤參考。"
+    },
+    {
+      "id": "test-4",
+      "name": "產科超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "胎兒心跳與生長正常。",
+      "interpretation": "確認妊娠狀態。"
+    },
+    {
+      "id": "test-5",
+      "name": "感染篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "披衣菌與淋病陰性。",
+      "interpretation": "排除可治療感染。"
+    },
+    {
+      "id": "test-6",
+      "name": "抹片紀錄核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "過去無高度病變紀錄。",
+      "interpretation": "影響追蹤間隔。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "專科陰道鏡排除侵襲癌後以觀察追蹤為主，避免懷孕期常規切除",
+      "告知出血、破水或腹痛警訊並安排產檢合併追蹤",
+      "產後重新評估抹片、陰道鏡與治療需求",
+      "避免子宮頸內搔刮與常規切除；除非懷疑侵襲癌，專科陰道鏡/細胞學追蹤間隔依病變程度安排，產後至少約4至6週後再重新評估"
+    ],
+    "disposition": "產科門診與婦癌追蹤；若疑侵襲癌或大量出血立即住院評估。",
+    "avoid": [
+      "避免懷孕期為CIN做不必要錐狀切除增加早產風險",
+      "避免完全不追蹤到產後失聯"
+    ],
+    "consultation": [
+      "婦產科",
+      "婦癌科"
+    ],
+    "followUp": [
+      "產後六週後重新評估子宮頸病變",
+      "HPV疫苗延至產後再完成諮詢與接種，懷孕期不接種"
+    ],
+    "redFlags": [
+      "陰道大量出血或破水",
+      "腹痛宮縮或發燒",
+      "胎動減少"
+    ]
+  },
+  "explanation": "懷孕合併CIN的原則是排除侵襲癌、保護妊娠， definitive 治療多延至產後。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "癌症與懷孕: Management of CIN lesions and cervical cancer in pregnancy",
+      "publisher": "Taipei Medical Association / MacKay Memorial Hospital",
+      "url": "https://www.taipei-cma.org/cma/webFiles/files/23_%E5%A9%A6%E5%A5%B3%E9%86%AB%E5%AD%B8%E9%83%A8-%E5%90%88-02.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: revise→pass: HPV vaccination deferred postpartum, no endocervical curettage/routine excision, specialist surveillance and postpartum reassessment timing clarified. Not human-reviewed."
+  }
+}

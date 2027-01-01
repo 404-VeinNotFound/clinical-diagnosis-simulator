@@ -1,0 +1,277 @@
+{
+  "id": "b02p05-hernia-frail-anticoag",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "疝氣推得回去，但吃抗凝藥又喘",
+  "chiefComplaint": "鼠蹊腫塊站久會痛，推得回去，我心臟藥不能停怎麼辦？",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "surgery",
+  "secondarySpecialties": [
+    "cardiology",
+    "pulmonology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complex-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腹股溝疝氣",
+    "抗凝",
+    "手術時機"
+  ],
+  "patient": {
+    "ageRange": [
+      68,
+      84
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院評估症狀性腹股溝疝氣合併心房顫動抗凝與COPD，討論手術時機。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.1
+      ],
+      "hr": [
+        78,
+        100
+      ],
+      "sbp": [
+        124,
+        148
+      ],
+      "dbp": [
+        70,
+        90
+      ],
+      "spo2": [
+        92,
+        97
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "站立鼠蹊腫塊疼痛，躺下可推回，無嘔吐。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "心房顫動服抗凝藥，COPD吸入治療。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "怕嵌頓又怕停藥中風。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無腹脹便秘惡化。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "活動喘，戒菸一年。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸稍快，肺部喘鳴輕微。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，右腹股溝可復位腫塊，咳嗽衝擊陽性。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "下肢無水腫，皮膚完整。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-hernia-frail-anticoag-d1",
+      "name": "嵌頓性疝氣",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-hernia-frail-anticoag-d2",
+      "name": "股疝氣",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-hernia-frail-anticoag-d3",
+      "name": "腹股溝淋巴結腫大",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-hernia-frail-anticoag-d4",
+      "name": "精索靜脈曲張",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-hernia-frail-anticoag-dx",
+    "name": "症狀性腹股溝疝氣合併抗凝與肺病之手術時機決策",
+    "englishName": "Symptomatic inguinal hernia repair timing with anticoagulation and lung disease",
+    "keyClues": [
+      "可復位疝氣與嵌頓絞窄風險需區分",
+      "抗凝停藥需平衡中風與出血",
+      "肺功能與麻醉方式影響術後併發症"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "疝氣理學與超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腹股溝疝氣含腸管但可復位，無阻塞徵象。",
+      "interpretation": "支持擇期而非緊急手術評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "心電圖與中風風險評估",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心房顫動心率控制可，CHA2DS2-VASc偏高。",
+      "interpretation": "停抗凝需心臟科協調。"
+    },
+    {
+      "id": "test-3",
+      "name": "肺功能與血氧",
+      "category": "pulmonary-function",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "阻塞型通氣障礙，血氧邊緣。",
+      "interpretation": "麻醉與術後肺併發症評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "血球腎功能凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "貧血輕微，腎功能下降。",
+      "interpretation": "抗凝劑量與出血風險。"
+    },
+    {
+      "id": "test-5",
+      "name": "腹部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無腸阻塞或缺血徵象。",
+      "interpretation": "排除急症。"
+    },
+    {
+      "id": "test-6",
+      "name": "衰弱與營養評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "步態慢，蛋白質攝取不足。",
+      "interpretation": "術前復健與營養優化。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "確認無嵌頓絞窄後以擇期修補規劃為主並衛教嵌頓警訊",
+      "心臟科與麻醉科依中風/出血風險、腎功能與手術方式協調抗凝中斷或續用；心房顫動一般不常規橋接，麻醉方式個別化",
+      "術前優化肺功能、戒菸維持、營養與活動訓練"
+    ],
+    "disposition": "外科住院評估後擇期手術；腫塊推不回、劇痛嘔吐立即急診。",
+    "avoid": [
+      "避免可復位疝氣未評估抗凝就停藥",
+      "避免把嵌頓警訊當一般疼痛等待"
+    ],
+    "consultation": [
+      "一般外科",
+      "心臟科",
+      "麻醉科",
+      "胸腔科"
+    ],
+    "followUp": [
+      "術前回診確認抗凝計畫",
+      "術後追蹤傷口、肺部與復發"
+    ],
+    "redFlags": [
+      "腫塊推不回去且劇痛",
+      "嘔吐腹脹無法排氣",
+      "胸痛喘或傷口出血"
+    ]
+  },
+  "explanation": "疝氣手術時機要同時看嵌頓風險、抗凝中風與出血、肺功能與衰弱。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Laparoscopic totally extraperitoneal inguinal hernia repair with continuation of antithrombotic therapy: Taiwan experience",
+      "publisher": "PMC (Taiwan cohort)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6839354/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: revise→pass (L4 surgery/cardiology/anesthesia/pulmonology re-review): Taiwan antithrombotic hernia-repair source; routine AF bridging removed, individualized perioperative plan. Not human-reviewed."
+  }
+}

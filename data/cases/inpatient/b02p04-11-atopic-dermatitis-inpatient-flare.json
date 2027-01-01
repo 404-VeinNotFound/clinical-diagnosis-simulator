@@ -1,0 +1,275 @@
+{
+  "id": "b02p04-11-atopic-dermatitis-inpatient-flare",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "全身癢到睡不著",
+  "chiefComplaint": "皮膚紅癢脫屑，抓到滲液，住院治療。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "dermatology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "allergy-immunology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "異位性皮膚炎",
+    "皮膚屏障",
+    "繼發感染"
+  ],
+  "patient": {
+    "ageRange": [
+      22,
+      45
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院異位性皮膚炎急性發作，需區分感染與單純發炎。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        68,
+        88
+      ],
+      "sbp": [
+        112,
+        132
+      ],
+      "dbp": [
+        68,
+        84
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        14,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "全身劇癢、紅斑脫屑，夜間睡不著。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "異位性皮膚炎多年，停藥後2週惡化。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "氣喘與過敏性鼻炎，無免疫抑制藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "換新洗劑，工作環境乾燥。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒，少數部位滲液結痂。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定，肺部清。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，疲倦。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "屈側紅斑苔蘚化、抓痕與黃色結痂，無群聚水泡。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p04-11-atopic-dermatitis-inpatient-flare-d1",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-11-atopic-dermatitis-inpatient-flare-d2",
+      "name": "濕疹疱疹",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-11-atopic-dermatitis-inpatient-flare-d3",
+      "name": "接觸性皮膚炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p04-11-atopic-dermatitis-inpatient-flare-d4",
+      "name": "疥瘡",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p04-11-atopic-dermatitis-inpatient-flare-diagnosis",
+    "name": "異位性皮膚炎住院急性發作的皮膚屏障與感染鑑別",
+    "englishName": "Atopic dermatitis inpatient flare: barrier care and infection differentiation",
+    "keyClues": [
+      "屈側苔蘚化與劇癢失眠",
+      "滲液結痂需鑑別細菌感染",
+      "保濕、外用抗發炎與誘因控制為基礎"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "皮膚細菌培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "金黃色葡萄球菌生長。",
+      "interpretation": "合併繼發感染需針對處理。"
+    },
+    {
+      "id": "test-2",
+      "name": "疱疹病毒檢測",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無水泡病灶，未檢出。",
+      "interpretation": "降低濕疹疱疹可能性。"
+    },
+    {
+      "id": "test-3",
+      "name": "IgE與嗜酸性白血球",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "IgE高，嗜酸性白血球上升。",
+      "interpretation": "支持異位性背景，非單獨診斷。"
+    },
+    {
+      "id": "test-4",
+      "name": "皮膚嚴重度評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "EASI高，睡眠受影響。",
+      "interpretation": "量化治療反應。"
+    },
+    {
+      "id": "test-5",
+      "name": "誘因與用藥史",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "外用藥使用不足，洗劑刺激。",
+      "interpretation": "衛教與維持治療需重整。"
+    },
+    {
+      "id": "test-6",
+      "name": "血糖與血壓",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "正常。",
+      "interpretation": "若需系統治療先建基準。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "加強保濕、濕敷與適當強度外用抗發炎藥，衛教用量與部位",
+      "治療繼發細菌感染並監測疱疹警訊",
+      "評估光照或系統治療需求，處理睡眠與搔癢循環"
+    ],
+    "disposition": "一般病房皮膚照護；若廣泛水泡、發燒或疼痛加劇，緊急皮膚科評估。",
+    "avoid": [
+      "避免只給口服抗組織胺而忽略外用治療與保濕",
+      "避免長期全身類固醇造成反彈與副作用"
+    ],
+    "consultation": [
+      "皮膚科",
+      "過敏免疫科",
+      "護理衛教"
+    ],
+    "followUp": [
+      "出院後2週追蹤皮膚嚴重度與睡眠",
+      "建立維持期外用治療計畫"
+    ],
+    "redFlags": [
+      "群聚水泡、皮膚疼痛或發燒",
+      "滲液擴大、紅腫熱痛加劇",
+      "眼睛紅痛或視力改變"
+    ]
+  },
+  "explanation": "住院異位性皮膚炎發作需同時修復屏障、控制發炎並辨識繼發感染；系統治療決策依嚴重度與既往反應。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Taiwanese Dermatological Association consensus for the management of atopic dermatitis: A 2020 update",
+      "publisher": "Taiwanese Dermatological Association",
+      "url": "http://www.derma.org.tw/upload/news/302/318.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (皮膚／感染 perspective; not human medical review): pass. 屈側苔蘚化+黃痂培養金黃色葡萄球菌，屏障/外用抗發炎/繼發感染與疱疹警訊正確"
+  }
+}

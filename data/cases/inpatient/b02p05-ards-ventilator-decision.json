@@ -1,0 +1,276 @@
+{
+  "id": "b02p05-ards-ventilator-decision",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "呼吸器血氧低，潮氣量要怎麼調",
+  "chiefComplaint": "肺炎住院插管，血氧還是低，家屬問是不是機器開太小。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "critical-care",
+  "secondarySpecialties": [
+    "pulmonology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "critical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "ARDS",
+    "呼吸器",
+    "俯臥通氣"
+  ],
+  "patient": {
+    "ageRange": [
+      52,
+      74
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "加護病房ARDS病人呼吸器設定、俯臥與輸液策略討論。",
+    "vitals": {
+      "temp": [
+        37.8,
+        38.8
+      ],
+      "hr": [
+        104,
+        128
+      ],
+      "sbp": [
+        92,
+        118
+      ],
+      "dbp": [
+        54,
+        76
+      ],
+      "spo2": [
+        84,
+        92
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "肺炎三天呼吸衰竭插管，血氧持續低。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "無心衰竭病史，輸液後更喘。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "痰黃發燒，抗生素治療中。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "家屬焦慮呼吸器設定。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "尿量減少，血壓靠升壓藥。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸器下血氧低，雙肺囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部稍脹，腸鳴音弱。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "鎮靜中，瞳孔對光反應正常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "四肢水腫輕微，皮膚溫暖。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-ards-ventilator-decision-d1",
+      "name": "心因性肺水腫",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-ards-ventilator-decision-d2",
+      "name": "呼吸器相關肺炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-ards-ventilator-decision-d3",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-ards-ventilator-decision-d4",
+      "name": "氣胸",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-ards-ventilator-decision-dx",
+    "name": "急性呼吸窘迫症候群低潮氣量通氣與俯臥決策",
+    "englishName": "ARDS low tidal volume ventilation and prone positioning decisions",
+    "keyClues": [
+      "雙側浸潤與低氧且非心衰竭完全解釋",
+      "低潮氣量依預測體重與平台壓限制",
+      "中重度低氧考慮俯臥與保守輸液"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "動脈血氣與氧合指數",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "PaO2/FiO2明顯下降。",
+      "interpretation": "中重度ARDS分級與俯臥考量。"
+    },
+    {
+      "id": "test-2",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "雙側瀰漫浸潤，無大量肋膜積液。",
+      "interpretation": "符合ARDS影像且排除氣胸。"
+    },
+    {
+      "id": "test-3",
+      "name": "呼吸器力學",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "平台壓偏高，驅動壓上升。",
+      "interpretation": "需低潮氣量與PEEP優化。"
+    },
+    {
+      "id": "test-4",
+      "name": "心臟超音波與BNP",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "左心功能尚可，右心負荷增加。",
+      "interpretation": "排除心因性水腫並監測右心。"
+    },
+    {
+      "id": "test-5",
+      "name": "感染與培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "痰培養導向抗生素中。",
+      "interpretation": "感染源控制仍重要。"
+    },
+    {
+      "id": "test-6",
+      "name": "輸液平衡與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "正平衡明顯，肌酸酐上升。",
+      "interpretation": "保守輸液與去充血權衡。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依預測體重低潮氣量、限制平台壓並優化PEEP與鎮靜同步",
+      "中重度低氧評估俯臥通氣與神經肌肉阻斷需求",
+      "保守輸液、感染源控制並監測右心與腎功能"
+    ],
+    "disposition": "加護病房持續照護；氧合惡化評估轉介ECMO中心。",
+    "avoid": [
+      "避免以大潮氣量追求血氧數字造成肺傷害",
+      "避免大量輸液不評估肺水腫與右心"
+    ],
+    "consultation": [
+      "重症醫學科",
+      "胸腔科",
+      "呼吸治療"
+    ],
+    "followUp": [
+      "每日評估氧合、呼吸器力學與脫離計畫",
+      "家屬溝通病程與目標"
+    ],
+    "redFlags": [
+      "血氧驟降或氣胸徵象",
+      "血壓下降尿量消失",
+      "高燒痰增加或出血"
+    ]
+  },
+  "explanation": "ARDS通氣重點是保護肺而非把數字調漂亮，低潮氣量、PEEP、俯臥與輸液平衡要一起看。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Clinical Practice Guideline of Acute Respiratory Distress Syndrome",
+      "publisher": "Korean Society of Critical Care Medicine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5077725/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: pass: predicted-body-weight low tidal volume, plateau/PEEP/prone/conservative fluids; Korean ARDS guideline direct. Not human-reviewed."
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "id": "b02p06-dme-pdr-treatment-sequence",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "眼睛出血，先打針還是先雷射",
+  "chiefComplaint": "住院血糖控制不佳，眼科發現黃斑水腫合併增殖性病變，視力下降。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "ophthalmology",
+  "secondarySpecialties": [
+    "endocrinology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "糖尿病黃斑部水腫",
+    "增殖性視網膜病變",
+    "抗VEGF"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      75
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病房會診眼科，病患擔心失明與注射風險。",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.9
+      ],
+      "hr": [
+        70,
+        92
+      ],
+      "sbp": [
+        135,
+        160
+      ],
+      "dbp": [
+        78,
+        95
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        12,
+        19
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "雙眼視力模糊三個月，右眼飛蚊增加。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "糖尿病十五年，血糖血壓控制差。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無眼痛或突然全盲。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "曾中斷眼科追蹤。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "腎功能輕度異常。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "視力右眼0.2、左眼0.4。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "眼壓正常，虹膜無新生血管。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "散瞳眼底見微血管瘤、出血與新生血管。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "血壓偏高。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p06-dme-pdr-treatment-sequence-d1",
+      "name": "視網膜剝離",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-dme-pdr-treatment-sequence-d2",
+      "name": "新生血管性青光眼",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-dme-pdr-treatment-sequence-d3",
+      "name": "白內障",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p06-dme-pdr-treatment-sequence-d4",
+      "name": "視網膜靜脈阻塞",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p06-dme-pdr-treatment-sequence-dx",
+    "name": "糖尿病黃斑部水腫合併增殖性視網膜病變治療排序",
+    "englishName": "Treatment sequencing for diabetic macular edema with proliferative retinopathy",
+    "keyClues": [
+      "中心視力下降合併黃斑水腫",
+      "同時有增殖性視網膜病變與玻璃體出血風險",
+      "需抗VEGF、雷射與手術轉介排序及全身控制"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "光學同調斷層掃描OCT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "中心黃斑水腫增厚。",
+      "interpretation": "支持抗VEGF治療評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "散瞳眼底與螢光血管攝影",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "增殖性病變合併缺血區。",
+      "interpretation": "決定雷射範圍。"
+    },
+    {
+      "id": "test-3",
+      "name": "HbA1c、血壓、血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "HbA1c 9.6%，血壓高。",
+      "interpretation": "全身控制影響預後。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎功能與尿蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白蛋白尿。",
+      "interpretation": "糖尿病微血管併發症整體評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "眼壓與前房評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無新生血管性青光眼。",
+      "interpretation": "仍需追蹤。"
+    },
+    {
+      "id": "test-6",
+      "name": "玻璃體出血評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "輕度玻璃體混濁，未牽引剝離。",
+      "interpretation": "手術時機需眼科判定。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "眼科安排抗VEGF注射並評估全視網膜雷射時序",
+      "住院期間優化血糖血壓血脂，避免快速血糖下降未與眼科協調",
+      "衛教飛蚊閃光視野缺損警訊與規律眼科追蹤",
+      "眼科依中心侵犯DME、PDR活動度、玻璃體出血與牽引性剝離風險排序抗VEGF、全視網膜雷射與玻璃體手術評估；全身血糖控制避免未協調的快速下降"
+    ],
+    "disposition": "住院全身控制，眼科門診密集追蹤注射與雷射。",
+    "avoid": [
+      "避免只控制血糖就延誤眼科治療",
+      "避免未評估牽引剝離就只打針觀察"
+    ],
+    "consultation": [
+      "眼科",
+      "內分泌科",
+      "糖尿病衛教師"
+    ],
+    "followUp": [
+      "注射後視力與OCT追蹤",
+      "三個月HbA1c與血壓追蹤"
+    ],
+    "redFlags": [
+      "突然視力喪失或視野缺損",
+      "眼痛紅眼",
+      "飛蚊閃光急增"
+    ]
+  },
+  "explanation": "決策在抗VEGF、雷射與手術的排序，同時處理全身危險因子；延誤眼科治療是失明主因。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Management of diabetic macular edema: experts' consensus in Taiwan",
+      "publisher": "Japanese Journal of Ophthalmology / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32342244/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI專家審核（非真人醫師、非人工醫學審核）2027-01-01。初審：revise→pass。專科視角：ophthalmology。依逐案表修正來源、難度／專科、檢查或處置精確度後複審。一致性、must-not-miss、洩漏、檢查、處置、五地區來源、難度專科與重複決策點複審通過。"
+  }
+}

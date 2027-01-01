@@ -1,0 +1,296 @@
+{
+  "id": "b02p08-14-hbv-cirrhosis-variceal-aki",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "吐血腹脹尿量少",
+  "chiefComplaint": "B肝肝硬化吐血、腹水、尿量減少",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "critical-care",
+    "nephrology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "gastroenterology",
+    "hbv-cirrhosis-variceal-aki"
+  ],
+  "patient": {
+    "ageRange": [
+      56,
+      70
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "56–70歲病人因「B肝肝硬化吐血、腹水、尿量減少」就醫。",
+    "vitals": {
+      "temp": [
+        36,
+        37.8
+      ],
+      "hr": [
+        112,
+        138
+      ],
+      "sbp": [
+        78,
+        98
+      ],
+      "dbp": [
+        44,
+        62
+      ],
+      "spo2": [
+        92,
+        97
+      ],
+      "rr": [
+        22,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "吐血、黑便、腹脹、尿量少"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "肝硬化多年，近週腹水增加"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "慢性B肝抗病毒治療不規律"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "飲酒已戒，近期用利尿劑"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "嗜睡、皮膚癢"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "低血壓心搏過速，肺底囉音"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹水、脾腫大、壓痛輕"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "黃疸、蜘蛛痣、下肢水腫"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "diff-1",
+      "name": "消化性潰瘍出血",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "吐血黑便"
+      ],
+      "opposingFeatures": [
+        "胃鏡見靜脈曲張出血"
+      ]
+    },
+    {
+      "id": "diff-2",
+      "name": "肝癌破裂",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "腹痛低血壓"
+      ],
+      "opposingFeatures": [
+        "影像無腫瘤出血"
+      ]
+    },
+    {
+      "id": "diff-3",
+      "name": "敗血症",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "低血壓倦怠"
+      ],
+      "opposingFeatures": [
+        "需同時排除自發性腹膜炎"
+      ]
+    },
+    {
+      "id": "diff-4",
+      "name": "肝腎症候群",
+      "mustNotMiss": true,
+      "supportingFeatures": [
+        "尿量少肌酸酐升"
+      ],
+      "opposingFeatures": [
+        "先排除低血容與感染"
+      ]
+    }
+  ],
+  "diagnosis": {
+    "id": "hbv-cirrhosis-variceal-aki",
+    "name": "B型肝炎肝硬化失代償合併靜脈曲張出血與急性腎損傷",
+    "englishName": "Decompensated HBV Cirrhosis with Variceal Bleeding and AKI",
+    "keyClues": [
+      "肝硬化門脈高壓與吐血",
+      "腹水黃疸凝血異常",
+      "出血與利尿造成腎損傷，治療互相衝突"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血色素與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "貧血、凝血延長",
+      "interpretation": "「血色素與凝血」結果為貧血、凝血延長，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-2",
+      "name": "上消化道內視鏡",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "食道靜脈曲張出血",
+      "interpretation": "「上消化道內視鏡」結果為食道靜脈曲張出血，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-3",
+      "name": "腹水分析與培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "排除自發性腹膜炎",
+      "interpretation": "「腹水分析與培養」結果為排除自發性腹膜炎，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎功能電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升、鈉低",
+      "interpretation": "「腎功能電解質」結果為肌酸酐上升、鈉低，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-5",
+      "name": "肝功能與HBV DNA",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "失代償、病毒量上升",
+      "interpretation": "「肝功能與HBV DNA」結果為失代償、病毒量上升，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    },
+    {
+      "id": "test-6",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "肝硬化脾腫大腹水",
+      "interpretation": "「腹部超音波」結果為肝硬化脾腫大腹水，須與病程、理學檢查與其他檢查整合判讀；單一結果不能排除鑑別診斷，偽陰性/偽陽性與時機限制需一併考量。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即穩定循環、保護氣道評估、輸血與血管活性治療依指引，緊急內視鏡止血",
+      "同步查感染、停腎毒性藥，肝膽與重症團隊處理腎損傷與腹水",
+      "疑似靜脈曲張出血先給血管活性藥與預防性抗菌，限制性輸血並儘速內視鏡；腹水穿刺排除自發性腹膜炎"
+    ],
+    "avoid": [
+      "避免過量輸液或輸血加重門脈壓；也避免只止血而忽略感染與腎損傷"
+    ],
+    "consultation": [
+      "critical-care",
+      "nephrology"
+    ],
+    "disposition": "加護或高依賴病房住院，肝膽科共同照護",
+    "followUp": [
+      "肝膽科追蹤出血、腹水、腎功能與感染，抗病毒治療規律化",
+      "腦病變與營養評估，評估肝移植轉介適應症"
+    ],
+    "redFlags": [
+      "再吐血黑便、血壓下降",
+      "意識混亂嗜睡加重",
+      "腹痛發燒、尿量持續減少"
+    ]
+  },
+  "explanation": "失代償肝硬化出血常連動感染、腎損傷與腦病變；止血、抗感染、循環與腎保護須並行且避免過度矯正。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "accessedAt": "2027-01-01",
+      "evidenceType": "guideline",
+      "publisher": "European Association for the Study of the Liver / Journal of Hepatology",
+      "sourceRegion": "eu",
+      "title": "Baveno VII - Renewing consensus in portal hypertension",
+      "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(22)00079-4/pdf",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "notes": "2027-01-01 AI expert review（非真人醫師，未做真人人工醫學審核）：初審 revise，修正後重審 pass。肝膽+重症+腎臟L4複審：曲張出血/AKI/SBP並行；腹水與腎功能改essential，來源改Baveno VII（原HBV共識不直接對應出血處置）。全案修正redFlags（原複製keyClues）、followUp與檢查判讀模板化問題。"
+  }
+}

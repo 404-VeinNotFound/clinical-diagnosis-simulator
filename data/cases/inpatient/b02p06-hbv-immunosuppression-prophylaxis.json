@@ -1,0 +1,277 @@
+{
+  "id": "b02p06-hbv-immunosuppression-prophylaxis",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "化療前肝炎檢查陰性，為何還要吃藥",
+  "chiefComplaint": "住院準備免疫抑制治療，HBsAg陰性但anti-HBc陽性，家屬不解預防用藥。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "hematology-oncology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "B型肝炎再活化",
+    "免疫抑制",
+    "預防性抗病毒"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      75
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "病房醫師向病患解釋B型肝炎再活化風險與監測計畫。",
+    "vitals": {
+      "temp": [
+        36.3,
+        36.9
+      ],
+      "hr": [
+        66,
+        88
+      ],
+      "sbp": [
+        112,
+        136
+      ],
+      "dbp": [
+        66,
+        86
+      ],
+      "spo2": [
+        97,
+        99
+      ],
+      "rr": [
+        12,
+        18
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "因淋巴瘤住院準備含抗CD20治療。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "過去B肝帶原說法不一致，未服抗病毒藥。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無黃疸、腹水或意識改變。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無大量飲酒。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "家人有B肝病史。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "無黃疸或肝掌。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無腹水。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "淋巴結腫大。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "生命徵象穩定。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p06-hbv-immunosuppression-prophylaxis-d1",
+      "name": "急性B型肝炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p06-hbv-immunosuppression-prophylaxis-d2",
+      "name": "藥物性肝炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-hbv-immunosuppression-prophylaxis-d3",
+      "name": "肝細胞癌",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-hbv-immunosuppression-prophylaxis-d4",
+      "name": "C型肝炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p06-hbv-immunosuppression-prophylaxis-dx",
+    "name": "免疫抑制治療前B型肝炎再活化預防",
+    "englishName": "Hepatitis B reactivation prophylaxis before immunosuppression",
+    "keyClues": [
+      "HBsAg陰性但anti-HBc陽性代表曾感染",
+      "強免疫抑制可致再活化與肝衰竭",
+      "需依藥物風險預防性抗病毒或密切HBV DNA監測"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "HBsAg、anti-HBs、anti-HBc",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "HBsAg陰性、anti-HBc陽性、anti-HBs低。",
+      "interpretation": "曾感染，具再活化風險。"
+    },
+    {
+      "id": "test-2",
+      "name": "HBV DNA",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低量可測。",
+      "interpretation": "支持預防性抗病毒。"
+    },
+    {
+      "id": "test-3",
+      "name": "肝功能與凝血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "ALT正常，INR正常。",
+      "interpretation": "目前無肝衰竭。"
+    },
+    {
+      "id": "test-4",
+      "name": "HIV與HCV篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "陰性。",
+      "interpretation": "免疫抑制前完整篩檢。"
+    },
+    {
+      "id": "test-5",
+      "name": "肝臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無腫瘤，輕度脂肪肝。",
+      "interpretation": "排除明顯肝病灶。"
+    },
+    {
+      "id": "test-6",
+      "name": "免疫抑制藥物風險分級",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "抗CD20屬高再活化風險。",
+      "interpretation": "需預防而非只觀察。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "免疫抑制前啟動預防性抗病毒藥並與肝膽科確認療程",
+      "治療期間與停藥後定期監測HBV DNA與ALT",
+      "衛教不可自行停抗病毒藥，安排家人篩檢疫苗",
+      "抗CD20治療前啟動預防性抗病毒藥，明訂免疫抑制結束後續用期間與停藥後HBV DNA／ALT反彈監測，不把監測期誤作停藥時點"
+    ],
+    "disposition": "住院治療並門診長期追蹤肝功能與病毒量。",
+    "avoid": [
+      "避免HBsAg陰性就忽略anti-HBc陽性風險",
+      "避免免疫抑制開始後才補做篩檢"
+    ],
+    "consultation": [
+      "肝膽胃腸科",
+      "血液腫瘤科",
+      "藥師"
+    ],
+    "followUp": [
+      "每月ALT與HBV DNA初期追蹤",
+      "停免疫抑制後持續監測至少一年"
+    ],
+    "redFlags": [
+      "黃疸、意識改變",
+      "ALT快速上升",
+      "腹水或出血"
+    ]
+  },
+  "explanation": "再活化預防的決策點在治療前篩檢與風險分級；anti-HBc陽性在強免疫抑制下不能當作完全沒事。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Taiwan consensus statement on the management of chronic hepatitis B",
+      "publisher": "Taiwan Association for the Study of the Liver / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30527436/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI專家審核（非真人醫師、非人工醫學審核）2027-01-01。初審：revise→pass。專科視角：gastroenterology。依逐案表修正來源、難度／專科、檢查或處置精確度後複審。一致性、must-not-miss、洩漏、檢查、處置、五地區來源、難度專科與重複決策點複審通過。"
+  }
+}

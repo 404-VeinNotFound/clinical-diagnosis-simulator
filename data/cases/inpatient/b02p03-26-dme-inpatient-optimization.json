@@ -1,0 +1,279 @@
+{
+  "id": "b02p03-26-dme-inpatient-optimization",
+  "version": 1,
+  "setting": "inpatient",
+  "title": "住院發現視力模糊與黃斑水腫",
+  "chiefComplaint": "糖尿病住院，視力模糊，眼科發現黃斑部水腫。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "ophthalmology",
+  "secondarySpecialties": [
+    "endocrinology",
+    "cardiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "inpatient-complication",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "糖尿病黃斑水腫",
+    "眼科轉診",
+    "全身控制"
+  ],
+  "patient": {
+    "ageRange": [
+      55,
+      75
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "住院病人血糖控制差，眼底檢查顯示糖尿病黃斑部水腫。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        72,
+        92
+      ],
+      "sbp": [
+        138,
+        158
+      ],
+      "dbp": [
+        82,
+        96
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "視力模糊數月，閱讀困難。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "糖尿病多年，血糖控制不佳。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓與高血脂治療中。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無眼痛、紅眼或突然視野缺損。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "未規則眼底追蹤。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定，血壓偏高。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "眼部無紅腫，視力下降。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p03-26-dme-inpatient-optimization-d1",
+      "name": "增殖性糖尿病視網膜病變玻璃體出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-26-dme-inpatient-optimization-d2",
+      "name": "視網膜靜脈阻塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-26-dme-inpatient-optimization-d3",
+      "name": "白內障",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p03-26-dme-inpatient-optimization-d4",
+      "name": "急性隅角閉鎖青光眼",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p03-26-dme-inpatient-optimization-diagnosis",
+    "name": "住院糖尿病黃斑部水腫之全身因子優化與眼科治療銜接",
+    "englishName": "Systemic optimization and ophthalmology linkage for diabetic macular edema",
+    "keyClues": [
+      "黃斑水腫需眼科評估抗血管內皮生長因子等治療",
+      "血糖、血壓、血脂與腎病影響病程",
+      "快速改善血糖需與眼科追蹤並行"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "散瞳眼底檢查",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "糖尿病視網膜病變合併黃斑水腫。",
+      "interpretation": "眼科分級。"
+    },
+    {
+      "id": "test-2",
+      "name": "光學同調斷層掃描",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "黃斑厚度增加。",
+      "interpretation": "量化水腫。"
+    },
+    {
+      "id": "test-3",
+      "name": "HbA1c血糖血脂",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "time": "即時",
+      "result": "控制不佳。",
+      "interpretation": "全身因子。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎功能尿白蛋白",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "time": "即時",
+      "result": "白蛋白尿存在。",
+      "interpretation": "微血管併發症。"
+    },
+    {
+      "id": "test-5",
+      "name": "血壓紀錄",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "time": "即時",
+      "result": "血壓偏高。",
+      "interpretation": "水腫惡化因子。"
+    },
+    {
+      "id": "test-6",
+      "name": "視力與眼壓",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 25,
+      "time": "即時",
+      "result": "視力下降，眼壓正常。",
+      "interpretation": "治療急迫性。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "眼科評估治療選項與注射時程",
+      "優化血糖血壓血脂並檢視腎臟保護",
+      "安排出院後眼科與糖尿病追蹤銜接",
+      "依黃斑中心侵犯與視力由眼科決定抗血管內皮生長因子注射等治療，不只等待血糖改善",
+      "血糖快速改善期間仍須眼科追蹤，警覺視網膜病變短期惡化"
+    ],
+    "disposition": "住院穩定後門診眼科治療，視力急變立即回診。",
+    "avoid": [
+      "避免只控制血糖而延遲眼科治療評估",
+      "避免忽略血壓血脂與腎病",
+      "避免把住院高血壓只記錄不評估器官症狀與出院血壓計畫"
+    ],
+    "consultation": [
+      "眼科",
+      "內分泌科",
+      "腎臟科"
+    ],
+    "followUp": [
+      "黃斑厚度與視力追蹤",
+      "糖尿病併發症定期篩檢"
+    ],
+    "redFlags": [
+      "突然視力喪失或視野缺損",
+      "眼痛紅眼噁心",
+      "飛蚊閃光突然增加"
+    ]
+  },
+  "explanation": "糖尿病黃斑水腫需要眼科治療與全身因子控制雙軌並行，住院是銜接照護的機會。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Management of diabetic macular edema: experts' consensus in Taiwan",
+      "publisher": "Japanese Journal of Ophthalmology / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32342244/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01（AI專家審核，非真人人工醫學審核）。專科視角：眼科。初審：revise→pass（修正後複審通過）。修正：血壓過高與穩定敘述不符；下修，補黃斑中心侵犯、注射風險與血糖快速改善追蹤。來源：台灣糖尿病黃斑水腫共識直接對應。理由：住院期間連結眼科治療與全身控制。"
+  }
+}
