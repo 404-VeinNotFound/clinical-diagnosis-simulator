@@ -1,0 +1,276 @@
+{
+  "id": "b02p01-alcohol-withdrawal-seizure",
+  "version": 1,
+  "setting": "emergency",
+  "title": "停酒後抽搐",
+  "chiefComplaint": "48歲男性長期大量飲酒，停酒一天後全身抽搐送急診。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "psychiatry",
+  "secondarySpecialties": [
+    "neurology",
+    "addiction"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "酒精戒斷",
+    "癲癇",
+    "硫胺素"
+  ],
+  "patient": {
+    "ageRange": [
+      35,
+      65
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診中他剛抽搐完、手抖冒汗、心跳快，家屬說昨天沒喝到酒。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        105,
+        130
+      ],
+      "sbp": [
+        140,
+        170
+      ],
+      "dbp": [
+        85,
+        105
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "全身僵直陣攣約一分鐘，事後混亂、手抖。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "停酒約24小時後發生，先有焦慮失眠冒汗。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "每日大量飲酒多年，曾戒斷手抖。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "近期因腸胃不適減少飲酒。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒，頭部有舊擦傷。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快、血壓高、冒汗，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，肝臟略大。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識逐漸恢復，定向感差，手抖明顯。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無疹，舌頭側邊咬傷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p01-alcohol-withdrawal-seizure-d1",
+      "name": "低血糖",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-alcohol-withdrawal-seizure-d2",
+      "name": "頭部外傷顱內出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-alcohol-withdrawal-seizure-d3",
+      "name": "腦膜炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-alcohol-withdrawal-seizure-d4",
+      "name": "癲癇症本身",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p01-alcohol-withdrawal-seizure-dx",
+    "name": "酒精戒斷癲癇",
+    "englishName": "Alcohol withdrawal seizure",
+    "keyClues": [
+      "長期大量飲酒後突然停酒6–48小時抽搐",
+      "合併手抖、冒汗、心跳快等戒斷症狀",
+      "苯二氮平類為治療核心，phenytoin效果不佳"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血糖與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血糖正常，鎂與鉀偏低。",
+      "interpretation": "排除低血糖並矯正電解質。"
+    },
+    {
+      "id": "test-2",
+      "name": "頭部CT",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無急性出血。",
+      "interpretation": "排除外傷出血，尤其首次或局灶抽搐。"
+    },
+    {
+      "id": "test-3",
+      "name": "酒精濃度與肝功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "酒精濃度低，肝功能異常。",
+      "interpretation": "與停酒後戒斷時間相符。"
+    },
+    {
+      "id": "test-4",
+      "name": "戒斷嚴重度評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "CIWA-Ar分數中重度。",
+      "interpretation": "指導苯二氮平類治療與監測。"
+    },
+    {
+      "id": "test-5",
+      "name": "心電圖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "竇性心搏過速。",
+      "interpretation": "自主神經亢進。"
+    },
+    {
+      "id": "test-6",
+      "name": "感染評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無發燒，白血球輕度上升。",
+      "interpretation": "仍需警戒感染誘發。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "給予苯二氮平類藥物控制戒斷與預防再抽搐，監測呼吸與意識",
+      "補充硫胺素（維生素B1），葡萄糖給予前/同時先給硫胺素，並矯正電解質",
+      "觀察震顫性譫妄，安排戒酒治療與精神科/成癮團隊轉介"
+    ],
+    "disposition": "住院監測戒斷症狀，嚴重者加護病房。",
+    "avoid": [
+      "避免以phenytoin作為酒精戒斷癲癇主要治療",
+      "避免未查血糖與頭部外傷就歸因戒斷",
+      "避免症狀緩解就讓病人自行回家繼續飲酒"
+    ],
+    "consultation": [
+      "精神科",
+      "神經科",
+      "成癮治療團隊"
+    ],
+    "followUp": [
+      "戒酒門診與心理治療",
+      "追蹤肝功能與營養"
+    ],
+    "redFlags": [
+      "再次抽搐或意識惡化",
+      "幻覺、躁動、高燒（譫妄）",
+      "嘔血或腹痛"
+    ]
+  },
+  "explanation": "停酒後6–48小時的全身抽搐合併自主神經亢進是酒精戒斷癲癇；苯二氮平類與硫胺素是核心，同時排除低血糖與頭部外傷。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "認識酒精戒斷症候群",
+      "publisher": "國泰綜合醫院精神科",
+      "url": "https://www.cgh.org.tw/ec99/rwd1320/allphoto/5000/280.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "education",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (精神／成癮／神經 perspective; not human review): pass. 無重大問題。停酒24小時抽搐、苯二氮平核心、硫胺素與葡萄糖順序、排除低血糖外傷、震顫性譫妄監測正確，國泰醫院精神科衛教直接對應；與戒斷譫妄案決策點不同。Difficulty L1 / psychiatry appropriate."
+  }
+}

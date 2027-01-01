@@ -1,0 +1,276 @@
+{
+  "id": "b02p04-25-postpartum-hemorrhage-coagulopathy",
+  "version": 1,
+  "setting": "emergency",
+  "title": "生完大出血血壓掉",
+  "chiefComplaint": "自然產後出血很多，子宮軟軟的，血壓一直掉。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "obstetrics-gynecology",
+  "secondarySpecialties": [
+    "critical-care",
+    "hematology-oncology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "產後大出血",
+    "凝血異常",
+    "大量輸血"
+  ],
+  "patient": {
+    "ageRange": [
+      28,
+      42
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診產後大出血合併凝血異常，需子宮保留與救命手術衝突決策。",
+    "vitals": {
+      "temp": [
+        36.2,
+        38.6
+      ],
+      "hr": [
+        118,
+        142
+      ],
+      "sbp": [
+        78,
+        98
+      ],
+      "dbp": [
+        42,
+        62
+      ],
+      "spo2": [
+        90,
+        96
+      ],
+      "rr": [
+        22,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "產後陰道大量出血、頭暈冒冷汗。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "胎盤娩出後30分鐘出血加速。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "雙胞胎妊娠，產程長。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無已知凝血疾病。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "腹痛輕微，無呼吸困難。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快、血壓低，肺部清。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "子宮底高且軟，腹部壓痛輕。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識焦躁但清醒。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚蒼白濕冷，會陰裂傷已縫合。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p04-25-postpartum-hemorrhage-coagulopathy-d1",
+      "name": "胎盤植入",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-25-postpartum-hemorrhage-coagulopathy-d2",
+      "name": "子宮破裂",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-25-postpartum-hemorrhage-coagulopathy-d3",
+      "name": "羊水栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-25-postpartum-hemorrhage-coagulopathy-d4",
+      "name": "產道裂傷",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p04-25-postpartum-hemorrhage-coagulopathy-diagnosis",
+    "name": "產後大出血子宮收縮無力合併凝血異常的大量輸血與子宮保留衝突",
+    "englishName": "Postpartum haemorrhage with atony and coagulopathy: massive transfusion and uterus-preserving conflict",
+    "keyClues": [
+      "產後子宮軟、出血量大且血壓下降",
+      "纖維蛋白原下降提示凝血異常",
+      "栓塞或球囊可保留子宮但不穩定時手術救命優先"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "出血量與生命徵象趨勢",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "估計出血1500 mL且持續。",
+      "interpretation": "啟動大量出血流程。"
+    },
+    {
+      "id": "test-2",
+      "name": "血紅素、凝血與纖維蛋白原",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "Hb下降，纖維蛋白原低。",
+      "interpretation": "需平衡輸血與凝血因子補充。"
+    },
+    {
+      "id": "test-3",
+      "name": "血型與交叉配血",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "大量輸血已啟動。",
+      "interpretation": "避免等待完整配血延誤。"
+    },
+    {
+      "id": "test-4",
+      "name": "骨盆超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "子宮腔無大量殘留，子宮收縮差。",
+      "interpretation": "支持收縮無力為主因。"
+    },
+    {
+      "id": "test-5",
+      "name": "乳酸與鈣離子",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "乳酸高，鈣偏低。",
+      "interpretation": "輸血與灌流監測。"
+    },
+    {
+      "id": "test-6",
+      "name": "產道與胎盤檢查",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "胎盤完整，無深部裂傷。",
+      "interpretation": "排除組織與創傷因素。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即子宮按摩、子宮收縮劑、產後3小時內傳明酸與大量輸血流程",
+      "同步婦產科、麻醉、輸血與介入放射團隊，評估球囊、栓塞或手術",
+      "若血流動力不穩或凝血惡化，不延誤子宮切除救命決策並與家屬溝通"
+    ],
+    "disposition": "手術室或加護病房治療，出血控制後監測凝血與腎功能。",
+    "avoid": [
+      "避免只輸紅血球忽略凝血因子與鈣",
+      "避免為保留子宮延誤救命手術"
+    ],
+    "consultation": [
+      "婦產科",
+      "麻醉科",
+      "介入放射科",
+      "輸血醫學"
+    ],
+    "followUp": [
+      "追蹤血紅素、凝血與尿量",
+      "產後憂鬱與生育諮詢"
+    ],
+    "redFlags": [
+      "出血再加速或血壓持續下降",
+      "呼吸困難、胸痛或意識改變",
+      "尿量減少、皮膚瘀斑或傷口滲血"
+    ]
+  },
+  "explanation": "產後大出血合併凝血異常時，子宮保留與救命手術的衝突必須以血流動力與凝血趨勢決定；團隊平行啟動輸血、收縮劑與止血程序。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "產後大出血之危機管理",
+      "publisher": "Taiwan Society of Perinatology",
+      "url": "https://www.tsop.org.tw/upload/news/20230522143533_news_0.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "medical-society",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (產科／重症／血液 perspective; not human medical review): revise→pass. L4成立：子宮軟+纖維蛋白原低，平衡輸血/鈣/球囊栓塞與不延誤子宮切除正確，高風險複審通過 Fix: 傳明酸未載時機、來源2018舊；補產後3小時內、換2023周產期醫學會文獻"
+  }
+}

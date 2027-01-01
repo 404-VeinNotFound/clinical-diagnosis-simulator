@@ -1,0 +1,278 @@
+{
+  "id": "b02p01-toxic-shock-syndrome",
+  "version": 1,
+  "setting": "emergency",
+  "title": "高燒紅疹合併低血壓",
+  "chiefComplaint": "24歲女性月經中使用衛生棉條，高燒、全身紅疹、腹瀉與低血壓。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "dermatology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "critical-care",
+    "gynecology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "中毒性休克",
+    "棉條",
+    "敗血症"
+  ],
+  "patient": {
+    "ageRange": [
+      16,
+      40
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診中她血壓低、皮膚瀰漫紅疹，棉條已放置超過一天。",
+    "vitals": {
+      "temp": [
+        39,
+        40
+      ],
+      "hr": [
+        120,
+        145
+      ],
+      "sbp": [
+        75,
+        100
+      ],
+      "dbp": [
+        40,
+        60
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        24,
+        32
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "高燒、全身紅疹、腹瀉、肌肉痠痛、頭暈。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "一天內快速惡化，月經第三天。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無慢性病，未服用新藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "衛生棉條放置超過24小時。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "眼睛紅、喉嚨痛，意識略混亂。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "發燒、血壓低、心跳快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部輕壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識略混亂。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "瀰漫紅疹，結膜充血，黏膜紅，無水泡剝離。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p01-toxic-shock-syndrome-d1",
+      "name": "敗血性休克",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-toxic-shock-syndrome-d2",
+      "name": "川崎病",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-toxic-shock-syndrome-d3",
+      "name": "史蒂文斯-強森症候群",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-toxic-shock-syndrome-d4",
+      "name": "猩紅熱",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p01-toxic-shock-syndrome-dx",
+    "name": "葡萄球菌中毒性休克症候群",
+    "englishName": "Staphylococcal toxic shock syndrome",
+    "keyClues": [
+      "高燒、瀰漫紅疹、低血壓多器官侵犯",
+      "衛生棉條長時間放置或傷口感染源",
+      "需移除感染源、抗毒素策略與休克支持"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "生命徵象與乳酸",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血壓、乳酸上升。",
+      "interpretation": "休克與灌流不足。"
+    },
+    {
+      "id": "test-2",
+      "name": "血液與器官功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血小板下降，腎與肝功能異常，肌酸激酶上升。",
+      "interpretation": "多器官侵犯。"
+    },
+    {
+      "id": "test-3",
+      "name": "培養檢測",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血液、陰道與傷口培養已送。",
+      "interpretation": "尋找葡萄球菌來源。"
+    },
+    {
+      "id": "test-4",
+      "name": "感染源檢查",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "陰道內棉條仍在。",
+      "interpretation": "立即移除是源頭控制。"
+    },
+    {
+      "id": "test-5",
+      "name": "皮膚黏膜評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "紅疹無水泡，黏膜充血。",
+      "interpretation": "與SJS鑑別。"
+    },
+    {
+      "id": "test-6",
+      "name": "凝血功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "凝血異常。",
+      "interpretation": "DIC風險評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即移除棉條/感染源，啟動敗血症休克處置：輸液、升壓藥與加護監測",
+      "給予涵蓋金黃色葡萄球菌的抗生素並加上抑制毒素生成的藥物（依感染科建議）",
+      "多器官支持與凝血監測，婦科協助檢查陰道感染源",
+      "靜脈免疫球蛋白僅在專科評估的難治/重症情境考慮，不取代源頭控制、抗生素與休克支持"
+    ],
+    "disposition": "加護病房治療，休克與器官功能改善後轉病房。",
+    "avoid": [
+      "避免只給退燒藥觀察紅疹",
+      "避免忘記移除棉條或傷口感染源",
+      "避免延誤抗生素等待培養"
+    ],
+    "consultation": [
+      "感染科",
+      "重症醫學科",
+      "婦產科"
+    ],
+    "followUp": [
+      "追蹤皮膚脫屑與器官恢復",
+      "衛教棉條使用時間與替代用品"
+    ],
+    "redFlags": [
+      "血壓持續下降或意識惡化",
+      "呼吸困難、尿量減少",
+      "皮膚水泡剝離"
+    ]
+  },
+  "explanation": "L4處置同時面對休克、毒素效應與感染源控制：移除棉條、抗生素加毒素抑制、多器官支持缺一不可，延誤任一環節都增加死亡風險。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Concurrence of Fatal Staphylococcal Toxic Shock Syndrome and Systemic Lupus Erythematosus",
+      "publisher": "Journal of Medical Sciences（三軍總醫院）",
+      "url": "https://www.mnd.gov.tw/File/20992",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (感染／重症／皮膚 perspective; not human review): revise→pass. 來源為聯合報標籤頁；換三軍總醫院葡萄球菌中毒性休克病例文獻，補IVIG僅專科難治情境與恢復期脫屑。立即移除棉條、休克復甦、抗葡萄球菌加毒素抑制（clindamycin/linezolid依感染科）、多器官支持正確，L4成立。Difficulty L4 / dermatology appropriate."
+  }
+}

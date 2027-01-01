@@ -1,0 +1,277 @@
+{
+  "id": "b02p01-pituitary-apoplexy",
+  "version": 1,
+  "setting": "emergency",
+  "title": "突發劇烈頭痛與視野缺損",
+  "chiefComplaint": "58歲女性突發劇烈頭痛、嘔吐、雙眼外側視野缺損、眼瞼下垂。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "neurosurgery",
+    "ophthalmology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "腦下垂體中風",
+    "視野缺損",
+    "腎上腺危象"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      75
+    ],
+    "sex": "female",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診中她血壓偏低，已知腦下垂體腫瘤未追蹤。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        95,
+        120
+      ],
+      "sbp": [
+        90,
+        115
+      ],
+      "dbp": [
+        55,
+        75
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "突發劇烈頭痛、嘔吐、視力模糊、複視。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "數小時內發生，逐漸加重。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "腦下垂體腺瘤追蹤中，高血壓。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "近期無外傷，服用抗凝藥。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "疲倦、頭暈，無發燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏低、心跳快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，雙顳側視野缺損，左眼瞼下垂、眼球活動受限。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚無疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p01-pituitary-apoplexy-d1",
+      "name": "蜘蛛膜下腔出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-pituitary-apoplexy-d2",
+      "name": "細菌性腦膜炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-pituitary-apoplexy-d3",
+      "name": "海綿竇血栓",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-pituitary-apoplexy-d4",
+      "name": "偏頭痛",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p01-pituitary-apoplexy-dx",
+    "name": "腦下垂體中風",
+    "englishName": "Pituitary apoplexy",
+    "keyClues": [
+      "突發頭痛合併視野缺損與眼肌麻痺",
+      "已知腦下垂體腫瘤",
+      "可能合併急性腎上腺功能不足"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "腦部MRI",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "腦下垂體腫瘤內出血，壓迫視交叉。",
+      "interpretation": "確認腦下垂體中風。"
+    },
+    {
+      "id": "test-2",
+      "name": "視野與視力檢查",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "雙顳側偏盲。",
+      "interpretation": "視交叉受壓。"
+    },
+    {
+      "id": "test-3",
+      "name": "腦下垂體激素",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "皮質醇偏低，其他軸線待評估。",
+      "interpretation": "腎上腺功能不足風險。"
+    },
+    {
+      "id": "test-4",
+      "name": "電解質與血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血鈉偏低，血糖偏低。",
+      "interpretation": "內分泌功能受損。"
+    },
+    {
+      "id": "test-5",
+      "name": "頭部CT",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "鞍區高密度病灶。",
+      "interpretation": "急性出血線索，MRI更佳。"
+    },
+    {
+      "id": "test-6",
+      "name": "凝血評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "抗凝藥使用中。",
+      "interpretation": "手術與出血管理。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即評估腎上腺危象，依專科建議給予壓力劑量類固醇並補液",
+      "緊急會診神經外科、內分泌科與眼科，安排MRI",
+      "監測視力、意識與電解質，決定手術減壓時機"
+    ],
+    "disposition": "住院監測，視力惡化或意識改變時緊急手術評估。",
+    "avoid": [
+      "避免只當偏頭痛止痛出院",
+      "避免延誤類固醇處理腎上腺危象",
+      "避免未評估視力變化就保守觀察",
+      "避免在腎上腺功能不足未以類固醇覆蓋前先給甲狀腺素"
+    ],
+    "consultation": [
+      "神經外科",
+      "內分泌科",
+      "眼科"
+    ],
+    "followUp": [
+      "長期腦下垂體激素追蹤與替代治療",
+      "視野與影像追蹤"
+    ],
+    "redFlags": [
+      "視力快速惡化",
+      "意識改變或血壓下降",
+      "嚴重嘔吐、頭痛加劇"
+    ]
+  },
+  "explanation": "突發頭痛合併視野缺損與眼肌麻痺要想到腦下垂體中風；同時處理腎上腺危象風險與視神經壓迫，決定手術時機。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Silent Corticotroph Adenoma with Pituitary Apoplexy: A Case Report",
+      "publisher": "Formosan Journal of Endocrinology and Metabolism（臺北榮民總醫院）",
+      "url": "http://www.endo-dm.org.tw/db/Jour/2/1402/6.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (內分泌／神經外科／眼科 perspective; not human review): revise→pass. 來源為醫院新聞病例；換北榮腦下垂體中風病例文獻，補甲狀腺素須在類固醇之後。壓力劑量類固醇與補液、MRI、神外內分泌眼科與視力監測正確。Difficulty L3 / endocrinology appropriate."
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "id": "b02p04-29-bacterial-meningitis-lp-timing",
+  "version": 1,
+  "setting": "emergency",
+  "title": "高燒頭痛脖子僵硬",
+  "chiefComplaint": "高燒、劇烈頭痛、怕光，脖子轉不動。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "neurology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "細菌性腦膜炎",
+    "腰椎穿刺",
+    "抗生素時機"
+  ],
+  "patient": {
+    "ageRange": [
+      24,
+      58
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診疑細菌性腦膜炎，腰穿與抗生素時機衝突。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.4
+      ],
+      "hr": [
+        98,
+        122
+      ],
+      "sbp": [
+        108,
+        132
+      ],
+      "dbp": [
+        62,
+        82
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "高燒、頭痛、嘔吐、怕光。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "一天內快速惡化，反應變慢。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無免疫抑制，近期耳竇感染。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "同住者無類似症狀。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "頸部僵硬，皮膚少數紫斑。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "高燒心跳快，肺部清。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡，頸部僵硬，克氏徵象陽性。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "下肢紫斑，無外傷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p04-29-bacterial-meningitis-lp-timing-d1",
+      "name": "病毒性腦膜炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p04-29-bacterial-meningitis-lp-timing-d2",
+      "name": "蜘蛛膜下腔出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-29-bacterial-meningitis-lp-timing-d3",
+      "name": "腦炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-29-bacterial-meningitis-lp-timing-d4",
+      "name": "敗血症",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p04-29-bacterial-meningitis-lp-timing-diagnosis",
+    "name": "疑細菌性腦膜炎的腰椎穿刺與抗生素時機決策",
+    "englishName": "Suspected bacterial meningitis: lumbar puncture and antibiotic timing",
+    "keyClues": [
+      "高燒頭痛頸僵硬與畏光",
+      "意識變慢與紫斑警訊",
+      "影像或腰穿不可延誤抗生素"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血液培養與乳酸",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "抗生素前抽取，乳酸上升。",
+      "interpretation": "敗血症評估。"
+    },
+    {
+      "id": "test-2",
+      "name": "腦部影像適應症",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "意識變慢，先影像再腰穿。",
+      "interpretation": "排除腰穿禁忌。"
+    },
+    {
+      "id": "test-3",
+      "name": "腰椎穿刺",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "影像允許後進行，腦脊髓液混濁。",
+      "interpretation": "細胞、蛋白、糖與培養判讀。"
+    },
+    {
+      "id": "test-4",
+      "name": "血球、凝血與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "白血球高，血小板下降。",
+      "interpretation": "腰穿與出血風險。"
+    },
+    {
+      "id": "test-5",
+      "name": "耳竇與皮膚來源評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "中耳炎與紫斑。",
+      "interpretation": "病原與感染源線索。"
+    },
+    {
+      "id": "test-6",
+      "name": "血糖配對",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "腦脊髓液糖低。",
+      "interpretation": "支持細菌性。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即抽血培養並給經驗性抗生素（含依年齡與免疫狀態評估Listeria覆蓋），類固醇於首劑抗生素前或同時評估；疑腦膜炎雙球菌時飛沫隔離、通報與接觸者預防",
+      "影像或腰穿安排不可延誤抗生素，監測意識與敗血症",
+      "加護觀察並找感染源，必要時耳鼻喉科處理"
+    ],
+    "disposition": "加護病房或住院密切神經監測。",
+    "avoid": [
+      "避免等腰穿結果才給抗生素",
+      "避免意識不清未評估就直接腰穿"
+    ],
+    "consultation": [
+      "感染科",
+      "神經科",
+      "重症醫學科"
+    ],
+    "followUp": [
+      "追蹤培養與抗生素降階",
+      "聽力與神經後遺症評估"
+    ],
+    "redFlags": [
+      "意識惡化、抽搐或瞳孔不等大",
+      "紫斑擴大、血壓下降",
+      "呼吸困難或高燒不退"
+    ]
+  },
+  "explanation": "細菌性腦膜炎決策核心是抗生素先行；影像與腰穿用來安全確診，不應成為延誤治療的理由。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "About Bacterial Meningitis",
+      "publisher": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/meningitis/about/bacterial-meningitis.html",
+      "sourceRegion": "us",
+      "evidenceType": "government",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (神經／感染／重症 perspective; not human medical review): revise→pass. 抗生素先行不待影像腰穿、意識變慢先影像正確，高風險複審通過 Fix: 未載Listeria覆蓋、類固醇時機與雙球菌隔離通報；補齊"
+  }
+}

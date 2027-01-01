@@ -1,0 +1,278 @@
+{
+  "id": "b02p05-npc-epistaxis-airway",
+  "version": 1,
+  "setting": "emergency",
+  "title": "鼻血止不住又吃抗凝藥",
+  "chiefComplaint": "鼻血流半小時，頭暈，過去鼻咽癌治療過。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "ent",
+  "secondarySpecialties": [
+    "hematology-oncology",
+    "emergency"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "critical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "鼻出血",
+    "鼻咽癌",
+    "抗凝"
+  ],
+  "patient": {
+    "ageRange": [
+      58,
+      78
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診大量鼻出血合併抗凝與鼻咽癌病史，氣道與出血控制優先。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        112,
+        138
+      ],
+      "sbp": [
+        88,
+        116
+      ],
+      "dbp": [
+        52,
+        76
+      ],
+      "spo2": [
+        90,
+        96
+      ],
+      "rr": [
+        22,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "鼻血大量流入口腔，頭暈噁心。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "鼻咽癌放療後多年，心房顫動抗凝。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無外傷，血壓高。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "曾單側耳悶頸部腫塊。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "咳血痰，呼吸急促。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快血壓下降，血氧邊緣。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，吞入血液噁心。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但焦慮。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "鼻腔大量出血，口腔血塊。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-npc-epistaxis-airway-d1",
+      "name": "腫瘤復發出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-npc-epistaxis-airway-d2",
+      "name": "頸動脈假性動脈瘤破裂",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-npc-epistaxis-airway-d3",
+      "name": "高血壓鼻出血",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-npc-epistaxis-airway-d4",
+      "name": "凝血功能異常",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-npc-epistaxis-airway-dx",
+    "name": "鼻咽癌病史合併大量鼻出血與抗凝之氣道出血處置",
+    "englishName": "Massive epistaxis with anticoagulation and nasopharyngeal carcinoma history",
+    "keyClues": [
+      "大量鼻出血可造成氣道阻塞與休克",
+      "鼻咽癌治療後血管脆弱與腫瘤復發需評估",
+      "抗凝逆轉需平衡血栓風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "氣道呼吸循環評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血氧下降，口腔血液多。",
+      "interpretation": "先保護氣道與復甦。"
+    },
+    {
+      "id": "test-2",
+      "name": "血球凝血血型",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素下降，凝血受抗凝影響。",
+      "interpretation": "輸血與逆轉評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "鼻內視鏡",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "後鼻出血點疑似，血塊多視野差。",
+      "interpretation": "填塞或專科止血規劃。"
+    },
+    {
+      "id": "test-4",
+      "name": "頭頸影像血管評估",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "穩定後評估腫瘤復發與血管異常。",
+      "interpretation": "排除假性動脈瘤等致命原因。"
+    },
+    {
+      "id": "test-5",
+      "name": "心電圖血栓風險",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "心房顫動，中風風險高。",
+      "interpretation": "抗凝逆轉與恢復需協調。"
+    },
+    {
+      "id": "test-6",
+      "name": "腎功能電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升。",
+      "interpretation": "灌流與藥物評估。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "氣道與血流動力許可時坐起前傾壓迫；若休克、血氧下降或氣道受威脅，抽吸、給氧、復甦與氣道保護/插管準備優先，建立大口徑靜脈通路並備血",
+      "耳鼻喉科填塞或內視鏡止血，評估輸血與抗凝逆轉",
+      "穩定後影像評估腫瘤復發與血管病灶，必要時栓塞或手術",
+      "疑似頸動脈假性動脈瘤或carotid blowout時，穩定後緊急CTA/血管攝影評估栓塞、支架或手術路徑，不只反覆填塞等待"
+    ],
+    "disposition": "急診復甦後住院監測或加護；氣道受威脅準備插管。",
+    "avoid": [
+      "避免仰頭吞血或只塞衛生紙等待",
+      "避免未評估血栓就長期停抗凝"
+    ],
+    "consultation": [
+      "耳鼻喉科",
+      "放射腫瘤科",
+      "心臟科",
+      "介入放射科"
+    ],
+    "followUp": [
+      "追蹤血紅素與鼻咽影像",
+      "抗凝恢復計畫回診"
+    ],
+    "redFlags": [
+      "出血增加呼吸困難",
+      "頭暈昏厥血壓下降",
+      "神經症狀或頸部腫痛"
+    ]
+  },
+  "explanation": "大量鼻出血先顧氣道與循環，再找出血點與腫瘤血管原因。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Radiation carotid blowout syndrome in patients with nasopharyngeal carcinoma: angiographic and endovascular management",
+      "publisher": "Taipei Veterans General Hospital / Otolaryngology–Head and Neck Surgery",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0194599807018591",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: revise→pass (L4 ENT/emergency/IR/oncology/cardiology re-review): misplaced early-recognition source replaced with Taipei VGH radiation carotid blowout source; airway/shock positioning and CTA/angiography pathway clarified. Not human-reviewed."
+  }
+}

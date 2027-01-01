@@ -14,13 +14,13 @@
 - 決定初步處置、會診、追蹤與去向
 - 依新資訊修正判斷，並從錯題複習弱點
 
-目前本地擴充 branch 已建立急診 341 案、家醫／門診 342 案、住院併發症 342 案，總計 1025 案，擴充目標為各 1050 案、總計 3150 案；每次開始與接診下一位病患時，都從所選情境中隨機出題，不能挑病患：
+目前本地擴充 branch 已建立急診 483 案、家醫／門診 484 案、住院併發症 483 案，總計 1450 案，擴充目標為各 1050 案、總計 3150 案；每次開始與接診下一位病患時，都從所選情境中隨機出題，不能挑病患：
 
 | 情境 | 目前 | 目標 |
 | --- | ---: | ---: |
-| 急診 | 341 | 1050 |
-| 家醫／門診 | 342 | 1050 |
-| 住院併發症 | 342 | 1050 |
+| 急診 | 483 | 1050 |
+| 家醫／門診 | 484 | 1050 |
+| 住院併發症 | 483 | 1050 |
 
 完整目標、里程碑與完成標準見 [`docs/implementation-plan.md`](docs/implementation-plan.md)。下一階段目標為三情境各 1050 案、共 3150 案，並加入 L1–L4 難度分級與專科分流，見 [`docs/expansion-3000-plan.md`](docs/expansion-3000-plan.md)。
 
@@ -91,8 +91,8 @@ npm run preview
 ## 目前狀態
 
 - 已完成 Vite + TypeScript + JSON 框架遷移。
-- 原型 18 案已遷移為 JSON；SWARM 另將 582 個查證目錄主題病例化，第一批 425 案已加入，本地 branch 目前 1025 案可玩。
-- 目前 1025 案皆已逐案通過獨立 AI expert reviewer 審核並標記 `ai-expert-reviewed`；此為 AI 專家審核，不宣稱真人人工審核。
+- 原型 18 案已遷移為 JSON；SWARM 另將 582 個查證目錄主題病例化，第一、二批各 425 案已加入，PR #4 branch 目前 1450 案可玩。
+- 目前 1450 案皆已逐案通過獨立 AI expert reviewer 審核並標記 `ai-expert-reviewed`；此為 AI 專家審核，不宣稱真人人工審核。
 - 查證目錄保存在 `data/case-catalog/`，可玩病例保存在 `data/cases/`。
 - 隨機出題採 shuffle-bag：同一情境的病例抽完一輪前不重複。
 - GitHub Pages 已啟用，公開網址為 <https://404-veinnotfound.github.io/clinical-diagnosis-simulator/>。目前先以 `gh-pages` branch 發布已 build 的靜態版本；不要直接以 Jekyll 發布 `main` 根目錄的原始 `index.html`。後續可再改為 GitHub Actions 自動 build Vite `dist/`。

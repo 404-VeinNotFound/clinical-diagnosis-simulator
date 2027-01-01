@@ -1,0 +1,276 @@
+{
+  "id": "b02p01-septic-arthritis-crystals",
+  "version": 1,
+  "setting": "emergency",
+  "title": "紅腫熱痛的膝蓋與結晶",
+  "chiefComplaint": "63歲男性右膝急性紅腫熱痛發燒，關節液看到尿酸結晶。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "rheumatology",
+  "secondarySpecialties": [
+    "orthopedics",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "化膿性關節炎",
+    "痛風鑑別",
+    "敗血症"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      80
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診抽出混濁關節液，檢驗員說有結晶，團隊討論是否可排除感染。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.2
+      ],
+      "hr": [
+        95,
+        120
+      ],
+      "sbp": [
+        110,
+        135
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右膝劇痛、無法承重，紅腫發熱。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "兩天內快速惡化，昨起發燒畏寒。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "痛風病史、高血壓、糖尿病；近期膝部擦傷。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無靜脈藥物使用；曾自行服止痛藥。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無其他關節痛，無皮疹。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "發燒、心跳快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "右膝紅腫熱、積液、活動劇痛，小腿有舊擦傷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p01-septic-arthritis-crystals-d1",
+      "name": "急性痛風發作",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-septic-arthritis-crystals-d2",
+      "name": "假性痛風",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-septic-arthritis-crystals-d3",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-septic-arthritis-crystals-d4",
+      "name": "敗血症",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p01-septic-arthritis-crystals-dx",
+    "name": "原生關節化膿性關節炎合併結晶",
+    "englishName": "Native joint septic arthritis with coexisting crystals",
+    "keyClues": [
+      "單一關節急性紅腫熱痛合併發燒",
+      "關節液白血球極高且混濁",
+      "結晶存在不能排除同時感染"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "關節液分析",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "混濁，白血球>80,000/µL，中性球為主，見尿酸結晶。",
+      "interpretation": "高度支持感染，結晶不能排除化膿性關節炎。"
+    },
+    {
+      "id": "test-2",
+      "name": "關節液革蘭氏染色與培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "革蘭氏陽性球菌成簇，培養待結果。",
+      "interpretation": "指向金黃色葡萄球菌等病原。"
+    },
+    {
+      "id": "test-3",
+      "name": "血液培養與發炎指標",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "CRP與白血球明顯上升，血培養已送。",
+      "interpretation": "評估菌血症與治療反應。"
+    },
+    {
+      "id": "test-4",
+      "name": "膝部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "軟組織腫脹，無骨折，關節間隙尚存。",
+      "interpretation": "排除骨折與明顯骨破壞。"
+    },
+    {
+      "id": "test-5",
+      "name": "血糖與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "血糖偏高，腎功能輕度異常。",
+      "interpretation": "影響抗生素選擇與劑量調整。"
+    },
+    {
+      "id": "test-6",
+      "name": "心臟超音波評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "若血培養陽性或持續發燒再安排。",
+      "interpretation": "排除感染性心內膜炎播散。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "抽關節液送檢後立即給經驗性抗生素，涵蓋金黃色葡萄球菌並依在地抗藥性調整",
+      "緊急會診骨科評估關節沖洗/引流，不等待培養結果",
+      "敗血症評估、補液、止痛與血糖控制，暫停可能掩蓋感染的類固醇"
+    ],
+    "disposition": "住院治療，必要時手術引流與加護監測。",
+    "avoid": [
+      "避免因看到結晶就診斷痛風出院",
+      "避免關節內注射類固醇",
+      "避免只給秋水仙素或NSAID觀察"
+    ],
+    "consultation": [
+      "骨科",
+      "感染科",
+      "風濕免疫科"
+    ],
+    "followUp": [
+      "依培養調整抗生素並追蹤CRP與關節功能",
+      "出院後復健與痛風長期管理"
+    ],
+    "redFlags": [
+      "持續高燒、低血壓或意識改變",
+      "膝痛加劇或膿液再積聚",
+      "新出現其他關節紅腫"
+    ]
+  },
+  "explanation": "化膿性關節炎可與痛風結晶共存；單關節紅腫熱痛合併發燒與高白血球關節液，必須當感染處理，及早抗生素與引流以保關節與生命。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Rare coexistence of gouty and septic arthritis: a report of 14 cases",
+      "publisher": "Clinical and Experimental Rheumatology（國立成功大學醫學院）",
+      "url": "https://www.clinexprheumatol.org/article.asp?a=290",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (風濕免疫／骨科／感染 perspective; not human review): revise→pass. 革蘭氏染色「成串」卻判讀金黃色葡萄球菌（應為成簇）已修正；來源為死亡率研究換成大痛風合併化膿性關節炎系列。結晶不排除感染的核心決策與他案痛風鑑別不同，抗生素加引流不待培養正確。Difficulty L3 / rheumatology appropriate."
+  }
+}

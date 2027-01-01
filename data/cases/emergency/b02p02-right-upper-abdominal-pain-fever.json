@@ -1,0 +1,275 @@
+{
+  "id": "b02p02-right-upper-abdominal-pain-fever",
+  "version": 1,
+  "setting": "emergency",
+  "title": "右上腹痛發燒噁心",
+  "chiefComplaint": "右上腹痛一天、發燒噁心，膽結石病史。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "general-surgery",
+    "radiology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "急性膽囊炎",
+    "腹腔鏡膽囊切除",
+    "膽囊引流"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      85
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診請你評估手術與引流選擇。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.4
+      ],
+      "hr": [
+        96,
+        118
+      ],
+      "sbp": [
+        108,
+        130
+      ],
+      "dbp": [
+        62,
+        80
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "右上腹持續痛一天，放射右肩。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "發燒、噁心、食慾差。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "已知膽結石，過去短暫絞痛。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無黃疸、茶色尿或灰白便。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "心臟病史，手術風險中高。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "右上腹壓痛，Murphy陽性。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "發燒、心跳快。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "鞏膜無黃疸。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "腹部無腹膜徵象。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p02-right-upper-abdominal-pain-fever-d1",
+      "name": "急性膽管炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-right-upper-abdominal-pain-fever-d2",
+      "name": "膽石症絞痛",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p02-right-upper-abdominal-pain-fever-d3",
+      "name": "急性胰臟炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-right-upper-abdominal-pain-fever-d4",
+      "name": "心肌梗塞",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p02-right-upper-abdominal-pain-fever-dx",
+    "name": "急性結石性膽囊炎",
+    "englishName": "Acute calculous cholecystitis",
+    "keyClues": [
+      "右上腹痛、Murphy徵象、發燒",
+      "超音波膽囊壁厚、結石嵌頓、周圍積液",
+      "早期腹腔鏡膽囊切除為首選，高風險評估引流"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "腹部超音波",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "膽囊結石嵌頓、壁厚、周圍積液，超音波Murphy陽性。",
+      "interpretation": "急性膽囊炎。"
+    },
+    {
+      "id": "test-2",
+      "name": "血球CRP肝功能膽紅素",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "發炎高，膽紅素輕升。",
+      "interpretation": "評估膽管阻塞。"
+    },
+    {
+      "id": "test-3",
+      "name": "脂肪酶",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "正常。",
+      "interpretation": "不支持胰臟炎。"
+    },
+    {
+      "id": "test-4",
+      "name": "心電圖",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "無缺血變化。",
+      "interpretation": "排除心因性。"
+    },
+    {
+      "id": "test-5",
+      "name": "CT腹部",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "膽囊發炎，無穿孔或總膽管結石明顯。",
+      "interpretation": "手術規劃。"
+    },
+    {
+      "id": "test-6",
+      "name": "麻醉與共病評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "心臟風險中高但可評估。",
+      "interpretation": "早期手術或引流決策。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "禁食、補液、止痛與抗生素，儘早外科評估早期腹腔鏡膽囊切除",
+      "敗血性休克、麻醉絕對禁忌或無法手術者考慮經皮膽囊引流，之後再評估延遲手術",
+      "排除膽管炎／總膽管結石，黃疸或膽管擴張時安排MRCP／ERCP評估"
+    ],
+    "disposition": "住院外科治療，必要時加護監測。",
+    "avoid": [
+      "避免只給止痛抗生素反覆出院",
+      "避免未評估膽管阻塞就手術"
+    ],
+    "consultation": [
+      "一般外科",
+      "腸胃科",
+      "麻醉科"
+    ],
+    "followUp": [
+      "術後傷口與飲食追蹤",
+      "引流者追蹤管路與延遲手術"
+    ],
+    "redFlags": [
+      "黃疸、寒顫高燒",
+      "腹痛擴散、血壓下降",
+      "持續嘔吐"
+    ]
+  },
+  "explanation": "台灣奇美醫院急性膽囊炎世代研究依Tokyo Guidelines 2018處置，顯示適當圍手術照護下緊急腹腔鏡膽囊切除為確定性治療、高齡本身非禁忌。敗血性休克、麻醉絕對禁忌或無法手術者先抗生素與膽囊引流，穩定後再評估延遲手術；同時排除膽管炎／總膽管結石。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Impact of age on outcomes and hospital costs of urgent laparoscopic cholecystectomy for acute cholecystitis: a retrospective cohort study",
+      "publisher": "Chi-Mei Medical Center, Tainan, Taiwan",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12102837/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (胃腸／一般外科 perspective; not human review): revise→pass. 來源為膽囊衛教單張不足以支持手術時機；換台灣奇美急性膽囊炎緊急腹腔鏡切除世代研究。Murphy陽性、嵌頓結石與壁厚積液，早期腹腔鏡切除、不適合手術者引流、排除膽管阻塞。Difficulty L2 / gastroenterology appropriate."
+  }
+}

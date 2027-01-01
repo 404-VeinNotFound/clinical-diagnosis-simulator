@@ -1,0 +1,278 @@
+{
+  "id": "b02p03-29-atopic-skin-infection-er",
+  "version": 1,
+  "setting": "emergency",
+  "title": "濕疹突然疼痛結痂",
+  "chiefComplaint": "兒童異位性皮膚炎惡化，皮膚疼痛、黃色結痂與發燒。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "pediatrics",
+  "secondarySpecialties": [
+    "dermatology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "異位性皮膚炎",
+    "皮膚感染",
+    "兒童急診"
+  ],
+  "patient": {
+    "ageRange": [
+      2,
+      8
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診兒童全身濕疹，局部疼痛水泡與結痂，家長擔心感染。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.2
+      ],
+      "hr": [
+        104,
+        128
+      ],
+      "sbp": [
+        88,
+        112
+      ],
+      "dbp": [
+        52,
+        72
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "異位性皮膚炎多年，近期搔抓加劇。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "皮膚疼痛、滲液與黃色結痂兩天。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "低燒，食慾下降。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無新藥物或食物。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "曾接觸唇疱疹家人。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "體溫升高，心率偏快。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "活動力略差但意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "濕疹區紅腫結痂，局部群聚小水泡。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p03-29-atopic-skin-infection-er-d1",
+      "name": "疱疹性濕疹",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-29-atopic-skin-infection-er-d2",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-29-atopic-skin-infection-er-d3",
+      "name": "膿痂疹",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p03-29-atopic-skin-infection-er-d4",
+      "name": "接觸性皮膚炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p03-29-atopic-skin-infection-er-diagnosis",
+    "name": "兒童異位性皮膚炎合併繼發性皮膚感染評估",
+    "englishName": "Secondary skin infection in childhood atopic dermatitis",
+    "keyClues": [
+      "疼痛、結痂與發燒提示細菌感染而非單純濕疹發作",
+      "群聚水泡需排除疱疹性濕疹",
+      "皮膚屏障照護與抗發炎治療需與感染處理並行"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "皮膚病灶評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "結痂與水泡分布記錄。",
+      "interpretation": "感染型態判斷。"
+    },
+    {
+      "id": "test-2",
+      "name": "細菌培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "time": "即時",
+      "result": "病灶拭子送檢。",
+      "interpretation": "導向抗生素。"
+    },
+    {
+      "id": "test-3",
+      "name": "病毒檢測評估",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 10,
+      "time": "即時",
+      "result": "水泡處評估疱疹病毒檢測。",
+      "interpretation": "排除疱疹性濕疹。"
+    },
+    {
+      "id": "test-4",
+      "name": "全血球CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "time": "即時",
+      "result": "炎症指標升高。",
+      "interpretation": "感染嚴重度。"
+    },
+    {
+      "id": "test-5",
+      "name": "眼部評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 20,
+      "time": "即時",
+      "result": "無眼痛紅眼。",
+      "interpretation": "疱疹眼部風險。"
+    },
+    {
+      "id": "test-6",
+      "name": "水分與營養評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "time": "即時",
+      "result": "輕度脫水。",
+      "interpretation": "支持治療。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依感染型態啟動抗微生物治療並評估抗病毒需求",
+      "溫和皮膚清潔、保濕與避免搔抓",
+      "監測發燒、疼痛擴散與眼部症狀",
+      "群聚疼痛水泡合併發燒與唇疱疹接觸史，須視為疑似疱疹性濕疹：採檢後及早評估經驗性抗病毒治療，不等待結果",
+      "同時評估細菌繼發感染與眼部侵犯，必要時住院與眼科會診"
+    ],
+    "disposition": "急診觀察或住院，依年齡、感染範圍與進食狀況決定。",
+    "avoid": [
+      "避免只加強類固醇藥膏忽略感染",
+      "避免抓破水泡造成擴散",
+      "避免在疑似疱疹病灶上只加強外用類固醇而延誤抗病毒治療"
+    ],
+    "consultation": [
+      "小兒科",
+      "皮膚科"
+    ],
+    "followUp": [
+      "皮膚感染改善與濕疹長期控制",
+      "家長皮膚照護衛教複核"
+    ],
+    "redFlags": [
+      "眼痛紅眼或視力改變",
+      "疼痛紅腫快速擴散",
+      "高燒活動力差或無法進食"
+    ]
+  },
+  "explanation": "異位性皮膚炎惡化時，疼痛與結痂常代表感染；辨識疱疹性濕疹能避免延誤抗病毒治療。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Taiwan guidelines for the diagnosis and management of pediatric atopic dermatitis: Consensus statement of the Taiwan Academy of Pediatric Allergy, Asthma and Immunology",
+      "publisher": "Taiwan Academy of Pediatric Allergy, Asthma and Immunology",
+      "url": "https://www.air.org.tw/photo/Taiwan%20PAD%20Guidelines-JMII%202022%20Aug_55_561.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01（AI專家審核，非真人人工醫學審核）。專科視角：小兒科＋皮膚科。初審：revise→pass（修正後複審通過）。修正：小兒皮膚彙編弱來源、兒童血壓成人化；下修血壓，補疑似疱疹性濕疹經驗性抗病毒與眼部評估。來源：換台灣小兒異位性皮膚炎指引PDF。理由：疼痛群聚水泡、發燒與疱疹接觸史不可只當細菌感染。"
+  }
+}

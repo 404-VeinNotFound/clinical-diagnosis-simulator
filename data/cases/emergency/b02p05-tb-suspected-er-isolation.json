@@ -1,0 +1,275 @@
+{
+  "id": "b02p05-tb-suspected-er-isolation",
+  "version": 1,
+  "setting": "emergency",
+  "title": "咳血痰、體重掉，急診要隔離嗎",
+  "chiefComplaint": "咳三週有血絲，夜汗，家人也有人咳。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "infectious-disease",
+  "secondarySpecialties": [
+    "pulmonology",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "肺結核",
+    "空氣隔離",
+    "咳血"
+  ],
+  "patient": {
+    "ageRange": [
+      40,
+      65
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診疑似肺結核病人候診咳嗽，感染控制與診斷評估。",
+    "vitals": {
+      "temp": [
+        37.4,
+        38.4
+      ],
+      "hr": [
+        92,
+        116
+      ],
+      "sbp": [
+        112,
+        140
+      ],
+      "dbp": [
+        68,
+        88
+      ],
+      "spo2": [
+        92,
+        97
+      ],
+      "rr": [
+        20,
+        26
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "咳三週血絲痰，夜汗體重下降。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "家人結核治療中，密切接觸。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "糖尿病，抽菸多年。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無胸痛腿腫。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "食慾差，低燒。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸稍快，右上肺囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "消瘦，無疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-tb-suspected-er-isolation-d1",
+      "name": "肺炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-tb-suspected-er-isolation-d2",
+      "name": "肺癌",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-tb-suspected-er-isolation-d3",
+      "name": "支氣管擴張症",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-tb-suspected-er-isolation-d4",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-tb-suspected-er-isolation-dx",
+    "name": "急診疑似肺結核之空氣隔離與診斷評估",
+    "englishName": "Airborne isolation and diagnostic assessment for suspected pulmonary tuberculosis in ED",
+    "keyClues": [
+      "慢性咳嗽咳血夜汗體重下降提示結核",
+      "急診需立即口罩與空氣隔離減少傳播",
+      "痰液塗片核酸檢測與影像共同判斷"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右上肺浸潤空洞疑似。",
+      "interpretation": "支持活動性結核需隔離。"
+    },
+    {
+      "id": "test-2",
+      "name": "痰液核酸與塗片",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "核酸檢測送驗，塗片待回。",
+      "interpretation": "快速診斷與傳染性評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "血球CRP血糖",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "發炎上升，血糖高。",
+      "interpretation": "共病與嚴重度。"
+    },
+    {
+      "id": "test-4",
+      "name": "HIV篩檢",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "安排檢測。",
+      "interpretation": "結核共感染評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "接觸者與暴露史",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "同住家人治療中。",
+      "interpretation": "公共衛生追蹤。"
+    },
+    {
+      "id": "test-6",
+      "name": "血氧與咳血量評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "血氧邊緣，咳血少量。",
+      "interpretation": "決定住院與氣道風險。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即戴口罩、空氣隔離並減少候診暴露",
+      "痰液核酸塗片培養與影像評估，通報公共衛生流程",
+      "依結果開始抗結核治療並評估接觸者與HIV共感染"
+    ],
+    "disposition": "急診隔離後住院或結核門診銜接；大量咳血或血氧下降升級照護。",
+    "avoid": [
+      "避免疑似結核在候診區久留不隔離",
+      "避免只給止咳藥不驗痰"
+    ],
+    "consultation": [
+      "感染科",
+      "胸腔科"
+    ],
+    "followUp": [
+      "追蹤痰液結果與藥敏",
+      "接觸者檢查與服藥支持"
+    ],
+    "redFlags": [
+      "大量咳血呼吸困難",
+      "高燒血壓下降",
+      "胸痛或意識改變"
+    ]
+  },
+  "explanation": "疑似肺結核在急診先隔離再診斷，保護其他病人與醫護。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Taiwan Guidelines for TB Diagnosis & Treatment",
+      "publisher": "Taiwan Centers for Disease Control",
+      "url": "https://www.cdc.gov.tw/En/InfectionReport/Info/9YUAXbFsmorP5T10V8qvMA?infoId=9qq_6LqI1gU4k7Ih0D-ipQ",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: pass: mask/airborne isolation before diagnosis, NAAT/smear/culture, notification; Taiwan CDC TB guideline direct. Not human-reviewed."
+  }
+}

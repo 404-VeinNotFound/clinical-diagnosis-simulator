@@ -1,0 +1,277 @@
+{
+  "id": "b02p05-prostate-biopsy-sepsis-resistance",
+  "version": 1,
+  "setting": "emergency",
+  "title": "攝護腺切片後高燒、尿不出來",
+  "chiefComplaint": "切片隔天發抖發燒，下腹脹，尿只滴一點。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "urology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "攝護腺切片",
+    "尿路敗血症",
+    "抗藥性"
+  ],
+  "patient": {
+    "ageRange": [
+      64,
+      82
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診攝護腺切片後發熱性尿路感染疑敗血症與尿滯留，抗藥風險高。",
+    "vitals": {
+      "temp": [
+        38.6,
+        39.6
+      ],
+      "hr": [
+        112,
+        136
+      ],
+      "sbp": [
+        88,
+        112
+      ],
+      "dbp": [
+        52,
+        74
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        20,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "經直腸切片後一天高燒寒顫，排尿灼痛。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "切片前曾服 quinolone 預防，過去尿路感染抗藥。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "下腹脹，尿流中斷。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "糖尿病，近期旅遊用抗生素。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無腰痛，頭暈疲倦。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "體溫高心跳快血壓偏低，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "下腹膀胱脹，攝護腺壓痛需謹慎評估。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但疲倦。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚溫熱，無疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-prostate-biopsy-sepsis-resistance-d1",
+      "name": "急性細菌性攝護腺炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-prostate-biopsy-sepsis-resistance-d2",
+      "name": "腎盂腎炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-prostate-biopsy-sepsis-resistance-d3",
+      "name": "攝護腺血塊尿滯留",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-prostate-biopsy-sepsis-resistance-d4",
+      "name": "敗血性休克",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-prostate-biopsy-sepsis-resistance-dx",
+    "name": "攝護腺切片後抗藥性尿路敗血症合併尿滯留處置",
+    "englishName": "Resistant urinary sepsis with retention after prostate biopsy",
+    "keyClues": [
+      "切片後發燒寒顫與排尿困難提示菌血症",
+      "預防性 quinolone 失敗需考慮抗藥菌",
+      "尿滯留需引流並避免延誤抗生素與復甦"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "乳酸與血球腎功能",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸上升，白血球高，肌酸酐上升。",
+      "interpretation": "敗血症與器官功能受影響。"
+    },
+    {
+      "id": "test-2",
+      "name": "血液與尿液培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "抗生素前抽取，尿膿尿明顯。",
+      "interpretation": "導向抗藥菌治療。"
+    },
+    {
+      "id": "test-3",
+      "name": "膀胱超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "尿滯留量大，無明顯腎水腫。",
+      "interpretation": "需導尿引流評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "直腸與攝護腺評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "切片後出血少量，避免粗暴按摩。",
+      "interpretation": "排除血塊滯留與膿瘍警訊。"
+    },
+    {
+      "id": "test-5",
+      "name": "血糖與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "血糖高，鉀正常。",
+      "interpretation": "感染與糖尿病交互影響。"
+    },
+    {
+      "id": "test-6",
+      "name": "過去培養與抗生素史",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "曾培養出 quinolone 抗藥大腸桿菌。",
+      "interpretation": "經驗治療需涵蓋抗藥風險。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即復甦監測、抽培養後儘速給予涵蓋抗藥風險經驗抗生素",
+      "導尿引流並監測尿量、乳酸與血壓，評估加護需求",
+      "泌尿科與感染科共同決定影像、引流與抗生素降階",
+      "敗血症處置不因抽培養延誤抗生素；輸液後仍低血壓評估升壓藥與加護，追蹤乳酸與尿量，經驗抗生素依過去抗藥大腸桿菌與本地抗藥譜選擇"
+    ],
+    "disposition": "急診復甦後住院或加護監測；血壓不穩立即升級。",
+    "avoid": [
+      "避免只給口服 quinolone 在家觀察",
+      "避免等待培養才給抗生素或引流"
+    ],
+    "consultation": [
+      "泌尿科",
+      "感染科",
+      "重症醫學科"
+    ],
+    "followUp": [
+      "依培養調整抗生素",
+      "追蹤切片病理與排尿功能"
+    ],
+    "redFlags": [
+      "血壓下降意識混亂",
+      "無尿或血尿加重",
+      "會陰劇痛或高燒不退"
+    ]
+  },
+  "explanation": "切片後發熱不是小事；抗藥史、敗血症與尿滯留必須同時處理。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Quinolone prophylaxis and febrile urinary tract infection after transrectal prostate biopsy in Taiwan: fluoroquinolone-resistant pathogens",
+      "publisher": "National Taiwan University Hospital / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24453852/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: revise→pass (L4 urology/ID/critical-care re-review): Taiwan quinolone-resistance post-biopsy source; sepsis bundle, drainage, ICU/vasopressor assessment clarified. Not human-reviewed."
+  }
+}

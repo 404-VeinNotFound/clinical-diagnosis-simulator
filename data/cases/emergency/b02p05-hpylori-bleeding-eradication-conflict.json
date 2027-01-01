@@ -1,0 +1,277 @@
+{
+  "id": "b02p05-hpylori-bleeding-eradication-conflict",
+  "version": 1,
+  "setting": "emergency",
+  "title": "胃出血止住後，殺菌藥要馬上吃嗎",
+  "chiefComplaint": "黑便住院，胃鏡說潰瘍又有幽門桿菌，抗凝藥也不能停太久。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "gastroenterology",
+  "secondarySpecialties": [
+    "cardiology",
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "消化性潰瘍出血",
+    "幽門螺旋桿菌",
+    "抗凝"
+  ],
+  "patient": {
+    "ageRange": [
+      62,
+      80
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診胃潰瘍出血穩定後，討論根除治療、PPI與抗凝恢復時機衝突。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        104,
+        128
+      ],
+      "sbp": [
+        92,
+        118
+      ],
+      "dbp": [
+        54,
+        76
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "黑便頭暈兩天，嘔咖啡色物一次。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "心房顫動服抗凝藥，膝痛常吃NSAID。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "過去胃痛，幽門桿菌未治療。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無肝硬化病史，偶爾喝酒。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無胸痛，尿量減少。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快，血壓偏低，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "上腹輕壓痛，腸鳴音增加。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但疲倦。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚蒼白，無黃疸。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-hpylori-bleeding-eradication-conflict-d1",
+      "name": "胃癌出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-hpylori-bleeding-eradication-conflict-d2",
+      "name": "食道靜脈曲張出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-hpylori-bleeding-eradication-conflict-d3",
+      "name": "NSAID潰瘍",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-hpylori-bleeding-eradication-conflict-d4",
+      "name": "Dieulafoy病灶",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-hpylori-bleeding-eradication-conflict-dx",
+    "name": "出血性消化性潰瘍合併幽門螺旋桿菌與抗凝恢復衝突決策",
+    "englishName": "Bleeding peptic ulcer with Helicobacter pylori and anticoagulation resumption conflict",
+    "keyClues": [
+      "潰瘍出血需先止血、輸血評估與高劑量PPI",
+      "幽門桿菌根除降低復發但需選對時機與抗藥評估",
+      "抗凝恢復需平衡再出血與血栓風險"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血球與凝血",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血紅素下降，凝血受抗凝影響。",
+      "interpretation": "評估輸血與逆轉需求。"
+    },
+    {
+      "id": "test-2",
+      "name": "上消化道內視鏡",
+      "category": "endoscopy",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "胃潰瘍出血點已止血，無靜脈曲張。",
+      "interpretation": "決定再出血風險與治療。"
+    },
+    {
+      "id": "test-3",
+      "name": "幽門桿菌檢測",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "快速尿素酶陽性。",
+      "interpretation": "根除治療可降低潰瘍復發。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎功能與乳酸",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升，乳酸輕升。",
+      "interpretation": "灌流與藥物劑量評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "心電圖與血栓風險",
+      "category": "cardiac",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "心房顫動，中風風險高。",
+      "interpretation": "抗凝不能無限期停用。"
+    },
+    {
+      "id": "test-6",
+      "name": "用藥核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "NSAID與抗凝併用，無PPI保護。",
+      "interpretation": "重要可修正出血因子。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即復甦、止血內視鏡後高劑量PPI並停NSAID與暫停抗凝",
+      "穩定後規劃幽門桿菌根除療程並注意抗藥與藥物交互作用",
+      "與心臟科訂定抗凝恢復時間與胃保護策略",
+      "順序為復甦、內視鏡止血與高劑量PPI優先；止血穩定且可口服後即規劃根除療程而非無限延後，依抗藥與交互作用選 regimen；抗凝恢復時機個別化，高血栓風險且再出血風險可接受時常規劃約一週內恢復並持續胃保護、停NSAID"
+    ],
+    "disposition": "急診復甦後住院監測；再出血或血流不穩轉加護與再次內視鏡評估。",
+    "avoid": [
+      "避免止血未穩就急著開始根除療程忽略復甦",
+      "避免抗凝與NSAID併用不加胃保護"
+    ],
+    "consultation": [
+      "肝膽腸胃科",
+      "心臟科",
+      "藥師"
+    ],
+    "followUp": [
+      "追蹤血紅素與黑便",
+      "根除後確認檢測與潰瘍癒合追蹤"
+    ],
+    "redFlags": [
+      "嘔血黑便增加或頭暈昏厥",
+      "胸痛喘或心悸",
+      "腹痛僵硬或發燒"
+    ]
+  },
+  "explanation": "潰瘍出血要同時處理止血、幽門桿菌、NSAID與抗凝恢復，不能只選一邊。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Screening and eradication of Helicobacter pylori for gastric cancer prevention: Taipei Global Consensus II",
+      "publisher": "Gut",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40912906/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: revise→pass (L4 GI/cardiology/medication-safety re-review): canonical Taipei Global Consensus II PubMed; hemostasis→PPI→eradication sequence and anticoagulant resumption timing clarified. Not human-reviewed."
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "id": "b02p02-cough-fever-breathless-korea",
+  "version": 1,
+  "setting": "emergency",
+  "title": "咳嗽發燒呼吸急促",
+  "chiefComplaint": "咳嗽黃痰發燒三天，呼吸急促來急診。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "社區型肺炎",
+    "CURB-65",
+    "抗生素"
+  ],
+  "patient": {
+    "ageRange": [
+      60,
+      82
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "請你評估肺炎嚴重度與住院／抗生素決策。",
+    "vitals": {
+      "temp": [
+        38.4,
+        39.6
+      ],
+      "hr": [
+        104,
+        128
+      ],
+      "sbp": [
+        104,
+        132
+      ],
+      "dbp": [
+        62,
+        84
+      ],
+      "spo2": [
+        86,
+        93
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "三天咳嗽黃痰、發燒、胸痛。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "呼吸急促，活動更喘。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "有糖尿病與抽菸史。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無下肢腫痛、咳血或體重下降。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "意識清楚，食慾差。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸快，右下肺囉音與叩診濁音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "血氧偏低。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "血壓尚可，無水腫。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "心跳快。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p02-cough-fever-breathless-korea-d1",
+      "name": "心衰竭",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-cough-fever-breathless-korea-d2",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-cough-fever-breathless-korea-d3",
+      "name": "肺結核",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-cough-fever-breathless-korea-d4",
+      "name": "病毒性肺炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p02-cough-fever-breathless-korea-dx",
+    "name": "社區型肺炎中重度",
+    "englishName": "Moderate-severe community-acquired pneumonia",
+    "keyClues": [
+      "發燒、咳嗽、呼吸急促與肺浸潤",
+      "CURB-65與血氧決定住院",
+      "中重度需培養與經驗性抗生素"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右下肺葉實質化。",
+      "interpretation": "肺炎。"
+    },
+    {
+      "id": "test-2",
+      "name": "血氧與血氣",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血氧下降，需氧氣。",
+      "interpretation": "嚴重度上升。"
+    },
+    {
+      "id": "test-3",
+      "name": "血球、CRP、腎功能、尿素",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "發炎高，尿素上升。",
+      "interpretation": "CURB-65評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "痰與血液培養",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "抗生素前送檢。",
+      "interpretation": "中重度肺炎病原評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "流感／COVID與肺炎鏈球菌抗原",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "依流行與嚴重度檢驗。",
+      "interpretation": "導向治療與隔離。"
+    },
+    {
+      "id": "test-6",
+      "name": "CURB-65",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "年齡≥65、呼吸速率≥30、尿素上升，血壓與意識尚可，CURB-65為3分。",
+      "interpretation": "中高風險，建議住院治療並監測呼吸衰竭。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依韓國社區型肺炎抗生素指引評估嚴重度、血氧與共病，住院經驗性治療以β-lactam合併macrolide，或依過敏／抗藥風險選呼吸道fluoroquinolone等方案，並依培養降階",
+      "抗生素前取培養，給氧、補液並監測敗血症",
+      "評估流感等病毒、結核風險與疫苗狀態"
+    ],
+    "disposition": "住院治療；血氧或血壓惡化轉加護病房。",
+    "avoid": [
+      "避免門診口服藥觀察中重度低血氧肺炎",
+      "避免未取培養就延誤抗生素"
+    ],
+    "consultation": [
+      "胸腔科",
+      "感染科"
+    ],
+    "followUp": [
+      "追蹤血氧、發燒與影像",
+      "戒菸與肺炎／流感疫苗評估"
+    ],
+    "redFlags": [
+      "呼吸窘迫、意識改變",
+      "胸痛或咳血",
+      "血壓下降"
+    ]
+  },
+  "explanation": "韓國社區型肺炎指引強調嚴重度分層與適當抗生素。低血氧、呼吸急促與高CURB-65者應住院。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Guideline for Antibiotic Use in Adults with Community-acquired Pneumonia",
+      "publisher": "Korean Society of Infectious Diseases / Korean Society of Internal Medicine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6031596/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (胸腔／感染 perspective; not human review): revise→pass. 敘事發燒但vitals體溫偏低、CURB-65含糊、抗生素未明類別；修正vitals、定版CURB-65 3分與經驗性涵蓋。中重度CAP低血氧住院、培養後抗生素與病毒／結核評估，韓國CAP指引對應。Difficulty L2 / pulmonology appropriate."
+  }
+}

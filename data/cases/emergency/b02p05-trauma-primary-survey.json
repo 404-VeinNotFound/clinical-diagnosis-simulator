@@ -1,0 +1,277 @@
+{
+  "id": "b02p05-trauma-primary-survey",
+  "version": 1,
+  "setting": "emergency",
+  "title": "車禍後胸痛呼吸快、血壓掉",
+  "chiefComplaint": "騎車被撞，胸口痛、喘，肚子也痛。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "emergency",
+  "secondarySpecialties": [
+    "surgery",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "critical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "重大外傷",
+    "初級評估",
+    "出血控制"
+  ],
+  "patient": {
+    "ageRange": [
+      24,
+      48
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診外傷病人初級評估，氣道呼吸循環與出血控制。",
+    "vitals": {
+      "temp": [
+        35.8,
+        36.8
+      ],
+      "hr": [
+        118,
+        146
+      ],
+      "sbp": [
+        78,
+        104
+      ],
+      "dbp": [
+        44,
+        68
+      ],
+      "spo2": [
+        86,
+        94
+      ],
+      "rr": [
+        24,
+        34
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "機車車禍飛出，胸腹痛呼吸急促。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "無已知病史，意識清楚焦慮。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "左大腿變形出血。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無嘔吐，頸部疼痛。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "尿量未知，口渴。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏低心跳快血氧下降，左胸呼吸音減弱。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部壓痛，骨盆不穩疑似。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但煩躁，瞳孔等大。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "大腿傷口出血，四肢冰冷。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-trauma-primary-survey-d1",
+      "name": "張力性氣胸",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-trauma-primary-survey-d2",
+      "name": "腹腔內出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-trauma-primary-survey-d3",
+      "name": "骨盆骨折出血",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-trauma-primary-survey-d4",
+      "name": "腦外傷",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-trauma-primary-survey-dx",
+    "name": "重大外傷初級評估與出血控制決策",
+    "englishName": "Major trauma primary survey and hemorrhage control",
+    "keyClues": [
+      "ABCDE初級評估同時處理致命問題",
+      "胸腹外傷合併低血壓需找出血源",
+      "止血帶、骨盆固定、輸血與快速影像手術決策"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "氣道呼吸評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "血氧低，左胸呼吸音弱。",
+      "interpretation": "氣胸與肺挫傷評估，必要時胸管。"
+    },
+    {
+      "id": "test-2",
+      "name": "循環與出血評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低血壓心跳快，外出血明顯。",
+      "interpretation": "壓迫止血、輸血與找內出血。"
+    },
+    {
+      "id": "test-3",
+      "name": "床邊超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "腹腔游離液體疑似。",
+      "interpretation": "手術或介入決策。"
+    },
+    {
+      "id": "test-4",
+      "name": "血球乳酸血型",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "乳酸高，血紅素下降。",
+      "interpretation": "休克與輸血評估。"
+    },
+    {
+      "id": "test-5",
+      "name": "骨盆與長骨影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "大腿骨折，骨盆評估中。",
+      "interpretation": "固定與出血控制。"
+    },
+    {
+      "id": "test-6",
+      "name": "神經評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "GCS下降趨勢需追蹤。",
+      "interpretation": "腦外傷警訊。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依ABCDE同時給氧、止血、建立大口徑通路與輸血準備",
+      "評估張力氣胸立即減壓胸管，骨盆固定與長骨固定",
+      "快速決定電腦斷層、手術或血管栓塞並啟動外傷團隊",
+      "災難性外出血先壓迫/止血帶，氣道保護同時頸椎保護；疑骨盆骨折用骨盆固定帶，大量出血評估血液製品、鈣、保暖與受傷3小時內tranexamic acid；允許性低血壓僅在無腦傷禁忌時考慮，FAST/CT不延誤止血，及早啟動手術或介入放射"
+    ],
+    "disposition": "急診復甦後手術室或加護病房；不穩病人不延誤源頭控制。",
+    "avoid": [
+      "避免只做影像延誤止血復甦",
+      "避免大量晶體液不給血液製品評估"
+    ],
+    "consultation": [
+      "外傷外科",
+      "麻醉科",
+      "放射科"
+    ],
+    "followUp": [
+      "追蹤乳酸尿量與凝血",
+      "復健與心理支持"
+    ],
+    "redFlags": [
+      "血壓持續下降",
+      "血氧惡化意識變差",
+      "出血增加或腹痛僵硬"
+    ]
+  },
+  "explanation": "重大外傷先處理氣道呼吸與出血，影像不能凌駕復甦。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Japan Advanced Trauma Evaluation and Care (JATEC) and urgent resuscitative surgery in major trauma",
+      "publisher": "PMC (Japan trauma care)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5486610/",
+      "sourceRegion": "japan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: revise→pass: difficulty L1→L3; weak ERIA report replaced with Japan JATEC trauma source; hemorrhage/airway/pelvic binder/TXA/blood-product decisions specified. Not human-reviewed."
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "id": "b02p05-schizophrenia-lai-er",
+  "version": 1,
+  "setting": "emergency",
+  "title": "急診拒吃藥，家屬問能不能打長效針",
+  "chiefComplaint": "他說藥有毒不肯吃，家屬問打一針管一個月行不行。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "psychiatry",
+  "secondarySpecialties": [
+    "medication-safety"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "思覺失調症",
+    "長效針劑",
+    "服藥順從性"
+  ],
+  "patient": {
+    "ageRange": [
+      26,
+      44
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "思覺失調症病人急診激動拒藥，家屬希望改長效針劑避免反覆復發。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        92,
+        118
+      ],
+      "sbp": [
+        122,
+        148
+      ],
+      "dbp": [
+        72,
+        92
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "一週幻聽與被害感加重，拒絕口服藥，睡眠少。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "過去口服aripiprazole效果可但常自行停藥。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無已知錐體外副作用或代謝症候群。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "否認毒品，家屬陪同就醫。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒僵直，食慾下降。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳稍快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，激動但可短暫對談，定向感完整。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無肌肉僵硬或異常運動。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-schizophrenia-lai-er-d1",
+      "name": "物質誘發精神病",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-schizophrenia-lai-er-d2",
+      "name": "譫妄",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-schizophrenia-lai-er-d3",
+      "name": "雙相躁症",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-schizophrenia-lai-er-d4",
+      "name": "抗精神病藥惡性症候群",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-schizophrenia-lai-er-dx",
+    "name": "思覺失調症拒藥復發時長效針劑轉換的急診評估",
+    "englishName": "Long-acting injectable antipsychotic transition assessment in relapsed schizophrenia with medication refusal",
+    "keyClues": [
+      "反覆停藥導致復發是長效針劑重要考量",
+      "轉換前需確認過去口服藥耐受性與副作用",
+      "急診先處理安全與激動，不能以長效針取代急性評估"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "風險與病識感評估",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "有被害妄想，無明確自傷計畫，家屬支持度高。",
+      "interpretation": "決定留觀與住院及治療同意流程。"
+    },
+    {
+      "id": "test-2",
+      "name": "過去藥物反應核對",
+      "category": "assessment",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "曾服用同成分口服藥耐受良好。",
+      "interpretation": "轉長效針前的重要前提。"
+    },
+    {
+      "id": "test-3",
+      "name": "代謝與心電圖基準",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "血糖血脂輕度偏高，QTc正常。",
+      "interpretation": "抗精神病藥長期監測基準。"
+    },
+    {
+      "id": "test-4",
+      "name": "毒物與身體排除",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "電解質與腎功能正常，毒物篩檢待回。",
+      "interpretation": "排除物質與器質性原因。"
+    },
+    {
+      "id": "test-5",
+      "name": "錐體外症狀評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無靜坐不能或帕金森症狀。",
+      "interpretation": "作為轉換後比較基準。"
+    },
+    {
+      "id": "test-6",
+      "name": "注射部位與過敏史",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無藥物過敏，臀部皮膚完整。",
+      "interpretation": "確認給藥可行性。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先確保安全、去激化並完成器質性與風險評估",
+      "與精神科及家屬討論長效針劑利弊、同意與口服橋接需求",
+      "監測激動、錐體外症狀與代謝指標並安排固定回診注射",
+      "aripiprazole每月長效針起始需依仿單與共識安排口服重疊/橋接期，並確認過去口服耐受性，不可注射後立即停所有口服藥而不交代"
+    ],
+    "disposition": "急診留觀後精神科住院或門診銜接依風險決定；不可強制以長效針作為懲罰。",
+    "avoid": [
+      "避免未確認口服耐受性就直接長效注射",
+      "避免忽略病人自主與同意程序"
+    ],
+    "consultation": [
+      "精神科",
+      "藥師",
+      "社工"
+    ],
+    "followUp": [
+      "固定注射與回診提醒系統",
+      "追蹤體重、血糖血脂與運動副作用"
+    ],
+    "redFlags": [
+      "攻擊或自傷行為",
+      "高燒僵直意識改變",
+      "嚴重靜坐不能或肌肉僵硬"
+    ]
+  },
+  "explanation": "長效針劑能減少因停藥復發，但前提是診斷、耐受性、同意與追蹤系統都到位。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Taiwan Expert Consensus Recommendations for Switching to Aripiprazole Long-Acting Once-Monthly in Patients with Schizophrenia",
+      "publisher": "Journal of Personalized Medicine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8621108/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: revise→pass: canonical PMC source; oral overlap/bridging and tolerability clarified. Not human-reviewed."
+  }
+}

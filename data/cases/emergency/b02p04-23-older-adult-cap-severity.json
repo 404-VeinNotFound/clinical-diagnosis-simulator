@@ -1,0 +1,275 @@
+{
+  "id": "b02p04-23-older-adult-cap-severity",
+  "version": 1,
+  "setting": "emergency",
+  "title": "高齡者咳嗽食慾差",
+  "chiefComplaint": "老人咳嗽、食慾差、走路變喘，家人說反應變慢。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "geriatrics"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "社區型肺炎",
+    "高齡",
+    "嚴重度"
+  ],
+  "patient": {
+    "ageRange": [
+      74,
+      90
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診高齡社區型肺炎嚴重度與住院決策。",
+    "vitals": {
+      "temp": [
+        36.8,
+        38
+      ],
+      "hr": [
+        108,
+        138
+      ],
+      "sbp": [
+        112,
+        138
+      ],
+      "dbp": [
+        66,
+        88
+      ],
+      "spo2": [
+        86,
+        93
+      ],
+      "rr": [
+        26,
+        36
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "咳嗽、黃痰、食慾差，活動喘。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "三天逐漸惡化，今晨反應慢。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "高血壓、慢性腎病，疫苗接種不明。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "同住家人感冒。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "尿量減少，無胸痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸快、血氧偏低，右肺囉音。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "嗜睡但可喚醒。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚乾燥，下肢無水腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p04-23-older-adult-cap-severity-d1",
+      "name": "心臟衰竭",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-23-older-adult-cap-severity-d2",
+      "name": "流感肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-23-older-adult-cap-severity-d3",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-23-older-adult-cap-severity-d4",
+      "name": "吸入性肺炎",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p04-23-older-adult-cap-severity-diagnosis",
+    "name": "高齡社區型肺炎嚴重度評估與住院決策",
+    "englishName": "Community-acquired pneumonia in older adults: severity and admission decision",
+    "keyClues": [
+      "高齡、食慾差與反應變慢",
+      "低氧與多葉浸潤提示嚴重度",
+      "衰弱與社會支持影響出院安全"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "右下肺葉浸潤。",
+      "interpretation": "支持社區型肺炎。"
+    },
+    {
+      "id": "test-2",
+      "name": "血氧與血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "低氧，乳酸輕升。",
+      "interpretation": "嚴重度與呼吸支持需求。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "肌酸酐上升，鈉偏低。",
+      "interpretation": "器官功能與藥物劑量。"
+    },
+    {
+      "id": "test-4",
+      "name": "培養與病毒檢測",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "已抽血培養，流感陰性。",
+      "interpretation": "抗生素導向。"
+    },
+    {
+      "id": "test-5",
+      "name": "嚴重度與衰弱評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "高齡、低血壓邊緣、需家人協助。",
+      "interpretation": "住院較安全。"
+    },
+    {
+      "id": "test-6",
+      "name": "吞嚥評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "喝水偶嗆咳。",
+      "interpretation": "吸入風險需處理。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "給氧、抽培養後儘速抗生素並補液監測",
+      "評估敗血症、呼吸支持與加護需求",
+      "處理吞嚥、譫妄預防與疫苗紀錄"
+    ],
+    "disposition": "住院治療；低氧惡化或意識變差轉加護病房。",
+    "avoid": [
+      "避免只因沒高燒就低估高齡肺炎",
+      "避免未評估吞嚥與衰弱就出院"
+    ],
+    "consultation": [
+      "胸腔科",
+      "感染科",
+      "老年醫學科"
+    ],
+    "followUp": [
+      "追蹤血氧、腎功能與影像",
+      "出院前疫苗與復健評估"
+    ],
+    "redFlags": [
+      "血氧下降、呼吸費力",
+      "意識更差、尿量減少",
+      "胸痛或咳血"
+    ]
+  },
+  "explanation": "高齡肺炎常以食慾差與反應變慢表現；嚴重度需看氧合、器官功能、衰弱與支持系統。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Management of the Diagnosis and Treatment of Pneumonia in an Aging Society",
+      "publisher": "Internal Medicine / PMC (Japanese Respiratory Society guidelines 2024 review)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11904445/",
+      "sourceRegion": "japan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (胸腔／感染／老年 perspective; not human medical review): revise→pass. 高齡無高燒以食慾差反應慢表現，氧合/器官/衰弱/吞嚥決定住院正確 Fix: 來源2006 JRS舊指引；換日本肺炎指引2024回顧文獻"
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "id": "b02p03-14-er-hyperglycemia-linkage",
+  "version": 1,
+  "setting": "emergency",
+  "title": "急診血糖高但無酮症",
+  "chiefComplaint": "口渴多尿就醫，血糖高但無嘔吐腹痛。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "family-medicine",
+  "secondarySpecialties": [
+    "endocrinology",
+    "family-medicine"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "高血糖",
+    "照護連結",
+    "糖尿病"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      70
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診病人血糖明顯升高，意識清楚，過去未規則追蹤糖尿病。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.4
+      ],
+      "hr": [
+        88,
+        108
+      ],
+      "sbp": [
+        108,
+        134
+      ],
+      "dbp": [
+        66,
+        86
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "多尿口渴一週，體重下降。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "已知糖尿病但半年未回診，藥物已用完。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無嘔吐、腹痛或深快呼吸。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒或排尿疼痛。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "近期無類固醇使用。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "生命徵象穩定，黏膜略乾。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，無深快呼吸。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "足部無潰瘍，皮膚無感染。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p03-14-er-hyperglycemia-linkage-d1",
+      "name": "糖尿病酮酸中毒",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-14-er-hyperglycemia-linkage-d2",
+      "name": "高滲透壓高血糖狀態",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-14-er-hyperglycemia-linkage-d3",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-14-er-hyperglycemia-linkage-d4",
+      "name": "甲狀腺亢進",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p03-14-er-hyperglycemia-linkage-diagnosis",
+    "name": "急診高血糖無酮症之出院連結基層照護",
+    "englishName": "Emergency hyperglycemia without ketosis and linkage to primary care",
+    "keyClues": [
+      "高血糖合併多尿口渴但無酮酸中毒徵象",
+      "需排除感染、類固醇與藥物中斷誘因",
+      "出院關鍵是短期追蹤與用藥銜接而非只降單次數值"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "床邊血糖",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "血糖明顯升高。",
+      "interpretation": "確認高血糖程度。"
+    },
+    {
+      "id": "test-2",
+      "name": "血酮與靜脈血氣",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "血酮陰性，酸鹼正常。",
+      "interpretation": "不支持酮酸中毒。"
+    },
+    {
+      "id": "test-3",
+      "name": "腎功能與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 10,
+      "time": "即時",
+      "result": "輕度脫水，鉀正常。",
+      "interpretation": "輸液與用藥安全。"
+    },
+    {
+      "id": "test-4",
+      "name": "尿液分析與培養評估",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 15,
+      "time": "即時",
+      "result": "無明顯感染徵象。",
+      "interpretation": "尋找誘因。"
+    },
+    {
+      "id": "test-5",
+      "name": "HbA1c",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "time": "即時",
+      "result": "明顯升高。",
+      "interpretation": "長期控制不佳。"
+    },
+    {
+      "id": "test-6",
+      "name": "足部與心血管風險評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "time": "即時",
+      "result": "足部感覺下降。",
+      "interpretation": "併發症篩檢起點。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "補充水分並依流程處理高血糖，監測血酮與電解質",
+      "恢復或調整降糖治療並確認藥物取得方式",
+      "安排一週內基層或糖尿病門診追蹤",
+      "出院前確認降糖藥已取得、服藥方式清楚，並預約一週內回診而非只給衛教單"
+    ],
+    "disposition": "無酮症且能進食飲水可出院，須有明確短期追蹤。",
+    "avoid": [
+      "避免只給一次胰島素就出院無追蹤",
+      "避免忽略感染與藥物中斷原因",
+      "避免在無法進食飲水、脫水未改善或無短期追蹤時出院"
+    ],
+    "consultation": [
+      "內分泌科",
+      "家庭醫學科",
+      "糖尿病衛教師"
+    ],
+    "followUp": [
+      "短期血糖紀錄與回診",
+      "眼底、腎臟與足部併發症篩檢"
+    ],
+    "redFlags": [
+      "嘔吐腹痛或呼吸深快",
+      "意識混亂或無法飲水",
+      "發燒、足部紅腫疼痛"
+    ]
+  },
+  "explanation": "急診高血糖處置的價值在排除危象並把病人接回持續照護，避免反覆急診。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Japanese Clinical Practice Guideline for Diabetes 2019",
+      "publisher": "Japan Diabetes Society / Journal of Diabetes Investigation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7378414/",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01（AI專家審核，非真人人工醫學審核）。專科視角：家庭醫學／糖尿病。初審：revise→pass（修正後複審通過）。修正：心率呼吸與穩定敘述矛盾；下修生命徵象，補藥物取得與一週內回診。來源：換日本糖尿病指引PMC全文。理由：無酮症與感染時急診連結基層照護正確。"
+  }
+}

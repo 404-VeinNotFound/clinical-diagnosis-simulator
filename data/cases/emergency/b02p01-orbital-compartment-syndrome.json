@@ -1,0 +1,277 @@
+{
+  "id": "b02p01-orbital-compartment-syndrome",
+  "version": 1,
+  "setting": "emergency",
+  "title": "眼球突出合併視力驟降",
+  "chiefComplaint": "38歲男性眼眶外傷後眼球突出、眼壓高、視力快速下降。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L4",
+  "primarySpecialty": "ophthalmology",
+  "secondarySpecialties": [
+    "ophthalmology",
+    "trauma"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "眼眶腔室症候群",
+    "球後出血",
+    "眼角切開"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      65
+    ],
+    "sex": "male",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診中左眼突出緊繃、瞳孔反應異常，眼科醫師尚在路上。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.2
+      ],
+      "hr": [
+        90,
+        115
+      ],
+      "sbp": [
+        140,
+        165
+      ],
+      "dbp": [
+        65,
+        85
+      ],
+      "spo2": [
+        96,
+        99
+      ],
+      "rr": [
+        14,
+        20
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "左眼劇痛、突出、視力驟降、複視。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "拳擊外傷後一小時快速惡化。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無眼科手術史，服用抗凝藥。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "外傷撞擊眼眶。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無發燒，眼球外觀完整。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "血壓偏高、心跳快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "左眼突出、眼瞼緊繃、結膜水腫，眼球活動受限。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p01-orbital-compartment-syndrome-d1",
+      "name": "眼球破裂",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-orbital-compartment-syndrome-d2",
+      "name": "眼眶骨折",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p01-orbital-compartment-syndrome-d3",
+      "name": "視神經損傷",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p01-orbital-compartment-syndrome-d4",
+      "name": "眼眶蜂窩性組織炎",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p01-orbital-compartment-syndrome-dx",
+    "name": "眼眶腔室症候群（球後出血）",
+    "englishName": "Orbital compartment syndrome from retrobulbar hemorrhage",
+    "keyClues": [
+      "眼球突出、眼眶緊繃、眼壓升高",
+      "視力下降合併相對瞳孔傳入缺陷",
+      "不等待影像或專科到場，立即眼角切開減壓"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "視力與瞳孔",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "左眼視力僅辨手動，相對瞳孔傳入缺陷陽性。",
+      "interpretation": "視神經受壓缺血。"
+    },
+    {
+      "id": "test-2",
+      "name": "眼壓測量",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "眼壓明顯升高。",
+      "interpretation": "眼眶壓力過高。"
+    },
+    {
+      "id": "test-3",
+      "name": "眼球完整性評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無眼球變形、無葡萄膜脫出。",
+      "interpretation": "先排除眼球破裂再減壓。"
+    },
+    {
+      "id": "test-4",
+      "name": "眼眶CT",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "減壓後安排，顯示球後血腫。",
+      "interpretation": "影像不可延誤減壓。"
+    },
+    {
+      "id": "test-5",
+      "name": "凝血評估",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "抗凝藥使用中，凝血待結果。",
+      "interpretation": "出血風險管理。"
+    },
+    {
+      "id": "test-6",
+      "name": "眼球活動",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "各方向受限。",
+      "interpretation": "眼眶壓力效應。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "排除眼球破裂後立即施行外眼角切開與下眼瞼韌帶切開減壓，不等待CT或眼科到場",
+      "同時呼叫眼科、給予降眼壓輔助治療並監測視力",
+      "減壓後影像評估血腫與骨折，處理抗凝藥與出血",
+      "減壓後立即再評視力與眼壓；眼眶仍緊繃時由眼科評估上眼瞼韌帶切開，降眼壓藥物僅輔助不取代減壓"
+    ],
+    "disposition": "緊急處置後住院眼科監測，必要時手術。",
+    "avoid": [
+      "避免等待CT確認才減壓",
+      "避免壓迫眼球或強行撐開眼瞼檢查",
+      "避免眼球破裂未排除就切開"
+    ],
+    "consultation": [
+      "眼科",
+      "急診醫學科",
+      "放射科"
+    ],
+    "followUp": [
+      "追蹤視力、眼壓與眼球活動",
+      "評估後續眼眶手術"
+    ],
+    "redFlags": [
+      "視力再下降或眼壓再升",
+      "眼球突出加劇",
+      "發燒、紅腫擴大"
+    ]
+  },
+  "explanation": "L4決策在視力喪失的時間壓力下，由急診醫師立即減壓而非等待影像與專科；先排除眼球破裂是唯一不可跳過的檢查。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Management of acute traumatic retrobulbar haematomas: a 10-year retrospective review",
+      "publisher": "PubMed（林口長庚紀念醫院）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22717974/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (眼科／急診外傷 perspective; not human review): revise→pass. 來源為弱衛教網站；換林口長庚外傷性球後血腫十年回顧，補減壓後再評視力眼壓、仍緊繃考慮上韌帶切開、降眼壓藥不取代減壓。排除眼球破裂後立即外眼角切開加下韌帶切開、不等CT/眼科正確，L4成立。Difficulty L4 / ophthalmology appropriate."
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "id": "b02p06-asthma-discharge-controller",
+  "version": 1,
+  "setting": "emergency",
+  "title": "喘好了就出院，吸入器要不要每天用",
+  "chiefComplaint": "氣喘發作急診治療後呼吸改善，過去只在喘時噴藥。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "pulmonology",
+  "secondarySpecialties": [
+    "family-medicine",
+    "pharmacy"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "氣喘",
+    "出院計畫",
+    "吸入型類固醇"
+  ],
+  "patient": {
+    "ageRange": [
+      20,
+      55
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診觀察區病患已能完整說話，詢問回家是否只需備用吸入器。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.3
+      ],
+      "hr": [
+        88,
+        115
+      ],
+      "sbp": [
+        112,
+        138
+      ],
+      "dbp": [
+        68,
+        88
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        18,
+        28
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "感冒後喘鳴胸悶兩天，急診霧化後改善。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "過去SABA每月使用超過一支，夜間咳醒。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "無發燒胸痛或下肢腫脹。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "吸入技巧未曾被檢查。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "有過敏性鼻炎。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸平順，血氧98%，肺部輕微喘鳴。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "可完整說話，無輔助肌使用。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "心臟無雜音，下肢無水腫。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "鼻黏膜腫脹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p06-asthma-discharge-controller-d1",
+      "name": "肺炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-asthma-discharge-controller-d2",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-asthma-discharge-controller-d3",
+      "name": "心臟衰竭",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-asthma-discharge-controller-d4",
+      "name": "聲帶功能障礙",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p06-asthma-discharge-controller-dx",
+    "name": "氣喘急性發作後出院控制藥啟動",
+    "englishName": "Starting controller therapy after asthma exacerbation",
+    "keyClues": [
+      "發作顯示氣喘控制不佳",
+      "過度依賴短效支氣管擴張劑",
+      "出院需含吸入型類固醇的控制策略與行動計畫"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "尖峰呼氣流速",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "治療後達個人最佳值85%。",
+      "interpretation": "支持可出院觀察。"
+    },
+    {
+      "id": "test-2",
+      "name": "血氧與呼吸評估",
+      "category": "bedside",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "室內空氣血氧98%。",
+      "interpretation": "無持續低氧。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部X光",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無浸潤或氣胸。",
+      "interpretation": "排除肺炎等併發。"
+    },
+    {
+      "id": "test-4",
+      "name": "SABA使用量核對",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "每月使用超過一支。",
+      "interpretation": "控制不佳與風險上升。"
+    },
+    {
+      "id": "test-5",
+      "name": "吸入技巧檢查",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "協調不佳，需 spacer。",
+      "interpretation": "技巧錯誤影響療效。"
+    },
+    {
+      "id": "test-6",
+      "name": "過敏與誘發因子評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "塵蟎與感冒為誘因。",
+      "interpretation": "納入行動計畫。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "出院啟動含吸入型類固醇控制治療，教導技巧與漱口",
+      "提供書面氣喘行動計畫與SABA過用警訊",
+      "安排一至兩週門診追蹤控制與肺功能",
+      "依急性惡化嚴重度與反應評估短期全身性類固醇療程，不以吸入控制藥取代已 indicated 的全身治療"
+    ],
+    "disposition": "急診觀察穩定後出院；症狀復發或血氧下降回急診。",
+    "avoid": [
+      "避免只給SABA就出院",
+      "避免未評估即省略或延長全身性類固醇；療程需考量惡化嚴重度、反應、血糖與血壓"
+    ],
+    "consultation": [
+      "胸腔科",
+      "藥師",
+      "家庭醫學科"
+    ],
+    "followUp": [
+      "一至兩週回診",
+      "記錄夜間症狀與SABA用量"
+    ],
+    "redFlags": [
+      "說話困難、嘴唇發紫",
+      "SABA效果越來越短",
+      "胸痛或發燒"
+    ]
+  },
+  "explanation": "急診發作是控制不佳的警訊；出院決策重點是啟動控制藥、修正吸入技巧與行動計畫，而非只解除當下喘鳴。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2018 台灣成人氣喘臨床照護指引",
+      "publisher": "衛生福利部國民健康署／考科藍臺灣研究中心／台灣胸腔暨重症加護醫學會",
+      "url": "https://asthma-copd.tw/med-asthma/content/2018%20%E5%8F%B0%E7%81%A3%E6%88%90%E4%BA%BA%E6%B0%A3%E5%96%98%E8%87%A8%E5%BA%8A%E7%85%A7%E8%AD%B7%E6%8C%87%E5%BC%95.pdf",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source",
+      "notes": "AI expert review 2027-01-01：來源與本案診斷、關鍵檢查及處置原則直接對應；病例為原創合成，未複製來源內容。"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI專家審核（非真人醫師、非人工醫學審核）2027-01-01。初審：revise→pass。專科視角：pulmonology。依逐案表修正來源、難度／專科、檢查或處置精確度後複審。一致性、must-not-miss、洩漏、檢查、處置、五地區來源、難度專科與重複決策點複審通過。"
+  }
+}

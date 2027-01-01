@@ -1,0 +1,279 @@
+{
+  "id": "b02p03-24-ici-type1-diabetes",
+  "version": 1,
+  "setting": "emergency",
+  "title": "免疫治療後口渴嘔吐",
+  "chiefComplaint": "癌症免疫治療後口渴、多尿、噁心，血糖很高。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "endocrinology",
+  "secondarySpecialties": [
+    "oncology",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "medication-related",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "免疫治療",
+    "第一型糖尿病",
+    "酮酸中毒"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      75
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診病人接受免疫檢查點抑制劑後出現高血糖與酮症徵象。",
+    "vitals": {
+      "temp": [
+        36.6,
+        37.6
+      ],
+      "hr": [
+        104,
+        128
+      ],
+      "sbp": [
+        108,
+        134
+      ],
+      "dbp": [
+        66,
+        86
+      ],
+      "spo2": [
+        95,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "免疫治療數週後口渴多尿與體重下降。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "今日噁心嘔吐、腹痛。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "過去無糖尿病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒或咳嗽。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "近期未用類固醇。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "呼吸深快，黏膜乾燥。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部輕壓痛，無反彈痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚但疲倦。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "皮膚乾燥，無疹。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p03-24-ici-type1-diabetes-d1",
+      "name": "第二型糖尿病酮酸中毒",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-24-ici-type1-diabetes-d2",
+      "name": "敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p03-24-ici-type1-diabetes-d3",
+      "name": "類固醇高血糖",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p03-24-ici-type1-diabetes-d4",
+      "name": "胰臟炎",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p03-24-ici-type1-diabetes-diagnosis",
+    "name": "免疫檢查點抑制劑相關第一型糖尿病合併酮酸中毒",
+    "englishName": "Immune checkpoint inhibitor-related type 1 diabetes with ketoacidosis",
+    "keyClues": [
+      "免疫治療後快速出現高血糖與酮症",
+      "C胜肽低提示胰島素分泌衰竭",
+      "需同時評估其他免疫相關內分泌不良反應"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "血糖與血酮",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "血糖高、血酮明顯升高。",
+      "interpretation": "酮症證據。"
+    },
+    {
+      "id": "test-2",
+      "name": "靜脈血氣與電解質",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "time": "即時",
+      "result": "代謝性酸中毒，鉀需監測。",
+      "interpretation": "嚴重度評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "HbA1c與C胜肽",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "time": "即時",
+      "result": "HbA1c未必極高，C胜肽低。",
+      "interpretation": "支持快速胰島衰竭。"
+    },
+    {
+      "id": "test-4",
+      "name": "自體抗體評估",
+      "category": "laboratory",
+      "priority": "optional",
+      "cost": 15,
+      "time": "即時",
+      "result": "依專科送檢。",
+      "interpretation": "輔助分類。"
+    },
+    {
+      "id": "test-5",
+      "name": "甲狀腺與腎上腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "time": "即時",
+      "result": "評估合併內分泌irAE。",
+      "interpretation": "免疫治療併發症篩檢。"
+    },
+    {
+      "id": "test-6",
+      "name": "感染評估",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 25,
+      "time": "即時",
+      "result": "無明確感染源。",
+      "interpretation": "排除誘因。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "依酮酸中毒流程輸液、胰島素與電解質監測",
+      "暫停免疫治療並與腫瘤科討論後續",
+      "開始糖尿病衛教與胰島素長期計畫",
+      "胰島素前先確認血鉀與輸液狀態，持續監測陰離子間隙、血酮與電解質",
+      "若低血壓、低血糖或嚴重疲倦，警覺合併腎上腺功能不足並立即評估，不等待所有檢查才處理"
+    ],
+    "disposition": "住院或加護觀察，依酸中毒與意識狀態決定。",
+    "avoid": [
+      "避免只給口服降糖藥處理酮症",
+      "避免忽略其他內分泌免疫不良反應",
+      "避免因HbA1c未極高就排除免疫治療相關第一型糖尿病"
+    ],
+    "consultation": [
+      "內分泌科",
+      "腫瘤科",
+      "重症醫學"
+    ],
+    "followUp": [
+      "胰島素劑量與血糖監測",
+      "甲狀腺腎上腺功能追蹤"
+    ],
+    "redFlags": [
+      "嘔吐腹痛呼吸深快",
+      "意識混亂或無法飲水",
+      "發燒或血壓下降"
+    ]
+  },
+  "explanation": "免疫治療相關糖尿病可快速進展至酮症；早期辨識與胰島素治療是關鍵。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Management of immune-related adverse events in endocrine organs induced by immune checkpoint inhibitors: clinical guidelines of the Japan Endocrine Society",
+      "publisher": "Japan Endocrine Society",
+      "url": "https://www.jstage.jst.go.jp/article/endocrj/66/7/66_EJ19-0163/_html/-char/en",
+      "sourceRegion": "japan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; AI, not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01（AI專家審核，非真人人工醫學審核）。專科視角：內分泌科。初審：revise→pass（修正後複審通過）。修正：L1嚴重低估免疫治療相關第一型糖尿病酮酸中毒；升L3，補血鉀、腎上腺功能不足警覺。來源：日本內分泌學會irAE指引直接對應。理由：HbA1c未極高仍可為猛爆性發作。"
+  }
+}

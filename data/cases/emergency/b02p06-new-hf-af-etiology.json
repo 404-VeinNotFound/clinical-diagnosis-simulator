@@ -1,0 +1,276 @@
+{
+  "id": "b02p06-new-hf-af-etiology",
+  "version": 1,
+  "setting": "emergency",
+  "title": "心跳快又喘，先找原因",
+  "chiefComplaint": "急診喘與水腫，心電圖心房顫動150下，過去無心臟病史。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "cardiology",
+  "secondarySpecialties": [
+    "endocrinology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "severe-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "心臟衰竭",
+    "心房顫動",
+    "甲狀腺亢進"
+  ],
+  "patient": {
+    "ageRange": [
+      50,
+      80
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診病患坐立難安，頸靜脈怒張，肺部囉音。",
+    "vitals": {
+      "temp": [
+        36.5,
+        37.4
+      ],
+      "hr": [
+        135,
+        165
+      ],
+      "sbp": [
+        95,
+        125
+      ],
+      "dbp": [
+        60,
+        85
+      ],
+      "spo2": [
+        90,
+        96
+      ],
+      "rr": [
+        20,
+        30
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "喘與下肢水腫一週，夜間無法平躺。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "心悸，體重增加四公斤。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "飲酒多年，近期手抖怕熱。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無胸痛發燒。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "未服抗凝藥。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心率152不規則，血壓102/68。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "頸靜脈怒張，肺底囉音。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "下肢水腫，甲狀腺腫大。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "無局灶神經缺損。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p06-new-hf-af-etiology-d1",
+      "name": "急性冠心症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-new-hf-af-etiology-d2",
+      "name": "肺栓塞",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-new-hf-af-etiology-d3",
+      "name": "甲狀腺風暴",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p06-new-hf-af-etiology-d4",
+      "name": "敗血症",
+      "mustNotMiss": true
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p06-new-hf-af-etiology-dx",
+    "name": "新發心臟衰竭合併心房顫動快速心室反應病因評估",
+    "englishName": "New heart failure with atrial fibrillation and rapid ventricular response: etiology evaluation",
+    "keyClues": [
+      "新發心衰合併AF快速反應互相加重",
+      "需尋找甲亢、缺血、酒精、高血壓等病因",
+      "速率控制與抗凝決策需兼顧血壓與心衰"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "心電圖",
+      "category": "cardiac",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "心房顫動，心室率152。",
+      "interpretation": "快速反應加重心衰。"
+    },
+    {
+      "id": "test-2",
+      "name": "BNP與肌鈣蛋白",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "BNP高，肌鈣蛋白輕升。",
+      "interpretation": "心衰與需求性心肌損傷評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "甲狀腺功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "TSH低、free T4高。",
+      "interpretation": "甲亢為重要病因。"
+    },
+    {
+      "id": "test-4",
+      "name": "心臟超音波",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "LVEF 35%，左心房擴大。",
+      "interpretation": "心衰分型。"
+    },
+    {
+      "id": "test-5",
+      "name": "電解質腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "鉀鎂正常，腎功能輕異常。",
+      "interpretation": "用藥安全。"
+    },
+    {
+      "id": "test-6",
+      "name": "酒精與藥物史",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "長期大量飲酒。",
+      "interpretation": "心肌病變與戒斷風險。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "氧氣、利尿去充血，謹慎速率控制並監測血壓",
+      "評估抗凝與中風出血風險，治療甲亢與酒精使用",
+      "心臟科住院評估缺血與心肌病變病因",
+      "若出現低血壓、休克、缺血性胸痛或急性肺水腫惡化，立即評估同步電擊並同步處理誘因"
+    ],
+    "disposition": "住院心臟科；血壓不穩或呼吸衰竭轉加護。",
+    "avoid": [
+      "避免只控制心率忽略甲亢等病因",
+      "避免低血壓時大量負性肌力藥物"
+    ],
+    "consultation": [
+      "心臟科",
+      "內分泌科",
+      "藥師"
+    ],
+    "followUp": [
+      "心率血壓與體重追蹤",
+      "甲狀腺與心臟超音波追蹤"
+    ],
+    "redFlags": [
+      "胸痛、昏厥",
+      "呼吸困難加重",
+      "肢體無力或言語不清"
+    ]
+  },
+  "explanation": "新發心衰合併AF不能只降心率；病因搜尋（尤其甲亢、缺血、酒精）決定長期治療。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Korean Society of Heart Failure Guidelines for the Management of Heart Failure: Management of the Underlying Etiologies and Comorbidities of Heart Failure",
+      "publisher": "Korean Society of Heart Failure",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10406530/",
+      "sourceRegion": "korea",
+      "evidenceType": "guideline",
+      "accessedAt": "2026-12-31",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI專家審核（非真人醫師、非人工醫學審核）2027-01-01。初審：pass。專科視角：cardiology。依逐案表修正來源、難度／專科、檢查或處置精確度後複審。一致性、must-not-miss、洩漏、檢查、處置、五地區來源、難度專科與重複決策點複審通過。"
+  }
+}

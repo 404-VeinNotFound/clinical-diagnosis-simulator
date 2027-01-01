@@ -1,0 +1,277 @@
+{
+  "id": "b02p05-hot-joint-gout-septic",
+  "version": 1,
+  "setting": "emergency",
+  "title": "膝蓋突然腫痛發燒，能打類固醇嗎",
+  "chiefComplaint": "膝蓋紅腫熱痛走不了，醫生說痛風但我有發燒。",
+  "difficulty": "advanced",
+  "difficultyLevel": "L3",
+  "primarySpecialty": "rheumatology",
+  "secondarySpecialties": [
+    "orthopedics",
+    "infectious-disease"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "單關節炎",
+    "痛風",
+    "化膿性關節炎"
+  ],
+  "patient": {
+    "ageRange": [
+      52,
+      74
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診急性單關節炎，鑑別痛風與化膿性關節炎及關節注射時機。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.2
+      ],
+      "hr": [
+        98,
+        122
+      ],
+      "sbp": [
+        122,
+        148
+      ],
+      "dbp": [
+        70,
+        92
+      ],
+      "spo2": [
+        95,
+        99
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "一夜膝痛腫脹，無法負重，體溫上升。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "過去痛風，尿酸高，腎功能下降。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "近期皮膚破皮，糖尿病。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無外傷，喝酒聚餐後發作。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無其他關節痛。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "體溫高心跳快，肺部清晰。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚，疼痛明顯。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "右膝紅腫熱，活動受限，皮膚小破口。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p05-hot-joint-gout-septic-d1",
+      "name": "化膿性關節炎",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p05-hot-joint-gout-septic-d2",
+      "name": "急性痛風",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-hot-joint-gout-septic-d3",
+      "name": "蜂窩性組織炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p05-hot-joint-gout-septic-d4",
+      "name": "假性痛風",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p05-hot-joint-gout-septic-dx",
+    "name": "急性單關節炎痛風與化膿性關節炎鑑別及注射決策",
+    "englishName": "Acute monoarthritis: gout versus septic arthritis and injection decision",
+    "keyClues": [
+      "紅腫熱痛合併發燒不可直接假設痛風",
+      "關節液檢查與培養是關鍵",
+      "未排除感染前避免關節內類固醇"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "關節液穿刺",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "混濁液，白血球高，偏光見尿酸結晶，培養送檢。",
+      "interpretation": "結晶不排除同時感染，培養決定後續。"
+    },
+    {
+      "id": "test-2",
+      "name": "血液培養與CRP",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "CRP高，血培養抗生素前抽取。",
+      "interpretation": "敗血症評估。"
+    },
+    {
+      "id": "test-3",
+      "name": "尿酸與腎功能",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "尿酸高，肌酸酐上升。",
+      "interpretation": "痛風治療藥物選擇受腎功能影響。"
+    },
+    {
+      "id": "test-4",
+      "name": "膝部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "關節積液，無骨折或骨髓炎徵象。",
+      "interpretation": "排除外傷與骨感染。"
+    },
+    {
+      "id": "test-5",
+      "name": "血糖與血球",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "血糖高，白血球上升。",
+      "interpretation": "感染風險與控制。"
+    },
+    {
+      "id": "test-6",
+      "name": "皮膚入口評估",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "小腿破皮紅腫。",
+      "interpretation": "細菌入侵來源。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即關節穿刺送檢並在感染未排除前避免關節內類固醇",
+      "若疑化膿性關節炎儘速抗生素與骨科引流評估",
+      "止痛、休息冰敷並依腎功能選擇痛風急性治療",
+      "關節液送細胞計數、革蘭氏染色、培養與結晶，血培養同步；可行時穿刺在抗生素前，但敗血症時不延誤抗生素與引流評估，大關節或改善不佳評估骨科沖洗引流"
+    ],
+    "disposition": "急診留觀住院評估；培養陽性或疼痛惡化需手術引流。",
+    "avoid": [
+      "避免見尿酸結晶就排除化膿性關節炎",
+      "避免發燒熱關節直接注射類固醇"
+    ],
+    "consultation": [
+      "風濕免疫科",
+      "骨科",
+      "感染科"
+    ],
+    "followUp": [
+      "追蹤培養與關節功能",
+      "急性期後規劃降尿酸治療"
+    ],
+    "redFlags": [
+      "高燒寒顫或關節更腫",
+      "無法活動或皮膚壞死",
+      "血壓下降意識改變"
+    ]
+  },
+  "explanation": "熱關節合併發燒先排除化膿性關節炎，結晶與感染可以同時存在。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "European Bone and Joint Infection Society guideline on septic arthritis in native joints (SANJO)",
+      "publisher": "European Bone and Joint Infection Society / PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9901514/",
+      "sourceRegion": "eu",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not a human physician)"
+    ],
+    "reviewedAt": "2027-01-01",
+    "notes": "AI expert review 2027-01-01: revise→pass: EULAR injection source replaced with European SANJO septic-arthritis guideline; synovial studies and drainage assessment specified. Not human-reviewed."
+  }
+}

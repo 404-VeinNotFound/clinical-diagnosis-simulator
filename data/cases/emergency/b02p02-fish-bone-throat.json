@@ -1,0 +1,272 @@
+{
+  "id": "b02p02-fish-bone-throat",
+  "version": 1,
+  "setting": "emergency",
+  "title": "吃魚後喉嚨刺痛",
+  "chiefComplaint": "吃魚後吞嚥刺痛，覺得有東西卡在喉嚨。",
+  "difficulty": "intermediate",
+  "difficultyLevel": "L2",
+  "primarySpecialty": "ent",
+  "secondarySpecialties": [
+    "gastroenterology"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "clinical-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "魚刺",
+    "咽喉異物",
+    "內視鏡"
+  ],
+  "patient": {
+    "ageRange": [
+      30,
+      65
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診請你決定檢查方式與何時需要內視鏡或影像。",
+    "vitals": {
+      "temp": [
+        36.4,
+        37.4
+      ],
+      "hr": [
+        88,
+        112
+      ],
+      "sbp": [
+        128,
+        156
+      ],
+      "dbp": [
+        76,
+        94
+      ],
+      "spo2": [
+        97,
+        100
+      ],
+      "rr": [
+        16,
+        22
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "晚餐吃魚後右側喉嚨刺痛。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "吞口水痛，無呼吸困難或流口水。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "已試吞飯糰，疼痛仍在。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無發燒、頸部腫脹或吐血。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無假牙脫落。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "口腔與扁桃腺未見明顯魚刺。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "頸部無腫脹壓痛或皮下氣腫。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "呼吸平穩，聲音正常。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "間接喉鏡視野有限。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p02-fish-bone-throat-d1",
+      "name": "食道穿孔",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p02-fish-bone-throat-d2",
+      "name": "扁桃腺炎",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p02-fish-bone-throat-d3",
+      "name": "胃食道逆流",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p02-fish-bone-throat-d4",
+      "name": "咽喉黏膜刮傷",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p02-fish-bone-throat-dx",
+    "name": "魚刺咽喉異物",
+    "englishName": "Fish-bone foreign body",
+    "keyClues": [
+      "吃魚後局部刺痛、吞嚥痛",
+      "直接目視／內視鏡比X光敏感",
+      "持續疼痛需排除深部異物與穿孔"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "軟式鼻咽喉內視鏡",
+      "category": "procedure",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "舌根右側見魚刺。",
+      "interpretation": "可直接定位並嘗試移除。"
+    },
+    {
+      "id": "test-2",
+      "name": "頸部側位X光",
+      "category": "imaging",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "未見明確異物。",
+      "interpretation": "X光陰性不能排除魚刺。"
+    },
+    {
+      "id": "test-3",
+      "name": "血球與CRP",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "正常。",
+      "interpretation": "目前無明顯感染。"
+    },
+    {
+      "id": "test-4",
+      "name": "吞嚥與氣道評估",
+      "category": "bedside",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "可吞口水，無喘鳴。",
+      "interpretation": "氣道穩定。"
+    },
+    {
+      "id": "test-5",
+      "name": "頸部觸診",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "無捻髮音或腫塊。",
+      "interpretation": "穿孔徵象不明顯。"
+    },
+    {
+      "id": "test-6",
+      "name": "異物移除後檢查",
+      "category": "procedure",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "魚刺移除，黏膜輕微出血。",
+      "interpretation": "需觀察疼痛是否緩解。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "先目視與內視鏡定位移除，持續疼痛或看不到時考慮影像／耳鼻喉科進一步檢查",
+      "移除後觀察出血、感染與穿孔徵象，給予軟食與止痛",
+      "衛教不要吞飯、喝醋或自行挖喉嚨"
+    ],
+    "disposition": "急診移除後觀察，症狀緩解可返家；深部異物或穿孔疑慮住院。",
+    "avoid": [
+      "避免以X光陰性就排除魚刺",
+      "避免吞硬食物把異物推深"
+    ],
+    "consultation": [
+      "耳鼻喉科"
+    ],
+    "followUp": [
+      "疼痛未緩解或發燒時回診",
+      "短期軟食並觀察吞嚥"
+    ],
+    "redFlags": [
+      "呼吸困難、流口水",
+      "頸部腫脹、發燒或胸痛",
+      "吐血或吞嚥越來越痛"
+    ]
+  },
+  "explanation": "台灣急診研究顯示 plain radiography 對魚刺敏感度有限，臨床檢查與內視鏡更重要；持續局部疼痛不可輕忽。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "Does plain radiography still have a role in cases of fish bone ingestion in emergency rooms? A retrospective analysis",
+      "publisher": "PMC / Taiwan emergency study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8121746/",
+      "sourceRegion": "taiwan",
+      "evidenceType": "peer-reviewed",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (30+ years clinical/medical-education role; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (耳鼻喉／急診 perspective; not human review): pass. 無重大問題。內視鏡定位魚刺、X光陰性不排除、禁吞飯喝醋與穿孔監測正確，台灣急診研究對應。Difficulty L2 / ent appropriate."
+  }
+}

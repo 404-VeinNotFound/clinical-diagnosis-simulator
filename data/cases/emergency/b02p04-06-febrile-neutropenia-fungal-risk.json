@@ -1,0 +1,275 @@
+{
+  "id": "b02p04-06-febrile-neutropenia-fungal-risk",
+  "version": 1,
+  "setting": "emergency",
+  "title": "化療後發燒喉嚨痛",
+  "chiefComplaint": "化療後第七天發燒，喉嚨痛、吃不下。",
+  "difficulty": "foundation",
+  "difficultyLevel": "L1",
+  "primarySpecialty": "hematology-oncology",
+  "secondarySpecialties": [
+    "infectious-disease",
+    "critical-care"
+  ],
+  "audienceTracks": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "presentationType": "emergency-presentation",
+  "targetRoles": [
+    "physician",
+    "nurse",
+    "other-clinical-staff"
+  ],
+  "tags": [
+    "發熱性嗜中性低下",
+    "抗黴菌",
+    "化療"
+  ],
+  "patient": {
+    "ageRange": [
+      45,
+      68
+    ],
+    "sex": "any",
+    "background": [],
+    "medications": [],
+    "allergies": []
+  },
+  "presentation": {
+    "initial": "急診化療後發燒，需快速分層細菌與黴菌感染風險。",
+    "vitals": {
+      "temp": [
+        38.2,
+        39.4
+      ],
+      "hr": [
+        98,
+        122
+      ],
+      "sbp": [
+        108,
+        132
+      ],
+      "dbp": [
+        62,
+        82
+      ],
+      "spo2": [
+        94,
+        98
+      ],
+      "rr": [
+        18,
+        24
+      ]
+    },
+    "history": [
+      {
+        "id": "pain",
+        "label": "主要症狀特徵",
+        "cost": 5,
+        "result": "發燒38.8°C、喉嚨痛與口腔潰瘍，無咳嗽。"
+      },
+      {
+        "id": "onset",
+        "label": "發病時間與經過",
+        "cost": 5,
+        "result": "化療後第7天，預期嗜中性低下將持續。"
+      },
+      {
+        "id": "pmh",
+        "label": "過去病史與用藥",
+        "cost": 5,
+        "result": "急性白血病治療中，中心導管留置。"
+      },
+      {
+        "id": "travel",
+        "label": "暴露與接觸史",
+        "cost": 5,
+        "result": "無黴菌預防藥物規律服用紀錄。"
+      },
+      {
+        "id": "associated",
+        "label": "其他伴隨症狀",
+        "cost": 5,
+        "result": "無腹瀉、皮疹或呼吸喘。"
+      }
+    ],
+    "examination": [
+      {
+        "id": "cardiopulm",
+        "label": "心肺與生命徵象評估",
+        "cost": 10,
+        "result": "心跳快，肺部清，血氧正常。"
+      },
+      {
+        "id": "abdomen",
+        "label": "腹部與局部檢查",
+        "cost": 10,
+        "result": "腹部柔軟，無壓痛。"
+      },
+      {
+        "id": "neuro",
+        "label": "神經與意識檢查",
+        "cost": 10,
+        "result": "意識清楚。"
+      },
+      {
+        "id": "skin",
+        "label": "皮膚、咽喉與四肢檢查",
+        "cost": 10,
+        "result": "口腔黏膜炎，導管出口無紅腫。"
+      }
+    ],
+    "timeline": []
+  },
+  "differentials": [
+    {
+      "id": "b02p04-06-febrile-neutropenia-fungal-risk-d1",
+      "name": "細菌性敗血症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-06-febrile-neutropenia-fungal-risk-d2",
+      "name": "侵襲性麴菌症",
+      "mustNotMiss": true
+    },
+    {
+      "id": "b02p04-06-febrile-neutropenia-fungal-risk-d3",
+      "name": "病毒感染",
+      "mustNotMiss": false
+    },
+    {
+      "id": "b02p04-06-febrile-neutropenia-fungal-risk-d4",
+      "name": "腫瘤熱",
+      "mustNotMiss": false
+    }
+  ],
+  "diagnosis": {
+    "id": "b02p04-06-febrile-neutropenia-fungal-risk-diagnosis",
+    "name": "血液惡性腫瘤化療後發燒的抗黴菌風險分層",
+    "englishName": "Febrile neutropenia in haematological malignancy: antifungal risk stratification",
+    "keyClues": [
+      "化療後嗜中性白血球低下合併發燒",
+      "黏膜炎增加侵襲性感染入口",
+      "持續發燒或肺部結節需考慮黴菌"
+    ]
+  },
+  "investigations": [
+    {
+      "id": "test-1",
+      "name": "全血球與分類",
+      "category": "laboratory",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "ANC 120/µL，血小板偏低。",
+      "interpretation": "符合高風險發熱性嗜中性低下。"
+    },
+    {
+      "id": "test-2",
+      "name": "血液培養",
+      "category": "microbiology",
+      "priority": "essential",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "周邊與導管各抽一套，待回。",
+      "interpretation": "抗生素前抽取但不可延誤給藥。"
+    },
+    {
+      "id": "test-3",
+      "name": "胸部影像",
+      "category": "imaging",
+      "priority": "useful",
+      "cost": 10,
+      "timeMinutes": 30,
+      "result": "無浸潤或結節。",
+      "interpretation": "目前無肺黴菌證據，持續發燒需再評估。"
+    },
+    {
+      "id": "test-4",
+      "name": "腎肝功能與電解質",
+      "category": "laboratory",
+      "priority": "useful",
+      "cost": 15,
+      "timeMinutes": 30,
+      "result": "肌酸酐正常，肝酵素輕升。",
+      "interpretation": "影響抗黴菌藥選擇。"
+    },
+    {
+      "id": "test-5",
+      "name": "半乳甘露聚醣與黴菌標記",
+      "category": "microbiology",
+      "priority": "useful",
+      "cost": 20,
+      "timeMinutes": 30,
+      "result": "已送檢。",
+      "interpretation": "需結合影像與預防用藥判讀。"
+    },
+    {
+      "id": "test-6",
+      "name": "導管與皮膚檢視",
+      "category": "assessment",
+      "priority": "useful",
+      "cost": 25,
+      "timeMinutes": 30,
+      "result": "無隧道感染或壞死皮損。",
+      "interpretation": "尋找感染入口。"
+    }
+  ],
+  "management": {
+    "immediate": [
+      "立即抽培養並給予經驗性抗假單胞菌抗生素，評估敗血症",
+      "依持續發燒天數、影像與標記決定經驗性或診斷導向抗黴菌治療",
+      "保護黏膜、監測出血與導管感染，必要時隔離防護"
+    ],
+    "disposition": "住院血液科或加護觀察；若低血壓或呼吸惡化轉加護病房。",
+    "avoid": [
+      "避免等待培養才給抗生素",
+      "避免無證據就長期合併多種抗黴菌藥增加毒性與交互作用"
+    ],
+    "consultation": [
+      "血液腫瘤科",
+      "感染科",
+      "藥師"
+    ],
+    "followUp": [
+      "每日追蹤ANC、體溫與培養",
+      "持續發燒時重做胸部電腦斷層與黴菌標記"
+    ],
+    "redFlags": [
+      "低血壓、意識改變或呼吸喘",
+      "咳血、胸痛或鼻竇疼痛腫脹",
+      "出血、黑便或導管紅腫疼痛"
+    ]
+  },
+  "explanation": "化療後發燒先處理細菌性敗血症，同時依嗜中性低下期間、影像與標記分層黴菌風險，避免過早或過晚抗黴菌治療。",
+  "scoring": {
+    "actionPoints": 100
+  },
+  "sources": [
+    {
+      "title": "2016 guideline strategies for the use of antifungal agents in patients with hematological malignancies or hematopoietic stem cell transplantation recipients in Taiwan",
+      "publisher": "Infectious Diseases Society of Taiwan and Hematology Society of Taiwan",
+      "url": "http://www.idsroc.org.tw/DB/health/28.pdf?v=202481375815",
+      "sourceRegion": "taiwan",
+      "evidenceType": "guideline",
+      "accessedAt": "2027-01-01",
+      "license": "see source"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic",
+    "deidentified": true,
+    "transformationNotes": "Expansion batch 2; original synthetic case based on cited source facts, not copied from a real patient record."
+  },
+  "review": {
+    "status": "ai-expert-reviewed",
+    "reviewers": [
+      "AI expert reviewer (clinical_expert_reviewer skill; not human)"
+    ],
+    "notes": "2027-01-01 AI expert review (血液腫瘤／感染 perspective; not human medical review): pass. ANC 120先抗假單胞菌不待培養、黴菌依持續發燒/影像/標記分層，台灣抗黴菌指引對應"
+  }
+}
